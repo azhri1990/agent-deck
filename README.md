@@ -190,6 +190,7 @@ Every endpoint the server exposes (GET unless marked POST/DELETE). `*` = prefix 
 | --- | --- | --- |
 | GET | `/api/selfheal/status` | Probe every subsystem, 0-100 score. |
 | POST | `/api/selfheal/run` | Check and apply safe remedies. |
+| POST | `/api/selfheal/gateway` | Explicitly restart the OmniRoute gateway and report before/after health. |
 | GET | `/api/selfheal/errors` | Error ledger with hints. |
 | GET | `/api/selfheal/last` | Last automatic watchdog result. |
 | GET | `/api/selfupdate/check` | Find update bundles in the workspace. |

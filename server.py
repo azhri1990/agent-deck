@@ -530,6 +530,24 @@ def companion_ask(question, model=""):
             "error": "" if ok else ((res.get("errors") or [""])[0])}
 
 
+GATEWAY_WAIT = 3
+
+
+def gateway_remedy(name):
+    """Explicitly restart a local gateway service (never automatic)."""
+    if name != "omniroute" or not selfheal:
+        return {"ok": False, "error": "unknown gateway"}
+    before = selfheal.probe_omniroute()
+    try:
+        r = subprocess.run(["omniroute", "restart"], capture_output=True, text=True, timeout=120, check=False)
+    except Exception as exc:  # noqa: BLE001
+        return {"ok": False, "error": str(exc)[:160], "before": before}
+    time.sleep(GATEWAY_WAIT)
+    after = selfheal.probe_omniroute()
+    out = ((r.stdout or "") + (r.stderr or ""))[-400:]
+    return {"ok": bool(after.get("ok")), "before": before, "after": after, "exit": r.returncode, "output": out}
+
+
 def companion_plan():
     """Prioritized next actions, combining self-heal, updates, the queue and learning."""
     actions = []
@@ -1760,6 +1778,8 @@ class Handler(BaseHTTPRequestHandler):
         elif path == "/api/selfheal/run":
             self._send(200, selfheal.run(auto=bool(payload.get("auto", True)))
                        if selfheal else {"ok": False, "error": "selfheal unavailable"})
+        elif path == "/api/selfheal/gateway":
+            self._send(200, gateway_remedy(str(payload.get("name") or "omniroute")))
         elif path == "/api/backup":
             self._send(200, backup_db())
         elif path == "/api/restore":

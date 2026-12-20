@@ -392,6 +392,8 @@ body.light .toast{background:rgba(255,255,255,.96)}
       <div class="listing" id="ocSessions"></div>
       <div class="status">session messages (tap a session above)</div>
       <div class="listing" id="ocMessages"></div>
+      <div class="status">MCP servers <button class="ghost" id="mcpRefresh" style="font-size:11px;padding:1px 8px">↻</button></div>
+      <div class="listing" id="mcpList"></div>
       <div class="status">send to session <b id="selSession">-</b></div>
       <div class="row">
         <input id="sesPrompt" placeholder="message for the selected session..." style="flex:1;min-width:0">
@@ -446,6 +448,7 @@ body.light .toast{background:rgba(255,255,255,.96)}
         <button class="ghost" data-clear="deckFavModels">favorites</button>
         <button class="ghost" data-clear="deckRecentFiles">recent files</button>
         <button class="ghost" id="localDataExport">export</button>
+        <button class="ghost" id="clearHistory">server history</button>
       </div>
       <div class="status">Companion profile</div>
       <div class="listing" id="compProfile"></div>
@@ -1274,6 +1277,7 @@ $('#sesFork').onclick = async () => {
   $('#sesLifecycle').textContent = r.ok ? ('forked -> ' + nid) : 'fork needs a non-empty session';
   toast(r.ok ? 'session forked' : 'fork failed');
   if (r.ok) loadOcSessions();
+loadMcp();
 };
 $('#sesCompact').onclick = async () => {
   if (!selectedSession) { toast('pick a session first'); return; }
@@ -1308,6 +1312,28 @@ $('#sesStop').onclick = async () => {
     {method: 'POST', headers: {'Content-Type': 'application/json'}, body: '{}'});
   toast('interrupted ' + selectedSession.slice(0, 12));
 };
+
+async function loadMcp() {
+  const box = $('#mcpList');
+  if (!box) return;
+  box.innerHTML = '<div class="skeleton"></div>';
+  try {
+    const r = await (await deckFetch('/api/oc/api/mcp')).json();
+    const rows = ((r.json && r.json.data) || []);
+    box.innerHTML = '';
+    if (!rows.length) { box.innerHTML = '<div class="entry"><small>none configured</small></div>'; return; }
+    for (const m of rows) {
+      const d = document.createElement('div'); d.className = 'entry';
+      const st = (m.status && m.status.status) || 'unknown';
+      const s = document.createElement('span');
+      s.textContent = m.name + (m.title ? ' - ' + m.title : '');
+      const sm = document.createElement('small');
+      sm.innerHTML = '<span class="dot ' + (st === 'connected' ? 'ok' : 'bad') + '"></span> ' + st;
+      d.append(s, sm); box.appendChild(d);
+    }
+  } catch (e) { box.innerHTML = '<div class="entry err">mcp list failed</div>'; }
+}
+$('#mcpRefresh').onclick = () => { loadMcp(); toast('mcp refreshed'); };
 
 async function loadOcMessages(id) {
   const box = $('#ocMessages');
@@ -1352,6 +1378,11 @@ renderSessions();
 loadOcSessions();
 $('#ocRefresh').onclick = () => { loadOcSessions(); toast('sessions refreshed'); };
 $('#keyless').onchange = () => renderModels($('#keyless').checked);
+for (const id of ['unlim', 'keyless']) {
+  const el = $('#' + id);
+  el.checked = localStorage.getItem('deck_' + id) === '1';
+  el.addEventListener('change', () => localStorage.setItem('deck_' + id, el.checked ? '1' : '0'));
+}
 $('#modelFilter').addEventListener('input', () => renderModels($('#keyless').checked));
 for (const cap of ['vision', 'tools']) {
   const el = $('#cap' + cap[0].toUpperCase() + cap.slice(1));
@@ -1758,6 +1789,14 @@ async function ptyStream(sid = ptyId, offset = ptyOffset, attempt = 0) {
   };
   try {
     const res = await deckFetch('/api/remote/pty/stream?id=' + sid + '&offset=' + offset);
+    if (!res.ok) {
+      ptySessions = ptySessions.filter(s => s.id !== sid);
+      savePtySessions();
+      if (ptyId === sid) { ptyId = null; localStorage.removeItem('ptyId'); }
+      renderPtyList();
+      $('#rmStatus').textContent = 'session gone - removed from the list';
+      return;
+    }
     const reader = res.body.getReader(); const dec = new TextDecoder(); let buf = '';
     while (true) {
       const {done, value} = await reader.read(); if (done) break;
@@ -2342,6 +2381,13 @@ document.querySelectorAll('#localDataRow [data-clear]').forEach(b => b.onclick =
   toast('cleared ' + b.dataset.clear);
   learn('localdata', 'clear:' + b.dataset.clear);
 });
+$('#clearHistory').onclick = async () => {
+  if (!confirm('Delete the saved chat history on the server?')) return;
+  const r = await (await deckFetch('/api/history/clear', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: '{}'})).json();
+  toast(r.ok ? 'server history cleared' : 'clear failed');
+  learn('history', 'clear');
+};
+
 $('#localDataExport').onclick = () => {
   const dump = {};
   for (const k of Object.keys(localStorage)) {

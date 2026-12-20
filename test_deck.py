@@ -850,6 +850,39 @@ class AuditRetentionTest(unittest.TestCase):
             server.AUDIT_KEEP = old_keep
 
 
+class GatewayRemedyTest(unittest.TestCase):
+    def setUp(self):
+        self.old_wait = server.GATEWAY_WAIT
+        server.GATEWAY_WAIT = 0
+
+    def tearDown(self):
+        server.GATEWAY_WAIT = self.old_wait
+
+    def test_restart_reports_before_after(self):
+        import subprocess as sp
+        orig_probe = selfheal.probe_omniroute
+        orig_run = sp.run
+        selfheal.probe_omniroute = lambda: {"name": "omniroute", "ok": False, "detail": "down"}
+
+        class R:
+            returncode = 0
+            stdout = "restarted"
+            stderr = ""
+
+        sp.run = lambda *a, **k: R()
+        try:
+            r = server.gateway_remedy("omniroute")
+        finally:
+            selfheal.probe_omniroute = orig_probe
+            sp.run = orig_run
+        self.assertIn("before", r)
+        self.assertIn("after", r)
+        self.assertEqual(r["exit"], 0)
+
+    def test_unknown_gateway(self):
+        self.assertFalse(server.gateway_remedy("nginx")["ok"])
+
+
 class RemoteAuditTest(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
