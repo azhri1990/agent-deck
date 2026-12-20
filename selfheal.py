@@ -12,15 +12,17 @@ Stdlib only, defensive by design: a failing probe is a result, not a crash.
 import json
 import os
 import shutil
+import socket
 import sqlite3
 import subprocess
 import sys
 import tarfile
 import time
+import urllib.parse
 import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-VERSION = "0.3.0"
+VERSION = "0.4.0"
 OMNI = os.environ.get("OMNI_BASE", "http://127.0.0.1:20128")
 OLLAMA = os.environ.get("OLLAMA_BASE", "http://127.0.0.1:11434")
 DECK_DB = os.environ.get("DECK_DB", os.path.join(HERE, "data", "deck.db"))
@@ -88,6 +90,65 @@ def probe_disk():
         return {"name": "disk", "ok": False, "detail": str(exc)[:120], "critical": False, "remedy": "-"}
 
 
+def _net_interfaces():
+    """Physical interfaces from /sys/class/net (Termux may see only lo)."""
+    try:
+        return sorted(os.listdir("/sys/class/net"))
+    except OSError:
+        return []
+
+
+def _interface_up(name):
+    try:
+        with open(os.path.join("/sys/class/net", name, "operstate"), encoding="utf-8") as fh:
+            return fh.read().strip() == "up"
+    except OSError:
+        return None
+
+
+def probe_network():
+    """Wi-Fi/cellular interface state plus gateway reachability.
+
+    'unknown' when the platform does not expose /sys/class/net (common in
+    containers and when Android hides it); that is not a failure by itself.
+    """
+    interfaces = _net_interfaces()
+    wifi = "unknown"
+    for name in interfaces:
+        if "wlan" in name or name == "eth0":
+            state = _interface_up(name)
+            if state is True:
+                wifi = "up"
+                break
+            if state is False and wifi != "up":
+                wifi = "down"
+    online, detail = _http_ok(OMNI + "/v1/models", timeout=3)
+    return {"name": "network", "ok": bool(online), "wifi": wifi, "interfaces": interfaces,
+            "online": online, "detail": detail[:120], "critical": False,
+            "remedy": "Queue the request; the offline retry queue will flush it."}
+
+
+def probe_mobile_resilience():
+    """Detect a dropped mobile link mid-session instead of failing silently.
+
+    Not critical: when the gateway is unreachable the offline retry queue
+    still covers the gap, so this reports a degraded state, not a dead app.
+    """
+    net = probe_network()
+    omni_ok, omni_detail = _http_ok(OMNI + "/v1/models", timeout=3)
+    uplink = (net["wifi"] == "up") or ("eth0" in net["interfaces"])
+    ok = uplink and omni_ok
+    if ok:
+        detail = "gateway reachable on an active uplink"
+    else:
+        detail = f"online={omni_ok} wifi={net['wifi']} ifaces={net['interfaces'] or 'none'}"
+        if omni_detail and omni_detail != detail:
+            detail += " | " + omni_detail[:60]
+    return {"name": "mobile_resilience", "ok": ok, "detail": detail[:140],
+            "critical": False,
+            "remedy": "Show a reconnect banner; queued requests flush on reconnect."}
+
+
 def probe_docs():
     """The app verifies its own API docs against its routes."""
     try:
@@ -101,7 +162,8 @@ def probe_docs():
         return {"name": "docs", "ok": False, "detail": str(exc)[:120], "critical": False, "remedy": "-"}
 
 
-PROBES = [probe_omniroute, probe_ollama, probe_database, probe_workspace, probe_disk, probe_docs]
+PROBES = [probe_omniroute, probe_ollama, probe_database, probe_workspace, probe_disk,
+          probe_network, probe_mobile_resilience, probe_docs]
 
 
 def check_all():
@@ -167,16 +229,38 @@ def _heal_workspace():
         return {"ok": False, "detail": str(exc)[:120]}
 
 
+def _retry_gateway():
+    """One backoff + re-probe: a transient mobile drop often clears itself."""
+    time.sleep(0.5)
+    omni, omni_detail = _http_ok(OMNI + "/v1/models", timeout=3)
+    return {"ok": bool(omni), "detail": ("gateway reachable after backoff"
+                                        if omni else f"still unreachable: {omni_detail[:80]}")}
+
+
 REMEDIES = {
     "database": _heal_database,
     "workspace": _heal_workspace,
     "disk": _rotate_logs,
+    "network": _retry_gateway,
 }
 
 
 def run(auto=True):
     """Check everything, then apply the safe remedies for what failed."""
     before = check_all()
+    probes = list(PROBES)
+    mobile_watched = any(p in (probe_network, probe_mobile_resilience) for p in probes)
+    if mobile_watched and not any(c["ok"] for c in before["checks"]
+                                  if c["name"] in ("omniroute", "ollama",
+                                                  "network", "mobile_resilience")):
+        # Transient mobile drop: brief backoff, retry the gateway probes once
+        # before declaring anything broken, and flag it for the reconnect hint.
+        time.sleep(0.5)
+        probe_omniroute()
+        probe_ollama()
+        probe_network()
+        record_error("mobile_reconnect", "link dropped; retried gateway probes")
+        before = check_all()
     actions = []
     for c in before["checks"]:
         if c["ok"]:
@@ -207,6 +291,7 @@ RECTIFY_HINTS = {
     "pty": "Close the dead PTY session and reopen with the same host/mode.",
     "fs": "Verify the path stays inside the workspace; retry after listing.",
     "network": "Queue the request; the offline retry queue will flush it.",
+    "mobile_reconnect": "Reconnect the device, then retry the last queued request once.",
 }
 
 
