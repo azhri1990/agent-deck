@@ -25,13 +25,15 @@
 Create/modify these files:
 
 - `server.py` (modify): keep route surface ~69 endpoints; delegate route handling to new modules; keep `safe_under`, `run_tools`, auth, request tracking.
-- New: `server/api_routes.py` — route dispatch helpers for chat/models/local/usage/fs/agent/remote/exec.
-- New: `server/api_companion.py` — `/api/companion/*` routes delegating to companion.py.
-- New: `server/api_selfheal.py` — `/api/selfheal/run`, `/api/selfupdate/*` delegating to selfheal.py.
-- New: `server/api_backup_restore.py` — `/api/backup`, `/api/restore`.
-- New: `server/static.py` — `_static`, `do_GET` static-file serving.
-- New: `server/auth.py` — `_authorized`, token handling.
-- New: `server/metrics.py` — request tracking, latency, error logging.
+- New: `api_routes.py` — route dispatch helpers for chat/models/local/usage/fs/agent/remote/exec.
+- New: `api_companion.py` — `/api/companion/*` routes delegating to companion.py.
+- New: `api_selfheal.py` — `/api/selfheal/run`, `/api/selfupdate/*` delegating to selfheal.py.
+- New: `api_backup_restore.py` — `/api/backup`, `/api/restore`.
+- New: `static.py` — PWA static asset serving (`serve_static`), gzip-aware dispatch stays in `server.py`.
+- New: `auth.py` — `_authorized`, token handling.
+- New: `metrics.py` — request tracking, latency, error logging.
+
+> Flat modules at repo root, not a `server/` package: a `server/` directory would shadow root `server.py` and break `import server` in `test_deck.py`/`mcp_server.py`/`cli.py`. Tasks 3–8 use the root-level paths above.
 - `selfheal.py` (modify): keep `VERSION = "0.3.0"`; bump to "0.4.0"; add mobile-data-resilience probes (wifi/cellular toggle awareness via network interface checks), add rectify hint categories for mobile disconnect/reconnect.
 - `companion.py` (modify): keep all existing methods; add `recommend_counsel()` JARVIS/ULTRON-style advisor output and `orb_state()` for the companion orb UI.
 - `index.html` (modify): rewrite CSS/JS for mobile-first sleek design with animations, orb companion, companion/selfheal/terminal/chat/settings views; keep `closeSheet` fix.
@@ -82,9 +84,9 @@ git commit -m "test: scaffold tests dir and lock baseline suite"
 ### Task 2: Split server.py — auth + metrics modules
 
 **Files:**
-- Create: `server/auth.py`
-- Create: `server/metrics.py`
-- Modify: `server.py` — extract `_authorized` and token logic into `server/auth.py`; extract request tracking/latency/error logging into `server/metrics.py`; import both.
+- Create: `auth.py`
+- Create: `metrics.py`
+- Modify: `server.py` — extract `_authorized` and token logic into root-level `auth.py`; extract request tracking/latency/error logging into root-level `metrics.py`; import both.
 - Test: `tests/test_auth_metrics.py`
 
 **Interfaces:**
@@ -97,21 +99,21 @@ Create `tests/test_auth_metrics.py` with `test_authorized_rejects_missing_token(
 Run: `python3 -m unittest tests.test_auth_metrics -v`
 Expected: FAIL (modules don't exist / functions missing).
 - [ ] **Step 3: Implement**
-Create `server/auth.py` with `_authorized`; create `server/metrics.py` with `REQS`, `track_latency`, `record_handler_error`; update `server.py` to import and use them, removing the inline copies.
+Create root-level `auth.py` with `_authorized`; create root-level `metrics.py` with `REQS`, `track_latency`, `record_handler_error`; update `server.py` to import and use them, removing the inline copies.
 - [ ] **Step 4: Run test to verify it passes**
 Run: `python3 -m unittest tests.test_auth_metrics -v` and `python3 -m unittest test_deck -v`
 Expected: both PASS.
 - [ ] **Step 5: Commit**
 ```bash
-git add server/auth.py server/metrics.py server.py tests/test_auth_metrics.py
+git add auth.py metrics.py server.py tests/test_auth_metrics.py
 git commit -m "refactor: split auth and metrics out of server.py"
 ```
 
 ### Task 3: Split server.py — static file serving module
 
 **Files:**
-- Create: `server/static.py`
-- Modify: `server.py` — move `_static`, static-file branches of `do_GET` (`/`, `/index.html`, `/manifest.webmanifest`, `/sw.js`, icon) into `server/static.py`; import and delegate.
+- Create: `static.py`
+- Modify: `server.py` — move `_static`, static-file branches of `do_GET` (`/`, `/index.html`, `/manifest.webmanifest`, `/sw.js`, icon) into `static.py`; import and delegate.
 - Test: `tests/test_static.py`
 
 **Interfaces:**
@@ -123,23 +125,23 @@ git commit -m "refactor: split auth and metrics out of server.py"
 Run: `python3 -m unittest tests.test_static -v`
 Expected: FAIL.
 - [ ] **Step 3: Implement**
-Create `server/static.py` with `serve_static`; wire into `server.py`.
+Create `static.py` with `serve_static`; wire into `server.py`.
 - [ ] **Step 4: Run test to verify it passes**
 Run: `python3 -m unittest tests.test_static -v` and `python3 -m unittest test_deck -v`
 Expected: PASS.
 - [ ] **Step 5: Commit**
 ```bash
-git add server/static.py server.py tests/test_static.py
+git add static.py server.py tests/test_static.py
 git commit -m "refactor: split static file serving out of server.py"
 ```
 
 ### Task 4: Split server.py — API route modules
 
 **Files:**
-- Create: `server/api_routes.py`
-- Create: `server/api_companion.py`
-- Create: `server/api_selfheal.py`
-- Create: `server/api_backup_restore.py`
+- Create: `api_routes.py`
+- Create: `api_companion.py`
+- Create: `api_selfheal.py`
+- Create: `api_backup_restore.py`
 - Modify: `server.py` — `do_GET`/`do_POST` delegate to these modules; keep route table (~69 endpoints) intact.
 - Test: `tests/test_api_routes.py`
 
@@ -162,7 +164,7 @@ Run: `python3 -m unittest tests.test_api_routes -v` and `python3 -m unittest tes
 Expected: PASS.
 - [ ] **Step 5: Commit**
 ```bash
-git add server/api_routes.py server/api_companion.py server/api_selfheal.py server/api_backup_restore.py server.py tests/test_api_routes.py
+git add api_routes.py api_companion.py api_selfheal.py api_backup_restore.py server.py tests/test_api_routes.py
 git commit -m "refactor: split API routes into focused modules"
 ```
 
@@ -256,7 +258,7 @@ git commit -m "feat(ui): mobile-first rebuild with orb, companion, selfheal view
 **Files:**
 - Modify: `sw.js` — bump cache to `agent-deck-v8`; add offline UI shell fallback (serve cached index.html when network fails); keep existing precaching/runtime caching behavior.
 - Modify: `manifest.webmanifest` — refresh icons/colors for professional mobile look (theme_color, background_color, icons array).
-- `selfheal.py` self-update (`/api/selfupdate/*` routes in `server/api_selfheal.py`) already wired in Task 4; ensure `update_apply()` rejects bundles not newer than current VERSION with `{"ok": False, error: "not newer"}`.
+- `selfheal.py` self-update (`/api/selfupdate/*` routes in root-level `api_selfheal.py`) already wired in Task 4; ensure `update_apply()` rejects bundles not newer than current VERSION with `{"ok": False, error: "not newer"}`.
 - Test: `tests/test_selfupdate_guard.py` and `tests/test_sw_cache.py` (lightweight).
 
 **Interfaces:**

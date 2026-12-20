@@ -37,6 +37,7 @@ import urllib.request
 import uuid
 import auth
 import metrics
+import static
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 try:  # optional in-app intelligence: must never break the server
@@ -1492,13 +1493,6 @@ class Handler(BaseHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(raw)
 
-    def _static(self, name, ctype):
-        try:
-            with open(os.path.join(HERE, name), "rb") as fh:
-                self._send(200, fh.read(), ctype)
-        except OSError:
-            self._send(404, {"error": name + " missing"})
-
     def _sse(self, obj):
         self.wfile.write(b"data: " + json.dumps(obj).encode() + b"\n\n")
         self.wfile.flush()
@@ -1573,13 +1567,17 @@ class Handler(BaseHTTPRequestHandler):
         path, _, qs = self.path.partition("?")
         params = dict(p.split("=", 1) for p in qs.split("&") if "=" in p)
         if path in ("/", "/index.html"):
-            self._static("index.html", "text/html; charset=utf-8")
+            if serve_static(self, path):
+                return
         elif path == "/manifest.webmanifest":
-            self._static("manifest.webmanifest", "application/manifest+json")
+            if serve_static(self, path):
+                return
         elif path == "/sw.js":
-            self._static("sw.js", "text/javascript")
+            if serve_static(self, path):
+                return
         elif path == "/icon.svg":
-            self._static("icon.svg", "image/svg+xml")
+            if serve_static(self, path):
+                return
         elif path == "/api/models":
             self._send(200, models_payload(force=bool(params.get("force"))))
         elif path == "/api/providers":
