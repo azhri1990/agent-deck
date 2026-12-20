@@ -1,0 +1,56 @@
+{
+ "updated": "2026-12-19",
+ "note": "durable registry seed; the earlier temp sweep (925 repos) was cleaned from /tmp by the environment",
+ "repos": [
+  {
+   "repo": "globalwebsolutions/opencode-chat-sidebar",
+   "stars": 0,
+   "lang": "TypeScript",
+   "desc": "OpenCode chat sidebar for VS Code agents (v0.2.1)"
+  },
+  {
+   "repo": "globalwebsolutions/opencode-mobile",
+   "stars": 0,
+   "lang": "Dart",
+   "desc": "Unofficial OpenCode mobile client (Flutter), Play id com.gws.opencode"
+  },
+  {
+   "repo": "globalwebsolutions/globalwebsolutions",
+   "stars": 0,
+   "lang": null,
+   "desc": "GitHub profile config"
+  }
+ ],
+ "installed_apps": [
+  {
+   "package": "com.opencode.academy",
+   "version": "1.0.7",
+   "label": "OpenCode Academy"
+  },
+  {
+   "package": "dev.opencode.mobile",
+   "version": "1.6.0",
+   "label": "OpenCode Mobile"
+  },
+  {
+   "package": "com.gws.opencode",
+   "version": "1.0.0",
+   "label": "OpenCode Mobile"
+  },
+  {
+   "package": "ai.opencode.mobilecode",
+   "version": "0.9.2",
+   "label": "OpenCode"
+  },
+  {
+   "package": "app.getopencode",
+   "version": "1.0.189",
+   "label": "OpenCode Mobile"
+  },
+  {
+   "package": "ai.sol.opencode",
+   "version": "7.0",
+   "label": "Pocket Agent for OpenCode"
+  }
+ ]
+}

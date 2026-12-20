@@ -1,0 +1,107 @@
+{
+ "mcp-gateway": {
+  "total": 2253,
+  "top": [
+   [
+    "docker/mcp-gateway",
+    1673,
+    "docker mcp CLI plugin / MCP Gateway"
+   ],
+   [
+    "agentic-community/mcp-gateway-registry",
+    1102,
+    "Enterprise-ready MCP Gateway & Registry that"
+   ],
+   [
+    "microsoft/mcp-gateway",
+    944,
+    "MCP Gateway is a reverse proxy and managemen"
+   ],
+   [
+    "harish-gaggar/mcp-server-gateway",
+    526,
+    "MCP gateway & OAuth MCP servers. LangGraph a"
+   ],
+   [
+    "lasso-security/mcp-gateway",
+    405,
+    "A plugin-based gateway that orchestrates oth"
+   ],
+   [
+    "e2b-dev/awesome-mcp-gateways",
+    206,
+    "A list of MCP gateways"
+   ]
+  ]
+ },
+ "agent-dashboard": {
+  "total": 3236,
+  "top": [
+   [
+    "BlackBeltTechnology/pi-agent-dashboard",
+    368,
+    "Real-time web dashboard for pi coding-agent "
+   ],
+   [
+    "ITLinuxCL/Varnish-Agent-Dashboard",
+    141,
+    "Real time Varnish Cache metrics dashboard"
+   ],
+   [
+    "trustabl/agent-dashboard",
+    68,
+    "Agent dashboard runs reliability scans, skil"
+   ],
+   [
+    "cth9191/agentic-os-dashboard",
+    63,
+    "Local cockpit for Claude Code usage \u2014 rate l"
+   ],
+   [
+    "karem505/openclaw-agent-dashboard",
+    50,
+    "OpenClaw agent dashboard: glassmorphic UI to"
+   ],
+   [
+    "mrexodia/agent-cost-dashboard",
+    36,
+    "Interactive web dashboard to monitor and ana"
+   ]
+  ]
+ },
+ "opencode-mobile": {
+  "total": 194,
+  "top": [
+   [
+    "alvarolorentedev/opencode-mobile",
+    400,
+    "Mobile app to interact with the opencode ser"
+   ],
+   [
+    "doza62/opencode-mobile",
+    385,
+    "OpenCode react native client for IOS, Androi"
+   ],
+   [
+    "dzianisv/opencode-mobile",
+    384,
+    "OpenCode Mobile \u2014 open-source Android client"
+   ],
+   [
+    "beppe2880/opencode-mobile",
+    292,
+    "OpenCode in your pocket. Community-built for"
+   ],
+   [
+    "Eslamasabry/opencode-mobile-next",
+    246,
+    "Run Claude Code and OpenCode on your Android"
+   ],
+   [
+    "Shahfarzane/opencode-mobile",
+    141,
+    "Native iOS app for OpenCode AI coding agent "
+   ]
+  ]
+ }
+}

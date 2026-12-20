@@ -1,0 +1,5543 @@
+{
+"generated_at": "2026-12-19",
+"channels": {
+"github": {
+"AI": {
+"total": 6180455,
+"got": 10
+},
+"coding": {
+"total": 584864,
+"got": 10
+},
+"developer": {
+"total": 345884,
+"got": 10
+},
+"terminal": {
+"total": 110190,
+"got": 10
+},
+"assistant": {
+"total": 450088,
+"got": 10
+},
+"agent": {
+"total": 1522945,
+"got": 10
+},
+"editor": {
+"total": 277524,
+"got": 10
+},
+"skill": {
+"total": 1324677,
+"got": 10
+},
+"tool": {
+"total": 1173694,
+"got": 10
+},
+"harness": {
+"total": 52238,
+"got": 10
+},
+"MCP": "ERR HTTP Error 403: rate limit exceeded",
+"LLM": "ERR HTTP Error 403: rate limit exceeded",
+"IDE": {
+"total": 350243,
+"got": 10
+},
+"CLI": {
+"total": 1936764,
+"got": 10
+},
+"API": {
+"total": 4252435,
+"got": 10
+},
+"omniroute": {
+"total": 1294,
+"got": 10
+}
+},
+"gitlab": {
+"AI": {
+"got": 20
+},
+"coding": {
+"got": 20
+},
+"developer": {
+"got": 20
+},
+"terminal": {
+"got": 20
+},
+"assistant": {
+"got": 20
+},
+"agent": {
+"got": 20
+},
+"editor": {
+"got": 20
+},
+"skill": {
+"got": 20
+},
+"tool": {
+"got": 20
+},
+"harness": {
+"got": 20
+},
+"MCP": {
+"got": 20
+},
+"LLM": {
+"got": 20
+},
+"IDE": {
+"got": 20
+},
+"CLI": {
+"got": 20
+},
+"API": {
+"got": 20
+},
+"omniroute": {
+"got": 12
+}
+}
+},
+"repos": [
+{
+"source": "github",
+"repo": "deepseek-ai/deepseek-harness",
+"stars": 297205,
+"lang": "TypeScript",
+"desc": "DeepSeek Harness: Everything is a Plugin.",
+"kw": "gh:AI"
+},
+{
+"source": "github",
+"repo": "multica-ai/andrej-karpathy-skills",
+"stars": 241906,
+"lang": null,
+"desc": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfa",
+"kw": "gh:AI"
+},
+{
+"source": "github",
+"repo": "langflow-ai/langflow",
+"stars": 157374,
+"lang": "Python",
+"desc": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
+"kw": "gh:AI"
+},
+{
+"source": "github",
+"repo": "langchain-ai/langchain",
+"stars": 150952,
+"lang": "Python",
+"desc": "The agent engineering platform.",
+"kw": "gh:AI"
+},
+{
+"source": "github",
+"repo": "x1xhlol/system-prompts-and-models-of-ai-tools",
+"stars": 145222,
+"lang": null,
+"desc": "FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, Notio",
+"kw": "gh:AI"
+},
+{
+"source": "github",
+"repo": "microsoft/generative-ai-for-beginners",
+"stars": 125630,
+"lang": "Jupyter Notebook",
+"desc": "21 Lessons, Get Started Building with Generative AI ",
+"kw": "gh:AI"
+},
+{
+"source": "github",
+"repo": "deepseek-ai/DeepSeek-V3",
+"stars": 105047,
+"lang": "Python",
+"desc": "",
+"kw": "gh:AI"
+},
+{
+"source": "github",
+"repo": "deepseek-ai/DeepSeek-R1",
+"stars": 92099,
+"lang": null,
+"desc": "",
+"kw": "gh:AI"
+},
+{
+"source": "github",
+"repo": "rtk-ai/rtk",
+"stars": 90301,
+"lang": "Rust",
+"desc": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
+"kw": "gh:AI"
+},
+{
+"source": "github",
+"repo": "unclecode/crawl4ai",
+"stars": 89155,
+"lang": "Python",
+"desc": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a ",
+"kw": "gh:AI"
+},
+{
+"source": "github",
+"repo": "jwasham/coding-interview-university",
+"stars": 365869,
+"lang": null,
+"desc": "A complete computer science study plan to become a software engineer.",
+"kw": "gh:coding"
+},
+{
+"source": "github",
+"repo": "donnemartin/interactive-coding-challenges",
+"stars": 32012,
+"lang": "Python",
+"desc": "120+ interactive Python coding interview challenges (algorithms and data structures).  Includes Anki flashcards.",
+"kw": "gh:coding"
+},
+{
+"source": "github",
+"repo": "2025Emma/vibe-coding-cn",
+"stars": 23272,
+"lang": "Python",
+"desc": "",
+"kw": "gh:coding"
+},
+{
+"source": "github",
+"repo": "terkelg/awesome-creative-coding",
+"stars": 15747,
+"lang": "HTML",
+"desc": "Creative Coding: Generative Art, Data visualization, Interaction Design, Resources.",
+"kw": "gh:coding"
+},
+{
+"source": "github",
+"repo": "sanbuphy/learn-coding-agent",
+"stars": 12326,
+"lang": null,
+"desc": "Research on Coding Agents",
+"kw": "gh:coding"
+},
+{
+"source": "github",
+"repo": "coding-horror/basic-computer-games",
+"stars": 11090,
+"lang": "C#",
+"desc": "An updated version of the classic \"Basic Computer Games\" book, with well-written examples in a variety of common MEMORY ",
+"kw": "gh:coding"
+},
+{
+"source": "github",
+"repo": "rd2coding/Road2Coding",
+"stars": 7485,
+"lang": null,
+"desc": "\u7f16\u7a0b\u4e4b\u8def",
+"kw": "gh:coding"
+},
+{
+"source": "github",
+"repo": "Coding-Solo/godot-mcp",
+"stars": 7154,
+"lang": "JavaScript",
+"desc": "MCP server for interfacing with Godot game engine. Provides tools for launching the editor, running projects, and captur",
+"kw": "gh:coding"
+},
+{
+"source": "github",
+"repo": "clown-coding/vpn",
+"stars": 6978,
+"lang": null,
+"desc": "\u5feb\u901f\u642d\u5efa\u4e00\u4e2a\u81ea\u5df1\u7684VPN\u7ffb\u5899\u79d1\u5b66\u4e0a\u7f51",
+"kw": "gh:coding"
+},
+{
+"source": "github",
+"repo": "KimYx0207/AI-Coding-Guide-Zh",
+"stars": 6633,
+"lang": "Python",
+"desc": "\u8001\u91d1\u7684 Claude Code\u3001Codex \u548c WorkBuddy \u4e2d\u6587\u6559\u7a0b\u3002\u5171 38 \u7bc7\uff0c\u6db5\u76d6\u5b89\u88c5\u914d\u7f6e\u3001\u7f16\u7a0b\u5b9e\u6218\u548c\u65e5\u5e38\u529e\u516c\uff0c\u9644\u64cd\u4f5c\u622a\u56fe\u3001\u7ec3\u4e60\u6750\u6599\u4e0e\u6392\u9519\u6307\u5357\u3002",
+"kw": "gh:coding"
+},
+{
+"source": "github",
+"repo": "nilbuild/developer-roadmap",
+"stars": 374102,
+"lang": "TypeScript",
+"desc": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
+"kw": "gh:developer"
+},
+{
+"source": "github",
+"repo": "Developer-Y/cs-video-courses",
+"stars": 85207,
+"lang": null,
+"desc": "List of Computer Science courses with video lectures.",
+"kw": "gh:developer"
+},
+{
+"source": "github",
+"repo": "bradtraversy/design-resources-for-developers",
+"stars": 67611,
+"lang": null,
+"desc": "Curated list of design and UI resources from stock photos, web templates, CSS frameworks, UI libraries, tools and much m",
+"kw": "gh:developer"
+},
+{
+"source": "github",
+"repo": "1c7/chinese-independent-developer",
+"stars": 62800,
+"lang": null,
+"desc": "\ud83d\udc69\ud83c\udfff\u200d\ud83d\udcbb\ud83d\udc68\ud83c\udffe\u200d\ud83d\udcbb\ud83d\udc69\ud83c\udffc\u200d\ud83d\udcbb\ud83d\udc68\ud83c\udffd\u200d\ud83d\udcbb\ud83d\udc69\ud83c\udffb\u200d\ud83d\udcbb\u4e2d\u56fd\u72ec\u7acb\u5f00\u53d1\u8005\u9879\u76ee\u5217\u8868 -- \u5206\u4eab\u5927\u5bb6\u90fd\u5728\u505a\u4ec0\u4e48",
+"kw": "gh:developer"
+},
+{
+"source": "github",
+"repo": "h5bp/Front-end-Developer-Interview-Questions",
+"stars": 60816,
+"lang": "Nunjucks",
+"desc": "A list of helpful front-end related questions you can use to interview potential candidates, test yourself or completely",
+"kw": "gh:developer"
+},
+{
+"source": "github",
+"repo": "emmabostian/developer-portfolios",
+"stars": 28041,
+"lang": "Python",
+"desc": "A list of developer portfolios for your inspiration",
+"kw": "gh:developer"
+},
+{
+"source": "github",
+"repo": "FallibleInc/security-guide-for-developers",
+"stars": 21110,
+"lang": null,
+"desc": "Security Guide for Developers",
+"kw": "gh:developer"
+},
+{
+"source": "github",
+"repo": "MoienTajik/AspNetCore-Developer-Roadmap",
+"stars": 19674,
+"lang": null,
+"desc": "Roadmap to becoming an ASP.NET Core developer in 2026",
+"kw": "gh:developer"
+},
+{
+"source": "github",
+"repo": "adam-golab/react-developer-roadmap",
+"stars": 18887,
+"lang": "JavaScript",
+"desc": "Roadmap to becoming a React developer",
+"kw": "gh:developer"
+},
+{
+"source": "github",
+"repo": "bmorelli25/Become-A-Full-Stack-Web-Developer",
+"stars": 18464,
+"lang": null,
+"desc": "Free resources for learning Full Stack Web Development",
+"kw": "gh:developer"
+},
+{
+"source": "github",
+"repo": "microsoft/terminal",
+"stars": 105686,
+"lang": "C++",
+"desc": "The new Windows Terminal and the original Windows console host, all in the same place!",
+"kw": "gh:terminal"
+},
+{
+"source": "github",
+"repo": "Fincept-Corporation/FinceptTerminal",
+"stars": 34861,
+"lang": "C++",
+"desc": "FinceptTerminal is a modern finance application offering advanced market analytics, investment research, and economic da",
+"kw": "gh:terminal"
+},
+{
+"source": "github",
+"repo": "faressoft/terminalizer",
+"stars": 16169,
+"lang": "JavaScript",
+"desc": "\ud83e\udd84 Record your terminal and generate animated gif images or share a web player",
+"kw": "gh:terminal"
+},
+{
+"source": "github",
+"repo": "k4m4/terminals-are-sexy",
+"stars": 13168,
+"lang": "Shell",
+"desc": "\ud83d\udca5 A curated list of Terminal frameworks, plugins & resources for CLI lovers.",
+"kw": "gh:terminal"
+},
+{
+"source": "github",
+"repo": "tui-cs/Terminal.Gui",
+"stars": 11345,
+"lang": "C#",
+"desc": "Cross Platform Terminal UI toolkit for .NET",
+"kw": "gh:terminal"
+},
+{
+"source": "github",
+"repo": "felixse/FluentTerminal",
+"stars": 9595,
+"lang": "C#",
+"desc": "A Terminal Emulator based on UWP and web technologies.",
+"kw": "gh:terminal"
+},
+{
+"source": "github",
+"repo": "0nn0/terminal-mac-cheatsheet",
+"stars": 7440,
+"lang": null,
+"desc": "List of my most used commands and shortcuts in the terminal for Mac",
+"kw": "gh:terminal"
+},
+{
+"source": "github",
+"repo": "julienXX/terminal-notifier",
+"stars": 7405,
+"lang": "Objective-C",
+"desc": "Send User Notifications on macOS from the command-line.",
+"kw": "gh:terminal"
+},
+{
+"source": "github",
+"repo": "Ji4n1ng/OpenInTerminal",
+"stars": 7076,
+"lang": "Swift",
+"desc": "\u2728 Finder Toolbar app for macOS to open the current directory in Terminal, iTerm, Hyper or Alacritty.",
+"kw": "gh:terminal"
+},
+{
+"source": "github",
+"repo": "lysyi3m/macos-terminal-themes",
+"stars": 6595,
+"lang": "Swift",
+"desc": "Color schemes for default macOS Terminal.app",
+"kw": "gh:terminal"
+},
+{
+"source": "github",
+"repo": "home-assistant/core",
+"stars": 93015,
+"lang": "Python",
+"desc": ":house_with_garden: Open source home automation that puts local control and privacy first.",
+"kw": "gh:assistant"
+},
+{
+"source": "github",
+"repo": "LAION-AI/Open-Assistant",
+"stars": 37340,
+"lang": "Python",
+"desc": "OpenAssistant is a chat-based assistant that understands tasks, can interact with third-party systems, and retrieve info",
+"kw": "gh:assistant"
+},
+{
+"source": "github",
+"repo": "MaaAssistantArknights/MaaAssistantArknights",
+"stars": 25155,
+"lang": "C++",
+"desc": "\u300a\u660e\u65e5\u65b9\u821f\u300b\u5c0f\u52a9\u624b\uff0c\u5168\u65e5\u5e38\u4e00\u952e\u957f\u8349\uff01| A one-click tool for the daily tasks of Arknights, supporting all clients.",
+"kw": "gh:assistant"
+},
+{
+"source": "github",
+"repo": "moesnow/March7thAssistant",
+"stars": 13710,
+"lang": "Python",
+"desc": "\u65e5\u5e38\u4ea4\u7ed9\u4e09\u6708\u4e03\uff0c\u5f00\u62d3\u7559\u7ed9\u4f60\u3002\u300a\u5d29\u574f\uff1a\u661f\u7a79\u94c1\u9053\u300b\u5f00\u6e90\u81ea\u52a8\u5316\u52a9\u624b\u3002",
+"kw": "gh:assistant"
+},
+{
+"source": "github",
+"repo": "assistant-ui/assistant-ui",
+"stars": 13685,
+"lang": "TypeScript",
+"desc": "Typescript/React Library for AI Chat \ud83d\udcac\ud83d\ude80",
+"kw": "gh:assistant"
+},
+{
+"source": "github",
+"repo": "extreme-assistant/CVPR2024-Paper-Code-Interpretation",
+"stars": 12457,
+"lang": null,
+"desc": "cvpr2024/cvpr2023/cvpr2022/cvpr2021/cvpr2020/cvpr2019/cvpr2018/cvpr2017 \u8bba\u6587/\u4ee3\u7801/\u89e3\u8bfb/\u76f4\u64ad\u5408\u96c6\uff0c\u6781\u5e02\u56e2\u961f\u6574\u7406",
+"kw": "gh:assistant"
+},
+{
+"source": "github",
+"repo": "home-assistant/home-assistant.io",
+"stars": 10403,
+"lang": "HTML",
+"desc": ":blue_book: Home Assistant User documentation",
+"kw": "gh:assistant"
+},
+{
+"source": "github",
+"repo": "frenck/awesome-home-assistant",
+"stars": 8790,
+"lang": "Python",
+"desc": "A curated list of amazingly awesome Home Assistant resources.",
+"kw": "gh:assistant"
+},
+{
+"source": "github",
+"repo": "home-assistant/operating-system",
+"stars": 7766,
+"lang": "Python",
+"desc": ":beginner: Home Assistant Operating System",
+"kw": "gh:assistant"
+},
+{
+"source": "github",
+"repo": "memochou1993/gpt-ai-assistant",
+"stars": 7732,
+"lang": "JavaScript",
+"desc": "OpenAI + LINE + Vercel = GPT AI Assistant",
+"kw": "gh:assistant"
+},
+{
+"source": "github",
+"repo": "NousResearch/hermes-agent",
+"stars": 274232,
+"lang": "Python",
+"desc": "The agent that grows with you",
+"kw": "gh:agent"
+},
+{
+"source": "github",
+"repo": "msitarzewski/agency-agents",
+"stars": 176819,
+"lang": "Shell",
+"desc": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to rea",
+"kw": "gh:agent"
+},
+{
+"source": "github",
+"repo": "TauricResearch/TradingAgents",
+"stars": 126684,
+"lang": "TypeScript",
+"desc": "TradingAgents: Towards Agentic Finance Research",
+"kw": "gh:agent"
+},
+{
+"source": "github",
+"repo": "addyosmani/agent-skills",
+"stars": 125631,
+"lang": "JavaScript",
+"desc": "Production-grade engineering skills for AI coding agents.",
+"kw": "gh:agent"
+},
+{
+"source": "github",
+"repo": "Panniantong/Agent-Reach",
+"stars": 121935,
+"lang": "Python",
+"desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongSh",
+"kw": "gh:agent"
+},
+{
+"source": "github",
+"repo": "datawhalechina/hello-agents",
+"stars": 90188,
+"lang": "Python",
+"desc": "\ud83d\udcda \u300a\u4ece\u96f6\u5f00\u59cb\u6784\u5efa\u667a\u80fd\u4f53\u300b\u2014\u2014\u4ece\u96f6\u5f00\u59cb\u7684\u667a\u80fd\u4f53\u539f\u7406\u4e0e\u5b9e\u8df5\u6559\u7a0b",
+"kw": "gh:agent"
+},
+{
+"source": "github",
+"repo": "microsoft/ai-agents-for-beginners",
+"stars": 83500,
+"lang": "Jupyter Notebook",
+"desc": "18 Lessons to Get Started Building AI Agents",
+"kw": "gh:agent"
+},
+{
+"source": "github",
+"repo": "bojieli/ai-agent-book",
+"stars": 61748,
+"lang": "Python",
+"desc": "\u300a\u6df1\u5165\u7406\u89e3 AI Agent\uff1a\u8bbe\u8ba1\u539f\u7406\u4e0e\u5de5\u7a0b\u5b9e\u8df5\u300b\uff08\u674e\u535a\u6770 \u8457\uff09\u5f00\u6e90\u4e3b\u4ed3\u5e93\uff1a\u5168\u4e66\u6b63\u6587\u3001\u7f16\u8bd1\u7248 PDF \u4e0e\u6309\u7ae0\u914d\u5957\u4ee3\u7801",
+"kw": "gh:agent"
+},
+{
+"source": "github",
+"repo": "K-Dense-AI/scientific-agent-skills",
+"stars": 60930,
+"lang": "Python",
+"desc": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. ",
+"kw": "gh:agent"
+},
+{
+"source": "github",
+"repo": "vercel-labs/agent-browser",
+"stars": 56497,
+"lang": "Rust",
+"desc": "Browser automation CLI for AI agents",
+"kw": "gh:agent"
+},
+{
+"source": "github",
+"repo": "helix-editor/helix",
+"stars": 47308,
+"lang": "Rust",
+"desc": "A post-modern modal text editor.",
+"kw": "gh:editor"
+},
+{
+"source": "github",
+"repo": "microsoft/monaco-editor",
+"stars": 47070,
+"lang": "JavaScript",
+"desc": "A browser based code editor",
+"kw": "gh:editor"
+},
+{
+"source": "github",
+"repo": "codex-team/editor.js",
+"stars": 32025,
+"lang": "TypeScript",
+"desc": "A block-style editor with clean JSON output",
+"kw": "gh:editor"
+},
+{
+"source": "github",
+"repo": "micro-editor/micro",
+"stars": 30127,
+"lang": "Go",
+"desc": "A modern and intuitive terminal-based text editor",
+"kw": "gh:editor"
+},
+{
+"source": "github",
+"repo": "pascalorg/editor",
+"stars": 26345,
+"lang": "TypeScript",
+"desc": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
+"kw": "gh:editor"
+},
+{
+"source": "github",
+"repo": "xi-editor/xi-editor",
+"stars": 19780,
+"lang": "Rust",
+"desc": "A modern editor with a backend written in Rust.",
+"kw": "gh:editor"
+},
+{
+"source": "github",
+"repo": "wangeditor-team/wangEditor",
+"stars": 18344,
+"lang": "TypeScript",
+"desc": "wangEditor, open-source Web rich text editor \u5f00\u6e90 Web \u5bcc\u6587\u672c\u7f16\u8f91\u5668",
+"kw": "gh:editor"
+},
+{
+"source": "github",
+"repo": "nhn/tui.editor",
+"stars": 17972,
+"lang": "TypeScript",
+"desc": "\ud83c\udf5e\ud83d\udcdd Markdown WYSIWYG Editor. GFM Standard + Chart & UML Extensible.",
+"kw": "gh:editor"
+},
+{
+"source": "github",
+"repo": "yabwe/medium-editor",
+"stars": 16087,
+"lang": "JavaScript",
+"desc": "Medium.com WYSIWYG editor clone. Uses contenteditable API to implement a rich text solution.",
+"kw": "gh:editor"
+},
+{
+"source": "github",
+"repo": "pandao/editor.md",
+"stars": 14308,
+"lang": "JavaScript",
+"desc": "The open source embeddable online markdown editor (component).",
+"kw": "gh:editor"
+},
+{
+"source": "github",
+"repo": "mattpocock/skills",
+"stars": 351958,
+"lang": "Shell",
+"desc": "Skills for Real Engineers. Straight from my .agents directory.",
+"kw": "gh:skill"
+},
+{
+"source": "github",
+"repo": "anthropics/skills",
+"stars": 209441,
+"lang": "Python",
+"desc": "Public repository for Agent Skills",
+"kw": "gh:skill"
+},
+{
+"source": "github",
+"repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+"stars": 165346,
+"lang": "Python",
+"desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+"kw": "gh:skill"
+},
+{
+"source": "github",
+"repo": "Leonxlnx/taste-skill",
+"stars": 130988,
+"lang": "JavaScript",
+"desc": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pa",
+"kw": "gh:skill"
+},
+{
+"source": "github",
+"repo": "cloudflare/security-audit-skill",
+"stars": 88786,
+"lang": "JavaScript",
+"desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+"kw": "gh:skill"
+},
+{
+"source": "github",
+"repo": "mvanhorn/last30days-skill",
+"stars": 85633,
+"lang": "Python",
+"desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Pol",
+"kw": "gh:skill"
+},
+{
+"source": "github",
+"repo": "ComposioHQ/awesome-claude-skills",
+"stars": 81864,
+"lang": "Python",
+"desc": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
+"kw": "gh:skill"
+},
+{
+"source": "github",
+"repo": "emilkowalski/skills",
+"stars": 66617,
+"lang": "Markdown",
+"desc": "Skills for Designers and Engineers.",
+"kw": "gh:skill"
+},
+{
+"source": "github",
+"repo": "goabstract/Awesome-Design-Tools",
+"stars": 42260,
+"lang": "JavaScript",
+"desc": "The best design tools and plugins for everything \ud83d\udc49",
+"kw": "gh:tool"
+},
+{
+"source": "github",
+"repo": "CorentinTh/it-tools",
+"stars": 41527,
+"lang": "Vue",
+"desc": "Collection of handy online tools for developers, with great UX. ",
+"kw": "gh:tool"
+},
+{
+"source": "github",
+"repo": "ToolJet/ToolJet",
+"stars": 41396,
+"lang": "HTML",
+"desc": "Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business a",
+"kw": "gh:tool"
+},
+{
+"source": "github",
+"repo": "BeyondDimension/SteamTools",
+"stars": 28442,
+"lang": "C#",
+"desc": "\ud83d\udee0\u300cWatt Toolkit\u300d\u662f\u4e00\u4e2a\u5f00\u6e90\u8de8\u5e73\u53f0\u7684\u591a\u529f\u80fd Steam \u5de5\u5177\u7bb1\u3002",
+"kw": "gh:tool"
+},
+{
+"source": "github",
+"repo": "rome/tools",
+"stars": 23325,
+"lang": "Rust",
+"desc": "Unified developer tools for JavaScript, TypeScript, and the web",
+"kw": "gh:tool"
+},
+{
+"source": "github",
+"repo": "jlcodes99/cockpit-tools",
+"stars": 21993,
+"lang": "Rust",
+"desc": " \ud83d\ude80 \u901a\u7528 AI IDE \u8d26\u53f7\u7ba1\u7406\u5de5\u5177\uff1a\u652f\u6301 Antigravity / Codex / GitHub Copilot / Windsurf / Kiro / Cursor / Gemini-cli / CodeBuddy\uff0c\u591a\u8d26\u53f7\u5207\u6362\u3001\u914d\u989d",
+"kw": "gh:tool"
+},
+{
+"source": "github",
+"repo": "googleapis/mcp-toolbox",
+"stars": 17299,
+"lang": "Go",
+"desc": "MCP Toolbox for Databases is an open source MCP server for databases.",
+"kw": "gh:tool"
+},
+{
+"source": "github",
+"repo": "cjbarber/ToolsOfTheTrade",
+"stars": 17262,
+"lang": null,
+"desc": "Tools of The Trade, from Hacker News.",
+"kw": "gh:tool"
+},
+{
+"source": "github",
+"repo": "MaterialDesignInXAML/MaterialDesignInXamlToolkit",
+"stars": 16312,
+"lang": "C#",
+"desc": "Google's Material Design in XAML & WPF, for C# & VB.Net. ",
+"kw": "gh:tool"
+},
+{
+"source": "github",
+"repo": "harness/harness",
+"stars": 39126,
+"lang": "Go",
+"desc": "Harness Open Source is an end-to-end developer platform with Source Control Management, CI/CD Pipelines, Hosted Develope",
+"kw": "gh:harness"
+},
+{
+"source": "github",
+"repo": "google-research/harness2",
+"stars": 29835,
+"lang": "Python",
+"desc": "",
+"kw": "gh:harness"
+},
+{
+"source": "github",
+"repo": "walkinglabs/learn-harness-engineering",
+"stars": 27319,
+"lang": "TypeScript",
+"desc": "Harness engineering beginner tutorial, from 0 to 1",
+"kw": "gh:harness"
+},
+{
+"source": "github",
+"repo": "browser-use/browser-harness",
+"stars": 19530,
+"lang": "Python",
+"desc": "Let Claude Code, Codex or Cursor use your real Chrome, logged in as you. One prompt to set up. Open source, MIT.",
+"kw": "gh:harness"
+},
+{
+"source": "github",
+"repo": "HKUDS/OpenHarness",
+"stars": 16331,
+"lang": "Python",
+"desc": "\"OpenHarness: Open Agent Harness with a Built-in Personal Agent--Ohmo!\"",
+"kw": "gh:harness"
+},
+{
+"source": "github",
+"repo": "EleutherAI/lm-evaluation-harness",
+"stars": 14701,
+"lang": "Python",
+"desc": "A framework for few-shot evaluation of language models.",
+"kw": "gh:harness"
+},
+{
+"source": "github",
+"repo": "strands-agents/harness-sdk",
+"stars": 9521,
+"lang": "TypeScript",
+"desc": "Build an agent harness and control it end-to-end. Open-source SDK for production AI agents in Python & TypeScript - any ",
+"kw": "gh:harness"
+},
+{
+"source": "github",
+"repo": "revfactory/harness",
+"stars": 9473,
+"lang": "JavaScript",
+"desc": "A meta-skill that designs domain-specific agent teams, defines specialized agents, and generates the skills they use.",
+"kw": "gh:harness"
+},
+{
+"source": "github",
+"repo": "anthropics/defending-code-reference-harness",
+"stars": 8089,
+"lang": "Python",
+"desc": "Skills for threat modeling, scanning, triage, patching, plus an autonomous scanning harness you can /customize",
+"kw": "gh:harness"
+},
+{
+"source": "github",
+"repo": "florinpop17/app-ideas",
+"stars": 98949,
+"lang": null,
+"desc": "A Collection of application ideas which can be used to improve your coding skills.",
+"kw": "gh:IDE"
+},
+{
+"source": "github",
+"repo": "judasn/IntelliJ-IDEA-Tutorial",
+"stars": 21995,
+"lang": null,
+"desc": "IntelliJ IDEA \u7b80\u4f53\u4e2d\u6587\u4e13\u9898\u6559\u7a0b",
+"kw": "gh:IDE"
+},
+{
+"source": "github",
+"repo": "The-Cool-Coders/Project-Ideas-And-Resources",
+"stars": 17451,
+"lang": null,
+"desc": "A Collection of application ideas that can be used to improve your coding skills \u2764.",
+"kw": "gh:IDE"
+},
+{
+"source": "github",
+"repo": "barryvdh/laravel-ide-helper",
+"stars": 14974,
+"lang": "PHP",
+"desc": "IDE Helper for Laravel",
+"kw": "gh:IDE"
+},
+{
+"source": "github",
+"repo": "JetBrains/ideavim",
+"stars": 10302,
+"lang": "Kotlin",
+"desc": "IdeaVim \u2013 A Vim engine for JetBrains IDEs",
+"kw": "gh:IDE"
+},
+{
+"source": "github",
+"repo": "spyder-ide/spyder",
+"stars": 9413,
+"lang": "Python",
+"desc": "Official repository for Spyder - The Scientific Python Development Environment",
+"kw": "gh:IDE"
+},
+{
+"source": "github",
+"repo": "NirantK/awesome-project-ideas",
+"stars": 9410,
+"lang": null,
+"desc": "Curated list of Machine Learning, NLP, Vision, Recommender Systems Project Ideas",
+"kw": "gh:IDE"
+},
+{
+"source": "github",
+"repo": "yangyangwithgnu/use_vim_as_ide",
+"stars": 9138,
+"lang": "VimL",
+"desc": "use vim as IDE",
+"kw": "gh:IDE"
+},
+{
+"source": "github",
+"repo": "unicity-aos/capsule-identity",
+"stars": 7876,
+"lang": "Rust",
+"desc": "System prompt builder. Assembles agent identity from workspace config and spark.toml. Part of Unicity AOS.",
+"kw": "gh:IDE"
+},
+{
+"source": "github",
+"repo": "open-source-ideas/ideas",
+"stars": 6828,
+"lang": null,
+"desc": "\ud83d\udca1 Looking for inspiration for your next open source project? Or perhaps you've got a brilliant idea you can't wait to sh",
+"kw": "gh:IDE"
+},
+{
+"source": "github",
+"repo": "google-gemini/gemini-cli",
+"stars": 110059,
+"lang": "TypeScript",
+"desc": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+"kw": "gh:CLI"
+},
+{
+"source": "github",
+"repo": "HKUDS/CLI-Anything",
+"stars": 74591,
+"lang": "Python",
+"desc": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+"kw": "gh:CLI"
+},
+{
+"source": "github",
+"repo": "cline/cline",
+"stars": 72270,
+"lang": "TypeScript",
+"desc": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
+"kw": "gh:CLI"
+},
+{
+"source": "github",
+"repo": "router-for-me/CLIProxyAPI",
+"stars": 60926,
+"lang": "Go",
+"desc": "Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible A",
+"kw": "gh:CLI"
+},
+{
+"source": "github",
+"repo": "ClickHouse/ClickHouse",
+"stars": 51596,
+"lang": "C++",
+"desc": "ClickHouse\u00ae is a real-time analytics database management system",
+"kw": "gh:CLI"
+},
+{
+"source": "github",
+"repo": "cli/cli",
+"stars": 47614,
+"lang": "Go",
+"desc": "GitHub\u2019s official command line tool",
+"kw": "gh:CLI"
+},
+{
+"source": "github",
+"repo": "httpie/cli",
+"stars": 38764,
+"lang": "Python",
+"desc": "\ud83e\udd67 HTTPie CLI  \u2014 modern, user-friendly command-line HTTP client for the API era. JSON support, colors, sessions, download",
+"kw": "gh:CLI"
+},
+{
+"source": "github",
+"repo": "openai/CLIP",
+"stars": 34737,
+"lang": "Jupyter Notebook",
+"desc": "CLIP (Contrastive Language-Image Pretraining),  Predict the most relevant text snippet given an image",
+"kw": "gh:CLI"
+},
+{
+"source": "github",
+"repo": "iOfficeAI/OfficeCLI",
+"stars": 34147,
+"lang": "C#",
+"desc": "OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and P",
+"kw": "gh:CLI"
+},
+{
+"source": "github",
+"repo": "zenorocha/clipboard.js",
+"stars": 34060,
+"lang": "JavaScript",
+"desc": ":scissors: Modern copy to clipboard. No Flash. Just 3kb gzipped :clipboard:",
+"kw": "gh:CLI"
+},
+{
+"source": "github",
+"repo": "public-apis/public-apis",
+"stars": 505435,
+"lang": "Python",
+"desc": "A collective list of free APIs",
+"kw": "gh:API"
+},
+{
+"source": "github",
+"repo": "QuantumNous/new-api",
+"stars": 53740,
+"lang": "Go",
+"desc": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access ",
+"kw": "gh:API"
+},
+{
+"source": "github",
+"repo": "chatanywhere/GPT_API_free",
+"stars": 47875,
+"lang": null,
+"desc": "\u514d\u8d39\u5927\u6a21\u578bAPI\uff0c\u652f\u6301\u514d\u8d39\u8c03\u7528GPT\u3001DeepSeek\u7b49\u4e3b\u6d41\u6a21\u578b\uff0c\u514d\u8d39\u989d\u5ea610000\u70b9\uff0c\u6bcf\u65e5\u5237\u65b0\uff01\u53e6\u4ed8\u8d39\u4ef7\u683c\u6700\u4f4e\u5b98\u65b91-2\u6298\uff01",
+"kw": "gh:API"
+},
+{
+"source": "github",
+"repo": "Wei-Shaw/sub2api",
+"stars": 47731,
+"lang": "Go",
+"desc": "Sub2API \u4e00\u7ad9\u5f0f\u5f00\u6e90\u4e2d\u8f6c\u670d\u52a1\uff0c\u8ba9 Claude\u3001Openai \u3001Gemini\u3001Grok\u8ba2\u9605\u7edf\u4e00\u63a5\u5165\uff0c\u652f\u6301\u62fc\u8f66\u5171\u4eab\uff0c\u66f4\u9ad8\u6548\u5206\u644a\u6210\u672c\uff0c\u539f\u751f\u5de5\u5177\u65e0\u7f1d\u4f7f\u7528\u3002",
+"kw": "gh:API"
+},
+{
+"source": "github",
+"repo": "songquanpeng/one-api",
+"stars": 37589,
+"lang": "JavaScript",
+"desc": "LLM API \u7ba1\u7406 & \u5206\u53d1\u7cfb\u7edf\uff0c\u652f\u6301 OpenAI\u3001Azure\u3001Anthropic Claude\u3001Google Gemini\u3001DeepSeek\u3001\u5b57\u8282\u8c46\u5305\u3001ChatGLM\u3001\u6587\u5fc3\u4e00\u8a00\u3001\u8baf\u98de\u661f\u706b\u3001\u901a\u4e49\u5343\u95ee\u3001360 \u667a\u8111\u3001\u817e\u8baf\u6df7\u5143\u7b49\u4e3b\u6d41\u6a21\u578b\uff0c\u7edf",
+"kw": "gh:API"
+},
+{
+"source": "github",
+"repo": "OAI/OpenAPI-Specification",
+"stars": 31361,
+"lang": "Markdown",
+"desc": "The OpenAPI Specification Repository",
+"kw": "gh:API"
+},
+{
+"source": "github",
+"repo": "Binaryify/NeteaseCloudMusicApi",
+"stars": 30209,
+"lang": null,
+"desc": "\u7f51\u6613\u4e91\u97f3\u4e50 Node.js API service",
+"kw": "gh:API"
+},
+{
+"source": "github",
+"repo": "swagger-api/swagger-ui",
+"stars": 29112,
+"lang": "JavaScript",
+"desc": "Swagger UI is a collection of HTML, JavaScript, and CSS assets that dynamically generate beautiful documentation from a ",
+"kw": "gh:API"
+},
+{
+"source": "github",
+"repo": "Guovin/iptv-api",
+"stars": 26675,
+"lang": "Python",
+"desc": "\u26a1\ufe0f IPTV\u76f4\u64ad\u6e90\u81ea\u52a8\u66f4\u65b0\u5de5\u5177\uff1a\u81ea\u52a8\u91c7\u96c6\u3001\u6821\u9a8c\u3001\u6d4b\u901f\u5e76\u751f\u6210\u53ef\u64ad\u653e\u7ed3\u679c\uff0c\u652f\u6301 M3U/TXT/API \u8f93\u51fa\u3001\u81ea\u5b9a\u4e49\u9891\u9053\u3001IPv4/IPv6\u3001Docker\u3001GitHub Actions\u3001CLI \u4e0e GUI \u591a\u7aef\u90e8\u7f72",
+"kw": "gh:API"
+},
+{
+"source": "github",
+"repo": "cheaper-inference/OmniRoute",
+"stars": 94859,
+"lang": "TypeScript",
+"desc": "~11.8B free tokens a month. 516 providers, 78 with free access. 304 free models. One OpenAI-compatible endpoint. Smart r",
+"kw": "gh:omniroute"
+},
+{
+"source": "github",
+"repo": "omnilabs-ai/OmniRouter",
+"stars": 186,
+"lang": "Python",
+"desc": "",
+"kw": "gh:omniroute"
+},
+{
+"source": "github",
+"repo": "Alph4d0g/opencode-omniroute-auth",
+"stars": 165,
+"lang": "TypeScript",
+"desc": "opencode authentication provider to authenticate against omniroute",
+"kw": "gh:omniroute"
+},
+{
+"source": "github",
+"repo": "titisseptian-SS/omniroute-explorer",
+"stars": 165,
+"lang": "HTML",
+"desc": "OmniRoute Explorer: Lightweight, Open-Access Routing Tool",
+"kw": "gh:omniroute"
+},
+{
+"source": "github",
+"repo": "47thtechcorner/RayCodes_OmniRoute-Explorer",
+"stars": 84,
+"lang": "Python",
+"desc": "A lightweight dashboard and reporting tool powered by OmniRoute - The Free AI Gateway",
+"kw": "gh:omniroute"
+},
+{
+"source": "github",
+"repo": "md-riaz/omniroute-agent-extension",
+"stars": 38,
+"lang": "TypeScript",
+"desc": "OmniRoute extension for Pi Coding Agent, OMP, and Prime Agent with model sync and OpenAI-compatible routing.",
+"kw": "gh:omniroute"
+},
+{
+"source": "github",
+"repo": "AIwithhassan/free-claude-code-omniroute-cheatsheet",
+"stars": 32,
+"lang": "HTML",
+"desc": "Run Claude Code for $0 with OmniRoute and free models, then give it real-world skills with SenseNova Skills: deep resear",
+"kw": "gh:omniroute"
+},
+{
+"source": "github",
+"repo": "Godde3s/omnirouter",
+"stars": 29,
+"lang": "Go",
+"desc": "\ud83c\udf10 One router for every model \u2014 GLM + Qwen + DeepSeek + custom APIs behind one OpenAI/Anthropic-compatible key. \u0648\u0628\u200c\u062a\u0648-API",
+"kw": "gh:omniroute"
+},
+{
+"source": "github",
+"repo": "zoispag/omniroute-tray",
+"stars": 18,
+"lang": "Rust",
+"desc": "macOS menu-bar app that supervises, monitors, and auto-updates the OmniRoute AI router",
+"kw": "gh:omniroute"
+},
+{
+"source": "github",
+"repo": "mrliumdfkk/OmniRoute-Android",
+"stars": 13,
+"lang": "Java",
+"desc": "OmniRoute Android app \u2014 runs the OmniRoute AI gateway inside a proot sandbox on Android, with WebView dashboard, rootfs ",
+"kw": "gh:omniroute"
+},
+{
+"source": "gitlab",
+"repo": "feeit-freecourseware/ai",
+"stars": 2,
+"desc": "Artificial intelligence",
+"kw": "gl:AI"
+},
+{
+"source": "gitlab",
+"repo": "lrodtsevich/ai",
+"stars": 1,
+"desc": "",
+"kw": "gl:AI"
+},
+{
+"source": "gitlab",
+"repo": "michael.zangerle/ai",
+"stars": 1,
+"desc": "",
+"kw": "gl:AI"
+},
+{
+"source": "gitlab",
+"repo": "flashfusion/ai",
+"stars": 1,
+"desc": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-po",
+"kw": "gl:AI"
+},
+{
+"source": "gitlab",
+"repo": "krzys.szudy/AI",
+"stars": 1,
+"desc": "Repository consists python files connected with AI algorithms and final project made during semester",
+"kw": "gl:AI"
+},
+{
+"source": "gitlab",
+"repo": "sanikkaap/ai",
+"stars": 1,
+"desc": "",
+"kw": "gl:AI"
+},
+{
+"source": "gitlab",
+"repo": "ccc110/ai",
+"stars": 1,
+"desc": "\u9673\u937e\u8aa0\u7684\u300a\u4eba\u5de5\u667a\u6167\u300b\u8ab2\u7a0b -- 110 \u4e0b\u5b78\u671f",
+"kw": "gl:AI"
+},
+{
+"source": "gitlab",
+"repo": "ccc109/ai",
+"stars": 1,
+"desc": "\u9673\u937e\u8aa0\u7684\u300a\u4eba\u5de5\u667a\u6167\u300b\u8ab2\u7a0b -- 109 \u4e0b\u5b78\u671f",
+"kw": "gl:AI"
+},
+{
+"source": "gitlab",
+"repo": "arc.d1379/ai",
+"stars": 1,
+"desc": "Artificial Intelligence - Open AI - Gym - Python",
+"kw": "gl:AI"
+},
+{
+"source": "gitlab",
+"repo": "jsierant-nvim/extension/ai",
+"stars": 0,
+"desc": "",
+"kw": "gl:AI"
+},
+{
+"source": "gitlab",
+"repo": "wague93966406/ai",
+"stars": 0,
+"desc": "",
+"kw": "gl:AI"
+},
+{
+"source": "gitlab",
+"repo": "2301762741/AI",
+"stars": 0,
+"desc": "E:\\AI \u672c\u5730\u5de5\u4f5c\u533a\u4ed3\u5e93\uff08WhaleGirl\u3001\u5de5\u5177\u811a\u672c\u3001DeepSeek \u63d2\u4ef6\u8d44\u4ea7\uff09",
+"kw": "gl:AI"
+},
+{
+"source": "gitlab",
+"repo": "aihaijiaoshequ/ai",
+"stars": 0,
+"desc": "",
+"kw": "gl:AI"
+},
+{
+"source": "gitlab",
+"repo": "zooai/ai",
+"stars": 0,
+"desc": "\ud83e\uddec ZOO Chat app",
+"kw": "gl:AI"
+},
+{
+"source": "gitlab",
+"repo": "luxdao/ai",
+"stars": 0,
+"desc": "Lux AI - Desktop app and mining node for AI inference on Lux network",
+"kw": "gl:AI"
+},
+{
+"source": "gitlab",
+"repo": "fedya5806/ai",
+"stars": 0,
+"desc": "",
+"kw": "gl:AI"
+},
+{
+"source": "gitlab",
+"repo": "majdi1236/ai",
+"stars": 0,
+"desc": "",
+"kw": "gl:AI"
+},
+{
+"source": "gitlab",
+"repo": "anastasiia-khalabuda/ai",
+"stars": 0,
+"desc": "Anastasiia Khalabuda: AI workflows and evaluation portfolio",
+"kw": "gl:AI"
+},
+{
+"source": "gitlab",
+"repo": "luffy9412/ai",
+"stars": 0,
+"desc": "",
+"kw": "gl:AI"
+},
+{
+"source": "gitlab",
+"repo": "shivarajm8234/ai",
+"stars": 0,
+"desc": "",
+"kw": "gl:AI"
+},
+{
+"source": "gitlab",
+"repo": "shrayansh8/interviewcodingpractise",
+"stars": 181,
+"desc": "",
+"kw": "gl:coding"
+},
+{
+"source": "gitlab",
+"repo": "droppyformac1/droppy-code",
+"stars": 25,
+"desc": "The coding app by Droppy. A native macOS app for your coding agents, written in Swift with Liquid Glass.",
+"kw": "gl:coding"
+},
+{
+"source": "gitlab",
+"repo": "codingdojo-org/codingdojo.org",
+"stars": 19,
+"desc": "codingdojo.org website. It gathers resources, sessions and stories from Coding Dojo users around the world.",
+"kw": "gl:coding"
+},
+{
+"source": "gitlab",
+"repo": "therealseandonahoe/ijfw",
+"stars": 17,
+"desc": "AI efficiency layer: shared memory, smart routing, cross-AI audits, disciplined workflow -- across 14 AI coding agents (",
+"kw": "gl:coding"
+},
+{
+"source": "gitlab",
+"repo": "cryptomilk/ai-playground",
+"stars": 17,
+"desc": "A command-line tool to run AI coding agents like\r\n[OpenCode](https://github.com/opencode-ai/opencode) or Claude Code in ",
+"kw": "gl:coding"
+},
+{
+"source": "gitlab",
+"repo": "metagrowing/ana",
+"stars": 17,
+"desc": "analog Not analog\r\n\r\naNa is a live coding system for visuals. The aNa display server can mix generative code fragments w",
+"kw": "gl:coding"
+},
+{
+"source": "gitlab",
+"repo": "NIC_software/NIC",
+"stars": 16,
+"desc": "Reference software for neural image codec of Future Video Coding Study Group, IEEE Data Compression Standard Committee",
+"kw": "gl:coding"
+},
+{
+"source": "gitlab",
+"repo": "luplab/rvcodecjs",
+"stars": 14,
+"desc": "RISC-V instruction encoding/decoding - https://luplab.gitlab.io/rvcodecjs/",
+"kw": "gl:coding"
+},
+{
+"source": "gitlab",
+"repo": "chillcoding-at-the-beach/chillcoding-at-the-beach.gitlab.io",
+"stars": 14,
+"desc": "https://chillcoding.com/",
+"kw": "gl:coding"
+},
+{
+"source": "gitlab",
+"repo": "iShapeNoise/foxdot",
+"stars": 13,
+"desc": "This is a continuing project namely \"FoxDot\". It is a python-based Live-Coding Music platform, that uses SuperCollider u",
+"kw": "gl:coding"
+},
+{
+"source": "gitlab",
+"repo": "nomadic-labs/data-encoding",
+"stars": 13,
+"desc": "A library for encoding and decoding data. It offers a great degree of control over the layout of data. It supports json ",
+"kw": "gl:coding"
+},
+{
+"source": "gitlab",
+"repo": "metagrowing/extra-shaders-for-hydra",
+"stars": 12,
+"desc": "Additional fragment shaders for the live coding environment Hydra.",
+"kw": "gl:coding"
+},
+{
+"source": "gitlab",
+"repo": "stavros/itsalive",
+"stars": 12,
+"desc": "It's a live is a tool that helps you make live coding demos easier and more bulletproof by making them not-live.",
+"kw": "gl:coding"
+},
+{
+"source": "gitlab",
+"repo": "frozo/noak",
+"stars": 12,
+"desc": "A java bytecode decoding and encoding library",
+"kw": "gl:coding"
+},
+{
+"source": "gitlab",
+"repo": "nomadic-labs/json-data-encoding",
+"stars": 10,
+"desc": "A library for encoding data to json and decoding data from json. Doc : https://nomadic-labs.gitlab.io/json-data-encoding",
+"kw": "gl:coding"
+},
+{
+"source": "gitlab",
+"repo": "esp32m365/esp32_xiaomi_m365_display",
+"stars": 10,
+"desc": "Sample Project for decoding serial bus data on a Xiaomi M365 Scooter with a Espressif ESP32 and SSD1306 OLED Display",
+"kw": "gl:coding"
+},
+{
+"source": "gitlab",
+"repo": "drj11/pypng",
+"stars": 9,
+"desc": "Pure Python library for PNG image encoding/decoding",
+"kw": "gl:coding"
+},
+{
+"source": "gitlab",
+"repo": "dcacademy/bracky",
+"stars": 9,
+"desc": "The guild bot for the [**Discord Coding Academy**](https://discord.gg/RDKfMcC) server.",
+"kw": "gl:coding"
+},
+{
+"source": "gitlab",
+"repo": "bradanlane/avrcoding101",
+"stars": 8,
+"desc": "",
+"kw": "gl:coding"
+},
+{
+"source": "gitlab",
+"repo": "thinkgeo/public/thinkgeo-cloud-maps",
+"stars": 8,
+"desc": "Cloud-based GIS services that use simple web requests to deliver great looking maps, routing, geocoding, elevation, proj",
+"kw": "gl:coding"
+},
+{
+"source": "gitlab",
+"repo": "gitterHQ/webapp",
+"stars": 898,
+"desc": "[Gitter](https://gitter.im) is a community for software developers. This project is the main monolith web application.",
+"kw": "gl:developer"
+},
+{
+"source": "gitlab",
+"repo": "morpheus.lab/morpheus",
+"stars": 109,
+"desc": "Morpheus is a modeling and simulation environment for multiscale and multicellular systems biology. \r\nDevelopers: J\u00f6rn S",
+"kw": "gl:developer"
+},
+{
+"source": "gitlab",
+"repo": "veloren/dev/veloren",
+"stars": 91,
+"desc": "Mirror of https://gitlab.com/veloren/veloren/ which is provided by the veloren team to encourage Collaboration under dev",
+"kw": "gl:developer"
+},
+{
+"source": "gitlab",
+"repo": "gitlab-org/rust/knowledge-graph",
+"stars": 69,
+"desc": "The [GitLab Knowledge Graph](https://gitlab-org.gitlab.io/rust/knowledge-graph/) project aims to create a structured, qu",
+"kw": "gl:developer"
+},
+{
+"source": "gitlab",
+"repo": "Neuer_User/PACEfied_AmazFit",
+"stars": 65,
+"desc": "Community custom ROM project for the Huami AmazFit Smartwatch / Xiaomi AmazFit PACE\r\n(see https://forum.xda-developers.c",
+"kw": "gl:developer"
+},
+{
+"source": "gitlab",
+"repo": "stp-team/systemtestportal-webapp",
+"stars": 40,
+"desc": "SystemTestPortal is a web application that allows to create, run and analyze manual system tests. It aims to be useful f",
+"kw": "gl:developer"
+},
+{
+"source": "gitlab",
+"repo": "sfdx/sfdx-project-template",
+"stars": 36,
+"desc": "This is a project boilerplate for Salesforce App development with Salesforce Developer tools. ",
+"kw": "gl:developer"
+},
+{
+"source": "gitlab",
+"repo": "GameDevTV/CompleteUnity3D/ProjectBoost",
+"stars": 27,
+"desc": "Created as part of the GameDev.tv Complete Unity Developer 3D course. In this project we create a fun rocket boost game ",
+"kw": "gl:developer"
+},
+{
+"source": "gitlab",
+"repo": "developersforfuture/developersforfuture",
+"stars": 27,
+"desc": "Internal project to share pages and documents for the organization itself",
+"kw": "gl:developer"
+},
+{
+"source": "gitlab",
+"repo": "LondonAppDev/recipe-app-api-devops-starting-code",
+"stars": 26,
+"desc": "Starting code for the course: DevOps deployment automation with Terraform, AWS and Docker:\r\n\r\nhttps://londonappdeveloper",
+"kw": "gl:developer"
+},
+{
+"source": "gitlab",
+"repo": "haydentech/cosmoe",
+"stars": 25,
+"desc": "Cosmoe is a C++ class library that allows developers to build native graphical apps for all major platforms with the pow",
+"kw": "gl:developer"
+},
+{
+"source": "gitlab",
+"repo": "drupalspoons/devel",
+"stars": 24,
+"desc": "A suite of modules containing helpful tools for module developers and themers.",
+"kw": "gl:developer"
+},
+{
+"source": "gitlab",
+"repo": "gaia-x/gaia-x-community/open-source-community",
+"stars": 19,
+"desc": "The Gaia-X Open-Source Software Community aims to engage and grow the Gaia-X developer community through outreach, onboa",
+"kw": "gl:developer"
+},
+{
+"source": "gitlab",
+"repo": "vibes-developers/vibes",
+"stars": 19,
+"desc": "[FHI-vibes](https://vibes-developers.gitlab.io/vibes/): Vibrational simulations with python powered by ASE and FHI-aims.",
+"kw": "gl:developer"
+},
+{
+"source": "gitlab",
+"repo": "opencity-labs/area-personale/core",
+"stars": 19,
+"desc": "OpencityItalia \u00e8 una piattaforma per creare e gestire i servizi digitali e l'area personale del cittadino, progettati se",
+"kw": "gl:developer"
+},
+{
+"source": "gitlab",
+"repo": "yo/devparty",
+"stars": 18,
+"desc": "The party hub for developers \ud83e\udd73 - https://devparty.io",
+"kw": "gl:developer"
+},
+{
+"source": "gitlab",
+"repo": "manimaran/website-monitor",
+"stars": 18,
+"desc": "Website Monitor is a lightweight uptime checker with a simple UI and reliable monitoring tools. It helps you track websi",
+"kw": "gl:developer"
+},
+{
+"source": "gitlab",
+"repo": "tangibleai/community/qary-cli",
+"stars": 18,
+"desc": "Command Line Interface for developers of qary -- the open source, teachable AI assistant that truly assists, rather than",
+"kw": "gl:developer"
+},
+{
+"source": "gitlab",
+"repo": "morley-framework/morley",
+"stars": 18,
+"desc": "Developer tools for the Michelson Language",
+"kw": "gl:developer"
+},
+{
+"source": "gitlab",
+"repo": "commonground/don/developer.overheid.nl",
+"stars": 18,
+"desc": " E\u00e9n centrale plek voor de developer die voor of met de overheid ontwikkelt",
+"kw": "gl:developer"
+},
+{
+"source": "gitlab",
+"repo": "jallbrit/cbonsai",
+"stars": 434,
+"desc": "grow bonsai trees in your terminal",
+"kw": "gl:terminal"
+},
+{
+"source": "gitlab",
+"repo": "dwt1/shell-color-scripts",
+"stars": 334,
+"desc": "Started as a collection of terminal colorscripts I've accumulated over the years.  Now, it is a program that can execute",
+"kw": "gl:terminal"
+},
+{
+"source": "gitlab",
+"repo": "here_forawhile/terminalphone",
+"stars": 272,
+"desc": "",
+"kw": "gl:terminal"
+},
+{
+"source": "gitlab",
+"repo": "phoneybadger/pokemon-colorscripts",
+"stars": 190,
+"desc": "CLI utility to print out images of pokemon to terminal",
+"kw": "gl:terminal"
+},
+{
+"source": "gitlab",
+"repo": "ajak/tuir",
+"stars": 180,
+"desc": "Browse Reddit from your terminal",
+"kw": "gl:terminal"
+},
+{
+"source": "gitlab",
+"repo": "gardenappl/readability-cli",
+"stars": 102,
+"desc": "Firefox Reader View in your terminal! - CLI tool for Mozilla's Readability library",
+"kw": "gl:terminal"
+},
+{
+"source": "gitlab",
+"repo": "dustyweb/terminal-phase",
+"stars": 93,
+"desc": "Space shooter game that runs in your terminal!",
+"kw": "gl:terminal"
+},
+{
+"source": "gitlab",
+"repo": "termapps/termoneplus",
+"stars": 70,
+"desc": "\"TermOne Plus\" is an Android application that turns your Android device into an computer terminal.\r\nIt is useful for acc",
+"kw": "gl:terminal"
+},
+{
+"source": "gitlab",
+"repo": "protesilaos/tempus-themes",
+"stars": 68,
+"desc": "Tempus is a collection of themes for Vim, text editors, and terminal emulators that are compliant at the very least with",
+"kw": "gl:terminal"
+},
+{
+"source": "gitlab",
+"repo": "ttyperacer/terminal-typeracer",
+"stars": 66,
+"desc": "",
+"kw": "gl:terminal"
+},
+{
+"source": "gitlab",
+"repo": "cutecom/cutecom",
+"stars": 66,
+"desc": "A graphical serial terminal",
+"kw": "gl:terminal"
+},
+{
+"source": "gitlab",
+"repo": "89luca89/distrobox",
+"stars": 62,
+"desc": "Use any linux distribution inside your terminal. Enable both backward and forward compatibility with software and freedo",
+"kw": "gl:terminal"
+},
+{
+"source": "gitlab",
+"repo": "dslackw/colored",
+"stars": 46,
+"desc": ":art: Simple python library for color and formatting to terminal: https://dslackw.gitlab.io/colored",
+"kw": "gl:terminal"
+},
+{
+"source": "gitlab",
+"repo": "craigbarnes/dte",
+"stars": 43,
+"desc": "A small, configurable terminal text editor.  https://craigbarnes.gitlab.io/dte/",
+"kw": "gl:terminal"
+},
+{
+"source": "gitlab",
+"repo": "jD91mZM2/termwm",
+"stars": 39,
+"desc": "A floating WM of terminals inside your terminal",
+"kw": "gl:terminal"
+},
+{
+"source": "gitlab",
+"repo": "emacsomancer/equake",
+"stars": 31,
+"desc": "A drop-down console written in Emacs Lisp, designed for eshell and terminal emulation.",
+"kw": "gl:terminal"
+},
+{
+"source": "gitlab",
+"repo": "dseltzer/sping",
+"stars": 29,
+"desc": "The sping command provides modern HTTP/TCP latency monitoring with real-time terminal visualization",
+"kw": "gl:terminal"
+},
+{
+"source": "gitlab",
+"repo": "christosangel/ascii-matrix",
+"stars": 29,
+"desc": "This program written in the C language, will render the matrix effect in the\r\nterminal, while rendering ascii art loaded",
+"kw": "gl:terminal"
+},
+{
+"source": "gitlab",
+"repo": "dwt1/st-distrotube",
+"stars": 27,
+"desc": "My heavily-patched customized build of the Suckless simple terminal (st).",
+"kw": "gl:terminal"
+},
+{
+"source": "gitlab",
+"repo": "cyruseuros/ewal",
+"stars": 21,
+"desc": "A dependency-free, pywal-based, automatic, terminal-aware Emacs color-picker and theme generator. Moving to github.com/w",
+"kw": "gl:terminal"
+},
+{
+"source": "gitlab",
+"repo": "cyber5k/mistborn",
+"stars": 719,
+"desc": "Mistborn is your own virtual private cloud platform and WebUI that manages self hosted services, and secures them with f",
+"kw": "gl:assistant"
+},
+{
+"source": "gitlab",
+"repo": "btrfs-assistant/btrfs-assistant",
+"stars": 196,
+"desc": "",
+"kw": "gl:assistant"
+},
+{
+"source": "gitlab",
+"repo": "NoobMaster669/gg-bot-upload-assistant",
+"stars": 44,
+"desc": "GG-BOT Upload Assistant is a torrent auto uploader to take the manual work out of uploading. The project is a fork of XP",
+"kw": "gl:assistant"
+},
+{
+"source": "gitlab",
+"repo": "hydroqc/hydroqc2mqtt",
+"stars": 33,
+"desc": "If you want to integrate with Home-Assistant please see: [hydroqc-ha](https://github.com/hydroqc/hydroqc-ha)\r\n\r\nMQTT dae",
+"kw": "gl:assistant"
+},
+{
+"source": "gitlab",
+"repo": "tslocum/meditationassistant",
+"stars": 19,
+"desc": "!!! Meditation Assistant has moved to [code.rocketnine.space](https://code.rocketnine.space/tslocum/meditationassistant)",
+"kw": "gl:assistant"
+},
+{
+"source": "gitlab",
+"repo": "hydroqc/hydroqc-hass-addons",
+"stars": 15,
+"desc": "**\u26a0\ufe0fIf you want to integrate with Home-Assistant please see: [hydroqc-ha](https://github.com/hydroqc/hydroqc-ha) which i",
+"kw": "gl:assistant"
+},
+{
+"source": "gitlab",
+"repo": "open-assistant/oa-arch",
+"stars": 15,
+"desc": "Open Assistant for Arch Linux",
+"kw": "gl:assistant"
+},
+{
+"source": "gitlab",
+"repo": "robconnolly/hass-config",
+"stars": 14,
+"desc": "Home Assistant Configuration",
+"kw": "gl:assistant"
+},
+{
+"source": "gitlab",
+"repo": "blockshooter/claude-ui-mod",
+"stars": 13,
+"desc": "Hot-reloadable plugin runtime for Claude Desktop on Windows: 33 plugins, 419 features. Provider picker and local router ",
+"kw": "gl:assistant"
+},
+{
+"source": "gitlab",
+"repo": "gibwar/home-assistant-purpleair",
+"stars": 13,
+"desc": "A quick and dirty Home Assistant integration for integrating PurpleAir air quality data.",
+"kw": "gl:assistant"
+},
+{
+"source": "gitlab",
+"repo": "lx-industries/wally-the-wobot/wally",
+"stars": 12,
+"desc": "Wally is a GitLab assistant powered by AI language models (OpenAI, Anthropic, or Ollama). With Wally, you can interact w",
+"kw": "gl:assistant"
+},
+{
+"source": "gitlab",
+"repo": "darmstadt-university-of-applied-sciences-trapp/vr-koni-trainer",
+"stars": 11,
+"desc": "Unity VR project to let assistant doctors practice  cervical conization within a virtual environment.",
+"kw": "gl:assistant"
+},
+{
+"source": "gitlab",
+"repo": "klikini/mineassistant",
+"stars": 11,
+"desc": "Links Home Assistant entities to Minecraft redstone blocks.\r\nhttps://klikini.gitlab.io/mineassistant",
+"kw": "gl:assistant"
+},
+{
+"source": "gitlab",
+"repo": "risse/raspberry-pi-e-ink-display",
+"stars": 11,
+"desc": "Display Home Assistant data on an E-ink Display",
+"kw": "gl:assistant"
+},
+{
+"source": "gitlab",
+"repo": "aossie/CarbonAssistant-Function",
+"stars": 11,
+"desc": "",
+"kw": "gl:assistant"
+},
+{
+"source": "gitlab",
+"repo": "RmMsr/relagent",
+"stars": 10,
+"desc": "Trustworthy AI assistant that runs 100% on your hardware. Stay in control of your data, costs and dependencies.",
+"kw": "gl:assistant"
+},
+{
+"source": "gitlab",
+"repo": "tessia-project/tessia",
+"stars": 10,
+"desc": "tessia - task execution supporter and system installation assistant\r\n\r\nA tool to automate and simplify the installation/",
+"kw": "gl:assistant"
+},
+{
+"source": "gitlab",
+"repo": "Jaco-Assistant/Jaco-Master",
+"stars": 9,
+"desc": "Master nodes for Jaco Assistant. Main repository of the Jaco Assistant project.",
+"kw": "gl:assistant"
+},
+{
+"source": "gitlab",
+"repo": "rluna-iot/home-assistant",
+"stars": 9,
+"desc": "Home Assistant is a home automation platform running on Python 3. It is able to track and control all devices at home an",
+"kw": "gl:assistant"
+},
+{
+"source": "gitlab",
+"repo": "ntninja/user-agent-switcher",
+"stars": 119,
+"desc": "Easily override the browser's User-Agent string.\r\n\r\nDetails/Readme/Downloads: https://addons.mozilla.org/firefox/addon/u",
+"kw": "gl:agent"
+},
+{
+"source": "gitlab",
+"repo": "gitlab-org/cluster-integration/gitlab-agent",
+"stars": 114,
+"desc": "  GitLab Relay - host for various GitLab Features such as:\n\n  - Workflow Engine (AutoFlow / autocore)\n  - GitLab CD\n  - ",
+"kw": "gl:agent"
+},
+{
+"source": "gitlab",
+"repo": "gitlab-org/orbit/knowledge-graph",
+"stars": 61,
+"desc": "Software lifecycle context graph for AI agents in GitLab",
+"kw": "gl:agent"
+},
+{
+"source": "gitlab",
+"repo": "gitlab-org/charts/gitlab-agent",
+"stars": 48,
+"desc": "Helm chart for the client-side component (agentk) of the GitLab Agent for Kubernetes.",
+"kw": "gl:agent"
+},
+{
+"source": "gitlab",
+"repo": "dnsmichi/dotfiles",
+"stars": 45,
+"desc": "Setup and manage @dnsmichi's work Macbook Pro with tools, settings, automation, agents",
+"kw": "gl:agent"
+},
+{
+"source": "gitlab",
+"repo": "fetchmail/fetchmail",
+"stars": 35,
+"desc": "TLS-enabled mail retrieval (POP3/IMAP/ETRN/ODMR) and forwarding (SMTP/LMTP/MDA) agent.\r\n\r\nNote the Git branches: legacy_",
+"kw": "gl:agent"
+},
+{
+"source": "gitlab",
+"repo": "flexiwangroup/flexiagent",
+"stars": 29,
+"desc": "flexiWAN device Agent, responsible for the communication with flexiManage.",
+"kw": "gl:agent"
+},
+{
+"source": "gitlab",
+"repo": "netify.ai/public/netify-agent",
+"stars": 22,
+"desc": "Netify provides visibility into the traffic on your network.  It is an open source deep packet inspection (DPI) and anal",
+"kw": "gl:agent"
+},
+{
+"source": "gitlab",
+"repo": "gitlab-examples/ops/gitops-demo/k8s-agents",
+"stars": 15,
+"desc": "",
+"kw": "gl:agent"
+},
+{
+"source": "gitlab",
+"repo": "rwkgyg/v2ray-agent",
+"stars": 13,
+"desc": "\u539fmack-a\u516b\u5408\u4e00\u591a\u529f\u80fd\u811a\u672c\uff0c\u9488\u5bf9\u7eafIPV6\u505a\u4e86\u4f18\u5316\uff0c\u53ef\u76f4\u63a5\u5b89\u88c5\uff0cwarp\u5148\u540e\u5b89\u88c5\u90fd\u53ef\u517c\u5bb9\uff01",
+"kw": "gl:agent"
+},
+{
+"source": "gitlab",
+"repo": "sm-ai-team/simplemind",
+"stars": 13,
+"desc": "13 November, 2023: Following a major backend upgrade of SimpleMind, you can now build and test a chest x-ray example. We",
+"kw": "gl:agent"
+},
+{
+"source": "gitlab",
+"repo": "xen-project/xen-guest-agent",
+"stars": 13,
+"desc": "",
+"kw": "gl:agent"
+},
+{
+"source": "gitlab",
+"repo": "galacteek/galacteek",
+"stars": 13,
+"desc": "[galacteek](https://galacteek.gitlab.io) is a multi-platform Qt5-based browser and semantic agent for the distributed we",
+"kw": "gl:agent"
+},
+{
+"source": "gitlab",
+"repo": "postgres-ai/postgresai",
+"stars": 12,
+"desc": "postgresai \u2013 Postgres observability built for humans and AI agents",
+"kw": "gl:agent"
+},
+{
+"source": "gitlab",
+"repo": "droppyformac1/bentokit",
+"stars": 11,
+"desc": "BentoKit, by Droppy for Mac (https://getdroppy.app) - Apple-grade 20x12 Bento generator and AI agent skill with native L",
+"kw": "gl:agent"
+},
+{
+"source": "gitlab",
+"repo": "linogaliana/documentationR",
+"stars": 11,
+"desc": "Un d\u00e9p\u00f4t pour la documentation R pour les agents de l'Insee",
+"kw": "gl:agent"
+},
+{
+"source": "gitlab",
+"repo": "inkscape/inkscape",
+"stars": 4036,
+"desc": "Inkscape vector image editor",
+"kw": "gl:editor"
+},
+{
+"source": "gitlab",
+"repo": "solarus-games/solarus",
+"stars": 175,
+"desc": "Free and open-source 2D game engine, with a game editor and game launcher.",
+"kw": "gl:editor"
+},
+{
+"source": "gitlab",
+"repo": "pavel.krupala/pyqt-node-editor",
+"stars": 61,
+"desc": "This is the node editor in Python using PyQt5 - tutorials can be found on my website: https://www.blenderfreak.com/tutor",
+"kw": "gl:editor"
+},
+{
+"source": "gitlab",
+"repo": "pidu/git-timemachine",
+"stars": 43,
+"desc": "Step through historic versions of git controlled file using everyone's favourite editor",
+"kw": "gl:editor"
+},
+{
+"source": "gitlab",
+"repo": "gitlab-org/editor-extensions/gitlab-jetbrains-plugin",
+"stars": 42,
+"desc": "GitLab Duo Plugin for JetBrains ~\"Editor Extensions::JetBrains\"",
+"kw": "gl:editor"
+},
+{
+"source": "gitlab",
+"repo": "olegd/rapidee",
+"stars": 39,
+"desc": "Rapid Environment Editor is an environment variables editor. It includes an easy to use GUI and replaces the small and i",
+"kw": "gl:editor"
+},
+{
+"source": "gitlab",
+"repo": "xonotic/netradiant",
+"stars": 38,
+"desc": "The open source, cross platform level editor for idtech games (GtkRadiant fork) - [netradiant.gitlab.io](https://netradi",
+"kw": "gl:editor"
+},
+{
+"source": "gitlab",
+"repo": "subtitld/subtitld",
+"stars": 37,
+"desc": "Subtitld is a Subtitle Editor",
+"kw": "gl:editor"
+},
+{
+"source": "gitlab",
+"repo": "basile.b/dexed",
+"stars": 35,
+"desc": "Dexed, the D Extended EDitor, is an IDE for the D programming language, its compilers, tools and libraries.",
+"kw": "gl:editor"
+},
+{
+"source": "gitlab",
+"repo": "solarus-games/solarus-quest-editor",
+"stars": 32,
+"desc": "Game editor for the Solarus engine.",
+"kw": "gl:editor"
+},
+{
+"source": "gitlab",
+"repo": "devill.tamachan/binaryeditorbz",
+"stars": 26,
+"desc": "Automatically exported from code.google.com/p/binaryeditorbz",
+"kw": "gl:editor"
+},
+{
+"source": "gitlab",
+"repo": "atnb/xsm",
+"stars": 25,
+"desc": "A personal implementation of StateCharts for Godot. This Extended State Machine provides easy to use timers and animatio",
+"kw": "gl:editor"
+},
+{
+"source": "gitlab",
+"repo": "hamadmarri/gamma-text-editor",
+"stars": 25,
+"desc": "Gamma is a lightweight text editor. It is meant to be an alternative to Gedit or Notepad++.",
+"kw": "gl:editor"
+},
+{
+"source": "gitlab",
+"repo": "toaruos/toaruos",
+"stars": 22,
+"desc": "A completely-from-scratch hobby operating system: bootloader, kernel, drivers, C library, and userspace including a comp",
+"kw": "gl:editor"
+},
+{
+"source": "gitlab",
+"repo": "AeonSake/msbt-editor",
+"stars": 20,
+"desc": "A modern editor for MSBT and BMG files. Allows opening, editing and saving MSBT/BMG files and provides syntax highlighti",
+"kw": "gl:editor"
+},
+{
+"source": "gitlab",
+"repo": "lclemens/animationcooker",
+"stars": 20,
+"desc": "AnimationCooker is a Unity Editor tool for baking vertex animations into textures.",
+"kw": "gl:editor"
+},
+{
+"source": "gitlab",
+"repo": "BVollmerhaus/dotfiles",
+"stars": 20,
+"desc": "Dotfiles for a more appealing and usable desktop experience with i3, terminals, editors & more.",
+"kw": "gl:editor"
+},
+{
+"source": "gitlab",
+"repo": "sensmetry/public/sysml-2ls",
+"stars": 19,
+"desc": "SysML v2 language support in VS Code",
+"kw": "gl:editor"
+},
+{
+"source": "gitlab",
+"repo": "gitlab-org/ai/skills",
+"stars": 53,
+"desc": "AI skill definitions for GitLab projects",
+"kw": "gl:skill"
+},
+{
+"source": "gitlab",
+"repo": "Cwiiis/ferris",
+"stars": 31,
+"desc": "Offline Alexa skills",
+"kw": "gl:skill"
+},
+{
+"source": "gitlab",
+"repo": "rwx.gg/README",
+"stars": 20,
+"desc": "Level up your own personal tech skills tree.",
+"kw": "gl:skill"
+},
+{
+"source": "gitlab",
+"repo": "skillcamp/gitnotes",
+"stars": 20,
+"desc": "A git backed note-taking application hosted at https://gitnotes.skillcamp.io",
+"kw": "gl:skill"
+},
+{
+"source": "gitlab",
+"repo": "modding-openmw/ncgdmw-lua",
+"stars": 16,
+"desc": "A \"Natural Grow\" leveling mod where your attributes and level grow automatically as your skills increase, and your skill",
+"kw": "gl:skill"
+},
+{
+"source": "gitlab",
+"repo": "gitlab-org/ci-cd/gitlab-ci-skill",
+"stars": 12,
+"desc": "",
+"kw": "gl:skill"
+},
+{
+"source": "gitlab",
+"repo": "Dr_No/OpenRGB",
+"stars": 12,
+"desc": "Open source RGB lighting control that doesn't depend on manufacturer software.  Supports Windows and Linux.\r\n\r\nASUS, ASR",
+"kw": "gl:skill"
+},
+{
+"source": "gitlab",
+"repo": "skillcamp/skillcamp.io",
+"stars": 12,
+"desc": "The main website of the skillcamp group - https://skillcamp.io",
+"kw": "gl:skill"
+},
+{
+"source": "gitlab",
+"repo": "openrgb-pvazny/OpenRGB",
+"stars": 9,
+"desc": "Open source RGB lighting control that doesn't depend on manufacturer software.  For Windows, Linux, MacOS.\n\nASUS, ASRock",
+"kw": "gl:skill"
+},
+{
+"source": "gitlab",
+"repo": "devskiller-task-developers/devskiller-sample-maven-calculator",
+"stars": 9,
+"desc": "DevSKiller sample programming task for Java with Maven",
+"kw": "gl:skill"
+},
+{
+"source": "gitlab",
+"repo": "macrodream/blueprint",
+"stars": 8,
+"desc": "Stack-agnostic project governance template for teams using GitLab and Claude Code. CI pipelines, git hooks, changelog wo",
+"kw": "gl:skill"
+},
+{
+"source": "gitlab",
+"repo": "ahmershahdev/novio",
+"stars": 7,
+"desc": "Novio is a pure frontend showcase with 30+ custom HTML pages, simulating a premium online tech courses platform. Built e",
+"kw": "gl:skill"
+},
+{
+"source": "gitlab",
+"repo": "gitlab-org/growth/ai/skills",
+"stars": 7,
+"desc": "Curated collection of OpenCode agent skills for GitLab development workflows",
+"kw": "gl:skill"
+},
+{
+"source": "gitlab",
+"repo": "gitlab-org/ai-engineering/agent-foundations/agentic-productivity",
+"stars": 7,
+"desc": "A place for us to share various agentic configs, skills, agents and workflows we feel make us more productive",
+"kw": "gl:skill"
+},
+{
+"source": "gitlab",
+"repo": "renich/crystal-for-agents",
+"stars": 7,
+"desc": "Comprehensive, ground-truth Crystal v1.21.0 reference manual, 27 Ultra Programmer recipes, and portable AI agent skill.",
+"kw": "gl:skill"
+},
+{
+"source": "gitlab",
+"repo": "xrow-public/ci-tools",
+"stars": 7,
+"desc": "Components designed for self-hosted, hardend and disconnected enterprise environments using Kubernetes, OpenShift, Conta",
+"kw": "gl:skill"
+},
+{
+"source": "gitlab",
+"repo": "Flamedek/RPGme",
+"stars": 7,
+"desc": "RPGme - Adds a RPG experience to Minecraft with many skills, perks and abilities.",
+"kw": "gl:skill"
+},
+{
+"source": "gitlab",
+"repo": "nocodehack.io/gta6-clipper",
+"stars": 6,
+"desc": "Now a free Windows app: nocodehack.io/clipper. This repo = the original Claude Code skill (free, no new versions).",
+"kw": "gl:skill"
+},
+{
+"source": "gitlab",
+"repo": "gaia-x/gaia-x-community/gx-hackathon/gaia-x-hackathon-9/policy-and-credential-aware-a2a-skill-invocation-on-gaia-x-danube",
+"stars": 6,
+"desc": "",
+"kw": "gl:skill"
+},
+{
+"source": "gitlab",
+"repo": "gitlab-org/gitlab",
+"stars": 6238,
+"desc": "GitLab is the open-source DevSecOps platform that provides a complete software development lifecycle toolchain including",
+"kw": "gl:tool"
+},
+{
+"source": "gitlab",
+"repo": "graphviz/graphviz",
+"stars": 1477,
+"desc": "Graph Visualization Tools",
+"kw": "gl:tool"
+},
+{
+"source": "gitlab",
+"repo": "gitlab-org/cli",
+"stars": 1179,
+"desc": "A GitLab CLI tool bringing GitLab to your command line",
+"kw": "gl:tool"
+},
+{
+"source": "gitlab",
+"repo": "fscarmen/warp",
+"stars": 572,
+"desc": "The script is a convenient tool designed to simplify the process of setting up a secure and reliable WireGuard VPN conne",
+"kw": "gl:tool"
+},
+{
+"source": "gitlab",
+"repo": "asus-linux/asusctl",
+"stars": 571,
+"desc": "https://asus-linux.org/ : A control daemon, CLI tools, and a collection of crates for interacting with ASUS ROG laptops ",
+"kw": "gl:tool"
+},
+{
+"source": "gitlab",
+"repo": "fdroid/fdroidserver",
+"stars": 455,
+"desc": "Tools for managing builds, indexes, updates, and deployments for F-Droid repositories.",
+"kw": "gl:tool"
+},
+{
+"source": "gitlab",
+"repo": "screenkey/screenkey",
+"stars": 394,
+"desc": "A screencast tool to display your keys inspired by Screenflick\r\n\r\nhttps://www.thregr.org/~wavexx/software/screenkey/",
+"kw": "gl:tool"
+},
+{
+"source": "gitlab",
+"repo": "xonotic/xonotic",
+"stars": 302,
+"desc": "Base repo - contains build scripts and tools to manage the other repos (which contain the actual code and assets).\r\n\r\n[R",
+"kw": "gl:tool"
+},
+{
+"source": "gitlab",
+"repo": "gitlab-org/gitlab-environment-toolkit",
+"stars": 279,
+"desc": "The GitLab Environment Toolkit (`GET`) is a set of opinionated [Terraform](https://www.terraform.io/) and [Ansible](http",
+"kw": "gl:tool"
+},
+{
+"source": "gitlab",
+"repo": "pdfgrep/pdfgrep",
+"stars": 274,
+"desc": "pdfgrep is a tool to search text in PDF files. It works similarly to grep.\r\nSee [pdfgrep.org](https://pdfgrep.org) for d",
+"kw": "gl:tool"
+},
+{
+"source": "gitlab",
+"repo": "tinyMediaManager/tinyMediaManager",
+"stars": 264,
+"desc": " A multi-OS media management tool",
+"kw": "gl:tool"
+},
+{
+"source": "gitlab",
+"repo": "interception/linux/tools",
+"stars": 226,
+"desc": "A minimal composable infrastructure on top of libudev and libevdev",
+"kw": "gl:tool"
+},
+{
+"source": "gitlab",
+"repo": "g33kphr33k/musicgrabber",
+"stars": 219,
+"desc": "It started as the \"I want one song, not a commitment\" tool: Lidarr's great for albums, but grabbing a single track you h",
+"kw": "gl:tool"
+},
+{
+"source": "gitlab",
+"repo": "BenjaminDobell/Heimdall",
+"stars": 190,
+"desc": "Heimdall is a cross-platform open-source tool suite used to flash firmware (aka ROMs) onto Samsung Galaxy S devices.",
+"kw": "gl:tool"
+},
+{
+"source": "gitlab",
+"repo": "gitlab-org/gitlab-runner-docker-cleanup",
+"stars": 185,
+"desc": "GitLab Runner Cleanup Tool a tool to automatically manage free space when using Docker",
+"kw": "gl:tool"
+},
+{
+"source": "gitlab",
+"repo": "shodan-public/nrich",
+"stars": 178,
+"desc": "A command-line tool to quickly analyze all IPs in a file and see which ones have open ports/ vulnerabilities. Can also b",
+"kw": "gl:tool"
+},
+{
+"source": "gitlab",
+"repo": "ev-open-can-tools/ev-open-can-mod",
+"stars": 164,
+"desc": "This is a general repo about EV can tools, use at your own risk.",
+"kw": "gl:tool"
+},
+{
+"source": "gitlab",
+"repo": "esr/reposurgeon",
+"stars": 164,
+"desc": "A tool for editing version-control repositories and translating among different version-control  systems.  Supports git,",
+"kw": "gl:tool"
+},
+{
+"source": "gitlab",
+"repo": "theblackdon/dcli",
+"stars": 143,
+"desc": "A declarative package management CLI tool for Arch Linux, inspired by NixOS.",
+"kw": "gl:tool"
+},
+{
+"source": "gitlab",
+"repo": "gromacs/gromacs",
+"stars": 140,
+"desc": "The GROMACS molecular simulation toolkit. ",
+"kw": "gl:tool"
+},
+{
+"source": "gitlab",
+"repo": "thp/numptyphysics",
+"stars": 6,
+"desc": "Harness gravity with your crayon and set about creating blocks, ramps, levers, pulleys and whatever else you fancy to ge",
+"kw": "gl:harness"
+},
+{
+"source": "gitlab",
+"repo": "philbooth/opair",
+"stars": 5,
+"desc": "The coding harness that eschews autonomy.\r\nhttps://www.opairdev.org/",
+"kw": "gl:harness"
+},
+{
+"source": "gitlab",
+"repo": "timo2026/opus-fable-mode",
+"stars": 4,
+"desc": "Make Claude Opus 4.8 behave more like the suspended Fable 5 in Claude Code \u2014 a behavioral governor, a re-injection hook,",
+"kw": "gl:harness"
+},
+{
+"source": "gitlab",
+"repo": "parlant-co/harness",
+"stars": 2,
+"desc": "Durable Elixir/BEAM agent harness (H)",
+"kw": "gl:harness"
+},
+{
+"source": "gitlab",
+"repo": "rodrigo.tomonari/crewmaster-harness",
+"stars": 2,
+"desc": "",
+"kw": "gl:harness"
+},
+{
+"source": "gitlab",
+"repo": "gitlab-com/localization/agentic-translation-harness",
+"stars": 2,
+"desc": "",
+"kw": "gl:harness"
+},
+{
+"source": "gitlab",
+"repo": "anguslab-group/harnex",
+"stars": 2,
+"desc": "Natural-language software specification harness. Attach it to your project and open an agent session. Create unambiguous",
+"kw": "gl:harness"
+},
+{
+"source": "gitlab",
+"repo": "hyron-devs/hyron-deploy",
+"stars": 2,
+"desc": "blazing balls \ud83d\ude80 cutting edghe deployer bundler with swc \ud83e\udd80 and webgl 3.0 \ud83d\udda5\ufe0f harnessing the power of the sun \ud83c\udf1e and the hol",
+"kw": "gl:harness"
+},
+{
+"source": "gitlab",
+"repo": "libiris/libiris",
+"stars": 2,
+"desc": "libiris is a cross-platform sandboxing library, intended as a not-for-production harness with a low barrier to entry",
+"kw": "gl:harness"
+},
+{
+"source": "gitlab",
+"repo": "rvaiya/harness",
+"stars": 2,
+"desc": "A tool for remotely spawning commands in a given terminal.",
+"kw": "gl:harness"
+},
+{
+"source": "gitlab",
+"repo": "yupkidangju/free-dsh-plugins",
+"stars": 1,
+"desc": "Unofficial, independently installable plugins for DeepSeek Harness: Context gauge and Whale-chan companion. Apache-2.0.",
+"kw": "gl:harness"
+},
+{
+"source": "gitlab",
+"repo": "KudoCI/drone-shrinkbot",
+"stars": 1,
+"desc": "Drone / Harness / Woodpecker plugin for Shrinkbot to optimize images in your repo (AVIF, JPEG, PNG, WebP).",
+"kw": "gl:harness"
+},
+{
+"source": "gitlab",
+"repo": "ryzen.advanced/antigravity-zcode-connector",
+"stars": 1,
+"desc": "OpenAI-compatible Antigravity (AGY) CLI proxy and ZCode Harness custom provider plugin with full session memory.",
+"kw": "gl:harness"
+},
+{
+"source": "gitlab",
+"repo": "wyssmann/acman",
+"stars": 1,
+"desc": "Agent Configuration Manager (acman). A git-backed catalog owns skills, agents, commands, prompts, rules, MCP definitions",
+"kw": "gl:harness"
+},
+{
+"source": "gitlab",
+"repo": "adea-ai/ade/plugins",
+"stars": 1,
+"desc": "Curated collection of official harness plugins from the official OpenAI, Cursor, and Claude Code registries.",
+"kw": "gl:harness"
+},
+{
+"source": "gitlab",
+"repo": "Stephen.Walker_con/harness",
+"stars": 1,
+"desc": "",
+"kw": "gl:harness"
+},
+{
+"source": "gitlab",
+"repo": "Tyler-Meador/civ-v-linux-mcp",
+"stars": 1,
+"desc": "MCP server + harness for the Linux edition of `Sid Meiers Civilization V: Brave New World`. Allows agentic models to see",
+"kw": "gl:harness"
+},
+{
+"source": "gitlab",
+"repo": "sophiaphillipa/tail-harness",
+"stars": 1,
+"desc": "",
+"kw": "gl:harness"
+},
+{
+"source": "gitlab",
+"repo": "dsh-so/dsh-code-security",
+"stars": 1,
+"desc": "Zero-configuration code security audit preset for DeepSeek Harness - 13 audit skills and 5 scanning tools, runs on local",
+"kw": "gl:harness"
+},
+{
+"source": "gitlab",
+"repo": "dsh-so/dsh-plugin-finder",
+"stars": 1,
+"desc": "Natural-language plugin search for DeepSeek Harness - ask what you need, get matching dsh.so plugins with install comman",
+"kw": "gl:harness"
+},
+{
+"source": "gitlab",
+"repo": "fforster/gitlab-mcp",
+"stars": 85,
+"desc": "A Model Context Protocol (MCP) server for GitLab",
+"kw": "gl:MCP"
+},
+{
+"source": "gitlab",
+"repo": "gitlab-org/ai/lazy-mcp",
+"stars": 20,
+"desc": "",
+"kw": "gl:MCP"
+},
+{
+"source": "gitlab",
+"repo": "ghavenga/opencode-memory",
+"stars": 17,
+"desc": "Persistent semantic memory system for OpenCode sessions - MCP server with hybrid FTS/vector search",
+"kw": "gl:MCP"
+},
+{
+"source": "gitlab",
+"repo": "upio/roblox-executor-mcp",
+"stars": 16,
+"desc": "",
+"kw": "gl:MCP"
+},
+{
+"source": "gitlab",
+"repo": "lx-industries/rmcp-openapi",
+"stars": 14,
+"desc": "Expose OpenAPI definition endpoints as MCP tools using the official Rust SDK for the Model Context Protocol (https://git",
+"kw": "gl:MCP"
+},
+{
+"source": "gitlab",
+"repo": "kalilinux/packages/mcp-kali-server",
+"stars": 9,
+"desc": "mcp-kali-server packaging for Kali Linux",
+"kw": "gl:MCP"
+},
+{
+"source": "gitlab",
+"repo": "lauterbach/t32mcp",
+"stars": 7,
+"desc": "MCP server for connecting AI agents to TRACE32, enabling AI-assisted debugging.",
+"kw": "gl:MCP"
+},
+{
+"source": "gitlab",
+"repo": "corruptedang3l-group/llm-game-automation-mcp",
+"stars": 6,
+"desc": "",
+"kw": "gl:MCP"
+},
+{
+"source": "gitlab",
+"repo": "renich/crystal-mcp",
+"stars": 6,
+"desc": "A Model Context Protocol (MCP) server for the Crystal language, providing tools to build, test, format, and inspect Crys",
+"kw": "gl:MCP"
+},
+{
+"source": "gitlab",
+"repo": "lx-industries/rmcp-actix-web",
+"stars": 6,
+"desc": "An actix_web backend for the official Rust SDK for the Model Context Protocol (https://github.com/modelcontextprotocol/r",
+"kw": "gl:MCP"
+},
+{
+"source": "gitlab",
+"repo": "CochainComplex/tractatus-thinking",
+"stars": 5,
+"desc": "Logical concept analysis MCP server - break through confused thinking with structured decomposition. Uses Wittgenstein's",
+"kw": "gl:MCP"
+},
+{
+"source": "gitlab",
+"repo": "TheGreatMcPain/thegreatmcpain-overlay",
+"stars": 5,
+"desc": "My personal Gentoo overlay.",
+"kw": "gl:MCP"
+},
+{
+"source": "gitlab",
+"repo": "nomograph/sysml",
+"stars": 4,
+"desc": "SysML v2 CLI and MCP server. Composable tools for AI to query, validate, and render engineering models.",
+"kw": "gl:MCP"
+},
+{
+"source": "gitlab",
+"repo": "piatra-open-source-projects/gitlab-mcp-server",
+"stars": 4,
+"desc": "This project is an enhanced version of the original [Model Context Protocol GitLab server](https://github.com/modelconte",
+"kw": "gl:MCP"
+},
+{
+"source": "gitlab",
+"repo": "opedrosoares/MCP_Compras",
+"stars": 3,
+"desc": "100 tools MCP sobre as APIs p\u00fablicas do Compras.gov.br \u2014 Dados Abertos, PNCP, Portal da Transpar\u00eancia/CGU e Comprasnet C",
+"kw": "gl:MCP"
+},
+{
+"source": "gitlab",
+"repo": "platform42/answer42-mcp",
+"stars": 3,
+"desc": "The Answer to Life, Universe, and 1C \u2014 UI Driver",
+"kw": "gl:MCP"
+},
+{
+"source": "gitlab",
+"repo": "tools2981243/gitlab-mcp",
+"stars": 3,
+"desc": "",
+"kw": "gl:MCP"
+},
+{
+"source": "gitlab",
+"repo": "gitlab-learn-labs/webinars/gitlab-duo-agent-platform/duo-mcp-workshop",
+"stars": 3,
+"desc": "Creating a MCP server for Duo Agentic Chat with FastMCP",
+"kw": "gl:MCP"
+},
+{
+"source": "gitlab",
+"repo": "freepascal.org/mcp",
+"stars": 3,
+"desc": "",
+"kw": "gl:MCP"
+},
+{
+"source": "gitlab",
+"repo": "jeroenmeijer/wemosmcp2515gateway",
+"stars": 3,
+"desc": "fast Gateway between CANbus using an MCP2515 CANbus controller, and a Wemos EPS8266. Uses http for transport",
+"kw": "gl:MCP"
+},
+{
+"source": "gitlab",
+"repo": "nagyv/gitlab-opencode",
+"stars": 59,
+"desc": "Run any LLM model with a controlled environment in GitLab CI.\n\nUse OpenCode to run a single LLM call with a custom confi",
+"kw": "gl:LLM"
+},
+{
+"source": "gitlab",
+"repo": "colorata/wallman",
+"stars": 52,
+"desc": "",
+"kw": "gl:LLM"
+},
+{
+"source": "gitlab",
+"repo": "ones-ai/eval-quant-llms",
+"stars": 7,
+"desc": "",
+"kw": "gl:LLM"
+},
+{
+"source": "gitlab",
+"repo": "allmytoes/allmytoes",
+"stars": 7,
+"desc": "",
+"kw": "gl:LLM"
+},
+{
+"source": "gitlab",
+"repo": "ahmershahdev/course-enrollment-system",
+"stars": 6,
+"desc": "A Java-based Course Enrollment Management System with secure authentication, role-based access (Student/Admin), and pers",
+"kw": "gl:LLM"
+},
+{
+"source": "gitlab",
+"repo": "normativesystems/flintfillers/flintfiller-srl",
+"stars": 6,
+"desc": "This tool is created to automatically create Flint Frames from text, as part of the TNO Rules Governance Stack. This rep",
+"kw": "gl:LLM"
+},
+{
+"source": "gitlab",
+"repo": "FullMonte/FullMonteSW",
+"stars": 6,
+"desc": "FullMonteSW is the fastest open-source tetrahedral Monte Carlo light simulator.",
+"kw": "gl:LLM"
+},
+{
+"source": "gitlab",
+"repo": "alanforester/myllm",
+"stars": 5,
+"desc": "\u0421\u0432\u043e\u0439 \u0448\u043b\u044e\u0437 \u043a Claude Code, Grok \u0438 GPT \u0438 \u0434\u0440\u0443\u0433\u0438\u043c LLM \u043f\u043e \u043f\u043e\u0434\u043f\u0438\u0441\u043a\u0435 \u0438 \u0442\u043e\u043a\u0435\u043d\u0430\u043c: \u043f\u043b\u0430\u0433\u0438\u043d \u0434\u043b\u044f VS Code \u0438 Cursor, CLI - myllm.",
+"kw": "gl:LLM"
+},
+{
+"source": "gitlab",
+"repo": "colorata/wallman-experimental",
+"stars": 5,
+"desc": "",
+"kw": "gl:LLM"
+},
+{
+"source": "gitlab",
+"repo": "gitlab-com/public-sector/offline-lab",
+"stars": 4,
+"desc": "Reproducible Terraform + Ansible IaC for GitLab Duo Self-Hosted on AWS: internal-CA TLS on every hop, LiteLLM + Bedrock,",
+"kw": "gl:LLM"
+},
+{
+"source": "gitlab",
+"repo": "aarcange/ripgrep-edit",
+"stars": 4,
+"desc": "ripgrep-edit enables razor coding by allowing LLM workflows to operate with razor-thin context, input and output.",
+"kw": "gl:LLM"
+},
+{
+"source": "gitlab",
+"repo": "rogs/forge-llm",
+"stars": 4,
+"desc": "forge-llm is an Emacs package that integrates Large Language Models (LLMs) with Forge, enhancing the pull request (PR) w",
+"kw": "gl:LLM"
+},
+{
+"source": "gitlab",
+"repo": "newptcai/llmaccess.jl",
+"stars": 4,
+"desc": "",
+"kw": "gl:LLM"
+},
+{
+"source": "gitlab",
+"repo": "TIBHannover/orkg/orkg-ask/backend",
+"stars": 4,
+"desc": "The backend API for the ORKG-Ask project. The backend is responsible for neural vector search of documents, LLM promptin",
+"kw": "gl:LLM"
+},
+{
+"source": "gitlab",
+"repo": "tangibleai/community/convohub",
+"stars": 4,
+"desc": "Django application to build and maintain chatbots that combine the best of LLMs and rule-based engines to truly assist y",
+"kw": "gl:LLM"
+},
+{
+"source": "gitlab",
+"repo": "gl-retrospectives/fulfillment",
+"stars": 4,
+"desc": "",
+"kw": "gl:LLM"
+},
+{
+"source": "gitlab",
+"repo": "civilmrcc/stringerLLM",
+"stars": 3,
+"desc": "",
+"kw": "gl:LLM"
+},
+{
+"source": "gitlab",
+"repo": "kedarnathedulearn449/llm-evaluation-ci-cd-platform",
+"stars": 3,
+"desc": "",
+"kw": "gl:LLM"
+},
+{
+"source": "gitlab",
+"repo": "kedarnathedulearn449/llm-guardrails-gateway-v3.0",
+"stars": 3,
+"desc": "",
+"kw": "gl:LLM"
+},
+{
+"source": "gitlab",
+"repo": "CalcProgrammer1/OpenRGB",
+"stars": 3527,
+"desc": "Open source RGB lighting control that doesn't depend on manufacturer software.  For Windows, Linux, MacOS.\r\n\r\nSupports a",
+"kw": "gl:IDE"
+},
+{
+"source": "gitlab",
+"repo": "Shinobi-Systems/Shinobi",
+"stars": 728,
+"desc": "Shinobi Pro - The Next Generation in Open-Source Video Management Software with support for over 6000 IP and USB Cameras",
+"kw": "gl:IDE"
+},
+{
+"source": "gitlab",
+"repo": "antora/antora",
+"stars": 604,
+"desc": "A modular documentation site generator that helps you organize and publish content written in AsciiDoc to the web. Ideal",
+"kw": "gl:IDE"
+},
+{
+"source": "gitlab",
+"repo": "leinardi/gwe",
+"stars": 534,
+"desc": "System utility designed to provide information, control the fans and overclock your NVIDIA card",
+"kw": "gl:IDE"
+},
+{
+"source": "gitlab",
+"repo": "osp-group/flask-nginx-rtmp-manager",
+"stars": 481,
+"desc": "A Self-Hosted Video Streaming and Recording Server Using Python, Flask, Nginx-RTMP.",
+"kw": "gl:IDE"
+},
+{
+"source": "gitlab",
+"repo": "distant-horizons-team/distant-horizons",
+"stars": 425,
+"desc": "This is a mod that adds a Level Of Detail (LOD) system to Minecraft.\r\nThis implementation renders simplified chunks outs",
+"kw": "gl:IDE"
+},
+{
+"source": "gitlab",
+"repo": "gnutls/gnutls",
+"stars": 327,
+"desc": "GnuTLS is a secure communications library implementing the SSL, TLS and DTLS protocols and technologies around them. It ",
+"kw": "gl:IDE"
+},
+{
+"source": "gitlab",
+"repo": "procps-ng/procps",
+"stars": 322,
+"desc": "Command line and full screen utilities for browsing procfs, a \"pseudo\" file system dynamically generated by the kernel t",
+"kw": "gl:IDE"
+},
+{
+"source": "gitlab",
+"repo": "painlessMesh/painlessMesh",
+"stars": 272,
+"desc": "painlessMesh is a user-friendly library for creating mesh networks with ESP8266 and ESP32 devices. It handles routing an",
+"kw": "gl:IDE"
+},
+{
+"source": "gitlab",
+"repo": "freepascal.org/lazarus/lazarus",
+"stars": 251,
+"desc": "<b>Source code of the Lazarus IDE</b> for Free Pascal.\r\n--\r\nVisit us at https://www.lazarus-ide.org or https://forum.laz",
+"kw": "gl:IDE"
+},
+{
+"source": "gitlab",
+"repo": "esr/upside",
+"stars": 235,
+"desc": "Design and implementation of an open-hardware, open-software Uninterruptible Power Supply unit.",
+"kw": "gl:IDE"
+},
+{
+"source": "gitlab",
+"repo": "gitlab-org/gitlab-services/design.gitlab.com",
+"stars": 226,
+"desc": "GitLab's open source Design System. Contains brand and product design guidelines and UI components for all things GitLab",
+"kw": "gl:IDE"
+},
+{
+"source": "gitlab",
+"repo": "polloloco/vgpu-proxmox",
+"stars": 187,
+"desc": "Tutorial for setting up vGPU Unlock on PVE 8.x",
+"kw": "gl:IDE"
+},
+{
+"source": "gitlab",
+"repo": "AuroraOSS/AuroraServices",
+"stars": 176,
+"desc": "Service provider for Aurora Store",
+"kw": "gl:IDE"
+},
+{
+"source": "gitlab",
+"repo": "somerobots/Trident",
+"stars": 174,
+"desc": "This is the issue tracker used for Git Trident feature requests and bug reports.",
+"kw": "gl:IDE"
+},
+{
+"source": "gitlab",
+"repo": "cppit/jucipp",
+"stars": 173,
+"desc": "juCi++: a lightweight, cross-platform IDE",
+"kw": "gl:IDE"
+},
+{
+"source": "gitlab",
+"repo": "gitlab-com/content-sites/handbook",
+"stars": 161,
+"desc": "The GitLab handbook, rendered with Hugo and GitLab pages. https://handbook.gitlab.com/ Everyone can contribute. \r\n\r\nDeve",
+"kw": "gl:IDE"
+},
+{
+"source": "gitlab",
+"repo": "rluna-gitlab/gitlab-ce",
+"stars": 156,
+"desc": "GitLab Community Edition (CE) is an open source end-to-end software development platform with built-in version control, ",
+"kw": "gl:IDE"
+},
+{
+"source": "gitlab",
+"repo": "fdroid/fdroidclient",
+"stars": 2713,
+"desc": "Android client application",
+"kw": "gl:CLI"
+},
+{
+"source": "gitlab",
+"repo": "AuroraOSS/AuroraStore",
+"stars": 2322,
+"desc": "An unofficial FOSS client to Google Play.",
+"kw": "gl:CLI"
+},
+{
+"source": "gitlab",
+"repo": "Remmina/Remmina",
+"stars": 921,
+"desc": "The GTK Remmina Remote Desktop Client",
+"kw": "gl:CLI"
+},
+{
+"source": "gitlab",
+"repo": "meltano/meltano",
+"stars": 554,
+"desc": "[This project was migrated to GitHub](https://github.com/meltano/meltano). [Meltano](https://meltano.com): The DataOps O",
+"kw": "gl:CLI"
+},
+{
+"source": "gitlab",
+"repo": "terrakok/gitlab-client",
+"stars": 510,
+"desc": "Multiplatform SDK for creating clients on various platforms (Android, iOS and browser)",
+"kw": "gl:CLI"
+},
+{
+"source": "gitlab",
+"repo": "proninyaroslav/libretorrent",
+"stars": 407,
+"desc": "Free and Open Source, full-featured torrent client for Android. Mirror: https://github.com/proninyaroslav/libretorrent",
+"kw": "gl:CLI"
+},
+{
+"source": "gitlab",
+"repo": "CLIUtils/modern-cmake",
+"stars": 327,
+"desc": "A book about using CMake for your projects: [website](https://CLIUtils.gitlab.io/modern-cmake)",
+"kw": "gl:CLI"
+},
+{
+"source": "gitlab",
+"repo": "timvisee/ffsend",
+"stars": 323,
+"desc": ":mailbox_with_mail: Easily and securely share files from the command line. A fully featured Firefox Send client.",
+"kw": "gl:CLI"
+},
+{
+"source": "gitlab",
+"repo": "openconnect/openconnect",
+"stars": 323,
+"desc": "Open client for Cisco AnyConnect, Juniper, Pulse, GlobalProtect, F5, Fortinet and Array Networks (IBM Cloud) VPNs",
+"kw": "gl:CLI"
+},
+{
+"source": "gitlab",
+"repo": "eidheim/Simple-Web-Server",
+"stars": 272,
+"desc": "A very simple, fast, multithreaded, platform independent HTTP and HTTPS server and client library implemented using C++1",
+"kw": "gl:CLI"
+},
+{
+"source": "gitlab",
+"repo": "os85/httpx",
+"stars": 244,
+"desc": "An HTTP client library for ruby",
+"kw": "gl:CLI"
+},
+{
+"source": "gitlab",
+"repo": "openconnect/openconnect-gui",
+"stars": 196,
+"desc": "OpenConnect VPN graphical client https://gui.openconnect-vpn.net",
+"kw": "gl:CLI"
+},
+{
+"source": "gitlab",
+"repo": "gdroid/gdroidclient",
+"stars": 168,
+"desc": "An alternative client app to browse the F-Droid repository",
+"kw": "gl:CLI"
+},
+{
+"source": "gitlab",
+"repo": "pulsechaincom/go-pulse",
+"stars": 164,
+"desc": "Official implementation of a PulseChain execution client, forked from Go-Ethereum.",
+"kw": "gl:CLI"
+},
+{
+"source": "gitlab",
+"repo": "cosmosapps/stealth",
+"stars": 159,
+"desc": "Stealth is an account-free, privacy-oriented, and feature-rich Reddit client.",
+"kw": "gl:CLI"
+},
+{
+"source": "gitlab",
+"repo": "spectral-im/spectral",
+"stars": 147,
+"desc": "A glossy cross-platform Matrix client. https://spectral.im",
+"kw": "gl:CLI"
+},
+{
+"source": "gitlab",
+"repo": "eidheim/Simple-WebSocket-Server",
+"stars": 145,
+"desc": "A very simple, fast, multithreaded, platform independent WebSocket (WS) and WebSocket Secure (WSS) server and client lib",
+"kw": "gl:CLI"
+},
+{
+"source": "gitlab",
+"repo": "Mr_Goldberg/goldberg_emulator",
+"stars": 1098,
+"desc": "Steam emulator that emulates steam online features. Lets you play games that use the steam multiplayer apis on a LAN wit",
+"kw": "gl:API"
+},
+{
+"source": "gitlab",
+"repo": "libvirt/libvirt",
+"stars": 266,
+"desc": "Libvirt native C API and daemons",
+"kw": "gl:API"
+},
+{
+"source": "gitlab",
+"repo": "foundrynet/foundryvtt",
+"stars": 259,
+"desc": "Public issue tracking and documentation for Foundry Virtual Tabletop - new software connecting RPG gamers in a shared mu",
+"kw": "gl:API"
+},
+{
+"source": "gitlab",
+"repo": "dword4/nhlapi",
+"stars": 183,
+"desc": "Documenting the publicly accessible portions of the NHL API",
+"kw": "gl:API"
+},
+{
+"source": "gitlab",
+"repo": "restcountries/restcountries",
+"stars": 157,
+"desc": "REST Countries is a country data API: 250+ countries, 80 fields each with 99.995% uptime.\r\n",
+"kw": "gl:API"
+},
+{
+"source": "gitlab",
+"repo": "ultrasonic/ultrasonic",
+"stars": 143,
+"desc": "Free and open-source music streaming Android client for Subsonic API compatible servers",
+"kw": "gl:API"
+},
+{
+"source": "gitlab",
+"repo": "signald/signald",
+"stars": 143,
+"desc": "an API for interacting with Signal Private Messenger. Does not work with the current production Signal servers.",
+"kw": "gl:API"
+},
+{
+"source": "gitlab",
+"repo": "eternaltwin/eternaltwin",
+"stars": 129,
+"desc": "Main Eternaltwin repository: core API and website.",
+"kw": "gl:API"
+},
+{
+"source": "gitlab",
+"repo": "doctormo/python-crontab",
+"stars": 99,
+"desc": "Crontab module for reading and writing crontab files and accessing the system cron automatically and simply using a dire",
+"kw": "gl:API"
+},
+{
+"source": "gitlab",
+"repo": "mythic-insight/legendary",
+"stars": 90,
+"desc": "[ARCHIVED] A batteries-included Elixir & Phoenix framework and boilerplate for rapid development and long-term maintaina",
+"kw": "gl:API"
+},
+{
+"source": "gitlab",
+"repo": "gitlab-org/professional-services-automation/tools/migration/congregate",
+"stars": 85,
+"desc": "*GitLab Professional Services migration utility*\r\n\r\nCongregate is an automation wrapper around the [**GitLab APIs**](htt",
+"kw": "gl:API"
+},
+{
+"source": "gitlab",
+"repo": "vijai/screenrecorder",
+"stars": 66,
+"desc": "Android app to record screen using native API and without root.\r\nThis Project was moved from https://github.com/vijai199",
+"kw": "gl:API"
+},
+{
+"source": "gitlab",
+"repo": "AuroraOSS/gplayapi",
+"stars": 64,
+"desc": "An unofficial FOSS implementation of Google Play API",
+"kw": "gl:API"
+},
+{
+"source": "gitlab",
+"repo": "apisnetworks/apnscp",
+"stars": 54,
+"desc": "ApisCP: Apis Networks Control Panel (a/k/a APNSCP)",
+"kw": "gl:API"
+},
+{
+"source": "gitlab",
+"repo": "orobardet/gitlab-ci-linter",
+"stars": 53,
+"desc": "gitlab-ci lint tool for validating .gitlab-ci.yml using Gitlab API. Can be used as git pre-commit hook. Can be used with",
+"kw": "gl:API"
+},
+{
+"source": "gitlab",
+"repo": "radiobrowser/radiobrowser-web-angular",
+"stars": 52,
+"desc": "New Angular based web frontend for api.radio-browser.info",
+"kw": "gl:API"
+},
+{
+"source": "gitlab",
+"repo": "giro3d/giro3d",
+"stars": 51,
+"desc": "A versatile framework to visualize geospatial data in the browser - [Website](http://giro3d.org/) - [Examples](http://gi",
+"kw": "gl:API"
+},
+{
+"source": "gitlab",
+"repo": "bitseater/meteo",
+"stars": 51,
+"desc": "A forecast application develop with Vala & Gtk4, using OpenWeatherMap API",
+"kw": "gl:API"
+},
+{
+"source": "gitlab",
+"repo": "openid/conformance-suite",
+"stars": 51,
+"desc": "Conformance/certification suite for OIDF's specifications, including OpenID Connect, FAPI/FAPI2 & FAPI-CIBA Profiles, in",
+"kw": "gl:API"
+},
+{
+"source": "gitlab",
+"repo": "grokggg/OmniRoute",
+"stars": 1,
+"desc": "Never stop coding. Free MIT AI gateway: one endpoint, 340 providers (90+ free), 1200+ models \u2014 Kimi, Claude, GPT, Gemini",
+"kw": "gl:omniroute"
+},
+{
+"source": "gitlab",
+"repo": "nickpoisoned/OmniRoute",
+"stars": 0,
+"desc": "Never stop coding. Free AI gateway: one endpoint, 231+ providers (50+ free), connect Claude Code, Codex, Cursor, Cline &",
+"kw": "gl:omniroute"
+},
+{
+"source": "gitlab",
+"repo": "therealteacher/hAI-OmniRoute",
+"stars": 0,
+"desc": "Diese hAI.OmniRoute-Variante verpackt OmniRoute als Portainer-Stack inklusive Healthcheck, Volumes und GHCR-Image-Taggin",
+"kw": "gl:omniroute"
+},
+{
+"source": "gitlab",
+"repo": "agenticops-test-cases/omniroute",
+"stars": 0,
+"desc": "",
+"kw": "gl:omniroute"
+},
+{
+"source": "gitlab",
+"repo": "ais1175/OmniRoute",
+"stars": 0,
+"desc": "",
+"kw": "gl:omniroute"
+},
+{
+"source": "gitlab",
+"repo": "codymayhew11-lang/OmniRoute",
+"stars": 0,
+"desc": "Never stop coding. Free MIT AI gateway: one endpoint, 290+ providers (90+ free), 500+ models \u2014 Kimi, Claude, GPT, OpenAI",
+"kw": "gl:omniroute"
+},
+{
+"source": "gitlab",
+"repo": "artishade/OmniRoute",
+"stars": 0,
+"desc": "Never stop coding. Free MIT AI gateway: one endpoint, 340 providers (90+ free), 1200+ models \u2014 Kimi, Claude, GPT, Gemini",
+"kw": "gl:omniroute"
+},
+{
+"source": "gitlab",
+"repo": "artishade/omniroutecopy",
+"stars": 0,
+"desc": "",
+"kw": "gl:omniroute"
+},
+{
+"source": "gitlab",
+"repo": "Lindinaldo12/OmniRoute",
+"stars": 0,
+"desc": "Never stop coding. Free MIT AI gateway: one endpoint, 278+ providers (90+ free), 500+ models \u2014 Kimi, Claude, GPT, OpenAI",
+"kw": "gl:omniroute"
+},
+{
+"source": "gitlab",
+"repo": "99DevOps892/STA-OmniRoute",
+"stars": 0,
+"desc": "Never stop coding. Free MIT AI gateway: one endpoint, 290+ providers (90+ free), 500+ models \u2014 Kimi, Claude, GPT, OpenAI",
+"kw": "gl:omniroute"
+},
+{
+"source": "gitlab",
+"repo": "quan10101001/omniroute",
+"stars": 0,
+"desc": "",
+"kw": "gl:omniroute"
+},
+{
+"source": "gitlab",
+"repo": "redkerneIstudio/omniroute",
+"stars": 0,
+"desc": "",
+"kw": "gl:omniroute"
+},
+{
+"source": "github",
+"repo": "Sophomoresty/gemini-web2api",
+"stars": 3697,
+"lang": "",
+"desc": "Gemini web -> OpenAI-compatible API, zero auth",
+"kw": "reverse-api"
+},
+{
+"source": "github",
+"repo": "zexadev/gemini-web2api-go",
+"stars": 1312,
+"lang": "",
+"desc": "Gemini web -> OpenAI-compatible + native Gemini API, self-hosted",
+"kw": "reverse-api"
+},
+{
+"source": "github",
+"repo": "caiwuu/web2api",
+"stars": 659,
+"lang": "",
+"desc": "web AI -> api (claude2api etc)",
+"kw": "reverse-api"
+},
+{
+"source": "github",
+"repo": "snake-aabb-wtf/deepseek-web2api-free",
+"stars": 251,
+"lang": "",
+"desc": "DeepSeek web reverse proxy -> OpenAI-compatible",
+"kw": "reverse-api"
+},
+{
+"source": "github",
+"repo": "Mag1cFall/Gemini-Web2API",
+"stars": 221,
+"lang": "",
+"desc": "Gemini web -> OpenAI/Claude/Gemini compatible",
+"kw": "reverse-api"
+},
+{
+"source": "github",
+"repo": "Octo-Lex/ChatGPT-Web2API",
+"stars": 108,
+"lang": "",
+"desc": "OpenAI-compatible proxy for ChatGPT web",
+"kw": "reverse-api"
+},
+{
+"source": "github",
+"repo": "RockChinQ/free-one-api",
+"stars": 971,
+"lang": "",
+"desc": "LLM reverse-engineering interface manager, standard OpenAI API",
+"kw": "reverse-api"
+},
+{
+"source": "github",
+"repo": "ntthanh2603/gemini-web-to-api",
+"stars": 740,
+"lang": "",
+"desc": "Reverse-engineered Gemini web API",
+"kw": "reverse-api"
+},
+{
+"source": "github",
+"repo": "juzeon/poe-openai-proxy",
+"stars": 452,
+"lang": "",
+"desc": "Poe reverse-engineered lib behind an OpenAI proxy",
+"kw": "reverse-api"
+},
+{
+"source": "github",
+"repo": "wangchuxiaoji-oss/doubao2api",
+"stars": 376,
+"lang": "",
+"desc": "Doubao reverse-engineered API -> OpenAI-compatible REST",
+"kw": "reverse-api"
+},
+{
+"source": "github",
+"repo": "Jakubantalik/thinking-orbs",
+"stars": 4234,
+"lang": "",
+"desc": "Animated AI thinking/loading indicator components",
+"kw": "manual-link:user"
+},
+{
+"source": "github",
+"repo": "Jakubantalik/Libraries.dev",
+"stars": 5499,
+"lang": "",
+"desc": "libraries.dev - UI library directory + agent skills",
+"kw": "manual-link:user"
+},
+{
+"source": "github",
+"repo": "Jakubantalik/metal-fx",
+"stars": 519,
+"lang": "",
+"desc": "Metal shader effects",
+"kw": "manual-link:user"
+},
+{
+"source": "github",
+"repo": "Jakubantalik/img-fx",
+"stars": 193,
+"lang": "",
+"desc": "Image effects",
+"kw": "manual-link:user"
+},
+{
+"source": "github",
+"repo": "docker/mcp-gateway",
+"stars": 1673,
+"lang": "",
+"desc": "found in build-related search",
+"kw": "build-related"
+},
+{
+"source": "github",
+"repo": "agentic-community/mcp-gateway-registry",
+"stars": 1102,
+"lang": "",
+"desc": "found in build-related search",
+"kw": "build-related"
+},
+{
+"source": "github",
+"repo": "microsoft/mcp-gateway",
+"stars": 944,
+"lang": "",
+"desc": "found in build-related search",
+"kw": "build-related"
+},
+{
+"source": "github",
+"repo": "lasso-security/mcp-gateway",
+"stars": 405,
+"lang": "",
+"desc": "found in build-related search",
+"kw": "build-related"
+},
+{
+"source": "github",
+"repo": "e2b-dev/awesome-mcp-gateways",
+"stars": 206,
+"lang": "",
+"desc": "found in build-related search",
+"kw": "build-related"
+},
+{
+"source": "github",
+"repo": "BlackBeltTechnology/pi-agent-dashboard",
+"stars": 368,
+"lang": "",
+"desc": "found in build-related search",
+"kw": "build-related"
+},
+{
+"source": "github",
+"repo": "cth9191/agentic-os-dashboard",
+"stars": 63,
+"lang": "",
+"desc": "found in build-related search",
+"kw": "build-related"
+},
+{
+"source": "github",
+"repo": "mrexodia/agent-cost-dashboard",
+"stars": 36,
+"lang": "",
+"desc": "found in build-related search",
+"kw": "build-related"
+},
+{
+"source": "github",
+"repo": "alvarolorentedev/opencode-mobile",
+"stars": 400,
+"lang": "",
+"desc": "found in build-related search",
+"kw": "build-related"
+},
+{
+"source": "github",
+"repo": "doza62/opencode-mobile",
+"stars": 385,
+"lang": "",
+"desc": "found in build-related search",
+"kw": "build-related"
+},
+{
+"source": "github",
+"repo": "dzianisv/opencode-mobile",
+"stars": 384,
+"lang": "",
+"desc": "found in build-related search",
+"kw": "build-related"
+},
+{
+"source": "github",
+"repo": "beppe2880/opencode-mobile",
+"stars": 292,
+"lang": "",
+"desc": "found in build-related search",
+"kw": "build-related"
+},
+{
+"source": "github",
+"repo": "pingdotgg/t3code",
+"stars": 105020,
+"lang": "",
+"desc": "Control Claude Code, Codex and more",
+"kw": "manual-link:user"
+},
+{
+"source": "github",
+"repo": "pingdotgg/uploadthing",
+"stars": 5392,
+"lang": "",
+"desc": "File uploads for modern web devs",
+"kw": "manual-link:user"
+},
+{
+"source": "github",
+"repo": "pingdotgg/ts-rust",
+"stars": 1736,
+"lang": "",
+"desc": "Experimental Rust port of the TypeScript 7 compiler",
+"kw": "manual-link:user"
+},
+{
+"source": "gitlab",
+"repo": "shaoh5419/ai",
+"url": "https://gitlab.com/shaoh5419/ai",
+"stars": 0,
+"lang": "",
+"desc": "",
+"updated": "",
+"kw": "gl-deep:AI"
+},
+{
+"source": "gitlab",
+"repo": "Link2hossam/ai",
+"url": "https://gitlab.com/Link2hossam/ai",
+"stars": 0,
+"lang": "",
+"desc": "The Laravel AI SDK provides a unified, expressive API for interacting with AI providers such as OpenAI, Anthropic, Gemin",
+"updated": "",
+"kw": "gl-deep:AI"
+},
+{
+"source": "gitlab",
+"repo": "andr3/ai",
+"url": "https://gitlab.com/andr3/ai",
+"stars": 0,
+"lang": "",
+"desc": "",
+"updated": "",
+"kw": "gl-deep:AI"
+},
+{
+"source": "gitlab",
+"repo": "valkymia/ai",
+"url": "https://gitlab.com/valkymia/ai",
+"stars": 0,
+"lang": "",
+"desc": "Shared AI prompt library for the ValkymIA team",
+"updated": "",
+"kw": "gl-deep:AI"
+},
+{
+"source": "gitlab",
+"repo": "lshds/ai",
+"url": "https://gitlab.com/lshds/ai",
+"stars": 0,
+"lang": "",
+"desc": "",
+"updated": "",
+"kw": "gl-deep:AI"
+},
+{
+"source": "gitlab",
+"repo": "studia2113642/ai",
+"url": "https://gitlab.com/studia2113642/ai",
+"stars": 0,
+"lang": "",
+"desc": "",
+"updated": "",
+"kw": "gl-deep:AI"
+},
+{
+"source": "gitlab",
+"repo": "nileshtayade6807/ai",
+"url": "https://gitlab.com/nileshtayade6807/ai",
+"stars": 0,
+"lang": "",
+"desc": "",
+"updated": "",
+"kw": "gl-deep:AI"
+},
+{
+"source": "gitlab",
+"repo": "colaxon1745/ai",
+"url": "https://gitlab.com/colaxon1745/ai",
+"stars": 0,
+"lang": "",
+"desc": "",
+"updated": "",
+"kw": "gl-deep:AI"
+},
+{
+"source": "gitlab",
+"repo": "toeytoey02122547/ai",
+"url": "https://gitlab.com/toeytoey02122547/ai",
+"stars": 0,
+"lang": "",
+"desc": "",
+"updated": "",
+"kw": "gl-deep:AI"
+},
+{
+"source": "gitlab",
+"repo": "fatdogit/ai",
+"url": "https://gitlab.com/fatdogit/ai",
+"stars": 0,
+"lang": "",
+"desc": "",
+"updated": "",
+"kw": "gl-deep:AI"
+},
+{
+"source": "gitlab",
+"repo": "dmihzamahendra/ai",
+"url": "https://gitlab.com/dmihzamahendra/ai",
+"stars": 0,
+"lang": "",
+"desc": "",
+"updated": "",
+"kw": "gl-deep:AI"
+},
+{
+"source": "gitlab",
+"repo": "walukrypt/ai",
+"url": "https://gitlab.com/walukrypt/ai",
+"stars": 0,
+"lang": "",
+"desc": "Repo for work for AI Survey",
+"updated": "",
+"kw": "gl-deep:AI"
+},
+{
+"source": "gitlab",
+"repo": "NancyLykins/ai",
+"url": "https://gitlab.com/NancyLykins/ai",
+"stars": 0,
+"lang": "",
+"desc": "",
+"updated": "",
+"kw": "gl-deep:AI"
+},
+{
+"source": "gitlab",
+"repo": "deanmachines-ai/ai",
+"url": "https://gitlab.com/deanmachines-ai/ai",
+"stars": 0,
+"lang": "",
+"desc": "",
+"updated": "",
+"kw": "gl-deep:AI"
+},
+{
+"source": "gitlab",
+"repo": "liyaowhen/ai",
+"url": "https://gitlab.com/liyaowhen/ai",
+"stars": 0,
+"lang": "",
+"desc": "",
+"updated": "",
+"kw": "gl-deep:AI"
+},
+{
+"source": "gitlab",
+"repo": "rsinghr/ai",
+"url": "https://gitlab.com/rsinghr/ai",
+"stars": 0,
+"lang": "",
+"desc": "",
+"updated": "",
+"kw": "gl-deep:AI"
+},
+{
+"source": "gitlab",
+"repo": "ar.soltaninezhad/ai",
+"url": "https://gitlab.com/ar.soltaninezhad/ai",
+"stars": 0,
+"lang": "",
+"desc": "",
+"updated": "",
+"kw": "gl-deep:AI"
+},
+{
+"source": "gitlab",
+"repo": "luanan/ai",
+"url": "https://gitlab.com/luanan/ai",
+"stars": 0,
+"lang": "",
+"desc": "",
+"updated": "",
+"kw": "gl-deep:AI"
+},
+{
+"source": "gitlab",
+"repo": "tomleto/ai",
+"url": "https://gitlab.com/tomleto/ai",
+"stars": 0,
+"lang": "",
+"desc": "",
+"updated": "",
+"kw": "gl-deep:AI"
+},
+{
+"source": "gitlab",
+"repo": "caedanh/ai",
+"url": "https://gitlab.com/caedanh/ai",
+"stars": 0,
+"lang": "",
+"desc": "",
+"updated": "",
+"kw": "gl-deep:AI"
+},
+{
+"source": "gitlab",
+"repo": "silverdreams/rmrp-chasik",
+"url": "https://gitlab.com/silverdreams/rmrp-chasik",
+"stars": 2,
+"lang": "",
+"desc": "Open source desktop agent for employee audit.",
+"updated": "",
+"kw": "gl-deep:agent"
+},
+{
+"source": "gitlab",
+"repo": "syncrosecure/syncro-plugins",
+"url": "https://gitlab.com/syncrosecure/syncro-plugins",
+"stars": 2,
+"lang": "",
+"desc": "Agent Plugins published by Syncro",
+"updated": "",
+"kw": "gl-deep:agent"
+},
+{
+"source": "gitlab",
+"repo": "codebrewerz/agentsville",
+"url": "https://gitlab.com/codebrewerz/agentsville",
+"stars": 2,
+"lang": "",
+"desc": "",
+"updated": "",
+"kw": "gl-deep:agent"
+},
+{
+"source": "gitlab",
+"repo": "librespacefoundation/satnogs-optical/satnogs-optical-client",
+"url": "https://gitlab.com/librespacefoundation/satnogs-optical/satnogs-optical-client",
+"stars": 2,
+"lang": "",
+"desc": "Station software for SatNOGS Optical: acquisition, processing, local store, upload agent and station-local web UI",
+"updated": "",
+"kw": "gl-deep:agent"
+},
+{
+"source": "gitlab",
+"repo": "HttpAnimations/devinorium",
+"url": "https://gitlab.com/HttpAnimations/devinorium",
+"stars": 2,
+"lang": "",
+"desc": "Manage AI agents from anywhere.",
+"updated": "",
+"kw": "gl-deep:agent"
+},
+{
+"source": "gitlab",
+"repo": "fresheyeball/agent-functor",
+"url": "https://gitlab.com/fresheyeball/agent-functor",
+"stars": 2,
+"lang": "",
+"desc": "",
+"updated": "",
+"kw": "gl-deep:agent"
+},
+{
+"source": "gitlab",
+"repo": "opentooladd/augr/pkg/augr.pkg.agent",
+"url": "https://gitlab.com/opentooladd/augr/pkg/augr.pkg.agent",
+"stars": 2,
+"lang": "",
+"desc": "",
+"updated": "",
+"kw": "gl-deep:agent"
+},
+{
+"source": "gitlab",
+"repo": "dboe/dotagents",
+"url": "https://gitlab.com/dboe/dotagents",
+"stars": 2,
+"lang": "",
+"desc": "Agent-neutral ~/.agents tree \u2014 skills/, AGENTS.md, shared agent config. Canonical home; symlinked into ~/.claude and fut",
+"updated": "",
+"kw": "gl-deep:agent"
+},
+{
+"source": "gitlab",
+"repo": "OrangeFox/misc/FoxTerminal",
+"url": "https://gitlab.com/OrangeFox/misc/FoxTerminal",
+"stars": 2,
+"lang": "",
+"desc": "FoxTerminal is a modern terminal emulator built around a sidebar tab list and AI Agents.\r\nWebsite: https://terminal.oran",
+"updated": "",
+"kw": "gl-deep:agent"
+},
+{
+"source": "gitlab",
+"repo": "adea-ai/ade/cortana",
+"url": "https://gitlab.com/adea-ai/ade/cortana",
+"stars": 1,
+"lang": "",
+"desc": "Local-first, agent-native second brain and RAG starter kit with configurable ingestion and hybrid retrieval for building",
+"updated": "",
+"kw": "gl-deep:agent"
+},
+{
+"source": "gitlab",
+"repo": "adea-ai/ade/control-plane",
+"url": "https://gitlab.com/adea-ai/ade/control-plane",
+"stars": 1,
+"lang": "",
+"desc": "Open-source execution, integration, and orchestration platform for portable AI agents.",
+"updated": "",
+"kw": "gl-deep:agent"
+},
+{
+"source": "gitlab",
+"repo": "MuLiuSaMa/MeowCode",
+"url": "https://gitlab.com/MuLiuSaMa/MeowCode",
+"stars": 1,
+"lang": "",
+"desc": "MeowCode-\u53ef\u81ea\u7531\u7f16\u8f91\u67b6\u6784\u7684Agent",
+"updated": "",
+"kw": "gl-deep:agent"
+},
+{
+"source": "gitlab",
+"repo": "pavel910009/hits-task-tracker",
+"url": "https://gitlab.com/pavel910009/hits-task-tracker",
+"stars": 1,
+"lang": "",
+"desc": "Task tracker for humans and AI agents (MCP)",
+"updated": "",
+"kw": "gl-deep:agent"
+},
+{
+"source": "gitlab",
+"repo": "nexa/nexa-mcp",
+"url": "https://gitlab.com/nexa/nexa-mcp",
+"stars": 1,
+"lang": "",
+"desc": "The Nexa MCP server lets AI agents read the Nexa blockchain, send and receive NEX coins and Nexa tokens, run airdrops an",
+"updated": "",
+"kw": "gl-deep:agent"
+},
+{
+"source": "gitlab",
+"repo": "footalytics/footalytics-skill",
+"url": "https://gitlab.com/footalytics/footalytics-skill",
+"stars": 1,
+"lang": "",
+"desc": "Agent-Skills-compatible skill + Claude Code / Cursor plugin manifests: real graded football predictions (1X2, O/U 2.5, B",
+"updated": "",
+"kw": "gl-deep:agent"
+},
+{
+"source": "gitlab",
+"repo": "sadrmanesh/commerce-agent-skills",
+"url": "https://gitlab.com/sadrmanesh/commerce-agent-skills",
+"stars": 1,
+"lang": "",
+"desc": "Mirror of https://github.com/sadrmanesh/commerce-agent-skills. Agent Skills and rules for AI coding agents building e-co",
+"updated": "",
+"kw": "gl-deep:agent"
+},
+{
+"source": "gitlab",
+"repo": "bytes_knight/agentx",
+"url": "https://gitlab.com/bytes_knight/agentx",
+"stars": 1,
+"lang": "",
+"desc": "",
+"updated": "",
+"kw": "gl-deep:agent"
+},
+{
+"source": "gitlab",
+"repo": "aa22396584/synology-nas-cli",
+"url": "https://gitlab.com/aa22396584/synology-nas-cli",
+"stars": 1,
+"lang": "",
+"desc": "nas: a zero-dependency Python CLI + MCP server for Synology DSM 7. One-command audit and fix for the C3RB3R / .L0CK3D ra",
+"updated": "",
+"kw": "gl-deep:agent"
+},
+{
+"source": "gitlab",
+"repo": "ganihodx/agent-visibility-template",
+"url": "https://gitlab.com/ganihodx/agent-visibility-template",
+"stars": 1,
+"lang": "",
+"desc": "",
+"updated": "",
+"kw": "gl-deep:agent"
+},
+{
+"source": "gitlab",
+"repo": "andy-freund/iheat-selector",
+"url": "https://gitlab.com/andy-freund/iheat-selector",
+"stars": 1,
+"lang": "",
+"desc": "Bibliothek zur Ansteuerung von bis zu 8 MCP23017 (I2C) fuer iHeat-Kanalauswahl und digitale I/O auf dem Raspberry Pi",
+"updated": "",
+"kw": "gl-deep:MCP"
+},
+{
+"source": "gitlab",
+"repo": "psyb0t/ibkr-httpapi",
+"url": "https://gitlab.com/psyb0t/ibkr-httpapi",
+"stars": 1,
+"lang": "",
+"desc": "Interactive Brokers, curl-friendly, over REST + MCP. FastAPI + ib_async over a Linux-native IB Gateway: stocks/options/f",
+"updated": "",
+"kw": "gl-deep:MCP"
+},
+{
+"source": "gitlab",
+"repo": "thorchain/thorchain-mcp",
+"url": "https://gitlab.com/thorchain/thorchain-mcp",
+"stars": 1,
+"lang": "",
+"desc": "",
+"updated": "",
+"kw": "gl-deep:MCP"
+},
+{
+"source": "gitlab",
+"repo": "ninfantes/DkwtMCP",
+"url": "https://gitlab.com/ninfantes/DkwtMCP",
+"stars": 1,
+"lang": "",
+"desc": "",
+"updated": "",
+"kw": "gl-deep:MCP"
+},
+{
+"source": "gitlab",
+"repo": "ulm0/ableton-live-mcp",
+"url": "https://gitlab.com/ulm0/ableton-live-mcp",
+"stars": 1,
+"lang": "",
+"desc": "MCP server for Ableton Live 12, embedded in a Live Extension (official Extensions SDK)",
+"updated": "",
+"kw": "gl-deep:MCP"
+},
+{
+"source": "gitlab",
+"repo": "whizz/seamark",
+"url": "https://gitlab.com/whizz/seamark",
+"stars": 1,
+"lang": "",
+"desc": "A personal voyage log for sailing trips \u2014 records trips, legs, ships & crew, imports GPX tracks and cleans them server-s",
+"updated": "",
+"kw": "gl-deep:MCP"
+},
+{
+"source": "gitlab",
+"repo": "comparedge/llm-cost-mcp",
+"url": "https://gitlab.com/comparedge/llm-cost-mcp",
+"stars": 1,
+"lang": "",
+"desc": "MCP server: current per-million-token rates for 69 LLMs and the cost math",
+"updated": "",
+"kw": "gl-deep:MCP"
+},
+{
+"source": "gitlab",
+"repo": "comparedge/gitlab-profile",
+"url": "https://gitlab.com/comparedge/gitlab-profile",
+"stars": 1,
+"lang": "",
+"desc": "ComparEdge open profile: verified software pricing, MCP servers, open dataset",
+"updated": "",
+"kw": "gl-deep:MCP"
+},
+{
+"source": "gitlab",
+"repo": "collaborativesolutions/linkedin-mcp",
+"url": "https://gitlab.com/collaborativesolutions/linkedin-mcp",
+"stars": 1,
+"lang": "",
+"desc": "",
+"updated": "",
+"kw": "gl-deep:MCP"
+},
+{
+"source": "gitlab",
+"repo": "kochan4php/db-gateway-mcp",
+"url": "https://gitlab.com/kochan4php/db-gateway-mcp",
+"stars": 1,
+"lang": "",
+"desc": "db-gateway-mcp is an MCP server that lets AI coding agents securely interact with MySQL/MariaDB databases across multipl",
+"updated": "",
+"kw": "gl-deep:MCP"
+},
+{
+"source": "gitlab",
+"repo": "simplerise/mcparty",
+"url": "https://gitlab.com/simplerise/mcparty",
+"stars": 1,
+"lang": "",
+"desc": "",
+"updated": "",
+"kw": "gl-deep:MCP"
+},
+{
+"source": "gitlab",
+"repo": "fisherj/bitcpy",
+"url": "https://gitlab.com/fisherj/bitcpy",
+"stars": 1,
+"lang": "",
+"desc": "Bitwise version of the memcpy() function.",
+"updated": "",
+"kw": "gl-deep:MCP"
+},
+{
+"source": "gitlab",
+"repo": "inkylabs/forks/pdlibrary.org",
+"url": "https://gitlab.com/inkylabs/forks/pdlibrary.org",
+"stars": 0,
+"lang": "",
+"desc": "A public library of public domain texts with public indexes, used through an AI assistant over MCP and open to correctio",
+"updated": "",
+"kw": "gl-deep:MCP"
+},
+{
+"source": "gitlab",
+"repo": "inkylabs/pdlibrary.org",
+"url": "https://gitlab.com/inkylabs/pdlibrary.org",
+"stars": 0,
+"lang": "",
+"desc": "A public library of public domain texts with public indexes, used through an AI assistant over MCP and open to correctio",
+"updated": "",
+"kw": "gl-deep:MCP"
+},
+{
+"source": "gitlab",
+"repo": "jgautam/veida-perl",
+"url": "https://gitlab.com/jgautam/veida-perl",
+"stars": 0,
+"lang": "",
+"desc": "Unlimited free AI image generator. Sign in with Google to make pictures and edit your own photos on Veida AI Image v1 wi",
+"updated": "",
+"kw": "gl-deep:MCP"
+},
+{
+"source": "gitlab",
+"repo": "vyva360-byte/habiff-relay",
+"url": "https://gitlab.com/vyva360-byte/habiff-relay",
+"stars": 0,
+"lang": "",
+"desc": "Relay \u2014 local-first team chat for AI coding agents. MIT licensed. One Node process, any MCP agent, no Docker.",
+"updated": "",
+"kw": "gl-deep:MCP"
+},
+{
+"source": "gitlab",
+"repo": "data/d/openml/48344",
+"url": "https://gitlab.com/data/d/openml/48344",
+"stars": 0,
+"lang": "",
+"desc": "OpenML dataset: mcp-servers-reliability-leaderboard-2026 https://www.openml.org/d/48344",
+"updated": "",
+"kw": "gl-deep:MCP"
+},
+{
+"source": "gitlab",
+"repo": "feraterra/mcp-server-feraterra",
+"url": "https://gitlab.com/feraterra/mcp-server-feraterra",
+"stars": 0,
+"lang": "",
+"desc": "MIT 21-tool Model Context Protocol (MCP) server for Fera Terra Polymarket & Hyperliquid Whale Open Positions, Cross-Venu",
+"updated": "",
+"kw": "gl-deep:MCP"
+},
+{
+"source": "gitlab",
+"repo": "feraterra/feraterra-sdk",
+"url": "https://gitlab.com/feraterra/feraterra-sdk",
+"stars": 0,
+"lang": "",
+"desc": "MIT non-custodial Python & Node.js MCP bridge, gasless Base/Solana x402 client, and 5 starter bots for Fera Terra Polyma",
+"updated": "",
+"kw": "gl-deep:MCP"
+},
+{
+"source": "gitlab",
+"repo": "letoribo/mcp-graphql-enhanced",
+"url": "https://gitlab.com/letoribo/mcp-graphql-enhanced",
+"stars": 0,
+"lang": "",
+"desc": "A schema-first GraphQL MCP server that avoids the 1MB introspection limit via typeNames/typeDepth scoping \u2014 built for fe",
+"updated": "",
+"kw": "gl-deep:MCP"
+},
+{
+"source": "gitlab",
+"repo": "cdisonancia/comandos-gpg",
+"url": "https://gitlab.com/cdisonancia/comandos-gpg",
+"stars": 3,
+"lang": "",
+"desc": "Comandos principales para el uso de GPG en terminal. Gu\u00eda completa de GPG en https://colectivodisonancia.net/herramienta",
+"updated": "",
+"kw": "gl-deep:terminal"
+},
+{
+"source": "gitlab",
+"repo": "lyceeND/tale",
+"url": "https://gitlab.com/lyceeND/tale",
+"stars": 3,
+"lang": "",
+"desc": "Informatique en Terminale au lyc\u00e9e ND",
+"updated": "",
+"kw": "gl-deep:terminal"
+},
+{
+"source": "gitlab",
+"repo": "Seirdy/term-dmenu",
+"url": "https://gitlab.com/Seirdy/term-dmenu",
+"stars": 3,
+"lang": "",
+"desc": "Replace dmenu with a floating terminal and FZF! Comes with helper scripts for program/app launching, window switching, e",
+"updated": "",
+"kw": "gl-deep:terminal"
+},
+{
+"source": "gitlab",
+"repo": "TheDalaiAlpaca/saturnon",
+"url": "https://gitlab.com/TheDalaiAlpaca/saturnon",
+"stars": 3,
+"lang": "",
+"desc": "Terminal treeview based file browser",
+"updated": "",
+"kw": "gl-deep:terminal"
+},
+{
+"source": "gitlab",
+"repo": "sanjay_nitsan/ns_basetheme",
+"url": "https://gitlab.com/sanjay_nitsan/ns_basetheme",
+"stars": 3,
+"lang": "",
+"desc": "https://docs.t3terminal.com/en/latest/ExtThemes/Index.html",
+"updated": "",
+"kw": "gl-deep:terminal"
+},
+{
+"source": "gitlab",
+"repo": "protesilaos/tempus-themes-kitty",
+"url": "https://gitlab.com/protesilaos/tempus-themes-kitty",
+"stars": 3,
+"lang": "",
+"desc": "Ports of the Tempus Themes project for the Kitty terminal emulator.",
+"updated": "",
+"kw": "gl-deep:terminal"
+},
+{
+"source": "gitlab",
+"repo": "gitlab-org/gitlab-terminal",
+"url": "https://gitlab.com/gitlab-org/gitlab-terminal",
+"stars": 3,
+"lang": "",
+"desc": "Golang package responsible for proxying web socket connections for the purpose of interactive terminal",
+"updated": "",
+"kw": "gl-deep:terminal"
+},
+{
+"source": "gitlab",
+"repo": "RaitaroH/KDE-Terminal-Wallpaper-Changer",
+"url": "https://gitlab.com/RaitaroH/KDE-Terminal-Wallpaper-Changer",
+"stars": 3,
+"lang": "",
+"desc": "",
+"updated": "",
+"kw": "gl-deep:terminal"
+},
+{
+"source": "gitlab",
+"repo": "protesilaos/tempus-themes-xfce4-terminal",
+"url": "https://gitlab.com/protesilaos/tempus-themes-xfce4-terminal",
+"stars": 3,
+"lang": "",
+"desc": "Tempus is a collection of themes for Vim and terminal emulators that are compliant at the very least with the WCAG AA ac",
+"updated": "",
+"kw": "gl-deep:terminal"
+},
+{
+"source": "gitlab",
+"repo": "1440000bytes/floppy39",
+"url": "https://gitlab.com/1440000bytes/floppy39",
+"stars": 2,
+"lang": "",
+"desc": "Bootable 1.44 MB floppy that makes BIP39 seed words from dice rolled in the terminal plus machine noise",
+"updated": "",
+"kw": "gl-deep:terminal"
+},
+{
+"source": "gitlab",
+"repo": "s_r_e_e_r_a_j/ExploitHawk",
+"url": "https://gitlab.com/s_r_e_e_r_a_j/ExploitHawk",
+"stars": 1,
+"lang": "",
+"desc": "ExploitHawk is a powerful terminal-based exploit search tool for ethical hacking and red team operations, designed for L",
+"updated": "",
+"kw": "gl-deep:terminal"
+},
+{
+"source": "gitlab",
+"repo": "s_r_e_e_r_a_j/TermTalk",
+"url": "https://gitlab.com/s_r_e_e_r_a_j/TermTalk",
+"stars": 1,
+"lang": "",
+"desc": "TermTalk is a terminal-based chatroom application built with Python for Linux distributions. It allows multiple users to",
+"updated": "",
+"kw": "gl-deep:terminal"
+},
+{
+"source": "gitlab",
+"repo": "FridayPP/dodatkowepp2_terminalpogodowy",
+"url": "https://gitlab.com/FridayPP/dodatkowepp2_terminalpogodowy",
+"stars": 1,
+"lang": "",
+"desc": "",
+"updated": "",
+"kw": "gl-deep:terminal"
+},
+{
+"source": "gitlab",
+"repo": "darklab.sh/darklab_shell",
+"url": "https://gitlab.com/darklab.sh/darklab_shell",
+"stars": 1,
+"lang": "",
+"desc": "A web-based shell for running network diagnostics and vulnerability scans against remote targets. It combines a Flask ba",
+"updated": "",
+"kw": "gl-deep:terminal"
+},
+{
+"source": "gitlab",
+"repo": "TheRealBeaky/beaky-omp-theme",
+"url": "https://gitlab.com/TheRealBeaky/beaky-omp-theme",
+"stars": 1,
+"lang": "",
+"desc": "Personal Theme for the Oh My Posh Terminal Extension.",
+"updated": "",
+"kw": "gl-deep:terminal"
+},
+{
+"source": "gitlab",
+"repo": "the.learning.panda/nodetut",
+"url": "https://gitlab.com/the.learning.panda/nodetut",
+"stars": 1,
+"lang": "",
+"desc": "The Nodetut is a structured Node.js learning repository inspired by the Procademy YouTube course \u201cA Complete Node.js Cou",
+"updated": "",
+"kw": "gl-deep:terminal"
+},
+{
+"source": "gitlab",
+"repo": "keslers/ktu",
+"url": "https://gitlab.com/keslers/ktu",
+"stars": 1,
+"lang": "",
+"desc": "CLI for formatting, Git and Cloudflare deployment workflows",
+"updated": "",
+"kw": "gl-deep:terminal"
+},
+{
+"source": "gitlab",
+"repo": "alexandrov/sofos-code",
+"url": "https://gitlab.com/alexandrov/sofos-code",
+"stars": 1,
+"lang": "",
+"desc": "Terminal-based AI coding assistant with Claude/OpenAI support, secure local tools, web search, and MCP integrations.",
+"updated": "",
+"kw": "gl-deep:terminal"
+},
+{
+"source": "gitlab",
+"repo": "dobybaxter127/llm-router",
+"url": "https://gitlab.com/dobybaxter127/llm-router",
+"stars": 1,
+"lang": "",
+"desc": "LLM Workflow Router is a stateless middleware engine designed to enforce explicit execution topology in AI systems that ",
+"updated": "",
+"kw": "gl-deep:terminal"
+},
+{
+"source": "gitlab",
+"repo": "development-and-operations/model-fit",
+"url": "https://gitlab.com/development-and-operations/model-fit",
+"stars": 1,
+"lang": "",
+"desc": "Terminal tool that ranks which LLMs can realistically run on your machine based on RAM, CPU, and GPU.",
+"updated": "",
+"kw": "gl-deep:terminal"
+},
+{
+"source": "github",
+"repo": "iptv-org/iptv",
+"stars": 147126,
+"lang": "TypeScript",
+"desc": "Collection of publicly available IPTV channels from all over the world",
+"kw": "gh:iptv",
+"url": "https://github.com/iptv-org/iptv"
+},
+{
+"source": "github",
+"repo": "Free-TV/IPTV",
+"stars": 22711,
+"lang": "Python",
+"desc": "M3U Playlist for free TV channels",
+"kw": "gh:iptv",
+"url": "https://github.com/Free-TV/IPTV"
+},
+{
+"source": "github",
+"repo": "iptv-org/awesome-iptv",
+"stars": 13074,
+"lang": null,
+"desc": "A curated list of resources related to IPTV",
+"kw": "gh:iptv",
+"url": "https://github.com/iptv-org/awesome-iptv"
+},
+{
+"source": "github",
+"repo": "vbskycn/iptv",
+"stars": 11550,
+"lang": "HTML",
+"desc": "iptv\u6700\u65b0\u53ef\u7528\u76f4\u64ad\u6e90,\u652f\u6301iptv4/iptv6\u53cc\u6808\u8bbf\u95ee\u3002\u76f4\u64ad\u7535\u89c6\u7cfb\u7edf\uff0c\u8fd9\u91cc\u6709\u6298\u817e\u597d\u7684\uff0c\u76f4\u63a5\u4e0b\u8f7d\u7528\u5427\u3002\u76f4\u64ad\u7535\u89c6app\u7535\u89c6\u624b\u673a\u5168\u90e8\u517c\u5bb9\u3002",
+"kw": "gh:iptv",
+"url": "https://github.com/vbskycn/iptv"
+},
+{
+"source": "github",
+"repo": "joevess/IPTV",
+"stars": 10271,
+"lang": null,
+"desc": "IPTV\u76f4\u64ad\u6e90\u6293\u53d6 \u81ea\u52a8\u6574\u5408hao\u8da3\u7f51\u76f4\u64ad\u6e90+TVBox\u76f4\u64ad\u6e90+\u5176\u4ed6\u7f51\u4e0a\u76f4\u64ad\u6e90 \u62e9\u53d6\u5206\u8fa8\u7387\u3001\u901f\u5ea6\u6700\u4f73\u89c6\u9891\u6d41 \u5b9a\u671f\u66f4\u65b0",
+"kw": "gh:iptv",
+"url": "https://github.com/joevess/IPTV"
+},
+{
+"source": "github",
+"repo": "HerbertHe/iptv-sources",
+"stars": 9115,
+"lang": "TypeScript",
+"desc": "Autoupdate iptv sources",
+"kw": "gh:iptv",
+"url": "https://github.com/HerbertHe/iptv-sources"
+},
+{
+"source": "github",
+"repo": "4gray/iptvnator",
+"stars": 8105,
+"lang": "TypeScript",
+"desc": ":tv: Cross-platform IPTV player application with multiple features, such as support of m3u and m3u8 playlists, favorites, TV guide, TV archi",
+"kw": "gh:iptv",
+"url": "https://github.com/4gray/iptvnator"
+},
+{
+"source": "github",
+"repo": "ngo5/IPTV",
+"stars": 6422,
+"lang": null,
+"desc": "IPV4/IPV6 TVBOX \u7535\u89c6\u76f4\u64ad\u70b9\u64ad\u6e90\u6536\u96c6",
+"kw": "gh:iptv",
+"url": "https://github.com/ngo5/IPTV"
+},
+{
+"source": "github",
+"repo": "suxuang/myIPTV",
+"stars": 5176,
+"lang": null,
+"desc": "\u3010\u5178\u85cf\u7248\u3011\u9ad8\u6e05\u76f4\u64ad\u6e90\u6db5\u76d6\u51e0\u4e4e\u6240\u6709\u536b\u89c6\u8282\u76ee\uff0c\u5185\u7f6e\u5b8c\u7f8e\u53f0\u6807\u52a0\u8282\u76ee\u9884\u544a",
+"kw": "gh:iptv",
+"url": "https://github.com/suxuang/myIPTV"
+},
+{
+"source": "github",
+"repo": "junguler/m3u-radio-music-playlists",
+"stars": 779,
+"lang": "HTML",
+"desc": "m3u playlists for radio music, sorted by popularity",
+"kw": "gh:m3u playlist",
+"url": "https://github.com/junguler/m3u-radio-music-playlists"
+},
+{
+"source": "github",
+"repo": "m3u8-xtream/m3u8-xtream-playlist",
+"stars": 596,
+"lang": "JavaScript",
+"desc": "Collection of publicly available free IPTV links M3u8 playlist, Xtream playlist from all over the world.",
+"kw": "gh:m3u playlist",
+"url": "https://github.com/m3u8-xtream/m3u8-xtream-playlist"
+},
+{
+"source": "github",
+"repo": "imrsaleh/Easy-M3U-Playlist-Creator",
+"stars": 77,
+"lang": "Python",
+"desc": "a simple gui tool that help people to create their own m3u playlist for iptv",
+"kw": "gh:m3u playlist",
+"url": "https://github.com/imrsaleh/Easy-M3U-Playlist-Creator"
+},
+{
+"source": "github",
+"repo": "Loordubmary/how-to-make-m3u-playlist",
+"stars": 35,
+"lang": null,
+"desc": "",
+"kw": "gh:m3u playlist",
+"url": "https://github.com/Loordubmary/how-to-make-m3u-playlist"
+},
+{
+"source": "github",
+"repo": "mathsgrinds/ustvnow-iptv-m3u-playlist",
+"stars": 33,
+"lang": "Python",
+"desc": "Using your login details this script can grab the m3u8 links from the USTVNOW website",
+"kw": "gh:m3u playlist",
+"url": "https://github.com/mathsgrinds/ustvnow-iptv-m3u-playlist"
+},
+{
+"source": "github",
+"repo": "Sunstar16/MagisTV-AS-A-m3u-PLAYLIST",
+"stars": 30,
+"lang": "Hack",
+"desc": "\ud83c\uddec\ud83c\udde7\ud83c\uddfa\ud83c\uddf8A playlist that contains every single channel in the world!\ud83c\udf0e | \ud83c\uddea\ud83c\uddf8\u00a1Una lista de reproducci\u00f3n que contiene todos los canales del mundo!\ud83c\udf0e",
+"kw": "gh:m3u playlist",
+"url": "https://github.com/Sunstar16/MagisTV-AS-A-m3u-PLAYLIST"
+},
+{
+"source": "github",
+"repo": "SeanRiggs/m3u-playlist-cleaner",
+"stars": 15,
+"lang": "PHP",
+"desc": "The m3u playlist cleaner take a m3u playlist and validates working channels, scrubs non-available channels and creates an updated .m3u of on",
+"kw": "gh:m3u playlist",
+"url": "https://github.com/SeanRiggs/m3u-playlist-cleaner"
+},
+{
+"source": "github",
+"repo": "danyboy666/Generate-PSX-m3u-playlist",
+"stars": 13,
+"lang": "Shell",
+"desc": "",
+"kw": "gh:m3u playlist",
+"url": "https://github.com/danyboy666/Generate-PSX-m3u-playlist"
+},
+{
+"source": "github",
+"repo": "kodexxx/twitch-m3u-playlist-generator",
+"stars": 10,
+"lang": "PHP",
+"desc": "Simple php script for generating streams url list for using, example in VLC or as IPTV \u2014 Edit",
+"kw": "gh:m3u playlist",
+"url": "https://github.com/kodexxx/twitch-m3u-playlist-generator"
+},
+{
+"source": "github",
+"repo": "bharing19/m3u-playlist-proxy",
+"stars": 9,
+"lang": "JavaScript",
+"desc": "The M3U Playlist Proxy is a lightweight and effective tool designed to forward essential headers to proxy M3U playlist streams.",
+"kw": "gh:m3u playlist",
+"url": "https://github.com/bharing19/m3u-playlist-proxy"
+},
+{
+"source": "github",
+"repo": "music-assistant/server",
+"stars": 3481,
+"lang": "Python",
+"desc": "Music Assistant is a free, opensource Media library manager that connects to your streaming services and a wide range of connected speakers.",
+"kw": "gh:music assistant",
+"url": "https://github.com/music-assistant/server"
+},
+{
+"source": "github",
+"repo": "music-assistant/support",
+"stars": 1532,
+"lang": null,
+"desc": "Music Assistant issue tracker",
+"kw": "gh:music assistant",
+"url": "https://github.com/music-assistant/support"
+},
+{
+"source": "github",
+"repo": "music-assistant/mobile-app",
+"stars": 814,
+"lang": "Kotlin",
+"desc": "The (official) Music Assistant Mobile app is a cross-platform client application designed for Android and iOS. Developed using Kotlin Multip",
+"kw": "gh:music assistant",
+"url": "https://github.com/music-assistant/mobile-app"
+},
+{
+"source": "github",
+"repo": "music-assistant/voice-support",
+"stars": 351,
+"lang": null,
+"desc": "Music Assistant blueprints ",
+"kw": "gh:music assistant",
+"url": "https://github.com/music-assistant/voice-support"
+},
+{
+"source": "github",
+"repo": "music-assistant/desktop-app",
+"stars": 275,
+"lang": "Rust",
+"desc": "Official companion desktop app for Music Assistant",
+"kw": "gh:music assistant",
+"url": "https://github.com/music-assistant/desktop-app"
+},
+{
+"source": "github",
+"repo": "music-assistant/home-assistant-addon",
+"stars": 224,
+"lang": "Dockerfile",
+"desc": "Music Assistant add-on (repository) for Home Assistant",
+"kw": "gh:music assistant",
+"url": "https://github.com/music-assistant/home-assistant-addon"
+},
+{
+"source": "github",
+"repo": "rxritalin/Music-Assistant-Lovelace-UI",
+"stars": 106,
+"lang": null,
+"desc": "A work in progress Lovelace UI for Music Assistant in Home Assistant",
+"kw": "gh:music assistant",
+"url": "https://github.com/rxritalin/Music-Assistant-Lovelace-UI"
+},
+{
+"source": "github",
+"repo": "music-assistant/frontend",
+"stars": 105,
+"lang": "TypeScript",
+"desc": "Repository hosting the source of the (Vue3) frontend of Music Assistant",
+"kw": "gh:music assistant",
+"url": "https://github.com/music-assistant/frontend"
+},
+{
+"source": "github",
+"repo": "alams154/music-assistant-alexa-skill-prototype",
+"stars": 80,
+"lang": "Python",
+"desc": "This project is an Alexa skill prototype for controlling the Music Assistant server. It provides a Flask-based web service, an Alexa skill h",
+"kw": "gh:music assistant",
+"url": "https://github.com/alams154/music-assistant-alexa-skill-prototype"
+},
+{
+"source": "github",
+"repo": "thirdreality/voice-music-assistant",
+"stars": 37,
+"lang": "C",
+"desc": "ThirdReality Open-Source Speaker (Linux Voice Assistant & Sendspin Support)",
+"kw": "gh:music assistant",
+"url": "https://github.com/thirdreality/voice-music-assistant"
+},
+{
+"source": "github",
+"repo": "qidizi/androidTvPlayer",
+"stars": 9,
+"lang": "Java",
+"desc": "The mobile phone scans the code to push/control the TV to play online videos in the browser.\u624b\u673a\u626b\u7801\u5728\u6d4f\u89c8\u5668\u4e2d\u63a8\u9001/\u63a7\u5236\u7535\u89c6\u64ad\u653e\u7f51\u7edc\u89c6\u9891",
+"kw": "gh:android tv player",
+"url": "https://github.com/qidizi/androidTvPlayer"
+},
+{
+"source": "github",
+"repo": "everywherei/Android-TV-BLURAY-DVD-CD-PLAYER",
+"stars": 7,
+"lang": "Kotlin",
+"desc": "Play your original DVD and Blu-ray movies on your Android TV using a USB disc drive. You can also play music discs. It also reads data discs",
+"kw": "gh:android tv player",
+"url": "https://github.com/everywherei/Android-TV-BLURAY-DVD-CD-PLAYER"
+},
+{
+"source": "github",
+"repo": "BurakDizlek/Butterfly-TV-Android-Player",
+"stars": 4,
+"lang": "Java",
+"desc": "An Android player starts automatically playing live stream when the following user on Butterfly TV start broadcasting live ",
+"kw": "gh:android tv player",
+"url": "https://github.com/BurakDizlek/Butterfly-TV-Android-Player"
+},
+{
+"source": "github",
+"repo": "KristianBicba/AndroidTVMediaPlayer",
+"stars": 4,
+"lang": "Kotlin",
+"desc": "Open source media player for Android TV",
+"kw": "gh:android tv player",
+"url": "https://github.com/KristianBicba/AndroidTVMediaPlayer"
+},
+{
+"source": "github",
+"repo": "colloqiteam/piSignage-player-for-Android-TV",
+"stars": 4,
+"lang": "Java",
+"desc": "Android TV app to open piSignage PWA ",
+"kw": "gh:android tv player",
+"url": "https://github.com/colloqiteam/piSignage-player-for-Android-TV"
+},
+{
+"source": "github",
+"repo": "marui9819/AndroidTVIptvPlayer",
+"stars": 3,
+"lang": "Kotlin",
+"desc": "Remote-first Android TV and phone IPTV player with MStar/low-end device tuning, user-managed playlists, and Huya/Douyu adapters.",
+"kw": "gh:android tv player",
+"url": "https://github.com/marui9819/AndroidTVIptvPlayer"
+},
+{
+"source": "github",
+"repo": "ShuaiYanglee/AndroidTVMusicPlayer",
+"stars": 3,
+"lang": "Java",
+"desc": "Android TV\u97f3\u4e50\u64ad\u653e\u5668",
+"kw": "gh:android tv player",
+"url": "https://github.com/ShuaiYanglee/AndroidTVMusicPlayer"
+},
+{
+"source": "github",
+"repo": "Kirby1997/Dink-AndroidTVInternetMusicPlayer",
+"stars": 3,
+"lang": "Kotlin",
+"desc": "Dink \u2014 Android TV internet music player (SMB / cloud / local). Streams network libraries without downloading.",
+"kw": "gh:android tv player",
+"url": "https://github.com/Kirby1997/Dink-AndroidTVInternetMusicPlayer"
+},
+{
+"source": "github",
+"repo": "jaime-grj/foss-tv-player-android",
+"stars": 2,
+"lang": "Kotlin",
+"desc": "Live streams player for Android and Android TV, organized and presented in a TV-style channel list",
+"kw": "gh:android tv player",
+"url": "https://github.com/jaime-grj/foss-tv-player-android"
+},
+{
+"source": "github",
+"repo": "rittensus/AndroidTV-SimpleNetworkPlayer",
+"stars": 2,
+"lang": "Kotlin",
+"desc": "A simple network video player with ExoPlayer and MPV as players and a simple interface for frontend. Supports WebRTC protocol for streaming ",
+"kw": "gh:android tv player",
+"url": "https://github.com/rittensus/AndroidTV-SimpleNetworkPlayer"
+},
+{
+"source": "github",
+"repo": "just-ai/aimybox-android-assistant",
+"stars": 280,
+"lang": "Kotlin",
+"desc": "Embeddable custom voice assistant for Android applications",
+"kw": "gh:ai assistant android",
+"url": "https://github.com/just-ai/aimybox-android-assistant"
+},
+{
+"source": "github",
+"repo": "souravanand001/ai-assistant-android",
+"stars": 84,
+"lang": "Kotlin",
+"desc": "An open-source Android AI voice assistant built with Kotlin, Jetpack Compose, and on-device ML (BERT + TFLite, MediaPipe, ML Kit).",
+"kw": "gh:ai assistant android",
+"url": "https://github.com/souravanand001/ai-assistant-android"
+},
+{
+"source": "github",
+"repo": "VarsshanCoder/JARVIS-OS-Agentic-AI-Assistant-for-Android",
+"stars": 9,
+"lang": "Kotlin",
+"desc": "\ud83e\udd16 Open-source Android AI Assistant powered by Kotlin, FastAPI, CrewAI & Agentic AI with voice interaction, Android automation, and tool call",
+"kw": "gh:ai assistant android",
+"url": "https://github.com/VarsshanCoder/JARVIS-OS-Agentic-AI-Assistant-for-Android"
+},
+{
+"source": "github",
+"repo": "Eerth/android-ai-assistant",
+"stars": 4,
+"lang": "Kotlin",
+"desc": "An OpenAI chatbot for Android",
+"kw": "gh:ai assistant android",
+"url": "https://github.com/Eerth/android-ai-assistant"
+},
+{
+"source": "github",
+"repo": "Ketan444/AI-School-Assistant-Android",
+"stars": 2,
+"lang": "Python",
+"desc": "AI-powered Admission Enquiry RAG Assistant for School ERP (FastAPI, Streamlit, and Jetpack Compose).",
+"kw": "gh:ai assistant android",
+"url": "https://github.com/Ketan444/AI-School-Assistant-Android"
+},
+{
+"source": "github",
+"repo": "xectrone/agricultural_ai_assistant_android",
+"stars": 2,
+"lang": "Kotlin",
+"desc": "An Android-based plant disease detection app using AI and Computer Vision. Users can capture or upload plant images to detect diseases, and ",
+"kw": "gh:ai assistant android",
+"url": "https://github.com/xectrone/agricultural_ai_assistant_android"
+},
+{
+"source": "github",
+"repo": "muhammedehab35/ANDROID-AI-ASSISTANT-BY-N8N",
+"stars": 2,
+"lang": "Dart",
+"desc": "",
+"kw": "gh:ai assistant android",
+"url": "https://github.com/muhammedehab35/ANDROID-AI-ASSISTANT-BY-N8N"
+},
+{
+"source": "github",
+"repo": "mfletcher2/ai-assistant-android",
+"stars": 1,
+"lang": "Kotlin",
+"desc": "ECE150 Project",
+"kw": "gh:ai assistant android",
+"url": "https://github.com/mfletcher2/ai-assistant-android"
+},
+{
+"source": "github",
+"repo": "Ayubonbon/AIVA-Android-Assistant",
+"stars": 1,
+"lang": "Java",
+"desc": "This will be my project for Skaliet technologies LLP as an intern .",
+"kw": "gh:ai assistant android",
+"url": "https://github.com/Ayubonbon/AIVA-Android-Assistant"
+},
+{
+"source": "github",
+"repo": "tahidullaskar10-star/aim-assistant-android",
+"stars": 1,
+"lang": null,
+"desc": "Android-based Carrom & Pool aim assistant and physics visualization project for educational and offline testing purposes.",
+"kw": "gh:ai assistant android",
+"url": "https://github.com/tahidullaskar10-star/aim-assistant-android"
+},
+{
+"source": "github",
+"repo": "josuebasurto/android-self-update",
+"stars": 2,
+"lang": "Java",
+"desc": "App that self updates from google play or url controlled by firebase.",
+"kw": "gh:self update android",
+"url": "https://github.com/josuebasurto/android-self-update"
+},
+{
+"source": "github",
+"repo": "suryann/android-self-update-app",
+"stars": 2,
+"lang": null,
+"desc": "A demo for self-updating application",
+"kw": "gh:self update android",
+"url": "https://github.com/suryann/android-self-update-app"
+},
+{
+"source": "github",
+"repo": "Youhana-Hana/androidSelfUpdater",
+"stars": 0,
+"lang": "Java",
+"desc": "android self update",
+"kw": "gh:self update android",
+"url": "https://github.com/Youhana-Hana/androidSelfUpdater"
+},
+{
+"source": "github",
+"repo": "tejavy/android-self-updater",
+"stars": 0,
+"lang": "Kotlin",
+"desc": "UI-free self-hosted Android APK update library in Kotlin",
+"kw": "gh:self update android",
+"url": "https://github.com/tejavy/android-self-updater"
+},
+{
+"source": "gitlab",
+"repo": "it999/picons",
+"stars": 10,
+"lang": null,
+"desc": "Pincon for edemtv, ilook and other ott service providers",
+"kw": "gl:iptv",
+"url": "https://gitlab.com/it999/picons"
+},
+{
+"source": "gitlab",
+"repo": "iptv-host-xxx/iptv-host-xxx",
+"stars": 9,
+"lang": null,
+"desc": "",
+"kw": "gl:iptv",
+"url": "https://gitlab.com/iptv-host-xxx/iptv-host-xxx"
+},
+{
+"source": "gitlab",
+"repo": "Rgysoft/iptv-host-e2iplayer",
+"stars": 7,
+"lang": null,
+"desc": "",
+"kw": "gl:iptv",
+"url": "https://gitlab.com/Rgysoft/iptv-host-e2iplayer"
+},
+{
+"source": "gitlab",
+"repo": "mosz_nowy/iptv-host-xxx",
+"stars": 6,
+"lang": null,
+"desc": "",
+"kw": "gl:iptv",
+"url": "https://gitlab.com/mosz_nowy/iptv-host-xxx"
+},
+{
+"source": "gitlab",
+"repo": "muzena/iptv",
+"stars": 5,
+"lang": null,
+"desc": "IPTV player with EPG support",
+"kw": "gl:iptv",
+"url": "https://gitlab.com/muzena/iptv"
+},
+{
+"source": "gitlab",
+"repo": "doms9/iptv",
+"stars": 3,
+"lang": null,
+"desc": "tv channels & sporting events\r\n\r\nhttps://fmhy.pages.dev/video#live-sports",
+"kw": "gl:iptv",
+"url": "https://gitlab.com/doms9/iptv"
+},
+{
+"source": "gitlab",
+"repo": "christosangel/turnip-tv",
+"stars": 2,
+"lang": null,
+"desc": "turnip-tv is a tui iptv client, written in Bash, for Gnu/Linux and MacOS.",
+"kw": "gl:iptv",
+"url": "https://gitlab.com/christosangel/turnip-tv"
+},
+{
+"source": "gitlab",
+"repo": "LumoraPlayer/Lumora",
+"stars": 1,
+"lang": null,
+"desc": "Native Kotlin IPTV & media client for Android, Android TV, Fire TV and Android Auto (parked). Xtream Codes, M3U, Stalker Portal, Jellyfin an",
+"kw": "gl:iptv",
+"url": "https://gitlab.com/LumoraPlayer/Lumora"
+},
+{
+"source": "gitlab",
+"repo": "leo421/iptv_work",
+"stars": 1,
+"lang": null,
+"desc": "",
+"kw": "gl:iptv",
+"url": "https://gitlab.com/leo421/iptv_work"
+},
+{
+"source": "gitlab",
+"repo": "techinsider222/m3u-to-xtream-codes-generator",
+"stars": 1,
+"lang": null,
+"desc": "M3U to Xtream Codes Generator \u2013 a Firefox extension that converts IPTV M3U playlist links into Xtream Codes login details. It extracts serve",
+"kw": "gl:iptv",
+"url": "https://gitlab.com/techinsider222/m3u-to-xtream-codes-generator"
+},
+{
+"source": "gitlab",
+"repo": "tvriojana/iptv",
+"stars": 1,
+"lang": null,
+"desc": "",
+"kw": "gl:iptv",
+"url": "https://gitlab.com/tvriojana/iptv"
+},
+{
+"source": "gitlab",
+"repo": "lu4ehf/iptv",
+"stars": 1,
+"lang": null,
+"desc": "",
+"kw": "gl:iptv",
+"url": "https://gitlab.com/lu4ehf/iptv"
+},
+{
+"source": "gitlab",
+"repo": "mortal251/ssiptvarg",
+"stars": 1,
+"lang": null,
+"desc": "",
+"kw": "gl:iptv",
+"url": "https://gitlab.com/mortal251/ssiptvarg"
+},
+{
+"source": "gitlab",
+"repo": "Arunjunan20/tamil-iptv",
+"stars": 1,
+"lang": null,
+"desc": "",
+"kw": "gl:iptv",
+"url": "https://gitlab.com/Arunjunan20/tamil-iptv"
+},
+{
+"source": "gitlab",
+"repo": "nyy6/z",
+"stars": 1,
+"lang": null,
+"desc": "\ud83d\udcfaIPTV\u7535\u89c6\u76f4\u64ad\u6e90\u66f4\u65b0\u9879\u76ee\u300e\u2728\u79d2\u64ad\u7ea7\u4f53\u9a8c\ud83d\ude80\u300f\uff1a\u652f\u6301IPv4/IPv6\uff1b\u652f\u6301\u81ea\u5b9a\u4e49\u9891\u9053\uff1b\u652f\u6301\u672c\u5730\u6e90\u3001\u7ec4\u64ad\u6e90\u3001\u9152\u5e97\u6e90\u3001\u8ba2\u9605\u6e90\u3001\u5173\u952e\u5b57\u641c\u7d22\uff1b\u6bcf\u5929\u81ea\u52a8\u66f4\u65b0\u4e24\u6b21\uff0c\u7ed3\u679c\u53ef\u7528\u4e8eTVBox\u7b49\u64ad\u653e\u8f6f\u4ef6\uff1b\u652f\u6301\u5de5\u4f5c\u6d41\u3001Docker(amd64/arm64/arm v7)\u3001\u547d\u4ee4\u884c\u3001GUI\u8fd0\u884c\u65b9\u5f0f | ",
+"kw": "gl:iptv",
+"url": "https://gitlab.com/nyy6/z"
+},
+{
+"source": "gitlab",
+"repo": "elad.bar/iptv-strm-manager",
+"stars": 1,
+"lang": null,
+"desc": "",
+"kw": "gl:iptv",
+"url": "https://gitlab.com/elad.bar/iptv-strm-manager"
+},
+{
+"source": "gitlab",
+"repo": "zhchscn/iptv",
+"stars": 1,
+"lang": null,
+"desc": "",
+"kw": "gl:iptv",
+"url": "https://gitlab.com/zhchscn/iptv"
+},
+{
+"source": "gitlab",
+"repo": "linggan/IPTV",
+"stars": 1,
+"lang": null,
+"desc": "",
+"kw": "gl:iptv",
+"url": "https://gitlab.com/linggan/IPTV"
+},
+{
+"source": "gitlab",
+"repo": "lr77/IPTV",
+"stars": 1,
+"lang": null,
+"desc": "\u81ea\u52a8\u66f4\u65b0IPV4\u76f4\u64ad\u6e90",
+"kw": "gl:iptv",
+"url": "https://gitlab.com/lr77/IPTV"
+},
+{
+"source": "gitlab",
+"repo": "self2664734/cardinal",
+"stars": 2,
+"lang": null,
+"desc": "Private DJ library manager for a home server: ingest, review, tag, play, export to Traktor, Rekordbox and M3U. Rust backend, Vue 3 PWA.",
+"kw": "gl:m3u",
+"url": "https://gitlab.com/self2664734/cardinal"
+},
+{
+"source": "gitlab",
+"repo": "lukasticky/spotify-to-m3u",
+"stars": 2,
+"lang": null,
+"desc": "This website converts a Spotify playlist into the M3U format (https://lukasticky.gitlab.io/spotify-to-m3u/)",
+"kw": "gl:m3u",
+"url": "https://gitlab.com/lukasticky/spotify-to-m3u"
+},
+{
+"source": "gitlab",
+"repo": "universal-playlist/pls2upl",
+"stars": 2,
+"lang": null,
+"desc": "A small utility to convert PLS/M3U playlists to [UPL](https://universalplaylist.stavros.io/)",
+"kw": "gl:m3u",
+"url": "https://gitlab.com/universal-playlist/pls2upl"
+},
+{
+"source": "gitlab",
+"repo": "devinschumacher/m3u8-downloader",
+"stars": 1,
+"lang": null,
+"desc": "Download HLS streams from M3U8 playlists with encryption support",
+"kw": "gl:m3u",
+"url": "https://gitlab.com/devinschumacher/m3u8-downloader"
+},
+{
+"source": "gitlab",
+"repo": "soheltanver85/m3u-bot",
+"stars": 1,
+"lang": null,
+"desc": "",
+"kw": "gl:m3u",
+"url": "https://gitlab.com/soheltanver85/m3u-bot"
+},
+{
+"source": "gitlab",
+"repo": "mdelaclaire/Tvlist-awesome-m3u-m3u8",
+"stars": 1,
+"lang": null,
+"desc": "",
+"kw": "gl:m3u",
+"url": "https://gitlab.com/mdelaclaire/Tvlist-awesome-m3u-m3u8"
+},
+{
+"source": "gitlab",
+"repo": "spotify-to-m3u/spotify-to-m3u",
+"stars": 1,
+"lang": null,
+"desc": "",
+"kw": "gl:m3u",
+"url": "https://gitlab.com/spotify-to-m3u/spotify-to-m3u"
+},
+{
+"source": "gitlab",
+"repo": "trevorleung821/iptv-m3u",
+"stars": 1,
+"lang": null,
+"desc": "",
+"kw": "gl:m3u",
+"url": "https://gitlab.com/trevorleung821/iptv-m3u"
+},
+{
+"source": "gitlab",
+"repo": "EthanDKidd/spotify-to-m3u",
+"stars": 1,
+"lang": null,
+"desc": "This website converts a Spotify playlist into the M3U format (https://lukasticky.gitlab.io/spotify-to-m3u/)",
+"kw": "gl:m3u",
+"url": "https://gitlab.com/EthanDKidd/spotify-to-m3u"
+},
+{
+"source": "gitlab",
+"repo": "laoyu/iptv",
+"stars": 1,
+"lang": null,
+"desc": "\u7ecf\u5e38\u7ef4\u62a4\u7684\u7535\u89c6\u76f4\u64adm3u\u6e90",
+"kw": "gl:m3u",
+"url": "https://gitlab.com/laoyu/iptv"
+},
+{
+"source": "gitlab",
+"repo": "Msfata/tv",
+"stars": 1,
+"lang": null,
+"desc": "tv m3u list",
+"kw": "gl:m3u",
+"url": "https://gitlab.com/Msfata/tv"
+},
+{
+"source": "gitlab",
+"repo": "ClockOffTimer/m3u-playlist-manager-service",
+"stars": 1,
+"lang": null,
+"desc": "Windows 10 compatible service - M3U PlayList manager",
+"kw": "gl:m3u",
+"url": "https://gitlab.com/ClockOffTimer/m3u-playlist-manager-service"
+},
+{
+"source": "gitlab",
+"repo": "bieldry02/nicatv.m3u8",
+"stars": 1,
+"lang": null,
+"desc": "#EXTM3U\r\n#EXTINF:-1 tvg-id=\"\" tvg-name=\"#Alive \" tvg-logo=\"http://cplay.top/Ws3GJ\" group-title=\"Filmes | Lan\u00e7amentos\",#Alive \r\nhttp://1468.s",
+"kw": "gl:m3u",
+"url": "https://gitlab.com/bieldry02/nicatv.m3u8"
+},
+{
+"source": "gitlab",
+"repo": "utoft/dk-dr-tv-tvheadend",
+"stars": 1,
+"lang": null,
+"desc": "python webservice providing generated xmltv and m3u file for DK DR TV.",
+"kw": "gl:m3u",
+"url": "https://gitlab.com/utoft/dk-dr-tv-tvheadend"
+},
+{
+"source": "gitlab",
+"repo": "imn1/ytitler",
+"stars": 1,
+"lang": null,
+"desc": "YouTube playlist files (m3u) organizer.",
+"kw": "gl:m3u",
+"url": "https://gitlab.com/imn1/ytitler"
+},
+{
+"source": "gitlab",
+"repo": "kageru/beets-mv3u",
+"stars": 1,
+"lang": null,
+"desc": "beets plugin to update m3u playlists when renaming/importing",
+"kw": "gl:m3u",
+"url": "https://gitlab.com/kageru/beets-mv3u"
+},
+{
+"source": "gitlab",
+"repo": "grafov/m3u8",
+"stars": 1,
+"lang": null,
+"desc": "Parser and generator of M3U8-playlists for Apple HLS. Library for Go language. Mirror of github repository.",
+"kw": "gl:m3u",
+"url": "https://gitlab.com/grafov/m3u8"
+},
+{
+"source": "gitlab",
+"repo": "lamjar/ott-streams-core",
+"stars": 0,
+"lang": null,
+"desc": "OTT Stream Score continuously monitors your IPTV streams, tracks reliability and quality metrics, and helps you identify the best feed for e",
+"kw": "gl:m3u",
+"url": "https://gitlab.com/lamjar/ott-streams-core"
+},
+{
+"source": "gitlab",
+"repo": "samadpls/personal-assistant",
+"stars": 1,
+"lang": null,
+"desc": "CLI based personal assistant built on Python. It takes arguments like searching on Wikipedia, playing music, or what the time is. You can al",
+"kw": "gl:music assistant",
+"url": "https://gitlab.com/samadpls/personal-assistant"
+},
+{
+"source": "gitlab",
+"repo": "Raimal-Raja/AI-Voice-Assistant",
+"stars": 0,
+"lang": null,
+"desc": "Python voice assistant with wake-word recognition, website shortcuts, music playback, news, and AI responses.",
+"kw": "gl:music assistant",
+"url": "https://gitlab.com/Raimal-Raja/AI-Voice-Assistant"
+},
+{
+"source": "gitlab",
+"repo": "nastor1/Music-production-assistant",
+"stars": 0,
+"lang": null,
+"desc": "Music production assistant app",
+"kw": "gl:music assistant",
+"url": "https://gitlab.com/nastor1/Music-production-assistant"
+},
+{
+"source": "gitlab",
+"repo": "japel/hkphile",
+"stars": 0,
+"lang": null,
+"desc": "DIY Music Assistant network streamers for the HK Audio Lucas XT (ESP32 and Raspberry Pi + HiFiBerry DAC2 Pro XLR versions)",
+"kw": "gl:music assistant",
+"url": "https://gitlab.com/japel/hkphile"
+},
+{
+"source": "gitlab",
+"repo": "roger.mitchell/musicassistant",
+"stars": 0,
+"lang": null,
+"desc": "Music Assistant is a free, opensource Media library manager that connects to your streaming services and a wide range of connected speakers.",
+"kw": "gl:music assistant",
+"url": "https://gitlab.com/roger.mitchell/musicassistant"
+},
+{
+"source": "gitlab",
+"repo": "home-assistant-speakers/V5-DIY-Amplifier-for-Passive-Speakers",
+"stars": 0,
+"lang": null,
+"desc": "Connect any passive speaker to Home Assistant / Music Assistant for multi-room synchronized audio and TTS notifications, using an open-sourc",
+"kw": "gl:music assistant",
+"url": "https://gitlab.com/home-assistant-speakers/V5-DIY-Amplifier-for-Passive-Speakers"
+},
+{
+"source": "gitlab",
+"repo": "home-assistant-speakers/v1-diy-3d-printed-speaker-kit",
+"stars": 0,
+"lang": null,
+"desc": "DIY project to convert a passive speaker for streaming whole home audio with Music Assistant by adding a Sonocotta Louder ESP32 controller w",
+"kw": "gl:music assistant",
+"url": "https://gitlab.com/home-assistant-speakers/v1-diy-3d-printed-speaker-kit"
+},
+{
+"source": "gitlab",
+"repo": "home-assistant-speakers/V2-diy-single-driver",
+"stars": 0,
+"lang": null,
+"desc": "Easy, inexpensive and quick build DIY Home Assistant audio speaker for music and notifications",
+"kw": "gl:music assistant",
+"url": "https://gitlab.com/home-assistant-speakers/V2-diy-single-driver"
+},
+{
+"source": "gitlab",
+"repo": "lgnap/musicassistant-2-mpris",
+"stars": 0,
+"lang": null,
+"desc": "",
+"kw": "gl:music assistant",
+"url": "https://gitlab.com/lgnap/musicassistant-2-mpris"
+},
+{
+"source": "gitlab",
+"repo": "noahabayomi14/amen_wonder",
+"stars": 0,
+"lang": null,
+"desc": "Our journey began in Zamfara during our National Youth Service, where God quietly laid the foundation of our story. John served as the Music",
+"kw": "gl:music assistant",
+"url": "https://gitlab.com/noahabayomi14/amen_wonder"
+},
+{
+"source": "gitlab",
+"repo": "acidpizza-stuff/infra/apps/music-assistant",
+"stars": 0,
+"lang": null,
+"desc": "",
+"kw": "gl:music assistant",
+"url": "https://gitlab.com/acidpizza-stuff/infra/apps/music-assistant"
+},
+{
+"source": "gitlab",
+"repo": "cbenz/music-theory-assistant",
+"stars": 0,
+"lang": null,
+"desc": "",
+"kw": "gl:music assistant",
+"url": "https://gitlab.com/cbenz/music-theory-assistant"
+},
+{
+"source": "gitlab",
+"repo": "alonsodemolina/gardanito",
+"stars": 0,
+"lang": null,
+"desc": "Assistant for digital music typesetting with historical fonts",
+"kw": "gl:music assistant",
+"url": "https://gitlab.com/alonsodemolina/gardanito"
+},
+{
+"source": "gitlab",
+"repo": "overkill27/TimberX",
+"stars": 0,
+"lang": null,
+"desc": "Material theme music player that works across all form factors (phones, wear, auto, cast, assistant) and uses latest tools (Kotlin, Architec",
+"kw": "gl:music assistant",
+"url": "https://gitlab.com/overkill27/TimberX"
+},
+{
+"source": "gitlab",
+"repo": "Nancho-Alvarez/gardanito",
+"stars": 0,
+"lang": null,
+"desc": "Assistant for digital music typesetting with historical fonts",
+"kw": "gl:music assistant",
+"url": "https://gitlab.com/Nancho-Alvarez/gardanito"
+},
+{
+"source": "fdroid",
+"repo": "fdroid/app.fedilab.castlab",
+"stars": null,
+"lang": null,
+"desc": "F-Droid: CastLab",
+"kw": "fd:iptv",
+"url": "https://f-droid.org/packages/\n                CastLab\n              "
+},
+{
+"source": "fdroid",
+"repo": "fdroid/com.samyak.iptvminepro",
+"stars": null,
+"lang": null,
+"desc": "F-Droid: IPTV Mine Pro",
+"kw": "fd:iptv",
+"url": "https://f-droid.org/packages/\n                IPTV Mine Pro\n              "
+},
+{
+"source": "fdroid",
+"repo": "fdroid/org.knightstalker.app",
+"stars": null,
+"lang": null,
+"desc": "F-Droid: KnightStalker",
+"kw": "fd:iptv",
+"url": "https://f-droid.org/packages/\n                KnightStalker\n              "
+},
+{
+"source": "fdroid",
+"repo": "fdroid/app.tvviewer.player",
+"stars": null,
+"lang": null,
+"desc": "F-Droid: TV Viewer - IPTV Streaming",
+"kw": "fd:iptv",
+"url": "https://f-droid.org/packages/\n                TV Viewer - IPTV Streaming\n              "
+},
+{
+"source": "fdroid",
+"repo": "fdroid/com.collotsspot.ensemble",
+"stars": null,
+"lang": null,
+"desc": "F-Droid: Ensemble",
+"kw": "fd:music assistant",
+"url": "https://f-droid.org/packages/\n                Ensemble\n              "
+},
+{
+"source": "fdroid",
+"repo": "fdroid/net.asksakis.massdroidv2",
+"stars": null,
+"lang": null,
+"desc": "F-Droid: MassDroid",
+"kw": "fd:music assistant",
+"url": "https://f-droid.org/packages/\n                MassDroid\n              "
+},
+{
+"source": "fdroid",
+"repo": "fdroid/net.asksakis.massdroidv2.tv",
+"stars": null,
+"lang": null,
+"desc": "F-Droid: MassDroid TV",
+"kw": "fd:music assistant",
+"url": "https://f-droid.org/packages/\n                MassDroid TV\n              "
+},
+{
+"source": "fdroid",
+"repo": "fdroid/it.fast4x.riplay",
+"stars": null,
+"lang": null,
+"desc": "F-Droid: RiPlay",
+"kw": "fd:music assistant",
+"url": "https://f-droid.org/packages/\n                RiPlay\n              "
+},
+{
+"source": "fdroid",
+"repo": "fdroid/de.yaacc",
+"stars": null,
+"lang": null,
+"desc": "F-Droid: YAACC",
+"kw": "fd:music assistant",
+"url": "https://f-droid.org/packages/\n                YAACC\n              "
+},
+{
+"source": "fdroid",
+"repo": "fdroid/\n                Anx Reader\n              ",
+"stars": null,
+"lang": null,
+"desc": "F-Droid app for 'ai assistant'",
+"kw": "fd:ai assistant",
+"url": "https://f-droid.org/packages/\n                Anx Reader\n              "
+},
+{
+"source": "fdroid",
+"repo": "fdroid/\n                Assistral\n              ",
+"stars": null,
+"lang": null,
+"desc": "F-Droid app for 'ai assistant'",
+"kw": "fd:ai assistant",
+"url": "https://f-droid.org/packages/\n                Assistral\n              "
+},
+{
+"source": "fdroid",
+"repo": "fdroid/\n                Huda\n              ",
+"stars": null,
+"lang": null,
+"desc": "F-Droid app for 'ai assistant'",
+"kw": "fd:ai assistant",
+"url": "https://f-droid.org/packages/\n                Huda\n              "
+},
+{
+"source": "fdroid",
+"repo": "fdroid/\n                Infomaniak Euria\n              ",
+"stars": null,
+"lang": null,
+"desc": "F-Droid app for 'ai assistant'",
+"kw": "fd:ai assistant",
+"url": "https://f-droid.org/packages/\n                Infomaniak Euria\n              "
+},
+{
+"source": "fdroid",
+"repo": "fdroid/\n                KOOK SESSION\n              ",
+"stars": null,
+"lang": null,
+"desc": "F-Droid app for 'ai assistant'",
+"kw": "fd:ai assistant",
+"url": "https://f-droid.org/packages/\n                KOOK SESSION\n              "
+},
+{
+"source": "fdroid",
+"repo": "fdroid/\n                Kai 9000\n              ",
+"stars": null,
+"lang": null,
+"desc": "F-Droid app for 'ai assistant'",
+"kw": "fd:ai assistant",
+"url": "https://f-droid.org/packages/\n                Kai 9000\n              "
+},
+{
+"source": "fdroid",
+"repo": "fdroid/\n                Leftovers\n              ",
+"stars": null,
+"lang": null,
+"desc": "F-Droid app for 'ai assistant'",
+"kw": "fd:ai assistant",
+"url": "https://f-droid.org/packages/\n                Leftovers\n              "
+},
+{
+"source": "fdroid",
+"repo": "fdroid/me.proton.android.lumo",
+"stars": null,
+"lang": null,
+"desc": "F-Droid: Lumo",
+"kw": "fd:ai assistant",
+"url": "https://f-droid.org/packages/\n                Lumo\n              "
+},
+{
+"source": "fdroid",
+"repo": "fdroid/\n                Mindwtr - GTD Task Manager\n              ",
+"stars": null,
+"lang": null,
+"desc": "F-Droid app for 'ai assistant'",
+"kw": "fd:ai assistant",
+"url": "https://f-droid.org/packages/\n                Mindwtr - GTD Task Manager\n              "
+},
+{
+"source": "fdroid",
+"repo": "fdroid/\n                Moodiary\n              ",
+"stars": null,
+"lang": null,
+"desc": "F-Droid app for 'ai assistant'",
+"kw": "fd:ai assistant",
+"url": "https://f-droid.org/packages/\n                Moodiary\n              "
+},
+{
+"source": "fdroid",
+"repo": "fdroid/\n                OneBox: AI Agent &amp; Toolbox\n              ",
+"stars": null,
+"lang": null,
+"desc": "F-Droid app for 'ai assistant'",
+"kw": "fd:ai assistant",
+"url": "https://f-droid.org/packages/\n                OneBox: AI Agent &amp; Toolbox\n              "
+},
+{
+"source": "fdroid",
+"repo": "fdroid/\n                OssWallet\n              ",
+"stars": null,
+"lang": null,
+"desc": "F-Droid app for 'ai assistant'",
+"kw": "fd:ai assistant",
+"url": "https://f-droid.org/packages/\n                OssWallet\n              "
+},
+{
+"source": "fdroid",
+"repo": "fdroid/\n                PennyWise: SMS Expense Tracker\n              ",
+"stars": null,
+"lang": null,
+"desc": "F-Droid app for 'ai assistant'",
+"kw": "fd:ai assistant",
+"url": "https://f-droid.org/packages/\n                PennyWise: SMS Expense Tracker\n              "
+},
+{
+"source": "fdroid",
+"repo": "fdroid/\n                Relagent\n              ",
+"stars": null,
+"lang": null,
+"desc": "F-Droid app for 'ai assistant'",
+"kw": "fd:ai assistant",
+"url": "https://f-droid.org/packages/\n                Relagent\n              "
+},
+{
+"source": "fdroid",
+"repo": "fdroid/\n                T2DECODE\n              ",
+"stars": null,
+"lang": null,
+"desc": "F-Droid app for 'ai assistant'",
+"kw": "fd:ai assistant",
+"url": "https://f-droid.org/packages/\n                T2DECODE\n              "
+},
+{
+"source": "fdroid",
+"repo": "fdroid/\n                TeXslate\n              ",
+"stars": null,
+"lang": null,
+"desc": "F-Droid app for 'ai assistant'",
+"kw": "fd:ai assistant",
+"url": "https://f-droid.org/packages/\n                TeXslate\n              "
+}
+],
+"seeds": {
+"updated": "2026-12-19",
+"note": "durable registry seed; the earlier temp sweep (925 repos) was cleaned from /tmp by the environment",
+"repos": [
+{
+"repo": "globalwebsolutions/opencode-chat-sidebar",
+"stars": 0,
+"lang": "TypeScript",
+"desc": "OpenCode chat sidebar for VS Code agents (v0.2.1)"
+},
+{
+"repo": "globalwebsolutions/opencode-mobile",
+"stars": 0,
+"lang": "Dart",
+"desc": "Unofficial OpenCode mobile client (Flutter), Play id com.gws.opencode"
+},
+{
+"repo": "globalwebsolutions/globalwebsolutions",
+"stars": 0,
+"lang": null,
+"desc": "GitHub profile config"
+}
+],
+"installed_apps": [
+{
+"package": "com.opencode.academy",
+"version": "1.0.7",
+"label": "OpenCode Academy"
+},
+{
+"package": "dev.opencode.mobile",
+"version": "1.6.0",
+"label": "OpenCode Mobile"
+},
+{
+"package": "com.gws.opencode",
+"version": "1.0.0",
+"label": "OpenCode Mobile"
+},
+{
+"package": "ai.opencode.mobilecode",
+"version": "0.9.2",
+"label": "OpenCode"
+},
+{
+"package": "app.getopencode",
+"version": "1.0.189",
+"label": "OpenCode Mobile"
+},
+{
+"package": "ai.sol.opencode",
+"version": "7.0",
+"label": "Pocket Agent for OpenCode"
+}
+]
+},
+"keyless_routes_verified": [
+{
+"model": "cfp/zai-org/glm-5.2",
+"provider": "Cloudflare Playground",
+"result": "OK 6.8s",
+"text": "OK"
+},
+{
+"model": "aho/koboldcpp/Qwen3-1.7B",
+"provider": "AI Horde OAI",
+"result": "OK 18.8s",
+"text": "reasoning + reply"
+},
+{
+"model": "aihorde/2DN",
+"provider": "AI Horde",
+"result": "FAIL 400 Bad Request"
+}
+]
+}

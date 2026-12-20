@@ -1,0 +1,656 @@
+{
+ "com.anthropic.claude": {
+  "dev": "Anthropic PBC",
+  "rating": 4.56,
+  "ratings": 1086819,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Chat with AI: Your smart writing assistant, AI generator, and coding partner."
+ },
+ "com.google.android.apps.adm": {
+  "dev": "Google LLC",
+  "rating": 4.35,
+  "ratings": 1715151,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Find devices, other items, and share location with friends and family."
+ },
+ "com.clicktech.omni": {
+  "dev": "ClickTech Solutions Limited",
+  "rating": null,
+  "ratings": null,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Chat, images and video with ChatGPT, Claude, Gemini and more. Prompts built in."
+ },
+ "com.google.earth": {
+  "dev": "Google LLC",
+  "rating": 4.18,
+  "ratings": 2943772,
+  "cat": "TRAVEL_AND_LOCAL",
+  "price": "0",
+  "desc": "Work and collaborate with an interactive model of our world."
+ },
+ "co.intellect.app": {
+  "dev": "The Intellect Company",
+  "rating": 4.69,
+  "ratings": 129423,
+  "cat": "HEALTH_AND_FITNESS",
+  "price": "0",
+  "desc": "Access to self care, mental health, therapy, and habit formation all in one app."
+ },
+ "smart.voice.command.alexa": {
+  "dev": "Mobile Clean System Lab",
+  "rating": null,
+  "ratings": null,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Voice commands, AI assistant \\u0026 voice translator to control your phone by voice"
+ },
+ "com.ia.repo": {
+  "error": "HTTP Error 404: Not Found"
+ },
+ "com.gitflow.app": {
+  "dev": "Valemko Studio",
+  "rating": null,
+  "ratings": null,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Monitor, run and approve your GitHub Actions workflows from your phone."
+ },
+ "md.obsidian": {
+  "dev": "Dynalist Inc.",
+  "rating": 4.48,
+  "ratings": 19890,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Plain-text personal knowledge base on the go"
+ },
+ "com.instagram.barcelona": {
+  "dev": "Instagram",
+  "rating": 4.19,
+  "ratings": 2694548,
+  "cat": "SOCIAL",
+  "price": "0",
+  "desc": "Join the conversation"
+ },
+ "com.google.android.apps.work.clouddpc": {
+  "dev": "Google LLC",
+  "rating": 3.71,
+  "ratings": 56902,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Use Android Device Policy to access your organization\\u0027s apps and resources"
+ },
+ "ai.casanova.datingcopilot": {
+  "dev": "Arkapps",
+  "rating": 3.89,
+  "ratings": 8252,
+  "cat": "DATING",
+  "price": "0",
+  "desc": "AI that helps you flirt"
+ },
+ "com.openai.chatgpt": {
+  "dev": "OpenAI",
+  "rating": 4.82,
+  "ratings": 72468941,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Your AI assistant for writing, search, image generation, and more"
+ },
+ "com.niksoftware.snapseed": {
+  "dev": "Google LLC",
+  "rating": 4.86,
+  "ratings": 1894900,
+  "cat": "PHOTOGRAPHY",
+  "price": "0",
+  "desc": "The complete, professional photo editor built by Google."
+ },
+ "com.replit.app": {
+  "dev": "Replit",
+  "rating": 4.61,
+  "ratings": 54929,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Create apps, tools \\u0026 dashboards"
+ },
+ "com.google.android.marvin.talkback": {
+  "dev": "Google LLC",
+  "rating": 4.34,
+  "ratings": 4471855,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Includes TalkBack, Accessibility Menu, and more."
+ },
+ "com.codeninja.gitmux": {
+  "dev": "Grey Root Labs",
+  "rating": null,
+  "ratings": null,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Generate Termux tools and commands instantly from any GitHub link. Fast \\u0026 easy."
+ },
+ "com.wispr.flowapp": {
+  "dev": "Wispr AI, Inc.",
+  "rating": 4.74,
+  "ratings": 23285,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Google Play Best of 2026 winner. Voice-to-text that\\u0027s ready to send, any app."
+ },
+ "com.deepseek.chat": {
+  "dev": "DeepSeek",
+  "rating": 3.68,
+  "ratings": 390738,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Intelligent AI Assistant"
+ },
+ "com.capitalx.blissfully": {
+  "dev": "FeelGood Labs",
+  "rating": 4.25,
+  "ratings": 3199,
+  "cat": "HEALTH_AND_FITNESS",
+  "price": "0",
+  "desc": "Your Safe Space to Talk - Anytime, Anywhere. No waitlists, 100% Private."
+ },
+ "flar2.devcheck": {
+  "dev": "flar2",
+  "rating": 4.52,
+  "ratings": 36296,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Detailed device info, live hardware monitoring and performance benchmarks"
+ },
+ "com.hellofig.FigApp": {
+  "dev": "Fig Technology Inc.",
+  "rating": 4.75,
+  "ratings": 10582,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Your AI agent for anything: research, create, build sites, and automate work"
+ },
+ "sg.gov.nea": {
+  "dev": "National Environment Agency",
+  "rating": 3.82,
+  "ratings": 6043,
+  "cat": "WEATHER",
+  "price": "0",
+  "desc": "Access updated information on weather and enable notifications for features."
+ },
+ "com.google.android.apps.bard": {
+  "dev": "Google LLC",
+  "rating": 4.76,
+  "ratings": 55216608,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Chat to start writing, planning, creating, learning and more with Google AI"
+ },
+ "com.google.android.apps.accessibility.voiceaccess": {
+  "dev": "Google LLC",
+  "rating": 4.47,
+  "ratings": 254298,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Provides accessibility by voice for hands-free mobile computing."
+ },
+ "com.muisandroid.muisandroid": {
+  "dev": "Mosque-Madrasah-Wakaf Shared Services",
+  "rating": 4.71,
+  "ratings": 3117,
+  "cat": "LIFESTYLE",
+  "price": "0",
+  "desc": "MuslimSG is the perfect mobile app for the connected Muslim in Singapore!"
+ },
+ "com.github.android": {
+  "dev": "GitHub",
+  "rating": 4.89,
+  "ratings": 234887,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Triage notifications, review, comment, and merge, right from your mobile device"
+ },
+ "com.gagasoft.aichat": {
+  "dev": "gagasoft",
+  "rating": null,
+  "ratings": null,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Affordable AI chat with multiple models in one easy app"
+ },
+ "com.pradhyu.alltoolseveryutility": {
+  "dev": "ATEU Softwares \u00ae",
+  "rating": 4.56,
+  "ratings": 29129,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "70+ utility tools in one app. Works offline and is decentralised."
+ },
+ "com.sd.ai.deep.search.assistant.app": {
+  "dev": "Soft Droid",
+  "rating": null,
+  "ratings": null,
+  "cat": "LIFESTYLE",
+  "price": "0",
+  "desc": "Search anyone by name or photo, instantly discover all social profiles with AI"
+ },
+ "com.google.android.apps.googleassistant": {
+  "dev": "Google LLC",
+  "rating": 4.1,
+  "ratings": 1381929,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Get things done faster and easier"
+ },
+ "com.brb.iptools.c": {
+  "dev": "BRB Apps",
+  "rating": null,
+  "ratings": null,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "IP tools to analyze network, IP lookup \\u0026 internet speed test"
+ },
+ "ceo.jarvis.voice": {
+  "dev": "Aquarius AI Inc.",
+  "rating": 4.5,
+  "ratings": 10457,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Talk to AI out loud: an AI chat and voice assistant that remembers you."
+ },
+ "com.cisco.connect.cloud": {
+  "dev": "Linksys Development",
+  "rating": 3.04,
+  "ratings": 74356,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Control your Linksys Smart Wi-Fi products, including Velop, from anywhere"
+ },
+ "com.weberdo.apps.serviceinfo": {
+  "dev": "weberdo",
+  "rating": 4.28,
+  "ratings": 122050,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Check, update and manage important system services."
+ },
+ "pw.hexed.fingerprint": {
+  "dev": "flameshikari",
+  "rating": null,
+  "ratings": null,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Fingerprint workaround for Termux on Android 14"
+ },
+ "vibe.coding.agentic.ai.vibit.app": {
+  "dev": "MAPLE LABS CO., LTD",
+  "rating": null,
+  "ratings": null,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "One prompt, AI builds your app, website and game in minutes"
+ },
+ "app.monitorworld": {
+  "dev": "Hypecent Limited",
+  "rating": 4.8,
+  "ratings": 6286,
+  "cat": "NEWS_AND_MAGAZINES",
+  "price": "0",
+  "desc": "Real-Time Global Intelligence"
+ },
+ "com.google.android.apps.carrier.carrierwifi": {
+  "error": "HTTP Error 404: Not Found"
+ },
+ "com.foxdebug.acodefree": {
+  "dev": "Foxbiz Software Pvt. Ltd.",
+  "rating": 4.2,
+  "ratings": 15250,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Code editor, terminal \\u0026 AI coding. Run Claude Code, Codex, Node.js, Open source."
+ },
+ "com.adobe.spark.post": {
+  "dev": "Adobe",
+  "rating": 4.68,
+  "ratings": 892777,
+  "cat": "ART_AND_DESIGN",
+  "price": "0",
+  "desc": "Effortlessly edit your videos. Ideal for both professional and personal projects"
+ },
+ "com.builder.flutterpilot": {
+  "dev": "AMSoftwares",
+  "rating": null,
+  "ratings": null,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Create apps using AI and a visual editor, with no-charge on code export"
+ },
+ "com.KalromSystems.VoiceChatGPT": {
+  "dev": "TarrySoft",
+  "rating": 4.27,
+  "ratings": 192424,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Talk to AI Voice Chat Bot: Open Wisdom and get instant answers anytime!"
+ },
+ "com.arcane.incognito": {
+  "dev": "Cards",
+  "rating": 4.53,
+  "ratings": 137795,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Protect your phone privacy. Scan for risky apps, hidden threats, and leaks."
+ },
+ "de.mxapplications.kmp.app.webdevstudio": {
+  "dev": "Sebastian D.",
+  "rating": null,
+  "ratings": null,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Code, preview, and deploy websites with AI, Git, FTP, and SSH \u2014 on mobile."
+ },
+ "com.protectx.hiddencameradetector": {
+  "dev": "HashAi",
+  "rating": null,
+  "ratings": null,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Spy camera finder \\u0026 IR lens scanner. Check hotel WiFi, magnetic \\u0026 AI signals."
+ },
+ "com.apihelper.myip": {
+  "dev": "API Helper Tech",
+  "rating": null,
+  "ratings": null,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "AI chat with GPT, Claude \\u0026 Gemini plus 100+ network, security and IP tools."
+ },
+ "com.singaporegp": {
+  "dev": "Singapore GP",
+  "rating": 3.27,
+  "ratings": 141,
+  "cat": "SPORTS",
+  "price": "0",
+  "desc": "Get up to speed with the latest news and updated info for Singapore GP"
+ },
+ "ai.x.grok.bot": {
+  "dev": "SpaceX Super Intelligence",
+  "rating": 4.8,
+  "ratings": 30573,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "AI agents that do real work. Easy setup, just explain what you want automated."
+ },
+ "com.h4xhdv.ffh4xraistarmacrofire": {
+  "dev": "Sensi Tech",
+  "rating": null,
+  "ratings": null,
+  "cat": "TOOLS",
+  "price": "0.48",
+  "desc": "Find, test and share your sensitivity, plus a live game HUD and on-device AI."
+ },
+ "com.teamspeak.ts3client": {
+  "dev": "TeamSpeak Systems, Inc.",
+  "rating": 2.0,
+  "ratings": 43866,
+  "cat": "COMMUNICATION",
+  "price": "1.49",
+  "desc": "TeamSpeak - Secure Chat for Gaming \\u0026 Business"
+ },
+ "com.clap.tofind.phone.finder.whistle": {
+  "dev": "Firehawk",
+  "rating": 4.46,
+  "ratings": 78938,
+  "cat": "PERSONALIZATION",
+  "price": "0",
+  "desc": "Clap to find my phone! Find your lost phone by clapping or whistling"
+ },
+ "ai.perplexity.app.android": {
+  "dev": "PerplexityAI",
+  "rating": 4.73,
+  "ratings": 2286037,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Get trusted answers to any question"
+ },
+ "no.abax.admin": {
+  "dev": "ABAX AS",
+  "rating": null,
+  "ratings": null,
+  "cat": "MAPS_AND_NAVIGATION",
+  "price": "0",
+  "desc": "ABAX GPS tracking and map in your pocket - real-time map with live locations"
+ },
+ "learn.ethical.hacking.build.hacking.skill": {
+  "dev": "White Goose Studio",
+  "rating": null,
+  "ratings": null,
+  "cat": "EDUCATION",
+  "price": "0",
+  "desc": "Learn Cybersecurity, Online vulnerabilities to become a Certified Ethical Hacker"
+ },
+ "com.trackerdetector.hiddencamera.microphone.airfinder": {
+  "dev": "Oogway Apps",
+  "rating": 4.8,
+  "ratings": 4617,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Detect All Hidden Devices: Hidden camera, AirTags, Tag Tracker \\u0026 Microphone"
+ },
+ "com.wifianalyzer.ai.speedtools": {
+  "dev": "SK TechDev",
+  "rating": null,
+  "ratings": null,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "AI-powered WiFi \\u0026 network tools to test speed, scan devices and fix issues"
+ },
+ "de.rwth_aachen.phyphox": {
+  "dev": "RWTH Aachen University",
+  "rating": 4.59,
+  "ratings": 8744,
+  "cat": "EDUCATION",
+  "price": "0",
+  "desc": "Perform physics experiments with your phone. (by the RWTH Aachen University)"
+ },
+ "com.overlook.android.fing": {
+  "dev": "Fing Limited",
+  "rating": 4.55,
+  "ratings": 951748,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Find who\\u0027s on Wi-Fi, intruders, hidden cameras and vulnerabilities"
+ },
+ "com.mtmtunnel.lite": {
+  "dev": "tmtunnel",
+  "rating": 4.2,
+  "ratings": 55120,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "MTM Tunnel provide fast and reliable service"
+ },
+ "com.instabridge.android": {
+  "dev": "Instabridge Sweden AB",
+  "rating": 4.17,
+  "ratings": 4170779,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Offline WiFi Hotspot Finder, eSIM, Home Screen Launcher \\u0026 VPN"
+ },
+ "com.holusa.internetblocker.noroot.nowifi": {
+  "dev": "HOLUSA",
+  "rating": null,
+  "ratings": null,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "No Root Firewall \\u0026 Internet Blocker to block internet via WiFi \\u0026 mobile data."
+ },
+ "com.hammersecurity": {
+  "dev": "Cards",
+  "rating": 4.44,
+  "ratings": 174284,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Lost-phone tools, SOS alerts, app locking and location sharing with contacts."
+ },
+ "com.asus.aihome": {
+  "dev": "ASUSTeK Computer inc.",
+  "rating": 4.01,
+  "ratings": 37658,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Manage, Secure and Boost your WiFi network."
+ },
+ "appmania.launcher.jarvis": {
+  "dev": "App Mania Software Development",
+  "rating": 4.59,
+  "ratings": 24747,
+  "cat": "PERSONALIZATION",
+  "price": "0",
+  "desc": "Jarvis Scifi is an epic launcher with futuristic theme and hi-tech wallpaper."
+ },
+ "ai.kaion": {
+  "dev": "KAION",
+  "rating": null,
+  "ratings": null,
+  "cat": "HEALTH_AND_FITNESS",
+  "price": "0",
+  "desc": "Train your mind for real life"
+ },
+ "com.hiddenservices.onionservices": {
+  "dev": "Yasir Saeed",
+  "rating": null,
+  "ratings": null,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Real-time threat intelligence to defend against evolving cyber risks"
+ },
+ "com.yscoco.muzikapp": {
+  "dev": "Maxium Marketing Pte Ltd",
+  "rating": null,
+  "ratings": null,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "You can control settings, ambient, noise cancelling etc in your APP."
+ },
+ "com.nicedayapps.iss_free": {
+  "dev": "VKL Apps",
+  "rating": 4.73,
+  "ratings": 388728,
+  "cat": "EDUCATION",
+  "price": "0",
+  "desc": "Live ISS Earth in HD: tracker, NASA, SpaceX, ESA streams, alerts \\u0026 astronomy"
+ },
+ "com.voice.command.assistant": {
+  "dev": "Aby Studio",
+  "rating": null,
+  "ratings": null,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Setup, control speaker with 1000+ voice commands. Translate with global language"
+ },
+ "com.live.earthmap.streetview.livecam": {
+  "dev": "TarrySoft",
+  "rating": 4.48,
+  "ratings": 134205,
+  "cat": "MAPS_AND_NAVIGATION",
+  "price": "0",
+  "desc": "Lets explore the world\\u0027s famous places by using Live Cams, GPS \\u0026 Satellite View."
+ },
+ "kha.prog.mikrotik": {
+  "dev": "NetShare Softwares",
+  "rating": 4.4,
+  "ratings": 53527,
+  "cat": "COMMUNICATION",
+  "price": "0",
+  "desc": "Share your internet or extends your existing Wifi connection as a WiFi Repeater"
+ },
+ "com.nvidia.geforcenow": {
+  "dev": "NVIDIA",
+  "rating": 2.97,
+  "ratings": 124652,
+  "cat": "ENTERTAINMENT",
+  "price": "0",
+  "desc": "GEFORCE RTX-POWERED CLOUD GAMING POWERED BY STARHUB"
+ },
+ "com.tuya.smartlife": {
+  "dev": "Volcano Technology Limited",
+  "rating": 4.67,
+  "ratings": 1405521,
+  "cat": "LIFESTYLE",
+  "price": "0",
+  "desc": "Manage smart devices, energy use, and family routines with an AI home assistant."
+ },
+ "com.sony.songpal.mdr": {
+  "dev": "Sony Corporation",
+  "rating": 4.63,
+  "ratings": 449821,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Personalize your music experience even more."
+ },
+ "com.microsoft.rdc.androidx": {
+  "dev": "Microsoft Corporation",
+  "rating": 4.04,
+  "ratings": 38278,
+  "cat": "BUSINESS",
+  "price": "0",
+  "desc": "Windows App allows you to connect to remote PCs and virtual apps."
+ },
+ "com.samsung.android.oneconnect": {
+  "dev": "Samsung Electronics Co.,  Ltd.",
+  "rating": 4.66,
+  "ratings": 5857748,
+  "cat": "LIFESTYLE",
+  "price": "0",
+  "desc": "Control your Samsung Smart TVs, appliances, and SmartThings-compatible devices"
+ },
+ "com.google.android.apps.labs.whisk": {
+  "dev": "Google Labs",
+  "rating": 4.19,
+  "ratings": 57793,
+  "cat": "ART_AND_DESIGN",
+  "price": "0",
+  "desc": "Your AI creative studio"
+ },
+ "com.google.android.apps.kids.familylink": {
+  "dev": "Google LLC",
+  "rating": 4.49,
+  "ratings": 5573545,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Guide kids with parental tools in Family Link."
+ },
+ "com.google.android.projection.gearhead": {
+  "dev": "Google LLC",
+  "rating": 4.26,
+  "ratings": 6382934,
+  "cat": "AUTO_AND_VEHICLES",
+  "price": "0",
+  "desc": "Control maps, media and messaging, with Gemini while you drive"
+ },
+ "com.sony.songpal": {
+  "dev": "Sony Corporation",
+  "rating": 4.57,
+  "ratings": 307876,
+  "cat": "MUSIC_AND_AUDIO",
+  "price": "0",
+  "desc": "Control Sony\\u0027s Audio System in your hand"
+ },
+ "com.streamsoftinc.sony360ramobile": {
+  "dev": "StreamSoft Inc",
+  "rating": 4.89,
+  "ratings": 2452,
+  "cat": "MUSIC_AND_AUDIO",
+  "price": "0",
+  "desc": "A revolutionary online platform from Sony and Streamsoft Inc"
+ },
+ "com.aspiro.tidal": {
+  "dev": "TIDAL",
+  "rating": 4.71,
+  "ratings": 396127,
+  "cat": "MUSIC_AND_AUDIO",
+  "price": "0",
+  "desc": "Offline and always ad-free - stream in the highest quality available."
+ }
+}

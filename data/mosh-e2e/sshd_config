@@ -1,0 +1,9 @@
+Port 2222
+ListenAddress 127.0.0.1
+HostKey /data/data/com.termux/files/home/agent-deck/data/mosh-e2e/hostkey
+PidFile /data/data/com.termux/files/home/agent-deck/data/mosh-e2e/sshd.pid
+AuthorizedKeysFile /data/data/com.termux/files/home/agent-deck/data/mosh-e2e/authorized_keys
+PasswordAuthentication no
+PubkeyAuthentication yes
+UsePAM no
+StrictModes no

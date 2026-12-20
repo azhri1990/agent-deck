@@ -1,0 +1,607 @@
+{
+ "hn_top": [
+  {
+   "title": "OpenCode \u2013 Open source AI coding agent",
+   "url": "https://opencode.ai/",
+   "points": 1274,
+   "date": "2026-03-20",
+   "comments": 618
+  },
+  {
+   "title": "OpenCode Hacked: User credentials leaked",
+   "url": "https://twitter.com/opencode/status/2111516673953935833",
+   "points": 977,
+   "date": "2026-10-17",
+   "comments": 185
+  },
+  {
+   "title": "OpenCode 2.0",
+   "url": "https://anoma.ly/notes/opencode-2-0/",
+   "points": 890,
+   "date": "2026-10-14",
+   "comments": 397
+  },
+  {
+   "title": "Claude Code sends 33k tokens before reading the prompt; OpenCode sends 7k",
+   "url": "https://systima.ai/blog/claude-code-vs-opencode-token-overhead",
+   "points": 706,
+   "date": "2026-07-12",
+   "comments": 395
+  },
+  {
+   "title": "OpenCoder: Open Cookbook for Top-Tier Code Large Language Models",
+   "url": "https://opencoder-llm.github.io/",
+   "points": 619,
+   "date": "2024-11-09",
+   "comments": 77
+  },
+  {
+   "title": "Anthropic takes legal action against OpenCode",
+   "url": "https://github.com/anomalyco/opencode/pull/18186",
+   "points": 483,
+   "date": "2026-03-19",
+   "comments": 398
+  },
+  {
+   "title": "Unauthenticated remote code execution in OpenCode",
+   "url": "https://cy.md/opencode-rce/",
+   "points": 432,
+   "date": "2026-01-11",
+   "comments": 142
+  },
+  {
+   "title": "Annoying and alarming things about OpenCode",
+   "url": "https://wren.wtf/shower-thoughts/stop-using-opencode/",
+   "points": 420,
+   "date": "2026-07-20",
+   "comments": 289
+  },
+  {
+   "title": "OpenCode Browse",
+   "url": "https://opencode.ai/product/browse",
+   "points": 338,
+   "date": "2026-11-16",
+   "comments": 223
+  },
+  {
+   "title": "Opencode: AI coding agent, built for the terminal",
+   "url": "https://github.com/sst/opencode",
+   "points": 319,
+   "date": "2025-07-06",
+   "comments": 91
+  },
+  {
+   "title": "Open Code Review \u2013 An AI-powered code review CLI tool",
+   "url": "https://github.com/alibaba/open-code-review",
+   "points": 284,
+   "date": "2026-06-05",
+   "comments": 73
+  },
+  {
+   "title": "Anthropic Explicitly Blocking OpenCode",
+   "url": "https://gist.github.com/R44VC0RP/bd391f6a23185c0fed6c6b5fb2bac50e",
+   "points": 173,
+   "date": "2026-01-15",
+   "comments": 154
+  },
+  {
+   "title": "Google CodeGemma: Open Code Models Based on Gemma [pdf]",
+   "url": "https://storage.googleapis.com/deepmind-media/gemma/codegemma_report.pdf",
+   "points": 162,
+   "date": "2024-04-09",
+   "comments": 26
+  },
+  {
+   "title": "Show HN: Agent-of-empires: OpenCode and Claude Code session manager",
+   "url": "https://github.com/njbrake/agent-of-empires",
+   "points": 118,
+   "date": "2026-01-12",
+   "comments": 44
+  },
+  {
+   "title": "What we learned building 100 API integrations with OpenCode",
+   "url": "https://nango.dev/blog/learned-building-200-api-integrations-with-opencode/",
+   "points": 99,
+   "date": "2026-03-30",
+   "comments": 21
+  },
+  {
+   "title": "Agent-Manager: A Tmux TUI for Running Claude Code, Codex and OpenCode",
+   "url": "https://github.com/YoanWai/agent-manager",
+   "points": 98,
+   "date": "2026-07-30",
+   "comments": 80
+  },
+  {
+   "title": "GitHub Puts Open Code of Conduct on Pause",
+   "url": "https://github.com/todogroup/opencodeofconduct/issues/84",
+   "points": 88,
+   "date": "2015-08-08",
+   "comments": 126
+  },
+  {
+   "title": "DeepSeek costs OpenCode Go user $1.14/day; dual DGX breaks even in 24 years",
+   "url": "https://twitter.com/thdxr/status/2086599224674681242",
+   "points": 67,
+   "date": "2026-08-10",
+   "comments": 63
+  },
+  {
+   "title": "GitHub's Atom Switches from the Open Code of Conduct to the Contributor Convent",
+   "url": "https://github.com/atom/atom/commit/5a24d550628d76e39c401ee5e10e23ecdb65270b#diff-04c6e90faac2675aa89e2176d2eec7d8",
+   "points": 58,
+   "date": "2015-08-11",
+   "comments": 57
+  },
+  {
+   "title": "OpenCode has a security breach last that impacted 1.4% of console users",
+   "url": "https://twitter.com/opencode/status/2111519637049319818",
+   "points": 55,
+   "date": "2026-10-18",
+   "comments": 28
+  },
+  {
+   "title": "Germany Launches Opencode.de",
+   "url": "https://joinup.ec.europa.eu/collection/open-source-observatory-osor/news/germany-launches-opencodede",
+   "points": 54,
+   "date": "2023-06-28",
+   "comments": 12
+  },
+  {
+   "title": "All your OpenCodes belong to us",
+   "url": "https://johncodes.com/archive/2026/01-18-all-your-opencodes/",
+   "points": 43,
+   "date": "2026-01-19",
+   "comments": 13
+  },
+  {
+   "title": "Why the Open Code of Conduct Isn't for Me",
+   "url": "http://dancerscode.com/blog/why-the-open-code-of-conduct-isnt-for-me/",
+   "points": 42,
+   "date": "2015-07-22",
+   "comments": 30
+  },
+  {
+   "title": "Open Code of Conduct",
+   "url": "http://todogroup.org/opencodeofconduct#definitions",
+   "points": 39,
+   "date": "2015-08-03",
+   "comments": 96
+  },
+  {
+   "title": "OpenCode \u2013 Degraded Performance",
+   "url": "https://opencode.ai/status/",
+   "points": 33,
+   "date": "2026-12-16",
+   "comments": 15
+  },
+  {
+   "title": "Openwork \u2013 MIT-Licensed Cowork Alternative Based on OpenCode and Dev-Browser",
+   "url": "https://accomplish.ai/openwork/",
+   "points": 33,
+   "date": "2026-01-14",
+   "comments": 5
+  },
+  {
+   "title": "Setting up OpenCode with Ollama and sbx on Mac",
+   "url": "https://tensorsandtokens.com/posts/opencode-ollama/",
+   "points": 31,
+   "date": "2026-09-11",
+   "comments": 14
+  },
+  {
+   "title": "Wolfram Alpha Open Code \u2013 Computable Notebook",
+   "url": "http://www.wolfram.com/wolframalpha-opencode-tour/",
+   "points": 29,
+   "date": "2017-01-11",
+   "comments": 7
+  },
+  {
+   "title": "Show HN: Gigacode \u2013 Use OpenCode's UI with Claude Code/Codex/Amp",
+   "url": "https://github.com/rivet-dev/sandbox-agent/tree/main/gigacode",
+   "points": 27,
+   "date": "2026-02-06",
+   "comments": 11
+  },
+  {
+   "title": "Show HN: HUD, an open-source minimal terminal UI for ClaudeCode, Codex, OpenCode",
+   "url": "https://github.com/adrida/hud-mode",
+   "points": 26,
+   "date": "2026-08-05",
+   "comments": 1
+  }
+ ],
+ "devto": [
+  {
+   "title": "DeepSeek BYOK vs OpenCode Go: Would $10 Cover 6,058 API Calls?",
+   "url": "https://dev.to/aihubmix/deepseek-byok-vs-opencode-go-would-10-cover-6058-api-calls-efb",
+   "reactions": 0,
+   "comments": 0
+  },
+  {
+   "title": "Context Mode for AI Coding Agents: I Measured 43% Less Peak Context on a Real Repo",
+   "url": "https://dev.to/ishank-dev/context-mode-for-ai-coding-agents-i-measured-43-less-peak-context-on-a-real-repo-neo",
+   "reactions": 2,
+   "comments": 2
+  },
+  {
+   "title": "Finding a Windows Update Bug With the Help of an OpenCode AI Agent",
+   "url": "https://dev.to/stanislav_v_b7742445e6bf6/finding-a-windows-update-bug-with-the-help-of-an-opencode-ai-agent-3j56",
+   "reactions": 1,
+   "comments": 0
+  },
+  {
+   "title": "On 8GB VRAM, Prompt Reading Decided How Fast My Local Coding Agent Was",
+   "url": "https://dev.to/lowvramlab_official/on-8gb-vram-prompt-reading-decided-how-fast-my-local-coding-agent-was-idh",
+   "reactions": 1,
+   "comments": 0
+  },
+  {
+   "title": "Add DeepSeek V4 to OpenCode",
+   "url": "https://dev.to/sunsiyuan/add-deepseek-v4-to-opencode-1h2i",
+   "reactions": 0,
+   "comments": 0
+  },
+  {
+   "title": "OpenCode v2.4.4 Terminal Coding Agent: Benchmark Index & Production",
+   "url": "https://dev.to/pyvrenblog/opencode-v244-terminal-coding-agent-benchmark-index-production-4cgl",
+   "reactions": 0,
+   "comments": 0
+  },
+  {
+   "title": "A Lead, an Orchestrator and a Cheap Crew: a Multi-Agent Pack for OpenCode",
+   "url": "https://dev.to/azadkshitij/a-lead-an-orchestrator-and-a-cheap-crew-a-multi-agent-pack-for-opencode-hac",
+   "reactions": 1,
+   "comments": 0
+  },
+  {
+   "title": "A Lead, an Orchestrator and a Cheap Crew: a Multi-Agent Pack for OpenCode (Short Version)",
+   "url": "https://dev.to/azadkshitij/a-lead-an-orchestrator-and-a-cheap-crew-a-multi-agent-pack-for-opencode-short-version-2f4l",
+   "reactions": 0,
+   "comments": 0
+  },
+  {
+   "title": "How I run an AI agent on my iPhone and Mac with my OpenCode Go subscription",
+   "url": "https://dev.to/fhewson/how-i-run-an-ai-agent-on-my-iphone-and-mac-with-my-opencode-go-subscription-2khm",
+   "reactions": 0,
+   "comments": 0
+  },
+  {
+   "title": "Running OpenClaw & OpenCode Without Burning Credits: Sticky Prompt Caching + Cheap Heartbeat Model Routing",
+   "url": "https://dev.to/proxystacks/running-openclaw-opencode-without-burning-credits-sticky-prompt-caching-cheap-heartbeat-model-37ij",
+   "reactions": 0,
+   "comments": 0
+  },
+  {
+   "title": "Same Model, 18 Points Better: What an AI Agent Harness Actually Does",
+   "url": "https://dev.to/eristoddle/same-model-18-points-better-what-an-ai-agent-harness-actually-does-3p0i",
+   "reactions": 0,
+   "comments": 0
+  },
+  {
+   "title": "Fake robot test steals data from cryptocurrency users",
+   "url": "https://dev.to/hacksgr/fake-robot-test-steals-data-from-cryptocurrency-users-22p0",
+   "reactions": 0,
+   "comments": 0
+  },
+  {
+   "title": "Fake CAPTCHA prompts Windows to install add-on that can collect data",
+   "url": "https://dev.to/hacksgr/fake-captcha-prompts-windows-to-install-add-on-that-can-collect-data-29bi",
+   "reactions": 0,
+   "comments": 0
+  },
+  {
+   "title": "How to Use OpenCode Desktop on Windows: Build an App Without the Terminal (FREE)",
+   "url": "https://dev.to/thecodestreet/how-to-use-opencode-desktop-on-windows-build-an-app-without-the-terminal-free-46md",
+   "reactions": 0,
+   "comments": 0
+  },
+  {
+   "title": "Setting Up the OpenAI-Compatible Nagiport API in OpenCode",
+   "url": "https://dev.to/kyonhuo/setting-up-the-openai-compatible-nagiport-api-in-opencode-23p2",
+   "reactions": 0,
+   "comments": 0
+  },
+  {
+   "title": "GLM-5.3 Flash on OpenCode and Claude Code: one key, both API surfaces",
+   "url": "https://dev.to/adzkii/glm-53-flash-on-opencode-and-claude-code-one-key-both-api-surfaces-2nim",
+   "reactions": 0,
+   "comments": 0
+  },
+  {
+   "title": "Run a Free Local Coding Agent with OpenCode 2.0",
+   "url": "https://dev.to/dekita/run-a-free-local-coding-agent-with-opencode-20-4hb4",
+   "reactions": 0,
+   "comments": 0
+  },
+  {
+   "title": "Out of Claude Code quota? Finish the feature in OpenCode",
+   "url": "https://dev.to/mnzs/out-of-claude-code-quota-finish-the-feature-in-opencode-25f3",
+   "reactions": 0,
+   "comments": 0
+  },
+  {
+   "title": "OpenCode with multiple repositories: references vs worktrees",
+   "url": "https://dev.to/mnzs/opencode-with-multiple-repositories-references-vs-worktrees-4ne",
+   "reactions": 0,
+   "comments": 0
+  },
+  {
+   "title": "Building Sloppy, an AI Desktop Companion",
+   "url": "https://dev.to/shahriarhaqueabir/building-sloppy-an-ai-desktop-companion-17pm",
+   "reactions": 0,
+   "comments": 0
+  },
+  {
+   "title": "How I Set Up OpenCode: A Real Agent OS (Config, Skills, MCPs, Memory)",
+   "url": "https://dev.to/shahriarhaqueabir/how-i-set-up-opencode-a-real-agent-os-config-skills-mcps-memory-2h60",
+   "reactions": 0,
+   "comments": 0
+  },
+  {
+   "title": "Vercel Board Hands-On: Open-Source Message Board Where Coding Agents Claim Tasks and Ask for Approval",
+   "url": "https://dev.to/ishank-dev/vercel-board-hands-on-open-source-message-board-where-coding-agents-claim-tasks-and-ask-for-2ikh",
+   "reactions": 0,
+   "comments": 0
+  },
+  {
+   "title": "In OpenCode, denying only the edit permission did not stop file writes",
+   "url": "https://dev.to/matsumotory/in-opencode-denying-only-the-edit-permission-did-not-stop-file-writes-3bkk",
+   "reactions": 0,
+   "comments": 1
+  },
+  {
+   "title": "OpenCode vs Claude Code: same model, headless",
+   "url": "https://dev.to/xqliu/opencode-vs-claude-code-same-model-headless-2i0m",
+   "reactions": 0,
+   "comments": 0
+  },
+  {
+   "title": "OpenCode + Ollama does nothing? It's the 4,096-token context",
+   "url": "https://dev.to/davidrscout/opencode-ollama-does-nothing-its-the-4096-token-context-4fkd",
+   "reactions": 0,
+   "comments": 0
+  },
+  {
+   "title": "opencode-plugin-memory 0.7.0: memory that follows you across repos",
+   "url": "https://dev.to/antonio_zhu_e726fd856cd86/opencode-plugin-memory-070-memory-that-follows-you-across-repos-26k6",
+   "reactions": 0,
+   "comments": 0
+  },
+  {
+   "title": "How to Use Graphify: Code Knowledge Graph Guide",
+   "url": "https://dev.to/f9xrteam/how-to-use-graphify-code-knowledge-graph-guide-33ib",
+   "reactions": 0,
+   "comments": 0
+  },
+  {
+   "title": "How to Connect Hevy to Your OpenCode Agent (Using the Hevy API)",
+   "url": "https://dev.to/amzar96/how-to-connect-hevy-to-your-opencode-agent-using-the-hevy-api-ai7",
+   "reactions": 0,
+   "comments": 0
+  },
+  {
+   "title": "spov: OpenCode in disposable Modal sandboxes",
+   "url": "https://dev.to/jimutt/spov-opencode-in-disposable-modal-sandboxes-40ib",
+   "reactions": 0,
+   "comments": 0
+  },
+  {
+   "title": "Is Claude Code free? How to start vibe coding for free in November 2026 (no card, no account needed)",
+   "url": "https://dev.to/roidayan/is-claude-code-free-how-to-start-vibe-coding-for-free-in-november-2026-no-card-no-account-needed-4g7c",
+   "reactions": 0,
+   "comments": 0
+  }
+ ],
+ "pypi": [
+  {
+   "name": "opencode-ai",
+   "version": "0.1.0a36",
+   "summary": "The official Python library for the opencode API",
+   "home": "https://pypi.org/project/opencode-ai/",
+   "requires_python": ">=3.8"
+  },
+  {
+   "name": "opencode-sdk",
+   "version": "0.2.0",
+   "summary": "Python client for opencode server API",
+   "home": "https://pypi.org/project/opencode-sdk/",
+   "requires_python": ">=3.10"
+  }
+ ],
+ "docs": {
+  "formatters": {
+   "url": "https://opencode.ai/docs/formatters",
+   "status": 200,
+   "len": 80311,
+   "snippet": "Formatters | OpenCode Skip to content Docs Overview CLI Build Console V1 Docs [ ] Formatters [ ] Intro [ ] Config [ ] Migrate from V1 [ ] Enterprise [ ] Troubleshooting Configure [ ] Agents [ ] Models [ ] Skills [ ] Themes [ ] Commands [ ] Plugins [ ] Providers [ ] Web search [ ] Network [ ] Snapshots [ ] Compaction [ ] Formatters [ ] References [ ] Attachments [ ] Tools [ ] MCP servers [ ] Permissions [ ] Policies [ ] Instructions [ ] Warming Enable Enable Built-ins Customize Commands Matching Disable Formatters OpenCode can format files after its write , edit , or patch tools change them. Formatters are disabled by default, so enable them in your configuration: opencode.jsonc Copy Copied Failed { \"$schema\" : \"https://opencode.ai/config.json\" , \"formatter\" : true , } Enable Set formatter to true to enable every built-in formatter. OpenCode runs a built-in only when its executable and an"
+  },
+  "config": {
+   "url": "https://opencode.ai/docs/config",
+   "status": 200,
+   "len": 156665,
+   "snippet": "Config | OpenCode Skip to content Docs Overview CLI Build Console V1 Docs [ ] Config [ ] Intro [ ] Config [ ] Migrate from V1 [ ] Enterprise [ ] Troubleshooting Configure [ ] Agents [ ] Models [ ] Skills [ ] Themes [ ] Commands [ ] Plugins [ ] Providers [ ] Web search [ ] Network [ ] Snapshots [ ] Compaction [ ] Formatters [ ] References [ ] Attachments [ ] Tools [ ] MCP servers [ ] Permissions [ ] Policies [ ] Instructions [ ] Warming Format Format Locations Schema Shell Model Agent Updates Username Permissions Policies Agents Snapshots Watcher Formatter Media Output Search MCP Compaction Warming Skills Commands Instructions References Worktrees Plugins Providers Variables Env vars Files Experimental Todos Subagent depth Image generation Video generation Location idle timeout Deprecated policies Config Create opencode.jsonc in your project to configure OpenCode. Add the schema for edito"
+  },
+  "mcp": {
+   "url": "https://opencode.ai/docs/mcp-servers",
+   "status": 200,
+   "len": 146654,
+   "snippet": "MCP servers | OpenCode Skip to content Docs Overview CLI Build Console V1 Docs [ ] MCP servers [ ] Intro [ ] Config [ ] Migrate from V1 [ ] Enterprise [ ] Troubleshooting Configure [ ] Agents [ ] Models [ ] Skills [ ] Themes [ ] Commands [ ] Plugins [ ] Providers [ ] Web search [ ] Network [ ] Snapshots [ ] Compaction [ ] Formatters [ ] References [ ] Attachments [ ] Tools [ ] MCP servers [ ] Permissions [ ] Policies [ ] Instructions [ ] Warming Setup Setup Config Local Remote OAuth Browser on another machine Client registration Pre-registered clients Timeouts Protocol version Shared connections Names Permissions Resources Server instructions Input requests Context Management MCP servers OpenCode connects to Model Context Protocol servers and exposes capabilities such as tools, prompts, resources, and instructions. MCP tools consume model context, so add only the servers you need. Setup "
+  },
+  "plugins": {
+   "url": "https://opencode.ai/docs/build/plugins",
+   "status": 200,
+   "len": 57816,
+   "snippet": "Building plugins | OpenCode Skip to content Docs Overview CLI Build Console V1 Docs [ ] Overview [ ] Intro Plugins [ ] Overview [ ] Server [ ] TUI [ ] GUI [ ] RPC [ ] Migrate from V1 Client [ ] JavaScript SDK [ ] Overview [ ] Cloudflare AI [ ] Overview [ ] Rust Effect [ ] Plugins [ ] RPC [ ] Client [ ] SDK [ ] AI Server [ ] API Parts Parts Load Publish Building plugins Plugins modify OpenCode\u2019s behavior and add new features. A plugin is one package with a server part, a TUI part, a GUI part, or any combination. .opencode/plugins/example/index.ts Copy Copied Failed import { Plugin } from \"@opencode/plugin\" export default Plugin .define ({ id : \"example\" , async setup (ctx) { await ctx . storage .set ( \"loaded\" , true ) } , }) Migrating an existing OpenCode 1 plugin? Follow the V1 plugin migration guide . Parts Each part is an export of the package. Every part\u2019s SDK comes from the one @ope"
+  },
+  "llms": {
+   "url": "https://opencode.ai/docs/llms.txt",
+   "status": 200,
+   "len": 4773,
+   "snippet": "# OpenCode V2 Documentation > Official documentation for using, configuring, and building with OpenCode V2. ## Docs - [Intro](https://opencode.ai/docs/) - [Config](https://opencode.ai/docs/config/) - [Migrate from V1](https://opencode.ai/docs/migrate-v1/) - [Enterprise](https://opencode.ai/docs/enterprise/) - [Troubleshooting](https://opencode.ai/docs/troubleshooting/) ### Configure - [Agents](https://opencode.ai/docs/agents/) - [Models](https://opencode.ai/docs/models/) - [Skills](https://opencode.ai/docs/skills/) - [Themes](https://opencode.ai/docs/themes/) - [Commands](https://opencode.ai/docs/commands/) - [Plugins](https://opencode.ai/docs/plugins/) - [Providers](https://opencode.ai/docs/providers/) - [Web search](https://opencode.ai/docs/websearch/) - [Network](https://opencode.ai/docs/network/) - [Snapshots](https://opencode.ai/docs/snapshots/) - [Compaction](https://opencode.ai/do"
+  },
+  "agents": {
+   "url": "https://opencode.ai/docs/agents",
+   "status": 200,
+   "len": 102560,
+   "snippet": "Agents | OpenCode Skip to content Docs Overview CLI Build Console V1 Docs [ ] Agents [ ] Intro [ ] Config [ ] Migrate from V1 [ ] Enterprise [ ] Troubleshooting Configure [ ] Agents [ ] Models [ ] Skills [ ] Themes [ ] Commands [ ] Plugins [ ] Providers [ ] Web search [ ] Network [ ] Snapshots [ ] Compaction [ ] Formatters [ ] References [ ] Attachments [ ] Tools [ ] MCP servers [ ] Permissions [ ] Policies [ ] Instructions [ ] Warming Locations Locations Formats Markdown JSONC Selection Modes Built-ins Merging Options Description Mode Model System Permissions Steps Hidden Color Disabled Request Agents Create a Markdown file to add a reusable agent. This example adds a read-only reviewer that the main agent can launch for code reviews: .opencode/agents/reviewer.md Copy Copied Failed --- description : Reviews changes for correctness and regressions mode : subagent model : anthropic/claude"
+  },
+  "skills": {
+   "url": "https://opencode.ai/docs/skills",
+   "status": 200,
+   "len": 81064,
+   "snippet": "Skills | OpenCode Skip to content Docs Overview CLI Build Console V1 Docs [ ] Skills [ ] Intro [ ] Config [ ] Migrate from V1 [ ] Enterprise [ ] Troubleshooting Configure [ ] Agents [ ] Models [ ] Skills [ ] Themes [ ] Commands [ ] Plugins [ ] Providers [ ] Web search [ ] Network [ ] Snapshots [ ] Compaction [ ] Formatters [ ] References [ ] Attachments [ ] Tools [ ] MCP servers [ ] Permissions [ ] Policies [ ] Instructions [ ] Warming Create Create Discovery Sources Catalogs Frontmatter IDs Precedence Loading Permissions MCP skills Troubleshooting Skills Create a skill to give an agent reusable instructions for a specific task. Put a SKILL.md file in .opencode/skills/&lt;skill-id> and describe when to use it in description . .opencode/skills/git-release/SKILL.md Copy Copied Failed --- name : Git Release description : Prepare release notes, version bumps, and GitHub releases --- ## Workf"
+  },
+  "lsp": {
+   "url": "https://opencode.ai/docs/lsp",
+   "status": 200,
+   "len": 67669,
+   "snippet": "LSP Servers | OpenCode V1 Skip to content Docs Overview CLI Build Console V1 Docs [ ] LSP Servers [ ] Intro [ ] Config [ ] Providers [ ] Network [ ] Enterprise [ ] Troubleshooting [ ] Windows Usage [ ] Go [ ] TUI [ ] CLI [ ] Web [ ] IDE [ ] Console [ ] GitHub [ ] GitLab Configure [ ] Tools [ ] Rules [ ] Agents [ ] Models [ ] Themes [ ] Keybinds [ ] Commands [ ] Formatters [ ] Permissions [ ] Policies [ ] LSP Servers [ ] MCP servers [ ] ACP Support [ ] Agent Skills [ ] References [ ] Custom Tools Develop [ ] SDK [ ] Server [ ] Plugins [ ] Ecosystem Built-in Built-in How It Works Best Practices Configure Environment variables Initialization options Disabling LSP servers Custom LSP servers Additional Information PHP Intelephense V1 You're viewing a previous version of the docs. Switch to latest LSP Servers OpenCode can integrate with Language Server Protocol (LSP) servers to use diagnostics"
+  },
+  "opencodeskills": {
+   "url": "https://opencodeskills.dev",
+   "status": 200,
+   "len": 291302,
+   "snippet": "OpenCode Skills: 496 Free Skills Marketplace (Dec 2026) Skip to content \ud83c\udf84 Christmas sale 30% off every Pro skill \u00b7 all 60 for $16.99 $24.29 Ends in Sun, Dec 27, 12:00 AM UTC Get the deal \u2192 OpenCode Skills 01 Skills 496 skills in 18 categories \u2192 02 Best Skills The most-visited skills this month, with install commands \u2192 03 Request a Skill Ask for free, or pay what you want to have it built first \u2192 More 04 Guides How skills work, from install to writing your own \u2192 05 Catalog Load every skill from opencode.json, nothing to download \u2192 06 Plugins OpenCode plugins worth installing, with install lines \u2192 07 MCP Servers Add MCP servers to OpenCode, with ready configs \u2192 08 About Who runs the directory, and how \u2192 Pro Skills that check their own work Search skills / Theme 496 free skills \u00b7 18 categories \u00b7 MIT \u2192 OpenCode skills: give your agent repeatable workflows. OpenCode skills are folders with a "
+  },
+  "fyi": {
+   "url": "https://opencode.fyi",
+   "status": 200,
+   "len": 21770,
+   "snippet": "opencode map \u2014 The unofficial guide to the opencode ecosystem, tracked release by release opencode -map plugins.md mcp.md map.md news.md guides.md stats.md about.md \u4e2d\u6587 anomalyco/opencode [menu] plugins.md mcp.md map.md news.md guides.md stats.md about.md The whole opencode ecosystem, laid out side by side. An unofficial practical guide to opencode \u2014 releases decoded, plugins and providers catalogued, workflows documented. Every number is a build-time snapshot from the GitHub and npm APIs. Open the map \u2192 Get opencode running terminal \u2014 opencode # install $ npm i -g opencode-ai # configure providers $ opencode auth login # run $ opencode \"fix the failing tests\" \u258a ## Start where you are \u25b8 Just installed opencode \u2192 First-run basics: auth, providers, everyday commands. \u25b8 Here for plugins \u2192 The plugin shelf \u2014 every catalogued plugin grouped by job, with install lines. \u25b8 Wiring in MCP servers \u2192"
+  }
+ },
+ "doc_tokens": {
+  "pyright": [
+   {
+    "src": "lsp",
+    "ctx": "lint dependency in project php intelephense .php Auto-installs for PHP projects prisma .prisma prisma command available pyright .py, .pyi pyright dependency installed razor .razor, .cshtml .NET SDK and VS Code C# extension installed ruby-lsp (rubocop) .rb, .rake, .gemspec, .ru ruby and gem commands available rust .rs rust-analyzer command"
+   }
+  ],
+  "gopls": [
+   {
+    "src": "lsp",
+    "ctx": " eslint dependency in project fsharp .fs, .fsi, .fsx, .fsscript .NET SDK installed gleam .gleam gleam command available gopls .go go command available haskell-language-server .hs, .lhs haskell-language-server-wrapper command available jdtls .java Java SDK (version 21+) installed julials .jl julia and LanguageServer.jl installed kotlin-ls "
+   }
+  ],
+  "rust-analyzer": [
+   {
+    "src": "lsp",
+    "ctx": "nd VS Code C# extension installed ruby-lsp (rubocop) .rb, .rake, .gemspec, .ru ruby and gem commands available rust .rs rust-analyzer command available sourcekit-lsp .swift, .objc, .objcpp swift installed ( xcode on macOS) svelte .svelte Auto-installs for Svelte projects terraform .tf, .tfvars Auto-installs from GitHub releases tinymist ."
+   }
+  ],
+  "clangd": [
+   {
+    "src": "lsp",
+    "ctx": "quirements astro .astro Auto-installs for Astro projects bash .sh, .bash, .zsh, .ksh Auto-installs bash-language-server clangd .c, .cpp, .cc, .cxx, .c++, .h, .hpp, .hh, .hxx, .h++ Auto-installs for C/C++ projects csharp .cs, .csx .NET SDK installed clojure-lsp .clj, .cljs, .cljc, .edn clojure-lsp command available dart .dart dart command "
+   }
+  ],
+  "yaml-language-server": [
+   {
+    "src": "lsp",
+    "ctx": ".cts typescript dependency in project vue .vue Auto-installs for Vue projects yaml-ls .yaml, .yml Auto-installs Red Hat yaml-language-server zls .zig, .zon zig command available LSP is disabled by default. When enabled, servers start when one of the above file extensions is detected and the requirements are met. Note You can disable autom"
+   }
+  ],
+  "deno": [
+   {
+    "src": "lsp",
+    "ctx": ".NET SDK installed clojure-lsp .clj, .cljs, .cljc, .edn clojure-lsp command available dart .dart dart command available deno .ts, .tsx, .js, .jsx, .mjs deno command available (auto-detects deno.json/deno.jsonc) elixir-ls .ex, .exs elixir command available eslint .ts, .tsx, .js, .jsx, .mjs, .cjs, .mts, .cts, .vue eslint dependency in proje"
+   }
+  ],
+  "eslint": [
+   {
+    "src": "lsp",
+    "ctx": ".js, .jsx, .mjs deno command available (auto-detects deno.json/deno.jsonc) elixir-ls .ex, .exs elixir command available eslint .ts, .tsx, .js, .jsx, .mjs, .cjs, .mts, .cts, .vue eslint dependency in project fsharp .fs, .fsi, .fsx, .fsscript .NET SDK installed gleam .gleam gleam command available gopls .go go command available haskell-lang"
+   }
+  ],
+  "prettier": [
+   {
+    "src": "formatters",
+    "ctx": ", .neex , .sface mix command oxfmt .js , .jsx , .mjs , .cjs , .ts , .tsx , .mts , .cts oxfmt dependency in package.json prettier .js , .jsx , .mjs , .cjs , .ts , .tsx , .mts , .cts , .html , .htm , .css , .scss , .sass , .less , .vue , .svelte , .json , .jsonc , .yaml , .yml , .toml , .xml , .md , .mdx , .graphql , .gql prettier dependenc"
+   }
+  ],
+  "biome": [
+   {
+    "src": "formatters",
+    "ctx": "velte , .json , .jsonc , .yaml , .yml , .toml , .xml , .md , .mdx , .graphql , .gql prettier dependency in package.json biome Same extensions as prettier above biome.json or biome.jsonc and an installed @biomejs/biome binary zig .zig , .zon zig command clang-format .c , .cc , .cpp , .cxx , .c++ , .h , .hh , .hpp , .hxx , .h++ , .ino , .C "
+   }
+  ],
+  "ruff": [
+   {
+    "src": "formatters",
+    "ctx": " .h , .hh , .hpp , .hxx , .h++ , .ino , .C , .H clang-format command and .clang-format ktlint .kt , .kts ktlint command ruff .py , .pyi ruff command and a Ruff config or dependency declaration air .R air command that identifies itself as the R formatter uv .py , .pyi uv command with uv format support rubocop .rb , .rake , .gemspec , .ru r"
+   }
+  ],
+  "gofmt": [
+   {
+    "src": "formatters",
+    "ctx": "named command to be available; definitions with extra detection rules list them below. Formatter Extensions Requirement gofmt .go gofmt command mix .ex , .exs , .eex , .heex , .leex , .neex , .sface mix command oxfmt .js , .jsx , .mjs , .cjs , .ts , .tsx , .mts , .cts oxfmt dependency in package.json prettier .js , .jsx , .mjs , .cjs , .t"
+   }
+  ],
+  "rustfmt": [
+   {
+    "src": "formatters",
+    "ctx": "exindent .tex latexindent command gleam .gleam gleam command shfmt .sh , .bash shfmt command nixfmt .nix nixfmt command rustfmt .rs rustfmt command pint .php laravel/pint in composer.json ormolu .hs ormolu command cljfmt .clj , .cljs , .cljc , .edn cljfmt command dfmt .d dfmt command For example, enabling built-ins lets OpenCode discover "
+   }
+  ],
+  "shfmt": [
+   {
+    "src": "formatters",
+    "ctx": " .ocamlformat terraform .tf , .tfvars terraform command latexindent .tex latexindent command gleam .gleam gleam command shfmt .sh , .bash shfmt command nixfmt .nix nixfmt command rustfmt .rs rustfmt command pint .php laravel/pint in composer.json ormolu .hs ormolu command cljfmt .clj , .cljs , .cljc , .edn cljfmt command dfmt .d dfmt comm"
+   }
+  ],
+  "bash-language-server": [
+   {
+    "src": "lsp",
+    "ctx": " Server Extensions Requirements astro .astro Auto-installs for Astro projects bash .sh, .bash, .zsh, .ksh Auto-installs bash-language-server clangd .c, .cpp, .cc, .cxx, .c++, .h, .hpp, .hh, .hxx, .h++ Auto-installs for C/C++ projects csharp .cs, .csx .NET SDK installed clojure-lsp .clj, .cljs, .cljc, .edn clojure-lsp command available dar"
+   }
+  ],
+  "intelephense": [
+   {
+    "src": "lsp",
+    "ctx": "figure Environment variables Initialization options Disabling LSP servers Custom LSP servers Additional Information PHP Intelephense V1 You're viewing a previous version of the docs. Switch to latest LSP Servers OpenCode can integrate with Language Server Protocol (LSP) servers to use diagnostics as feedback for the agent. Built-in OpenCo"
+   }
+  ],
+  "jdtls": [
+   {
+    "src": "lsp",
+    "ctx": "able gopls .go go command available haskell-language-server .hs, .lhs haskell-language-server-wrapper command available jdtls .java Java SDK (version 21+) installed julials .jl julia and LanguageServer.jl installed kotlin-ls .kt, .kts Auto-installs for Kotlin projects lua-ls .lua Auto-installs for Lua projects nixd .nix nixd command avail"
+   }
+  ]
+ },
+ "local": {
+  "opencode": "opencode v2.6.3\nv26.15.0\n12.2.3",
+  "which": {
+   "pyright": "/data/data/com.termux/files/usr/bin/pyright",
+   "pylsp": "",
+   "gopls": "/data/data/com.termux/files/home/bin/gopls",
+   "rust-analyzer": "/data/data/com.termux/files/usr/bin/rust-analyzer",
+   "clangd": "/data/data/com.termux/files/usr/bin/clangd",
+   "lua-language-server": "/data/data/com.termux/files/usr/bin/lua-language-server",
+   "texlab": "",
+   "marksman": "",
+   "yaml-language-server": "/data/data/com.termux/files/usr/bin/yaml-language-server",
+   "tailwindcss-language-server": "",
+   "typescript-language-server": "/data/data/com.termux/files/usr/bin/typescript-language-server",
+   "eslint": "",
+   "prettier": "",
+   "biome": "/data/data/com.termux/files/usr/bin/biome",
+   "ruff": "/data/data/com.termux/files/usr/bin/ruff",
+   "gofmt": "/data/data/com.termux/files/usr/bin/gofmt",
+   "rustfmt": "/data/data/com.termux/files/usr/bin/rustfmt",
+   "shfmt": "/data/data/com.termux/files/usr/bin/shfmt",
+   "stylua": "/data/data/com.termux/files/home/bin/stylua",
+   "deno": "/data/data/com.termux/files/usr/bin/deno",
+   "terraform-ls": "",
+   "bash-language-server": "/data/data/com.termux/files/usr/bin/bash-language-server",
+   "dockerfile-language-server-nodejs": "",
+   "vscode-json-language-server": "/data/data/com.termux/files/usr/bin/vscode-json-language-server",
+   "go": "/data/data/com.termux/files/usr/bin/go",
+   "cargo": "/data/data/com.termux/files/usr/bin/cargo",
+   "rustc": "/data/data/com.termux/files/usr/bin/rustc",
+   "clang": "/data/data/com.termux/files/usr/bin/clang",
+   "lua-ls": ""
+  },
+  "apt_policy": "gopls:\n  Installed: (none)\n  Candidate: 0.25.0\n  Version table:\n     0.25.0 500\n        500 https://is.mirror.flokinet.net/termux/termux-main stable/main aarch64 Packages\n     0.15.0 500\n        500 https://tur.kcubeterm.com tur-packages/tur aarch64 Packages\nrust-analyzer:\n  Installed: 20261214\n  Candidate: 20261214\n  Version table:\n *** 20261214 500\n        500 https://is.mirror.flokinet.net/termux/termux-main stable/main aarch64 Packages\n        100 /data/data/com.termux/files/usr/var/lib/dpkg/status\nclangd:\n  Installed: (none)\n  Candidate: (none)\n  Version table:\nclang:\n  Installed: 21.1.8-3\n  Candidate: 21.1.8-3\n  Version table:\n *** 21.1.8-3 500\n        500 https://is.mirror.flokinet.net/termux/termux-main stable/main aarch64 Packages\n        100 /data/data/com.termux/files/usr/var/lib/dpkg/status\ntexlab:\n  Installed: (none)\n  Candidate: 5.26.0\n  Version table:\n     5.26.0 500\n        500 https://is.mirror.flokinet.net/termux/termux-main stable/main aarch64 Packages\nmarksman:\n  Installed: (none)\n  Candidate: 2026.12.18\n  Version table:\n     2026.12.18 500\n        500 https://is.mirror.flokinet.net/termux/termux-main stable/main aarch64 Packages\nlua-language-server:\n  Installed: 3.19.4\n  Candidate: 3.19.4\n  Version table:\n *** 3.19.4 500\n        500 https://is.mirror.flokinet.net/termux/termux-main stable/main aarch64 Packages\n        100 /data/data/com.termux/files/usr/var/lib/dpkg/status\ndeno:\n  Installed: 1:2.9.9\n  Candidate: 1:2.9.9\n  Version table:\n *** 1:2.9.9 500\n        500 https://is.mirror.flokinet.net/termux/termux-main stable/main aarch64 Packages\n        100 /data/data/com.termux/files/usr/var/lib/dpkg/status\nruff:\n  Installed: 0.17.8\n  Candidate: 0.17.8\n  Version table:\n *** 0.17.8 500\n        500 https://is.mirror.flokinet.net/termux/termux-main stable/main aarch64 Packages\n        100 /data/data/com.termux/files/usr/var/lib/dpkg/status\nshfmt:\n  Installed: 3.15.0\n  Candidate: 3.15.0\n  Version table:\n *** 3.15.0 500\n        500 https://is.mirror.flokinet.net/termux/termux-main stable/main aarch64 Packages\n        100 /data/data/com.termux/files/usr/var/lib/dpkg/status\nstylua:\n  Installed: (none)\n  Candidate: 2.7.0\n  Version table:\n     2.7.0 500\n        500 https://is.mirror.flokinet.net/termux/termux-main stable/main aarch64 Packages\nneovim:\n  Installed: 0.13.0-1\n  Candidate: 0.13.0-1\n  Version table:\n *** 0.13.0-1 500\n        500 https://is.mirror.flokinet.net/termux/termux-main stable/main aarch64 Packages\n        100 /data/data/com.termux/files/usr/var/lib/dpkg/status\nnodejs:\n  Installed: 26.15.0-1\n  Candidate: 26.15.1\n  Version table:\n     26.15.1 500\n        500 https://is.mirror.flokinet.net/termux/termux-main stable/main aarch64 Packages\n *** 26.15.0-1 100\n        100 /data/data/com.termux/files/usr/var/lib/dpkg/status\nnpm:\n  Installed: 12.2.3\n  Candidate: 12.2.3\n  Version table:\n *** 12.2.3 500\n        500 https://is.mirror.flokinet.net/termux/termux-main stable/main aarch64 Packages\n        100 /data/data/com.termux/files/usr/var/lib/dpkg/status"
+ }
+}

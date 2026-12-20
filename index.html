@@ -1,0 +1,2521 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0f14">
+<meta name="color-scheme" content="dark light">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" href="/icon.svg">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<title>Agent Deck</title>
+<style>
+:root{--bg:#060a0f;--bg2:#0a121c;--panel:#101a26;--panel2:#16222f;--glass:rgba(16,26,38,.72);--glass2:rgba(22,34,47,.6);--line:rgba(139,171,207,.16);--line2:rgba(139,171,207,.32);--text:#e9eff6;--dim:#93a3b4;--accent:#7ee787;--accent2:#58a6ff;--accent3:#d2a8ff;--warn:#f2cc60;--bad:#ff7b72;--glow:rgba(126,231,135,.28);--r:16px;--r-sm:11px;--s1:4px;--s2:8px;--s3:12px;--s4:16px;--nav-h:68px}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;overflow-x:clip}
+body{background:var(--bg);color:var(--text);font:15px/1.52 ui-sans-system,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overscroll-behavior-y:none;display:flex;flex-direction:column;height:100dvh;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+body::before{content:"";position:fixed;inset:-22% -18% auto -18%;height:64%;z-index:0;pointer-events:none;background:radial-gradient(520px 320px at 18% 8%,rgba(88,166,255,.20),transparent 68%),radial-gradient(560px 340px at 82% 0%,rgba(126,231,135,.15),transparent 68%),radial-gradient(460px 300px at 55% 28%,rgba(210,168,255,.12),transparent 70%);filter:blur(6px);animation:auroraDrift 16s ease-in-out infinite alternate}
+@keyframes auroraDrift{from{transform:translate3d(-2%,0,0) scale(1)}to{transform:translate3d(2.5%,1.5%,0) scale(1.06)}}
+header,main{position:relative;z-index:1}
+::selection{background:rgba(88,166,255,.35)}
+header{padding:10px 14px 0;background:rgba(7,11,16,.78);backdrop-filter:blur(18px) saturate(1.45);-webkit-backdrop-filter:blur(18px) saturate(1.45);position:sticky;top:0;z-index:30;box-shadow:inset 0 -1px 0 rgba(126,231,135,.06),0 10px 34px rgba(0,0,0,.22)}
+.row{display:flex;align-items:center;gap:var(--s2);flex-wrap:wrap;min-width:0}
+h1{font-size:17px;margin:0;letter-spacing:.5px;font-weight:850}
+h1 span{background:linear-gradient(92deg,var(--accent),var(--accent2) 58%,var(--accent3));-webkit-background-clip:text;background-clip:text;color:transparent}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:11px;padding:4px 10px;border:1px solid var(--line);border-radius:999px;color:var(--dim);background:rgba(255,255,255,.03);white-space:nowrap;transition:color .25s,border-color .25s,box-shadow .25s}
+.pill.ok{color:var(--accent);border-color:rgba(126,231,135,.35);box-shadow:0 0 14px rgba(126,231,135,.10)}
+.pill.ok::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent);animation:pillPulse 2.2s ease-in-out infinite}
+.pill.warn{color:var(--warn);border-color:rgba(242,204,96,.4)}
+.pill.bad{color:var(--bad);border-color:rgba(255,123,114,.45);box-shadow:0 0 14px rgba(255,123,114,.14)}
+.pill.bad::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--bad);animation:pillPulse .9s ease-in-out infinite}
+@keyframes pillPulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.55);opacity:.55}}
+.stats{display:flex;gap:14px;margin-top:7px;font-size:12px;color:var(--dim);overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+.stats::-webkit-scrollbar{display:none}.stats b{color:var(--text);font-weight:750}
+nav{display:flex;gap:4px;padding:8px 10px 0;overflow-x:auto;scrollbar-width:none;width:100%;max-width:880px;margin:0 auto;border-bottom:1px solid var(--line);background:rgba(7,11,16,.55);position:relative;z-index:1}
+nav::-webkit-scrollbar{display:none}
+nav button.tab{flex:1 1 auto;background:transparent;color:var(--dim);border:0;border-radius:10px 10px 0 0;padding:9px 8px;font-weight:720;font-size:13px;white-space:nowrap;min-width:66px;position:relative}
+nav button.tab::after{content:"";position:absolute;left:18%;right:18%;bottom:-1px;height:2px;border-radius:2px;background:linear-gradient(90deg,var(--accent),var(--accent2));transform:scaleX(0);transition:transform .25s cubic-bezier(.2,.8,.3,1)}
+nav button.tab.on{color:var(--text);text-shadow:0 0 18px var(--glow)}
+nav button.tab.on::after{transform:scaleX(1)}
+main{flex:1;display:flex;flex-direction:column;min-height:0;width:100%;max-width:880px;margin:0 auto}
+.view{flex:1;display:none;flex-direction:column;min-height:0}
+.view.on{display:flex;animation:viewIn .3s cubic-bezier(.2,.8,.3,1) both}
+@keyframes viewIn{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
+#log{flex:1;min-height:0;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:10px;-webkit-overflow-scrolling:touch;scroll-behavior:smooth}
+.chattabs{display:flex;gap:6px;padding:8px 12px 0;overflow-x:auto;scrollbar-width:none;align-items:center}
+.chattabs::-webkit-scrollbar{display:none}
+.chattab{font-size:12px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;color:var(--dim);white-space:nowrap;background:var(--glass);cursor:pointer;transition:border-color .2s,color .2s,transform .15s,box-shadow .2s;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.chattab:active{transform:scale(.96)}
+.chattab.on{color:var(--text);border-color:rgba(126,231,135,.55);box-shadow:0 0 16px rgba(126,231,135,.12)}
+.chattab .x{margin-left:6px;color:var(--bad);padding:0 2px}
+.chattab.add{color:var(--accent)}
+.msg{max-width:92%;padding:11px 14px;border-radius:17px;white-space:pre-wrap;word-break:break-word;animation:msgIn .32s cubic-bezier(.2,.8,.3,1) both;line-height:1.55}
+@keyframes msgIn{from{opacity:0;transform:translateY(9px) scale(.985)}to{opacity:1;transform:none}}
+.me{align-self:flex-end;background:linear-gradient(135deg,#1d3a63,#1e4d7a 55%,#173d5e);border:1px solid rgba(88,166,255,.25);border-bottom-right-radius:6px;box-shadow:0 6px 22px rgba(0,0,0,.30)}
+.ai{align-self:flex-start;background:var(--glass);border:1px solid var(--line);border-bottom-left-radius:6px;backdrop-filter:blur(10px) saturate(1.25);-webkit-backdrop-filter:blur(10px) saturate(1.25);box-shadow:0 6px 24px rgba(0,0,0,.22)}
+.ai .tag{display:inline-block;font-size:10px;color:var(--dim);border:1px solid var(--line);padding:2px 8px;border-radius:999px;margin-bottom:6px;margin-right:6px;background:rgba(255,255,255,.03)}
+.ai .tag.local{color:var(--accent);border-color:rgba(126,231,135,.4)}
+.ai .tag.cloud{color:var(--accent2);border-color:rgba(88,166,255,.4)}
+.err{color:var(--bad)}
+.think{display:inline-flex;align-items:center;gap:9px;color:var(--dim);font-size:12px;margin-left:2px}
+.think-orb{width:20px;height:20px;border-radius:50%;flex:none;position:relative;background:radial-gradient(circle at 33% 30%,#e6f4ff 0%,var(--accent2) 26%,#1660b8 58%,#08203f 86%);box-shadow:0 0 14px rgba(88,166,255,.55);animation:orbBreathe 1.05s ease-in-out infinite}
+.think-orb::before{content:"";position:absolute;inset:-5px;border-radius:50%;border:1px dashed rgba(88,166,255,.55);animation:orbSpin 1.5s linear infinite}
+.think-orb::after{content:"";position:absolute;inset:-9px;border-radius:50%;border:1px solid transparent;border-top-color:rgba(126,231,135,.5);animation:orbRev 2.2s linear infinite}
+.think i{width:5px;height:5px;border-radius:50%;background:var(--accent2);animation:thinkDot 1s ease-in-out infinite}
+.think i:nth-child(3){animation-delay:.15s}.think i:nth-child(4){animation-delay:.3s}
+@keyframes thinkDot{0%,100%{transform:translateY(0);opacity:.45}50%{transform:translateY(-4px);opacity:1}}
+.composer{position:sticky;bottom:0;padding:10px 12px calc(10px + env(safe-area-inset-bottom));border-top:1px solid var(--line);background:rgba(7,11,16,.86);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);box-shadow:0 -12px 32px rgba(0,0,0,.20)}
+.bar{display:flex;gap:8px;margin-bottom:8px;align-items:center}
+select,input,textarea,button{font:inherit;color:var(--text);background:rgba(17,26,36,.82);border:1px solid var(--line);border-radius:var(--r-sm);padding:9px 11px;transition:border-color .2s,box-shadow .2s;min-width:0;max-width:100%}
+select:focus-visible,input:focus-visible,textarea:focus-visible,button:focus-visible,a:focus-visible,[tabindex]:focus-visible{outline:2px solid transparent;outline-offset:2px;border-color:var(--accent2);box-shadow:0 0 0 4px rgba(88,166,255,.18),0 0 18px rgba(88,166,255,.12)}
+::placeholder{color:#6d7f92}
+select{flex:1;min-width:0}
+.unlim{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--dim);white-space:nowrap;cursor:pointer;min-height:36px}
+.unlim input{width:17px;height:17px;accent-color:var(--accent);flex:none}
+.inputrow{display:flex;gap:8px;align-items:flex-end}
+textarea{flex:1;resize:none;max-height:124px;min-height:47px;line-height:1.45}
+button{background:linear-gradient(135deg,var(--accent),#5ec46a 70%);color:#05200b;border:0;font-weight:820;padding:10px 17px;cursor:pointer;position:relative;overflow:hidden;transition:transform .12s,filter .2s,opacity .2s;touch-action:manipulation}
+button:hover{filter:brightness(1.07)}
+button:active{transform:scale(.965)}
+button:disabled{opacity:.48;pointer-events:none}
+button.ghost{background:var(--glass2);color:var(--text);border:1px solid var(--line);font-weight:720;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+button.ghost:hover{border-color:var(--line2);filter:none;background:rgba(35,50,70,.75)}
+.ripple{position:absolute;border-radius:50%;background:rgba(255,255,255,.38);transform:scale(0);pointer-events:none;animation:rippleOut .55s ease-out both}
+@keyframes rippleOut{to{transform:scale(2.6);opacity:0}}
+.hint{font-size:11px;color:var(--dim);margin-top:7px;text-align:center}
+.suggest{display:flex;gap:6px;overflow-x:auto;padding:8px 0 0;scrollbar-width:none}
+.suggest::-webkit-scrollbar{display:none}.suggest:empty{display:none}
+.chip{flex:none;font-size:12px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:rgba(126,231,135,.06);color:var(--accent);font-weight:650;cursor:pointer;transition:transform .15s,border-color .2s,background .2s;white-space:nowrap}
+.chip:hover{border-color:var(--accent);background:rgba(126,231,135,.12)}.chip:active{transform:scale(.95)}
+.chip .dot-mini{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--accent);margin-right:6px;box-shadow:0 0 7px var(--glow);animation:pillPulse 2s ease-in-out infinite}
+.chip.route{color:var(--accent2);background:rgba(88,166,255,.07)}.chip.route:hover{border-color:var(--accent2);background:rgba(88,166,255,.14)}
+#mic.rec{border-color:var(--bad);color:var(--bad);animation:orbBreathe .8s ease-in-out infinite}
+.sheet{position:fixed;inset:0;z-index:50;background:rgba(2,6,10,.58);display:flex;align-items:flex-end;animation:fadeIn .2s;backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
+.sheet[hidden]{display:none}
+.sheet-card{width:100%;max-width:880px;margin:0 auto;background:rgba(17,26,36,.94);border:1px solid var(--line2);border-bottom:0;border-radius:20px 20px 0 0;padding:18px 16px calc(16px + env(safe-area-inset-bottom));animation:sheetUp .28s cubic-bezier(.2,.8,.3,1);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 -18px 50px rgba(0,0,0,.45)}
+.sheet-card b{font-size:15px}
+@keyframes sheetUp{from{transform:translateY(44px);opacity:.4}to{transform:none;opacity:1}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+.toast{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translateX(-50%) translateY(12px) scale(.97);background:rgba(17,26,36,.94);color:var(--text);border:1px solid var(--line2);border-radius:13px;padding:10px 17px;font-size:13px;z-index:60;box-shadow:0 12px 36px rgba(0,0,0,.45);opacity:0;transition:opacity .25s,transform .25s cubic-bezier(.2,.8,.3,1);pointer-events:none;max-width:90vw;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.toast.show{opacity:1;transform:translateX(-50%)}
+.insight{align-self:flex-start;font-size:11px;color:var(--dim);border-left:2px solid var(--accent);padding:3px 9px;margin:-2px 0 2px 4px;animation:msgIn .3s both}
+.msg pre.code{margin:8px 0 2px;background:#08111a;border:1px solid var(--line);border-radius:12px;overflow-x:auto;font-size:12px;white-space:pre}
+.msg pre.code code{display:block;padding:10px 12px;font-family:ui-monospace,"SF Mono",Menlo,monospace}
+.msg .codebar{display:flex;justify-content:space-between;align-items:center;padding:5px 10px;border-bottom:1px solid var(--line);color:var(--dim);font-size:10px;text-transform:uppercase;letter-spacing:.6px}
+.msg .codebar button.copy{padding:2px 9px;font-size:10px;text-transform:none;letter-spacing:0}
+.msg code.inline{background:rgba(88,166,255,.13);border:1px solid rgba(88,166,255,.22);border-radius:5px;padding:0 4px;font-family:ui-monospace,monospace;font-size:.92em}
+.msg strong{color:#fff}.msg a.mdlink{color:var(--accent2);text-decoration:underline;word-break:break-all}
+.jump-bottom{position:fixed;right:16px;bottom:calc(158px + env(safe-area-inset-bottom));width:44px;height:44px;border-radius:50%;padding:0;font-size:18px;z-index:15;box-shadow:0 8px 24px rgba(0,0,0,.45);background:var(--glass);color:var(--text);border:1px solid var(--line2);animation:msgIn .2s both;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.msg .copy-msg{display:inline-block;margin-top:7px;font-size:10px;padding:2px 9px;color:var(--dim);background:transparent;border:1px solid var(--line);font-weight:650}
+.msg .ts{display:inline-block;margin-left:8px;font-size:9px;color:var(--dim);opacity:.8}
+.msg .del-msg{display:inline-block;margin-left:4px;font-size:11px;padding:1px 7px;color:var(--bad);background:transparent;border:1px solid var(--line)}
+.pane{flex:1;min-height:0;padding:13px;display:flex;flex-direction:column;gap:9px;overflow-y:auto;-webkit-overflow-scrolling:touch}
+.pane .row{gap:8px}.pane input.path{flex:1;min-width:0}
+.listing{border:1px solid var(--line);border-radius:var(--r-sm);max-height:248px;overflow-y:auto;background:var(--glass2);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.entry{padding:9px 12px;border-bottom:1px solid var(--line);font-size:13px;display:flex;justify-content:space-between;gap:8px;align-items:center;transition:background .15s;min-height:38px}
+.entry:hover{background:rgba(255,255,255,.035)}.entry:last-child{border-bottom:0}
+.entry.dir{color:var(--accent2);cursor:pointer}
+.entry small{color:var(--dim)}
+textarea.editor{min-height:184px;font-family:ui-monospace,"SF Mono",Menlo,monospace;font-size:13px}
+pre.out{background:var(--glass);border:1px solid var(--line);border-radius:var(--r-sm);padding:12px;white-space:pre-wrap;word-break:break-word;min-height:60px;margin:0;font-size:12px;font-family:ui-monospace,"SF Mono",Menlo,monospace}
+.status{font-size:12px;color:var(--dim)}.status b{color:var(--text)}
+.orb{width:29px;height:29px;margin:0 7px 0 2px;border-radius:50%;flex:none;position:relative;background:radial-gradient(circle at 32% 30%,#e2ffe8 0%,var(--accent) 24%,#1c8a4b 56%,#0b3a22 82%);box-shadow:0 0 18px rgba(126,231,135,.38),inset 0 0 11px rgba(255,255,255,.28);transition:box-shadow .4s,filter .4s}
+.orb::before{content:"";position:absolute;inset:-4px;border-radius:50%;border-top:1.5px solid rgba(210,168,255,.55);border-right:1.5px solid transparent;animation:orbRev 5s linear infinite}
+.orb::after{content:"";position:absolute;inset:-8px;border-radius:50%;border:1px dashed rgba(126,231,135,.38);animation:orbSpin 9s linear infinite}
+.orb.thinking{background:radial-gradient(circle at 32% 30%,#d9f0ff 0%,var(--accent2) 26%,#1550a0 60%,#08203f 86%);box-shadow:0 0 26px rgba(88,166,255,.55),inset 0 0 11px rgba(255,255,255,.32);animation:orbBreathe 1.05s ease-in-out infinite}
+.orb.thinking::before{animation-duration:1.1s;border-top-color:rgba(126,231,135,.7)}
+.orb.thinking::after{border-color:rgba(88,166,255,.55);animation-duration:1.4s}
+.orb.alert{background:radial-gradient(circle at 32% 30%,#ffe0dc 0%,var(--bad) 26%,#a02020 60%,#3f0808 86%);box-shadow:0 0 24px rgba(255,123,114,.55);animation:orbBreathe .75s ease-in-out infinite}
+.orb.alert::after{border-color:rgba(255,123,114,.55)}
+.orb.big{width:66px;height:66px}
+.orb.big::after{inset:-10px}
+@keyframes orbSpin{to{transform:rotate(360deg)}}
+@keyframes orbRev{to{transform:rotate(-360deg)}}
+@keyframes orbBreathe{0%,100%{transform:scale(1)}50%{transform:scale(1.09)}}
+.companion-hero{display:flex;gap:15px;align-items:center;padding:8px 2px 4px}
+.companion-hero h2{margin:0;font-size:19px;letter-spacing:.3px}
+.pref-chip{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);font-size:12px;color:var(--text);background:var(--panel);margin:0 6px 6px 0}
+.pref-chip small{color:var(--dim)}
+.rec-card{padding:11px 13px;border-bottom:1px solid var(--line);font-size:13px}
+.rec-card:last-child{border-bottom:0}.rec-card b{display:block;margin-bottom:2px}.rec-card span{color:var(--dim)}
+.health-row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 12px;border-bottom:1px solid var(--line);font-size:13px}
+.health-row:last-child{border-bottom:0}
+.dot{width:9px;height:9px;border-radius:50%;flex:none;display:inline-block}
+.dot.ok{background:var(--accent);box-shadow:0 0 9px var(--glow)}
+.dot.bad{background:var(--bad);box-shadow:0 0 9px rgba(255,123,114,.45)}
+.skeleton{height:15px;border-radius:8px;margin:9px 10px;position:relative;overflow:hidden;background:var(--panel2)}
+.skeleton::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,.09),transparent);transform:translateX(-100%);animation:shimmerTx 1.15s ease-in-out infinite}
+@keyframes shimmerTx{to{transform:translateX(100%)}}
+.spark{display:flex;gap:3px;align-items:flex-end;height:36px;padding:2px 0}
+.spark .bar{flex:1;background:linear-gradient(180deg,var(--accent2),var(--accent));border-radius:4px 4px 0 0;min-height:2px;transition:height .5s cubic-bezier(.2,.8,.3,1);margin:0}
+*{scrollbar-width:thin;scrollbar-color:rgba(139,171,207,.35) transparent}
+::-webkit-scrollbar{width:6px;height:6px}::-webkit-scrollbar-thumb{background:rgba(139,171,207,.3);border-radius:3px}
+@media (max-width:600px){
+header{padding:8px 12px 0}
+nav{position:fixed;left:0;right:0;bottom:0;z-index:40;padding:6px 6px calc(6px + env(safe-area-inset-bottom));background:rgba(7,11,16,.92);border-top:1px solid var(--line);backdrop-filter:blur(20px) saturate(1.5);-webkit-backdrop-filter:blur(20px) saturate(1.5);box-shadow:0 -14px 36px rgba(0,0,0,.38);gap:2px}
+nav button.tab{min-width:0;min-height:52px;border-radius:13px;padding:7px 2px 6px;font-size:10.5px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;line-height:1.15}
+nav button.tab::before{font-size:16px;line-height:1;font-weight:400}
+nav button.tab[data-view="chat"]::before{content:"◉"}
+nav button.tab[data-view="files"]::before{content:"▤"}
+nav button.tab[data-view="remote"]::before{content:"⌁"}
+nav button.tab[data-view="skills"]::before{content:"✦"}
+nav button.tab[data-view="agents"]::before{content:"⬢"}
+nav button.tab[data-view="companion"]::before{content:"◎"}
+nav button.tab::after{display:none}
+nav button.tab.on{background:linear-gradient(180deg,rgba(126,231,135,.16),rgba(88,166,255,.10));color:var(--text);box-shadow:inset 0 0 0 1px rgba(126,231,135,.28)}
+body{padding-bottom:calc(var(--nav-h) + env(safe-area-inset-bottom))}
+.stats{font-size:11px}
+button,select,input,textarea{min-height:44px}
+button.ghost{min-height:44px}
+#theme,#install{min-height:38px}
+.chattab{min-height:38px;display:inline-flex;align-items:center}
+.entry{min-height:44px}
+.msg{max-width:96%}
+.composer{bottom:0;padding:9px 10px calc(9px + env(safe-area-inset-bottom))}
+.jump-bottom{bottom:calc(150px + env(safe-area-inset-bottom))}
+.toast{bottom:calc(var(--nav-h) + 74px + env(safe-area-inset-bottom))}
+.unlim{min-height:44px}
+.pane{padding:11px 11px calc(14px + env(safe-area-inset-bottom))}
+nav{max-width:none;border-bottom:0}
+.msg .copy-msg,.msg .del-msg,.msg .codebar button{min-height:0}
+.composer .bar{flex-wrap:wrap}
+#model{flex:1 1 150px;min-width:138px}
+#modelFilter{flex:0 1 118px}
+.jump-bottom{bottom:calc(198px + env(safe-area-inset-bottom))}
+header .row{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+header .row::-webkit-scrollbar{display:none}
+header .row>*{flex:none}
+}
+@media (prefers-reduced-motion:reduce){
+*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+body::before{animation:none}
+}
+body.light{--bg:#f2f5f9;--bg2:#e8edf4;--panel:#ffffff;--panel2:#eef2f7;--glass:rgba(255,255,255,.78);--glass2:rgba(255,255,255,.62);--line:#d3dce8;--line2:#aebdd2;--text:#16202b;--dim:#5b6a7a;--accent:#178a3c;--accent2:#1a73e8;--accent3:#7c3aed;--warn:#a86a00;--bad:#c5221f;--glow:rgba(23,138,60,.18)}
+body.light::before{background:radial-gradient(520px 320px at 18% 8%,rgba(26,115,232,.16),transparent 68%),radial-gradient(560px 340px at 82% 0%,rgba(23,138,60,.14),transparent 68%),radial-gradient(460px 300px at 55% 28%,rgba(124,58,237,.10),transparent 70%)}
+body.light header{background:rgba(242,245,249,.82)}
+body.light .composer{background:rgba(242,245,249,.88)}
+body.light .me{background:linear-gradient(135deg,#d3e4fb,#bcd4f6);color:#12263f;border-color:rgba(26,115,232,.25)}
+body.light .ai{background:rgba(255,255,255,.9)}
+body.light .msg strong{color:#0b1622}
+body.light nav{background:rgba(242,245,249,.94)}
+body.light .msg pre.code{background:#f6f8fb}
+body.light select,body.light input,body.light textarea{background:rgba(255,255,255,.9)}
+body.light button.ghost{background:rgba(255,255,255,.85)}
+body.light .sheet-card{background:rgba(255,255,255,.96)}
+body.light .toast{background:rgba(255,255,255,.96)}
+
+</style>
+</head>
+<body>
+<header>
+  <div class="row">
+    <h1>Agent <span>Deck</span></h1>
+    <div class="orb" id="orb" title="companion"></div>
+    <span id="pOmni" class="pill">omniroute ?</span>
+    <span id="pLocal" class="pill">local ?</span>
+    <span id="pExtra" class="pill">providers -</span>
+    <span id="pNet" class="pill">online</span>
+    <button class="ghost" id="helpBtn" title="what can I do here?" style="padding:4px 10px;font-size:12px">?</button>
+    <button class="ghost" id="theme" title="toggle theme" style="margin-left:auto;padding:4px 10px;font-size:12px">☾</button>
+    <button class="ghost" id="install" hidden style="padding:4px 10px;font-size:11px">Install</button>
+  </div>
+  <div class="stats" id="stats">
+    <span>v <b id="sVer">-</b></span>
+    <span>models <b id="sModels">-</b></span>
+    <span>local <b id="sLocal">-</b></span>
+    <span>today <b id="sToday">-</b></span>
+    <span>tokens today <b id="sTok">-</b></span>
+  </div>
+</header>
+<!-- nav lives outside <header>: header's backdrop-filter would otherwise become
+     the containing block for the fixed mobile bottom bar -->
+<nav aria-label="views">
+  <button class="tab on" data-view="chat">Chat</button>
+  <button class="tab" data-view="files">Files</button>
+  <button class="tab" data-view="remote">Remote</button>
+  <button class="tab" data-view="skills">Skills</button>
+  <button class="tab" data-view="agents">Agents</button>
+  <button class="tab" data-view="companion">Companion</button>
+</nav>
+<main>
+  <section class="view on" id="view-chat">
+    <div id="chatTabs" class="chattabs"></div>
+    <div class="chattabs" style="padding-top:4px">
+      <input id="histSearch" aria-label="search history" placeholder="search history..." autocomplete="off" style="flex:1;font-size:12px;padding:5px 10px">
+      <button class="ghost" id="exportChat" title="export this chat as markdown" style="font-size:12px;padding:5px 10px">⭳ export</button>
+      <button class="ghost" id="summarizeChat" title="summarize this chat" style="font-size:12px;padding:5px 10px">∑</button>
+      <button class="ghost" id="sysPrompt" title="system prompt for this chat" style="font-size:12px;padding:5px 10px">⚙</button>
+    </div>
+    <div class="chattabs" id="quickPrompts" style="padding-top:4px"></div>
+    <div class="listing" id="histResults" style="display:none;margin:6px 12px 0"></div>
+    <div id="log" aria-live="polite">
+      <div class="msg ai"><span class="tag cloud">agent deck</span>Ready. Streaming replies, cloud → local fallback, and the Files/Remote tabs work against this device.</div>
+    </div>
+    <button class="jump-bottom" id="jumpBottom" hidden title="jump to latest">↓</button>
+    <div class="composer">
+      <div class="bar">
+        <input id="modelFilter" aria-label="filter models" placeholder="filter models" style="max-width:120px" autocomplete="off">
+        <span class="chattab" id="capVision" title="only vision-capable models">vision</span>
+        <span class="chattab" id="capTools" title="only tool-capable models">tools</span>
+        <select id="model" aria-label="model"><option value="auto/best-fast">auto/best-fast</option></select>
+        <button class="ghost" id="favModel" title="pin this model to the top">☆</button>
+        <button class="ghost" id="testModel" title="ping this model">ping</button>
+        <label class="unlim"><input type="checkbox" id="unlim">long replies</label>
+        <label class="unlim"><input type="checkbox" id="keyless">keyless</label>
+      </div>
+      <div class="status" id="modelMeta" style="margin-bottom:6px"></div>
+      <div class="chattabs" id="imgPreview" style="padding-top:4px"></div>
+      <div class="inputrow">
+        <textarea id="prompt" rows="1" aria-label="prompt" placeholder="Ask anything..."></textarea>
+        <button class="ghost" id="attach" title="attach an image">📎</button>
+        <input id="imgInput" type="file" accept="image/*" hidden>
+        <button class="ghost" id="mic" title="voice input">🎤</button>
+        <button class="ghost" id="regen" title="regenerate last reply">↻</button>
+        <button class="ghost" id="stop" title="stop the running reply" hidden>■</button>
+        <button id="send">Send</button>
+      </div>
+      <div class="suggest" id="suggest"></div>
+      <div class="hint"><button class="ghost" id="retry" hidden style="padding:4px 10px;font-size:11px">Retry queued (<span id="qCount">0</span>)</button><button class="ghost" id="clearQueue" hidden title="discard queued requests" style="padding:4px 8px;font-size:11px">×</button> cloud models + local GGUF = effectively unlimited tokens on this device<span id="tokEst"></span></div>
+    </div>
+  </section>
+
+  <section class="view" id="view-files">
+    <div class="pane">
+      <div class="status" id="fsRoot">workspace: -</div>
+      <div class="chattabs" id="fsCrumbs" style="padding-top:4px"></div>
+      <div class="chattabs" id="fsRecent" style="padding-top:4px"></div>
+      <div class="row">
+        <input class="path" id="fsPath" value="." placeholder="path inside workspace">
+        <button class="ghost" id="fsList">List</button>
+        <button class="ghost" id="fsMkdir">＋ folder</button>
+      </div>
+      <div class="row">
+        <input class="path" id="fsQuery" placeholder="search text across the workspace" autocomplete="off">
+        <button class="ghost" id="fsSearchGo">Search</button>
+      </div>
+      <div class="listing" id="fsHits" style="display:none"></div>
+      <div class="listing" id="fsEntries"></div>
+      <div class="row">
+        <input class="path" id="fsFile" placeholder="file to open, e.g. notes.md">
+        <button class="ghost" id="fsOpen">Open</button>
+      </div>
+      <textarea class="editor" id="fsEditor" placeholder="file content..."></textarea>
+      <div class="row">
+        <button id="fsSave">Save</button>
+        <button class="ghost" id="fsDownload">Download</button>
+        <button class="ghost" id="fsToChat">→ chat</button>
+        <input id="fsUpload" type="file" style="flex:1;min-width:0;font-size:12px">
+        <span class="status" id="fsStatus"></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="view" id="view-remote">
+    <div class="pane">
+      <div class="status">ssh runs with BatchMode (no password prompts) - keys must already exist. mosh is installed on this device.</div>
+      <div class="row">
+        <input id="rmAlias" placeholder="alias" style="flex:1">
+        <input id="rmHostName" placeholder="host / ip" style="flex:1">
+        <input id="rmUser" placeholder="user" style="flex:1">
+        <input id="rmPort" type="number" placeholder="port" value="22" style="width:76px">
+      </div>
+      <div class="row">
+        <input id="rmKey" placeholder="private key path (optional)" style="flex:1">
+        <button class="ghost" id="rmSave">Save host</button>
+      </div>
+      <div class="row">
+        <select id="rmSaved" style="flex:1"><option value="">saved hosts...</option></select>
+        <button class="ghost" id="rmRemove">Remove</button>
+      </div>
+      <div class="row">
+        <button class="ghost" id="rmMosh">Mosh command</button>
+        <span class="status" id="rmHostsInfo"></span>
+      </div>
+      <input id="rmHost" placeholder="host (ssh config alias or user@host)">
+      <input id="rmCmd" placeholder="command, e.g. uname -a">
+      <div class="row"><button id="rmRun">Run over SSH</button><span class="status" id="rmStatus"></span></div>
+      <pre class="out" id="rmOut"></pre>
+      <div class="row">
+        <input id="ptyHost" placeholder="host for ssh/mosh (blank = local shell)" style="flex:1">
+        <select id="ptyMode"><option value="ssh">ssh</option><option value="mosh">mosh</option><option value="local">local shell</option></select>
+        <button class="ghost" id="ptyStart">Open terminal</button>
+        <button class="ghost" id="ptyStop">Close</button>
+      </div>
+      <div class="listing" id="ptyList" style="max-height:110px"></div>
+      <div class="row">
+        <input id="ptyCols" type="number" value="80" style="width:76px">
+        <input id="ptyRows" type="number" value="24" style="width:76px">
+        <button class="ghost" id="ptyResize">Resize</button>
+        <button class="ghost" id="ptyReconnect">Reconnect</button>
+      </div>
+      <div class="row" id="ptyKeys">
+        <button class="ghost" data-key="C-c">Ctrl+C</button>
+        <button class="ghost" data-key="C-d">Ctrl+D</button>
+        <button class="ghost" data-key="C-z">Ctrl+Z</button>
+        <button class="ghost" data-key="Tab">Tab</button>
+        <button class="ghost" data-key="Escape">Esc</button>
+        <button class="ghost" data-key="Up">↑</button>
+      </div>
+      <pre class="out" id="ptyOut" style="min-height:160px;max-height:300px;overflow-y:auto"></pre>
+      <div class="row">
+        <input id="ptyInput" placeholder="type a command and press Enter" style="flex:1">
+        <button id="ptySend">Send</button>
+      </div>
+      <div class="row">
+        <select id="scpDir"><option value="push">push</option><option value="pull">pull</option></select>
+        <input id="scpLocal" placeholder="workspace path" style="flex:1">
+        <input id="scpRemote" placeholder="remote path" style="flex:1">
+        <button class="ghost" id="scpGo">Transfer</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="view" id="view-skills">
+    <div class="pane">
+      <input id="skSearch" placeholder="search 98 local skills...">
+      <div class="row" style="padding-top:4px"><button class="ghost" id="skRefresh" style="font-size:12px;padding:4px 10px">↻ refresh skills</button></div>
+      <div class="listing" id="skList"></div>
+      <pre class="out" id="skPreview" style="display:none;max-height:300px;overflow-y:auto"></pre>
+    </div>
+  </section>
+
+  <section class="view" id="view-agents">
+    <div class="pane">
+      <input id="agSearch" placeholder="search OpenCode agents (via /api/oc passthrough)...">
+      <div class="status" id="agStatus"></div>
+      <div class="listing" id="agList"></div>
+      <div class="status">sessions started from Agent Deck</div>
+      <div class="listing" id="agSessions"></div>
+      <div class="status">OpenCode sessions on this server (read-only) <button class="ghost" id="ocRefresh" style="font-size:11px;padding:1px 8px">↻</button></div>
+      <div class="listing" id="ocSessions"></div>
+      <div class="status">session messages (tap a session above)</div>
+      <div class="listing" id="ocMessages"></div>
+      <div class="status">send to session <b id="selSession">-</b></div>
+      <div class="row">
+        <input id="sesPrompt" placeholder="message for the selected session..." style="flex:1;min-width:0">
+        <button class="ghost" id="sesSend">Send</button>
+        <button class="ghost" id="sesStop">Interrupt</button>
+      </div>
+      <div class="row">
+        <input id="sesShellCmd" placeholder="shell command in the session's folder..." style="flex:1;min-width:0">
+        <button class="ghost" id="sesShell">Shell</button>
+      </div>
+      <div class="row">
+        <button class="ghost" id="sesFork">Fork</button>
+        <button class="ghost" id="sesCompact">Compact</button>
+        <span class="status" id="sesLifecycle"></span>
+      </div>
+      <div class="row">
+        <input id="sesModelId" placeholder="model id for the session" style="flex:1;min-width:0">
+        <input id="sesProviderId" placeholder="providerID" value="omniroute-live" style="max-width:140px">
+        <button class="ghost" id="sesSetModel">Set model</button>
+      </div>
+      <div class="status">tool loop - the agent can list/read/write files in the workspace</div>
+      <div class="row">
+        <input id="agPrompt" placeholder="e.g. list the files and summarize hello.txt" style="flex:1;min-width:0">
+        <label class="unlim"><input type="checkbox" id="agApprove">allow writes</label>
+        <button class="ghost" id="agRun">Run</button>
+      </div>
+      <pre class="out" id="agOut"></pre>
+    </div>
+  </section>
+
+  <section class="view" id="view-companion">
+    <div class="pane">
+      <div class="status" id="compBriefing" style="padding:2px 0 6px">-</div>
+      <div class="companion-hero">
+        <div class="orb big" id="orbBig"></div>
+        <div>
+          <h2>Deck Companion</h2>
+          <div class="status">JARVIS-style copilot · mood: <b id="compMood">idle</b> · learns locally, never leaves this device</div>
+        </div>
+      </div>
+      <div class="row">
+        <input id="compAsk" placeholder="Ask me anything about the app, or for advice..." style="flex:1;min-width:0">
+        <button class="ghost" id="compAskGo">Ask</button>
+        <button class="ghost" id="compAskAI" title="answer with a model">Ask AI</button>
+      </div>
+      <pre class="out" id="compAnswer" style="display:none"></pre>
+      <div class="status">Local data (this browser)</div>
+      <div class="row" id="localDataRow">
+        <button class="ghost" data-clear="deckDraft">draft</button>
+        <button class="ghost" data-clear="deckOutbox">outbox</button>
+        <button class="ghost" data-clear="deckRecentModels">recents</button>
+        <button class="ghost" data-clear="deckFavModels">favorites</button>
+        <button class="ghost" data-clear="deckRecentFiles">recent files</button>
+        <button class="ghost" id="localDataExport">export</button>
+      </div>
+      <div class="status">Companion profile</div>
+      <div class="listing" id="compProfile"></div>
+      <div class="status">Next best actions</div>
+      <div class="listing" id="compPlan"></div>
+      <div class="status">What I learned about you (stored in SQLite on this device)</div>
+      <input id="prefFilter" placeholder="filter learned preferences..." autocomplete="off" style="font-size:12px;padding:5px 10px">
+      <div class="listing" id="compPrefs"></div>
+      <div class="status">Recent interactions</div>
+      <div class="status" id="compDigest">-</div>
+      <div class="listing" id="compEvents"></div>
+      <div class="status">Recommendations &amp; options</div>
+      <div class="listing" id="compRecs"></div>
+      <div class="row">
+        <button class="ghost" id="compExport">Export memory</button>
+        <button class="ghost" id="compImport">Import memory</button>
+        <button class="ghost" id="compForget">Forget me</button>
+        <input id="compImportFile" type="file" accept="application/json" hidden>
+        <span class="status" id="compStatus"></span>
+      </div>
+      <div class="status">App docs</div>
+      <div class="row">
+        <button class="ghost" id="docReadme">README</button>
+        <button class="ghost" id="docChangelog">CHANGELOG</button>
+        <span class="status" id="docStatus"></span>
+      </div>
+      <pre class="out" id="docView" style="display:none;max-height:260px;overflow-y:auto"></pre>
+      <div class="status">Providers</div>
+      <div class="listing" id="provList"></div>
+      <div class="status">System health · self-heal</div>
+      <div class="listing" id="healthList"></div>
+      <div class="row"><button class="ghost" id="healthRun">Run self-heal</button><button class="ghost" id="backupDb">Backup data</button><button class="ghost" id="restoreDb">Restore latest</button><span class="status" id="healthStatus"></span></div>
+      <div class="row"><button class="ghost" id="selfCheck">Run self-check</button><span class="status" id="selfCheckStatus"></span></div>
+      <div class="status" id="autoHeal">auto-heal: -</div>
+      <div class="status" id="metricsLine">-</div>
+      <div class="row"><button class="ghost" id="logTail">Log tail</button><span class="status" id="logTailStatus"></span></div>
+      <div class="row"><button class="ghost" id="copyDiag">Copy diagnostics</button><span class="status" id="diagStatus"></span></div>
+      <pre class="out" id="logView" style="display:none;max-height:220px;overflow-y:auto"></pre>
+      <div class="status">Usage · last 7 days</div>
+      <div class="spark" id="usageSpark"></div>
+      <div class="status" id="topModels">-</div>
+      <div class="status">Recent errors · self-rectify ledger</div>
+      <div class="listing" id="errList"></div>
+      <div class="status">Tool audit · what the agent did</div>
+      <div class="listing" id="auditList"></div>
+      <div class="row"><button class="ghost" id="updateCheck">Check for update</button><span class="status" id="updateStatus"></span></div>
+      <div class="row"><button class="ghost" id="updateApply">Apply update</button><button class="ghost" id="updateRestart">Restart server</button><span class="status" id="updateApplyStatus"></span></div>
+    </div>
+  </section>
+</main>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+<div id="sheet" class="sheet" hidden>
+  <div class="sheet-card" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+    <b id="sheetTitle"></b>
+    <div class="status" id="sheetDetail" style="margin-top:4px"></div>
+    <div class="row" style="margin-top:12px">
+      <button class="ghost" id="sheetModel">Use model</button>
+      <button class="ghost" id="sheetPrompt">Put in prompt</button>
+      <button class="ghost" id="sheetAsk">Ask companion</button>
+      <button class="ghost" id="sheetClose">Close</button>
+    </div>
+  </div>
+</div>
+<script>
+const $ = s => document.querySelector(s);
+const nativeFetch = window.fetch.bind(window);
+let tokenPrompted = false;
+const deckFetch = async (u, o = {}) => {
+  const h = Object.assign({}, o.headers || {});
+  const t = localStorage.getItem('deckToken');
+  if (t) h['X-Deck-Token'] = t;
+  const res = await nativeFetch(u, Object.assign({}, o, {headers: h}));
+  if (res.status === 401 && !o._retried && !tokenPrompted) {
+    tokenPrompted = true;
+    const tok = prompt('Agent Deck token:');
+    if (tok) { localStorage.setItem('deckToken', tok); return deckFetch(u, Object.assign({}, o, {_retried: true})); }
+  }
+  return res;
+};
+const log = $('#log');
+let localModel = null;
+let modelFamilies = null, keylessIds = [];
+
+function favModels() { try { return JSON.parse(localStorage.getItem('deckFavModels') || '[]'); } catch (e) { return []; } }
+function saveFavModels(list) { localStorage.setItem('deckFavModels', JSON.stringify(list)); }
+
+let modelsMeta = {};
+let capFilter = {vision: false, tools: false};
+function capOk(id) {
+  const m = modelsMeta[id] || {};
+  return (!capFilter.vision || m.vision) && (!capFilter.tools || m.tools);
+}
+function renderModelMeta() {
+  const m = modelsMeta[$('#model').value];
+  const el = $('#modelMeta');
+  if (!el) return;
+  const at = $('#attach');
+  if (at) {
+    at.disabled = !(m && m.vision);
+    at.title = (m && m.vision) ? 'attach an image' : 'this model does not accept images';
+  }
+  if (!m) { el.textContent = ''; return; }
+  const fmt = n => n >= 1e6 ? (n / 1e6).toFixed(1) + 'M' : n >= 1000 ? Math.round(n / 1000) + 'k' : String(n || 0);
+  el.textContent = 'ctx ' + fmt(m.ctx) + (m.tools ? ' · tools' : '') + (m.vision ? ' · vision' : '') + (m.reason ? ' · reasoning' : '');
+}
+
+function renderModels(onlyKeyless) {
+  const sel = $('#model');
+  const prev = sel.value;
+  const q = ($('#modelFilter').value || '').toLowerCase();
+  sel.innerHTML = '';
+  const favs = favModels().filter(id => !q || id.toLowerCase().includes(q));
+  if (favs.length) {
+    const g = document.createElement('optgroup'); g.label = '★ favorites';
+    for (const id of favs) { const o = document.createElement('option'); o.value = id; o.textContent = id; g.appendChild(o); }
+    sel.appendChild(g);
+  }
+  let recents = [];
+  try { recents = JSON.parse(localStorage.getItem('deckRecentModels') || '[]'); } catch (e) { recents = []; }
+  recents = recents.filter(id => (!q || id.toLowerCase().includes(q)) && !favs.includes(id));
+  if (recents.length) {
+    const g = document.createElement('optgroup'); g.label = 'recent';
+    for (const id of recents) { const o = document.createElement('option'); o.value = id; o.textContent = id; g.appendChild(o); }
+    sel.appendChild(g);
+  }
+  let src = modelFamilies || {};
+  if (onlyKeyless) {
+    src = {};
+    for (const id of keylessIds) { const fam = id.split('/')[0]; (src[fam] = src[fam] || []).push(id); }
+  }
+  for (const [fam, ids] of Object.entries(src)) {
+    const filtered = ids.filter(id => (!q || id.toLowerCase().includes(q)) && capOk(id));
+    if (!filtered.length) continue;
+    const g = document.createElement('optgroup'); g.label = fam + ' (' + filtered.length + ')';
+    for (const id of filtered.slice(0, 40)) { const o = document.createElement('option'); o.value = id; o.textContent = id; g.appendChild(o); }
+    sel.appendChild(g);
+  }
+  if (prev && [...sel.options].some(o => o.value === prev)) sel.value = prev;
+}
+
+let chatTabs = [];
+let busy = 0;
+let activeTab = 0;
+try { chatTabs = JSON.parse(localStorage.getItem('deckChatTabs') || '[]'); } catch (e) { chatTabs = []; }
+if (!Array.isArray(chatTabs) || !chatTabs.length) chatTabs = [{title: 'New', model: 'auto/best-fast', messages: []}];
+activeTab = Math.min(parseInt(localStorage.getItem('deckActiveTab') || '0', 10) || 0, chatTabs.length - 1);
+
+function saveTabs() {
+  const trimmed = chatTabs.slice(-8).map(t => ({...t, messages: (t.messages || []).slice(-200)}));
+  try {
+    localStorage.setItem('deckChatTabs', JSON.stringify(trimmed));
+    localStorage.setItem('deckActiveTab', String(activeTab));
+  } catch (e) {
+    // storage quota hit: keep the last 40 messages per tab, then give up gracefully
+    try {
+      localStorage.setItem('deckChatTabs', JSON.stringify(trimmed.map(t => ({...t, messages: (t.messages || []).slice(-40)}))));
+      localStorage.setItem('deckActiveTab', String(activeTab));
+    } catch (e2) {
+      try { localStorage.removeItem('deckChatTabs'); } catch (e3) {}
+    }
+  }
+}
+
+function syncModelFromTab() {
+  const mm = chatTabs[activeTab] && chatTabs[activeTab].model;
+  if (!mm) return;
+  const o = [...document.querySelectorAll('#model option')].find(x => x.value === mm);
+  if (o) o.selected = true;
+}
+
+function renderTabs() {
+  const bar = $('#chatTabs');
+  bar.innerHTML = '';
+  chatTabs.forEach((t, i) => {
+    const el = document.createElement('span');
+    el.className = 'chattab' + (i === activeTab ? ' on' : '');
+    el.textContent = (t.title || 'New').slice(0, 16);
+    if (chatTabs.length > 1) {
+      const x = document.createElement('span'); x.className = 'x'; x.textContent = '×';
+      x.onclick = ev => {
+        ev.stopPropagation();
+        chatTabs.splice(i, 1);
+        if (activeTab >= chatTabs.length) activeTab = chatTabs.length - 1;
+        saveTabs(); renderTabs(); renderLog();
+      };
+      el.appendChild(x);
+    }
+    el.onclick = () => {
+      if (i === activeTab) {
+        const name = prompt('Rename chat', chatTabs[i].title || 'New');
+        if (name !== null) { chatTabs[i].title = name.slice(0, 40) || 'New'; saveTabs(); renderTabs(); }
+        return;
+      }
+      chatTabs[activeTab].draft = promptEl.value;
+      saveScroll();
+      activeTab = i; saveTabs(); renderTabs(); renderLog(); syncModelFromTab(); renderSysIndicator(); restoreScroll();
+      promptEl.value = chatTabs[i].draft || '';
+      autosize();
+      $('#tokEst').textContent = promptEl.value ? ' · ~' + Math.ceil(promptEl.value.length / 4) + ' tokens' : '';
+    };
+    bar.appendChild(el);
+  });
+  const add = document.createElement('span');
+  add.className = 'chattab add'; add.textContent = '＋';
+  add.onclick = () => { chatTabs.push({title: 'New', model: $('#model').value, messages: []}); activeTab = chatTabs.length - 1; saveTabs(); renderTabs(); renderLog(); };
+  bar.appendChild(add);
+}
+
+function saveScroll() {
+  if (chatTabs[activeTab]) chatTabs[activeTab].scroll = $('#log').scrollTop;
+}
+function restoreScroll() {
+  const s = chatTabs[activeTab] && chatTabs[activeTab].scroll;
+  const el = $('#log');
+  el.scrollTop = (s == null) ? el.scrollHeight : s;
+}
+
+function renderLog() {
+  log.innerHTML = '';
+  for (const m of chatTabs[activeTab].messages) {
+    try { bubble(m.cls, m.tag, m.text, false, m.ts, m); } catch (e) {}
+  }
+}
+
+function appendText(seg, text) {
+  const re = /(https?:\/\/[^\s<>"')\]]+)/g;
+  let last = 0, m;
+  while ((m = re.exec(text)) !== null) {
+    if (m.index > last) seg.appendChild(document.createTextNode(text.slice(last, m.index)));
+    const a = document.createElement('a');
+    a.href = m[1]; a.textContent = m[1];
+    a.target = '_blank'; a.rel = 'noopener noreferrer';
+    a.className = 'mdlink';
+    seg.appendChild(a);
+    last = m.index + m[1].length;
+  }
+  if (last < text.length) seg.appendChild(document.createTextNode(text.slice(last)));
+}
+
+function mdLite(text) {
+  const frag = document.createDocumentFragment();
+  const parts = String(text).split('```');
+  parts.forEach((part, i) => {
+    if (i % 2 === 1) {
+      const nl = part.indexOf('\n');
+      const lang = nl >= 0 ? part.slice(0, nl).trim() : '';
+      const code = nl >= 0 ? part.slice(nl + 1) : part;
+      const pre = document.createElement('pre'); pre.className = 'code';
+      const head = document.createElement('div'); head.className = 'codebar';
+      const l = document.createElement('span'); l.textContent = lang || 'code';
+      const b = document.createElement('button'); b.className = 'ghost copy'; b.textContent = 'copy';
+      b.onclick = () => {
+        if (navigator.clipboard) navigator.clipboard.writeText(code).catch(() => {});
+        b.textContent = 'copied';
+        setTimeout(() => { b.textContent = 'copy'; }, 1200);
+      };
+      head.append(l, b); pre.appendChild(head);
+      const c = document.createElement('code'); c.textContent = code; pre.appendChild(c);
+      frag.appendChild(pre);
+    } else {
+      const seg = document.createElement('span');
+      for (const tok of part.split(/(`[^`]+`|\*\*[^*]+\*\*)/g)) {
+        if (!tok) continue;
+        if (tok.startsWith('`') && tok.endsWith('`') && tok.length > 2) {
+          const c = document.createElement('code'); c.className = 'inline'; c.textContent = tok.slice(1, -1); seg.appendChild(c);
+        } else if (tok.startsWith('**') && tok.endsWith('**') && tok.length > 4) {
+          const b = document.createElement('strong'); b.textContent = tok.slice(2, -2); seg.appendChild(b);
+        } else {
+          appendText(seg, tok);
+        }
+      }
+      frag.appendChild(seg);
+    }
+  });
+  return frag;
+}
+
+function bubble(cls, tag, text, record = true, ts = null, ref = null) {
+  const d = document.createElement('div');
+  d.className = 'msg ' + cls;
+  if (tag) { const t = document.createElement('span'); t.className = 'tag ' + (tag.local ? 'local' : 'cloud'); t.textContent = tag.label; d.appendChild(t); }
+  const body = document.createElement('span');
+  if (cls === 'ai' && text) body.replaceChildren(mdLite(text));
+  else body.textContent = text || '';
+  d.appendChild(body);
+  let thinkEl = null;
+  if (cls === 'ai' && !text) {
+    thinkEl = document.createElement('span');
+    thinkEl.className = 'think';
+    thinkEl.innerHTML = '<span class="think-orb"></span><i></i><i></i><i></i>';
+    d.appendChild(thinkEl);
+  }
+  log.appendChild(d); log.scrollTop = log.scrollHeight;
+  const msg = ref || {cls, tag, text: text || ''};
+  if (!ref) {
+    if (ts) msg.ts = ts;
+    if (record && !msg.ts) msg.ts = Date.now();
+  }
+  if (cls === 'ai') {
+    const cp = document.createElement('button');
+    cp.className = 'ghost copy-msg'; cp.textContent = 'copy';
+    cp.onclick = () => {
+      if (navigator.clipboard) navigator.clipboard.writeText(msg.text).catch(() => {});
+      cp.textContent = 'copied';
+      setTimeout(() => { cp.textContent = 'copy'; }, 1200);
+    };
+    d.appendChild(cp);
+  }
+  if (cls === 'me') {
+    const ed = document.createElement('button');
+    ed.className = 'ghost copy-msg'; ed.textContent = '✎'; ed.title = 'edit message';
+    ed.onclick = () => {
+      const nv = prompt('Edit message:', msg.text);
+      if (nv === null || nv === msg.text) return;
+      msg.text = nv;
+      if (!chatTabs[activeTab].messages.includes(msg)) chatTabs[activeTab].messages.push(msg);
+      saveTabs(); renderLog();
+      toast('message edited');
+    };
+    d.appendChild(ed);
+  }
+  if (msg.ts) {
+    const tm = document.createElement('span');
+    tm.className = 'ts';
+    tm.textContent = new Date(msg.ts).toTimeString().slice(0, 5);
+    d.appendChild(tm);
+  }
+  if (record) {
+    chatTabs[activeTab].messages.push(msg); saveTabs();
+  }
+  const del = document.createElement('button');
+  del.className = 'ghost del-msg'; del.textContent = '×'; del.title = 'delete message';
+  del.onclick = () => {
+    chatTabs[activeTab].messages = chatTabs[activeTab].messages.filter(x => x !== msg);
+    saveTabs(); renderLog();
+  };
+  d.appendChild(del);
+  return {el: d, body, msg, thinkEl};
+}
+
+renderTabs();
+renderLog();
+
+async function boot() {
+  try {
+    const m = await (await deckFetch('/api/models')).json();
+    const sel = $('#model');
+    if (m.ok) {
+      modelFamilies = m.families; keylessIds = m.keyless || []; modelsMeta = m.meta || {};
+      renderModels($('#keyless').checked); renderModelMeta();
+      $('#pOmni').textContent = 'omniroute ' + m.count + ' · keyless ' + keylessIds.length;
+      $('#pOmni').className = 'pill ok';
+      $('#sModels').textContent = m.count;
+    } else if (m.stale) {
+      modelFamilies = m.families; keylessIds = m.keyless || [];
+      renderModels($('#keyless').checked);
+      $('#pOmni').textContent = 'omniroute stale · ' + m.count; $('#pOmni').className = 'pill warn';
+      $('#sModels').textContent = m.count;
+    } else { $('#pOmni').textContent = 'omniroute down'; $('#pOmni').className = 'pill bad'; }
+    const ex = m.extra || {};
+    const on = Object.entries(ex).filter(([, v]) => v.configured).map(([k]) => k);
+    $('#pExtra').textContent = on.length ? 'providers ' + on.join('+') : 'providers local-only';
+    $('#pExtra').className = 'pill ' + (on.length ? 'ok' : '');
+  } catch (e) { $('#pOmni').textContent = 'omniroute down'; $('#pOmni').className = 'pill bad'; }
+  try {
+    const l = await (await deckFetch('/api/local')).json();
+    if (l.ok) { localModel = l.models[0] || null;
+      $('#pLocal').textContent = 'local ' + l.count; $('#pLocal').className = 'pill ok'; $('#sLocal').textContent = l.count;
+    } else { $('#pLocal').textContent = 'local down'; $('#pLocal').className = 'pill bad'; }
+  } catch (e) { $('#pLocal').textContent = 'local down'; $('#pLocal').className = 'pill bad'; }
+  try {
+    const u = await (await deckFetch('/api/usage')).json();
+    if (u.ok) { $('#sToday').textContent = u.today.calls;
+      $('#sTok').textContent = ((u.today.in + u.today.out) / 1000).toFixed(1) + 'k'; }
+  } catch (e) {}
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').catch(() => {});
+  if (!localStorage.getItem('deckChatTabs')) loadHistory();
+  refreshQueue();
+  try { const v = await (await deckFetch('/api/version')).json(); $('#sVer').textContent = v.version || '-'; } catch (e) {}
+  syncModelFromTab();
+  $('#favModel').textContent = favModels().includes($('#model').value) ? '★' : '☆';
+}
+
+async function regenerate() {
+  if ($('#send').disabled) return;   // one stream at a time
+  const tab = chatTabs[activeTab];
+  const msgs = tab.messages;
+  let lastUser = -1;
+  for (let i = msgs.length - 1; i >= 0; i--) if (msgs[i].cls === 'me') { lastUser = i; break; }
+  if (lastUser < 0) return;
+  const txt = msgs[lastUser].text;
+  msgs.length = lastUser + 1;            // drop the old reply
+  saveTabs(); renderLog();
+  const out = bubble('ai', {label: 'regenerating...'}, '');
+  $('#send').disabled = true; $('#regen').disabled = true; $('#stop').hidden = false;
+  busy++;
+  setOrb('thinking');
+  try { await streamChat({prompt: txt, model: $('#model').value, local_model: localModel, max_tokens: ($('#unlim').checked ? 2048 : 700), system: chatTabs[activeTab].system || undefined}, out); }
+  catch (e) {
+    if (userAborted) { out.body.textContent += '\n[stopped by user]'; out.msg.text += '\n[stopped by user]'; userAborted = false; }
+    else { out.body.textContent = String(e); out.body.className = 'err'; errorInsight(); }
+  }
+  finally { busy--; $('#stop').hidden = true; $('#send').disabled = false; $('#regen').disabled = false; setOrb('idle'); refreshSuggestions(); }
+}
+
+let currentAbort = null, userAborted = false;
+
+async function streamChat(payload, out, stallMs = 120000) {
+  const ctrl = new AbortController();
+  currentAbort = ctrl;
+  let timer = setTimeout(() => ctrl.abort(), stallMs);
+  const bump = () => { clearTimeout(timer); timer = setTimeout(() => ctrl.abort(), stallMs); };
+  let pending = '', rafId = 0;
+  const flushStream = () => {
+    rafId = 0;
+    if (!pending) return;
+    if (out.thinkEl) { out.thinkEl.remove(); out.thinkEl = null; }
+    out.body.textContent += pending; out.msg.text += pending; pending = '';
+    if ($('#jumpBottom').hidden) log.scrollTop = log.scrollHeight;
+  };
+  try {
+    const res = await deckFetch('/api/chat/stream', {method: 'POST', headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify(payload), signal: ctrl.signal});
+    const reader = res.body.getReader(); const dec = new TextDecoder();
+    let buf = '';
+    while (true) {
+      const {done, value} = await reader.read();
+      if (done) break;
+      bump();
+      buf += dec.decode(value, {stream: true});
+      let idx;
+      while ((idx = buf.indexOf('\n\n')) >= 0) {
+        const chunk = buf.slice(0, idx); buf = buf.slice(idx + 2);
+        for (const line of chunk.split('\n')) {
+          if (!line.startsWith('data: ')) continue;
+          let j; try { j = JSON.parse(line.slice(6)); } catch (e) { continue; }
+          if (j.text) { pending += j.text; if (!rafId) rafId = requestAnimationFrame(flushStream); }
+          if (j.done) {
+            if (rafId) cancelAnimationFrame(rafId);
+            flushStream();
+            const tag = j.via || 'stream';
+            const t = out.el.querySelector('.tag');
+            if (t) { t.textContent = (j.queued ? 'queued' : tag) + (j.model ? ' · ' + j.model : ''); t.className = 'tag ' + (j.via === 'ollama' ? 'local' : 'cloud'); }
+            if (j.error) { out.body.textContent += '\n' + j.error; out.body.className = 'err'; out.msg.text += '\n' + j.error; }
+            else if (out.msg.text) { out.body.replaceChildren(mdLite(out.msg.text)); }
+            if (j.queued) refreshQueue();
+            out.msg.tag = {label: (j.queued ? 'queued' : tag) + (j.model ? ' · ' + j.model : ''), local: j.via === 'ollama'};
+            saveTabs();
+            if (j.companion) maybeInsight(j.companion);
+            return;
+          }
+        }
+      }
+    }
+  } finally { clearTimeout(timer); if (currentAbort === ctrl) currentAbort = null; if (typeof rafId !== 'undefined' && rafId) cancelAnimationFrame(rafId); if (out.thinkEl) { out.thinkEl.remove(); out.thinkEl = null; } }
+}
+
+async function send() {
+  const txt = $('#prompt').value.trim();
+  if (!txt) return;
+  chatTabs[activeTab].draft = '';
+  chatTabs[activeTab].sent = [...(chatTabs[activeTab].sent || []), txt].slice(-30);
+  recallIdx = -1;
+  if (!navigator.onLine) {
+    outboxAdd(txt);
+    bubble('me', null, (pendingImage ? '🖼 ' : '') + txt);
+  pendingImage = null; renderImgPreview();
+    bubble('ai', {label: 'queued (offline)'}, 'Will send automatically when back online.');
+    $('#prompt').value = '';
+    localStorage.removeItem('deckDraft');
+    $('#prompt').style.height = '';
+  $('#tokEst').textContent = '';
+    return;
+  }
+  $('#prompt').value = '';
+  localStorage.removeItem('deckDraft');
+  $('#prompt').style.height = '';
+  $('#tokEst').textContent = '';
+  removeRouteChip();
+  bubble('me', null, txt);
+  const tab = chatTabs[activeTab];
+  if (tab.messages.filter(m => m.cls === 'me').length === 1) { tab.title = txt.slice(0, 20); renderTabs(); }
+  const out = bubble('ai', {label: 'streaming...'}, '');
+  $('#send').disabled = true;
+  $('#stop').hidden = false;
+  busy++;
+  setOrb('thinking');
+  buzz(8);
+  const payload = pendingImage
+    ? {messages: [{role: 'user', content: [{type: 'text', text: txt}, {type: 'image_url', image_url: {url: pendingImage}}]}],
+       model: $('#model').value, local_model: localModel, max_tokens: ($('#unlim').checked ? 2048 : 700), system: chatTabs[activeTab].system || undefined}
+    : {prompt: txt, model: $('#model').value, local_model: localModel, max_tokens: ($('#unlim').checked ? 2048 : 700), system: chatTabs[activeTab].system || undefined};
+  try {
+    try {
+      await streamChat(payload, out);
+    } catch (e1) {
+      if (userAborted) throw e1;
+      // network dropped mid-stream (wifi <-> data): retry once automatically
+      if (!navigator.onLine) throw e1;
+      const t = out.el.querySelector('.tag');
+      if (t) { t.textContent = 'reconnecting...'; t.className = 'tag cloud'; }
+      await new Promise(r => setTimeout(r, 1500));
+      await streamChat(payload, out);
+    }
+    if (!out.body.textContent) out.body.textContent = '(empty)';
+  } catch (e) {
+    if (userAborted) { out.body.textContent += '\n[stopped by user]'; out.msg.text += '\n[stopped by user]'; userAborted = false; }
+    else { out.body.textContent = String(e); out.body.className = 'err'; errorInsight(); }
+  }
+  finally { busy--; $('#stop').hidden = true; $('#send').disabled = false; setOrb('idle'); refreshSuggestions(); }
+}
+
+document.querySelectorAll('.tab').forEach(b => b.onclick = () => {
+  document.querySelectorAll('.tab').forEach(x => x.classList.toggle('on', x === b));
+  document.querySelectorAll('.view').forEach(v => v.classList.toggle('on', v.id === 'view-' + b.dataset.view));
+  localStorage.setItem('deckView', b.dataset.view);
+  learn('tab', b.dataset.view);
+  if (b.dataset.view === 'companion') { compRefresh(); healthRefresh(); errRefresh(); }
+});
+const savedView = localStorage.getItem('deckView');
+if (savedView) { const b = document.querySelector('.tab[data-view="' + savedView + '"]'); if (b && !b.classList.contains('on')) b.click(); }
+const activateHash = () => {
+  const v = (location.hash || '').replace('#', '');
+  const b = v && document.querySelector('.tab[data-view="' + v + '"]');
+  if (b && !b.classList.contains('on')) b.click();
+};
+activateHash();
+window.addEventListener('hashchange', activateHash);
+
+function parentPath(p) {
+  const parts = (p || '.').split('/').filter(Boolean);
+  parts.pop();
+  return parts.join('/') || '.';
+}
+
+function renderCrumbs(relPath) {
+  const box = $('#fsCrumbs');
+  if (!box) return;
+  box.innerHTML = '';
+  const mk = (label, target) => {
+    const c = document.createElement('span');
+    c.className = 'chattab';
+    c.textContent = label;
+    c.onclick = () => { $('#fsPath').value = target; fsList(target); };
+    box.appendChild(c);
+  };
+  mk('⌂', '.');
+  let acc = '';
+  for (const part of ((relPath && relPath !== '.') ? relPath.split('/') : [])) {
+    acc = acc ? acc + '/' + part : part;
+    mk(part, acc);
+  }
+}
+
+async function fsList(path) {
+  const skel = $('#fsEntries');
+  if (skel) skel.innerHTML = '<div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div>';
+  const r = await (await deckFetch('/api/fs/list?path=' + encodeURIComponent(path))).json();
+  $('#fsRoot').textContent = 'workspace: ' + (r.root || '?') + (r.ok ? '  (now in ' + (r.path || '.') + ')' : '');
+  if (r.ok) renderCrumbs(r.path || '.');
+  const box = $('#fsEntries'); box.innerHTML = '';
+  if (!r.ok) { box.innerHTML = '<div class="entry err">' + (r.error || 'error') + '</div>'; return; }
+  if (r.path && r.path !== '.') {
+    const up = document.createElement('div');
+    up.className = 'entry dir';
+    up.textContent = '📁 ..';
+    const tag = document.createElement('small'); tag.textContent = 'up';
+    up.appendChild(tag);
+    up.onclick = () => fsList(parentPath(r.path));
+    box.appendChild(up);
+  }
+  if (!r.entries.length) { box.innerHTML = '<div class="entry"><small>empty</small></div>'; return; }
+  for (const en of r.entries) {
+    const d = document.createElement('div');
+    d.className = 'entry' + (en.dir ? ' dir' : '');
+    const label = document.createElement('span');
+    label.textContent = (en.dir ? '📁 ' : '📄 ') + en.name;
+    const meta = document.createElement('small');
+    meta.textContent = en.dir ? 'dir' : (en.size + ' B');
+    const rel = (r.path === '.' ? '' : r.path + '/') + en.name;
+    const del = document.createElement('span');
+    del.textContent = '×';
+    del.title = 'delete';
+    del.style.cssText = 'margin-left:8px;padding:0 6px;cursor:pointer;color:var(--bad);border:1px solid var(--line);border-radius:6px;font-size:11px';
+    del.onclick = async ev => {
+      ev.stopPropagation();
+      if (!confirm('Delete ' + rel + '?')) return;
+      const rr = await (await deckFetch('/api/fs?path=' + encodeURIComponent(rel), {method: 'DELETE'})).json();
+      toast(rr.ok ? ('deleted ' + rr.deleted) : (rr.error || 'delete failed'));
+      learn('fs-delete', en.name);
+      fsList(r.path || '.');
+    };
+    const ren = document.createElement('span');
+    ren.textContent = '✎';
+    ren.title = 'rename';
+    ren.style.cssText = 'margin-left:6px;padding:0 6px;cursor:pointer;color:var(--accent2);border:1px solid var(--line);border-radius:6px;font-size:11px';
+    ren.onclick = async ev => {
+      ev.stopPropagation();
+      const nv = prompt('Rename ' + rel + ' to:', rel);
+      if (!nv || nv === rel) return;
+      const rr = await (await deckFetch('/api/fs/rename', {method: 'POST', headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({from: rel, to: nv})})).json();
+      toast(rr.ok ? ('renamed to ' + rr.to) : (rr.error || 'rename failed'));
+      fsList(r.path || '.');
+    };
+    d.append(label, meta, ren, del);
+    d.onclick = () => {
+      if (!en.dir && en.name.startsWith('deck-backup-') && en.name.endsWith('.db')) {
+        if (confirm('Restore the database from ' + en.name + '? The current state is backed up first.')) {
+          deckFetch('/api/restore', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({path: rel})})
+            .then(r => r.json())
+            .then(r => { toast(r.ok ? ('restored ' + r.restored) : (r.error || 'restore failed')); fsList('.'); })
+            .catch(e => toast('restore failed: ' + e));
+        }
+        return;
+      }
+      if (en.dir) fsList(rel);
+      else fsOpen(rel);
+    };
+    box.appendChild(d);
+  }
+}
+
+function recentFiles() { try { return JSON.parse(localStorage.getItem('deckRecentFiles') || '[]'); } catch (e) { return []; } }
+function pushRecentFile(path) {
+  const l = recentFiles().filter(x => x !== path);
+  l.unshift(path);
+  localStorage.setItem('deckRecentFiles', JSON.stringify(l.slice(0, 8)));
+  renderRecentFiles();
+}
+function renderRecentFiles() {
+  const box = $('#fsRecent');
+  if (!box) return;
+  box.innerHTML = '';
+  for (const f of recentFiles()) {
+    const c = document.createElement('span');
+    c.className = 'chattab';
+    c.textContent = f.split('/').pop();
+    c.title = f;
+    c.onclick = () => fsOpen(f);
+    box.appendChild(c);
+  }
+}
+
+async function fsOpen(path) {
+  $('#fsFile').value = path;
+  const r = await (await deckFetch('/api/fs/read?path=' + encodeURIComponent(path))).json();
+  if (r.ok) { $('#fsEditor').value = r.content; $('#fsStatus').textContent = 'opened ' + r.path; learn('file-open', r.path); pushRecentFile(r.path); }
+  else { $('#fsStatus').textContent = r.error || 'error'; }
+}
+
+async function fsSave() {
+  const path = $('#fsFile').value.trim();
+  if (!path) { $('#fsStatus').textContent = 'file path required'; return; }
+  const r = await (await deckFetch('/api/fs/write', {method: 'POST', headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({path, content: $('#fsEditor').value})})).json();
+  $('#fsStatus').textContent = r.ok ? ('saved ' + r.path + ' (' + r.bytes + ' B)') : (r.error || 'error');
+  if (r.ok) learn('file-save', r.path);
+  if (r.ok) fsList('.');
+}
+
+async function remoteRun() {
+  const host = $('#rmHost').value.trim(), command = $('#rmCmd').value.trim();
+  $('#rmStatus').textContent = 'running...'; $('#rmOut').textContent = '';
+  const r = await (await deckFetch('/api/remote/exec', {method: 'POST', headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({host, command})})).json();
+  $('#rmStatus').textContent = r.ok ? 'ok (code ' + r.code + ')' : ('failed ' + (r.code !== undefined ? 'code ' + r.code : (r.error || '')));
+  $('#rmOut').textContent = (r.stdout || '') + (r.stderr ? ('\n[stderr]\n' + r.stderr) : '') + (r.error ? ('\n' + r.error) : '');
+}
+
+async function loadSkills(q) {
+  const box = $('#skList');
+  box.innerHTML = '<div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div>';
+  const r = await (await deckFetch('/api/skills' + (q ? '?q=' + encodeURIComponent(q) : ''))).json();
+  box.innerHTML = '';
+  if (!r.ok) { const d = document.createElement('div'); d.className = 'entry err'; d.textContent = r.error || 'error'; box.appendChild(d); return; }
+  for (const s of r.skills) {
+    const d = document.createElement('div'); d.className = 'entry';
+    const n = document.createElement('span'); n.textContent = s.name;
+    const m = document.createElement('small'); m.textContent = s.desc || '';
+    d.append(n, m); d.style.cursor = 'pointer';
+    d.onclick = () => openSkill(s.name);
+    box.appendChild(d);
+  }
+}
+
+async function openSkill(name) {
+  const p = $('#skPreview');
+  p.style.display = 'block';
+  p.textContent = 'loading ' + name + '...';
+  const r = await (await deckFetch('/api/skills/' + encodeURIComponent(name))).json();
+  p.textContent = r.ok ? r.content : (r.error || 'error');
+  learn('skill', name);
+}
+
+async function loadHistory() {
+  const r = await (await deckFetch('/api/history?limit=30')).json();
+  if (!r.ok) return;
+  for (const m of r.messages) {
+    if (m.role === 'user') bubble('me', null, m.text);
+    else bubble('ai', {label: (m.via || 'history') + (m.model ? ' · ' + m.model : ''), local: m.via === 'ollama'}, m.text);
+  }
+}
+
+async function refreshQueue() {
+  const r = await (await deckFetch('/api/queue')).json();
+  const pend = (r.items || []).filter(x => x.status === 'pending').length;
+  $('#retry').hidden = pend === 0;
+  $('#clearQueue').hidden = pend === 0;
+  $('#qCount').textContent = pend;
+}
+
+$('#clearQueue').onclick = async () => {
+  if (!confirm('Discard all queued requests?')) return;
+  const r = await (await deckFetch('/api/queue/clear', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: '{}'})).json();
+  toast('cleared ' + (r.cleared || 0) + ' queued');
+  refreshQueue();
+};
+
+$('#retry').onclick = async () => {
+  await deckFetch('/api/queue/flush', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: '{}'});
+  refreshQueue();
+};
+
+$('#skSearch').oninput = () => loadSkills($('#skSearch').value.trim());
+$('#skRefresh').onclick = () => { loadSkills($('#skSearch').value.trim()); toast('skills refreshed'); };
+
+let startedSessions = [];
+try { startedSessions = JSON.parse(localStorage.getItem('deckStartedSessions') || '[]'); } catch (e) { startedSessions = []; }
+
+function saveSessions() { localStorage.setItem('deckStartedSessions', JSON.stringify(startedSessions)); }
+
+function renderSessions() {
+  const box = $('#agSessions');
+  if (!box) return;
+  box.innerHTML = '';
+  if (!startedSessions.length) { box.innerHTML = '<div class="entry"><small>none yet - start an agent above</small></div>'; return; }
+  for (const s of startedSessions) {
+    const d = document.createElement('div'); d.className = 'entry';
+    const n = document.createElement('span'); n.textContent = (s.agent || '?') + ' · ' + s.id;
+    const b = document.createElement('button'); b.className = 'ghost'; b.textContent = 'stop';
+    b.style.cssText = 'padding:1px 7px;font-size:11px';
+    b.onclick = async () => {
+      await deckFetch('/api/oc/api/session/' + s.id, {method: 'DELETE'});
+      startedSessions = startedSessions.filter(x => x.id !== s.id);
+      saveSessions(); renderSessions();
+      $('#agStatus').textContent = 'stopped ' + s.id;
+    };
+    d.append(n, b); box.appendChild(d);
+  }
+}
+
+async function loadAgents(q) {
+  const box = $('#agList');
+  box.innerHTML = '<div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div>';
+  const r = await (await deckFetch('/api/oc/api/agent')).json();
+  const data = (r.json && r.json.data) || [];
+  box.innerHTML = '';
+  let shown = 0;
+  for (const a of data.filter(a => !a.hidden)) {
+    const label = (a.name || a.id || '') + ' (' + (a.mode || '?') + ')';
+    if (q && !(label + ' ' + (a.description || '')).toLowerCase().includes(q.toLowerCase())) continue;
+    const d = document.createElement('div'); d.className = 'entry';
+    const n = document.createElement('span'); n.textContent = label;
+    const m = document.createElement('small'); m.textContent = (a.description || '').slice(0, 60);
+    const b = document.createElement('button');
+    b.className = 'ghost'; b.textContent = 'start'; b.style.cssText = 'padding:2px 8px;font-size:11px';
+    b.onclick = async () => {
+      $('#agStatus').textContent = 'starting ' + a.id + '...';
+      try {
+        const r = await (await deckFetch('/api/oc/api/session', {method: 'POST', headers: {'Content-Type': 'application/json'},
+          body: JSON.stringify({agent: a.id})})).json();
+        const s = (r.json && r.json.data) || {};
+        $('#agStatus').textContent = s.id ? ('session ' + s.id + ' started with agent ' + (s.agent || a.id))
+                                          : ('failed: ' + (r.error || JSON.stringify(r).slice(0, 90)));
+        if (s.id) {
+          startedSessions.unshift({id: s.id, agent: s.agent || a.id});
+          startedSessions = startedSessions.slice(0, 6);
+          saveSessions(); renderSessions();
+        }
+      } catch (e) { $('#agStatus').textContent = 'failed: ' + e; }
+    };
+    d.append(n, m, b); box.appendChild(d); shown++;
+  }
+  if (!shown) {
+    const d = document.createElement('div'); d.className = 'entry';
+    d.textContent = r.ok === false ? 'OpenCode unavailable: ' + (r.error || '') : 'no agents';
+    box.appendChild(d);
+  }
+}
+
+async function loadOcSessions() {
+  const box = $('#ocSessions');
+  if (!box) return;
+  const r = await (await deckFetch('/api/oc/api/session')).json();
+  const rows = ((r.json && r.json.data) || []).slice(0, 6);
+  box.innerHTML = '';
+  if (!rows.length) { box.innerHTML = '<div class="entry"><small>none or OpenCode unavailable</small></div>'; return; }
+  for (const s of rows) {
+    const d = document.createElement('div'); d.className = 'entry';
+    d.style.cursor = 'pointer';
+    d.onclick = () => { selectedSession = s.id; $('#selSession').textContent = s.id; $('#sesModelId').value = $('#model').value; loadOcMessages(s.id); };
+    const n = document.createElement('span');
+    n.textContent = (s.agent || '?') + ' · ' + ((s.model && s.model.id) || '?') + ' · ' + ((s.tokens && s.tokens.input) || 0) + ' in';
+    const m = document.createElement('small'); m.textContent = s.id;
+    d.append(n, m); box.appendChild(d);
+  }
+}
+
+let selectedSession = null;
+$('#sesSend').onclick = async () => {
+  if (!selectedSession) { toast('pick a session first'); return; }
+  const text = $('#sesPrompt').value.trim();
+  if (!text) return;
+  const r = await (await deckFetch('/api/oc/api/session/' + encodeURIComponent(selectedSession) + '/prompt',
+    {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({text})})).json();
+  toast(r.ok ? 'sent to ' + selectedSession.slice(0, 12) : 'send failed');
+  if (r.ok) { $('#sesPrompt').value = ''; loadOcMessages(selectedSession); }
+  learn('session-send', selectedSession);
+};
+$('#sesFork').onclick = async () => {
+  if (!selectedSession) { toast('pick a session first'); return; }
+  const r = await (await deckFetch('/api/oc/api/session/' + encodeURIComponent(selectedSession) + '/fork',
+    {method: 'POST', headers: {'Content-Type': 'application/json'}, body: '{}'})).json();
+  const nid = r.ok ? (((r.json || {}).data || r.json || {}).id || '') : '';
+  $('#sesLifecycle').textContent = r.ok ? ('forked -> ' + nid) : 'fork needs a non-empty session';
+  toast(r.ok ? 'session forked' : 'fork failed');
+  if (r.ok) loadOcSessions();
+};
+$('#sesCompact').onclick = async () => {
+  if (!selectedSession) { toast('pick a session first'); return; }
+  const r = await (await deckFetch('/api/oc/api/session/' + encodeURIComponent(selectedSession) + '/compact',
+    {method: 'POST', headers: {'Content-Type': 'application/json'}, body: '{}'})).json();
+  toast(r.ok ? 'compaction requested' : 'compact failed');
+  if (r.ok) loadOcMessages(selectedSession);
+};
+$('#sesShell').onclick = async () => {
+  if (!selectedSession) { toast('pick a session first'); return; }
+  const cmd = $('#sesShellCmd').value.trim();
+  if (!cmd) return;
+  const r = await (await deckFetch('/api/oc/api/session/' + encodeURIComponent(selectedSession) + '/shell',
+    {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({command: cmd})})).json();
+  toast(r.ok ? 'shell sent' : 'shell failed');
+  if (r.ok) { $('#sesShellCmd').value = ''; loadOcMessages(selectedSession); }
+  learn('session-shell', cmd.slice(0, 40));
+};
+$('#sesSetModel').onclick = async () => {
+  if (!selectedSession) { toast('pick a session first'); return; }
+  const id = $('#sesModelId').value.trim();
+  if (!id) return;
+  const r = await (await deckFetch('/api/oc/api/session/' + encodeURIComponent(selectedSession) + '/model',
+    {method: 'POST', headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({model: {id, providerID: $('#sesProviderId').value.trim() || 'omniroute-live'}})})).json();
+  toast(r.ok ? 'model set on session' : 'set model failed');
+  if (r.ok) loadOcMessages(selectedSession);
+};
+$('#sesStop').onclick = async () => {
+  if (!selectedSession) return;
+  await deckFetch('/api/oc/api/session/' + encodeURIComponent(selectedSession) + '/interrupt',
+    {method: 'POST', headers: {'Content-Type': 'application/json'}, body: '{}'});
+  toast('interrupted ' + selectedSession.slice(0, 12));
+};
+
+async function loadOcMessages(id) {
+  const box = $('#ocMessages');
+  box.innerHTML = '<div class="entry"><small>loading ' + id + '...</small></div>';
+  const r = await (await deckFetch('/api/oc/api/session/' + encodeURIComponent(id) + '/message')).json();
+  const rows = ((r.json && r.json.data) || []).slice(-8);
+  box.innerHTML = '';
+  if (!rows.length) { box.innerHTML = '<div class="entry"><small>no messages</small></div>'; return; }
+  for (const m of rows) {
+    const d = document.createElement('div'); d.className = 'entry';
+    const text = (m.content || []).filter(c => c.type === 'text').map(c => c.text).join(' ').slice(0, 130);
+    const n = document.createElement('span');
+    n.textContent = (m.type || '?') + (m.agent ? ' · ' + m.agent : '') + ': ' + (text || '(no text)');
+    d.appendChild(n); box.appendChild(d);
+  }
+}
+
+$('#agSearch').oninput = () => loadAgents($('#agSearch').value.trim());
+$('#agRun').onclick = async () => {
+  const prompt = $('#agPrompt').value.trim();
+  if (!prompt) return;
+  const out = $('#agOut');
+  out.textContent = 'running...';
+  $('#agRun').disabled = true;
+  try {
+    const r = await (await deckFetch('/api/agent', {method: 'POST', headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({prompt, model: $('#model').value, local_model: localModel, max_steps: 3, approve: $('#agApprove').checked})})).json();
+    const lines = (r.steps || []).map(s => {
+      const tools = (s.tools && s.tools.length) ? s.tools.join('\n') : '';
+      const text = s.text ? s.text.slice(0, 400) : '';
+      return [tools, text].filter(Boolean).join('\n');
+    }).filter(Boolean);
+    out.textContent = (r.ok ? '' : 'FAILED\n') + lines.join('\n---\n')
+      + (r.answer ? '\n\nANSWER:\n' + r.answer.slice(0, 800) : '')
+      + (r.errors ? '\n' + JSON.stringify(r.errors).slice(0, 300) : '');
+    learn('agent-run', prompt.slice(0, 40));
+  } catch (e) { out.textContent = String(e); }
+  finally { $('#agRun').disabled = false; }
+};
+loadAgents('');
+renderSessions();
+loadOcSessions();
+$('#ocRefresh').onclick = () => { loadOcSessions(); toast('sessions refreshed'); };
+$('#keyless').onchange = () => renderModels($('#keyless').checked);
+$('#modelFilter').addEventListener('input', () => renderModels($('#keyless').checked));
+for (const cap of ['vision', 'tools']) {
+  const el = $('#cap' + cap[0].toUpperCase() + cap.slice(1));
+  el.onclick = () => {
+    capFilter[cap] = !capFilter[cap];
+    el.classList.toggle('on', capFilter[cap]);
+    renderModels($('#keyless').checked);
+  };
+}
+$('#model').onchange = () => {
+  chatTabs[activeTab].model = $('#model').value;
+  saveTabs();
+  $('#favModel').textContent = favModels().includes($('#model').value) ? '★' : '☆';
+  renderModelMeta();
+  try {
+    const v = $('#model').value;
+    const rec = JSON.parse(localStorage.getItem('deckRecentModels') || '[]');
+    localStorage.setItem('deckRecentModels', JSON.stringify([v, ...rec.filter(x => x !== v)].slice(0, 8)));
+  } catch (e) {}
+};
+$('#testModel').onclick = async () => {
+  const m = $('#model').value;
+  toast('pinging ' + m + '...');
+  try {
+    const r = await (await deckFetch('/api/models/test', {method: 'POST', headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({model: m})})).json();
+    toast(r.ok ? (m + ' OK · ' + r.ms + 'ms via ' + r.via) : (m + ' failed: ' + (r.error || '').slice(0, 60)));
+    learn('model-test', (r.ok ? 'ok:' : 'fail:') + m);
+  } catch (e) { toast('ping failed: ' + e); }
+};
+$('#favModel').onclick = () => {
+  const id = $('#model').value;
+  if (!id) return;
+  let favs = favModels();
+  if (favs.includes(id)) favs = favs.filter(x => x !== id);
+  else { favs.unshift(id); favs = favs.slice(0, 12); }
+  saveFavModels(favs);
+  $('#favModel').textContent = favs.includes(id) ? '★' : '☆';
+  renderModels($('#keyless').checked);
+  $('#model').value = id;
+  learn('favorite', id.split('/')[0]);
+};
+let installEvent = null;
+window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); installEvent = e; $('#install').hidden = false; });
+$('#install').onclick = async () => {
+  if (!installEvent) return;
+  installEvent.prompt(); installEvent = null; $('#install').hidden = true;
+};
+function netBadge() {
+  $('#pNet').textContent = navigator.onLine ? 'online' : 'offline';
+  $('#pNet').className = 'pill ' + (navigator.onLine ? 'ok' : 'bad');
+}
+function applyTheme(th) {
+  document.body.classList.toggle('light', th === 'light');
+  localStorage.setItem('deckTheme', th);
+  $('#theme').textContent = th === 'light' ? '☀' : '☾';
+  const mt = document.querySelector('meta[name="theme-color"]');
+  if (mt) mt.setAttribute('content', th === 'light' ? '#f2f5f9' : '#0b0f14');
+}
+$('#theme').onclick = () => applyTheme(document.body.classList.contains('light') ? 'dark' : 'light');
+applyTheme(localStorage.getItem('deckTheme') || (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'));
+window.addEventListener('online', netBadge);
+window.addEventListener('offline', netBadge);
+function outbox() { try { return JSON.parse(localStorage.getItem('deckOutbox') || '[]'); } catch (e) { return []; } }
+function saveOutbox(l) { localStorage.setItem('deckOutbox', JSON.stringify(l.slice(-20))); }
+function outboxAdd(txt) {
+  const l = outbox();
+  l.push({txt, model: $('#model').value, ts: Date.now()});
+  saveOutbox(l);
+}
+async function outboxFlush() {
+  const l = outbox();
+  if (!l.length) return;
+  saveOutbox([]);
+  toast('sending ' + l.length + ' queued message(s)');
+  for (const item of l) {
+    $('#prompt').value = item.txt;
+    await send();
+  }
+}
+window.addEventListener('online', async () => {
+  // self-rectify: when the network returns, flush anything queued while offline
+  outboxFlush();
+  try {
+    const r = await (await deckFetch('/api/queue')).json();
+    const pend = (r.items || []).filter(x => x.status === 'pending').length;
+    if (pend) {
+      $('#retry').click();
+      bubble('ai', {label: 'self-rectify'}, 'Back online - flushing ' + pend + ' queued request(s).');
+    }
+  } catch (e) {}
+});
+netBadge();
+let pendingImage = null;
+async function fileToDataUrl(file, maxDim = 1024) {
+  try {
+    const img = await createImageBitmap(file);
+    const scale = Math.min(1, maxDim / Math.max(img.width, img.height));
+    const c = document.createElement('canvas');
+    c.width = Math.round(img.width * scale) || 1;
+    c.height = Math.round(img.height * scale) || 1;
+    c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+    return c.toDataURL('image/jpeg', 0.85);
+  } catch (e) {
+    return await new Promise((res, rej) => { const fr = new FileReader(); fr.onload = () => res(fr.result); fr.onerror = rej; fr.readAsDataURL(file); });
+  }
+}
+function renderImgPreview() {
+  const box = $('#imgPreview');
+  box.innerHTML = '';
+  if (!pendingImage) return;
+  const chip = document.createElement('span');
+  chip.className = 'chattab on';
+  chip.textContent = '🖼 image attached ';
+  const x = document.createElement('span'); x.className = 'x'; x.textContent = '×';
+  x.onclick = () => { pendingImage = null; renderImgPreview(); };
+  chip.appendChild(x);
+  box.appendChild(chip);
+}
+$('#attach').onclick = () => $('#imgInput').click();
+$('#imgInput').onchange = async ev => {
+  const f = ev.target.files[0];
+  if (!f) return;
+  pendingImage = await fileToDataUrl(f);
+  renderImgPreview();
+  ev.target.value = '';
+};
+$('#send').onclick = send;
+document.addEventListener('keydown', e => {
+  if ((e.ctrlKey || e.metaKey) && e.key === 'k') { e.preventDefault(); $('#histSearch').focus(); }
+  else if ((e.ctrlKey || e.metaKey) && e.key === 'Enter') { e.preventDefault(); send(); }
+});
+$('#log').addEventListener('scroll', () => {
+  const el = $('#log');
+  $('#jumpBottom').hidden = el.scrollHeight - el.scrollTop - el.clientHeight < 300;
+  saveScroll();
+}, {passive: true});
+$('#jumpBottom').onclick = () => { const el = $('#log'); el.scrollTop = el.scrollHeight; };
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+if (!SR) { $('#mic').hidden = true; }
+else {
+  let rec = null;
+  $('#mic').onclick = () => {
+    if (rec) { rec.stop(); rec = null; $('#mic').classList.remove('rec'); return; }
+    rec = new SR();
+    rec.lang = navigator.language || 'en-US';
+    rec.interimResults = true;
+    rec.onresult = ev => {
+      const txt = [...ev.results].map(r => r[0].transcript).join('');
+      $('#prompt').value = txt; autosize();
+    };
+    rec.onend = () => { rec = null; $('#mic').classList.remove('rec'); };
+    rec.onerror = () => { rec = null; $('#mic').classList.remove('rec'); };
+    try { rec.start(); $('#mic').classList.add('rec'); } catch (e) { rec = null; }
+  };
+}
+$('#stop').onclick = () => { buzz(20); if (currentAbort) { userAborted = true; currentAbort.abort(); } };
+$('#regen').onclick = regenerate;
+const promptEl = $('#prompt');
+function autosize() { promptEl.style.height = 'auto'; promptEl.style.height = Math.min(promptEl.scrollHeight, 120) + 'px'; }
+function removeRouteChip() { const c = document.querySelector('#routeChip'); if (c) c.remove(); }
+let routeTimer = null;
+async function updateRouteChip(text) {
+  try {
+    const r = await (await deckFetch('/api/companion/route?q=' + encodeURIComponent(text))).json();
+    removeRouteChip();
+    if (!r.ok || !r.hints || !r.hints.length) return;
+    const h = r.hints[0];
+    const chip = document.createElement('button');
+    chip.type = 'button'; chip.className = 'chip route'; chip.id = 'routeChip';
+    chip.innerHTML = '<span class="dot-mini"></span>for ' + h.topic + ': ' + (h.model ? h.model : 'try auto/' + h.family);
+    chip.onclick = () => {
+      const want = h.model || h.family;
+      const opt = [...document.querySelectorAll('#model option')].find(o => h.model ? o.value === want : o.value.includes(want));
+      if (opt) { opt.selected = true; chip.innerHTML = '<span class="dot-mini"></span>model set: ' + opt.value; }
+      else chip.innerHTML = '<span class="dot-mini"></span>no ' + want + ' model in the picker';
+      learn('route-hint', h.topic);
+    };
+    $('#suggest').prepend(chip);
+  } catch (e) {}
+}
+promptEl.addEventListener('input', () => {
+  autosize();
+  chatTabs[activeTab].draft = promptEl.value;
+  localStorage.setItem('deckDraft', promptEl.value);
+  $('#tokEst').textContent = promptEl.value ? ' · ~' + Math.ceil(promptEl.value.length / 4) + ' tokens' : '';
+  clearTimeout(routeTimer);
+  const v = promptEl.value.trim();
+  if (v.length < 8) { removeRouteChip(); return; }
+  routeTimer = setTimeout(() => updateRouteChip(v), 600);
+});
+let recallIdx = -1;
+promptEl.addEventListener('keydown', e => {
+  const sent = chatTabs[activeTab].sent || [];
+  if (e.key === 'ArrowUp' && promptEl.selectionStart === 0 && sent.length && !e.shiftKey) {
+    e.preventDefault();
+    recallIdx = Math.min(recallIdx + 1, sent.length - 1);
+    promptEl.value = sent[sent.length - 1 - recallIdx];
+    autosize();
+  } else if (e.key === 'ArrowDown' && recallIdx >= 0) {
+    e.preventDefault();
+    recallIdx--;
+    promptEl.value = recallIdx < 0 ? '' : sent[sent.length - 1 - recallIdx];
+    autosize();
+  }
+});
+const savedDraft = localStorage.getItem('deckDraft') || '';
+if (savedDraft) { promptEl.value = savedDraft; autosize(); $('#tokEst').textContent = ' · ~' + Math.ceil(savedDraft.length / 4) + ' tokens'; }
+
+async function loadQuickPrompts() {
+  try {
+    const r = await (await deckFetch('/api/companion/prompts')).json();
+    const box = $('#quickPrompts');
+    box.innerHTML = '';
+    for (const qp of (r.prompts || [])) {
+      const c = document.createElement('span');
+      c.className = 'chattab';
+      c.textContent = qp.title;
+      c.title = qp.prompt;
+      c.onclick = () => {
+        $('#prompt').value = qp.prompt;
+        autosize();
+        localStorage.setItem('deckDraft', qp.prompt);
+        learn('quickprompt', qp.id);
+        $('#prompt').focus();
+      };
+      box.appendChild(c);
+    }
+  } catch (e) {}
+}
+$('#prompt').addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); send(); } });
+$('#fsList').onclick = () => fsList($('#fsPath').value.trim() || '.');
+$('#fsSearchGo').onclick = async () => {
+  const q = $('#fsQuery').value.trim();
+  const box = $('#fsHits');
+  if (!q) { box.style.display = 'none'; box.innerHTML = ''; return; }
+  const r = await (await deckFetch('/api/fs/search?q=' + encodeURIComponent(q))).json();
+  box.style.display = 'block';
+  box.innerHTML = '';
+  if (!r.ok) { box.innerHTML = '<div class="entry err">' + (r.error || 'error') + '</div>'; return; }
+  if (!r.hits.length) { box.innerHTML = '<div class="entry"><small>no matches</small></div>'; return; }
+  for (const h of r.hits.slice(0, 40)) {
+    const d = document.createElement('div');
+    d.className = 'entry';
+    d.style.cursor = 'pointer';
+    const s = document.createElement('span');
+    s.textContent = h.path + ':' + h.line + '  ' + h.text;
+    d.appendChild(s);
+    d.onclick = () => fsOpen(h.path);
+    box.appendChild(d);
+  }
+  learn('fs-search', q.slice(0, 40));
+};
+$('#fsQuery').addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); $('#fsSearchGo').click(); } });
+$('#fsMkdir').onclick = async () => {
+  const name = prompt('New folder name');
+  if (!name) return;
+  const base = $('#fsPath').value.trim() || '.';
+  const rel = (base === '.' ? '' : base + '/') + name;
+  const r = await (await deckFetch('/api/fs/mkdir', {method: 'POST', headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({path: rel})})).json();
+  toast(r.ok ? ('created ' + r.path) : (r.error || 'mkdir failed'));
+  learn('fs-mkdir', name);
+  fsList(base);
+};
+$('#fsOpen').onclick = () => fsOpen($('#fsFile').value.trim());
+$('#fsSave').onclick = fsSave;
+$('#fsToChat').onclick = () => {
+  const name = $('#fsFile').value.trim();
+  const body = $('#fsEditor').value;
+  if (!body) { toast('nothing to send'); return; }
+  $('#prompt').value = ((name ? 'File ' + name + ':\n' : '') + body).slice(0, 12000);
+  autosize();
+  localStorage.setItem('deckDraft', $('#prompt').value);
+  document.querySelector('.tab[data-view="chat"]').click();
+  $('#prompt').focus();
+  toast('sent to chat');
+  learn('file-to-chat', name || 'editor');
+};
+$('#fsDownload').onclick = () => {
+  const name = ($('#fsFile').value.trim() || 'workspace.txt').split('/').pop();
+  saveText(name, $('#fsEditor').value);
+  $('#fsStatus').textContent = 'downloaded ' + name;
+};
+$('#fsUpload').onchange = async ev => {
+  const f = ev.target.files[0];
+  if (!f) return;
+  const text = await f.text();
+  $('#fsEditor').value = text;
+  if (!$('#fsFile').value.trim()) $('#fsFile').value = f.name;
+  $('#fsStatus').textContent = 'loaded ' + f.name + ' (' + text.length + ' B) - press Save to write it';
+};
+async function loadHosts() {
+  const r = await (await deckFetch('/api/remote/hosts')).json();
+  const sel = $('#rmSaved'); sel.innerHTML = '<option value="">saved hosts...</option>';
+  for (const h of r.saved) {
+    const o = document.createElement('option'); o.value = h.alias;
+    o.textContent = h.alias + ' → ' + (h.user ? h.user + '@' : '') + h.host;
+    sel.appendChild(o);
+  }
+  $('#rmHostsInfo').textContent = r.ssh_config.length + ' ssh-config, ' + r.known_hosts_entries + ' known_hosts';
+}
+
+$('#rmSaved').onchange = () => { if ($('#rmSaved').value) $('#ptyHost').value = $('#rmSaved').value; };
+
+async function saveHost() {
+  const alias = $('#rmAlias').value.trim(), host = $('#rmHostName').value.trim(), user = $('#rmUser').value.trim();
+  const port = Number($('#rmPort').value), key = $('#rmKey').value.trim();
+  if (!alias || !host) { $('#rmStatus').textContent = 'alias and host required'; return; }
+  const r = await (await deckFetch('/api/remote/hosts', {method: 'POST', headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({alias, host, user, port, key})})).json();
+  $('#rmStatus').textContent = r.ok ? 'saved ' + alias : (r.error || 'error');
+  toast(r.ok ? 'host saved: ' + alias : 'save failed');
+  loadHosts();
+}
+
+async function removeSavedHost() {
+  const alias = $('#rmSaved').value;
+  if (!alias) return;
+  await deckFetch('/api/remote/hosts/remove', {method: 'POST', headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({alias})});
+  $('#rmStatus').textContent = 'removed ' + alias;
+  loadHosts();
+}
+
+async function moshCmd() {
+  const alias = $('#rmSaved').value || $('#rmHost').value.trim();
+  if (!alias) { $('#rmStatus').textContent = 'pick or type a host'; return; }
+  const r = await (await deckFetch('/api/remote/mosh', {method: 'POST', headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({alias})})).json();
+  $('#rmOut').textContent = r.ok ? (r.command + '\n' + (r.note || '')) : (r.error || 'error');
+}
+
+let ptyId = localStorage.getItem('ptyId') || null;
+let ptyOffset = 0;
+let ptyGen = 0;
+let ptySessions = [];
+try { ptySessions = JSON.parse(localStorage.getItem('ptySessions') || '[]'); } catch (e) { ptySessions = []; }
+function savePtySessions() { localStorage.setItem('ptySessions', JSON.stringify(ptySessions.slice(-10))); }
+function renderPtyList() {
+  const box = $('#ptyList');
+  if (!box) return;
+  box.innerHTML = '';
+  if (!ptySessions.length) { box.innerHTML = '<div class="entry"><small>no terminals yet</small></div>'; return; }
+  for (const s of ptySessions) {
+    const d = document.createElement('div');
+    d.className = 'entry' + (s.id === ptyId ? ' dir' : '');
+    d.style.cursor = 'pointer';
+    const n = document.createElement('span'); n.textContent = s.label || s.id;
+    const x = document.createElement('span'); x.textContent = '×'; x.title = 'close';
+    x.style.cssText = 'cursor:pointer;color:var(--bad);padding:0 6px';
+    x.onclick = async ev => { ev.stopPropagation(); await closePtySession(s.id); };
+    d.append(n, x);
+    d.onclick = () => switchPty(s.id);
+    box.appendChild(d);
+  }
+}
+function switchPty(id) {
+  if (!id || id === ptyId) return;
+  ptyGen++;
+  ptyId = id; ptyOffset = 0;
+  localStorage.setItem('ptyId', ptyId);
+  $('#ptyOut').textContent = '';
+  ptyStream(ptyId, 0);
+  renderPtyList();
+}
+async function closePtySession(id) {
+  await deckFetch('/api/remote/pty/close', {method: 'POST', headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({id})});
+  ptySessions = ptySessions.filter(s => s.id !== id);
+  savePtySessions();
+  if (ptyId === id) {
+    ptyGen++;
+    ptyId = ptySessions.length ? ptySessions[ptySessions.length - 1].id : null;
+    localStorage.setItem('ptyId', ptyId || '');
+    $('#ptyOut').textContent = '';
+    if (ptyId) ptyStream(ptyId, 0);
+  }
+  renderPtyList();
+}
+
+async function ptyStart() {
+  const r = await (await deckFetch('/api/remote/pty/start', {method: 'POST', headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({host: $('#ptyHost').value.trim(), mode: $('#ptyMode').value})})).json();
+  if (!r.ok) { $('#ptyOut').textContent = r.error || 'error'; return; }
+  ptyGen++;
+  ptyId = r.id; ptyOffset = 0;
+  localStorage.setItem('ptyId', ptyId);
+  if (!ptySessions.some(s => s.id === ptyId)) ptySessions.push({id: ptyId, label: r.label || ptyId});
+  savePtySessions(); renderPtyList();
+  $('#ptyOut').textContent = ''; $('#rmStatus').textContent = r.label;
+  ptyStream(ptyId, 0);
+}
+
+async function ptyStream(sid = ptyId, offset = ptyOffset, attempt = 0) {
+  if (!sid) return;
+  const gen = ptyGen;
+  let ptyPending = '', ptyRaf = 0;
+  const flushPty = () => {
+    ptyRaf = 0;
+    if (!ptyPending || gen !== ptyGen) { ptyPending = ''; return; }
+    const o = $('#ptyOut'); o.textContent += ptyPending; ptyPending = '';
+    o.scrollTop = o.scrollHeight;
+  };
+  try {
+    const res = await deckFetch('/api/remote/pty/stream?id=' + sid + '&offset=' + offset);
+    const reader = res.body.getReader(); const dec = new TextDecoder(); let buf = '';
+    while (true) {
+      const {done, value} = await reader.read(); if (done) break;
+      buf += dec.decode(value, {stream: true});
+      let i;
+      while ((i = buf.indexOf('\n\n')) >= 0) {
+        const chunk = buf.slice(0, i); buf = buf.slice(i + 2);
+        for (const line of chunk.split('\n')) {
+          if (!line.startsWith('data: ')) continue;
+          const j = JSON.parse(line.slice(6));
+          if (gen !== ptyGen) return;
+          if (j.offset !== undefined) ptyOffset = j.offset;
+          if (j.data) { ptyPending += j.data; if (!ptyRaf) ptyRaf = requestAnimationFrame(flushPty); }
+          if (j.done) { if (ptyRaf) cancelAnimationFrame(ptyRaf); flushPty(); return; }
+        }
+      }
+    }
+  } catch (e) {
+    // network dropped while the terminal was streaming: reconnect at the last offset
+    if (attempt < 3 && navigator.onLine) {
+      $('#rmStatus').textContent = 'terminal reconnecting (' + (attempt + 1) + '/3)...';
+      setTimeout(() => { if (gen === ptyGen) ptyStream(sid, ptyOffset, attempt + 1); }, 1500);
+    } else {
+      $('#rmStatus').textContent = 'terminal stream lost - tap Reconnect';
+    }
+  }
+}
+
+let ptyHistMap = {}, ptyHistIdx = -1;
+function ptyHistFor(id) { return ptyHistMap[id] || (ptyHistMap[id] = []); }
+
+async function ptySend() {
+  const v = $('#ptyInput').value;
+  if (!ptyId || !v) return;
+  const hist = ptyHistFor(ptyId);
+  hist.push(v); if (hist.length > 50) hist.shift();
+  ptyHistIdx = -1;
+  await deckFetch('/api/remote/pty/input', {method: 'POST', headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({id: ptyId, data: v + '\n'})});
+  $('#ptyInput').value = '';
+}
+
+async function ptyResize() {
+  if (!ptyId) return;
+  const r = await (await deckFetch('/api/remote/pty/resize', {method: 'POST', headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({id: ptyId, cols: Number($('#ptyCols').value), rows: Number($('#ptyRows').value)})})).json();
+  $('#rmStatus').textContent = r.ok ? ('resized ' + r.cols + 'x' + r.rows) : (r.error || 'error');
+}
+
+function ptyReconnect() {
+  if (!ptyId) return;
+  $('#rmStatus').textContent = 'reconnecting ' + ptyId + ' at offset ' + ptyOffset;
+  ptyStream(ptyId, ptyOffset);
+}
+
+async function ptyStop() {
+  if (!ptyId) return;
+  await closePtySession(ptyId);
+  $('#rmStatus').textContent = 'terminal closed';
+}
+
+$('#ptyStart').onclick = ptyStart;
+const KEY_SEQ = {'C-c': '\x03', 'C-d': '\x04', 'C-z': '\x1a', 'Tab': '\t', 'Escape': '\x1b', 'Up': '\x1b[A'};
+document.querySelectorAll('#ptyKeys button').forEach(b => b.onclick = async () => {
+  if (!ptyId) return;
+  const seq = KEY_SEQ[b.dataset.key];
+  if (!seq) return;
+  await deckFetch('/api/remote/pty/input', {method: 'POST', headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({id: ptyId, data: seq})});
+});
+$('#scpGo').onclick = async () => {
+  const host = $('#rmSaved').value || $('#rmHost').value.trim();
+  if (!host) { $('#rmStatus').textContent = 'host required'; return; }
+  $('#rmStatus').textContent = 'transferring...';
+  const r = await (await deckFetch('/api/remote/scp', {method: 'POST', headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({host, direction: $('#scpDir').value, local: $('#scpLocal').value.trim(), remote: $('#scpRemote').value.trim()})})).json();
+  $('#rmStatus').textContent = r.ok ? 'transfer ok' : ('failed: ' + (r.stderr || r.error || '').slice(0, 80));
+  $('#rmOut').textContent = (r.stdout || '') + (r.stderr ? ('\n[stderr]\n' + r.stderr) : '') + (r.error ? ('\n' + r.error) : '');
+};
+$('#ptySend').onclick = ptySend;
+$('#ptyStop').onclick = ptyStop;
+$('#ptyResize').onclick = ptyResize;
+$('#ptyReconnect').onclick = ptyReconnect;
+$('#ptyInput').addEventListener('keydown', e => {
+  if (e.key === 'Enter') { e.preventDefault(); ptySend(); return; }
+  const hist = ptyHistFor(ptyId);
+  if (e.key === 'ArrowUp' && hist.length) {
+    e.preventDefault();
+    ptyHistIdx = Math.min(ptyHistIdx + 1, hist.length - 1);
+    $('#ptyInput').value = hist[hist.length - 1 - ptyHistIdx];
+  } else if (e.key === 'ArrowDown') {
+    e.preventDefault();
+    ptyHistIdx = Math.max(ptyHistIdx - 1, -1);
+    $('#ptyInput').value = ptyHistIdx < 0 ? '' : hist[hist.length - 1 - ptyHistIdx];
+  }
+});
+$('#rmSave').onclick = saveHost;
+$('#rmRemove').onclick = removeSavedHost;
+$('#rmMosh').onclick = moshCmd;
+$('#rmRun').onclick = remoteRun;
+loadHosts();
+renderPtyList();
+loadSkills('');
+
+function tabSystem() { return (chatTabs[activeTab] && chatTabs[activeTab].system) || ''; }
+function renderSysIndicator() {
+  const b = $('#sysPrompt');
+  if (b) b.textContent = tabSystem() ? '⚙ on' : '⚙';
+}
+$('#summarizeChat').onclick = async () => {
+  const msgs = (chatTabs[activeTab].messages || []).filter(m => m.text);
+  if (!msgs.length) { toast('nothing to summarize'); return; }
+  const out = bubble('ai', {label: 'summarizing...'}, '');
+  try {
+    const r = await (await deckFetch('/api/companion/summarize', {method: 'POST', headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({messages: msgs.map(m => ({role: m.cls === 'me' ? 'user' : 'assistant', text: m.text})), model: $('#model').value})})).json();
+    out.body.textContent = r.ok ? r.summary : (r.error || 'summarize failed');
+    out.msg.text = out.body.textContent;
+    const t = out.el.querySelector('.tag');
+    if (t) t.textContent = r.ok ? ('summary · ' + (r.via || '') + (r.model ? ' · ' + r.model : '')) : 'summary failed';
+    saveTabs();
+    learn('summarize', r.ok ? 'ok' : 'failed');
+  } catch (e) { out.body.textContent = String(e); }
+};
+$('#sysPrompt').onclick = () => {
+  const val = prompt('System prompt for this chat (empty to clear):', tabSystem());
+  if (val === null) return;
+  chatTabs[activeTab].system = val.slice(0, 2000);
+  saveTabs(); renderSysIndicator();
+  toast(val.trim() ? 'system prompt set' : 'system prompt cleared');
+};
+$('#exportChat').onclick = () => {
+  const tab = chatTabs[activeTab];
+  const lines = ['# ' + (tab.title || 'Chat'), '', 'exported ' + new Date().toISOString(), ''];
+  for (const m of tab.messages) {
+    lines.push((m.cls === 'me' ? '## You' : '## Agent') + (m.tag ? ' (' + m.tag.label + ')' : ''));
+    lines.push(m.text || '');
+    lines.push('');
+  }
+  saveText((tab.title || 'chat').replace(/[^A-Za-z0-9_-]+/g, '-').slice(0, 30) + '.md', lines.join('\n'));
+  learn('export', 'chat');
+};
+
+/* ---------------- history search ---------------- */
+let histTimer = null;
+let histOldest = null;
+
+async function searchHistory(q, before = null) {
+  const box = $('#histResults');
+  if (!q) { box.style.display = 'none'; box.innerHTML = ''; histOldest = null; return; }
+  const r = await (await deckFetch('/api/history?limit=20&q=' + encodeURIComponent(q) + (before ? '&before=' + before : ''))).json();
+  box.style.display = 'block';
+  if (!before) box.innerHTML = '';
+  if (!r.messages.length) { if (!before) box.innerHTML = '<div class="entry"><small>no matches</small></div>'; return; }
+  histOldest = Math.min(...r.messages.map(m => m.id));
+  for (const m of r.messages.slice(-20).reverse()) {
+    const d = document.createElement('div'); d.className = 'entry';
+    const s = document.createElement('span'); s.textContent = (m.role === 'user' ? '🧑 ' : '🤖 ') + (m.text || '').slice(0, 80);
+    const sm = document.createElement('small'); sm.textContent = (m.ts || '').slice(5, 16);
+    d.append(s, sm);
+    d.onclick = () => {
+      $('#prompt').value = m.text || ''; autosize();
+      localStorage.setItem('deckDraft', $('#prompt').value);
+      box.style.display = 'none'; $('#histSearch').value = '';
+      learn('history', 'load'); $('#prompt').focus();
+    };
+    box.appendChild(d);
+  }
+  if (r.messages.length === 20) {
+    const more = document.createElement('div'); more.className = 'entry'; more.style.cursor = 'pointer';
+    const s = document.createElement('span'); s.textContent = '⭳ load older matches'; s.style.color = 'var(--accent2)';
+    more.appendChild(s);
+    more.onclick = () => { more.remove(); searchHistory(q, histOldest); };
+    box.appendChild(more);
+  }
+}
+$('#histSearch').addEventListener('input', () => {
+  clearTimeout(histTimer);
+  const q = $('#histSearch').value.trim();
+  histTimer = setTimeout(() => searchHistory(q), 350);
+});
+
+/* ---------------- companion + self-heal ---------------- */
+function setOrb(state) {
+  document.querySelectorAll('.orb').forEach(o => {
+    o.classList.remove('thinking', 'alert', 'idle');
+    if (state) o.classList.add(state);
+  });
+}
+
+function learn(kind, detail) {
+  deckFetch('/api/companion/learn', {method: 'POST', headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({kind, detail})}).catch(() => {});
+}
+
+function maybeInsight(h) {
+  const key = h.topic + ':' + h.family;
+  if (localStorage.getItem('deckLastInsight') === key) return;
+  localStorage.setItem('deckLastInsight', key);
+  const d = document.createElement('div');
+  d.className = 'insight';
+  d.textContent = 'Companion: ' + h.topic + ' request - auto/' + h.family + ' may fit better next time';
+  log.appendChild(d); log.scrollTop = log.scrollHeight;
+}
+
+async function errorInsight() {
+  let hint = navigator.onLine ? '' : 'you are offline - queued messages send automatically when the network returns';
+  try {
+    const r = await (await deckFetch('/api/selfheal/errors')).json();
+    const e = (r.errors || [])[0];
+    if (e && e.hint) hint = e.hint;
+  } catch (err) {}
+  if (!hint) hint = 'the request failed - retry, or switch to a keyless/local model';
+  const d = document.createElement('div');
+  d.className = 'insight';
+  d.textContent = 'Companion: ' + hint;
+  log.appendChild(d); log.scrollTop = log.scrollHeight;
+}
+
+function saveText(name, text) {
+  if (window.DeckNative && DeckNative.saveFile) {
+    try {
+      const ok = DeckNative.saveFile(name, text);
+      toast(ok ? ('saved to Downloads: ' + name) : 'save failed');
+      return ok;
+    } catch (e) {}
+  }
+  const blob = new Blob([text], {type: 'text/plain'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = name;
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+  return true;
+}
+
+let toastTimer = null;
+function buzz(ms) { try { if (navigator.vibrate) navigator.vibrate(ms); } catch (e) {} }
+function toast(text) {
+  const el = $('#toast');
+  el.textContent = text;
+  el.hidden = false;
+  requestAnimationFrame(() => el.classList.add('show'));
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => {
+    el.classList.remove('show');
+    setTimeout(() => { el.hidden = true; }, 300);
+  }, 2200);
+}
+
+let lastPrefs = [];
+function renderPrefs(filter) {
+  const box = $('#compPrefs');
+  box.innerHTML = '';
+  const q = (filter || '').toLowerCase();
+  const rows = lastPrefs.filter(p => !q || p.key.toLowerCase().includes(q));
+  if (!rows.length) { box.innerHTML = '<div class="entry"><small>nothing matches</small></div>'; return; }
+  for (const p of rows) {
+    const d = document.createElement('div'); d.className = 'entry';
+    const chip = document.createElement('span'); chip.className = 'pref-chip'; chip.textContent = p.key + ' ';
+    const sm = document.createElement('small'); sm.textContent = Math.round(p.confidence * 100) + '% · ' + p.hits + '×';
+    chip.appendChild(sm);
+    const x = document.createElement('button'); x.className = 'ghost del-msg'; x.textContent = '×'; x.title = 'forget this preference';
+    x.onclick = async () => {
+      await deckFetch('/api/companion/forget-pref', {method: 'POST', headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({key: p.key})});
+      toast('forgot ' + p.key);
+      compRefresh();
+    };
+    d.append(chip, x); box.appendChild(d);
+  }
+}
+$('#prefFilter').addEventListener('input', () => renderPrefs($('#prefFilter').value));
+
+async function compRefresh() {
+  try {
+    const r = await (await deckFetch('/api/companion/state')).json();
+    if (!r.ok) return;
+    $('#compMood').textContent = r.mood;
+    if (!busy) setOrb(r.mood === 'alert' ? 'alert' : 'idle');
+    lastPrefs = r.prefs || [];
+    renderPrefs($('#prefFilter').value);
+    const recs = $('#compRecs'); recs.innerHTML = '';
+    for (const rec of (r.recommendations || [])) {
+      const d = document.createElement('div'); d.className = 'rec-card';
+      const b = document.createElement('b'); b.textContent = rec.title;
+      const s = document.createElement('span'); s.textContent = rec.detail;
+      d.append(b, s); recs.appendChild(d);
+    }
+    const pr = r.profile || {};
+    const pb = $('#compProfile');
+    pb.innerHTML = '';
+    if (!pr.ok) { pb.innerHTML = '<div class="entry"><small>profile unavailable</small></div>'; }
+    else {
+      const line = (label, val) => {
+        const d = document.createElement('div'); d.className = 'entry';
+        const s = document.createElement('span'); s.textContent = label;
+        const sm = document.createElement('small'); sm.textContent = val;
+        d.append(s, sm); pb.appendChild(d);
+      };
+      line('topics', (pr.topics || []).map(x => x.topic + ' ×' + x.hits).join(', ') || 'none yet');
+      line('models', (pr.models || []).map(x => x.model).join(', ') || 'none yet');
+      line('languages', (pr.langs || []).join(', ') || 'en');
+      line('activity', pr.events + ' events · since ' + (pr.since || '?'));
+    }
+    const pl = await (await deckFetch('/api/companion/plan')).json();
+    const pb2 = $('#compPlan'); pb2.innerHTML = '';
+    for (const a of (pl.actions || [])) {
+      const d = document.createElement('div'); d.className = 'entry';
+      const s = document.createElement('span'); s.textContent = a.title;
+      const sm = document.createElement('small'); sm.textContent = (a.detail || '').slice(0, 40);
+      d.append(s, sm);
+      if (a.action !== 'none') {
+        const b = document.createElement('button'); b.className = 'ghost'; b.textContent = 'do';
+        b.style.cssText = 'padding:1px 8px;font-size:11px';
+        b.onclick = async () => {
+          if (a.action === 'selfheal') {
+            await deckFetch('/api/selfheal/run', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: '{"auto":true}'});
+            toast('self-heal done'); healthRefresh();
+          } else if (a.action === 'flush') { $('#retry').click(); toast('flushing queue'); }
+          else if (a.action === 'selfupdate') { $('#updateApply').click(); }
+          compRefresh();
+        };
+        d.appendChild(b);
+      }
+      pb2.appendChild(d);
+    }
+    const pv = $('#provList');
+    if (pv) {
+      const pj = await (await deckFetch('/api/providers')).json();
+      pv.innerHTML = '';
+      for (const [pid, info] of Object.entries(pj.providers || {})) {
+        const d = document.createElement('div'); d.className = 'entry';
+        const s = document.createElement('span');
+        s.textContent = pid + (info.configured ? ' ✓' : ' - not configured');
+        const sm = document.createElement('small');
+        if (info.configured) sm.textContent = info.prefix + (info.public_models ? ' · ' + info.public_models + ' public models' : '');
+        else sm.textContent = 'set ' + info.env + (info.public_models ? ' · ' + info.public_models + ' public models' : ' · key required');
+        d.append(s, sm); pv.appendChild(d);
+      }
+      const how = document.createElement('div'); how.className = 'entry';
+      const howTxt = document.createElement('small');
+      howTxt.textContent = 'Add keys: ~/agent-deck/scripts/set-provider-keys.sh (hidden input) · APInex: apinex.bond/register · Requesty: requesty.ai';
+      how.appendChild(howTxt); pv.appendChild(how);
+    }
+    $('#compBriefing').textContent = (r.briefing && r.briefing.briefing) || '';
+    $('#compDigest').textContent = (r.digest && r.digest.summary) || 'digest unavailable';
+    const ev = $('#compEvents'); ev.innerHTML = '';
+    if (!(r.events || []).length) { ev.innerHTML = '<div class="entry"><small>no interactions yet</small></div>'; return; }
+    for (const e of r.events) {
+      const d = document.createElement('div'); d.className = 'entry';
+      const s = document.createElement('span'); s.textContent = e.kind + (e.detail ? ': ' + e.detail.slice(0, 60) : '');
+      const sm = document.createElement('small'); sm.textContent = (e.ts || '').slice(5, 16);
+      d.append(s, sm); ev.appendChild(d);
+    }
+  } catch (e) {}
+}
+
+async function sparkRefresh() {
+  try {
+    const r = await (await deckFetch('/api/usage/daily?days=7')).json();
+    const box = $('#usageSpark');
+    box.innerHTML = '';
+    const days = r.days || [];
+    if (!days.length) { box.innerHTML = '<small class="status">no history yet</small>'; return; }
+    const max = Math.max(1, ...days.map(d => d.calls));
+    for (const d of days) {
+      const b = document.createElement('div');
+      b.className = 'bar';
+      b.title = d.date + ': ' + d.calls + ' messages';
+      b.style.height = '0%';
+      box.appendChild(b);
+      requestAnimationFrame(() => { b.style.height = Math.max(4, Math.round(d.calls / max * 100)) + '%'; });
+    }
+  } catch (e) {}
+}
+
+async function healthRefresh() {
+  const box = $('#healthList');
+  box.innerHTML = '<div class="skeleton"></div><div class="skeleton"></div>';
+  try {
+    const r = await (await deckFetch('/api/selfheal/status')).json();
+    box.innerHTML = '';
+    const head = document.createElement('div'); head.className = 'health-row';
+    head.innerHTML = '<b>score ' + (r.score ?? '?') + '/100</b><span class="status">' + (r.elapsed_ms ?? '?') + ' ms</span>';
+    box.appendChild(head);
+    for (const c of (r.checks || [])) {
+      const d = document.createElement('div'); d.className = 'health-row';
+      d.innerHTML = '<span><span class="dot ' + (c.ok ? 'ok' : 'bad') + '"></span> ' + c.name + '</span><small>' + (c.detail || '') + ' · ' + (c.ms || 0) + 'ms</small>';
+      box.appendChild(d);
+    }
+    const lr = await (await deckFetch('/api/selfheal/last')).json();
+    $('#autoHeal').textContent = lr.last
+      ? ('auto-heal: ran ' + lr.last.ts + ' · score ' + lr.last.score + (lr.last.actions.length ? ' · fixed ' + lr.last.actions.join(', ') : '') + ' · every ' + Math.round(lr.interval / 60) + ' min')
+      : ('auto-heal: first run pending · every ' + Math.round((lr.interval || 300) / 60) + ' min');
+    const mr = await (await deckFetch('/api/metrics')).json();
+    const dev = (mr.device) || {};
+    $('#metricsLine').textContent = mr.ok
+      ? ('metrics: up ' + Math.round(mr.uptime_s / 60) + ' min · ' + mr.requests.get + ' gets / ' + mr.requests.post + ' posts · pty ' + mr.pty_sessions + ' · queue ' + mr.queue_pending
+         + (dev.mem_used_mb ? ' · mem ' + dev.mem_used_mb + '/' + dev.mem_total_mb + ' MB' : '')
+         + (dev.battery_pct != null ? ' · bat ' + dev.battery_pct + '%' : '')
+         + (dev.load1 != null ? ' · load ' + dev.load1 : ''))
+      : 'metrics unavailable';
+    sparkRefresh();
+    const tr = await (await deckFetch('/api/usage/models')).json();
+    $('#topModels').textContent = (tr.models && tr.models.length)
+      ? 'top models: ' + tr.models.map(m => m.model.split('/').pop() + ' ×' + m.messages).join(' · ')
+      : 'top models: none yet';
+  } catch (e) { box.innerHTML = '<div class="entry err">health check failed</div>'; }
+}
+
+async function auditRefresh() {
+  const box = $('#auditList');
+  if (!box) return;
+  try {
+    const r = await (await deckFetch('/api/audit?limit=10')).json();
+    box.innerHTML = '';
+    if (!(r.entries || []).length) { box.innerHTML = '<div class="entry"><small>no tool actions yet</small></div>'; return; }
+    for (const e of r.entries) {
+      const d = document.createElement('div'); d.className = 'entry';
+      const s = document.createElement('span');
+      s.textContent = e.tool + ' ' + (e.path || '') + ' [' + e.risk + ']';
+      const sm = document.createElement('small');
+      sm.textContent = (e.outcome || '').slice(0, 30) + ' · ' + (e.ts || '').slice(5, 16);
+      d.append(s, sm); box.appendChild(d);
+    }
+  } catch (e) {}
+}
+
+async function errRefresh() {
+  const box = $('#errList');
+  try {
+    const r = await (await deckFetch('/api/selfheal/errors')).json();
+    box.innerHTML = '';
+    if (!r.errors.length) { box.innerHTML = '<div class="entry"><small>no errors recorded - all quiet</small></div>'; return; }
+    for (const e of r.errors.slice(0, 8)) {
+      const d = document.createElement('div'); d.className = 'entry';
+      const s = document.createElement('span');
+      const b = document.createElement('b'); b.textContent = e.kind + ' ';
+      s.appendChild(b);
+      s.appendChild(document.createTextNode((e.detail || '').slice(0, 60)));
+      if (e.hint) { const h = document.createElement('small'); h.textContent = ' → ' + e.hint.slice(0, 50); s.appendChild(h); }
+      const ts = document.createElement('small'); ts.textContent = e.ts;
+      d.append(s, ts);
+      box.appendChild(d);
+    }
+  } catch (e) {}
+}
+
+async function compAsk() {
+  const q = $('#compAsk').value.trim();
+  if (!q) return;
+  learn('question', q.slice(0, 120));
+  const out = $('#compAnswer'); out.style.display = 'block'; out.textContent = 'thinking...';
+  try {
+    const r = await (await deckFetch('/api/companion/advice?q=' + encodeURIComponent(q))).json();
+    out.textContent = (r.about ? '[' + r.about + '] ' : '') + (r.answer || r.error || 'no answer');
+  } catch (e) { out.textContent = String(e); }
+}
+
+async function refreshSuggestions() {
+  try {
+    const r = await (await deckFetch('/api/companion/state')).json();
+    const box = $('#suggest');
+    box.innerHTML = '';
+    for (const rec of (r.recommendations || []).slice(0, 3)) {
+      const c = document.createElement('button');
+      c.type = 'button';
+      c.className = 'chip';
+      c.innerHTML = '<span class="dot-mini"></span>' + rec.title;
+      c.title = rec.detail;
+      c.onclick = () => openSheet(rec);
+      box.appendChild(c);
+    }
+  } catch (e) {}
+}
+
+function modelForRec(rec) {
+  const opts = [...document.querySelectorAll('#model option')];
+  const m = (rec.detail || '').match(/auto\/([a-z0-9-]+)/);
+  if (m) { const hit = opts.find(o => o.value.includes(m[1])); if (hit) return hit; }
+  return opts.find(o => o.value && (rec.detail || '').includes(o.value)) || null;
+}
+
+let sheetRec = null, sheetReturnFocus = null;
+function closeSheet() {
+  $('#sheet').hidden = true;
+  document.removeEventListener('keydown', sheetTrap);
+  if (sheetReturnFocus && sheetReturnFocus.focus) sheetReturnFocus.focus();
+  sheetReturnFocus = null;
+}
+function sheetTrap(e) {
+  if ($('#sheet').hidden) { document.removeEventListener('keydown', sheetTrap); return; }
+  if (e.key !== 'Tab') return;
+  const focusables = [...document.querySelectorAll('#sheet button:not([disabled])')];
+  if (!focusables.length) return;
+  const first = focusables[0], last = focusables[focusables.length - 1];
+  if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+  else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+}
+function openSheet(rec) {
+  sheetRec = rec;
+  $('#sheetTitle').textContent = rec.title;
+  $('#sheetDetail').textContent = rec.detail;
+  $('#sheetModel').disabled = !modelForRec(rec);
+  $('#sheetPrompt').disabled = false;
+  $('#sheetAsk').disabled = false;
+  sheetReturnFocus = document.activeElement;
+  $('#sheet').hidden = false;
+  document.addEventListener('keydown', sheetTrap);
+  $('#sheetClose').focus();
+  learn('sheet', rec.title);
+}
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && !$('#sheet').hidden) closeSheet();
+});
+
+$('#sheetClose').onclick = () => closeSheet();
+$('#helpBtn').onclick = async () => {
+  const view = (document.querySelector('.view.on') || {}).id || 'view-chat';
+  const topic = view.replace('view-', '');
+  const q = {chat: 'chat', files: 'files', remote: 'ssh remote terminal', skills: 'skills',
+             agents: 'agents opencode', companion: 'companion'}[topic] || topic;
+  const r = await (await deckFetch('/api/companion/advice?q=' + encodeURIComponent(q))).json();
+  $('#sheetTitle').textContent = 'Help: ' + topic;
+  $('#sheetDetail').textContent = (r.answer || 'no help available') + '\n\nShortcuts: Enter sends · Shift+Enter newline · ↑ recalls sent prompts · Ctrl+K searches history · Ctrl+Enter sends from anywhere · Esc closes this sheet.';
+  $('#sheetModel').disabled = true;
+  $('#sheetPrompt').disabled = true;
+  $('#sheetAsk').disabled = true;
+  $('#sheet').hidden = false;
+  learn('help', topic);
+};
+$('#sheet').onclick = e => { if (e.target === $('#sheet')) closeSheet(); };
+$('#sheetModel').onclick = () => {
+  const o = sheetRec && modelForRec(sheetRec);
+  if (o) { o.selected = true; learn('sheet-action', 'model'); }
+  closeSheet();
+};
+$('#sheetPrompt').onclick = () => {
+  if (sheetRec) {
+    $('#prompt').value = sheetRec.detail;
+    autosize();
+    localStorage.setItem('deckDraft', $('#prompt').value);
+    $('#prompt').focus();
+    learn('sheet-action', 'prompt');
+  }
+  closeSheet();
+};
+$('#sheetAsk').onclick = async () => {
+  const title = sheetRec ? sheetRec.title : '';
+  closeSheet();
+  document.querySelector('.tab[data-view="companion"]').click();
+  if (title) { $('#compAsk').value = title; await compAsk(); }
+};
+
+$('#compAskGo').onclick = compAsk;
+$('#compAskAI').onclick = async () => {
+  const q = $('#compAsk').value.trim();
+  if (!q) return;
+  const out = $('#compAnswer');
+  out.style.display = 'block';
+  out.textContent = 'thinking with a model...';
+  try {
+    const r = await (await deckFetch('/api/companion/ask', {method: 'POST', headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({q, model: $('#model').value})})).json();
+    out.textContent = r.ok ? ((r.via ? '[' + r.via + '] ' : '') + r.answer) : (r.error || 'model unavailable');
+    if (r.ok) learn('companion-ask', q.slice(0, 60));
+  } catch (e) { out.textContent = String(e); }
+};
+$('#compAsk').addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); compAsk(); } });
+$('#healthRun').onclick = async () => {
+  $('#healthStatus').textContent = 'running...';
+  try {
+    const r = await (await deckFetch('/api/selfheal/run', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: '{"auto":true}'})).json();
+    $('#healthStatus').textContent = r.ok ? ('healthy · score ' + (r.after || {}).score) : ('remedies applied · score ' + (r.after || {}).score);
+    healthRefresh(); errRefresh();
+  } catch (e) { $('#healthStatus').textContent = String(e); }
+};
+document.querySelectorAll('#localDataRow [data-clear]').forEach(b => b.onclick = () => {
+  localStorage.removeItem(b.dataset.clear);
+  toast('cleared ' + b.dataset.clear);
+  learn('localdata', 'clear:' + b.dataset.clear);
+});
+$('#localDataExport').onclick = () => {
+  const dump = {};
+  for (const k of Object.keys(localStorage)) {
+    dump[k] = k === 'deckToken' ? '<redacted>' : localStorage.getItem(k);
+  }
+  saveText('deck-localdata.json', JSON.stringify(dump, null, 1));
+  learn('localdata', 'export');
+};
+$('#backupDb').onclick = async () => {
+  const r = await (await deckFetch('/api/backup', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: '{}'})).json();
+  toast(r.ok ? ('backup ' + r.path + ' (' + r.bytes + ' B)') : (r.error || 'backup failed'));
+  learn('backup', r.ok ? 'ok' : 'failed');
+};
+$('#restoreDb').onclick = async () => {
+  if (!confirm('Restore the latest backup? The current state is backed up first.')) return;
+  const r = await (await deckFetch('/api/restore', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: '{}'})).json();
+  toast(r.ok ? ('restored ' + r.restored) : (r.error || 'restore failed'));
+  learn('restore', r.ok ? 'ok' : 'failed');
+};
+$('#compForget').onclick = async () => {
+  if (!confirm('Delete everything the companion learned?')) return;
+  await deckFetch('/api/companion/forget', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: '{}'});
+  $('#compStatus').textContent = 'memory cleared';
+  compRefresh();
+};
+async function openDoc(name) {
+  const v = $('#docView');
+  v.style.display = 'block';
+  v.textContent = 'loading...';
+  const r = await (await deckFetch('/api/docs?name=' + name)).json();
+  v.textContent = r.ok ? r.content : (r.error || 'error');
+  $('#docStatus').textContent = r.ok ? (r.name + ' loaded') : '';
+  if (r.ok) learn('doc', name);
+}
+$('#docReadme').onclick = () => openDoc('README');
+$('#docChangelog').onclick = () => openDoc('CHANGELOG');
+$('#compExport').onclick = async () => {
+  const r = await (await deckFetch('/api/companion/export')).json();
+  if (!r.ok) { $('#compStatus').textContent = 'export failed'; return; }
+  const blob = new Blob([JSON.stringify(r, null, 1)], {type: 'application/json'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'deck-companion-memory.json';
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+  $('#compStatus').textContent = 'exported ' + (r.prefs || []).length + ' preferences';
+  toast('exported ' + (r.prefs || []).length + ' preferences');
+};
+$('#compImport').onclick = () => $('#compImportFile').click();
+$('#compImportFile').onchange = async ev => {
+  const f = ev.target.files[0];
+  if (!f) return;
+  try {
+    const payload = JSON.parse(await f.text());
+    const r = await (await deckFetch('/api/companion/import', {method: 'POST', headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify(payload)})).json();
+    $('#compStatus').textContent = r.ok ? ('imported ' + r.imported_prefs + ' preferences') : 'import failed';
+    toast(r.ok ? ('imported ' + r.imported_prefs + ' preferences') : 'import failed');
+    compRefresh();
+  } catch (e) { $('#compStatus').textContent = 'bad file: ' + e; }
+  ev.target.value = '';
+};
+$('#logTail').onclick = async () => {
+  const v = $('#logView');
+  v.style.display = 'block';
+  const r = await (await deckFetch('/api/logs?lines=80')).json();
+  v.textContent = r.ok ? r.lines.join('\n') : (r.error || 'error');
+  $('#logTailStatus').textContent = r.ok ? (r.lines.length + ' lines') : '';
+};
+
+async function copyDiagnostics() {
+  try {
+    const [v, m, h, e] = await Promise.all([
+      deckFetch('/api/version').then(r => r.json()),
+      deckFetch('/api/metrics').then(r => r.json()),
+      deckFetch('/api/health').then(r => r.json()),
+      deckFetch('/api/selfheal/errors').then(r => r.json()),
+    ]);
+    const diag = {generated: new Date().toISOString(), version: v, metrics: m, health: h,
+                  errors: (e.errors || []).slice(0, 5)};
+    const text = JSON.stringify(diag, null, 1);
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      await navigator.clipboard.writeText(text);
+      $('#diagStatus').textContent = 'copied (' + text.length + ' chars)';
+      toast('diagnostics copied');
+    } else {
+      saveText('agent-deck-diagnostics.json', text);
+      $('#diagStatus').textContent = 'saved file';
+    }
+  } catch (err) { $('#diagStatus').textContent = 'failed: ' + err; }
+}
+$('#copyDiag').onclick = copyDiagnostics;
+
+$('#selfCheck').onclick = async () => {
+  $('#selfCheckStatus').textContent = 'running test suite...';
+  try {
+    const r = await (await deckFetch('/api/selfcheck')).json();
+    $('#selfCheckStatus').textContent = r.ok ? (r.tests + ' tests OK') : ('FAILED: ' + (r.summary || r.error || ''));
+    toast(r.ok ? ('self-check: ' + r.tests + ' tests OK') : 'self-check failed');
+    if (!r.ok) {
+      const d = document.createElement('div'); d.className = 'entry err';
+      d.textContent = (r.tail || r.summary || r.error || '').slice(-300);
+      $('#errList').prepend(d);
+    }
+  } catch (e) { $('#selfCheckStatus').textContent = String(e); }
+};
+
+$('#updateCheck').onclick = async () => {
+  const r = await (await deckFetch('/api/selfupdate/check')).json();
+  $('#updateStatus').textContent = r.update_available
+    ? ('update available: ' + r.bundles.filter(b => b.newer).map(b => b.version).join(', '))
+    : ('up to date · v' + (r.current || '?'));
+};
+$('#updateApply').onclick = async () => {
+  const chk = await (await deckFetch('/api/selfupdate/check')).json();
+  const newer = (chk.bundles || []).filter(b => b.newer);
+  if (!newer.length) { $('#updateApplyStatus').textContent = 'no newer bundle in workspace'; return; }
+  $('#updateApplyStatus').textContent = 'applying ' + newer[0].file + '...';
+  const r = await (await deckFetch('/api/selfupdate/apply', {method: 'POST', headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({bundle: newer[0].file})})).json();
+  $('#updateApplyStatus').textContent = r.ok ? ('applied ' + r.from_version + ' → ' + r.to_version + ' · restart required') : (r.error || 'failed');
+  learn('selfupdate', r.ok ? 'applied' : 'failed');
+};
+$('#updateRestart').onclick = async () => {
+  if (!confirm('Restart the Agent Deck server now?')) return;
+  $('#updateApplyStatus').textContent = 'restarting...';
+  try {
+    const r = await (await deckFetch('/api/selfupdate/restart', {method: 'POST', headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({confirm: true})})).json();
+    if (r.ok) { $('#updateApplyStatus').textContent = 'restarted - reloading in a moment'; setTimeout(() => location.reload(), 2500); }
+    else { $('#updateApplyStatus').textContent = r.error || 'restart failed'; }
+  } catch (e) {
+    $('#updateApplyStatus').textContent = 'server restarting - reloading shortly';
+    setTimeout(() => location.reload(), 3000);
+  }
+};
+async function pollStatus() {
+  try {
+    const m = await (await deckFetch('/api/models')).json();
+    if (m.ok) { $('#pOmni').textContent = 'omniroute ' + m.count + ' · keyless ' + (m.keyless || []).length; $('#pOmni').className = 'pill ok'; }
+    else if (m.stale) { $('#pOmni').textContent = 'omniroute stale · ' + m.count; $('#pOmni').className = 'pill warn'; }
+    else { $('#pOmni').textContent = 'omniroute down'; $('#pOmni').className = 'pill bad'; }
+    const ex = m.extra || {};
+    const on = Object.entries(ex).filter(([, v]) => v.configured).map(([k]) => k);
+    $('#pExtra').textContent = on.length ? 'providers ' + on.join('+') : 'providers local-only';
+    $('#pExtra').className = 'pill ' + (on.length ? 'ok' : '');
+  } catch (e) { $('#pOmni').textContent = 'omniroute down'; $('#pOmni').className = 'pill bad'; }
+  try {
+    const l = await (await deckFetch('/api/local')).json();
+    if (l.ok) { $('#pLocal').textContent = 'local ' + l.count; $('#pLocal').className = 'pill ok'; }
+    else { $('#pLocal').textContent = 'local down'; $('#pLocal').className = 'pill bad'; }
+  } catch (e) { $('#pLocal').textContent = 'local down'; $('#pLocal').className = 'pill bad'; }
+  netBadge();
+  compRefresh();
+}
+setInterval(pollStatus, 60000);
+document.addEventListener('visibilitychange', () => { if (!document.hidden) pollStatus(); });
+
+compRefresh(); healthRefresh(); errRefresh(); auditRefresh(); refreshSuggestions(); loadQuickPrompts(); renderRecentFiles();
+
+/* button ripple: one delegated passive listener, transform/opacity only */
+document.addEventListener('pointerdown', e => {
+  const b = e.target.closest('button');
+  if (!b || b.disabled) return;
+  const r = b.getBoundingClientRect();
+  const s = Math.max(r.width, r.height) || 40;
+  const rip = document.createElement('span');
+  rip.className = 'ripple';
+  rip.style.cssText = 'width:' + s + 'px;height:' + s + 'px;left:' + (e.clientX - r.left - s / 2) + 'px;top:' + (e.clientY - r.top - s / 2) + 'px';
+  b.appendChild(rip);
+  setTimeout(() => rip.remove(), 600);
+}, {passive: true});
+
+boot();
+</script>
+</body>
+</html>

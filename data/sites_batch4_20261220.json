@@ -1,0 +1,61 @@
+{
+ "https://promptgather.io/prompts/gpt-image-2": {
+  "title": "GPT Image 2 Prompt Library - Free Prompts & Examples - PromptGather.io",
+  "desc": "Browse GPT Image 2 prompts and examples. Discover prompt ideas for photorealistic images, accurate text rendering, UI mockups, product visuals, and image editin"
+ },
+ "https://nanoprompts.org/": {
+  "title": "Nano Banana Prompt Library \u2014 Free Prompts for GPT Image 2",
+  "desc": "Explore 400+ free Nano Banana prompts for character sheets, product mockups and photo edits. Compare examples and copy prompts for GPT Image 2."
+ },
+ "https://promptbase.com/": {
+  "error": "HTTP Error 403: Forbidden"
+ },
+ "https://bananaprompts.org/trend-prompts": {
+  "title": "Trend Prompts - Discover Popular AI Art Prompts",
+  "desc": "Explore trending AI art prompts for Midjourney, Stable Diffusion, and more. Copy, create, and get inspired by the best community prompts."
+ },
+ "https://gptimage2-prompts.com/": {
+  "title": "GPT Image 2 Prompts Gallery and Image Generator",
+  "desc": "Find GPT Image 2 prompts, study prompt examples, and turn copy-ready ideas into AI images with a focused gallery and generator workflow."
+ },
+ "https://novita.ai/": {
+  "title": "Novita AI - AI & Agent Cloud for Developers",
+  "desc": "Access 200+ AI models through one API at low prices. Launch agent sandboxes in minutes on AI infrastructure for developers."
+ },
+ "https://serpapi.com/integrations": {
+  "title": "SerpApi: Integrations",
+  "desc": "Easy integration. SerpApi provides APIs and integrations for multiple programming languages and AI tools, including Model Context Protocol (MCP)."
+ },
+ "https://docs.cloud.google.com/gemini/docs/overview": {
+  "title": "Google Cloud with Gemini overview | Gemini for Google Cloud | Google Cloud Documentation",
+  "desc": "Explore how Gemini provides AI-powered assistance for development, data analysis, and operations in Google Cloud."
+ },
+ "https://docs.cloud.google.com/docs/ai-ml": {
+  "title": "AI and ML | Google Cloud Documentation",
+  "desc": "Documentation and resources for Google Cloud AI and ML products, covering platforms, pre-trained models, and tools for building smart applications."
+ },
+ "https://docs.cloud.google.com/docs/samples": {
+  "title": "Google Cloud samples | Google Cloud Documentation",
+  "desc": "Search for samples demonstrating the usage of Google Cloud products."
+ },
+ "https://docs.cloud.google.com/docs/generative-ai/choose-models-infra-for-ai": {
+  "title": "Gen AI | AI and ML | Google Cloud Documentation",
+  "desc": "Choose models and infrastructure for your generative AI application"
+ },
+ "https://docs.cloud.google.com/architecture/migrations": {
+  "title": "Migration resources | Cloud Architecture Center | Google Cloud Documentation",
+  "desc": "Architecture guides for migrating workloads to Google Cloud."
+ },
+ "https://docs.cloud.google.com/document-ai/docs/ce-with-genai": {
+  "title": "Custom extractor with generative AI | Document AI | Google Cloud Documentation",
+  "desc": ""
+ },
+ "https://android-developers.googleblog.com/2026/08/tinder-app-cold-start-r8-configuration-analyzer.html": {
+  "title": "Android Developers Blog: Tinder cuts app cold starts by 47% with new R8 Configuration Analyzer",
+  "desc": ""
+ },
+ "https://codeberg.org/gitnex/GitNex": {
+  "title": "gitnex/GitNex: Android client for Forgejo(https://codeberg.org), Gitea(https://gitea.com) [OR your custom hosted server] - Codeberg.org",
+  "desc": "GitNex - Android client for Forgejo(https://codeberg.org), Gitea(https://gitea.com) [OR your custom hosted server]"
+ }
+}

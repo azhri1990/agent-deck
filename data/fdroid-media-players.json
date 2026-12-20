@@ -1,0 +1,1207 @@
+[
+{
+"package": "dev.sebaubuntu.athena",
+"name": "",
+"summary": "Review your device's information, from hardware to software."
+},
+{
+"package": "fr.free.nrw.commons",
+"name": "",
+"summary": "\u062a\u062d\u0645\u064a\u0644 \u0627\u0644\u0635\u0648\u0631 \u0625\u0644\u0649 wikimedia.org"
+},
+{
+"package": "cc.echonet.coolmicapp",
+"name": "",
+"summary": "Icecast bronkli\u00ebnt"
+},
+{
+"package": "net.reichholf.dreamdroid",
+"name": "",
+"summary": "Steuer- und Streamingclient f\u00fcr enigma2 basierte Dreamboxen"
+},
+{
+"package": "pl.hypeapp.endoscope",
+"name": "",
+"summary": "Stroom live video van die kamera tussen Android-toestelle oor Wi-Fi netwerk."
+},
+{
+"package": "org.jumascola.filmflip",
+"name": "",
+"summary": "Film negative photo recovery app"
+},
+{
+"package": "com.studio4plus.homerplayer2",
+"name": "",
+"summary": "H\u00f6rb\u00fccher und Podcasts: einfacher Player, verwaltet von einem Betreuer"
+},
+{
+"package": "com.infomaniak.meet",
+"name": "",
+"summary": "Kostenlose und sichere L\u00f6sung f\u00fcr Videokonferenzen"
+},
+{
+"package": "com.brouken.player",
+"name": "",
+"summary": "Jednoduch\u00fd video p\u0159ehr\u00e1va\u010d zalo\u017een\u00fd na knihovn\u011b ExoPlayer"
+},
+{
+"package": "io.gitlab.listentogether",
+"name": "",
+"summary": "Gemeinsam Podcasts und andere Audiodateien anh\u00f6ren."
+},
+{
+"package": "com.mattgmg.miracastwidget",
+"name": "",
+"summary": "\u0648\u064a\u062f\u062c\u062a Miracast"
+},
+{
+"package": "com.craxiom.networksurvey",
+"name": "",
+"summary": "Mobilfunk, WLAN, Bluetooth und GNSS erfassen, speichern, streamen oder hochladen"
+},
+{
+"package": "com.matt.outfield",
+"name": "",
+"summary": "\u062c\u0647\u0627\u0632 \u062a\u062d\u0643\u0645 \u0639\u0646 \u0628\u0639\u062f \u0644\u0628\u0631\u0646\u0627\u0645\u062c Open Broadcaster Software (OBS)."
+},
+{
+"package": "es.wolfi.app.passman",
+"name": "",
+"summary": "Erm\u00f6glicht die Verwaltung der Anmeldeinformationen aus der Nextcloud Passman App"
+},
+{
+"package": "fr.mobdev.peertubelive",
+"name": "",
+"summary": "Streamujte kameru sv\u00e9ho za\u0159\u00edzen\u00ed do kan\u00e1lu PeerTube!"
+},
+{
+"package": "io.github.scovillo.playondlna",
+"name": "",
+"summary": "Spiele deine Medien werbefrei auf DLNA-Playern in deinem Netzwerk ab!"
+},
+{
+"package": "se.arctosoft.vault",
+"name": "",
+"summary": "Fotos und Videos in einem verschl\u00fcsselten und sicheren Galerietresor aufbewahren"
+},
+{
+"package": "org.videolan.vlc",
+"name": "",
+"summary": "VLC vir Android is die beste open source video en musiek speler, vinnig en makli"
+},
+{
+"package": "com.lolo.io.onelist",
+"name": "1List - Simple Lists for TODO, Shopping, Movies...",
+"summary": "Simple app to manage several lists from only one screen"
+},
+{
+"package": "io.github.rainerwingel.aurallisten",
+"name": "AA-AuralListen Podcatcher",
+"summary": "Privater, werbefreier Podcatcher \u2013 Audio und Video, ohne Konto, alle Daten lokal"
+},
+{
+"package": "alt.nainapps.aer",
+"name": "Aer - Fork of Anemo",
+"summary": "Private storage utility for android with support for external storage media"
+},
+{
+"package": "space.ring0.airheadwaves",
+"name": "AirheadWaves",
+"summary": "Stream Android audio to any Linux device over WiFi"
+},
+{
+"package": "io.github.jqssun.airplay",
+"name": "AirPlay Server",
+"summary": "AirPlay receiver implementation for Android with video and audio support."
+},
+{
+"package": "com.autismprime.animationmaker",
+"name": "Animation Maker",
+"summary": "A tool to convert image sequences into video files"
+},
+{
+"package": "uk.me.amugofjava.anytime",
+"name": "Anytime Podcast Player",
+"summary": "The easy to use open-source podcast player for mobile and tablet."
+},
+{
+"package": "com.aradia.audiobook",
+"name": "Aradia: LibriVox listener",
+"summary": "Find, stream, and download free public-domain audiobooks."
+},
+{
+"package": "cat.naval.atalaya",
+"name": "Atalaya",
+"summary": "Monitor and get information from nearby cell phone towers."
+},
+{
+"package": "org.atalk.android",
+"name": "aTalk",
+"summary": "XMPP/Jabber client with encrypted instant messaging and video calls"
+},
+{
+"package": "app.atrium",
+"name": "Atrium",
+"summary": "Control your self-hosted media stack from one app"
+},
+{
+"package": "com.freelanzer.autoscroller",
+"name": "AutoScroller",
+"summary": "Auto-scroll videos with digital wellbeing"
+},
+{
+"package": "com.cocode.babakplayer",
+"name": "BabakPlayer",
+"summary": "Plays shared media parts back in order, as one continuous playlist"
+},
+{
+"package": "com.babytouchlock",
+"name": "Baby Touch Lock",
+"summary": "Block accidental touches, gestures and buttons while your kid watches videos"
+},
+{
+"package": "net.pgaskin.batterytile",
+"name": "Battery Tile",
+"summary": "QS tile with detailed battery information."
+},
+{
+"package": "de.phasenrauscher.bicyweather",
+"name": "bicyweather",
+"summary": "A simple weather forecast for german cities."
+},
+{
+"package": "cn.a10miaomiao.bilidown",
+"name": "BiliDownOut",
+"summary": "Export videos downloaded from the Android version of Bilibili App"
+},
+{
+"package": "com.greenaddress.greenbits_android_wallet",
+"name": "Blockstream App (Green)",
+"summary": "Bitcoin - secure and easy"
+},
+{
+"package": "net.nhiroki.bluelinesolarinfo",
+"name": "Blue Line Solar Info",
+"summary": "Sun & moon information"
+},
+{
+"package": "dev.arnv.bluke",
+"name": "Bluke",
+"summary": "Use your phone as a Bluetooth keyboard, gamepad, trackpad, and media remote"
+},
+{
+"package": "app.brix",
+"name": "Brix",
+"summary": "Free and open IRL streaming from your phone, on the move"
+},
+{
+"package": "eu.artectrex.bunny",
+"name": "Bunny Media Editor",
+"summary": "Media editor: edit images and videos on your phone"
+},
+{
+"package": "cc.kafuu.bilidownload",
+"name": "BVD",
+"summary": "bilibili video resource downloader"
+},
+{
+"package": "de.k3b.android.calef",
+"name": "CalEF (Calendar Eintrag Formatierer)",
+"summary": "Erstelle Verabredungs-Best\u00e4tigungs-Nachricht aus Android-Kalender-Eintrag."
+},
+{
+"package": "in.caffeinelabs.cassettecat",
+"name": "CassetteCat",
+"summary": "Privacy-first music player for local media and self-hosted streaming"
+},
+{
+"package": "com.weenas.castbay",
+"name": "CastBay",
+"summary": "AirPlay and DLNA receiver for Android TVs, TV boxes, car displays and tablets"
+},
+{
+"package": "app.fedilab.castlab",
+"name": "CastLab",
+"summary": ""
+},
+{
+"package": "eu.tilk.cdlcplayer",
+"name": "CDLC Player",
+"summary": "A player for guitar tabs in CDLC format"
+},
+{
+"package": "ml.vivekthazhathattil.chalachithram",
+"name": "Chalachithram",
+"summary": "Quiz app based on dialogues from Malayalam movies"
+},
+{
+"package": "com.ulicae.cinelog",
+"name": "CineLog",
+"summary": "Rate and review movies and series you saw. Build your own review database !"
+},
+{
+"package": "com.adeeteya.classipod",
+"name": "ClassiPod",
+"summary": "\ud83c\udfb5 iPod Classic player for local music and Subsonic/Navidrome streaming"
+},
+{
+"package": "io.github.udonnko.cliprecorder",
+"name": "ClipRecorder",
+"summary": "A privacy-friendly video recorder with clip management, effects, and merging"
+},
+{
+"package": "com.cloudbasepredictor",
+"name": "Cloudbase Predictor",
+"summary": "Weather forecasts for soaring and free-flight pilots"
+},
+{
+"package": "co.ec.cnsyn.codecatcher",
+"name": "CodeCatcher",
+"summary": "Filter Sms Messages and Automate Your Device"
+},
+{
+"package": "ac.robinson.mediaphone",
+"name": "Com-Phone Story Maker",
+"summary": "Create, tell, share and enjoy multimedia digital stories"
+},
+{
+"package": "sh.hnet.comfychair",
+"name": "ComfyChair",
+"summary": "Native Android client for ComfyUI - generate AI images and videos on mobile"
+},
+{
+"package": "org.toolforge.como",
+"name": "Como",
+"summary": "Spiele, die Wissen zu Wikidata und anderen Wikimedia-Projekten beitragen"
+},
+{
+"package": "com.megamaced.crate",
+"name": "Crate",
+"summary": "Catalogue your physical media collection \u2014 stored on your own Nextcloud."
+},
+{
+"package": "com.tnibler.cryptocam",
+"name": "Cryptocam - Verschl\u00fcsselnde Kamera",
+"summary": "Sch\u00fctzt sensible Videos und Fotos, indem sie live verschl\u00fcsselt werden"
+},
+{
+"package": "com.nikola.jakshic.dagger",
+"name": "Dagger: Dota 2 Stats",
+"summary": "Stay up-to-date with the latest Dota 2 matches, watch streams, and more."
+},
+{
+"package": "com.digital.datamosh",
+"name": "Datamosh",
+"summary": "Create live datamoshed videos with your camera"
+},
+{
+"package": "rs.in.dbase.downloader",
+"name": "DBase Downloader",
+"summary": "Download video and music from 1,750+ sites with yt-dlp and FFmpeg"
+},
+{
+"package": "com.rr.numio.decibel",
+"name": "Decibel: Volume Booster",
+"summary": "Make your phone louder. Volume booster for speakers, videos and calls. No ads."
+},
+{
+"package": "com.drejo.androidvideoplayer.fdroid",
+"name": "drejo player",
+"summary": "Tiny ad-free player with reliable next/previous across mp4 + mkv folders"
+},
+{
+"package": "com.duetto",
+"name": "Duetto",
+"summary": "Ein kleines Discord f\u00fcr zwei, auf dem eigenen Server: Sprach- und Videokanal."
+},
+{
+"package": "com.akylas.enforcedoze",
+"name": "EnforceDoze",
+"summary": "Enable Doze mode immediately after screen off and turn off motion sensing"
+},
+{
+"package": "org.y20k.escapepod",
+"name": "Escapepod\u00a0\u2013\u00a0Podcastplayer",
+"summary": "Escapepod ist eine einfache und leichte App zum H\u00f6ren von Podcasts."
+},
+{
+"package": "com.mhdni.euphony",
+"name": "Euphony",
+"summary": "Euphony \u2014 a beautiful, ad-free music streaming client for Android"
+},
+{
+"package": "com.fadcam",
+"name": "FadCam",
+"summary": "Background video recorder, screen recorder and remote camera control."
+},
+{
+"package": "com.tharunbirla.fetchit",
+"name": "FetchIt",
+"summary": "FetchIt download video from YouTube, Twitter, Instagram, Facebook, and more."
+},
+{
+"package": "com.caydey.ffshare",
+"name": "FFShare",
+"summary": "Compress image, video and audio files through ffmpeg before sharing them"
+},
+{
+"package": "com.etb.filemanager",
+"name": "FileManagerSphere",
+"summary": "Make organizing, navigating and manipulating documents and media more efficient"
+},
+{
+"package": "dev.bikram.filepipe.gh",
+"name": "FilePipe: Auto Files Organizer",
+"summary": "Your files, your rules. Automatically sort and move media with smart rules."
+},
+{
+"package": "com.movietrivia.filmfacts",
+"name": "FilmFacts",
+"summary": "Fun trivia game for cinema enthusiasts"
+},
+{
+"package": "com.nsheremet.filmlab",
+"name": "FilmLab",
+"summary": "Edit photos on your device with film-inspired looks"
+},
+{
+"package": "de.sirjofri.fingerlist",
+"name": "FingerList",
+"summary": "Finger client in a list format, suitable for microblogging and status messages."
+},
+{
+"package": "com.mskd.flux",
+"name": "Flux - Local Video Player",
+"summary": "Modern local video player and library for your movies, TV shows, and anime."
+},
+{
+"package": "allen.town.focus.podcast",
+"name": "FocusPodcast",
+"summary": "FocusPodcast is a quality podcast management and playback application"
+},
+{
+"package": "cz.martykan.forecastie",
+"name": "Forecastie",
+"summary": "A simple, copylefted libre software weather app for Android."
+},
+{
+"package": "com.tailgunnerx.frameextractor",
+"name": "Frame Extractor",
+"summary": "Extract high-resolution frames from any video with millisecond precision."
+},
+{
+"package": "com.freqcast",
+"name": "Freqcast",
+"summary": "Internet radio player that finds streams by pasting a station's website"
+},
+{
+"package": "org.app.geotagvideocamera",
+"name": "Geotag video camera",
+"summary": "Camera with a map and coordinates overlay."
+},
+{
+"package": "com.freetime.geoweather",
+"name": "GeoWeather",
+"summary": "Modern weather app with 16-day forecast for multiple cities"
+},
+{
+"package": "gizz.tapes.foss",
+"name": "Gizz Tapes",
+"summary": "Stream King Gizzard and the Lizard Wizard shows right to your phone!"
+},
+{
+"package": "io.github.antonkulaga.glucowatch",
+"name": "GlucoWatch",
+"summary": "Dexcom or Nightscout glucose, chart and forecast on a Wear OS watch"
+},
+{
+"package": "io.github.project_kaat.gpsdrelay",
+"name": "gpsdRelay",
+"summary": "Relay NMEA information from Android to gpsd."
+},
+{
+"package": "com.hazel.android",
+"name": "Hazel",
+"summary": "Save stories, highlights, multi posts, video, audio and images from 1500+ sites."
+},
+{
+"package": "org.headsetrewind",
+"name": "Headset Rewind",
+"summary": "Hold your headset's voice-command button to rewind active media"
+},
+{
+"package": "de.obsp.hostlookup",
+"name": "HostLookup",
+"summary": "Explore DNS records and network information across public resolvers"
+},
+{
+"package": "at.hackmas.android.schedule",
+"name": "H\u00e5ck mas Castle 2026 Fahrplan",
+"summary": "Eine Fahrplan-App f\u00fcr H\u00e5ck ma\u2019s Castle 2026"
+},
+{
+"package": "com.ensoft.imgurviewer",
+"name": "ImgurViewer",
+"summary": "A little image viewer to open image and video links from external applications."
+},
+{
+"package": "com.exner.tools.immichuploader",
+"name": "Immich Uploader",
+"summary": "App that can upload media files to your Immich instance."
+},
+{
+"package": "com.rohitsuratekar.NCBSinfo",
+"name": "Information about NCBS",
+"summary": "Information about NCBS and its surroundings."
+},
+{
+"package": "dev.inkcast.aos",
+"name": "Inkcast",
+"summary": "The companion app for Xteink X4 CrossPoint Reader"
+},
+{
+"package": "com.vakarux.instadownload",
+"name": "InstaDownload",
+"summary": "Download Instagram media to your device"
+},
+{
+"package": "fr.jnda.android.ipcalc",
+"name": "IPCalc Android",
+"summary": "IP tool: subnet calculations, network, broadcast, binary conversion, and geoloca"
+},
+{
+"package": "com.samyak.iptvminepro",
+"name": "IPTV Mine Pro",
+"summary": "Watch live TV channels, movies, and shows from M3U playlists."
+},
+{
+"package": "org.jellyfin.mobile",
+"name": "Jellyfin",
+"summary": "Mobiele kli\u00ebnt vir Jellyfin, die gratis sagteware media systeem"
+},
+{
+"package": "com.sjapps.jsonlist",
+"name": "Json List",
+"summary": "previewing JSON from file or url in a user-friendly list format"
+},
+{
+"package": "com.denser.june",
+"name": "June: Expressive Journal",
+"summary": "An open-source, secure, and offline-first multimedia journal"
+},
+{
+"package": "com.kingalexgilbert.kingpost",
+"name": "King Post",
+"summary": "Share videos to YouTube, TikTok, Instagram, and other Android apps"
+},
+{
+"package": "io.github.snd_r.komelia",
+"name": "Komelia",
+"summary": "Komga media client"
+},
+{
+"package": "com.egron.lampan",
+"name": "Lampan",
+"summary": "Stream Android audio to AirPlay speakers and TVs"
+},
+{
+"package": "com.raulshma.lenscast",
+"name": "LensCast",
+"summary": "Mach aus deinem Handy eine Netzwerkkamera: Web-, MJPEG- und RTSP-Streaming"
+},
+{
+"package": "com.luc4n3x.levyra",
+"name": "Levyra",
+"summary": "Native music streaming, playback, lyrics, downloads, and private insights"
+},
+{
+"package": "com.libreweatherrn",
+"name": "Libre Weather",
+"summary": "Libre weather app used to display a weather forecast."
+},
+{
+"package": "com.tharunbirla.librecuts",
+"name": "LibreCuts Beta",
+"summary": "LibreCuts is a free, open-source privacy friendly video editor for Android."
+},
+{
+"package": "com.rjnsdev.linklift.app",
+"name": "LinkLift",
+"summary": "YouTube & Instagram video downloader. Save HD videos, Reels, Shorts & audio."
+},
+{
+"package": "org.schabi.newpipe.localserver",
+"name": "LocalTube",
+"summary": "Self-hosted streaming server solution built on top of NewPipe Extractor"
+},
+{
+"package": "de.k3b.android.locationMapViewer",
+"name": "Location Map Viewer",
+"summary": "Display geografic information from url or local gpx/kml file in a map"
+},
+{
+"package": "com.patch4code.logline",
+"name": "Logline - MovieApp",
+"summary": "An Android Open Source Movie App"
+},
+{
+"package": "com.nsheremet.luxmeter",
+"name": "LuxMeter",
+"summary": "Meter light, plan film exposures and keep a photographic roll log"
+},
+{
+"package": "com.matrix.synapse.manager",
+"name": "Matrix Synapse Manager",
+"summary": "Admin panel for Synapse homeservers manage users rooms and media"
+},
+{
+"package": "com.srkovnar.mediadatefix",
+"name": "MediaDateFix",
+"summary": "Put your photos back in the correct order!"
+},
+{
+"package": "com.srkovnar.mediadatefixlegacy",
+"name": "MediaDateFix Legacy",
+"summary": "Put your photos back in the correct order!"
+},
+{
+"package": "dev.melodify.uranophilelab",
+"name": "Melodify",
+"summary": "a clean, ad-free Android music streaming app"
+},
+{
+"package": "org.mlm.miniter",
+"name": "Miniter",
+"summary": "Video editor built for simple tasks"
+},
+{
+"package": "space.mirlo.mobile",
+"name": "Mirlo",
+"summary": "Buy and stream music directly from independent artists"
+},
+{
+"package": "com.miroir",
+"name": "Miroir",
+"summary": "Stream your Android screen to any browser on your Wi-Fi. No cloud, no accounts."
+},
+{
+"package": "miru.miaomint",
+"name": "Miru",
+"summary": "An App that unifies websites for watching movies, comics and novels online"
+},
+{
+"package": "com.limelight",
+"name": "Moonlight Spiele Streaming",
+"summary": "Spiele von deinem PC auf Android spielen (mit NVIDIA oder SunshineStream)"
+},
+{
+"package": "com.jairaj.janglegmail.motioneye",
+"name": "Motion Eye",
+"summary": "Stream and connect all of your Surveillance network cameras"
+},
+{
+"package": "com.shalenmathew.movieflix",
+"name": "MovieFlix",
+"summary": "Cinephile's Movie Diary"
+},
+{
+"package": "com.werismoln.multibooter",
+"name": "MultiBooter",
+"summary": "Create bootable USB media and boot PCs directly from Android."
+},
+{
+"package": "com.musicremover.app",
+"name": "Murem",
+"summary": "Remove background music from videos and keep the voices, right on your phone."
+},
+{
+"package": "com.gokadzev.musify.fdroid",
+"name": "Musify",
+"summary": "Unlock the full potential of music: Stream effortlessly with one app!"
+},
+{
+"package": "com.github.muellerma.mute_reminder",
+"name": "Mute reminder",
+"summary": "Remind you to mute media"
+},
+{
+"package": "io.spaceapi.community.myhackerspace",
+"name": "MyHackerspace (New)",
+"summary": "View information about hacker- and makerspaces"
+},
+{
+"package": "org.vpilo.babymonitor",
+"name": "Nanna Baby Monitor",
+"summary": "Baby monitor to stream privately between your own phones and computers"
+},
+{
+"package": "com.keithvassallo.ncmediaprovider",
+"name": "NC Media Provider",
+"summary": "Your Nextcloud photos and albums in Android's photo picker, in every app"
+},
+{
+"package": "com.nkls.nekovideo",
+"name": "NekoVideo",
+"summary": "Open-Source-Lokaler Videoplayer mit Ordnern, privaten Inhalten und DLNA-Cast"
+},
+{
+"package": "com.pcinpact",
+"name": "Next Actualit\u00e9s informatiques",
+"summary": "Check out french Next computer news (even without an Internet connection)!"
+},
+{
+"package": "dev.anilbeesetti.nextplayer",
+"name": "Next Player",
+"summary": "A simple material you video player based on Media3"
+},
+{
+"package": "com.nextcloud.talk2",
+"name": "Nextcloud Talk",
+"summary": "M\u011bjte soukrom\u00e9 videohovory a chat pomoc\u00ed vlastn\u00edho serveru."
+},
+{
+"package": "ar.kevinroberts.nicotind",
+"name": "NicotinD",
+"summary": "Stream and organise your own self-hosted music library"
+},
+{
+"package": "app.auriel.nocean",
+"name": "Nocean",
+"summary": "Offline rich-text notes with fonts, media and no cloud"
+},
+{
+"package": "org.billthefarmer.notes",
+"name": "Notes",
+"summary": "Notebook with markdown formatting"
+},
+{
+"package": "org.courville.nova",
+"name": "NOVA Video Player",
+"summary": "Video-Player f\u00fcr lokale/Netzwerk-Inhalte mit Untertitel- und Metadaten-Download"
+},
+{
+"package": "com.kounex.obsBlade",
+"name": "OBS Blade",
+"summary": "OBS remote for your stream - scenes, audio, stats and chat, all in your pocket."
+},
+{
+"package": "com.odysee.floss",
+"name": "Odysee",
+"summary": "Explore a whole universe of videos on Odysee from regular people just like you!"
+},
+{
+"package": "com.example.oj_helper",
+"name": "oj_helper",
+"summary": "An app for looking up OJ information"
+},
+{
+"package": "com.arslandaim.omegaplayer",
+"name": "OmegaPlayer",
+"summary": "Better and easier video playback\nMusic player\nPrivate Vault with biometric"
+},
+{
+"package": "com.tjk104.openfndds",
+"name": "Open FNDDS Viewer",
+"summary": "Displays information from the USDA's Food and Nutrient Database for Dietary Stud"
+},
+{
+"package": "io.github.devhyper.openvideoeditor",
+"name": "Open Video Editor",
+"summary": "Quelloffenes Videobearbeitungsprogramm f\u00fcr Android, erstellt mit Media3 und Jetp"
+},
+{
+"package": "com.opencamera_sensors.app",
+"name": "OpenCamera Sensors",
+"summary": "Synchronized recording of video and IMU data with advanced camera options"
+},
+{
+"package": "com.openjump.app",
+"name": "OpenJump",
+"summary": "Spr\u00fcnge und Bewegungsgeschwindigkeit offline per Video analysieren"
+},
+{
+"package": "ch.betzengineering.openvine",
+"name": "OpenVine",
+"summary": "Record and stitch 6-second video clips. Offline and private."
+},
+{
+"package": "dev.konraditurbe.osmosis",
+"name": "Osmosis",
+"summary": "Copy photos and videos off DJI Osmo cameras over Bluetooth and Wi-Fi"
+},
+{
+"package": "com.sakethh.otic",
+"name": "Otic",
+"summary": "Minimal Android app to stream microphone input to the local network."
+},
+{
+"package": "fr.corenting.traficparis",
+"name": "Paris Transport Traffic",
+"summary": "Traffic information for subway/tramway... (Paris and suburbs)"
+},
+{
+"package": "org.framasoft.peertube",
+"name": "PeerTube",
+"summary": "Federated video platform"
+},
+{
+"package": "la.daube.photochiotte",
+"name": "PhotoChiotte",
+"summary": "media gallery and comic reader to handle huge device and online collections"
+},
+{
+"package": "dev.leonlatsch.photok",
+"name": "Photok - Sicherer Foto Tresor",
+"summary": "Privater Foto-Tresor, Fotos & Videos verstecken."
+},
+{
+"package": "com.example.photoswooper",
+"name": "PhotoSwooper",
+"summary": "A dating app for your photos & videos"
+},
+{
+"package": "org.esiliati.repo.picostreaming.app",
+"name": "PicoStreamingApp",
+"summary": "Minimal RTMP streaming app."
+},
+{
+"package": "com.ismartcoding.plain",
+"name": "PlainApp: Phone Web Portal",
+"summary": "Manage your phone on the web! Access files, contacts, videos, music & more."
+},
+{
+"package": "com.mshdabiola.playnotepad.foss",
+"name": "Play NotePad",
+"summary": "Robust note-taking app with multimedia and organizational features"
+},
+{
+"package": "com.plusplay.app",
+"name": "PlusPlay",
+"summary": "A minimal, lightweight Android video player app written in Kotlin"
+},
+{
+"package": "com.simondalvai.pocketbroomball",
+"name": "Pocket Broomball",
+"summary": "The world's first Broomball video game with 100+ real world teams!"
+},
+{
+"package": "com.skyd.anivu",
+"name": "PodAura",
+"summary": "Podcasts and RSS: listen, read, and download for offline playback"
+},
+{
+"package": "ac.mdiq.Podcini.A",
+"name": "Podcini.A - Extensible media instrument",
+"summary": "Your premier podcast/media instrument, now extensible, capable of YouTubing"
+},
+{
+"package": "ac.mdiq.podcini.X",
+"name": "Podcini.X - Podcast instrument",
+"summary": "Modern, feature-rich, without access to Youtube"
+},
+{
+"package": "app.podiumpodcasts.podium",
+"name": "podium (Podcasts)",
+"summary": "A modern, open-source Podcast app for Android."
+},
+{
+"package": "com.podverse.fdroid",
+"name": "Podverse",
+"summary": "Podcast app with clips, video, livestreams, playlists, profiles, and cross-platf"
+},
+{
+"package": "com.crome.forecastpoint",
+"name": "Point Forecast",
+"summary": "NWS point forecasts with maps, tides, and weather hazards"
+},
+{
+"package": "agersant.polaris",
+"name": "Polaris",
+"summary": "Music player for usage with a Polaris streaming server"
+},
+{
+"package": "luci.sixsixsix.powerampache2.fdroid",
+"name": "Power Ampache 2",
+"summary": "Music Streaming suite for Ampache, Nextcloud Music and compatible backends."
+},
+{
+"package": "com.annie.dictionary.fork",
+"name": "QDict",
+"summary": "A dictionary application for dictionaries in StarDict format."
+},
+{
+"package": "com.agatamessina.quandointv",
+"name": "QuandoInTV",
+"summary": "Don't miss the broadcast of your favorite TV programs"
+},
+{
+"package": "org.difft.temptalk",
+"name": "Quicall",
+"summary": "Secure messaging with chat, voice and video calls."
+},
+{
+"package": "phone.vishnu.quotes",
+"name": "Quotes - Quotes Status Creator",
+"summary": "Quotes Status Creator lets you share quotations as images on social media"
+},
+{
+"package": "com.livefast.eattrash.raccoonforfriendica",
+"name": "Raccoon",
+"summary": "Unlimited social: write as much as you want and enrich posts with formatting"
+},
+{
+"package": "com.dot.gallery",
+"name": "ReFra",
+"summary": "ReFra \u2014 A modern, open-source media gallery"
+},
+{
+"package": "org.avmedia.remotevideocam",
+"name": "Remote Video Camera",
+"summary": "Stream video/audio between two phones. Zero configuration."
+},
+{
+"package": "io.github.adithya_jayan.myrepertoirapp.fdroid",
+"name": "Repertoire",
+"summary": "An app for musicians to track their repertoire and media."
+},
+{
+"package": "com.resonance.music",
+"name": "Resonance",
+"summary": "Stream music from your Subsonic or Navidrome server"
+},
+{
+"package": "com.hexcorp.ringr",
+"name": "Ring-R",
+"summary": "Create custom ringtones from your favorite youtube videos"
+},
+{
+"package": "io.github.rufid",
+"name": "Rufid",
+"summary": "Write and recover bootable USB media"
+},
+{
+"package": "com.rinwave.sakuro",
+"name": "Sakuro",
+"summary": "Local video player with real-time, configurable upscaling"
+},
+{
+"package": "net.opendasharchive.openarchive.release",
+"name": "Save by OpenArchive",
+"summary": "Safely preserve, organize, and share your mobile media"
+},
+{
+"package": "com.worxbend.scenedeck",
+"name": "SceneDeck",
+"summary": "Control OBS scenes, audio, streaming and recording from your Android device"
+},
+{
+"package": "com.inod.screenofftimer",
+"name": "Screen Off Timer",
+"summary": "Clean sleep timer to stop media and lock screen."
+},
+{
+"package": "com.sdcardstoryteller",
+"name": "SDCard StoryTeller",
+"summary": "Play stories in Lunii\u00ae format from the SDCard"
+},
+{
+"package": "sitavi.seenema",
+"name": "Seenema: Filmtracker",
+"summary": "Filme und Serien festhalten und bewerten. Ohne Konto, ohne Werbung."
+},
+{
+"package": "com.github.umer0586.sensagram",
+"name": "Sensa Gram",
+"summary": "Stream Android sensor data over UDP with minimal latency."
+},
+{
+"package": "github.umer0586.sensorserver",
+"name": "Sensor Server",
+"summary": "Stream phone's sensors to websocket clients"
+},
+{
+"package": "com.github.umercodez.sensorspot",
+"name": "Sensor Spot",
+"summary": "Stream real-time Android sensor data over MQTT"
+},
+{
+"package": "me.timschneeberger.shizustore",
+"name": "ShizuStore",
+"summary": "App store for Shizuku apps that installs APKs from their upstream sources."
+},
+{
+"package": "com.elementlo.spark_list",
+"name": "Shorey",
+"summary": "manage personal information and knowledge"
+},
+{
+"package": "com.wirelessalien.android.moviedb",
+"name": "ShowCase",
+"summary": "Explore and organize your personal collection of movies and shows"
+},
+{
+"package": "com.example.siete_media",
+"name": "Siete y media",
+"summary": "Classic game of the Spanish deck 'Half past seven'"
+},
+{
+"package": "com.github.normplum.silentshare",
+"name": "SilentShare",
+"summary": "Share personal information with others visually in-person."
+},
+{
+"package": "com.fpf.smartscan",
+"name": "SmartScan",
+"summary": "Turn your images and videos into a personal knowledge base."
+},
+{
+"package": "app.smarttube.fdroid",
+"name": "SmartTube F-Droid",
+"summary": "Browse media content with your own rules on Android TV"
+},
+{
+"package": "de.badaix.snapcast",
+"name": "Snapcast - perfekt synchronisiertes Multi-Room Aud",
+"summary": "Snapcast-Client f\u00fcr Android"
+},
+{
+"package": "app.soundcenter.player",
+"name": "Sound Center",
+"summary": "Local music, podcast, stream and cloud player, built to enhance your quality of "
+},
+{
+"package": "com.github.soundpod",
+"name": "SoundPod",
+"summary": "A minimalist music streaming app"
+},
+{
+"package": "fr.nuage.souvenirs",
+"name": "Souvenirs",
+"summary": "Make photo albums and share them on Nextcloud. Support for image, sound, video, "
+},
+{
+"package": "com.sponsorcut",
+"name": "SponsorCut",
+"summary": "Remove unwanted segments from local video and audio files, with optional segment"
+},
+{
+"package": "nl.sonck.streamplayer",
+"name": "Stream Player",
+"summary": "A simple HTTP stream player"
+},
+{
+"package": "com.streamplayer.app",
+"name": "StreamPlayer",
+"summary": "Live internet radio and audio streaming"
+},
+{
+"package": "space.subread.app",
+"name": "SubRead",
+"summary": "Line an audiobook up with its ebook: subtitles and video, made on your device."
+},
+{
+"package": "space.subread.overlay",
+"name": "SubRead Overlay",
+"summary": "Subtitles (.srt) over any media player, in time with it. Tap a word."
+},
+{
+"package": "com.subtitlescreen",
+"name": "Subtitle Blocker",
+"summary": "Overlay to mask hard-coded subtitles on videos and social media."
+},
+{
+"package": "com.musheer360.swiftslate",
+"name": "SwiftSlate",
+"summary": "System-wide AI text assistant \u2014 type a trigger, get instant text transformation"
+},
+{
+"package": "org.woheller69.TimeLapseCam",
+"name": "TimeLapseCam",
+"summary": "Minimalistische App, die Zeitraffervideos aufzeichnet"
+},
+{
+"package": "de.kaffeemitkoffein.tinyweatherforecastgermany",
+"name": "Tiny Weather Forecast Germany",
+"summary": "P\u0159edpov\u011b\u010f po\u010das\u00ed na z\u00e1klad\u011b otev\u0159en\u00fdch dat z Deutscher Wetterdienst."
+},
+{
+"package": "webtor.app",
+"name": "Torrent Player",
+"summary": "Stream and download torrents directly on Android with external media players."
+},
+{
+"package": "com.stonegate.tsacdop",
+"name": "Tsacdop - Podcast Player",
+"summary": "Enjoy podcasts with Tsacdop! An open source podcast player built with flutter."
+},
+{
+"package": "dev.lojcs.tsacdop",
+"name": "Tsacdop-Fork - Podcast Player",
+"summary": "Enjoy podcasts with Tsacdop-Fork! A clean, simply beautiful, and friendly app."
+},
+{
+"package": "io.github.akarimarisa.tumblrdownloader",
+"name": "Tumblr Downloader",
+"summary": "Download images, videos and whole blogs from Tumblr"
+},
+{
+"package": "com.tunefriend.app",
+"name": "TuneFriend",
+"summary": "Stream music from your friend's Subsonic server"
+},
+{
+"package": "app.tvviewer.player",
+"name": "TV Viewer - IPTV Streaming",
+"summary": "Free open-source IPTV player with community channels and opt-in analytics."
+},
+{
+"package": "com.perflyst.twire",
+"name": "Twire",
+"summary": "Twire je open-source prohl\u00ed\u017ee\u010d a p\u0159ehr\u00e1va\u010d Twitch stream\u016f bez reklam."
+},
+{
+"package": "com.typeassist.app",
+"name": "TypeAssist",
+"summary": "AI-powered accessibility assistant for intelligent text transformations."
+},
+{
+"package": "seamain.org.typhoonEye",
+"name": "TyphoonEye",
+"summary": "Typhoon tracks, forecasts and alerts for the Northwest Pacific"
+},
+{
+"package": "com.rama.tui",
+"name": "T\u016b\u012b",
+"summary": "Privacy-first local media player."
+},
+{
+"package": "io.github.originalrecipe1.unfurlit",
+"name": "Unfurlit",
+"summary": "Open social-media links in a private native media viewer"
+},
+{
+"package": "de.eknoes.inofficialgolem",
+"name": "Unofficial Golem.de Reader",
+"summary": "Inoffizielle Golem App mit Videos, Darkmode und zus\u00e4tzl. Features f\u00fcr Abonnenten"
+},
+{
+"package": "me.zhanghai.android.untracker",
+"name": "Untracker",
+"summary": "Remove tracking information before sharing links"
+},
+{
+"package": "com.phnem.vetro",
+"name": "Vetro",
+"summary": "Minimal local-first media manager"
+},
+{
+"package": "com.lukeneedham.videodiary",
+"name": "Video Diary",
+"summary": "Video Diary - record your life in one short video a day"
+},
+{
+"package": "io.github.codeg0blin.videowallpaper",
+"name": "Video Live Wallpaper",
+"summary": "Set a video or animated GIF as a looping live wallpaper"
+},
+{
+"package": "systems.sieber.vscreensaver",
+"name": "Video-Bildschirmschoner",
+"summary": "Zeigt ein beliebiges eigenes Video als Bildschirmschoner"
+},
+{
+"package": "org.videomator",
+"name": "Videomator",
+"summary": "Open-source multi-track video and audio editor"
+},
+{
+"package": "net.m4j.ViMusic",
+"name": "ViMusic",
+"summary": "Seamlessly stream music from YouTube Music"
+},
+{
+"package": "groomiac.voicemailplayer",
+"name": "Voice Mail Player",
+"summary": "Play media files through phone's ear-piece"
+},
+{
+"package": "biz.binarysolutions.weatherusa",
+"name": "Weather Forecast USA",
+"summary": "7-day forecast; weather watches, warnings and advisories for any location in US"
+},
+{
+"package": "nl.baasmail.weathergrid",
+"name": "WeatherGrid",
+"summary": "A clean, modern 3-hour forecast grid widget for your home screen."
+},
+{
+"package": "io.kuenzler.whatsappwebtogo",
+"name": "WhatsApp Web To Go - Client f\u00fcr WhatsApp Web",
+"summary": "Nutze WhatsApp Web auf deinem Handy - sende Bilder, Audio und Videos!"
+},
+{
+"package": "com.vishnu.whatsappcleaner",
+"name": "WhatsAppCleaner",
+"summary": "Cleaner for WhatsApp - Clean Redundant Media and Files from Storage"
+},
+{
+"package": "com.gmail.anubhavdas54.whatsdeleted",
+"name": "WhatsDeleted",
+"summary": "See WhatsApp messages & media deleted by the sender."
+},
+{
+"package": "wiki.asaf.wikisayit",
+"name": "Wiki-Say-It!",
+"summary": "Record word pronunciations and contribute them to Wikimedia Commons and Wikidata"
+},
+{
+"package": "dev.encgallery",
+"name": "Wolf Gallery",
+"summary": "Encrypted, offline photo & video vault with a comfortable gallery"
+},
+{
+"package": "sh.unlimi.x2vx",
+"name": "x2vx: Social media link converter",
+"summary": "Convert X, TikTok, Bluesky and Reddit links to embed-friendly ones and copy"
+},
+{
+"package": "com.xmrchat.xmrpod",
+"name": "XMRPod",
+"summary": "Podcast player with Monero tipping support."
+},
+{
+"package": "de.yaacc",
+"name": "YAACC",
+"summary": "Media controller for UPnP/DLNA, Snapcast, Sendspin, FCast and more"
+},
+{
+"package": "tn.creativeteam.newyoutubelistingapp",
+"name": "Youtube Video Listing App (By The Creative Team)",
+"summary": "This app is a kind of Youtube Video catalog having an online cloud backend based"
+},
+{
+"package": "com.deniscerri.ytdl",
+"name": "YTDLnis",
+"summary": "Android Video/Audio Downloader app using yt-dlp"
+},
+{
+"package": "com.deedeedev.ytreader",
+"name": "YtReader",
+"summary": "Read YouTube subtitles with AI-powered text cleaning"
+},
+{
+"package": "de.christinecoenen.code.zapp",
+"name": "Zapp",
+"summary": "Collection of German public broadcasting live streams"
+},
+{
+"package": "app.zimly.backup",
+"name": "Zimly: S3 Backup",
+"summary": "Synchronise your media and documents to any S3 compatible storage"
+},
+{
+"package": "de.oeffisounds.app",
+"name": "\u00d6ffi Sounds",
+"summary": "Podcast-App mit ARD Sounds, BBC Sounds & \u00f6ffentlichem Radio"
+}
+]

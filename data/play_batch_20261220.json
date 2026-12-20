@@ -1,0 +1,682 @@
+{
+ "ai.mistral.chat": {
+  "dev": "Mistral AI",
+  "rating": 4.47,
+  "ratings": 51272,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Your AI agent for long-horizon tasks, fluent in your knowledge and tools."
+ },
+ "com.cuyikeji.popmaker": {
+  "dev": "Chongqing Cuyi Technology Co., Ltd.",
+  "rating": null,
+  "ratings": null,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Popmaker is a content production platform built for social media creators"
+ },
+ "tech.butterfly.app": {
+  "dev": "BUTTERFLY EFFECT PTE. LTD.",
+  "rating": 4.73,
+  "ratings": 556345,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "AI video generator, slides, website \\u0026 app builder, game maker. Just ask Manus."
+ },
+ "to.freedom.android2": {
+  "dev": "Eighty Percent Solutions Corporation",
+  "rating": 3.45,
+  "ratings": 8440,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Block apps \\u0026 websites on every device. Limit screen time and stay focused."
+ },
+ "skilldevs.com.manabox": {
+  "dev": "SkillDevs SC",
+  "rating": 4.8,
+  "ratings": 10118,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Boost your deck building"
+ },
+ "com.replit.app": {
+  "dev": "Replit",
+  "rating": 4.61,
+  "ratings": 54928,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Create apps, tools \\u0026 dashboards"
+ },
+ "com.minimax.ai": {
+  "dev": "MiniMax AI",
+  "rating": 3.6,
+  "ratings": 1911,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Deep Chat \\u0026 Research \\u0026 Code"
+ },
+ "com.kmplayer": {
+  "dev": "PANDORA.TV",
+  "rating": 4.01,
+  "ratings": 383746,
+  "cat": "VIDEO_PLAYERS",
+  "price": "0",
+  "desc": "4K~8K Perfect Video Player. MPG, MKV, HEVC. It supports files of all formats."
+ },
+ "com.base44.android": {
+  "dev": "Base44 LTD",
+  "rating": 4.36,
+  "ratings": 3741,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Build apps, websites and AI agents in minutes. No code, just your words."
+ },
+ "com.wb.goog.dcuniverse": {
+  "dev": "Warner Bros. International Enterprises",
+  "rating": null,
+  "ratings": null,
+  "cat": "COMICS",
+  "price": "0",
+  "desc": "Experience the largest selection of DC comics anywhere with DC UNIVERSE INFINITE"
+ },
+ "com.globalcomix.mobileapp": {
+  "dev": "GlobalComix",
+  "rating": 4.92,
+  "ratings": 6810,
+  "cat": "COMICS",
+  "price": "0",
+  "desc": "Digital Comics and Manga"
+ },
+ "com.collegehumor.chdropout": {
+  "dev": "DROPOUT by CollegeHumor",
+  "rating": 4.93,
+  "ratings": 110876,
+  "cat": "ENTERTAINMENT",
+  "price": "0",
+  "desc": "The home of Game Changer, Dimension 20, Make Some Noise, \\u0026 more exclusive shows!"
+ },
+ "com.kick.mobile": {
+  "dev": "KICK - Live Streaming",
+  "rating": 4.13,
+  "ratings": 361826,
+  "cat": "ENTERTAINMENT",
+  "price": "0",
+  "desc": "KICK is the fastest growing application for live streaming."
+ },
+ "dk.mymovies.mymovies4forandroidfree": {
+  "dev": "Binnerup Consult",
+  "rating": null,
+  "ratings": null,
+  "cat": "ENTERTAINMENT",
+  "price": "0",
+  "desc": "Catalog \\u0026 tracker of your DVD, Blu-ray \\u0026 Digital Movie and TV Collection Library"
+ },
+ "com.sondo.music.ai": {
+  "dev": "TUNESPHERE",
+  "rating": 3.86,
+  "ratings": 23430,
+  "cat": "MUSIC_AND_AUDIO",
+  "price": "0",
+  "desc": "Create your AI music videos and AI music"
+ },
+ "it.spaace.app": {
+  "dev": "Spaace it",
+  "rating": null,
+  "ratings": null,
+  "cat": "HOUSE_AND_HOME",
+  "price": "0",
+  "desc": "AI room redesign from a photo. Import your style and shop the decor."
+ },
+ "com.cliffweitzman.speechify2": {
+  "dev": "Speechify - Voice AI Assistant",
+  "rating": 4.41,
+  "ratings": 309610,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Text to Speech | Read Aloud Docs, Books, PDFs | Voice AI Assistant | AI Podcasts"
+ },
+ "com.getmimo": {
+  "dev": "Mimo: Learn to Code",
+  "rating": 4.72,
+  "ratings": 743898,
+  "cat": "EDUCATION",
+  "price": "0",
+  "desc": "Learn to code with JavaScript \\u0026 HTML. Take AI courses in just 5 minutes a day."
+ },
+ "ai.holymolly.tripo3daimodel": {
+  "dev": "Tripo AI",
+  "rating": 4.41,
+  "ratings": 21583,
+  "cat": "ART_AND_DESIGN",
+  "price": "0",
+  "desc": "Generate anything in 3D in seconds: 3D model maker for image to 3D model \\u0026 text."
+ },
+ "com.apple.atve.androidtv.appletv": {
+  "dev": "Apple",
+  "rating": 4.41,
+  "ratings": 228334,
+  "cat": "ENTERTAINMENT",
+  "price": "0",
+  "desc": "Stream Apple Originals, Formula 1\u00ae, and more."
+ },
+ "com.prism.live": {
+  "dev": "NAVER Corp.",
+  "rating": 4.74,
+  "ratings": 149672,
+  "cat": "VIDEO_PLAYERS",
+  "price": "0",
+  "desc": "Start live streaming on platforms such as Facebook, YouTube, Twitch and more"
+ },
+ "com.wbd.stream": {
+  "dev": "WarnerMedia Global Digital Services, LLC",
+  "rating": 4.86,
+  "ratings": 6147438,
+  "cat": "ENTERTAINMENT",
+  "price": "0",
+  "desc": "Watch hit original series, films, reality, and more on HBO Max."
+ },
+ "com.adobe.firefly": {
+  "dev": "Adobe",
+  "rating": 4.55,
+  "ratings": 33430,
+  "cat": "ART_AND_DESIGN",
+  "price": "0",
+  "desc": "AI-Powered creative tool: create images, video, photos, and animations from text"
+ },
+ "com.aspiro.tidal": {
+  "dev": "TIDAL",
+  "rating": 4.71,
+  "ratings": 396046,
+  "cat": "MUSIC_AND_AUDIO",
+  "price": "0",
+  "desc": "Offline and always ad-free - stream in the highest quality available."
+ },
+ "com.gearup.booster": {
+  "dev": "GearUP Global",
+  "rating": 4.13,
+  "ratings": 304106,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Network accelerator to reduce ping and latency. Experience smoother gaming now!"
+ },
+ "de.radio.android": {
+  "dev": "radio.net - Webradio, News \\u0026 Podcasts",
+  "rating": 4.55,
+  "ratings": 419420,
+  "cat": "MUSIC_AND_AUDIO",
+  "price": "0",
+  "desc": "AM FM radio tuner and podcast player for live stations, music and local news."
+ },
+ "com.cateater.stopmotionstudio": {
+  "dev": "Cateater",
+  "rating": 3.65,
+  "ratings": 126904,
+  "cat": "PHOTOGRAPHY",
+  "price": "0",
+  "desc": "A unique animation app. Powerful, easy to use, and lots of fun."
+ },
+ "com.disney.disneyplus": {
+  "dev": "Disney",
+  "rating": 4.27,
+  "ratings": 5208477,
+  "cat": "ENTERTAINMENT",
+  "price": "0",
+  "desc": "Stream and download your favorite movies, TV shows \\u0026 Originals on Disney+"
+ },
+ "com.alightcreative.motion": {
+  "dev": "Alight Motion",
+  "rating": 4.24,
+  "ratings": 1269591,
+  "cat": "VIDEO_PLAYERS",
+  "price": "0",
+  "desc": "Make your own Animations, Video and Photo Edits, Visual Effects, and more!"
+ },
+ "com.scaleup.chatai": {
+  "dev": "ScaleUp",
+  "rating": 4.28,
+  "ratings": 2247789,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "AI Chatbot with multiple AI models. Ask anything, generate images, search \\u0026 chat"
+ },
+ "com.moonshot.kimichat": {
+  "dev": "Moonshot AI",
+  "rating": 4.5,
+  "ratings": 52163,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Kimi-Your Personal AI Agent"
+ },
+ "com.shenguangyuan.android.personalhotspot": {
+  "dev": "shenguangyuan",
+  "rating": null,
+  "ratings": null,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Create a secure portable WiFi and mobile hotspot to share internet on-the-go."
+ },
+ "com.deepstash": {
+  "dev": "Smartheads",
+  "rating": 4.77,
+  "ratings": 221474,
+  "cat": "EDUCATION",
+  "price": "0",
+  "desc": "Bite-sized knowledge \\u0026 books. Book summaries and big ideas in 5 minutes a day."
+ },
+ "org.videolan.vlc": {
+  "dev": "Videolabs",
+  "rating": 4.06,
+  "ratings": 2016853,
+  "cat": "VIDEO_PLAYERS",
+  "price": "0",
+  "desc": "VLC for Android is the best open source video and music player, fast and easy!"
+ },
+ "com.eklip.se": {
+  "dev": "Eklipse",
+  "rating": null,
+  "ratings": null,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Clip your Twitch, Kick \\u0026 YouTube streams. AI highlights for TikTok \\u0026 Shorts."
+ },
+ "com.myiptvonline.implayerm": {
+  "dev": "HzApps",
+  "rating": null,
+  "ratings": null,
+  "cat": "VIDEO_PLAYERS",
+  "price": "0",
+  "desc": "iMPlayer is The Ultimate Media Player"
+ },
+ "app.zeniptv.mobile": {
+  "dev": "Mayutoni Apps",
+  "rating": 4.0,
+  "ratings": 16204,
+  "cat": "ENTERTAINMENT",
+  "price": "0",
+  "desc": "Your IPTV, simplified."
+ },
+ "com.airbrush.video": {
+  "dev": "PIXOCIAL TECHNOLOGY (SINGAPORE) PTE. LTD.",
+  "rating": 4.34,
+  "ratings": 29467,
+  "cat": "PHOTOGRAPHY",
+  "price": "0",
+  "desc": "AI video enhancer from Airbrush. Retouch face, reshape body, and boost HD"
+ },
+ "com.shallwaystudio.nodevideo": {
+  "dev": "Shallway Studio",
+  "rating": 4.26,
+  "ratings": 73226,
+  "cat": "VIDEO_PLAYERS",
+  "price": "0",
+  "desc": "Desktop-level editing on mobile"
+ },
+ "com.zhiyun.cama": {
+  "dev": "Guilin Zhishen Information Technology Co., Ltd",
+  "rating": 2.44,
+  "ratings": 2683,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "TOP FILMING FEATURES:"
+ },
+ "com.modelmakertools.simplemindpro": {
+  "dev": "ModelMaker Tools",
+  "rating": 4.79,
+  "ratings": 22078,
+  "cat": "PRODUCTIVITY",
+  "price": "15.99",
+  "desc": "Mind Map and brainstorm, note taking and idea collection"
+ },
+ "ai.sider.ChatGPT.android": {
+  "dev": "Sider.ai",
+  "rating": 4.46,
+  "ratings": 23133,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "AI Models All in One. Powered by GPT, DeepSeek, Claude, Gemini, Grok"
+ },
+ "com.tongyi.intl": {
+  "dev": "Alibaba Qwen Team",
+  "rating": 4.59,
+  "ratings": 202510,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Qwen: chat, translation, video and photos. Qwen AI makes work and life easier."
+ },
+ "ai.orionarm.toki": {
+  "dev": "ORION ARM PTE. LTD.",
+  "rating": null,
+  "ratings": null,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "AI agent that connects to your apps, finds what matters, and handles it for you."
+ },
+ "com.sobrr.agnes": {
+  "dev": "SINGAPORE SAPIENS TECHNOLOGY PTE. LTD.",
+  "rating": 4.18,
+  "ratings": 9657,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Your AI for life"
+ },
+ "ai.migoo.app": {
+  "dev": "Migoo Developer",
+  "rating": 3.0,
+  "ratings": 1059,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "AI video studio for ecommerce and marketing. Ideas in, videos out."
+ },
+ "so.fabric.mobile": {
+  "dev": "Fabric Internet Co",
+  "rating": 5.0,
+  "ratings": 2913,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Organizer, projects, notes, files, meetings, agents. All in one searchable app."
+ },
+ "com.foyer.merlin": {
+  "dev": "Merlin AI",
+  "rating": 4.0,
+  "ratings": 14408,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "AI chat assistant with ChatGPT, DeepSeek, Gemini \\u0026 Claude in one app."
+ },
+ "com.askroi.app": {
+  "dev": "askROI, Inc.",
+  "rating": null,
+  "ratings": null,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Your AI agent for research, slides, docs, images and video, by chat or voice."
+ },
+ "com.accio.android.app": {
+  "dev": "Accio.com",
+  "rating": 4.44,
+  "ratings": 20539,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Design products, spot trends, and find wholesale suppliers fast"
+ },
+ "co.appnation.geniechat": {
+  "dev": "APPNATION AS",
+  "rating": 4.5,
+  "ratings": 352270,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Built on GPT-6, Gemini, Grok, DeepSeek \\u0026 Claude, AI Image \\u0026 Video Generator"
+ },
+ "net.xmind.doughnut": {
+  "dev": "Xmind Ltd.",
+  "rating": 4.78,
+  "ratings": 26057,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Brainstorm ideas, Mind Mapping, Outline, and Present mind maps as slides."
+ },
+ "vincen.ai": {
+  "dev": "Apptribe Dijital",
+  "rating": null,
+  "ratings": null,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Create Websites, Slides, Videos"
+ },
+ "com.ecogpt.app": {
+  "dev": "EcoGPT",
+  "rating": 4.89,
+  "ratings": 49929,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Chat to plant trees"
+ },
+ "com.larus.wolf": {
+  "dev": "SPRING (SG) PTE. LTD.",
+  "rating": 4.81,
+  "ratings": 2566122,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Your go-to AI assistant for work, study and creativity."
+ },
+ "com.ai.venice": {
+  "dev": "Venice.ai",
+  "rating": 4.04,
+  "ratings": 8499,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Private, Unrestricted AI"
+ },
+ "ai.okudu.read": {
+  "dev": "Okudu AI",
+  "rating": 5.0,
+  "ratings": 2742,
+  "cat": "BOOKS_AND_REFERENCE",
+  "price": "0",
+  "desc": "Write and read your own AI stories. Any character, any world, any genre."
+ },
+ "com.vsphone.overseas": {
+  "dev": "CLOUDFORGE SOLUTIONS PTE. LTD.",
+  "rating": 3.29,
+  "ratings": 6225,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Stable AFK 24/7 Online Cloud Phone"
+ },
+ "com.funnyai.chatplay": {
+  "dev": "KY Technology Co., Ltd.",
+  "rating": 4.64,
+  "ratings": 22174,
+  "cat": "ENTERTAINMENT",
+  "price": "0",
+  "desc": "Engage in immersive role-playing chats with AI characters and unlock unique img!"
+ },
+ "com.studiolaganne.lengendarylens": {
+  "dev": "Studio Mythic",
+  "rating": 4.86,
+  "ratings": 16875,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Magic: The Gathering card scanner, deck builder, collection \\u0026 life counter"
+ },
+ "com.tencent.qqlivei18n": {
+  "dev": "Image Future",
+  "rating": 3.12,
+  "ratings": 618047,
+  "cat": "ENTERTAINMENT",
+  "price": "0",
+  "desc": "Liao Zhai is now on air!"
+ },
+ "com.magicai.android": {
+  "dev": "Digital Fun LLC",
+  "rating": 3.83,
+  "ratings": 41131,
+  "cat": "ENTERTAINMENT",
+  "price": "0",
+  "desc": "Explore a World of Fantasy Conversations!"
+ },
+ "com.viva.vivamax": {
+  "dev": "VIVAMAX, INC.",
+  "rating": 3.22,
+  "ratings": 25547,
+  "cat": "ENTERTAINMENT",
+  "price": "0",
+  "desc": "Vivamax (VMX) is your go-to entertainment app"
+ },
+ "com.bikii.game": {
+  "dev": "Bikii Game Dev",
+  "rating": 3.45,
+  "ratings": 30523,
+  "cat": "ENTERTAINMENT",
+  "price": "0",
+  "desc": "Play PC games on any phone. Cloud gaming, no download, no gaming PC."
+ },
+ "com.bstar.intl": {
+  "dev": "BALABOOM PTE. LTD.",
+  "rating": 4.5,
+  "ratings": 888468,
+  "cat": "VIDEO_PLAYERS",
+  "price": "0",
+  "desc": "HD, Licensed"
+ },
+ "com.iqiyi.i18n": {
+  "dev": "iQIYI",
+  "rating": 4.81,
+  "ratings": 1524910,
+  "cat": "ENTERTAINMENT",
+  "price": "0",
+  "desc": "[Now Streaming] When I Meet the Moon, Small Town Remedy, Spring of The Blade"
+ },
+ "com.megogo.application": {
+  "dev": "MEGOGO",
+  "rating": 4.18,
+  "ratings": 434737,
+  "cat": "ENTERTAINMENT",
+  "price": "0",
+  "desc": "Turn on your favorite movies and TV. Audiobooks and cartoons online and offline"
+ },
+ "com.viva.vivaone": {
+  "dev": "VIVAMAX, INC.",
+  "rating": 3.39,
+  "ratings": 11800,
+  "cat": "ENTERTAINMENT",
+  "price": "0",
+  "desc": "Viva One is a All-in-One Entertainment Streaming Platform."
+ },
+ "com.justwatch.justwatch": {
+  "dev": "JustWatch GmbH",
+  "rating": 3.94,
+  "ratings": 92618,
+  "cat": "ENTERTAINMENT",
+  "price": "0",
+  "desc": "Find out where to watch your favorite movies \\u0026 TV shows streaming online"
+ },
+ "com.joyark.cloudgames.community": {
+  "dev": "JOLLYSTART GLOBAL PTE. LTD.",
+  "rating": 3.27,
+  "ratings": 68843,
+  "cat": "ENTERTAINMENT",
+  "price": "0",
+  "desc": "AAA games on Android"
+ },
+ "com.customuse.customuse": {
+  "dev": "Customuse",
+  "rating": 4.78,
+  "ratings": 1139194,
+  "cat": "ART_AND_DESIGN",
+  "price": "0",
+  "desc": "AI 3D creator: Roblox \\u0026 Minecraft skins, clothes \\u0026 avatars"
+ },
+ "eu.hetko.xbplayer": {
+  "dev": "Hetko Apps",
+  "rating": null,
+  "ratings": null,
+  "cat": "ENTERTAINMENT",
+  "price": "0",
+  "desc": "Stream Xbox games from your console or the cloud. Microsoft account required."
+ },
+ "ai.botify.app": {
+  "dev": "Ex-human, Inc",
+  "rating": 3.9,
+  "ratings": 28002,
+  "cat": "ENTERTAINMENT",
+  "price": "0",
+  "desc": "RolePlay \\u0026 character creator, your unlimited friend to talk to and imagine with"
+ },
+ "com.rollerbush.games": {
+  "dev": "Rollerbush",
+  "rating": 4.5,
+  "ratings": 9005,
+  "cat": "PERSONALIZATION",
+  "price": "0",
+  "desc": "Enter The Arcade \u2014 your console-style gaming space"
+ },
+ "com.wavvy.tvplus": {
+  "dev": "Rize Teknoloji",
+  "rating": null,
+  "ratings": null,
+  "cat": "VIDEO_PLAYERS",
+  "price": "0",
+  "desc": "M3U \\u0026 Xtream IPTV player: Live TV, Movies, XMLTV EPG, Multi-View, Cloud Sync"
+ },
+ "com.upst.hayu": {
+  "dev": "Universal Pictures Subscription Television Limited",
+  "rating": 2.82,
+  "ratings": 16204,
+  "cat": "ENTERTAINMENT",
+  "price": "0",
+  "desc": "Start Your Trial Now - Stream or download \\u0026 watch on any device"
+ },
+ "com.ntathome": {
+  "dev": "National Theatre IT",
+  "rating": 4.75,
+  "ratings": 895,
+  "cat": "ENTERTAINMENT",
+  "price": "0",
+  "desc": "Unmissable theatre, whenever you want it."
+ },
+ "com.playbackbone.android": {
+  "dev": "Backbone",
+  "rating": 4.62,
+  "ratings": 20488,
+  "cat": "SOCIAL",
+  "price": "0",
+  "desc": "Backbone turns your phone into a serious gaming device."
+ },
+ "com.osn.go": {
+  "dev": "Anghami Technologies",
+  "rating": 3.6,
+  "ratings": 71159,
+  "cat": "ENTERTAINMENT",
+  "price": "0",
+  "desc": "Stream movies and series online in Arabic, English, and more!"
+ },
+ "com.ifriend.app": {
+  "dev": "Novi Limited",
+  "rating": 4.15,
+  "ratings": 69014,
+  "cat": "ENTERTAINMENT",
+  "price": "0",
+  "desc": "Feel chosen"
+ },
+ "com.letterboxd.letterboxd": {
+  "dev": "Letterboxd Limited",
+  "rating": 4.05,
+  "ratings": 35360,
+  "cat": "SOCIAL",
+  "price": "0",
+  "desc": "The popular social network for film lovers, right in your pocket."
+ },
+ "com.crunchyroll.crunchyroid": {
+  "dev": "Crunchyroll, LLC",
+  "rating": 4.76,
+  "ratings": 4567495,
+  "cat": "ENTERTAINMENT",
+  "price": "0",
+  "desc": "World\u2019s largest dedicated anime library"
+ },
+ "com.offshore.picasso": {
+  "dev": "Streams Hub",
+  "rating": 4.17,
+  "ratings": 31246,
+  "cat": "ENTERTAINMENT",
+  "price": "0",
+  "desc": "Discover Wide range of Movies, Web Shows \\u0026 Live TV Online"
+ },
+ "org.jellyfin.mobile": {
+  "dev": "Jellyfin",
+  "rating": 4.42,
+  "ratings": 7489,
+  "cat": "VIDEO_PLAYERS",
+  "price": "0",
+  "desc": "Your media, on your terms."
+ },
+ "com.canal.android.canal": {
+  "dev": "GROUPE CANAL+",
+  "rating": 4.09,
+  "ratings": 491690,
+  "cat": "ENTERTAINMENT",
+  "price": "0",
+  "desc": "See or review your programs wherever you want, whenever you want!"
+ }
+}

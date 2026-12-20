@@ -1,0 +1,74 @@
+## GitHub: iptv android
+- mytv-android/mytv-android *3487  upd:2026-12-17 - Material 3 Expressive 风格的Android/Android TV IPTV播放器，内建Media3,IJKplayer和 VLC。A Materia
+- horsemail/yourtv *1366 Kotlin upd:2026-08-25 - 安卓电视直播APK：IPTV/網頁視頻支持X5，可自定義源(支持webview://格式)，IPTV支持畫中畫和熄屏播放。 Android TV Live APK: IP
+- oxyroid/M3UAndroid *1287 Kotlin upd:2026-12-16 - a clean, practical, ad-free IPTV app
+- Davidona/StreamVault-IPTV *1175 Kotlin upd:2026-12-19 - StreamVault is a TV-first free IPTV player for Android TV built with Kotlin, Jetpack 
+- aiyakuaile/easy_tv_live *1175 Dart upd:2026-12-19 - Easy TV Live App, a lightweight IPTV player, supports all platforms and Android TV bi
+- Emrodev/IPVIO-Stream *1004 Kotlin upd:2026-12-19 - Vibecoded with Claude: a free, open-source IPTV player for Android TV & Fire TV. Skip
+- ahXN00/OwnTV *982 Kotlin upd:2026-12-18 - Native Android TV IPTV player — Kotlin, Compose for TV, ExoPlayer + mpv. Xtream, M3U 
+- HTWMedia/HTV *890 Dart upd:2026-11-26 - 📺 免费无广告的电视直播 App｜央视/卫视/地方台｜手机与电视盒子通用｜Free IPTV live TV player for Android & Android T
+## GitHub: m3u player android
+- mytv-android/mytv-android *3487  upd:2026-12-17 - Material 3 Expressive 风格的Android/Android TV IPTV播放器，内建Media3,IJKplayer和 VLC。A Materia
+- oxyroid/M3UAndroid *1287 Kotlin upd:2026-12-16 - a clean, practical, ad-free IPTV app
+- ahXN00/OwnTV *982 Kotlin upd:2026-12-18 - Native Android TV IPTV player — Kotlin, Compose for TV, ExoPlayer + mpv. Xtream, M3U 
+- HTWMedia/HTV *890 Dart upd:2026-11-26 - 📺 免费无广告的电视直播 App｜央视/卫视/地方台｜手机与电视盒子通用｜Free IPTV live TV player for Android & Android T
+- opentvproject/opentv *260 Kotlin upd:2026-12-18 - Free, open-source IPTV player for Android TV, Fire TV, phones and tablets. No account
+- TNT-Likely/xplayer *237 Dart upd:2026-12-08 - IPTV/M3U player — Android · Android TV · iOS · iPad · macOS · Windows. Grouping, sear
+- infinitel8p/Extreme-InfiniTV *231 TypeScript upd:2026-12-16 - Cross-platform IPTV player for Xtream Codes and M3U/M3U8 playlists. TV remote support
+- Amitk2108/tiviate *216 Kotlin upd:2026-12-17 - Free, open-source IPTV player for Android TV, Fire TV / Firestick, phones and tablets
+## GitHub: media3 exoplayer player
+- cwuom/NeriPlayer *5030 Kotlin upd:2026-12-19 - A native Android audio player that combines multi-source streaming, local control, ri
+- anilbeesetti/nextplayer *4942 Kotlin upd:2026-12-18 - An Android native video player
+- androidx/media *3131 Java upd:2026-12-19 - Jetpack Media3 support libraries for media use cases, including ExoPlayer, an extensi
+- wangchenyan/ponymusic *2858 Kotlin upd:2026-09-16 - An Android online music player like NetEase Cloud Music, based on Media3 and ExoPlaye
+- moneytoo/Player *2856 Java upd:2026-11-29 - ▶ Simple and lightweight, yet polished and powerful Android video player based on Exo
+- cosmictaserdev-creator/Convx *1680 Kotlin upd:2026-12-19 - A free, open-source Android music player for YouTube Music with an iOS-style Liquid G
+- cromaguy/Rhythm *1191 Kotlin upd:2026-12-09 - Your Music, Your Rhythm. An open-source, privacy-first Android music player featuring
+- jhomlala/betterplayer *1061 Dart upd:2026-12-16 - Production-grade video player for Flutter (Android, iOS, Web, macOS, Windows, Linux) 
+## GitHub: xtream codes
+- technomancer702/nodecast-tv *1620 JavaScript upd:2026-11-08 - A self-hosted web application that lets you stream Live TV, Movies, and Series from y
+- pierre-emmanuelJ/iptv-proxy *768 Go upd:2026-12-07 - IPTV reverse proxy for M3U/M3U8 playlists and Xtream Codes accounts, with HLS. One bi
+- euzu/tuliprox *619 Rust upd:2026-12-19 - tuliprox:  Self-Hosted Media Gateway & Playlist Processor in Rust 🦀 - supports M3U, X
+- gogetta69/TMDB-To-VOD-Playlist *337 PHP upd:2025-11-24 - Generate dynamic playlists for Live TV, Movies and TV Series using a mock version of 
+- infinitel8p/Extreme-InfiniTV *231 TypeScript upd:2026-12-16 - Cross-platform IPTV player for Xtream Codes and M3U/M3U8 playlists. TV remote support
+- bilipp/Lume *225 Swift upd:2026-12-19 - A modern, native IPTV player for Apple platforms.  Browse, search, and stream your Xt
+- felipemarifelipemari-sudo/xtream-codes-deployment-tool *224 HTML upd:2026-12-15 - Xtream Codes Deployment Tool manages IPTV subscribers, bouquets, and playlists load b
+- Amitk2108/tiviate *216 Kotlin upd:2026-12-17 - Free, open-source IPTV player for Android TV, Fire TV / Firestick, phones and tablets
+## GitHub: compose multiplatform player
+- open-ani/animeko *22674 Kotlin upd:2026-12-13 - 集找番、追番、看番的一站式弹幕追番平台，云收藏同步 (Bangumi)，离线缓存，BitTorrent，弹幕云过滤。100% Kotlin/Compose Multipl
+- SEAbdulbasit/MusicApp-KMP *1214 Kotlin upd:2026-09-26 - This is a music player app built using Compose Multiplatform UI and KMP that works on
+- Chaintech-Network/ComposeMultiplatformMediaPlayer *742 Kotlin upd:2026-01-21 - 
+- TIMER-err/qplayer *588 Java upd:2026-12-18 - A cross-platform music player with synced lyrics and source plugins, built with Compo
+- kdroidFilter/ComposeMediaPlayer *509  upd:2026-12-02 - Moved into Nucleus (media modules): https://github.com/NucleusFramework/Nucleus — the
+- KhubaibKhan4/MediaPlayer-KMP *314 Kotlin upd:2026-10-08 - MediaPlayer-KMP is a Kotlin Multiplatform (KMP) library that allows you to display an
+- Kashif-E/Compose-Multiplatform-Video-Player *166 Kotlin upd:2023-07-21 - This is an example of adding video player to Compose multiplatform ios, android and d
+- open-ani/mediamp *159 Kotlin upd:2026-12-11 - Video / audio player for Compose Multiplatform.
+## GitLab: iptv
+- iptv-org/iptv *12 upd:2020-09-28 - https://github.com/iptv-org/iptv Mirror
+- it999/picons *10 upd:2026-12-15 - Pincon for edemtv, ilook and other ott service providers
+- iptv-host-xxx/iptv-host-xxx *9 upd:2025-06-18 - 
+- Rgysoft/iptv-host-e2iplayer *7 upd:2025-05-02 - 
+- mosz_nowy/iptv-host-xxx *6 upd:2021-12-31 - 
+- muzena/iptv *5 upd:2024-02-23 - IPTV player with EPG support
+- doms9/iptv *3 upd:2026-12-19 - tv channels & sporting events
+
+https://fmhy.pages.dev/video#live-sports
+- christosangel/turnip-tv *2 upd:2023-11-04 - turnip-tv is a tui iptv client, written in Bash, for Gnu/Linux and MacOS.
+- LumoraPlayer/Lumora *1 upd:2026-12-14 - Native Kotlin IPTV & media client for Android, Android TV, Fire TV and Android Auto (
+- leo421/iptv_work *1 upd:2026-09-18 - 
+## Codeberg ERR HTTP Error 429: Too Many Requests
+## HN: iptv open source
+- Show HN: Free open-source IPTV cloud service (https://github.com/fastogt/iptv) pts:81
+- FastoTV first native crossplatform open source IPTV player (https://github.com/fastogt/fastotv) pts:13
+- Present for IPTV broadcasters (Free open source media service cloud) (https://www.reddit.com/r/opensource/comments/bo2kt1/present_for_iptv_b) pts:5
+- Free open-source IPTV cloud service (Admin panel) (https://github.com/fastogt/iptv_admin) pts:4
+- OpenTV Mobile, an open-source IPTV player for Android phones (https://github.com/opentv-mobile/opentv-mobile) pts:3
+- FastoCloud self-hosted open source IPTV/Media service (https://github.com/fastogt/fastocloud) pts:3
+- Open Source IPTV/Video Players () pts:2
+- Open Source IPTV Service (https://github.com/fastogt/fastocloud) pts:2
+## F-Droid: iptv/m3u/streaming/android-tv
+- com.samyak.iptvminepro | M3U live TV/movies/shows (MIT)
+- org.juanro.feedtv | TV/radio/RSS with custom M3U (Apache-2.0)
+- org.jellyfin.androidtv | Jellyfin TV client (GPL-2.0-or-later)
+- com.luc4n3x.levyra | music streaming player (GPL-3.0-only)
+## Codeberg: BLOCKED (HTTP 429) - retry after cooldown per fallback matrix

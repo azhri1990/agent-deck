@@ -1,0 +1,310 @@
+#!/usr/bin/env python3
+"""Self-healing, self-rectifying and self-updating for Agent Deck.
+
+- check_all(): probes every subsystem the app depends on and scores health.
+- run(): applies *safe* remedies automatically to what is broken.
+- record_error()/recent_errors(): an error ledger with remediation hints.
+- update_check()/update_apply(): verified self-update from a bundle placed in
+  the workspace, with backup and a restart handoff.
+
+Stdlib only, defensive by design: a failing probe is a result, not a crash.
+"""
+import json
+import os
+import shutil
+import sqlite3
+import subprocess
+import sys
+import tarfile
+import time
+import urllib.request
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+VERSION = "0.3.0"
+OMNI = os.environ.get("OMNI_BASE", "http://127.0.0.1:20128")
+OLLAMA = os.environ.get("OLLAMA_BASE", "http://127.0.0.1:11434")
+DECK_DB = os.environ.get("DECK_DB", os.path.join(HERE, "data", "deck.db"))
+WORKSPACE = os.environ.get("WORKSPACE", os.path.join(HERE, "workspace"))
+STARTED = time.time()
+
+_ERRORS = []  # ring buffer: (ts, kind, detail)
+
+
+# ----------------------------------------------------------------- probes ---
+
+def _http_ok(url, timeout=4):
+    try:
+        with urllib.request.urlopen(url, timeout=timeout) as r:
+            return r.status == 200, f"HTTP {r.status}"
+    except Exception as exc:  # noqa: BLE001
+        return False, str(exc)[:120]
+
+
+def probe_omniroute():
+    ok, detail = _http_ok(OMNI + "/v1/models")
+    return {"name": "omniroute", "ok": ok, "detail": detail, "critical": True,
+            "remedy": "Fall back to local Ollama models; retry when the gateway is back."}
+
+
+def probe_ollama():
+    ok, detail = _http_ok(OLLAMA + "/api/tags")
+    return {"name": "ollama", "ok": ok, "detail": detail, "critical": False,
+            "remedy": "Cloud models still work; offline queue covers both being down."}
+
+
+def probe_database():
+    try:
+        con = sqlite3.connect(DECK_DB, timeout=3)
+        res = con.execute("pragma quick_check").fetchone()
+        con.close()
+        ok = bool(res) and res[0] == "ok"
+        return {"name": "database", "ok": ok, "detail": res[0] if res else "no result", "critical": True,
+                "remedy": "Re-run pragma integrity_check; keep a backup copy before writes."}
+    except Exception as exc:  # noqa: BLE001
+        return {"name": "database", "ok": False, "detail": str(exc)[:120], "critical": True,
+                "remedy": "Recreate the schema (create table if not exists) on next open."}
+
+
+def probe_workspace():
+    try:
+        test = os.path.join(WORKSPACE, ".selfcheck")
+        with open(test, "w", encoding="utf-8") as fh:
+            fh.write("ok")
+        os.unlink(test)
+        return {"name": "workspace", "ok": True, "detail": "writable", "critical": True, "remedy": "-"}
+    except Exception as exc:  # noqa: BLE001
+        return {"name": "workspace", "ok": False, "detail": str(exc)[:120], "critical": True,
+                "remedy": "Recreate the workspace directory with os.makedirs(exist_ok=True)."}
+
+
+def probe_disk():
+    try:
+        u = shutil.disk_usage(HERE)
+        free_mb = u.free // (1024 * 1024)
+        ok = free_mb > 100
+        return {"name": "disk", "ok": ok, "detail": f"{free_mb} MB free", "critical": False,
+                "remedy": "Rotate oversized logs in the app directory."}
+    except Exception as exc:  # noqa: BLE001
+        return {"name": "disk", "ok": False, "detail": str(exc)[:120], "critical": False, "remedy": "-"}
+
+
+def probe_docs():
+    """The app verifies its own API docs against its routes."""
+    try:
+        r = subprocess.run([sys.executable, os.path.join(HERE, "scripts", "check-api-docs.py")],
+                           cwd=HERE, capture_output=True, text=True, timeout=30, check=False)
+        out = ((r.stdout or "") + (r.stderr or "")).strip()
+        last = out.splitlines()[-1][:120] if out else f"exit {r.returncode}"
+        return {"name": "docs", "ok": r.returncode == 0, "detail": last, "critical": False,
+                "remedy": "Update the README API tables to match server.py routes."}
+    except Exception as exc:  # noqa: BLE001
+        return {"name": "docs", "ok": False, "detail": str(exc)[:120], "critical": False, "remedy": "-"}
+
+
+PROBES = [probe_omniroute, probe_ollama, probe_database, probe_workspace, probe_disk, probe_docs]
+
+
+def check_all():
+    checks = []
+    t0 = time.time()
+    for probe in PROBES:
+        s = time.time()
+        try:
+            c = probe()
+        except Exception as exc:  # noqa: BLE001 - a broken probe is a failed check
+            c = {"name": getattr(probe, "__name__", "probe"), "ok": False, "detail": str(exc)[:120], "critical": False}
+        c["ms"] = int((time.time() - s) * 1000)
+        checks.append(c)
+    crit_bad = [c for c in checks if not c["ok"] and c.get("critical")]
+    any_bad = [c for c in checks if not c["ok"]]
+    score = 100 - 30 * len(crit_bad) - 10 * (len(any_bad) - len(crit_bad))
+    return {"ok": not any_bad, "score": max(0, min(100, score)),
+            "checks": checks, "elapsed_ms": int((time.time() - t0) * 1000)}
+
+
+# -------------------------------------------------------------- remedies ----
+
+def _rotate_logs():
+    rotated = []
+    for name in os.listdir(HERE):
+        if not name.endswith(".log"):
+            continue
+        p = os.path.join(HERE, name)
+        try:
+            if os.path.getsize(p) > 2 * 1024 * 1024:
+                bak = p + ".old"
+                shutil.move(p, bak)
+                open(p, "w").close()
+                rotated.append(name)
+        except OSError:
+            pass
+    return {"ok": True, "rotated": rotated}
+
+
+def _heal_database():
+    try:
+        con = sqlite3.connect(DECK_DB, timeout=3)
+        res = con.execute("pragma integrity_check").fetchone()
+        if not res or res[0] != "ok":
+            bak = DECK_DB + ".corrupt-" + time.strftime("%Y%m%d-%H%M%S")
+            con.close()
+            shutil.copy2(DECK_DB, bak)
+            return {"ok": False, "detail": "db corrupt - backup kept at " + bak}
+        con.execute("create table if not exists messages (id integer primary key autoincrement, ts text default current_timestamp, role text, text text, via text, model text)")
+        con.execute("create table if not exists queue (id integer primary key autoincrement, ts text default current_timestamp, payload text, status text default 'pending')")
+        con.commit()
+        con.close()
+        return {"ok": True, "detail": "schema ensured"}
+    except Exception as exc:  # noqa: BLE001
+        return {"ok": False, "detail": str(exc)[:120]}
+
+
+def _heal_workspace():
+    try:
+        os.makedirs(WORKSPACE, exist_ok=True)
+        return {"ok": True, "detail": WORKSPACE}
+    except OSError as exc:
+        return {"ok": False, "detail": str(exc)[:120]}
+
+
+REMEDIES = {
+    "database": _heal_database,
+    "workspace": _heal_workspace,
+    "disk": _rotate_logs,
+}
+
+
+def run(auto=True):
+    """Check everything, then apply the safe remedies for what failed."""
+    before = check_all()
+    actions = []
+    for c in before["checks"]:
+        if c["ok"]:
+            continue
+        fn = REMEDIES.get(c["name"])
+        if not fn:
+            actions.append({"check": c["name"], "applied": False,
+                            "reason": c.get("remedy", "no automatic remedy")})
+            continue
+        if not auto:
+            actions.append({"check": c["name"], "applied": False, "reason": "auto=False"})
+            continue
+        try:
+            actions.append({"check": c["name"], "applied": True, "result": fn()})
+        except Exception as exc:  # noqa: BLE001
+            actions.append({"check": c["name"], "applied": False, "reason": str(exc)[:120]})
+    after = check_all()
+    return {"ok": after["ok"], "before": before, "after": after, "actions": actions,
+            "healed": before["score"] != after["score"]}
+
+
+# ---------------------------------------------------------- error ledger ----
+
+RECTIFY_HINTS = {
+    "model": "Retry with a fallback model (free fallback chain), then queue.",
+    "stream": "Reconnect the SSE stream at the last offset; retry once, then queue.",
+    "auth": "Check the provider key in the env file; use keyless/local meanwhile.",
+    "pty": "Close the dead PTY session and reopen with the same host/mode.",
+    "fs": "Verify the path stays inside the workspace; retry after listing.",
+    "network": "Queue the request; the offline retry queue will flush it.",
+}
+
+
+def record_error(kind, detail=""):
+    _ERRORS.append((time.strftime("%H:%M:%S"), kind, str(detail)[:200]))
+    del _ERRORS[:-100]
+    return {"hint": RECTIFY_HINTS.get(kind, "Inspect detail; retry or queue.")}
+
+
+def recent_errors(n=20):
+    return [{"ts": t, "kind": k, "detail": d, "hint": RECTIFY_HINTS.get(k, "")}
+            for t, k, d in _ERRORS[-n:]][::-1]
+
+
+# ------------------------------------------------------------- selfupdate ---
+
+def version():
+    return {"version": VERSION, "python": os.sys.version.split()[0],
+            "pid": os.getpid(), "uptime_s": int(time.time() - STARTED),
+            "app_dir": HERE}
+
+
+def _bundle_version(name):
+    m = __import__("re").search(r"agent-deck-(\d+\.\d+\.\d+)\.tar\.gz$", name)
+    return m.group(1) if m else None
+
+
+def update_check():
+    """Look for agent-deck-<ver>.tar.gz bundles in the workspace."""
+    found = []
+    try:
+        for name in os.listdir(WORKSPACE):
+            v = _bundle_version(name)
+            if v:
+                found.append({"file": name, "version": v,
+                              "newer": _vtuple(v) > _vtuple(VERSION)})
+    except OSError:
+        pass
+    return {"current": VERSION, "bundles": found,
+            "update_available": any(b["newer"] for b in found)}
+
+
+def _vtuple(v):
+    return tuple(int(x) for x in v.split("."))
+
+
+ALLOWED_SUFFIXES = (".py", ".html", ".js", ".webmanifest", ".svg", ".md", ".json", ".sh", ".css")
+
+
+def update_apply(bundle_name, dest=None):
+    """Verify and apply a bundle from the workspace. Returns a plan+result;
+    the caller restarts the server afterwards."""
+    dest = dest or HERE
+    path = os.path.join(WORKSPACE, os.path.basename(bundle_name))
+    if not os.path.isfile(path):
+        return {"ok": False, "error": "bundle not found"}
+    v = _bundle_version(path)
+    if not v:
+        return {"ok": False, "error": "bundle name must be agent-deck-<x.y.z>.tar.gz"}
+    if _vtuple(v) <= _vtuple(VERSION):
+        return {"ok": False, "error": f"bundle {v} is not newer than {VERSION}"}
+    plan = []
+    try:
+        with tarfile.open(path) as tf:
+            members = tf.getmembers()
+            for m in members:
+                name = m.name
+                if ".." in name.split("/") or name.startswith("/"):
+                    return {"ok": False, "error": "unsafe member path: " + name}
+                if not m.isfile():
+                    if m.isdir():
+                        continue
+                    return {"ok": False, "error": "non-file member: " + name}
+                if not name.endswith(ALLOWED_SUFFIXES):
+                    return {"ok": False, "error": "disallowed file type: " + name}
+                plan.append(name)
+            backup = os.path.join(dest, "data", "backup-" + time.strftime("%Y%m%d-%H%M%S"))
+            os.makedirs(backup, exist_ok=True)
+            for m in members:
+                if not m.isfile():
+                    continue
+                target = os.path.join(dest, m.name)
+                if os.path.exists(target):
+                    bdest = os.path.join(backup, m.name)
+                    os.makedirs(os.path.dirname(bdest), exist_ok=True)
+                    shutil.copy2(target, bdest)
+            tf.extractall(dest, filter="data")
+    except (tarfile.TarError, OSError) as exc:
+        return {"ok": False, "error": str(exc)[:160]}
+    return {"ok": True, "applied": plan, "from_version": VERSION, "to_version": v,
+            "backup": backup, "restart_required": True}
+
+
+def restart_argv():
+    """The argv the server can re-exec to restart itself."""
+    import sys
+    return [sys.executable] + sys.argv
+
+
+if __name__ == "__main__":
+    print(json.dumps({"version": version(), "health": check_all()}, indent=1))
