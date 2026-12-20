@@ -35,6 +35,8 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import uuid
+import auth
+import metrics
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 try:  # optional in-app intelligence: must never break the server
@@ -1184,25 +1186,20 @@ def mosh_command(payload):
                  "note": "mosh is interactive - run this in Termux, not in the web UI"}
 
 
-LAT = {}  # path -> [count, total_ms]
-
-
-LAT_EXCLUDE = ("/api/chat/stream", "/api/remote/pty/stream")  # long-lived SSE would skew averages
+# Re-exports: the HTTP handler and the public surface keep the exact names
+# they always had; the state itself lives in metrics (single source of truth).
+LAT = metrics.LAT
+LAT_EXCLUDE = metrics.LAT_EXCLUDE
+REQS = metrics.REQS
 
 
 def track_latency(path, ms):
     """Accumulate per-endpoint latency (query strings collapse, SSE excluded)."""
-    key = (path or "/").split("?")[0]
-    if key.startswith(LAT_EXCLUDE):
-        return
-    rec = LAT.setdefault(key, [0, 0.0])
-    rec[0] += 1
-    rec[1] += float(ms)
+    metrics.track_latency(path, ms)
 
 
 PTY_SESSIONS = {}
 PTY_IDLE_LIMIT = int(os.environ.get("PTY_IDLE_LIMIT", "1800"))
-REQS = {"get": 0, "post": 0}
 TOKEN = os.environ.get("DECK_TOKEN", "")
 
 
@@ -1411,9 +1408,7 @@ def cb_record(pid, ok, now=None):
 
 def token_ok(supplied, expected):
     """Constant-time token comparison (no timing leak on the auth check)."""
-    if not expected:
-        return True
-    return hmac.compare_digest(str(supplied or ""), str(expected))
+    return auth.token_ok(supplied, expected)
 
 
 def companion_hint(text):
@@ -1430,19 +1425,7 @@ def companion_hint(text):
 def record_handler_error(kind, exc):
     """Last-resort net: turn an unexpected handler exception into a JSON 500
     and feed the self-rectify ledger. Never raises."""
-    detail = f"{type(exc).__name__}: {exc}"[:200]
-    hint = ""
-    if selfheal:
-        try:
-            hint = selfheal.record_error(kind, detail).get("hint", "")
-        except Exception:  # noqa: BLE001, S110
-            pass
-    if companion:
-        try:
-            companion.learn_event("error", detail)
-        except Exception:  # noqa: BLE001, S110
-            pass
-    return {"ok": False, "error": detail, "hint": hint}
+    return metrics.record_handler_error(kind, exc)
 
 
 AUTO_HEAL = {"last": None, "interval": int(os.environ.get("SELFHEAL_INTERVAL", "300"))}
@@ -2037,6 +2020,7 @@ def main():
     load_env_files()
     global TOKEN
     TOKEN = args.token or TOKEN or os.environ.get("DECK_TOKEN", "")
+    auth.TOKEN = TOKEN
     if args.host not in ("127.0.0.1", "localhost", "::1"):
         print(f"WARNING: bound to {args.host} with no authentication - anyone on the network can use this API.")
     srv = ThreadingHTTPServer((args.host, args.port), Handler)
