@@ -85,6 +85,19 @@ no-think 35, aho 26, cfp 20, zw 11, zai-web 11.
   `~/agent-deck/data/play_batch*.json` and the family merge
   (`play_families.json`, 280 families / 358 ids).
 
+## Web / app-store signals (web search, 2026-12-22)
+
+- IPTV players ranked in 2026: TiviMate (best on Android TV/Fire TV), IPTV
+  Smarters Pro, OTT Navigator (customisation), XCIPTV, Televizo, GSE,
+  eKoPlayer, iMPlayer, HHPlayer (free, no account), VLC for plain playback.
+- AI companion/advisor apps: Replika (persistent companion), Nomi and Kindroid
+  (memory/customisation), Tolan, Quest (personal advisor that manages other
+  assistants), Lumynax (Friend/Coach/Sage personalities), Syel, Tuzu.
+- OSINT/security on Android: OsiNeat (85+ tools, zero paid APIs),
+  drneox/nutcracker (anti-root/RASP bypass + secret extraction), osint-scanner
+  (Termux), MobSF (mobile app security framework), Exegol images, mosint
+  (email OSINT), HackerOne's 104-tools list.
+
 ## Blocked / next
 
 - Codeberg rate-limited (429): retry the 6 queries later.
