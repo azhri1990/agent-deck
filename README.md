@@ -36,6 +36,28 @@ python3 server.py --port 8099
 
 Env overrides: `OMNI_BASE`, `OLLAMA_BASE`, `OMNI_DB`, `DEFAULT_LOCAL_MODEL`.
 
+### Android APK
+
+The deck ships as an Android WebView shell (`android/`, package
+`deck.agent.app`) around the same UI. The server URL is configurable from the
+activity menu (default `http://127.0.0.1:8099/`), uploads use the system file
+picker and downloads land in the phone's Download folder. The PWA remains
+available in a browser.
+
+Build and install on-device (no Gradle):
+
+```bash
+cd ~/agent-deck/android
+./build.sh                       # aapt2 + javac + d8 + apksigner
+adb install -r build/agent-deck.apk
+adb shell am start -n deck.agent.app/.MainActivity
+```
+
+Requires the Termux packages `aapt2`, `d8`, `apksigner`, a JDK and an
+`android.jar` at `~/android-sdk/platforms/android-35/android.jar`. Start the
+server first; the shell's menu can point it at another host (for example a
+LAN address).
+
 ## Wiring OmniRoute + APInex + Requesty
 
 Researched 2026-12-19. **None of these routers can reach paid providers without
