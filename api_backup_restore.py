@@ -17,6 +17,16 @@ WORKSPACE = os.environ.get(
 )
 
 
+def backup_restore_routes(handler, path, payload=None):
+    """Handle /api/backup and /api/restore. Returns the response dict or None."""
+    payload = payload or {}
+    if path == "/api/backup":
+        return backup_db()
+    if path == "/api/restore":
+        return restore_db(str(payload.get("path") or ""))
+    return None
+
+
 def safe_under(root, rel):
     """Resolve ``rel`` under ``root`` and reject anything escaping it."""
     root = os.path.realpath(root)

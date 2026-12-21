@@ -1,17 +1,22 @@
 #!/usr/bin/env python3
-"""Verify every endpoint documented in README.md actually exists in server.py.
+"""Verify every endpoint documented in README.md actually exists in the route modules.
 
 Usage: python3 scripts/check-api-docs.py   (from the agent-deck directory)
 """
 import re
 import sys
 
+ROUTE_MODULES = ("server.py", "api_routes.py", "api_companion.py",
+                 "api_selfheal.py", "api_backup_restore.py")
+
 
 def main():
     with open("README.md", encoding="utf-8") as fh:
         readme = fh.read()
-    with open("server.py", encoding="utf-8") as fh:
-        server = fh.read()
+    server = ""
+    for name in ROUTE_MODULES:
+        with open(name, encoding="utf-8") as fh:
+            server += fh.read()
 
     docs = set(re.findall(r"\| (?:GET|POST|DELETE|\\\*) \| `([^`]+)` \|", readme))
 
@@ -32,9 +37,9 @@ def main():
 
     print(f"documented endpoints: {len(docs)}")
     if missing:
-        print("MISSING from server.py:", missing)
+        print("MISSING from route modules:", missing)
         return 1
-    print("all documented endpoints exist in server.py")
+    print("all documented endpoints exist in the route modules")
 
     documented = {norm(p) for p in docs}
     # static assets are documented in prose on the "### Static" line

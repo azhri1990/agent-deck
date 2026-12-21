@@ -37,6 +37,9 @@ import urllib.request
 import uuid
 import auth
 import api_backup_restore
+import api_companion
+import api_routes
+import api_selfheal
 import metrics
 import static
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -1590,145 +1593,15 @@ class Handler(BaseHTTPRequestHandler):
             return
         path, _, qs = self.path.partition("?")
         params = dict(p.split("=", 1) for p in qs.split("&") if "=" in p)
-        if path in ("/", "/index.html"):
-            if static.serve_static(self, path):
-                return
-        elif path == "/manifest.webmanifest":
-            if static.serve_static(self, path):
-                return
-        elif path == "/sw.js":
-            if static.serve_static(self, path):
-                return
-        elif path == "/icon.svg":
-            if static.serve_static(self, path):
-                return
-        elif path == "/api/models":
-            self._send(200, models_payload(force=bool(params.get("force"))))
-        elif path == "/api/providers":
-            self._send(200, providers_payload())
-        elif path == "/api/local":
-            self._send(200, local_payload())
-        elif path == "/api/usage":
-            self._send(200, usage_payload())
-        elif path == "/api/usage/daily":
-            self._send(200, usage_daily(int(params.get("days", 7) or 7)))
-        elif path == "/api/usage/models":
-            self._send(200, usage_top_models())
-        elif path == "/api/skills":
-            self._send(200, skills_payload(urllib.parse.unquote(params.get("q", ""))))
-        elif path == "/api/docs":
-            try:
-                self._send(200, read_doc(params.get("name", "README")))
-            except Exception as exc:  # noqa: BLE001
-                self._send(404, {"ok": False, "error": str(exc)[:160]})
-        elif path.startswith("/api/skills/"):
-            try:
-                self._send(200, read_skill(urllib.parse.unquote(path[len("/api/skills/"):])))
-            except Exception as exc:  # noqa: BLE001
-                self._send(404, {"ok": False, "error": str(exc)[:160]})
-        elif path == "/api/history":
-            self._send(200, {"ok": True, "messages": list_history(int(params.get("limit", 50)),
-                                                                 urllib.parse.unquote(params.get("q", "")) or None,
-                                                                 params.get("before") or None)})
-        elif path == "/api/queue":
-            self._send(200, {"ok": True, "items": queue_list()})
-        elif path == "/api/companion/state":
-            snap = companion.snapshot() if companion else {"ok": False, "error": "companion unavailable"}
-            try:
-                snap["plan"] = companion_plan()["actions"]
-            except Exception:  # noqa: BLE001
-                snap["plan"] = []
-            self._send(200, snap)
-        elif path == "/api/companion/advice":
-            self._send(200, companion.answer(urllib.parse.unquote(params.get("q", ""))) if companion else {"ok": False, "error": "companion unavailable"})
-        elif path == "/api/companion/route":
-            if companion:
-                base = companion.suggest_for_prompt(urllib.parse.unquote(params.get("q", "")))
-                used = [p["key"].split(":", 1)[1] for p in companion.prefs(limit=80) if p["key"].startswith("model:")]
-                if base.get("hints"):
-                    base["hints"] = enrich_route(base["hints"], used)
-                self._send(200, base)
-            else:
-                self._send(200, {"ok": False, "error": "companion unavailable"})
-        elif path == "/api/companion/export":
-            self._send(200, companion.export_memory() if companion else {"ok": False, "error": "companion unavailable"})
-        elif path == "/api/companion/events":
-            self._send(200, {"ok": True, "events": companion.recent_events(limit=min(int(params.get("limit", 20) or 20), 100))}
-                       if companion else {"ok": False, "events": []})
-        elif path == "/api/companion/prompts":
-            self._send(200, companion.quick_prompts() if companion else {"ok": False, "prompts": []})
-        elif path == "/api/companion/profile":
-            self._send(200, companion.profile() if companion else {"ok": False})
-        elif path == "/api/companion/digest":
-            self._send(200, companion.digest() if companion else {"ok": False})
-        elif path == "/api/companion/briefing":
-            self._send(200, companion.briefing() if companion else {"ok": False})
-        elif path == "/api/companion/plan":
-            self._send(200, companion_plan())
-        elif path == "/api/selfheal/status":
-            self._send(200, selfheal.check_all() if selfheal else {"ok": False, "error": "selfheal unavailable"})
-        elif path == "/api/selfheal/errors":
-            self._send(200, {"ok": True, "errors": selfheal.recent_errors() if selfheal else []})
-        elif path == "/api/selfheal/last":
-            self._send(200, {"ok": True, "last": AUTO_HEAL["last"], "interval": AUTO_HEAL["interval"]})
-        elif path == "/api/selfupdate/check":
-            self._send(200, selfheal.update_check() if selfheal else {"ok": False, "error": "selfheal unavailable"})
-        elif path == "/api/version":
-            self._send(200, selfheal.version() if selfheal else {"version": "0.2"})
-        elif path == "/api/logs":
-            self._send(200, tail_log(params.get("lines", 100)))
-        elif path == "/api/logs/stream":
-            self._log_stream(params.get("lines", 40))
-        elif path == "/api/settings":
-            self._send(200, {"ok": True, "settings": load_settings()})
-        elif path == "/api/audit":
-            self._send(200, {"ok": True, "entries": audit_list(int(params.get("limit", 50) or 50))})
-        elif path == "/api/metrics":
-            self._send(200, metrics_payload())
-        elif path == "/api/selfcheck":
-            self._send(200, selfcheck())
-        elif path.startswith("/api/oc/"):
-            code, body = oc_call(self.path[len("/api/oc"):])
-            self._send(code, body)
-        elif path == "/api/health":
-            try:
-                provs = {pid: bool(e.get("configured")) for pid, e in providers_payload(probe=False)["providers"].items()}
-            except Exception:  # noqa: BLE001
-                provs = {}
-            self._send(200, {"ok": True, "app": "agent-deck", "version": selfheal.VERSION if selfheal else "0.2",
-                             "workspace": WORKSPACE, "remote": bool(shutil.which("ssh")),
-                             "mosh": bool(shutil.which("mosh")), "requests": dict(REQS),
-                             "providers": provs, "auto_heal": AUTO_HEAL["last"]})
-        elif path == "/api/fs/list":
-            try:
-                p = safe_under(WORKSPACE, urllib.parse.unquote(params.get("path", ".")))
-                entries = [{"name": n, "dir": os.path.isdir(os.path.join(p, n)),
-                            "size": os.path.getsize(os.path.join(p, n)) if os.path.isfile(os.path.join(p, n)) else None}
-                           for n in sorted(os.listdir(p))[:200]]
-                self._send(200, {"ok": True, "root": WORKSPACE, "path": os.path.relpath(p, WORKSPACE), "entries": entries})
-            except Exception as exc:  # noqa: BLE001
-                self._send(403, {"ok": False, "error": str(exc)[:160]})
-        elif path == "/api/fs/search":
-            try:
-                self._send(200, fs_search(urllib.parse.unquote(params.get("q", "")), params.get("path", ".")))
-            except Exception as exc:  # noqa: BLE001
-                self._send(400, {"ok": False, "error": str(exc)[:160]})
-        elif path == "/api/fs/read":
-            try:
-                p = safe_under(WORKSPACE, urllib.parse.unquote(params.get("path", "")))
-                with open(p, encoding="utf-8", errors="replace") as fh:
-                    self._send(200, {"ok": True, "path": os.path.relpath(p, WORKSPACE), "content": fh.read(MAX_FILE)})
-            except Exception as exc:  # noqa: BLE001
-                self._send(403, {"ok": False, "error": str(exc)[:160]})
-        elif path == "/api/remote/hosts":
-            self._send(200, remote_hosts())
-        elif path == "/api/remote/pty/stream":
-            self._pty_stream(params.get("id", ""), params.get("offset", 0))
-        elif path == "/api/remote/pty/read":
-            code, body = pty_read(params.get("id", ""), params.get("offset", 0))
-            self._send(code, body)
-        else:
-            self._send(404, {"error": "not found", "path": path})
+        if api_routes.handle_get(self, path, params):
+            return
+        out = api_companion.companion_routes(self, path, params=params)
+        if out is None:
+            out = api_selfheal.selfheal_routes(self, path, params=params)
+        if out is not None:
+            self._send(200, out)
+            return
+        self._send(404, {"error": "not found", "path": path})
 
     def do_POST(self):
         REQS["post"] += 1
@@ -1757,114 +1630,20 @@ class Handler(BaseHTTPRequestHandler):
         except (ValueError, json.JSONDecodeError):
             self._send(400, {"ok": False, "error": "bad json"})
             return
-        if path == "/api/chat":
-            self._send(200, chat(payload))
-        elif path == "/api/chat/stream":
-            self._stream(payload)
-        elif path == "/api/companion/summarize":
-            self._send(200, summarize_chat(payload.get("messages") or [], str(payload.get("model") or "")))
-        elif path == "/api/models/test":
-            self._send(200, model_test(str(payload.get("model") or "auto/best-fast")))
-        elif path == "/api/agent":
-            self._send(200, agent(payload))
-        elif path == "/api/history/clear":
-            self._send(200, clear_history())
-        elif path == "/api/queue/flush":
-            self._send(200, queue_flush())
-        elif path == "/api/queue/clear":
-            self._send(200, queue_clear())
-        elif path == "/api/companion/learn":
-            self._send(200, companion.learn_event(payload.get("kind", "event"), payload.get("detail", ""))
-                       if companion else {"ok": False, "error": "companion unavailable"})
-        elif path == "/api/companion/forget":
-            self._send(200, companion.forget() if companion else {"ok": False, "error": "companion unavailable"})
-        elif path == "/api/companion/ask":
-            self._send(200, companion_ask(str(payload.get("q", "")), str(payload.get("model", ""))))
-        elif path == "/api/companion/counsel":
-            self._send(200, companion.recommend_counsel(str(payload.get("q") or "")) if companion else {"ok": False, "error": "companion unavailable"})
-        elif path == "/api/settings":
-            self._send(200, save_settings(payload))
-        elif path == "/api/companion/import":
-            self._send(200, companion.import_memory(payload) if companion else {"ok": False, "error": "companion unavailable"})
-        elif path == "/api/companion/forget-pref":
-            self._send(200, companion.forget_pref(payload.get("key", "")) if companion else {"ok": False, "error": "companion unavailable"})
-        elif path == "/api/selfheal/run":
-            self._send(200, selfheal.run(auto=bool(payload.get("auto", True)))
-                       if selfheal else {"ok": False, "error": "selfheal unavailable"})
-        elif path == "/api/selfheal/gateway":
-            self._send(200, gateway_remedy(str(payload.get("name") or "omniroute")))
-        elif path == "/api/backup":
-            self._send(200, api_backup_restore.backup_db())
-        elif path == "/api/restore":
-            self._send(200, api_backup_restore.restore_db(str(payload.get("path") or "")))
-        elif path == "/api/selfupdate/apply":
-            result = selfheal.update_apply(payload.get("bundle", "")) if selfheal else {"ok": False, "error": "selfheal unavailable"}
-            self._send(200, result)
-        elif path == "/api/selfupdate/restart":
-            if payload.get("confirm") is not True:
-                self._send(400, {"ok": False, "error": "send {\"confirm\": true} to restart"})
-            elif not selfheal:
-                self._send(500, {"ok": False, "error": "selfheal unavailable"})
-            else:
-                self._send(200, {"ok": True, "restarting": True, "argv": selfheal.restart_argv()})
+        if api_routes.handle_post(self, path, payload):
+            return
+        out = api_companion.companion_routes(self, path, payload)
+        if out is None:
+            out = api_selfheal.selfheal_routes(self, path, payload)
+        if out is None:
+            out = api_backup_restore.backup_restore_routes(self, path, payload)
+        if out is not None:
+            code = out.pop("_status", 200)
+            self._send(code, out)
+            if out.get("restarting") is True:
                 threading.Thread(target=self._restart, daemon=True).start()
-        elif path.startswith("/api/oc/"):
-            code, body = oc_call(self.path[len("/api/oc"):], payload)
-            self._send(code, body)
-        elif path == "/api/fs/write":
-            try:
-                p = safe_under(WORKSPACE, payload.get("path", ""))
-                content = str(payload.get("content", ""))
-                if len(content) > MAX_FILE:
-                    raise ValueError("file too large")
-                if os.path.dirname(p):
-                    os.makedirs(os.path.dirname(p), exist_ok=True)
-                with open(p, "w", encoding="utf-8") as fh:
-                    fh.write(content)
-                self._send(200, {"ok": True, "path": os.path.relpath(p, WORKSPACE), "bytes": len(content)})
-            except Exception as exc:  # noqa: BLE001
-                self._send(403, {"ok": False, "error": str(exc)[:160]})
-        elif path == "/api/fs/mkdir":
-            try:
-                p = safe_under(WORKSPACE, payload.get("path", ""))
-                os.makedirs(p, exist_ok=True)
-                self._send(200, {"ok": True, "path": os.path.relpath(p, WORKSPACE)})
-            except Exception as exc:  # noqa: BLE001
-                self._send(403, {"ok": False, "error": str(exc)[:160]})
-        elif path == "/api/fs/rename":
-            try:
-                self._send(200, fs_rename(str(payload.get("from", "")), str(payload.get("to", ""))))
-            except Exception as exc:  # noqa: BLE001
-                self._send(403, {"ok": False, "error": str(exc)[:160]})
-        elif path == "/api/remote/exec":
-            code, body = remote_exec(payload)
-            self._send(code, body)
-        elif path == "/api/remote/hosts":
-            code, body = add_host(payload)
-            self._send(code, body)
-        elif path == "/api/remote/hosts/remove":
-            code, body = remove_host(payload)
-            self._send(code, body)
-        elif path == "/api/remote/mosh":
-            code, body = mosh_command(payload)
-            self._send(code, body)
-        elif path == "/api/remote/scp":
-            code, body = remote_scp(payload)
-            self._send(code, body)
-        elif path == "/api/remote/pty/start":
-            code, body = pty_start(payload)
-            self._send(code, body)
-        elif path == "/api/remote/pty/input":
-            code, body = pty_input(payload)
-            self._send(code, body)
-        elif path == "/api/remote/pty/resize":
-            code, body = pty_resize(payload)
-            self._send(code, body)
-        elif path == "/api/remote/pty/close":
-            code, body = pty_close(payload)
-            self._send(code, body)
-        else:
-            self._send(404, {"error": "not found", "path": path})
+            return
+        self._send(404, {"error": "not found", "path": path})
 
     def do_DELETE(self):
         REQS["post"] += 1
