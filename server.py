@@ -541,6 +541,45 @@ def tail_log(lines=100, path=None):
         return {"ok": False, "error": str(exc)[:160]}
 
 
+SETTINGS_PATH = os.path.join(HERE, "data", "settings.json")
+SETTINGS_DEFAULTS = {"theme": "dark", "model": "", "system_prompt": ""}
+
+
+def load_settings():
+    """Read UI preferences from data/settings.json, falling back to defaults."""
+    out = dict(SETTINGS_DEFAULTS)
+    try:
+        with open(SETTINGS_PATH, encoding="utf-8") as fh:
+            data = json.load(fh)
+        if isinstance(data, dict):
+            for key in out:
+                val = data.get(key)
+                if isinstance(val, str):
+                    out[key] = val[:4000]
+    except (OSError, ValueError):
+        pass
+    return out
+
+
+def save_settings(patch):
+    """Merge a validated patch into data/settings.json and return the result."""
+    cur = load_settings()
+    if isinstance(patch, dict):
+        for key in cur:
+            val = patch.get(key)
+            if isinstance(val, str):
+                cur[key] = val[:4000]
+    try:
+        os.makedirs(os.path.dirname(SETTINGS_PATH), exist_ok=True)
+        tmp = SETTINGS_PATH + ".tmp"
+        with open(tmp, "w", encoding="utf-8") as fh:
+            json.dump(cur, fh, indent=1, sort_keys=True)
+        os.replace(tmp, SETTINGS_PATH)
+    except OSError as exc:
+        return {"ok": False, "error": str(exc)[:160], "settings": cur}
+    return {"ok": True, "settings": cur}
+
+
 def metrics_payload():
     """Operational snapshot for the UI and for post-mortem debugging."""
     pending = 0
@@ -1439,6 +1478,49 @@ class Handler(BaseHTTPRequestHandler):
         self.wfile.write(b"data: " + json.dumps(obj).encode() + b"\n\n")
         self.wfile.flush()
 
+    def _log_stream(self, lines=40):
+        """SSE tail of deck.log for the terminal view (bounded, disconnect-safe)."""
+        path = os.path.join(HERE, "deck.log")
+        self.send_response(200)
+        self.send_header("Content-Type", "text/event-stream")
+        self.send_header("Cache-Control", "no-store")
+        self.send_header("X-Accel-Buffering", "no")
+        self.end_headers()
+        self.close_connection = True
+        try:
+            n = clamp_int(lines, 40, 1, 200)
+            with open(path, encoding="utf-8", errors="replace") as fh:
+                for ln in fh.readlines()[-n:]:
+                    self._sse({"line": ln.rstrip("\n")[-500:]})
+                fh.seek(0, os.SEEK_END)
+                pos = fh.tell()
+                deadline = time.time() + 180
+                last_ping = time.time()
+                while time.time() < deadline:
+                    fh.seek(pos)
+                    ln = fh.readline()
+                    if ln:
+                        pos = fh.tell()
+                        self._sse({"line": ln.rstrip("\n")[-500:]})
+                        continue
+                    try:
+                        if os.path.getsize(path) < pos:  # rotated
+                            pos = 0
+                    except OSError:
+                        pos = 0
+                    time.sleep(0.5)
+                    if time.time() - last_ping >= 15:
+                        last_ping = time.time()
+                        self.wfile.write(b": ping\n\n")
+                        self.wfile.flush()
+        except (BrokenPipeError, ConnectionResetError):
+            pass
+        except OSError as exc:
+            try:
+                self._sse({"line": "log stream unavailable: " + str(exc)[:160]})
+            except OSError:
+                pass
+
     def _authorized(self):
         if not TOKEN or not self.path.startswith("/api/"):
             return True
@@ -1595,6 +1677,10 @@ class Handler(BaseHTTPRequestHandler):
             self._send(200, selfheal.version() if selfheal else {"version": "0.2"})
         elif path == "/api/logs":
             self._send(200, tail_log(params.get("lines", 100)))
+        elif path == "/api/logs/stream":
+            self._log_stream(params.get("lines", 40))
+        elif path == "/api/settings":
+            self._send(200, {"ok": True, "settings": load_settings()})
         elif path == "/api/audit":
             self._send(200, {"ok": True, "entries": audit_list(int(params.get("limit", 50) or 50))})
         elif path == "/api/metrics":
@@ -1694,6 +1780,10 @@ class Handler(BaseHTTPRequestHandler):
             self._send(200, companion.forget() if companion else {"ok": False, "error": "companion unavailable"})
         elif path == "/api/companion/ask":
             self._send(200, companion_ask(str(payload.get("q", "")), str(payload.get("model", ""))))
+        elif path == "/api/companion/counsel":
+            self._send(200, companion.recommend_counsel(str(payload.get("q") or "")) if companion else {"ok": False, "error": "companion unavailable"})
+        elif path == "/api/settings":
+            self._send(200, save_settings(payload))
         elif path == "/api/companion/import":
             self._send(200, companion.import_memory(payload) if companion else {"ok": False, "error": "companion unavailable"})
         elif path == "/api/companion/forget-pref":

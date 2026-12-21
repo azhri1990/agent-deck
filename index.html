@@ -5,9 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0b0f14">
 <meta name="color-scheme" content="dark light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-z9mmgz9U+5jPVgRr2pZLoDPOeT6Qb+XZqzIAZVd3KGk=' 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<link rel="apple-touch-icon" href="/icon.svg">
+<link rel="apple-touch-icon" href="/icon-192.png">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icon.svg" type="image/svg+xml">
 <title>Agent Deck</title>
@@ -206,13 +207,50 @@ body.light button.ghost{background:rgba(255,255,255,.85)}
 body.light .sheet-card{background:rgba(255,255,255,.96)}
 body.light .toast{background:rgba(255,255,255,.96)}
 
+
+/* ================= mobile-first rebuild ================= */
+:root{--orb-color:#10b981;--orb-speed:2.2s;--orb-intensity:.5}
+.orb{--orb-color:#10b981}
+.orb-pulse{position:absolute;inset:-5px;border-radius:50%;pointer-events:none;z-index:-1;
+  background:radial-gradient(circle,var(--orb-color) 0%,transparent 68%);
+  animation:orbPulse var(--orb-speed) ease-in-out infinite;will-change:transform,opacity}
+@keyframes orbPulse{0%,100%{transform:scale(.82);opacity:.35}50%{transform:scale(1.18);opacity:.85}}
+.orb[data-mood="alert"]{--orb-speed:1s}
+.orb[data-mood="thinking"]{--orb-speed:1.4s}
+.view.on{animation:viewIn .19s ease-out}
+@keyframes viewIn{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
+.score-row{display:flex;align-items:center;gap:14px;margin:2px 0 10px}
+.score{min-width:86px;text-align:center;font-size:30px;font-weight:800;padding:10px 12px;border-radius:16px;border:1px solid var(--line);background:var(--glass)}
+.score[data-level="good"]{color:#34d399;border-color:rgba(52,211,153,.45)}
+.score[data-level="warn"]{color:#fbbf24;border-color:rgba(251,191,36,.45)}
+.score[data-level="bad"]{color:#f87171;border-color:rgba(248,113,113,.45)}
+.counsel{margin:8px 0;border-left:3px solid var(--accent);white-space:pre-wrap}
+.term{min-height:42vh;max-height:62vh;overflow:auto;font:12px/1.55 ui-monospace,SFMono-Regular,Menlo,monospace;white-space:pre-wrap;word-break:break-word}
+.term-line{padding:0 2px;border-bottom:1px solid rgba(139,171,207,.06)}
+.settings-form{display:grid;gap:6px;margin-bottom:12px}
+.settings-form label{font-size:12px;color:var(--dim)}
+.settings-form input,.settings-form select,.settings-form textarea{width:100%;font:inherit;padding:9px 11px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--text)}
+.tab,button{min-height:36px;touch-action:manipulation}
+@media (max-width:760px){
+  header{padding:8px 10px 0}
+  .stats{display:none}
+  main{padding:8px}
+  .pane{padding:10px}
+  .row{gap:6px}
+  .row>input,.row>textarea,.row>select{flex:1 1 100%}
+  .companion-hero{flex-direction:column;align-items:flex-start;gap:10px}
+  .orb.big{width:96px;height:96px}
+}
+@media (prefers-reduced-motion:reduce){
+  .orb-pulse,.view.on{animation:none}
+}
 </style>
 </head>
 <body>
 <header>
   <div class="row">
     <h1>Agent <span>Deck</span></h1>
-    <div class="orb" id="orb" title="companion"></div>
+    <div class="orb" id="orb" title="companion"><span class="orb-pulse" id="orb-pulse"></span></div>
     <span id="pOmni" class="pill">omniroute ?</span>
     <span id="pLocal" class="pill">local ?</span>
     <span id="pExtra" class="pill">providers -</span>
@@ -232,12 +270,15 @@ body.light .toast{background:rgba(255,255,255,.96)}
 <!-- nav lives outside <header>: header's backdrop-filter would otherwise become
      the containing block for the fixed mobile bottom bar -->
 <nav aria-label="views">
-  <button class="tab on" data-view="chat">Chat</button>
-  <button class="tab" data-view="files">Files</button>
-  <button class="tab" data-view="remote">Remote</button>
-  <button class="tab" data-view="skills">Skills</button>
-  <button class="tab" data-view="agents">Agents</button>
-  <button class="tab" data-view="companion">Companion</button>
+  <button class="tab on" data-view="chat" aria-selected="true">Chat</button>
+  <button class="tab" data-view="files" aria-selected="false">Files</button>
+  <button class="tab" data-view="remote" aria-selected="false">Remote</button>
+  <button class="tab" data-view="skills" aria-selected="false">Skills</button>
+  <button class="tab" data-view="agents" aria-selected="false">Agents</button>
+  <button class="tab" data-view="companion" aria-selected="false">Companion</button>
+  <button class="tab" data-view="selfheal" aria-selected="false">Heal</button>
+  <button class="tab" data-view="terminal" aria-selected="false">Terminal</button>
+  <button class="tab" data-view="settings" aria-selected="false">Settings</button>
 </nav>
 <main>
   <section class="view on" id="view-chat">
@@ -440,16 +481,7 @@ body.light .toast{background:rgba(255,255,255,.96)}
         <button class="ghost" id="compAskAI" title="answer with a model">Ask AI</button>
       </div>
       <pre class="out" id="compAnswer" style="display:none"></pre>
-      <div class="status">Local data (this browser)</div>
-      <div class="row" id="localDataRow">
-        <button class="ghost" data-clear="deckDraft">draft</button>
-        <button class="ghost" data-clear="deckOutbox">outbox</button>
-        <button class="ghost" data-clear="deckRecentModels">recents</button>
-        <button class="ghost" data-clear="deckFavModels">favorites</button>
-        <button class="ghost" data-clear="deckRecentFiles">recent files</button>
-        <button class="ghost" id="localDataExport">export</button>
-        <button class="ghost" id="clearHistory">server history</button>
-      </div>
+      <pre class="out counsel" id="counsel-output" hidden></pre>
       <div class="status">Companion profile</div>
       <div class="listing" id="compProfile"></div>
       <div class="status">Next best actions</div>
@@ -469,13 +501,17 @@ body.light .toast{background:rgba(255,255,255,.96)}
         <input id="compImportFile" type="file" accept="application/json" hidden>
         <span class="status" id="compStatus"></span>
       </div>
-      <div class="status">App docs</div>
-      <div class="row">
-        <button class="ghost" id="docReadme">README</button>
-        <button class="ghost" id="docChangelog">CHANGELOG</button>
-        <span class="status" id="docStatus"></span>
+    </div>
+  </section>
+  <section class="view" id="view-selfheal">
+    <div class="pane">
+      <div class="score-row">
+        <div class="score" id="healthScore" data-level="unknown">-</div>
+        <div>
+          <h2>Self-heal</h2>
+          <div class="status">Live health score, subsystem probes and safe rectify actions.</div>
+        </div>
       </div>
-      <pre class="out" id="docView" style="display:none;max-height:260px;overflow-y:auto"></pre>
       <div class="status">Providers</div>
       <div class="listing" id="provList"></div>
       <div class="status">System health · self-heal</div>
@@ -496,6 +532,48 @@ body.light .toast{background:rgba(255,255,255,.96)}
       <div class="listing" id="auditList"></div>
       <div class="row"><button class="ghost" id="updateCheck">Check for update</button><span class="status" id="updateStatus"></span></div>
       <div class="row"><button class="ghost" id="updateApply">Apply update</button><button class="ghost" id="updateRestart">Restart server</button><span class="status" id="updateApplyStatus"></span></div>
+    </div>
+  </section>
+  <section class="view" id="view-terminal">
+    <div class="pane">
+      <div class="row">
+        <button class="ghost" id="termStart">Start stream</button>
+        <button class="ghost" id="termStop">Stop</button>
+        <button class="ghost" id="termClear">Clear</button>
+        <span class="status" id="termStatus">idle</span>
+      </div>
+      <pre class="out term" id="termOut" aria-live="polite"></pre>
+    </div>
+  </section>
+  <section class="view" id="view-settings">
+    <div class="pane">
+      <div class="status">Preferences</div>
+      <form class="settings-form" id="settingsForm">
+        <label for="setTheme">Theme</label>
+        <select id="setTheme"><option value="dark">dark</option><option value="light">light</option></select>
+        <label for="setModel">Default model</label>
+        <input id="setModel" placeholder="auto/best-fast" autocomplete="off">
+        <label for="setSysPrompt">System prompt</label>
+        <textarea id="setSysPrompt" rows="3" placeholder="optional system prompt"></textarea>
+        <div class="row"><button class="ghost" id="setSave" type="submit">Save settings</button><span class="status" id="setStatus"></span></div>
+      </form>
+      <div class="status">Local data (this browser)</div>
+      <div class="row" id="localDataRow">
+        <button class="ghost" data-clear="deckDraft">draft</button>
+        <button class="ghost" data-clear="deckOutbox">outbox</button>
+        <button class="ghost" data-clear="deckRecentModels">recents</button>
+        <button class="ghost" data-clear="deckFavModels">favorites</button>
+        <button class="ghost" data-clear="deckRecentFiles">recent files</button>
+        <button class="ghost" id="localDataExport">export</button>
+        <button class="ghost" id="clearHistory">server history</button>
+      </div>
+      <div class="status">App docs</div>
+      <div class="row">
+        <button class="ghost" id="docReadme">README</button>
+        <button class="ghost" id="docChangelog">CHANGELOG</button>
+        <span class="status" id="docStatus"></span>
+      </div>
+      <pre class="out" id="docView" style="display:none;max-height:260px;overflow-y:auto"></pre>
     </div>
   </section>
 </main>
@@ -628,15 +706,15 @@ function renderTabs() {
     el.textContent = (t.title || 'New').slice(0, 16);
     if (chatTabs.length > 1) {
       const x = document.createElement('span'); x.className = 'x'; x.textContent = '×';
-      x.onclick = ev => {
+      x.addEventListener('click', ev => {
         ev.stopPropagation();
         chatTabs.splice(i, 1);
         if (activeTab >= chatTabs.length) activeTab = chatTabs.length - 1;
         saveTabs(); renderTabs(); renderLog();
-      };
+      });
       el.appendChild(x);
     }
-    el.onclick = () => {
+    el.addEventListener('click', () => {
       if (i === activeTab) {
         const name = prompt('Rename chat', chatTabs[i].title || 'New');
         if (name !== null) { chatTabs[i].title = name.slice(0, 40) || 'New'; saveTabs(); renderTabs(); }
@@ -648,12 +726,12 @@ function renderTabs() {
       promptEl.value = chatTabs[i].draft || '';
       autosize();
       $('#tokEst').textContent = promptEl.value ? ' · ~' + Math.ceil(promptEl.value.length / 4) + ' tokens' : '';
-    };
+    });
     bar.appendChild(el);
   });
   const add = document.createElement('span');
   add.className = 'chattab add'; add.textContent = '＋';
-  add.onclick = () => { chatTabs.push({title: 'New', model: $('#model').value, messages: []}); activeTab = chatTabs.length - 1; saveTabs(); renderTabs(); renderLog(); };
+  add.addEventListener('click', () => { chatTabs.push({title: 'New', model: $('#model').value, messages: []}); activeTab = chatTabs.length - 1; saveTabs(); renderTabs(); renderLog(); });
   bar.appendChild(add);
 }
 
@@ -700,11 +778,11 @@ function mdLite(text) {
       const head = document.createElement('div'); head.className = 'codebar';
       const l = document.createElement('span'); l.textContent = lang || 'code';
       const b = document.createElement('button'); b.className = 'ghost copy'; b.textContent = 'copy';
-      b.onclick = () => {
+      b.addEventListener('click', () => {
         if (navigator.clipboard) navigator.clipboard.writeText(code).catch(() => {});
         b.textContent = 'copied';
         setTimeout(() => { b.textContent = 'copy'; }, 1200);
-      };
+      });
       head.append(l, b); pre.appendChild(head);
       const c = document.createElement('code'); c.textContent = code; pre.appendChild(c);
       frag.appendChild(pre);
@@ -750,24 +828,24 @@ function bubble(cls, tag, text, record = true, ts = null, ref = null) {
   if (cls === 'ai') {
     const cp = document.createElement('button');
     cp.className = 'ghost copy-msg'; cp.textContent = 'copy';
-    cp.onclick = () => {
+    cp.addEventListener('click', () => {
       if (navigator.clipboard) navigator.clipboard.writeText(msg.text).catch(() => {});
       cp.textContent = 'copied';
       setTimeout(() => { cp.textContent = 'copy'; }, 1200);
-    };
+    });
     d.appendChild(cp);
   }
   if (cls === 'me') {
     const ed = document.createElement('button');
     ed.className = 'ghost copy-msg'; ed.textContent = '✎'; ed.title = 'edit message';
-    ed.onclick = () => {
+    ed.addEventListener('click', () => {
       const nv = prompt('Edit message:', msg.text);
       if (nv === null || nv === msg.text) return;
       msg.text = nv;
       if (!chatTabs[activeTab].messages.includes(msg)) chatTabs[activeTab].messages.push(msg);
       saveTabs(); renderLog();
       toast('message edited');
-    };
+    });
     d.appendChild(ed);
   }
   if (msg.ts) {
@@ -781,10 +859,10 @@ function bubble(cls, tag, text, record = true, ts = null, ref = null) {
   }
   const del = document.createElement('button');
   del.className = 'ghost del-msg'; del.textContent = '×'; del.title = 'delete message';
-  del.onclick = () => {
+  del.addEventListener('click', () => {
     chatTabs[activeTab].messages = chatTabs[activeTab].messages.filter(x => x !== msg);
     saveTabs(); renderLog();
-  };
+  });
   d.appendChild(del);
   return {el: d, body, msg, thinkEl};
 }
@@ -961,15 +1039,170 @@ async function send() {
   finally { busy--; $('#stop').hidden = true; $('#send').disabled = false; setOrb('idle'); refreshSuggestions(); }
 }
 
-document.querySelectorAll('.tab').forEach(b => b.onclick = () => {
-  document.querySelectorAll('.tab').forEach(x => x.classList.toggle('on', x === b));
-  document.querySelectorAll('.view').forEach(v => v.classList.toggle('on', v.id === 'view-' + b.dataset.view));
-  localStorage.setItem('deckView', b.dataset.view);
-  learn('tab', b.dataset.view);
-  if (b.dataset.view === 'companion') { compRefresh(); healthRefresh(); errRefresh(); }
-});
+function switchView(id) {
+  if (!id) return;
+  const name = String(id).replace(/^view-/, '');
+  document.querySelectorAll('.view').forEach(v => v.classList.toggle('on', v.id === 'view-' + name));
+  document.querySelectorAll('.tab').forEach(b => {
+    const on = b.dataset.view === name;
+    b.classList.toggle('on', on);
+    b.setAttribute('aria-selected', on ? 'true' : 'false');
+  });
+  localStorage.setItem('deckView', name);
+  learn('tab', name);
+  if (name === 'companion') { compRefresh(); healthRefresh(); errRefresh(); }
+  if (name === 'selfheal') { healthRefresh(); errRefresh(); }
+  if (name === 'settings') loadSettings();
+}
+document.querySelectorAll('.tab').forEach(b => b.addEventListener('click', () => switchView(b.dataset.view)));
 const savedView = localStorage.getItem('deckView');
-if (savedView) { const b = document.querySelector('.tab[data-view="' + savedView + '"]'); if (b && !b.classList.contains('on')) b.click(); }
+if (savedView) switchView(savedView);
+
+// --- orb, counsel, self-heal score, terminal stream, settings ---
+function renderOrb(state) {
+  const st = state || {};
+  const mood = st.mood || 'idle';
+  const color = st.color || (mood === 'alert' ? '#ef4444' : mood === 'thinking' ? '#3b82f6' : '#10b981');
+  const intensity = Math.max(0, Math.min(1, Number(st.intensity == null ? 0.5 : st.intensity)));
+  const pulse = Math.max(0, Math.min(1, Number(st.pulse == null ? 0.5 : st.pulse)));
+  const speed = (2.8 - 1.9 * intensity).toFixed(2) + 's';
+  document.querySelectorAll('.orb').forEach(el => {
+    el.dataset.mood = mood;
+    el.style.setProperty('--orb-color', color);
+    el.style.setProperty('--orb-intensity', String(intensity));
+    el.style.setProperty('--orb-speed', speed);
+    el.title = 'companion · ' + mood;
+  });
+  const p = document.getElementById('orb-pulse');
+  if (p) p.style.opacity = (0.35 + 0.65 * pulse).toFixed(2);
+  return st;
+}
+
+async function orbRefresh() {
+  try {
+    const r = await (await deckFetch('/api/companion/state')).json();
+    if (r && r.ok) renderOrb(r.orb || { mood: r.mood });
+  } catch (e) {}
+}
+
+function renderCounsel(counsel) {
+  const out = document.getElementById('counsel-output');
+  if (!out) return;
+  const c = counsel || {};
+  out.hidden = false;
+  if (c.ok === false) { out.textContent = c.error || 'counsel unavailable'; return; }
+  const lines = ['[' + (c.tone || 'helpful') + '] ' + (c.advice || '')];
+  (c.actions || []).forEach((a, i) => lines.push((i + 1) + '. ' + a));
+  if (c.confidence != null) lines.push('confidence ' + Math.round(Number(c.confidence) * 100) + '%');
+  out.textContent = lines.join('\n');
+}
+
+async function counselAsk(q) {
+  if (!q) return;
+  try {
+    const r = await (await deckFetch('/api/companion/counsel', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({q: q})})).json();
+    renderCounsel(r);
+  } catch (e) {}
+}
+
+function renderHealth(score) {
+  const el = document.getElementById('healthScore');
+  if (!el) return;
+  const n = Number(score);
+  if (score == null || isNaN(n)) { el.textContent = '-'; el.dataset.level = 'unknown'; return; }
+  el.textContent = Math.round(n) + '/100';
+  el.dataset.level = n >= 80 ? 'good' : n >= 50 ? 'warn' : 'bad';
+  return n;
+}
+
+let termAbort = null;
+function appendTerminalLine(text) {
+  const out = document.getElementById('termOut');
+  if (!out) return;
+  const line = document.createElement('div');
+  line.className = 'term-line';
+  line.textContent = String(text == null ? '' : text);
+  out.appendChild(line);
+  while (out.childElementCount > 500) out.removeChild(out.firstElementChild);
+  out.scrollTop = out.scrollHeight;
+}
+
+function termStop() {
+  if (termAbort) { termAbort.abort(); termAbort = null; }
+  const st = document.getElementById('termStatus');
+  if (st) st.textContent = 'stopped';
+}
+
+async function termStart() {
+  termStop();
+  const ctrl = new AbortController();
+  termAbort = ctrl;
+  const st = document.getElementById('termStatus');
+  if (st) st.textContent = 'connecting...';
+  try {
+    const res = await deckFetch('/api/logs/stream?lines=60', {signal: ctrl.signal});
+    if (!res.ok || !res.body) throw new Error('stream unavailable (' + res.status + ')');
+    if (st) st.textContent = 'streaming';
+    const reader = res.body.getReader();
+    const dec = new TextDecoder();
+    let buf = '';
+    while (true) {
+      const step = await reader.read();
+      if (step.done) break;
+      buf += dec.decode(step.value, {stream: true});
+      let idx;
+      while ((idx = buf.indexOf('\n\n')) >= 0) {
+        const chunk = buf.slice(0, idx);
+        buf = buf.slice(idx + 2);
+        chunk.split('\n').forEach(raw => {
+          if (!raw.startsWith('data: ')) return;
+          try { const msg = JSON.parse(raw.slice(6)); if (msg.line != null) appendTerminalLine(msg.line); } catch (e) {}
+        });
+      }
+    }
+    if (st) st.textContent = 'stream ended';
+  } catch (e) {
+    if (st) st.textContent = e.name === 'AbortError' ? 'stopped' : String(e.message || e);
+  } finally {
+    if (termAbort === ctrl) termAbort = null;
+  }
+}
+
+async function loadSettings() {
+  try {
+    const r = await (await deckFetch('/api/settings')).json();
+    const st = (r && r.settings) || {};
+    if (document.getElementById('setTheme')) document.getElementById('setTheme').value = st.theme || 'dark';
+    if (document.getElementById('setModel')) document.getElementById('setModel').value = st.model || '';
+    if (document.getElementById('setSysPrompt')) document.getElementById('setSysPrompt').value = st.system_prompt || '';
+  } catch (e) {}
+}
+
+async function saveSettings(ev) {
+  if (ev) ev.preventDefault();
+  const status = document.getElementById('setStatus');
+  if (status) status.textContent = 'saving...';
+  try {
+    const body = {
+      theme: document.getElementById('setTheme').value,
+      model: document.getElementById('setModel').value.trim(),
+      system_prompt: document.getElementById('setSysPrompt').value,
+    };
+    const r = await (await deckFetch('/api/settings', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(body)})).json();
+    if (r && r.ok) {
+      applyTheme(body.theme);
+      if (status) status.textContent = 'saved';
+    } else if (status) status.textContent = (r && r.error) || 'save failed';
+  } catch (e) { if (status) status.textContent = String(e); }
+}
+
+document.getElementById('termStart').addEventListener('click', termStart);
+document.getElementById('termStop').addEventListener('click', termStop);
+document.getElementById('termClear').addEventListener('click', () => {
+  const out = document.getElementById('termOut');
+  if (out) out.textContent = '';
+});
+document.getElementById('settingsForm').addEventListener('submit', saveSettings);
 const activateHash = () => {
   const v = (location.hash || '').replace('#', '');
   const b = v && document.querySelector('.tab[data-view="' + v + '"]');
@@ -992,7 +1225,7 @@ function renderCrumbs(relPath) {
     const c = document.createElement('span');
     c.className = 'chattab';
     c.textContent = label;
-    c.onclick = () => { $('#fsPath').value = target; fsList(target); };
+    c.addEventListener('click', () => { $('#fsPath').value = target; fsList(target); });
     box.appendChild(c);
   };
   mk('⌂', '.');
@@ -1017,7 +1250,7 @@ async function fsList(path) {
     up.textContent = '📁 ..';
     const tag = document.createElement('small'); tag.textContent = 'up';
     up.appendChild(tag);
-    up.onclick = () => fsList(parentPath(r.path));
+    up.addEventListener('click', () => fsList(parentPath(r.path)));
     box.appendChild(up);
   }
   if (!r.entries.length) { box.innerHTML = '<div class="entry"><small>empty</small></div>'; return; }
@@ -1033,19 +1266,19 @@ async function fsList(path) {
     del.textContent = '×';
     del.title = 'delete';
     del.style.cssText = 'margin-left:8px;padding:0 6px;cursor:pointer;color:var(--bad);border:1px solid var(--line);border-radius:6px;font-size:11px';
-    del.onclick = async ev => {
+    del.addEventListener('click', async ev => {
       ev.stopPropagation();
       if (!confirm('Delete ' + rel + '?')) return;
       const rr = await (await deckFetch('/api/fs?path=' + encodeURIComponent(rel), {method: 'DELETE'})).json();
       toast(rr.ok ? ('deleted ' + rr.deleted) : (rr.error || 'delete failed'));
       learn('fs-delete', en.name);
       fsList(r.path || '.');
-    };
+    });
     const ren = document.createElement('span');
     ren.textContent = '✎';
     ren.title = 'rename';
     ren.style.cssText = 'margin-left:6px;padding:0 6px;cursor:pointer;color:var(--accent2);border:1px solid var(--line);border-radius:6px;font-size:11px';
-    ren.onclick = async ev => {
+    ren.addEventListener('click', async ev => {
       ev.stopPropagation();
       const nv = prompt('Rename ' + rel + ' to:', rel);
       if (!nv || nv === rel) return;
@@ -1053,9 +1286,9 @@ async function fsList(path) {
         body: JSON.stringify({from: rel, to: nv})})).json();
       toast(rr.ok ? ('renamed to ' + rr.to) : (rr.error || 'rename failed'));
       fsList(r.path || '.');
-    };
+    });
     d.append(label, meta, ren, del);
-    d.onclick = () => {
+    d.addEventListener('click', () => {
       if (!en.dir && en.name.startsWith('deck-backup-') && en.name.endsWith('.db')) {
         if (confirm('Restore the database from ' + en.name + '? The current state is backed up first.')) {
           deckFetch('/api/restore', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({path: rel})})
@@ -1067,7 +1300,7 @@ async function fsList(path) {
       }
       if (en.dir) fsList(rel);
       else fsOpen(rel);
-    };
+    });
     box.appendChild(d);
   }
 }
@@ -1088,7 +1321,7 @@ function renderRecentFiles() {
     c.className = 'chattab';
     c.textContent = f.split('/').pop();
     c.title = f;
-    c.onclick = () => fsOpen(f);
+    c.addEventListener('click', () => fsOpen(f));
     box.appendChild(c);
   }
 }
@@ -1130,7 +1363,7 @@ async function loadSkills(q) {
     const n = document.createElement('span'); n.textContent = s.name;
     const m = document.createElement('small'); m.textContent = s.desc || '';
     d.append(n, m); d.style.cursor = 'pointer';
-    d.onclick = () => openSkill(s.name);
+    d.addEventListener('click', () => openSkill(s.name));
     box.appendChild(d);
   }
 }
@@ -1161,20 +1394,20 @@ async function refreshQueue() {
   $('#qCount').textContent = pend;
 }
 
-$('#clearQueue').onclick = async () => {
+$('#clearQueue').addEventListener('click', async () => {
   if (!confirm('Discard all queued requests?')) return;
   const r = await (await deckFetch('/api/queue/clear', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: '{}'})).json();
   toast('cleared ' + (r.cleared || 0) + ' queued');
   refreshQueue();
-};
+});
 
-$('#retry').onclick = async () => {
+$('#retry').addEventListener('click', async () => {
   await deckFetch('/api/queue/flush', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: '{}'});
   refreshQueue();
-};
+});
 
-$('#skSearch').oninput = () => loadSkills($('#skSearch').value.trim());
-$('#skRefresh').onclick = () => { loadSkills($('#skSearch').value.trim()); toast('skills refreshed'); };
+$('#skSearch').addEventListener('input', () => loadSkills($('#skSearch').value.trim()));
+$('#skRefresh').addEventListener('click', () => { loadSkills($('#skSearch').value.trim()); toast('skills refreshed'); });
 
 let startedSessions = [];
 try { startedSessions = JSON.parse(localStorage.getItem('deckStartedSessions') || '[]'); } catch (e) { startedSessions = []; }
@@ -1191,12 +1424,12 @@ function renderSessions() {
     const n = document.createElement('span'); n.textContent = (s.agent || '?') + ' · ' + s.id;
     const b = document.createElement('button'); b.className = 'ghost'; b.textContent = 'stop';
     b.style.cssText = 'padding:1px 7px;font-size:11px';
-    b.onclick = async () => {
+    b.addEventListener('click', async () => {
       await deckFetch('/api/oc/api/session/' + s.id, {method: 'DELETE'});
       startedSessions = startedSessions.filter(x => x.id !== s.id);
       saveSessions(); renderSessions();
       $('#agStatus').textContent = 'stopped ' + s.id;
-    };
+    });
     d.append(n, b); box.appendChild(d);
   }
 }
@@ -1216,7 +1449,7 @@ async function loadAgents(q) {
     const m = document.createElement('small'); m.textContent = (a.description || '').slice(0, 60);
     const b = document.createElement('button');
     b.className = 'ghost'; b.textContent = 'start'; b.style.cssText = 'padding:2px 8px;font-size:11px';
-    b.onclick = async () => {
+    b.addEventListener('click', async () => {
       $('#agStatus').textContent = 'starting ' + a.id + '...';
       try {
         const r = await (await deckFetch('/api/oc/api/session', {method: 'POST', headers: {'Content-Type': 'application/json'},
@@ -1230,7 +1463,7 @@ async function loadAgents(q) {
           saveSessions(); renderSessions();
         }
       } catch (e) { $('#agStatus').textContent = 'failed: ' + e; }
-    };
+    });
     d.append(n, m, b); box.appendChild(d); shown++;
   }
   if (!shown) {
@@ -1250,7 +1483,7 @@ async function loadOcSessions() {
   for (const s of rows) {
     const d = document.createElement('div'); d.className = 'entry';
     d.style.cursor = 'pointer';
-    d.onclick = () => { selectedSession = s.id; $('#selSession').textContent = s.id; $('#sesModelId').value = $('#model').value; loadOcMessages(s.id); };
+    d.addEventListener('click', () => { selectedSession = s.id; $('#selSession').textContent = s.id; $('#sesModelId').value = $('#model').value; loadOcMessages(s.id); });
     const n = document.createElement('span');
     n.textContent = (s.agent || '?') + ' · ' + ((s.model && s.model.id) || '?') + ' · ' + ((s.tokens && s.tokens.input) || 0) + ' in';
     const m = document.createElement('small'); m.textContent = s.id;
@@ -1259,7 +1492,7 @@ async function loadOcSessions() {
 }
 
 let selectedSession = null;
-$('#sesSend').onclick = async () => {
+$('#sesSend').addEventListener('click', async () => {
   if (!selectedSession) { toast('pick a session first'); return; }
   const text = $('#sesPrompt').value.trim();
   if (!text) return;
@@ -1268,8 +1501,8 @@ $('#sesSend').onclick = async () => {
   toast(r.ok ? 'sent to ' + selectedSession.slice(0, 12) : 'send failed');
   if (r.ok) { $('#sesPrompt').value = ''; loadOcMessages(selectedSession); }
   learn('session-send', selectedSession);
-};
-$('#sesFork').onclick = async () => {
+});
+$('#sesFork').addEventListener('click', async () => {
   if (!selectedSession) { toast('pick a session first'); return; }
   const r = await (await deckFetch('/api/oc/api/session/' + encodeURIComponent(selectedSession) + '/fork',
     {method: 'POST', headers: {'Content-Type': 'application/json'}, body: '{}'})).json();
@@ -1278,15 +1511,15 @@ $('#sesFork').onclick = async () => {
   toast(r.ok ? 'session forked' : 'fork failed');
   if (r.ok) loadOcSessions();
 loadMcp();
-};
-$('#sesCompact').onclick = async () => {
+});
+$('#sesCompact').addEventListener('click', async () => {
   if (!selectedSession) { toast('pick a session first'); return; }
   const r = await (await deckFetch('/api/oc/api/session/' + encodeURIComponent(selectedSession) + '/compact',
     {method: 'POST', headers: {'Content-Type': 'application/json'}, body: '{}'})).json();
   toast(r.ok ? 'compaction requested' : 'compact failed');
   if (r.ok) loadOcMessages(selectedSession);
-};
-$('#sesShell').onclick = async () => {
+});
+$('#sesShell').addEventListener('click', async () => {
   if (!selectedSession) { toast('pick a session first'); return; }
   const cmd = $('#sesShellCmd').value.trim();
   if (!cmd) return;
@@ -1295,8 +1528,8 @@ $('#sesShell').onclick = async () => {
   toast(r.ok ? 'shell sent' : 'shell failed');
   if (r.ok) { $('#sesShellCmd').value = ''; loadOcMessages(selectedSession); }
   learn('session-shell', cmd.slice(0, 40));
-};
-$('#sesSetModel').onclick = async () => {
+});
+$('#sesSetModel').addEventListener('click', async () => {
   if (!selectedSession) { toast('pick a session first'); return; }
   const id = $('#sesModelId').value.trim();
   if (!id) return;
@@ -1305,13 +1538,13 @@ $('#sesSetModel').onclick = async () => {
       body: JSON.stringify({model: {id, providerID: $('#sesProviderId').value.trim() || 'omniroute-live'}})})).json();
   toast(r.ok ? 'model set on session' : 'set model failed');
   if (r.ok) loadOcMessages(selectedSession);
-};
-$('#sesStop').onclick = async () => {
+});
+$('#sesStop').addEventListener('click', async () => {
   if (!selectedSession) return;
   await deckFetch('/api/oc/api/session/' + encodeURIComponent(selectedSession) + '/interrupt',
     {method: 'POST', headers: {'Content-Type': 'application/json'}, body: '{}'});
   toast('interrupted ' + selectedSession.slice(0, 12));
-};
+});
 
 async function loadMcp() {
   const box = $('#mcpList');
@@ -1333,7 +1566,7 @@ async function loadMcp() {
     }
   } catch (e) { box.innerHTML = '<div class="entry err">mcp list failed</div>'; }
 }
-$('#mcpRefresh').onclick = () => { loadMcp(); toast('mcp refreshed'); };
+$('#mcpRefresh').addEventListener('click', () => { loadMcp(); toast('mcp refreshed'); });
 
 async function loadOcMessages(id) {
   const box = $('#ocMessages');
@@ -1351,8 +1584,8 @@ async function loadOcMessages(id) {
   }
 }
 
-$('#agSearch').oninput = () => loadAgents($('#agSearch').value.trim());
-$('#agRun').onclick = async () => {
+$('#agSearch').addEventListener('input', () => loadAgents($('#agSearch').value.trim()));
+$('#agRun').addEventListener('click', async () => {
   const prompt = $('#agPrompt').value.trim();
   if (!prompt) return;
   const out = $('#agOut');
@@ -1372,12 +1605,12 @@ $('#agRun').onclick = async () => {
     learn('agent-run', prompt.slice(0, 40));
   } catch (e) { out.textContent = String(e); }
   finally { $('#agRun').disabled = false; }
-};
+});
 loadAgents('');
 renderSessions();
 loadOcSessions();
-$('#ocRefresh').onclick = () => { loadOcSessions(); toast('sessions refreshed'); };
-$('#keyless').onchange = () => renderModels($('#keyless').checked);
+$('#ocRefresh').addEventListener('click', () => { loadOcSessions(); toast('sessions refreshed'); });
+$('#keyless').addEventListener('change', () => renderModels($('#keyless').checked));
 for (const id of ['unlim', 'keyless']) {
   const el = $('#' + id);
   el.checked = localStorage.getItem('deck_' + id) === '1';
@@ -1386,13 +1619,13 @@ for (const id of ['unlim', 'keyless']) {
 $('#modelFilter').addEventListener('input', () => renderModels($('#keyless').checked));
 for (const cap of ['vision', 'tools']) {
   const el = $('#cap' + cap[0].toUpperCase() + cap.slice(1));
-  el.onclick = () => {
+  el.addEventListener('click', () => {
     capFilter[cap] = !capFilter[cap];
     el.classList.toggle('on', capFilter[cap]);
     renderModels($('#keyless').checked);
-  };
+  });
 }
-$('#model').onchange = () => {
+$('#model').addEventListener('change', () => {
   chatTabs[activeTab].model = $('#model').value;
   saveTabs();
   $('#favModel').textContent = favModels().includes($('#model').value) ? '★' : '☆';
@@ -1402,8 +1635,8 @@ $('#model').onchange = () => {
     const rec = JSON.parse(localStorage.getItem('deckRecentModels') || '[]');
     localStorage.setItem('deckRecentModels', JSON.stringify([v, ...rec.filter(x => x !== v)].slice(0, 8)));
   } catch (e) {}
-};
-$('#testModel').onclick = async () => {
+});
+$('#testModel').addEventListener('click', async () => {
   const m = $('#model').value;
   toast('pinging ' + m + '...');
   try {
@@ -1412,8 +1645,8 @@ $('#testModel').onclick = async () => {
     toast(r.ok ? (m + ' OK · ' + r.ms + 'ms via ' + r.via) : (m + ' failed: ' + (r.error || '').slice(0, 60)));
     learn('model-test', (r.ok ? 'ok:' : 'fail:') + m);
   } catch (e) { toast('ping failed: ' + e); }
-};
-$('#favModel').onclick = () => {
+});
+$('#favModel').addEventListener('click', () => {
   const id = $('#model').value;
   if (!id) return;
   let favs = favModels();
@@ -1424,13 +1657,13 @@ $('#favModel').onclick = () => {
   renderModels($('#keyless').checked);
   $('#model').value = id;
   learn('favorite', id.split('/')[0]);
-};
+});
 let installEvent = null;
 window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); installEvent = e; $('#install').hidden = false; });
-$('#install').onclick = async () => {
+$('#install').addEventListener('click', async () => {
   if (!installEvent) return;
   installEvent.prompt(); installEvent = null; $('#install').hidden = true;
-};
+});
 function netBadge() {
   $('#pNet').textContent = navigator.onLine ? 'online' : 'offline';
   $('#pNet').className = 'pill ' + (navigator.onLine ? 'ok' : 'bad');
@@ -1442,7 +1675,7 @@ function applyTheme(th) {
   const mt = document.querySelector('meta[name="theme-color"]');
   if (mt) mt.setAttribute('content', th === 'light' ? '#f2f5f9' : '#0b0f14');
 }
-$('#theme').onclick = () => applyTheme(document.body.classList.contains('light') ? 'dark' : 'light');
+$('#theme').addEventListener('click', () => applyTheme(document.body.classList.contains('light') ? 'dark' : 'light'));
 applyTheme(localStorage.getItem('deckTheme') || (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'));
 window.addEventListener('online', netBadge);
 window.addEventListener('offline', netBadge);
@@ -1487,7 +1720,7 @@ async function fileToDataUrl(file, maxDim = 1024) {
     c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
     return c.toDataURL('image/jpeg', 0.85);
   } catch (e) {
-    return await new Promise((res, rej) => { const fr = new FileReader(); fr.onload = () => res(fr.result); fr.onerror = rej; fr.readAsDataURL(file); });
+    return await new Promise((res, rej) => { const fr = new FileReader(); fr.addEventListener('load', () => res(fr.result)); fr.addEventListener('error', rej); fr.readAsDataURL(file); });
   }
 }
 function renderImgPreview() {
@@ -1498,19 +1731,19 @@ function renderImgPreview() {
   chip.className = 'chattab on';
   chip.textContent = '🖼 image attached ';
   const x = document.createElement('span'); x.className = 'x'; x.textContent = '×';
-  x.onclick = () => { pendingImage = null; renderImgPreview(); };
+  x.addEventListener('click', () => { pendingImage = null; renderImgPreview(); });
   chip.appendChild(x);
   box.appendChild(chip);
 }
-$('#attach').onclick = () => $('#imgInput').click();
-$('#imgInput').onchange = async ev => {
+$('#attach').addEventListener('click', () => $('#imgInput').click());
+$('#imgInput').addEventListener('change', async ev => {
   const f = ev.target.files[0];
   if (!f) return;
   pendingImage = await fileToDataUrl(f);
   renderImgPreview();
   ev.target.value = '';
-};
-$('#send').onclick = send;
+});
+$('#send').addEventListener('click', send);
 document.addEventListener('keydown', e => {
   if ((e.ctrlKey || e.metaKey) && e.key === 'k') { e.preventDefault(); $('#histSearch').focus(); }
   else if ((e.ctrlKey || e.metaKey) && e.key === 'Enter') { e.preventDefault(); send(); }
@@ -1520,27 +1753,27 @@ $('#log').addEventListener('scroll', () => {
   $('#jumpBottom').hidden = el.scrollHeight - el.scrollTop - el.clientHeight < 300;
   saveScroll();
 }, {passive: true});
-$('#jumpBottom').onclick = () => { const el = $('#log'); el.scrollTop = el.scrollHeight; };
+$('#jumpBottom').addEventListener('click', () => { const el = $('#log'); el.scrollTop = el.scrollHeight; });
 const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
 if (!SR) { $('#mic').hidden = true; }
 else {
   let rec = null;
-  $('#mic').onclick = () => {
+  $('#mic').addEventListener('click', () => {
     if (rec) { rec.stop(); rec = null; $('#mic').classList.remove('rec'); return; }
     rec = new SR();
     rec.lang = navigator.language || 'en-US';
     rec.interimResults = true;
-    rec.onresult = ev => {
+    rec.addEventListener('result', ev => {
       const txt = [...ev.results].map(r => r[0].transcript).join('');
       $('#prompt').value = txt; autosize();
-    };
-    rec.onend = () => { rec = null; $('#mic').classList.remove('rec'); };
-    rec.onerror = () => { rec = null; $('#mic').classList.remove('rec'); };
+    });
+    rec.addEventListener('end', () => { rec = null; $('#mic').classList.remove('rec'); });
+    rec.addEventListener('error', () => { rec = null; $('#mic').classList.remove('rec'); });
     try { rec.start(); $('#mic').classList.add('rec'); } catch (e) { rec = null; }
-  };
+  });
 }
-$('#stop').onclick = () => { buzz(20); if (currentAbort) { userAborted = true; currentAbort.abort(); } };
-$('#regen').onclick = regenerate;
+$('#stop').addEventListener('click', () => { buzz(20); if (currentAbort) { userAborted = true; currentAbort.abort(); } });
+$('#regen').addEventListener('click', regenerate);
 const promptEl = $('#prompt');
 function autosize() { promptEl.style.height = 'auto'; promptEl.style.height = Math.min(promptEl.scrollHeight, 120) + 'px'; }
 function removeRouteChip() { const c = document.querySelector('#routeChip'); if (c) c.remove(); }
@@ -1554,13 +1787,13 @@ async function updateRouteChip(text) {
     const chip = document.createElement('button');
     chip.type = 'button'; chip.className = 'chip route'; chip.id = 'routeChip';
     chip.innerHTML = '<span class="dot-mini"></span>for ' + h.topic + ': ' + (h.model ? h.model : 'try auto/' + h.family);
-    chip.onclick = () => {
+    chip.addEventListener('click', () => {
       const want = h.model || h.family;
       const opt = [...document.querySelectorAll('#model option')].find(o => h.model ? o.value === want : o.value.includes(want));
       if (opt) { opt.selected = true; chip.innerHTML = '<span class="dot-mini"></span>model set: ' + opt.value; }
       else chip.innerHTML = '<span class="dot-mini"></span>no ' + want + ' model in the picker';
       learn('route-hint', h.topic);
-    };
+    });
     $('#suggest').prepend(chip);
   } catch (e) {}
 }
@@ -1602,20 +1835,20 @@ async function loadQuickPrompts() {
       c.className = 'chattab';
       c.textContent = qp.title;
       c.title = qp.prompt;
-      c.onclick = () => {
+      c.addEventListener('click', () => {
         $('#prompt').value = qp.prompt;
         autosize();
         localStorage.setItem('deckDraft', qp.prompt);
         learn('quickprompt', qp.id);
         $('#prompt').focus();
-      };
+      });
       box.appendChild(c);
     }
   } catch (e) {}
 }
 $('#prompt').addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); send(); } });
-$('#fsList').onclick = () => fsList($('#fsPath').value.trim() || '.');
-$('#fsSearchGo').onclick = async () => {
+$('#fsList').addEventListener('click', () => fsList($('#fsPath').value.trim() || '.'));
+$('#fsSearchGo').addEventListener('click', async () => {
   const q = $('#fsQuery').value.trim();
   const box = $('#fsHits');
   if (!q) { box.style.display = 'none'; box.innerHTML = ''; return; }
@@ -1631,13 +1864,13 @@ $('#fsSearchGo').onclick = async () => {
     const s = document.createElement('span');
     s.textContent = h.path + ':' + h.line + '  ' + h.text;
     d.appendChild(s);
-    d.onclick = () => fsOpen(h.path);
+    d.addEventListener('click', () => fsOpen(h.path));
     box.appendChild(d);
   }
   learn('fs-search', q.slice(0, 40));
-};
+});
 $('#fsQuery').addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); $('#fsSearchGo').click(); } });
-$('#fsMkdir').onclick = async () => {
+$('#fsMkdir').addEventListener('click', async () => {
   const name = prompt('New folder name');
   if (!name) return;
   const base = $('#fsPath').value.trim() || '.';
@@ -1647,10 +1880,10 @@ $('#fsMkdir').onclick = async () => {
   toast(r.ok ? ('created ' + r.path) : (r.error || 'mkdir failed'));
   learn('fs-mkdir', name);
   fsList(base);
-};
-$('#fsOpen').onclick = () => fsOpen($('#fsFile').value.trim());
-$('#fsSave').onclick = fsSave;
-$('#fsToChat').onclick = () => {
+});
+$('#fsOpen').addEventListener('click', () => fsOpen($('#fsFile').value.trim()));
+$('#fsSave').addEventListener('click', fsSave);
+$('#fsToChat').addEventListener('click', () => {
   const name = $('#fsFile').value.trim();
   const body = $('#fsEditor').value;
   if (!body) { toast('nothing to send'); return; }
@@ -1661,20 +1894,20 @@ $('#fsToChat').onclick = () => {
   $('#prompt').focus();
   toast('sent to chat');
   learn('file-to-chat', name || 'editor');
-};
-$('#fsDownload').onclick = () => {
+});
+$('#fsDownload').addEventListener('click', () => {
   const name = ($('#fsFile').value.trim() || 'workspace.txt').split('/').pop();
   saveText(name, $('#fsEditor').value);
   $('#fsStatus').textContent = 'downloaded ' + name;
-};
-$('#fsUpload').onchange = async ev => {
+});
+$('#fsUpload').addEventListener('change', async ev => {
   const f = ev.target.files[0];
   if (!f) return;
   const text = await f.text();
   $('#fsEditor').value = text;
   if (!$('#fsFile').value.trim()) $('#fsFile').value = f.name;
   $('#fsStatus').textContent = 'loaded ' + f.name + ' (' + text.length + ' B) - press Save to write it';
-};
+});
 async function loadHosts() {
   const r = await (await deckFetch('/api/remote/hosts')).json();
   const sel = $('#rmSaved'); sel.innerHTML = '<option value="">saved hosts...</option>';
@@ -1686,7 +1919,7 @@ async function loadHosts() {
   $('#rmHostsInfo').textContent = r.ssh_config.length + ' ssh-config, ' + r.known_hosts_entries + ' known_hosts';
 }
 
-$('#rmSaved').onchange = () => { if ($('#rmSaved').value) $('#ptyHost').value = $('#rmSaved').value; };
+$('#rmSaved').addEventListener('change', () => { if ($('#rmSaved').value) $('#ptyHost').value = $('#rmSaved').value; });
 
 async function saveHost() {
   const alias = $('#rmAlias').value.trim(), host = $('#rmHostName').value.trim(), user = $('#rmUser').value.trim();
@@ -1734,9 +1967,9 @@ function renderPtyList() {
     const n = document.createElement('span'); n.textContent = s.label || s.id;
     const x = document.createElement('span'); x.textContent = '×'; x.title = 'close';
     x.style.cssText = 'cursor:pointer;color:var(--bad);padding:0 6px';
-    x.onclick = async ev => { ev.stopPropagation(); await closePtySession(s.id); };
+    x.addEventListener('click', async ev => { ev.stopPropagation(); await closePtySession(s.id); });
     d.append(n, x);
-    d.onclick = () => switchPty(s.id);
+    d.addEventListener('click', () => switchPty(s.id));
     box.appendChild(d);
   }
 }
@@ -1858,16 +2091,16 @@ async function ptyStop() {
   $('#rmStatus').textContent = 'terminal closed';
 }
 
-$('#ptyStart').onclick = ptyStart;
+$('#ptyStart').addEventListener('click', ptyStart);
 const KEY_SEQ = {'C-c': '\x03', 'C-d': '\x04', 'C-z': '\x1a', 'Tab': '\t', 'Escape': '\x1b', 'Up': '\x1b[A'};
-document.querySelectorAll('#ptyKeys button').forEach(b => b.onclick = async () => {
+document.querySelectorAll('#ptyKeys button').forEach(b => b.addEventListener('click', async () => {
   if (!ptyId) return;
   const seq = KEY_SEQ[b.dataset.key];
   if (!seq) return;
   await deckFetch('/api/remote/pty/input', {method: 'POST', headers: {'Content-Type': 'application/json'},
     body: JSON.stringify({id: ptyId, data: seq})});
-});
-$('#scpGo').onclick = async () => {
+}));
+$('#scpGo').addEventListener('click', async () => {
   const host = $('#rmSaved').value || $('#rmHost').value.trim();
   if (!host) { $('#rmStatus').textContent = 'host required'; return; }
   $('#rmStatus').textContent = 'transferring...';
@@ -1875,11 +2108,11 @@ $('#scpGo').onclick = async () => {
     body: JSON.stringify({host, direction: $('#scpDir').value, local: $('#scpLocal').value.trim(), remote: $('#scpRemote').value.trim()})})).json();
   $('#rmStatus').textContent = r.ok ? 'transfer ok' : ('failed: ' + (r.stderr || r.error || '').slice(0, 80));
   $('#rmOut').textContent = (r.stdout || '') + (r.stderr ? ('\n[stderr]\n' + r.stderr) : '') + (r.error ? ('\n' + r.error) : '');
-};
-$('#ptySend').onclick = ptySend;
-$('#ptyStop').onclick = ptyStop;
-$('#ptyResize').onclick = ptyResize;
-$('#ptyReconnect').onclick = ptyReconnect;
+});
+$('#ptySend').addEventListener('click', ptySend);
+$('#ptyStop').addEventListener('click', ptyStop);
+$('#ptyResize').addEventListener('click', ptyResize);
+$('#ptyReconnect').addEventListener('click', ptyReconnect);
 $('#ptyInput').addEventListener('keydown', e => {
   if (e.key === 'Enter') { e.preventDefault(); ptySend(); return; }
   const hist = ptyHistFor(ptyId);
@@ -1893,10 +2126,10 @@ $('#ptyInput').addEventListener('keydown', e => {
     $('#ptyInput').value = ptyHistIdx < 0 ? '' : hist[hist.length - 1 - ptyHistIdx];
   }
 });
-$('#rmSave').onclick = saveHost;
-$('#rmRemove').onclick = removeSavedHost;
-$('#rmMosh').onclick = moshCmd;
-$('#rmRun').onclick = remoteRun;
+$('#rmSave').addEventListener('click', saveHost);
+$('#rmRemove').addEventListener('click', removeSavedHost);
+$('#rmMosh').addEventListener('click', moshCmd);
+$('#rmRun').addEventListener('click', remoteRun);
 loadHosts();
 renderPtyList();
 loadSkills('');
@@ -1906,7 +2139,7 @@ function renderSysIndicator() {
   const b = $('#sysPrompt');
   if (b) b.textContent = tabSystem() ? '⚙ on' : '⚙';
 }
-$('#summarizeChat').onclick = async () => {
+$('#summarizeChat').addEventListener('click', async () => {
   const msgs = (chatTabs[activeTab].messages || []).filter(m => m.text);
   if (!msgs.length) { toast('nothing to summarize'); return; }
   const out = bubble('ai', {label: 'summarizing...'}, '');
@@ -1920,15 +2153,15 @@ $('#summarizeChat').onclick = async () => {
     saveTabs();
     learn('summarize', r.ok ? 'ok' : 'failed');
   } catch (e) { out.body.textContent = String(e); }
-};
-$('#sysPrompt').onclick = () => {
+});
+$('#sysPrompt').addEventListener('click', () => {
   const val = prompt('System prompt for this chat (empty to clear):', tabSystem());
   if (val === null) return;
   chatTabs[activeTab].system = val.slice(0, 2000);
   saveTabs(); renderSysIndicator();
   toast(val.trim() ? 'system prompt set' : 'system prompt cleared');
-};
-$('#exportChat').onclick = () => {
+});
+$('#exportChat').addEventListener('click', () => {
   const tab = chatTabs[activeTab];
   const lines = ['# ' + (tab.title || 'Chat'), '', 'exported ' + new Date().toISOString(), ''];
   for (const m of tab.messages) {
@@ -1938,7 +2171,7 @@ $('#exportChat').onclick = () => {
   }
   saveText((tab.title || 'chat').replace(/[^A-Za-z0-9_-]+/g, '-').slice(0, 30) + '.md', lines.join('\n'));
   learn('export', 'chat');
-};
+});
 
 /* ---------------- history search ---------------- */
 let histTimer = null;
@@ -1957,19 +2190,19 @@ async function searchHistory(q, before = null) {
     const s = document.createElement('span'); s.textContent = (m.role === 'user' ? '🧑 ' : '🤖 ') + (m.text || '').slice(0, 80);
     const sm = document.createElement('small'); sm.textContent = (m.ts || '').slice(5, 16);
     d.append(s, sm);
-    d.onclick = () => {
+    d.addEventListener('click', () => {
       $('#prompt').value = m.text || ''; autosize();
       localStorage.setItem('deckDraft', $('#prompt').value);
       box.style.display = 'none'; $('#histSearch').value = '';
       learn('history', 'load'); $('#prompt').focus();
-    };
+    });
     box.appendChild(d);
   }
   if (r.messages.length === 20) {
     const more = document.createElement('div'); more.className = 'entry'; more.style.cursor = 'pointer';
     const s = document.createElement('span'); s.textContent = '⭳ load older matches'; s.style.color = 'var(--accent2)';
     more.appendChild(s);
-    more.onclick = () => { more.remove(); searchHistory(q, histOldest); };
+    more.addEventListener('click', () => { more.remove(); searchHistory(q, histOldest); });
     box.appendChild(more);
   }
 }
@@ -2060,12 +2293,12 @@ function renderPrefs(filter) {
     const sm = document.createElement('small'); sm.textContent = Math.round(p.confidence * 100) + '% · ' + p.hits + '×';
     chip.appendChild(sm);
     const x = document.createElement('button'); x.className = 'ghost del-msg'; x.textContent = '×'; x.title = 'forget this preference';
-    x.onclick = async () => {
+    x.addEventListener('click', async () => {
       await deckFetch('/api/companion/forget-pref', {method: 'POST', headers: {'Content-Type': 'application/json'},
         body: JSON.stringify({key: p.key})});
       toast('forgot ' + p.key);
       compRefresh();
-    };
+    });
     d.append(chip, x); box.appendChild(d);
   }
 }
@@ -2076,6 +2309,7 @@ async function compRefresh() {
     const r = await (await deckFetch('/api/companion/state')).json();
     if (!r.ok) return;
     $('#compMood').textContent = r.mood;
+    renderOrb(r.orb || { mood: r.mood });
     if (!busy) setOrb(r.mood === 'alert' ? 'alert' : 'idle');
     lastPrefs = r.prefs || [];
     renderPrefs($('#prefFilter').value);
@@ -2112,14 +2346,14 @@ async function compRefresh() {
       if (a.action !== 'none') {
         const b = document.createElement('button'); b.className = 'ghost'; b.textContent = 'do';
         b.style.cssText = 'padding:1px 8px;font-size:11px';
-        b.onclick = async () => {
+        b.addEventListener('click', async () => {
           if (a.action === 'selfheal') {
             await deckFetch('/api/selfheal/run', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: '{"auto":true}'});
             toast('self-heal done'); healthRefresh();
           } else if (a.action === 'flush') { $('#retry').click(); toast('flushing queue'); }
           else if (a.action === 'selfupdate') { $('#updateApply').click(); }
           compRefresh();
-        };
+        });
         d.appendChild(b);
       }
       pb2.appendChild(d);
@@ -2179,6 +2413,7 @@ async function healthRefresh() {
   box.innerHTML = '<div class="skeleton"></div><div class="skeleton"></div>';
   try {
     const r = await (await deckFetch('/api/selfheal/status')).json();
+    renderHealth(r.score);
     box.innerHTML = '';
     const head = document.createElement('div'); head.className = 'health-row';
     head.innerHTML = '<b>score ' + (r.score ?? '?') + '/100</b><span class="status">' + (r.elapsed_ms ?? '?') + ' ms</span>';
@@ -2250,6 +2485,7 @@ async function compAsk() {
   const q = $('#compAsk').value.trim();
   if (!q) return;
   learn('question', q.slice(0, 120));
+  counselAsk(q);
   const out = $('#compAnswer'); out.style.display = 'block'; out.textContent = 'thinking...';
   try {
     const r = await (await deckFetch('/api/companion/advice?q=' + encodeURIComponent(q))).json();
@@ -2268,7 +2504,7 @@ async function refreshSuggestions() {
       c.className = 'chip';
       c.innerHTML = '<span class="dot-mini"></span>' + rec.title;
       c.title = rec.detail;
-      c.onclick = () => openSheet(rec);
+      c.addEventListener('click', () => openSheet(rec));
       box.appendChild(c);
     }
   } catch (e) {}
@@ -2315,8 +2551,8 @@ document.addEventListener('keydown', e => {
   if (e.key === 'Escape' && !$('#sheet').hidden) closeSheet();
 });
 
-$('#sheetClose').onclick = () => closeSheet();
-$('#helpBtn').onclick = async () => {
+$('#sheetClose').addEventListener('click', () => closeSheet());
+$('#helpBtn').addEventListener('click', async () => {
   const view = (document.querySelector('.view.on') || {}).id || 'view-chat';
   const topic = view.replace('view-', '');
   const q = {chat: 'chat', files: 'files', remote: 'ssh remote terminal', skills: 'skills',
@@ -2329,14 +2565,14 @@ $('#helpBtn').onclick = async () => {
   $('#sheetAsk').disabled = true;
   $('#sheet').hidden = false;
   learn('help', topic);
-};
-$('#sheet').onclick = e => { if (e.target === $('#sheet')) closeSheet(); };
-$('#sheetModel').onclick = () => {
+});
+$('#sheet').addEventListener('click', e => { if (e.target === $('#sheet')) closeSheet(); });
+$('#sheetModel').addEventListener('click', () => {
   const o = sheetRec && modelForRec(sheetRec);
   if (o) { o.selected = true; learn('sheet-action', 'model'); }
   closeSheet();
-};
-$('#sheetPrompt').onclick = () => {
+});
+$('#sheetPrompt').addEventListener('click', () => {
   if (sheetRec) {
     $('#prompt').value = sheetRec.detail;
     autosize();
@@ -2345,16 +2581,16 @@ $('#sheetPrompt').onclick = () => {
     learn('sheet-action', 'prompt');
   }
   closeSheet();
-};
-$('#sheetAsk').onclick = async () => {
+});
+$('#sheetAsk').addEventListener('click', async () => {
   const title = sheetRec ? sheetRec.title : '';
   closeSheet();
   document.querySelector('.tab[data-view="companion"]').click();
   if (title) { $('#compAsk').value = title; await compAsk(); }
-};
+});
 
-$('#compAskGo').onclick = compAsk;
-$('#compAskAI').onclick = async () => {
+$('#compAskGo').addEventListener('click', compAsk);
+$('#compAskAI').addEventListener('click', async () => {
   const q = $('#compAsk').value.trim();
   if (!q) return;
   const out = $('#compAnswer');
@@ -2366,53 +2602,53 @@ $('#compAskAI').onclick = async () => {
     out.textContent = r.ok ? ((r.via ? '[' + r.via + '] ' : '') + r.answer) : (r.error || 'model unavailable');
     if (r.ok) learn('companion-ask', q.slice(0, 60));
   } catch (e) { out.textContent = String(e); }
-};
+});
 $('#compAsk').addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); compAsk(); } });
-$('#healthRun').onclick = async () => {
+$('#healthRun').addEventListener('click', async () => {
   $('#healthStatus').textContent = 'running...';
   try {
     const r = await (await deckFetch('/api/selfheal/run', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: '{"auto":true}'})).json();
     $('#healthStatus').textContent = r.ok ? ('healthy · score ' + (r.after || {}).score) : ('remedies applied · score ' + (r.after || {}).score);
     healthRefresh(); errRefresh();
   } catch (e) { $('#healthStatus').textContent = String(e); }
-};
-document.querySelectorAll('#localDataRow [data-clear]').forEach(b => b.onclick = () => {
+});
+document.querySelectorAll('#localDataRow [data-clear]').forEach(b => b.addEventListener('click', () => {
   localStorage.removeItem(b.dataset.clear);
   toast('cleared ' + b.dataset.clear);
   learn('localdata', 'clear:' + b.dataset.clear);
-});
-$('#clearHistory').onclick = async () => {
+}));
+$('#clearHistory').addEventListener('click', async () => {
   if (!confirm('Delete the saved chat history on the server?')) return;
   const r = await (await deckFetch('/api/history/clear', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: '{}'})).json();
   toast(r.ok ? 'server history cleared' : 'clear failed');
   learn('history', 'clear');
-};
+});
 
-$('#localDataExport').onclick = () => {
+$('#localDataExport').addEventListener('click', () => {
   const dump = {};
   for (const k of Object.keys(localStorage)) {
     dump[k] = k === 'deckToken' ? '<redacted>' : localStorage.getItem(k);
   }
   saveText('deck-localdata.json', JSON.stringify(dump, null, 1));
   learn('localdata', 'export');
-};
-$('#backupDb').onclick = async () => {
+});
+$('#backupDb').addEventListener('click', async () => {
   const r = await (await deckFetch('/api/backup', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: '{}'})).json();
   toast(r.ok ? ('backup ' + r.path + ' (' + r.bytes + ' B)') : (r.error || 'backup failed'));
   learn('backup', r.ok ? 'ok' : 'failed');
-};
-$('#restoreDb').onclick = async () => {
+});
+$('#restoreDb').addEventListener('click', async () => {
   if (!confirm('Restore the latest backup? The current state is backed up first.')) return;
   const r = await (await deckFetch('/api/restore', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: '{}'})).json();
   toast(r.ok ? ('restored ' + r.restored) : (r.error || 'restore failed'));
   learn('restore', r.ok ? 'ok' : 'failed');
-};
-$('#compForget').onclick = async () => {
+});
+$('#compForget').addEventListener('click', async () => {
   if (!confirm('Delete everything the companion learned?')) return;
   await deckFetch('/api/companion/forget', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: '{}'});
   $('#compStatus').textContent = 'memory cleared';
   compRefresh();
-};
+});
 async function openDoc(name) {
   const v = $('#docView');
   v.style.display = 'block';
@@ -2422,9 +2658,9 @@ async function openDoc(name) {
   $('#docStatus').textContent = r.ok ? (r.name + ' loaded') : '';
   if (r.ok) learn('doc', name);
 }
-$('#docReadme').onclick = () => openDoc('README');
-$('#docChangelog').onclick = () => openDoc('CHANGELOG');
-$('#compExport').onclick = async () => {
+$('#docReadme').addEventListener('click', () => openDoc('README'));
+$('#docChangelog').addEventListener('click', () => openDoc('CHANGELOG'));
+$('#compExport').addEventListener('click', async () => {
   const r = await (await deckFetch('/api/companion/export')).json();
   if (!r.ok) { $('#compStatus').textContent = 'export failed'; return; }
   const blob = new Blob([JSON.stringify(r, null, 1)], {type: 'application/json'});
@@ -2435,9 +2671,9 @@ $('#compExport').onclick = async () => {
   setTimeout(() => URL.revokeObjectURL(a.href), 2000);
   $('#compStatus').textContent = 'exported ' + (r.prefs || []).length + ' preferences';
   toast('exported ' + (r.prefs || []).length + ' preferences');
-};
-$('#compImport').onclick = () => $('#compImportFile').click();
-$('#compImportFile').onchange = async ev => {
+});
+$('#compImport').addEventListener('click', () => $('#compImportFile').click());
+$('#compImportFile').addEventListener('change', async ev => {
   const f = ev.target.files[0];
   if (!f) return;
   try {
@@ -2449,14 +2685,14 @@ $('#compImportFile').onchange = async ev => {
     compRefresh();
   } catch (e) { $('#compStatus').textContent = 'bad file: ' + e; }
   ev.target.value = '';
-};
-$('#logTail').onclick = async () => {
+});
+$('#logTail').addEventListener('click', async () => {
   const v = $('#logView');
   v.style.display = 'block';
   const r = await (await deckFetch('/api/logs?lines=80')).json();
   v.textContent = r.ok ? r.lines.join('\n') : (r.error || 'error');
   $('#logTailStatus').textContent = r.ok ? (r.lines.length + ' lines') : '';
-};
+});
 
 async function copyDiagnostics() {
   try {
@@ -2479,9 +2715,9 @@ async function copyDiagnostics() {
     }
   } catch (err) { $('#diagStatus').textContent = 'failed: ' + err; }
 }
-$('#copyDiag').onclick = copyDiagnostics;
+$('#copyDiag').addEventListener('click', copyDiagnostics);
 
-$('#selfCheck').onclick = async () => {
+$('#selfCheck').addEventListener('click', async () => {
   $('#selfCheckStatus').textContent = 'running test suite...';
   try {
     const r = await (await deckFetch('/api/selfcheck')).json();
@@ -2493,15 +2729,15 @@ $('#selfCheck').onclick = async () => {
       $('#errList').prepend(d);
     }
   } catch (e) { $('#selfCheckStatus').textContent = String(e); }
-};
+});
 
-$('#updateCheck').onclick = async () => {
+$('#updateCheck').addEventListener('click', async () => {
   const r = await (await deckFetch('/api/selfupdate/check')).json();
   $('#updateStatus').textContent = r.update_available
     ? ('update available: ' + r.bundles.filter(b => b.newer).map(b => b.version).join(', '))
     : ('up to date · v' + (r.current || '?'));
-};
-$('#updateApply').onclick = async () => {
+});
+$('#updateApply').addEventListener('click', async () => {
   const chk = await (await deckFetch('/api/selfupdate/check')).json();
   const newer = (chk.bundles || []).filter(b => b.newer);
   if (!newer.length) { $('#updateApplyStatus').textContent = 'no newer bundle in workspace'; return; }
@@ -2510,8 +2746,8 @@ $('#updateApply').onclick = async () => {
     body: JSON.stringify({bundle: newer[0].file})})).json();
   $('#updateApplyStatus').textContent = r.ok ? ('applied ' + r.from_version + ' → ' + r.to_version + ' · restart required') : (r.error || 'failed');
   learn('selfupdate', r.ok ? 'applied' : 'failed');
-};
-$('#updateRestart').onclick = async () => {
+});
+$('#updateRestart').addEventListener('click', async () => {
   if (!confirm('Restart the Agent Deck server now?')) return;
   $('#updateApplyStatus').textContent = 'restarting...';
   try {
@@ -2523,7 +2759,7 @@ $('#updateRestart').onclick = async () => {
     $('#updateApplyStatus').textContent = 'server restarting - reloading shortly';
     setTimeout(() => location.reload(), 3000);
   }
-};
+});
 async function pollStatus() {
   try {
     const m = await (await deckFetch('/api/models')).json();
@@ -2560,6 +2796,8 @@ document.addEventListener('pointerdown', e => {
   b.appendChild(rip);
   setTimeout(() => rip.remove(), 600);
 }, {passive: true});
+
+window.__deck = { switchView: switchView, renderOrb: renderOrb, renderCounsel: renderCounsel, renderHealth: renderHealth, appendTerminalLine: appendTerminalLine, closeSheet: closeSheet };
 
 boot();
 </script>

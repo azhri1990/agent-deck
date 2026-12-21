@@ -108,6 +108,9 @@ Every endpoint the server exposes (GET unless marked POST/DELETE). `*` = prefix 
 | GET | `/api/health` | App name/version, workspace, remote+mosh availability, request counters. |
 | GET | `/api/version` | Running version, Python, PID, uptime. |
 | GET | `/api/logs?lines=` | Tail of the app's own log (on-phone debugging). |
+| GET | `/api/logs/stream?lines=` | SSE tail of the app log for the terminal view (bounded, disconnect-safe). |
+| GET | `/api/settings` | UI preferences (theme, default model, system prompt). |
+| POST | `/api/settings` | Merge and persist `{theme, model, system_prompt}`. |
 | GET | `/api/audit?limit=` | Tool-action audit trail (tool, path, risk level, outcome). |
 | GET | `/api/metrics` | Uptime, request counters, per-endpoint latency (SSE excluded), PTY sessions, queue size, model-cache state, last auto-heal, live device readings (RAM/battery/load). |
 
@@ -180,6 +183,7 @@ Every endpoint the server exposes (GET unless marked POST/DELETE). `*` = prefix 
 | GET | `/api/companion/export` | Portable memory dump. |
 | POST | `/api/companion/summarize` | Summarize a conversation with a model (decisions, errors, open questions). |
 | POST | `/api/companion/ask` | Answer an open question with a model, grounded in app knowledge. |
+| POST | `/api/companion/counsel` | JARVIS-style tactical brief for `{q}`: tone, advice, next actions, confidence. |
 | POST | `/api/companion/import` | Merge a memory dump. |
 | POST | `/api/companion/learn` | Record `{kind, detail}`. |
 | POST | `/api/companion/forget-pref` | Forget one `{key}`. |

@@ -382,6 +382,8 @@ def snapshot(db_path=None):
         "ok": True,
         "name": "Deck Companion",
         "mood": mood(db_path),
+        # orb UI state (color / pulse / intensity) derived from the mood
+        "orb": orb_state(db_path),
         "prefs": prefs(db_path, 12),
         "topics": top_topics(db_path),
         "recommendations": recommend(db_path)["recommendations"],
