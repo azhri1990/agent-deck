@@ -10,6 +10,7 @@ Stdlib only. Every function is defensive: the companion must never be able
 to break a chat reply or a file operation.
 """
 import json
+import math
 import os
 import re
 import sqlite3
@@ -246,6 +247,101 @@ def recommend(db_path=None):
     recs.append({"type": "tip", "title": "Keep it smooth",
                  "detail": "On mobile data, prefer keyless or local models - they skip provider auth round-trips."})
     return {"ok": True, "topics": topics, "recommendations": recs}
+
+
+def recommend_counsel(prompt, db_path=None):
+    """JARVIS/ULTRON-style advisor for a user request.
+
+    Returns a short tactical brief: a tone, one piece of advice, up to three
+    concrete next actions, and a confidence derived from what the companion
+    already knows about this topic and the user. Stdlib only, never raises.
+    """
+    text = (prompt or "").strip()
+    if not text:
+        return {"ok": False, "error": "empty prompt"}
+    q = text.lower()
+    topics = [t for t, kws in TOPIC_HINTS.items() if any(k in q for k in kws)]
+
+    def op():
+        con = _con(db_path)
+        learned = {}
+        for t in topics:
+            row = con.execute("select key from companion_prefs where key like ? order by hits desc limit 1",
+                              (f"topic-model:{t}:%",)).fetchone()
+            if row:
+                learned[t] = row[0].split(":", 2)[2]
+        con.close()
+        return learned
+    learned = _safe(op, {}) or {}
+
+    # Tone reflects the companion's current read on the user and topic.
+    if topics:
+        tone = "focused"
+        advice = "Stick with the " + ", ".join(topics[:3]) + " angle you're working in."
+        if learned:
+            advice += " The model that worked before for " + topics[0] + " is " + learned[topics[0]] + "."
+    else:
+        tone = "helpful"
+        advice = "I don't yet have a learned preference for this - send it and I'll pick up the pattern."
+    if any(k in q for k in ("urgent", "asap", "fix now", "broken", "error", "fail")):
+        tone = "alert"
+        advice = "Treat this as urgent - address it before anything else on this topic."
+    elif any(k in q for k in ("explain", "how", "why", "what is")):
+        tone = "thinking"
+        advice = "Walk through it step by step before acting."
+
+    actions = []
+    if topics:
+        for t in topics[:2]:
+            fam = (MODEL_HINTS.get(t) or ["coding"])[0]
+            actions.append("Use model auto/" + fam + " for " + t + " work.")
+        actions.append("Save this as a quick-prompt chip so you can re-run it.")
+    else:
+        actions.append("Describe the task in one sentence so I can route it to the right model.")
+        actions.append("Enable keyless models to skip provider auth round-trips.")
+    actions = actions[:3]
+
+    conf = 0.5
+    if topics:
+        conf = 0.75
+    if learned:
+        conf = 0.9
+    conf = round(max(0.0, min(1.0, conf)), 2)
+
+    return {"ok": True, "tone": tone, "advice": advice,
+            "actions": actions, "confidence": conf, "source": "companion"}
+
+
+def orb_state(db_path=None):
+    """Companion orb UI state: mood, pulse, color, intensity and last event.
+
+    Stdlib only, never raises. intensity is 0-1; pulse is a slow 0-1 breath
+    value derived from the last event timestamp so the orb feels alive.
+    """
+    m = mood(db_path) or "idle"
+    events = recent_events(db_path, 1) or []
+    last_event = events[0] if events else None
+
+    tone_map = {"alert": ("#ef4444", 0.9, 1.0),
+                "thinking": ("#3b82f6", 0.6, 0.75),
+                "idle": ("#10b981", 0.3, 0.5)}
+    color, pulse, intensity = tone_map.get(m, ("#6b7280", 0.3, 0.5))
+
+    # breath slows when idle, quickens when alert/thinking
+    now = time.time()
+    if last_event:
+        try:
+            ts = time.mktime(time.strptime(str(last_event.get("ts", "")), "%Y-%m-%d %H:%M:%S"))
+            age = max(0.0, now - ts)
+        except (TypeError, ValueError):
+            age = 0.0
+        speed = 2.0 if m == "alert" else 1.0
+        pulse = (0.5 + 0.5 * math.sin(now * speed)) if age < 300 else 0.3
+    else:
+        pulse = 0.3
+
+    return {"ok": True, "mood": m, "pulse": round(pulse, 2), "color": color,
+            "intensity": round(intensity, 2), "last_event": last_event}
 
 
 def suggest_for_prompt(text, db_path=None):
