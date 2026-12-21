@@ -352,7 +352,7 @@ def update_apply(bundle_name, dest=None):
     if not v:
         return {"ok": False, "error": "bundle name must be agent-deck-<x.y.z>.tar.gz"}
     if _vtuple(v) <= _vtuple(VERSION):
-        return {"ok": False, "error": f"bundle {v} is not newer than {VERSION}"}
+        return {"ok": False, "error": "not newer"}
     plan = []
     try:
         with tarfile.open(path) as tf:
