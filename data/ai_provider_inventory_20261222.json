@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-22",
+ "total_models": 516,
+ "providers": {
+  "aihorde": 122,
+  "dva": 110,
+  "github": 43,
+  "gh": 41,
+  "auto": 39,
+  "no-think": 35,
+  "aho": 26,
+  "cfp": 20,
+  "zw": 11,
+  "zai-web": 11,
+  "ddgw": 6,
+  "kg": 6,
+  "kilo-gateway": 6,
+  "g4fnv": 3,
+  "g4f-nvidia": 3,
+  "ovh": 3,
+  "ovhcloud": 3,
+  "ollama-local": 3,
+  "veoaifree-web": 2,
+  "veo-free": 2,
+  "mmcode": 2,
+  "g4fgroq": 2,
+  "g4f-groq": 2,
+  "g4fpol": 2,
+  "g4f-pollinations": 2,
+  "g4foll": 1,
+  "g4f-ollama": 1
+ }
+}

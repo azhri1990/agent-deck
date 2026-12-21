@@ -1,0 +1,5483 @@
+{
+"date": "2026-12-22",
+"repos": [
+{
+"source": "github",
+"repo": "punkpeye/awesome-mcp-servers",
+"stars": 99441,
+"lang": null,
+"desc": "A collection of MCP servers.",
+"kw": "gh:mcp server",
+"url": "https://github.com/punkpeye/awesome-mcp-servers"
+},
+{
+"source": "github",
+"repo": "koala73/worldmonitor",
+"stars": 95925,
+"lang": "TypeScript",
+"desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server \u2014 live geopolitics, conflicts, shipping chokepoints, markets, ",
+"kw": "gh:mcp server",
+"url": "https://github.com/koala73/worldmonitor"
+},
+{
+"source": "github",
+"repo": "headroomlabs-ai/headroom",
+"stars": 82426,
+"lang": "Python",
+"desc": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JS",
+"kw": "gh:mcp server",
+"url": "https://github.com/headroomlabs-ai/headroom"
+},
+{
+"source": "github",
+"repo": "zylon-ai/private-gpt",
+"stars": 57692,
+"lang": "Python",
+"desc": "Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compat",
+"kw": "gh:mcp server",
+"url": "https://github.com/zylon-ai/private-gpt"
+},
+{
+"source": "github",
+"repo": "microsoft/playwright-mcp",
+"stars": 41302,
+"lang": "TypeScript",
+"desc": "Playwright MCP server",
+"kw": "gh:mcp server",
+"url": "https://github.com/microsoft/playwright-mcp"
+},
+{
+"source": "github",
+"repo": "DayuanJiang/next-ai-draw-io",
+"stars": 37653,
+"lang": "TypeScript",
+"desc": "Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code.",
+"kw": "gh:mcp server",
+"url": "https://github.com/DayuanJiang/next-ai-draw-io"
+},
+{
+"source": "github",
+"repo": "github/github-mcp-server",
+"stars": 35449,
+"lang": "Go",
+"desc": "GitHub's official MCP Server",
+"kw": "gh:mcp server",
+"url": "https://github.com/github/github-mcp-server"
+},
+{
+"source": "github",
+"repo": "wrong-nebula/sculta",
+"stars": 35005,
+"lang": "Rust",
+"desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+"kw": "gh:mcp server",
+"url": "https://github.com/wrong-nebula/sculta"
+},
+{
+"source": "github",
+"repo": "t8y2/dbx",
+"stars": 34188,
+"lang": "Rust",
+"desc": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and ",
+"kw": "gh:mcp server",
+"url": "https://github.com/t8y2/dbx"
+},
+{
+"source": "github",
+"repo": "PrefectHQ/fastmcp",
+"stars": 29074,
+"lang": "Python",
+"desc": "\ud83d\ude80 The fast, Pythonic way to build MCP servers and clients.",
+"kw": "gh:mcp server",
+"url": "https://github.com/PrefectHQ/fastmcp"
+},
+{
+"source": "github",
+"repo": "Shubhamsaboo/awesome-llm-apps",
+"stars": 148776,
+"lang": "Python",
+"desc": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+"kw": "gh:llm agent",
+"url": "https://github.com/Shubhamsaboo/awesome-llm-apps"
+},
+{
+"source": "github",
+"repo": "earendil-works/pi",
+"stars": 128008,
+"lang": "TypeScript",
+"desc": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+"kw": "gh:llm agent",
+"url": "https://github.com/earendil-works/pi"
+},
+{
+"source": "github",
+"repo": "opendatalab/MinerU",
+"stars": 85510,
+"lang": "Python",
+"desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+"kw": "gh:llm agent",
+"url": "https://github.com/opendatalab/MinerU"
+},
+{
+"source": "github",
+"repo": "Mintplex-Labs/anything-llm",
+"stars": 69470,
+"lang": "JavaScript",
+"desc": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience ",
+"kw": "gh:llm agent",
+"url": "https://github.com/Mintplex-Labs/anything-llm"
+},
+{
+"source": "github",
+"repo": "alibaba/open-code-review",
+"stars": 59748,
+"lang": "Go",
+"desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precis",
+"kw": "gh:llm agent",
+"url": "https://github.com/alibaba/open-code-review"
+},
+{
+"source": "github",
+"repo": "aaif-goose/goose",
+"stars": 57987,
+"lang": "Rust",
+"desc": "an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM",
+"kw": "gh:llm agent",
+"url": "https://github.com/aaif-goose/goose"
+},
+{
+"source": "github",
+"repo": "AstrBotDevs/AstrBot",
+"stars": 48664,
+"lang": "Python",
+"desc": "AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. \u2728",
+"kw": "gh:llm agent",
+"url": "https://github.com/AstrBotDevs/AstrBot"
+},
+{
+"source": "github",
+"repo": "patchy631/ai-engineering-hub",
+"stars": 42481,
+"lang": "Jupyter Notebook",
+"desc": "In-depth tutorials on LLMs, RAGs and real-world AI agent applications.",
+"kw": "gh:llm agent",
+"url": "https://github.com/patchy631/ai-engineering-hub"
+},
+{
+"source": "github",
+"repo": "Tencent/WeKnora",
+"stars": 39784,
+"lang": "Go",
+"desc": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
+"kw": "gh:llm agent",
+"url": "https://github.com/Tencent/WeKnora"
+},
+{
+"source": "github",
+"repo": "moeru-ai/airi",
+"stars": 52504,
+"lang": "TypeScript",
+"desc": "\ud83d\udc96\ud83e\uddf8 Self hosted, you-owned Grok Companion, a container of souls of waifu, cyber livings to bring them into our worlds, wishing to achieve Neu",
+"kw": "gh:ai companion",
+"url": "https://github.com/moeru-ai/airi"
+},
+{
+"source": "github",
+"repo": "Companion-Inc/feynman",
+"stars": 10259,
+"lang": "TypeScript",
+"desc": "The open source AI research agent.",
+"kw": "gh:ai companion",
+"url": "https://github.com/Companion-Inc/feynman"
+},
+{
+"source": "github",
+"repo": "clusterzx/paperless-ai",
+"stars": 6302,
+"lang": "TypeScript",
+"desc": "The next-gen AI DMS & Paperless-ngx companion. Auto-titles, tags, and files documents, rescues bad scans with local PaddleOCR (CPU/GPU), and",
+"kw": "gh:ai companion",
+"url": "https://github.com/clusterzx/paperless-ai"
+},
+{
+"source": "github",
+"repo": "Shaunwei/RealChar",
+"stars": 6219,
+"lang": "JavaScript",
+"desc": "\ud83c\udf99\ufe0f\ud83e\udd16Create, Customize and Talk to your AI Character/Companion in Realtime (All in One Codebase!). Have a natural seamless conversation with A",
+"kw": "gh:ai companion",
+"url": "https://github.com/Shaunwei/RealChar"
+},
+{
+"source": "github",
+"repo": "jacklandrin/OnlySwitch",
+"stars": 6122,
+"lang": "Swift",
+"desc": "\ud83d\udc51 The all-in-one macOS menu bar companion: customizable controls, system monitor, AI Agent, Shortcuts, widgets, remote control, and more.",
+"kw": "gh:ai companion",
+"url": "https://github.com/jacklandrin/OnlySwitch"
+},
+{
+"source": "github",
+"repo": "a16z-infra/companion-app",
+"stars": 5990,
+"lang": "TypeScript",
+"desc": "AI companions with memory: a lightweight stack to create and host your own AI companions",
+"kw": "gh:ai companion",
+"url": "https://github.com/a16z-infra/companion-app"
+},
+{
+"source": "github",
+"repo": "AhmadHassan-BTed/B",
+"stars": 5120,
+"lang": "Python",
+"desc": "An autonomous, context-aware AI desktop companion. Built with Python, featuring real-time screen vision, custom ONNX voice synthesis, active",
+"kw": "gh:ai companion",
+"url": "https://github.com/AhmadHassan-BTed/B"
+},
+{
+"source": "github",
+"repo": "Pal-AI-Lab/Coopanion",
+"stars": 4275,
+"lang": "TypeScript",
+"desc": "Your tiny AI desktopet companion, built with Cortico 0 0)",
+"kw": "gh:ai companion",
+"url": "https://github.com/Pal-AI-Lab/Coopanion"
+},
+{
+"source": "github",
+"repo": "qianyiai/KuroCat",
+"stars": 3587,
+"lang": "TypeScript",
+"desc": "KuroCat \u2014 Free open-source 3D/2D desktop typing cat pet & AI companion (Bongo Cat alternative, Rust/Tauri, Win/Mac/Linux/Android)",
+"kw": "gh:ai companion",
+"url": "https://github.com/qianyiai/KuroCat"
+},
+{
+"source": "github",
+"repo": "heshengtao/super-agent-party",
+"stars": 2880,
+"lang": "JavaScript",
+"desc": "\u2b50 All-in-one AI companion! Super Agent Party = Self hosted neuro sama + openclaw! \u2b50 \u5168\u80fdAI\u4f34\u4fa3\uff01\u8d85\u7ea7\u667a\u80fd\u4f53\u6d3e\u5bf9 = \u81ea\u6258\u7ba1neuro sama + openclaw!",
+"kw": "gh:ai companion",
+"url": "https://github.com/heshengtao/super-agent-party"
+},
+{
+"source": "github",
+"repo": "aiwithremy/claude-skills-llm-council",
+"stars": 3696,
+"lang": null,
+"desc": "LLM Council \u2014 a Claude Code skill that runs your decisions through 5 AI advisors with peer review",
+"kw": "gh:ai advisor",
+"url": "https://github.com/aiwithremy/claude-skills-llm-council"
+},
+{
+"source": "github",
+"repo": "nateherkai/roast-room",
+"stars": 2537,
+"lang": "JavaScript",
+"desc": "Seven AI advisors (Bezos, Paul Graham, Hormozi, Gary Vee, Dan Martell, Gino Wickman, Buffett) debate your business decision in Claude Code, ",
+"kw": "gh:ai advisor",
+"url": "https://github.com/nateherkai/roast-room"
+},
+{
+"source": "github",
+"repo": "YuuLuo/spire-advisor",
+"stars": 907,
+"lang": "Python",
+"desc": "Real-time AI advisor & auto-play mod for Slay the Spire 2 (powered by SpireNet, with bundled zero-Python local inference server)",
+"kw": "gh:ai advisor",
+"url": "https://github.com/YuuLuo/spire-advisor"
+},
+{
+"source": "github",
+"repo": "joeseesun/qiaomu-design",
+"stars": 708,
+"lang": "JavaScript",
+"desc": "\u504f\u6267\u578b\u8bbe\u8ba1\u987e\u95ee\uff1a\u53cd AI \u5473\u8bbe\u8ba1 + \u98ce\u683c\u8bd5\u8863\u95f4 + 58 \u7ad9\u8bbe\u8ba1\u7cfb\u7edf\u5e93\u7684 Claude Code Skill | Opinionated design advisor for Claude Code: anti-generic UI, style fitting room, 5",
+"kw": "gh:ai advisor",
+"url": "https://github.com/joeseesun/qiaomu-design"
+},
+{
+"source": "github",
+"repo": "LosaLosSantos/aurelio-finance",
+"stars": 332,
+"lang": "Python",
+"desc": "Open-source personal finance app with an AI financial advisor: track your net worth, investments, ETFs, cash and debts on your own computer.",
+"kw": "gh:ai advisor",
+"url": "https://github.com/LosaLosSantos/aurelio-finance"
+},
+{
+"source": "github",
+"repo": "cdinnison/ray-finance",
+"stars": 315,
+"lang": "TypeScript",
+"desc": "An open-source AI financial advisor that learns your situation and gets smarter every conversation.",
+"kw": "gh:ai advisor",
+"url": "https://github.com/cdinnison/ray-finance"
+},
+{
+"source": "github",
+"repo": "chmonitor/chmonitor",
+"stars": 310,
+"lang": "TypeScript",
+"desc": "Open-source operational advisor for ClickHouse \u2014 real-time monitoring plus AI-driven index/partition/materialized-view recommendations.",
+"kw": "gh:ai advisor",
+"url": "https://github.com/chmonitor/chmonitor"
+},
+{
+"source": "github",
+"repo": "antonio-clicktoclose/c2c-hormozi-claude-code-brain",
+"stars": 254,
+"lang": "Python",
+"desc": "Drop Alex Hormozi's $100M frameworks into Claude Code and get a free AI business advisor. Playbooks, prompts, and a ready-to-use CLAUDE.md c",
+"kw": "gh:ai advisor",
+"url": "https://github.com/antonio-clicktoclose/c2c-hormozi-claude-code-brain"
+},
+{
+"source": "github",
+"repo": "harryvondiesel-web/5-persona-advisory-board",
+"stars": 156,
+"lang": null,
+"desc": "A reusable AI skill for stress-testing high-leverage decisions through five strategic lenses.",
+"kw": "gh:ai advisor",
+"url": "https://github.com/harryvondiesel-web/5-persona-advisory-board"
+},
+{
+"source": "github",
+"repo": "unav4ila8le/foliofox",
+"stars": 136,
+"lang": "TypeScript",
+"desc": "AI-powered financial advisor that helps you make smarter decisions about your portfolio.",
+"kw": "gh:ai advisor",
+"url": "https://github.com/unav4ila8le/foliofox"
+},
+{
+"source": "github",
+"repo": "lucasboscatti/Whatsapp-Langgraph-Agent-Integration",
+"stars": 131,
+"lang": "Python",
+"desc": "A WhatsApp AI Agent powered by LangGraph, FastAPI, and Groq. Acts as an empathetic therapist, Dr. Sofia, handling text and voice messages wi",
+"kw": "gh:ai therapist",
+"url": "https://github.com/lucasboscatti/Whatsapp-Langgraph-Agent-Integration"
+},
+{
+"source": "github",
+"repo": "mendsalbert/ai-therapist-agent",
+"stars": 47,
+"lang": "TypeScript",
+"desc": "",
+"kw": "gh:ai therapist",
+"url": "https://github.com/mendsalbert/ai-therapist-agent"
+},
+{
+"source": "github",
+"repo": "jsoslow2/AI-Therapist",
+"stars": 33,
+"lang": "Python",
+"desc": "Using GPT3 to Create an AI Therapist",
+"kw": "gh:ai therapist",
+"url": "https://github.com/jsoslow2/AI-Therapist"
+},
+{
+"source": "github",
+"repo": "neilgebhard/ai-therapist",
+"stars": 29,
+"lang": "TypeScript",
+"desc": "A personal AI therapist to help you with your mental health",
+"kw": "gh:ai therapist",
+"url": "https://github.com/neilgebhard/ai-therapist"
+},
+{
+"source": "github",
+"repo": "MakiDevelop/VirtualMe",
+"stars": 29,
+"lang": "Python",
+"desc": "Extract a person into an AI agent \u2014 through an 8-week therapist-style interview, not a form. The open-source alternative to $4K AI clone cou",
+"kw": "gh:ai therapist",
+"url": "https://github.com/MakiDevelop/VirtualMe"
+},
+{
+"source": "github",
+"repo": "avocadopelvis/pandora",
+"stars": 27,
+"lang": "Python",
+"desc": "Pandora is a Therapeutic AI Assistant designed to act as a therapist in order to provide emotional support to people with anxiety & depressi",
+"kw": "gh:ai therapist",
+"url": "https://github.com/avocadopelvis/pandora"
+},
+{
+"source": "github",
+"repo": "mendsalbert/ai-therapist-agent-backend",
+"stars": 24,
+"lang": "TypeScript",
+"desc": "",
+"kw": "gh:ai therapist",
+"url": "https://github.com/mendsalbert/ai-therapist-agent-backend"
+},
+{
+"source": "github",
+"repo": "haider-nawaz/dr_emma",
+"stars": 21,
+"lang": "Dart",
+"desc": "AI Therapist App (1st place \ud83c\udfc6 GPT4o Hackathon)",
+"kw": "gh:ai therapist",
+"url": "https://github.com/haider-nawaz/dr_emma"
+},
+{
+"source": "github",
+"repo": "SAGAR-TAMANG/therapist-ai",
+"stars": 18,
+"lang": "JavaScript",
+"desc": "An AI therapist built using Django Channels and HTMX.",
+"kw": "gh:ai therapist",
+"url": "https://github.com/SAGAR-TAMANG/therapist-ai"
+},
+{
+"source": "github",
+"repo": "LolerPanda/Dr.-Zinn-AI-Psychotherapist",
+"stars": 18,
+"lang": null,
+"desc": "Dr. Zinn AI Psychotherapist is a chatbot for psychological support. You can chat with it when you need help or fun. It will listen and give ",
+"kw": "gh:ai therapist",
+"url": "https://github.com/LolerPanda/Dr.-Zinn-AI-Psychotherapist"
+},
+{
+"source": "github",
+"repo": "JushBJJ/Mr.-Ranedeer-AI-Tutor",
+"stars": 29515,
+"lang": null,
+"desc": "A GPT-4 AI Tutor Prompt for customizable personalized learning experiences.",
+"kw": "gh:ai tutor",
+"url": "https://github.com/JushBJJ/Mr.-Ranedeer-AI-Tutor"
+},
+{
+"source": "github",
+"repo": "luban-agi/Awesome-AIGC-Tutorials",
+"stars": 4577,
+"lang": null,
+"desc": "Curated tutorials and resources for Large Language Models, AI Painting, and more. ",
+"kw": "gh:ai tutor",
+"url": "https://github.com/luban-agi/Awesome-AIGC-Tutorials"
+},
+{
+"source": "github",
+"repo": "MorvanZhou/Tensorflow-Tutorial",
+"stars": 4328,
+"lang": "Python",
+"desc": "Tensorflow tutorial from basic to hard, \u83ab\u70e6Python \u4e2d\u6587AI\u6559\u5b66",
+"kw": "gh:ai tutor",
+"url": "https://github.com/MorvanZhou/Tensorflow-Tutorial"
+},
+{
+"source": "github",
+"repo": "TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials",
+"stars": 4040,
+"lang": "Python",
+"desc": "Synapsa Commons: free, hands-on AI courses that run anywhere (Colab, Kaggle, Binder, Codespaces, Jupyter). EU AI Act conformity evidence, mo",
+"kw": "gh:ai tutor",
+"url": "https://github.com/TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials"
+},
+{
+"source": "github",
+"repo": "cbamls/AI_Tutorial",
+"stars": 3719,
+"lang": null,
+"desc": "\u5927\u5382\u53d1\u5e03\u7684AI\u843d\u5730\u5b9e\u8df5\u3001\u9876\u5c16\u5b9e\u9a8c\u5ba4\u7684\u6700\u65b0\u8bba\u6587\u3001\u5de5\u4e1a\u754c\u7684\u771f\u5b9e\u8e29\u5751\u8bb0\u5f55",
+"kw": "gh:ai tutor",
+"url": "https://github.com/cbamls/AI_Tutorial"
+},
+{
+"source": "github",
+"repo": "MARKTECHPOST-AI-MEDIA-INC/AI-Agents-Projects-Tutorials",
+"stars": 2961,
+"lang": "Jupyter Notebook",
+"desc": "Multi-agent systems, memory, planning, reasoning loops",
+"kw": "gh:ai tutor",
+"url": "https://github.com/MARKTECHPOST-AI-MEDIA-INC/AI-Agents-Projects-Tutorials"
+},
+{
+"source": "github",
+"repo": "Java-Edge/Java-Interview-Tutorial",
+"stars": 2870,
+"lang": "Shell",
+"desc": "\u8bf7star\uff0c\u52fffork\uff0c\u56e0\u4e3a\u7231force push\uff01\u6db5\u76d6\u56fd\u9645\u5927\u5382Java/\u6570\u636e\u5e93/DDD/\u8bbe\u8ba1\u6a21\u5f0f/\u5fae\u670d\u52a1/\u4e2d\u95f4\u4ef6/AI\u5927\u6a21\u578b\u5e94\u7528/\u533a\u5757\u94fe\u5f00\u53d1\u6700\u4f73\u5b9e\u8df5\u3002\u5173\u6ce8\u516c\u4f17\u53f7\u3010JavaEdge\u3011\uff0c\u4e00\u8d77\u4ea4\u6d41\u5b66\u4e60\uff01",
+"kw": "gh:ai tutor",
+"url": "https://github.com/Java-Edge/Java-Interview-Tutorial"
+},
+{
+"source": "github",
+"repo": "Exorust/TorchLeet",
+"stars": 2704,
+"lang": "Jupyter Notebook",
+"desc": "LeetCode for PyTorch \u2014 65 ML/AI interview problems from real interviews at Google, Meta, Anthropic. Jupyter notebooks, an auto-grader, and a",
+"kw": "gh:ai tutor",
+"url": "https://github.com/Exorust/TorchLeet"
+},
+{
+"source": "github",
+"repo": "Nutlope/llamatutor",
+"stars": 2056,
+"lang": "TypeScript",
+"desc": "An AI personal tutor built with Llama 3.1",
+"kw": "gh:ai tutor",
+"url": "https://github.com/Nutlope/llamatutor"
+},
+{
+"source": "github",
+"repo": "AI-FanGe/Microduck-build-tutorial",
+"stars": 2016,
+"lang": "Python",
+"desc": "A practical hardware and software setup for a compact RL-powered biped robot.",
+"kw": "gh:ai tutor",
+"url": "https://github.com/AI-FanGe/Microduck-build-tutorial"
+},
+{
+"source": "github",
+"repo": "microsoft/AI-Engineering-Coach",
+"stars": 4478,
+"lang": "TypeScript",
+"desc": "better agentic engineering",
+"kw": "gh:ai coach",
+"url": "https://github.com/microsoft/AI-Engineering-Coach"
+},
+{
+"source": "github",
+"repo": "allenv0/AirPosture",
+"stars": 1070,
+"lang": "Swift",
+"desc": "AirPosture: AirPods as posture coach",
+"kw": "gh:ai coach",
+"url": "https://github.com/allenv0/AirPosture"
+},
+{
+"source": "github",
+"repo": "ZeKaiNie/universal-examprep-skill",
+"stars": 706,
+"lang": "Python",
+"desc": "Exam Cram Coach \u00b7 \u8de8\u4f1a\u8bdd\u8bb0\u5fc6\u4e0e\u8bb2\u4e49\u6eaf\u6e90\u9632\u5e7b\u89c9\u7684\u6781\u901f\u5907\u8003\u6559\u7ec3 | AI exam-prep tutor for Claude Code, Cursor, Codex, Antigravity: teaches from slides with page citat",
+"kw": "gh:ai coach",
+"url": "https://github.com/ZeKaiNie/universal-examprep-skill"
+},
+{
+"source": "github",
+"repo": "thetahealth/ironm",
+"stars": 574,
+"lang": "Python",
+"desc": "The AI fitness coach that sees all your data: training, food and sleep. Camera form check, workout plans built for you, and every change ask",
+"kw": "gh:ai coach",
+"url": "https://github.com/thetahealth/ironm"
+},
+{
+"source": "github",
+"repo": "jennifer88huang/interview-skills",
+"stars": 423,
+"lang": "JavaScript",
+"desc": "AI mock interview coach for FAANG, Big Tech, and startup job seekers. Generate personalized interview questions from JD + resume. ",
+"kw": "gh:ai coach",
+"url": "https://github.com/jennifer88huang/interview-skills"
+},
+{
+"source": "github",
+"repo": "hluaguo/learn-faster-kit",
+"stars": 418,
+"lang": "Python",
+"desc": "AI-powered learning coach with spaced repetition with Claude Code - master any knowledge faster with personalized syllabi and progress track",
+"kw": "gh:ai coach",
+"url": "https://github.com/hluaguo/learn-faster-kit"
+},
+{
+"source": "github",
+"repo": "Charlies2001/C2C-coding-coach",
+"stars": 377,
+"lang": "TypeScript",
+"desc": "\u4e00\u4e2a\u4ee3\u7801\u9898\u5237\u9898+AI\u6559\u80b2\u5e73\u53f0",
+"kw": "gh:ai coach",
+"url": "https://github.com/Charlies2001/C2C-coding-coach"
+},
+{
+"source": "github",
+"repo": "akseolabs-seo/seo-coach",
+"stars": 333,
+"lang": "JavaScript",
+"desc": "An open-source AI SEO coach for beginners: practice on your own website, make evidence-based decisions, and track verifiable progress withou",
+"kw": "gh:ai coach",
+"url": "https://github.com/akseolabs-seo/seo-coach"
+},
+{
+"source": "github",
+"repo": "resumax/coding-project-ideas",
+"stars": 305,
+"lang": null,
+"desc": "50+ real, portfolio-grade coding project ideas with references and an AI coach to build them with you. A shipped project beats a claimed ski",
+"kw": "gh:ai coach",
+"url": "https://github.com/resumax/coding-project-ideas"
+},
+{
+"source": "github",
+"repo": "wywyWang/CoachAI-Projects",
+"stars": 299,
+"lang": "Python",
+"desc": "Official research projects of badminton CoachAI",
+"kw": "gh:ai coach",
+"url": "https://github.com/wywyWang/CoachAI-Projects"
+},
+{
+"source": "github",
+"repo": "lissy93/web-check",
+"stars": 35876,
+"lang": "TypeScript",
+"desc": "\ud83d\udd75\ufe0f\u200d\u2642\ufe0f All-in-one OSINT tool for analysing any website",
+"kw": "gh:osint tool",
+"url": "https://github.com/lissy93/web-check"
+},
+{
+"source": "github",
+"repo": "twintproject/twint",
+"stars": 16413,
+"lang": "Python",
+"desc": "An advanced Twitter scraping & OSINT tool written in Python that doesn't use Twitter's API, allowing you to scrape a user's followers, follo",
+"kw": "gh:osint tool",
+"url": "https://github.com/twintproject/twint"
+},
+{
+"source": "github",
+"repo": "Datalux/Osintgram",
+"stars": 16248,
+"lang": "Python",
+"desc": "Osintgram is a OSINT tool on Instagram. It offers an interactive shell to perform analysis on Instagram account of any users by its nickname",
+"kw": "gh:osint tool",
+"url": "https://github.com/Datalux/Osintgram"
+},
+{
+"source": "github",
+"repo": "antoniaci/blackbird",
+"stars": 11359,
+"lang": "Python",
+"desc": "An OSINT tool to search for accounts by username and email in social networks.",
+"kw": "gh:osint tool",
+"url": "https://github.com/antoniaci/blackbird"
+},
+{
+"source": "github",
+"repo": "cipher387/osint_stuff_tool_collection",
+"stars": 9646,
+"lang": null,
+"desc": "A collection of several hundred online tools for OSINT",
+"kw": "gh:osint tool",
+"url": "https://github.com/cipher387/osint_stuff_tool_collection"
+},
+{
+"source": "github",
+"repo": "jofpin/trape",
+"stars": 9101,
+"lang": "Python",
+"desc": "People tracker on the Internet: OSINT analysis and research tool by Jose Pino",
+"kw": "gh:osint tool",
+"url": "https://github.com/jofpin/trape"
+},
+{
+"source": "github",
+"repo": "apurvsinghgautam/robin",
+"stars": 8572,
+"lang": "Python",
+"desc": "AI-Powered Dark Web OSINT Tool",
+"kw": "gh:osint tool",
+"url": "https://github.com/apurvsinghgautam/robin"
+},
+{
+"source": "github",
+"repo": "khast3x/h8mail",
+"stars": 5449,
+"lang": "Python",
+"desc": "Email OSINT & Password breach hunting tool, locally or using premium services. Supports chasing down related email",
+"kw": "gh:osint tool",
+"url": "https://github.com/khast3x/h8mail"
+},
+{
+"source": "github",
+"repo": "DedSecInside/TorBot",
+"stars": 5343,
+"lang": "Python",
+"desc": "Dark Web OSINT Tool",
+"kw": "gh:osint tool",
+"url": "https://github.com/DedSecInside/TorBot"
+},
+{
+"source": "github",
+"repo": "Astrosp/Awesome-OSINT-List",
+"stars": 4808,
+"lang": "Shell",
+"desc": "\ud83d\udce1 Comprehensive collection of OSINT tools for cybersecurity professionals, researchers, and bug bounty hunters. Topics: information gatherin",
+"kw": "gh:osint tool",
+"url": "https://github.com/Astrosp/Awesome-OSINT-List"
+},
+{
+"source": "github",
+"repo": "akveo/react-native-ui-kitten",
+"stars": 10669,
+"lang": "TypeScript",
+"desc": "React Native UI library built on the Eva Design System: 30+ themeable, accessible components for iOS, Android and web. TypeScript, React 19 ",
+"kw": "gh:dark web",
+"url": "https://github.com/akveo/react-native-ui-kitten"
+},
+{
+"source": "github",
+"repo": "fastfire/deepdarkCTI",
+"stars": 7695,
+"lang": null,
+"desc": "Collection of Cyber Threat Intelligence sources from the deep and dark web",
+"kw": "gh:dark web",
+"url": "https://github.com/fastfire/deepdarkCTI"
+},
+{
+"source": "github",
+"repo": "rawfilejson/awesome-osint-arsenal",
+"stars": 4786,
+"lang": "Shell",
+"desc": "OSINT & recon toolkit // 100+ tools, one-command installer, SOCMINT, GEOINT, network recon, dark web, forensics & more.",
+"kw": "gh:dark web",
+"url": "https://github.com/rawfilejson/awesome-osint-arsenal"
+},
+{
+"source": "github",
+"repo": "puikinsh/Adminator-admin-dashboard",
+"stars": 4706,
+"lang": "JavaScript",
+"desc": "Adminator is easy to use and well design admin dashboard template with dark mode for web apps, websites, services and more",
+"kw": "gh:dark web",
+"url": "https://github.com/puikinsh/Adminator-admin-dashboard"
+},
+{
+"source": "github",
+"repo": "s-rah/onionscan",
+"stars": 3327,
+"lang": "Go",
+"desc": "OnionScan is a free and open source tool for investigating the Dark Web.",
+"kw": "gh:dark web",
+"url": "https://github.com/s-rah/onionscan"
+},
+{
+"source": "github",
+"repo": "devanshbatham/ParamSpider",
+"stars": 3220,
+"lang": "Python",
+"desc": " Mining URLs from dark corners of Web Archives for bug hunting/fuzzing/further probing ",
+"kw": "gh:dark web",
+"url": "https://github.com/devanshbatham/ParamSpider"
+},
+{
+"source": "github",
+"repo": "apurvsinghgautam/dark-web-osint-tools",
+"stars": 2741,
+"lang": null,
+"desc": "OSINT Tools for the Dark Web",
+"kw": "gh:dark web",
+"url": "https://github.com/apurvsinghgautam/dark-web-osint-tools"
+},
+{
+"source": "github",
+"repo": "Weilbyte/PVEDiscordDark",
+"stars": 2532,
+"lang": "Sass",
+"desc": "A Discord-like dark theme for the Proxmox Web UI.",
+"kw": "gh:dark web",
+"url": "https://github.com/Weilbyte/PVEDiscordDark"
+},
+{
+"source": "github",
+"repo": "androguard/androguard",
+"stars": 6512,
+"lang": "Python",
+"desc": "Reverse engineering and pentesting for Android applications ",
+"kw": "gh:android pentest",
+"url": "https://github.com/androguard/androguard"
+},
+{
+"source": "github",
+"repo": "cirosantilli/china-dictatorship",
+"stars": 3417,
+"lang": "HTML",
+"desc": "\u53cd\u4e2d\u5171\u653f\u6cbb\u5ba3\u4f20\u5e93\u3002Anti Chinese government propaganda. \u4f4f\u5728\u4e2d\u56fd\u771f\u540d\u7528\u6237\u7684\u7f51\u53cb\u8bf7\u522b\u7ed9\u661f\u661f\uff0c\u4e0d\u7136\u4f60\u8981\u88ab\u8b66\u5bdf\u8bf7\u559d\u8336\u3002\u5e38\u89c1\u95ee\u7b54\u96c6\uff0c\u65b0\u95fb\u96c6\u548c\u996d\u5e97\u548c\u97f3\u4e50\u5efa\u8bae\u3002\u5350\u4e60\u4e07\u5c81\u5350\u3002\u51a0\u72b6\u75c5\u6bd2\u5ba1\u67e5\u90dd\u6d77\u4e1c\u65b0\u7586\u6539\u9020\u4e2d\u5fc3\u516d\u56db\u4e8b\u4ef6\u6cd5\u8f6e\u529f 996.ICU709\u5927\u6293\u6355\u5df4\u62ff\u9a6c\u6587\u4ef6\u9093\u5bb6",
+"kw": "gh:android pentest",
+"url": "https://github.com/cirosantilli/china-dictatorship"
+},
+{
+"source": "github",
+"repo": "zalexdev/strykerapp",
+"stars": 2510,
+"lang": "Java",
+"desc": "Magic tool for pentest from your android device!",
+"kw": "gh:android pentest",
+"url": "https://github.com/zalexdev/strykerapp"
+},
+{
+"source": "github",
+"repo": "gege-circle/.github",
+"stars": 2171,
+"lang": null,
+"desc": "\u8fd9\u91cc\u662fGitHub\u7684\u8349\u573a\uff0c\u4e5f\u662f\u6208\u6208\u5708\u7231\u597d\u8005\u7684\u4ea4\u6d41\u5730\uff0c\u4e3b\u8981\u8ba8\u8bba\u52a8\u6f2b\u3001\u6e38\u620f\u3001\u79d1\u6280\u3001\u4eba\u6587\u3001\u751f\u6d3b\u7b49\u6240\u6709\u8bdd\u9898\uff0c\u6b22\u8fce\u5404\u4f4d\u5c0f\u4f19\u4f34\u4eec\u5728\u6b64\u8ba8\u8bba\u8da3\u4e8b\u3002This is GitHub grassland, and the community place for Gege circle lovers, m",
+"kw": "gh:android pentest",
+"url": "https://github.com/gege-circle/.github"
+},
+{
+"source": "github",
+"repo": "efxtv/L3MON",
+"stars": 781,
+"lang": "Smali",
+"desc": "L3MON is a web-based Remote Administration Tool ( android-RAT ) for managing Android devices via a secure Node.js dashboard. Supports real-t",
+"kw": "gh:android pentest",
+"url": "https://github.com/efxtv/L3MON"
+},
+{
+"source": "github",
+"repo": "Brut-Security/BrutDroid",
+"stars": 655,
+"lang": "JavaScript",
+"desc": "BrutDroid - Android Studio Pentest Automator: Streamline mobile pentesting with automated emulator rooting, Frida, and Burp Suite integratio",
+"kw": "gh:android pentest",
+"url": "https://github.com/Brut-Security/BrutDroid"
+},
+{
+"source": "github",
+"repo": "tsug0d/AndroidMobilePentest101",
+"stars": 541,
+"lang": "Python",
+"desc": "Pentesting Android Application Course For Kids+ (English and Vietnamese edition)",
+"kw": "gh:android pentest",
+"url": "https://github.com/tsug0d/AndroidMobilePentest101"
+},
+{
+"source": "github",
+"repo": "Hrishikesh7665/Android-Pentesting-Checklist",
+"stars": 496,
+"lang": null,
+"desc": "Delve into a comprehensive checklist, your ultimate companion for Android app penetration testing. Identify vulnerabilities in network, data",
+"kw": "gh:android pentest",
+"url": "https://github.com/Hrishikesh7665/Android-Pentesting-Checklist"
+},
+{
+"source": "github",
+"repo": "kp300/shotdroid",
+"stars": 468,
+"lang": "Java",
+"desc": "ShotDroid is a pentesting tool for android. There are 3 tools that have their respective functions, Get files from Android directory, intern",
+"kw": "gh:android pentest",
+"url": "https://github.com/kp300/shotdroid"
+},
+{
+"source": "github",
+"repo": "DragonJAR/Android-Pentesting-Skill",
+"stars": 448,
+"lang": "JavaScript",
+"desc": "Skill de Pentesting para Android",
+"kw": "gh:android pentest",
+"url": "https://github.com/DragonJAR/Android-Pentesting-Skill"
+},
+{
+"source": "github",
+"repo": "trimstray/the-book-of-secret-knowledge",
+"stars": 267724,
+"lang": null,
+"desc": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
+"kw": "gh:hacking tool",
+"url": "https://github.com/trimstray/the-book-of-secret-knowledge"
+},
+{
+"source": "github",
+"repo": "fighting41love/funNLP",
+"stars": 85172,
+"lang": "Python",
+"desc": "\u4e2d\u82f1\u6587\u654f\u611f\u8bcd\u3001\u8bed\u8a00\u68c0\u6d4b\u3001\u4e2d\u5916\u624b\u673a/\u7535\u8bdd\u5f52\u5c5e\u5730/\u8fd0\u8425\u5546\u67e5\u8be2\u3001\u540d\u5b57\u63a8\u65ad\u6027\u522b\u3001\u624b\u673a\u53f7\u62bd\u53d6\u3001\u8eab\u4efd\u8bc1\u62bd\u53d6\u3001\u90ae\u7bb1\u62bd\u53d6\u3001\u4e2d\u65e5\u6587\u4eba\u540d\u5e93\u3001\u4e2d\u6587\u7f29\u5199\u5e93\u3001\u62c6\u5b57\u8bcd\u5178\u3001\u8bcd\u6c47\u60c5\u611f\u503c\u3001\u505c\u7528\u8bcd\u3001\u53cd\u52a8\u8bcd\u8868\u3001\u66b4\u6050\u8bcd\u8868\u3001\u7e41\u7b80\u4f53\u8f6c\u6362\u3001\u82f1\u6587\u6a21\u62df\u4e2d\u6587\u53d1\u97f3\u3001\u6c6a\u5cf0\u6b4c\u8bcd\u751f\u6210\u5668\u3001\u804c\u4e1a\u540d\u79f0\u8bcd\u5e93\u3001\u540c\u4e49\u8bcd\u5e93\u3001\u53cd\u4e49\u8bcd\u5e93\u3001\u5426\u5b9a\u8bcd\u5e93\u3001\u6c7d\u8f66\u54c1\u724c",
+"kw": "gh:hacking tool",
+"url": "https://github.com/fighting41love/funNLP"
+},
+{
+"source": "github",
+"repo": "Z4nzu/hackingtool",
+"stars": 82847,
+"lang": "Python",
+"desc": "ALL IN ONE Hacking Tool For Hackers",
+"kw": "gh:hacking tool",
+"url": "https://github.com/Z4nzu/hackingtool"
+},
+{
+"source": "github",
+"repo": "carpedm20/awesome-hacking",
+"stars": 17721,
+"lang": null,
+"desc": "A curated list of awesome Hacking tutorials, tools and resources",
+"kw": "gh:hacking tool",
+"url": "https://github.com/carpedm20/awesome-hacking"
+},
+{
+"source": "github",
+"repo": "sundowndev/hacker-roadmap",
+"stars": 15763,
+"lang": null,
+"desc": "A collection of hacking tools, resources and references to practice ethical hacking.",
+"kw": "gh:hacking tool",
+"url": "https://github.com/sundowndev/hacker-roadmap"
+},
+{
+"source": "github",
+"repo": "Manisso/fsociety",
+"stars": 12587,
+"lang": "Python",
+"desc": "fsociety Hacking Tools Pack \u2013 A Penetration Testing Framework",
+"kw": "gh:hacking tool",
+"url": "https://github.com/Manisso/fsociety"
+},
+{
+"source": "github",
+"repo": "infobyte/faraday",
+"stars": 7074,
+"lang": "Python",
+"desc": "Open-source and AI-powered cybersecurity tools for offensive security, vulnerability management, and autonomous pentesting. Built by hackers",
+"kw": "gh:hacking tool",
+"url": "https://github.com/infobyte/faraday"
+},
+{
+"source": "github",
+"repo": "mishakorzik/AllHackingTools",
+"stars": 6707,
+"lang": "Shell",
+"desc": " All-in-One Hacking Tools For Hackers! And more hacking tools! For termux.",
+"kw": "gh:hacking tool",
+"url": "https://github.com/mishakorzik/AllHackingTools"
+},
+{
+"source": "github",
+"repo": "AzeemIdrisi/PhoneSploit-Pro",
+"stars": 6601,
+"lang": "Python",
+"desc": "An all-in-one hacking tool to remotely take over Android devices.",
+"kw": "gh:hacking tool",
+"url": "https://github.com/AzeemIdrisi/PhoneSploit-Pro"
+},
+{
+"source": "github",
+"repo": "VREMSoftwareDevelopment/WiFiAnalyzer",
+"stars": 5200,
+"lang": "Kotlin",
+"desc": "Android application to analyze Wi-Fi signals.",
+"kw": "gh:wifi analyzer",
+"url": "https://github.com/VREMSoftwareDevelopment/WiFiAnalyzer"
+},
+{
+"source": "github",
+"repo": "ghostop14/sparrow-wifi",
+"stars": 1658,
+"lang": "Python",
+"desc": "Next-Gen GUI-based WiFi and Bluetooth Analyzer for Linux",
+"kw": "gh:wifi analyzer",
+"url": "https://github.com/ghostop14/sparrow-wifi"
+},
+{
+"source": "github",
+"repo": "nolze/tiny-wifi-analyzer",
+"stars": 333,
+"lang": "HTML",
+"desc": "An open-source tiny Wi-Fi analyzer for macOS",
+"kw": "gh:wifi analyzer",
+"url": "https://github.com/nolze/tiny-wifi-analyzer"
+},
+{
+"source": "github",
+"repo": "NORMA-Inc/AtEar",
+"stars": 328,
+"lang": "JavaScript",
+"desc": "Wireless Hacking, WiFi Security, Vulnerability Analyzer, Pentestration",
+"kw": "gh:wifi analyzer",
+"url": "https://github.com/NORMA-Inc/AtEar"
+},
+{
+"source": "github",
+"repo": "ShiinaLabs/wifi-lens",
+"stars": 137,
+"lang": "Swift",
+"desc": "Native macOS Wi-Fi analyzer and network diagnostics app.",
+"kw": "gh:wifi analyzer",
+"url": "https://github.com/ShiinaLabs/wifi-lens"
+},
+{
+"source": "github",
+"repo": "CNTRUN/Termux-command",
+"stars": 119,
+"lang": null,
+"desc": "char const* const commands[] = { \"aapt\", \" aapt\", \" zipalign\", \"abduco\", \" abduco\", \"abook\", \" abook\", \"alpine\", \" alpine\", \" pico\", \" pilot",
+"kw": "gh:wifi analyzer",
+"url": "https://github.com/CNTRUN/Termux-command"
+},
+{
+"source": "github",
+"repo": "hexsecteam/wifi-analyzer",
+"stars": 116,
+"lang": "Python",
+"desc": "A powerful, locale-agnostic Python command-line utility designed for Windows environments to retrieve, parse, and analyze saved WiFi profile",
+"kw": "gh:wifi analyzer",
+"url": "https://github.com/hexsecteam/wifi-analyzer"
+},
+{
+"source": "github",
+"repo": "wi-fi-analyzer/wifi-arsenal",
+"stars": 55,
+"lang": "C",
+"desc": "WiFi arsenal",
+"kw": "gh:wifi analyzer",
+"url": "https://github.com/wi-fi-analyzer/wifi-arsenal"
+},
+{
+"source": "github",
+"repo": "ANG13T/nRFi-Monitor",
+"stars": 49,
+"lang": "C++",
+"desc": "A 2.4GHz band and WiFi analyzer toolkit made with the D1 Mini and NRF24L01",
+"kw": "gh:wifi analyzer",
+"url": "https://github.com/ANG13T/nRFi-Monitor"
+},
+{
+"source": "github",
+"repo": "EZ32Inc/esp32jtag_firmware",
+"stars": 33,
+"lang": "C",
+"desc": "\u25cf ESP32-S3 all-in-one hardware debug tool: JTAG/SWD debugger (BlackMagic + CMSIS-DAP), 16-ch logic analyzer, FPGA programmer, XVC server, an",
+"kw": "gh:wifi analyzer",
+"url": "https://github.com/EZ32Inc/esp32jtag_firmware"
+},
+{
+"source": "github",
+"repo": "getlantern/lantern",
+"stars": 17265,
+"lang": "Dart",
+"desc": "Open-source VPN for speed, privacy, and censorship circumvention. Free to download on Android, iOS, Windows, macOS, and Linux.",
+"kw": "gh:vpn android",
+"url": "https://github.com/getlantern/lantern"
+},
+{
+"source": "github",
+"repo": "firerpa/lamda",
+"stars": 8839,
+"lang": "Python",
+"desc": "Android Full-Stack Device Control Platform: WebRTC/H.264 remote desktop, UI/OCR/image-matching automation, one-click MITM, built-in Frida, p",
+"kw": "gh:vpn android",
+"url": "https://github.com/firerpa/lamda"
+},
+{
+"source": "github",
+"repo": "hwdsl2/docker-ipsec-vpn-server",
+"stars": 7171,
+"lang": "Shell",
+"desc": "Docker image to run an IPsec VPN server, with IPsec/L2TP, Cisco IPsec and IKEv2. Auto-generates server config and supports VPN client setup ",
+"kw": "gh:vpn android",
+"url": "https://github.com/hwdsl2/docker-ipsec-vpn-server"
+},
+{
+"source": "github",
+"repo": "pass-with-high-score/blockads-android",
+"stars": 3105,
+"lang": "Kotlin",
+"desc": "Block ads system-wide on Android using local VPN-based DNS filtering. No root needed. No data collection.",
+"kw": "gh:vpn android",
+"url": "https://github.com/pass-with-high-score/blockads-android"
+},
+{
+"source": "github",
+"repo": "AhmetCanArslan/ShizuWall",
+"stars": 2686,
+"lang": "Kotlin",
+"desc": "Lightweight, no vpn firewall solution for Android 11+",
+"kw": "gh:vpn android",
+"url": "https://github.com/AhmetCanArslan/ShizuWall"
+},
+{
+"source": "github",
+"repo": "GeorgeXie2333/usque-app",
+"stars": 1964,
+"lang": "Rust",
+"desc": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain pr",
+"kw": "gh:vpn android",
+"url": "https://github.com/GeorgeXie2333/usque-app"
+},
+{
+"source": "github",
+"repo": "huolizhuminh/NetWorkPacketCapture",
+"stars": 1796,
+"lang": "Java",
+"desc": "It is used to capture network packet via Android VPN.",
+"kw": "gh:vpn android",
+"url": "https://github.com/huolizhuminh/NetWorkPacketCapture"
+},
+{
+"source": "github",
+"repo": "x-falcon/Virtual-Hosts",
+"stars": 1680,
+"lang": "Java",
+"desc": "hosts for android,implement by vpn mode,supports wildcard DNS records",
+"kw": "gh:vpn android",
+"url": "https://github.com/x-falcon/Virtual-Hosts"
+},
+{
+"source": "github",
+"repo": "anonvector/SlipNet",
+"stars": 1625,
+"lang": "C",
+"desc": "Android VPN client with DNS tunneling (DNSTT, NoizDNS & Slipstream), NaiveProxy, SSH, Tor, and DoH support \u2014 featuring a built-in DNS scanne",
+"kw": "gh:vpn android",
+"url": "https://github.com/anonvector/SlipNet"
+},
+{
+"source": "github",
+"repo": "armanlife/arman-vpn-client",
+"stars": 1624,
+"lang": "Go",
+"desc": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+"kw": "gh:vpn android",
+"url": "https://github.com/armanlife/arman-vpn-client"
+},
+{
+"source": "github",
+"repo": "yuliskov/SmartTube",
+"stars": 37426,
+"lang": "Java",
+"desc": "Browse media content with your own rules on Android TV",
+"kw": "gh:android browser",
+"url": "https://github.com/yuliskov/SmartTube"
+},
+{
+"source": "github",
+"repo": "brave/brave-browser",
+"stars": 24547,
+"lang": null,
+"desc": "Brave browser for Android, iOS, Linux, macOS, Windows.",
+"kw": "gh:android browser",
+"url": "https://github.com/brave/brave-browser"
+},
+{
+"source": "github",
+"repo": "openstf/stf",
+"stars": 13972,
+"lang": "JavaScript",
+"desc": "Control and manage Android devices from your browser.",
+"kw": "gh:android browser",
+"url": "https://github.com/openstf/stf"
+},
+{
+"source": "github",
+"repo": "screetsec/TheFatRat",
+"stars": 11705,
+"lang": "C",
+"desc": "Thefatrat a massive exploiting tool : Easy tool to generate backdoor and easy tool to post exploitation attack like browser attack and etc .",
+"kw": "gh:android browser",
+"url": "https://github.com/screetsec/TheFatRat"
+},
+{
+"source": "github",
+"repo": "samolego/Canta",
+"stars": 8720,
+"lang": "Kotlin",
+"desc": "Uninstall any Android app without root (with power of Shizuku). Debloat your device as you wish, with Android app or even from your browser!",
+"kw": "gh:android browser",
+"url": "https://github.com/samolego/Canta"
+},
+{
+"source": "github",
+"repo": "ComicSparks/pikapika",
+"stars": 8559,
+"lang": "Dart",
+"desc": "bika \u54d4\u5494 \u5168\u5e73\u53f0\u5ba2\u6237\u7aef\u3002A comic browser\uff0csupport Android / iOS / MacOS / Windows / Linux.",
+"kw": "gh:android browser",
+"url": "https://github.com/ComicSparks/pikapika"
+},
+{
+"source": "github",
+"repo": "maziyarpanahi/openmed",
+"stars": 6301,
+"lang": "Python",
+"desc": "Local-first healthcare AI: clinical NER and HIPAA PII de-identification on hardware you control. 2,200+ medical models, 35 model-backed PII ",
+"kw": "gh:android browser",
+"url": "https://github.com/maziyarpanahi/openmed"
+},
+{
+"source": "github",
+"repo": "ComicSparks/jasmine",
+"stars": 5799,
+"lang": "Dart",
+"desc": "JM\u6f2b\u753b\u5168\u5e73\u53f0\u5ba2\u6237\u7aef\u3002A comic browser\uff0csupport Android / iOS / MacOS / Windows / Linux. ",
+"kw": "gh:android browser",
+"url": "https://github.com/ComicSparks/jasmine"
+},
+{
+"source": "github",
+"repo": "ardia-browser/ardia",
+"stars": 5263,
+"lang": "Rust",
+"desc": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS ",
+"kw": "gh:android browser",
+"url": "https://github.com/ardia-browser/ardia"
+},
+{
+"source": "github",
+"repo": "nano-muse/nanoMuse",
+"stars": 4780,
+"lang": "Kotlin",
+"desc": "nanoMuse: an open-source personal agent for every device you own. One agent with a name and a look of its own that does things, keeps workin",
+"kw": "gh:android browser",
+"url": "https://github.com/nano-muse/nanoMuse"
+},
+{
+"source": "github",
+"repo": "truelockmc/streambert",
+"stars": 7636,
+"lang": "JavaScript",
+"desc": "A cross-platform Electron Desktop App to stream and download any Movie, TV Series or Anime in the World. Zero Ads and Tracking",
+"kw": "gh:movie streaming",
+"url": "https://github.com/truelockmc/streambert"
+},
+{
+"source": "github",
+"repo": "mesamirh/MovieBox-Tui",
+"stars": 3045,
+"lang": "Rust",
+"desc": "Terminal interface to find, download, and stream movies, TV shows, and live TV using local media players.",
+"kw": "gh:movie streaming",
+"url": "https://github.com/mesamirh/MovieBox-Tui"
+},
+{
+"source": "github",
+"repo": "navilg/media-stack",
+"stars": 1266,
+"lang": null,
+"desc": "A self-hosted stack for media management and streaming, with AI-powered movie and show recommendations. Includes Sonarr, Radarr, qBitTorrent",
+"kw": "gh:movie streaming",
+"url": "https://github.com/navilg/media-stack"
+},
+{
+"source": "github",
+"repo": "ajay-prabhakar/awesome-flutter-ui",
+"stars": 1179,
+"lang": "Dart",
+"desc": "10+ flutter(android, ios) UI design examples :zap: - login, books, profile, food order, movie streaming, walkthrough, widgets",
+"kw": "gh:movie streaming",
+"url": "https://github.com/ajay-prabhakar/awesome-flutter-ui"
+},
+{
+"source": "github",
+"repo": "dexterchock/101movies",
+"stars": 818,
+"lang": "TypeScript",
+"desc": "Movie and TV streaming web app with smart TV remote navigation, TMDB metadata, and Cloudflare Pages Functions.",
+"kw": "gh:movie streaming",
+"url": "https://github.com/dexterchock/101movies"
+},
+{
+"source": "github",
+"repo": "zorchenhimer/MovieNight",
+"stars": 727,
+"lang": "Go",
+"desc": "Single instance video streaming server with integrated chat.",
+"kw": "gh:movie streaming",
+"url": "https://github.com/zorchenhimer/MovieNight"
+},
+{
+"source": "github",
+"repo": "DonMcD/ultimate-plex-stack",
+"stars": 607,
+"lang": null,
+"desc": "This comprehensive Plex stack configuration simplifies the setup for your media server, integrating Plex, Radarr, Sonarr, Prowlarr, and more",
+"kw": "gh:movie streaming",
+"url": "https://github.com/DonMcD/ultimate-plex-stack"
+},
+{
+"source": "github",
+"repo": "Purfview/IMDb-Scout-Mod",
+"stars": 598,
+"lang": "JavaScript",
+"desc": "Auto search for movie/series on torrent, usenet, ddl, subtitles, streaming, predb and other sites. Adds links to IMDb pages from hundreds va",
+"kw": "gh:movie streaming",
+"url": "https://github.com/Purfview/IMDb-Scout-Mod"
+},
+{
+"source": "github",
+"repo": "code3-dev/CCloud",
+"stars": 543,
+"lang": "Kotlin",
+"desc": "Android movie streaming application \u2014 completely free and ad-free.",
+"kw": "gh:movie streaming",
+"url": "https://github.com/code3-dev/CCloud"
+},
+{
+"source": "github",
+"repo": "lkabuci/Botflix",
+"stars": 419,
+"lang": "Python",
+"desc": "\ud83c\udfa5 Stream your favorite movie from the terminal!",
+"kw": "gh:movie streaming",
+"url": "https://github.com/lkabuci/Botflix"
+},
+{
+"source": "github",
+"repo": "AntennaPod/AntennaPod",
+"stars": 8476,
+"lang": "Java",
+"desc": "A podcast manager for Android",
+"kw": "gh:podcast android",
+"url": "https://github.com/AntennaPod/AntennaPod"
+},
+{
+"source": "github",
+"repo": "plenaryapp/awesome-rss-feeds",
+"stars": 2938,
+"lang": "Shell",
+"desc": "Awesome RSS feeds - A curated list of RSS feeds (and OPML files) used in Recommended Feeds and local news sections of Plenary - an RSS reade",
+"kw": "gh:podcast android",
+"url": "https://github.com/plenaryapp/awesome-rss-feeds"
+},
+{
+"source": "github",
+"repo": "ubuntu-flutter-community/musicpod",
+"stars": 674,
+"lang": "Dart",
+"desc": "Music, radio, television and podcast player for Ubuntu, MacOs and maybe soon Android",
+"kw": "gh:podcast android",
+"url": "https://github.com/ubuntu-flutter-community/musicpod"
+},
+{
+"source": "github",
+"repo": "artem-zinnatullin/TheContext-Podcast",
+"stars": 621,
+"lang": null,
+"desc": "Podcast about Android Development with Hannes Dorfmann, Artem Zinnatullin, Artur Dryomov and wonderful guests!",
+"kw": "gh:podcast android",
+"url": "https://github.com/artem-zinnatullin/TheContext-Podcast"
+},
+{
+"source": "github",
+"repo": "noinnion/newsplus",
+"stars": 363,
+"lang": "Java",
+"desc": "News+ is a simple, fast and intuitive feed/rss reader for Android, featuring beautiful themes, podcast support and full offline support.",
+"kw": "gh:podcast android",
+"url": "https://github.com/noinnion/newsplus"
+},
+{
+"source": "github",
+"repo": "aimok04/podium",
+"stars": 290,
+"lang": "Kotlin",
+"desc": "A podcast app for Android",
+"kw": "gh:podcast android",
+"url": "https://github.com/aimok04/podium"
+},
+{
+"source": "github",
+"repo": "flackbash/AudioAnchor",
+"stars": 252,
+"lang": "Java",
+"desc": "Android audio player that tracks the listening progress of your audio books and podcasts",
+"kw": "gh:podcast android",
+"url": "https://github.com/flackbash/AudioAnchor"
+},
+{
+"source": "github",
+"repo": "XilinJia/Podcini",
+"stars": 241,
+"lang": "Kotlin",
+"desc": "Open source podcast instrument for Android supporting contents from YouTube and YT Music as well as normal podcasts.",
+"kw": "gh:podcast android",
+"url": "https://github.com/XilinJia/Podcini"
+},
+{
+"source": "github",
+"repo": "OpalPlayer/OpalPlayer",
+"stars": 227,
+"lang": "Zig",
+"desc": "Open-source media player and streaming hub: a Stremio & Kodi alternative and a Plex/Jellyfin/Emby client in one native app. Movies, TV, anim",
+"kw": "gh:podcast android",
+"url": "https://github.com/OpalPlayer/OpalPlayer"
+},
+{
+"source": "github",
+"repo": "dgngulcan/droid-feed",
+"stars": 187,
+"lang": "Kotlin",
+"desc": "Aggregated Android news, articles, podcasts and conferences about Android Development",
+"kw": "gh:podcast android",
+"url": "https://github.com/dgngulcan/droid-feed"
+},
+{
+"source": "github",
+"repo": "AshrithaVardelly/lost-ark-nsfw-mod",
+"stars": 133,
+"lang": "HTML",
+"desc": "Toggle adult NPC and player nudity or restore outfits in Lost Ark.",
+"kw": "gh:adult player",
+"url": "https://github.com/AshrithaVardelly/lost-ark-nsfw-mod"
+},
+{
+"source": "github",
+"repo": "NaimPoirier/baldur-s-gate-3-nsfw-mod",
+"stars": 133,
+"lang": "HTML",
+"desc": "Toggle adult character models for select NPCs and player characters in BG3.",
+"kw": "gh:adult player",
+"url": "https://github.com/NaimPoirier/baldur-s-gate-3-nsfw-mod"
+},
+{
+"source": "github",
+"repo": "Sidhumax/dark-souls-nsfw-mod",
+"stars": 133,
+"lang": "HTML",
+"desc": "Toggle adult NPC and player outfits to optional bare-skin models in Dark Souls.",
+"kw": "gh:adult player",
+"url": "https://github.com/Sidhumax/dark-souls-nsfw-mod"
+},
+{
+"source": "github",
+"repo": "Riswandha21/soulmask-nsfw-mod",
+"stars": 132,
+"lang": "HTML",
+"desc": "Soulmask Nsfw Mod lets players toggle adult-only nude appearances for characters and NPCs.",
+"kw": "gh:adult player",
+"url": "https://github.com/Riswandha21/soulmask-nsfw-mod"
+},
+{
+"source": "github",
+"repo": "UthayamRUKP/the-elder-scrolls-v-skyrim-nsfw-mod",
+"stars": 132,
+"lang": "HTML",
+"desc": "Enable optional adult body meshes for Skyrim NPCs and players while keeping outfits intact.",
+"kw": "gh:adult player",
+"url": "https://github.com/UthayamRUKP/the-elder-scrolls-v-skyrim-nsfw-mod"
+},
+{
+"source": "github",
+"repo": "sugeth/xxx",
+"stars": 81,
+"lang": null,
+"desc": " #EXTM3U  #EXTINF:-1 tvg-logo=\"http://127.0.0.1/\" group-title=\"LOKAL\", JITV http://188.40.76.108:25461/live/mytv01/uSIRzmks51/132.ts  #EXTIN",
+"kw": "gh:adult player",
+"url": "https://github.com/sugeth/xxx"
+},
+{
+"source": "github",
+"repo": "pronopython/fplyr",
+"stars": 44,
+"lang": "Python",
+"desc": "Fplyr is a background audio sample and music player specialized in playing moaning sounds and relaxing music for adult entertainment purpose",
+"kw": "gh:adult player",
+"url": "https://github.com/pronopython/fplyr"
+},
+{
+"source": "github",
+"repo": "qixuanHou/Mapping-My-Break",
+"stars": 36,
+"lang": "Java",
+"desc": "Please Read Me First. This is a set of java file of my final version of electronic artifacts. This is a game to map my experience in Disney ",
+"kw": "gh:adult player",
+"url": "https://github.com/qixuanHou/Mapping-My-Break"
+},
+{
+"source": "github",
+"repo": "kerstz/JizzCraft",
+"stars": 20,
+"lang": "Rust",
+"desc": "Private, offline library and player for your own adult collection. Rust, egui, GStreamer, SQLite. No account, no telemetry. Linux, 18+.",
+"kw": "gh:adult player",
+"url": "https://github.com/kerstz/JizzCraft"
+},
+{
+"source": "github",
+"repo": "ivannson/radio-gaga",
+"stars": 19,
+"lang": "C++",
+"desc": "ESP32-based smart audio(book) player for kids and adults",
+"kw": "gh:adult player",
+"url": "https://github.com/ivannson/radio-gaga"
+},
+{
+"source": "github",
+"repo": "MatsuriDayo/NekoBoxForAndroid",
+"stars": 23756,
+"lang": "Kotlin",
+"desc": "NekoBox for Android / sing-box / universal proxy toolchain for Android",
+"kw": "gh:proxy android",
+"url": "https://github.com/MatsuriDayo/NekoBoxForAndroid"
+},
+{
+"source": "github",
+"repo": "gojue/ecapture",
+"stars": 15642,
+"lang": "C",
+"desc": "Capture SSL/TLS plaintext with eBPF\u2014no MITM proxy or custom CA installation. Supports Linux and Android on x86_64\\arm64 and loong64.",
+"kw": "gh:proxy android",
+"url": "https://github.com/gojue/ecapture"
+},
+{
+"source": "github",
+"repo": "InterceptSuite/ProxyBridge",
+"stars": 7892,
+"lang": "C",
+"desc": "Proxy Client to force proxy to any Windows, MacOS, Linux, Android & iOS Application TCP and UDP traffic",
+"kw": "gh:proxy android",
+"url": "https://github.com/InterceptSuite/ProxyBridge"
+},
+{
+"source": "github",
+"repo": "ProxymanApp/Proxyman",
+"stars": 7077,
+"lang": null,
+"desc": "The best-in-class HTTP Debugger for macOS. Capture HTTP/HTTPS from macOS, iOS, Android with a few clicks \u2705",
+"kw": "gh:proxy android",
+"url": "https://github.com/ProxymanApp/Proxyman"
+},
+{
+"source": "github",
+"repo": "SagerNet/SagerNet",
+"stars": 5700,
+"lang": "Kotlin",
+"desc": "The universal proxy toolchain for Android",
+"kw": "gh:proxy android",
+"url": "https://github.com/SagerNet/SagerNet"
+},
+{
+"source": "github",
+"repo": "CreditTone/hooker",
+"stars": 5362,
+"lang": "JavaScript",
+"desc": "\ud83d\udd25\ud83d\udd25 hooker is a Frida-based reverse engineering toolkit for Android. It offers a user-friendly CLI, universal scripts, auto hook generation, ",
+"kw": "gh:proxy android",
+"url": "https://github.com/CreditTone/hooker"
+},
+{
+"source": "github",
+"repo": "madeye/proxydroid",
+"stars": 2574,
+"lang": "Kotlin",
+"desc": "Global Proxy for Android",
+"kw": "gh:proxy android",
+"url": "https://github.com/madeye/proxydroid"
+},
+{
+"source": "github",
+"repo": "taamarin/box_for_magisk",
+"stars": 2553,
+"lang": "Shell",
+"desc": "Transparent Proxy for Android(root) ",
+"kw": "gh:proxy android",
+"url": "https://github.com/taamarin/box_for_magisk"
+},
+{
+"source": "github",
+"repo": "landy22granatt/Kumpulan-Script-Termux",
+"stars": 778,
+"lang": "Python",
+"desc": "Ok, Langsung Saja Ke Materi. Sesuai Judul, Disini Saya Akan Memberikan Kumpulan Script Termux Yang Masih Work. Karena, Jarang Sekali Saat In",
+"kw": "gh:cctv android",
+"url": "https://github.com/landy22granatt/Kumpulan-Script-Termux"
+},
+{
+"source": "github",
+"repo": "cirosantilli/china-dictatroship-7",
+"stars": 403,
+"lang": "HTML",
+"desc": "\u53cd\u4e2d\u5171\u653f\u6cbb\u5ba3\u4f20\u5e93\u3002Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship \u7684\u5907\u4efdbackup. \u4f4f\u5728\u4e2d\u56fd\u771f\u540d\u7528\u6237\u7684\u7f51\u53cb\u8bf7\u522b\u7ed9\u661f\u661f\uff0c\u4e0d\u7136\u4f60\u8981\u88ab\u8b66\u5bdf\u8bf7\u559d\u8336\u3002\u5e38\u89c1\u95ee\u7b54\u96c6",
+"kw": "gh:cctv android",
+"url": "https://github.com/cirosantilli/china-dictatroship-7"
+},
+{
+"source": "github",
+"repo": "mRFWq7LwNPZjaVv5v6eo/cihna-dictattorshrip-8",
+"stars": 227,
+"lang": "HTML",
+"desc": "\u53cd\u4e2d\u5171\u653f\u6cbb\u5ba3\u4f20\u5e93\u3002Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship \u7684\u5907\u4efdbackup. \u4f4f\u5728\u4e2d\u56fd\u771f\u540d\u7528\u6237\u7684\u7f51\u53cb\u8bf7\u522b\u7ed9\u661f\u661f\uff0c\u4e0d\u7136\u4f60\u8981\u88ab\u8b66\u5bdf\u8bf7\u559d\u8336\u3002\u5e38\u89c1\u95ee\u7b54\u96c6",
+"kw": "gh:cctv android",
+"url": "https://github.com/mRFWq7LwNPZjaVv5v6eo/cihna-dictattorshrip-8"
+},
+{
+"source": "github",
+"repo": "panbinibn/OpenPacketFix_",
+"stars": 218,
+"lang": null,
+"desc": "\u5927\u9646\u4fee\u5baa\u9999\u6e2f\u6076\u6cd5\u53f0\u6e7e\u6b66\u7edf\u671d\u9c9c\u6bc1\u7ea6\u7f8e\u4e2d\u51b7\u6218\u7b49\u90fd\u662f\u738b\u6caa\u5b81\u611a\u5f04\u4e60\u601d\u60f3\u6781\u5de6\u547d\u8fd0\u5171\u540c\u4f53\u7684\u5927\u7b56\u5212\u4e2d\u5171\u7a83\u56fd\u8fd9\u534a\u4e2a\u591a\u4e16\u7eaa\u6240\u72af\u4e0b\u7684\u6ed4\u5929\u7f6a\u6076\uff0c\u524d\u671f\u662f\u6bdb\u6cfd\u4e1c\u7b56\u5212\u7684\uff0c\u4e2d\u671f6.4\u524d\u540e\u662f\u9093\u5c0f\u5e73\u7b56\u5212\u7684\uff0c\u9ec4\u725b\u6570\u636e\u5206\u6790\u540e\u671f\u662f\u6bdb\u7684\u6781\u5de6\u8ffd\u968f\u8005\u4e09\u671d\u7f6a\u6076\u5143\u51f6\u738b\u6caa\u5b81\u7b56\u5212\u7684\u3002\u738b\u6caa\u5b81\u9ad8\u5c0f\u8086\u4e1a\u56e0\u6587\u9769\u653f\u6cbb\u548c\u60c5\u62a5\u9700\u8981\u4fdd\u9001\u201c\u5b66\u9662\u5916\u8bed\u73ed",
+"kw": "gh:cctv android",
+"url": "https://github.com/panbinibn/OpenPacketFix_"
+},
+{
+"source": "github",
+"repo": "zpc1314521/PCL2",
+"stars": 145,
+"lang": null,
+"desc": "[stays mad] \u53cdPCL\u5ba3\u4f20\u5e93\u3002Anti PCL propaganda. \u5927\u9646\u4fee\u5baa\u9999\u6e2f\u6076\u6cd5\u53f0\u6e7e\u6b66\u7edf\u671d\u9c9c\u6bc1\u7ea6\u7f8e\u4e2d\u51b7\u6218\u7b49\u90fd\u662f\u738b\u6caa\u5b81\u611a\u5f04\u4e60\u601d\u60f3\u6781\u5de6\u547d\u8fd0\u5171\u540c\u4f53\u7684\u5927\u7b56\u5212\u4e2d\u5171\u7a83\u56fd\u8fd9\u534a\u4e2a\u591a\u4e16\u7eaa\u6240\u72af\u4e0b\u7684\u6ed4\u5929\u7f6a\u6076\uff0c\u524d\u671f\u662f\u6bdb\u6cfd\u4e1c\u7b56\u5212\u7684\uff0c\u4e2d\u671f6.4\u524d\u540e\u662f\u9093\u5c0f\u5e73\u7b56\u5212\u7684\uff0c\u9ec4\u725b\u6570\u636e\u5206\u6790\u540e\u671f\u662f\u6bdb\u7684\u6781\u5de6",
+"kw": "gh:cctv android",
+"url": "https://github.com/zpc1314521/PCL2"
+},
+{
+"source": "github",
+"repo": "z8rdq/z8rdq",
+"stars": 44,
+"lang": null,
+"desc": "# Shadowrocket: 2021-04-10 03:41:08 [General] bypass-system = true skip-proxy = 192.168.0.0/16, 10.0.0.0/8, 172.16.0.0/12, localhost, *.loca",
+"kw": "gh:cctv android",
+"url": "https://github.com/z8rdq/z8rdq"
+},
+{
+"source": "github",
+"repo": "beegee-tokyo/CCTVview",
+"stars": 43,
+"lang": "Java",
+"desc": "Simple ONVIF RTSP camera viewer for Android",
+"kw": "gh:cctv android",
+"url": "https://github.com/beegee-tokyo/CCTVview"
+},
+{
+"source": "github",
+"repo": "rosteleset/SmartYard-Android",
+"stars": 39,
+"lang": "Kotlin",
+"desc": "\u041c\u043e\u0431\u0438\u043b\u044c\u043d\u043e\u0435 \u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0435 \u0434\u043b\u044f \u0443\u043c\u043d\u044b\u0445 \u0434\u043e\u043c\u043e\u0444\u043e\u043d\u043e\u0432 \u0438 \u0432\u0438\u0434\u0435\u043e\u043d\u0430\u0431\u043b\u044e\u0434\u0435\u043d\u0438\u044f / Android mobile application for SIP intercoms and CCTV for customers.",
+"kw": "gh:cctv android",
+"url": "https://github.com/rosteleset/SmartYard-Android"
+},
+{
+"source": "github",
+"repo": "affaan-m/ECC",
+"stars": 326124,
+"lang": "JavaScript",
+"desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Code",
+"kw": "gh:agent harness",
+"url": "https://github.com/affaan-m/ECC"
+},
+{
+"source": "github",
+"repo": "ruvnet/ruflo",
+"stars": 84872,
+"lang": "TypeScript",
+"desc": "\ud83c\udf0a The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. ",
+"kw": "gh:agent harness",
+"url": "https://github.com/ruvnet/ruflo"
+},
+{
+"source": "github",
+"repo": "shareAI-lab/learn-claude-code",
+"stars": 81892,
+"lang": "Python",
+"desc": "Bash is all you need -  A nano claude code\u2013like \u300cagent harness\u300d, built from 0 to 1",
+"kw": "gh:agent harness",
+"url": "https://github.com/shareAI-lab/learn-claude-code"
+},
+{
+"source": "github",
+"repo": "zhayujie/CowAgent",
+"stars": 48444,
+"lang": "Python",
+"desc": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, ",
+"kw": "gh:agent harness",
+"url": "https://github.com/zhayujie/CowAgent"
+},
+{
+"source": "github",
+"repo": "tinyhumansai/openhuman",
+"stars": 43270,
+"lang": "Rust",
+"desc": "The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS.",
+"kw": "gh:agent harness",
+"url": "https://github.com/tinyhumansai/openhuman"
+},
+{
+"source": "github",
+"repo": "langchain-ai/deepagents",
+"stars": 32141,
+"lang": "Python",
+"desc": "The batteries-included agent harness.",
+"kw": "gh:agent harness",
+"url": "https://github.com/langchain-ai/deepagents"
+},
+{
+"source": "github",
+"repo": "nanocoai/nanoclaw",
+"stars": 31334,
+"lang": "TypeScript",
+"desc": "Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness",
+"kw": "gh:agent harness",
+"url": "https://github.com/nanocoai/nanoclaw"
+},
+{
+"source": "github",
+"repo": "xai-org/grok-build",
+"stars": 28349,
+"lang": "Rust",
+"desc": "SpaceXAI's coding agent harness and TUI. Fullscreen, mouse interactive, extensible.",
+"kw": "gh:agent harness",
+"url": "https://github.com/xai-org/grok-build"
+},
+{
+"source": "github",
+"repo": "1jehuang/jcode",
+"stars": 23348,
+"lang": "Rust",
+"desc": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+"kw": "gh:agent harness",
+"url": "https://github.com/1jehuang/jcode"
+},
+{
+"source": "github",
+"repo": "liyupi/ai-guide",
+"stars": 23112,
+"lang": "JavaScript",
+"desc": "\u7a0b\u5e8f\u5458\u9c7c\u76ae\u7684 AI \u8d44\u6e90\u5927\u5168 + Vibe Coding \u96f6\u57fa\u7840\u6559\u7a0b\uff0c\u5206\u4eab OpenClaw \u4fdd\u59c6\u7ea7\u6559\u7a0b\u3001\u5927\u6a21\u578b\u73a9\u6cd5\uff08DeepSeek / GPT / Gemini / Claude / GLM\uff09\u3001\u6700\u65b0 AI \u8d44\u8baf\u3001Prompt \u63d0\u793a\u8bcd\u5927\u5168\u3001AI \u77e5\u8bc6\u767e\u79d1\uff08Agent Skill",
+"kw": "gh:agent harness",
+"url": "https://github.com/liyupi/ai-guide"
+},
+{
+"source": "github",
+"repo": "mem0ai/mem0",
+"stars": 70792,
+"lang": "Python",
+"desc": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
+"kw": "gh:ai memory",
+"url": "https://github.com/mem0ai/mem0"
+},
+{
+"source": "github",
+"repo": "MemPalace/mempalace",
+"stars": 61061,
+"lang": "Python",
+"desc": "The best-benchmarked open-source AI memory system. And it's free.",
+"kw": "gh:ai memory",
+"url": "https://github.com/MemPalace/mempalace"
+},
+{
+"source": "github",
+"repo": "DeusData/codebase-memory-mcp",
+"stars": 50230,
+"lang": "C",
+"desc": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools,",
+"kw": "gh:ai memory",
+"url": "https://github.com/DeusData/codebase-memory-mcp"
+},
+{
+"source": "github",
+"repo": "LibreChat-AI/LibreChat",
+"stars": 48435,
+"lang": "TypeScript",
+"desc": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagent",
+"kw": "gh:ai memory",
+"url": "https://github.com/LibreChat-AI/LibreChat"
+},
+{
+"source": "github",
+"repo": "volcengine/OpenViking",
+"stars": 43932,
+"lang": "Python",
+"desc": "Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.",
+"kw": "gh:ai memory",
+"url": "https://github.com/volcengine/OpenViking"
+},
+{
+"source": "github",
+"repo": "topoteretes/cognee",
+"stars": 34117,
+"lang": "Python",
+"desc": "Cognee is the open-source agent memory SDK. Give your AI agents persistent long-term for free",
+"kw": "gh:ai memory",
+"url": "https://github.com/topoteretes/cognee"
+},
+{
+"source": "github",
+"repo": "supermemoryai/supermemory",
+"stars": 32279,
+"lang": "TypeScript",
+"desc": "Memory and context engine + app that is extremely fast, scalable, and can be run fully locally. The Memory API for the AI era.",
+"kw": "gh:ai memory",
+"url": "https://github.com/supermemoryai/supermemory"
+},
+{
+"source": "github",
+"repo": "toeverything/AFFiNE",
+"stars": 83162,
+"lang": "TypeScript",
+"desc": "There can be more than Notion and Miro. AFFiNE(pronounced [\u0259\u2018fain]) is a next-gen knowledge base that brings planning, sorting and creating ",
+"kw": "gh:knowledge base",
+"url": "https://github.com/toeverything/AFFiNE"
+},
+{
+"source": "github",
+"repo": "zhaoxuya520/reverse-skill",
+"stars": 46665,
+"lang": "PowerShell",
+"desc": "Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain bootstra",
+"kw": "gh:knowledge base",
+"url": "https://github.com/zhaoxuya520/reverse-skill"
+},
+{
+"source": "github",
+"repo": "outline/outline",
+"stars": 41618,
+"lang": "TypeScript",
+"desc": "The fastest knowledge base for growing teams. Beautiful, realtime collaborative, feature packed, and markdown compatible.",
+"kw": "gh:knowledge base",
+"url": "https://github.com/outline/outline"
+},
+{
+"source": "github",
+"repo": "TriliumNext/Trilium",
+"stars": 39585,
+"lang": "TypeScript",
+"desc": "Build your personal knowledge base with Trilium Notes",
+"kw": "gh:knowledge base",
+"url": "https://github.com/TriliumNext/Trilium"
+},
+{
+"source": "github",
+"repo": "chatchat-space/Langchain-Chatchat",
+"stars": 38718,
+"lang": "Python",
+"desc": "Langchain-Chatchat\uff08\u539fLangchain-ChatGLM\uff09\u57fa\u4e8e Langchain \u4e0e ChatGLM, Qwen \u4e0e Llama \u7b49\u8bed\u8a00\u6a21\u578b\u7684 RAG \u4e0e Agent \u5e94\u7528 | Langchain-Chatchat (formerly langchain-Ch",
+"kw": "gh:knowledge base",
+"url": "https://github.com/chatchat-space/Langchain-Chatchat"
+},
+{
+"source": "github",
+"repo": "labring/FastGPT",
+"stars": 30219,
+"lang": "TypeScript",
+"desc": "FastGPT is a knowledge-based platform built on the LLMs, offers a comprehensive suite of out-of-the-box capabilities such as data processing",
+"kw": "gh:knowledge base",
+"url": "https://github.com/labring/FastGPT"
+},
+{
+"source": "github",
+"repo": "nashsu/llm_wiki",
+"stars": 22385,
+"lang": "TypeScript",
+"desc": "LLM Wiki is a cross-platform desktop application that turns your documents into an organized, interlinked knowledge base \u2014 automatically. In",
+"kw": "gh:knowledge base",
+"url": "https://github.com/nashsu/llm_wiki"
+},
+{
+"source": "github",
+"repo": "AgriciDaniel/claude-obsidian",
+"stars": 17269,
+"lang": "Python",
+"desc": "Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude reads, links, and files it into one connected knowled",
+"kw": "gh:knowledge base",
+"url": "https://github.com/AgriciDaniel/claude-obsidian"
+},
+{
+"source": "github",
+"repo": "OpenSPG/KAG",
+"stars": 9237,
+"lang": "Python",
+"desc": "KAG is a logical form-guided reasoning and retrieval framework based on OpenSPG engine and LLMs.  It is used to build logical reasoning and ",
+"kw": "gh:knowledge base",
+"url": "https://github.com/OpenSPG/KAG"
+},
+{
+"source": "github",
+"repo": "GetStream/Agents",
+"stars": 8254,
+"lang": "Go",
+"desc": "Quickly build text, voice and video agents. Fast, Go based Agent backend with SDKs for every language. Sensible defaults for search, knowled",
+"kw": "gh:knowledge base",
+"url": "https://github.com/GetStream/Agents"
+},
+{
+"source": "github",
+"repo": "digitallyinduced/ihp",
+"stars": 5395,
+"lang": "Haskell",
+"desc": "\ud83d\udd25 The fastest way to build type safe web apps. IHP is a new batteries-included web framework optimized for longterm productivity and program",
+"kw": "gh:battery optimizer",
+"url": "https://github.com/digitallyinduced/ihp"
+},
+{
+"source": "github",
+"repo": "linrunner/TLP",
+"stars": 3379,
+"lang": "Shell",
+"desc": "TLP - Optimize Linux Laptop Battery Life",
+"kw": "gh:battery optimizer",
+"url": "https://github.com/linrunner/TLP"
+},
+{
+"source": "github",
+"repo": "Akkudoktor-EOS/EOS",
+"stars": 1998,
+"lang": "Python",
+"desc": "This repository features an Energy Optimization System (EOS) that optimizes energy distribution, usage for batteries, heat pumps& household ",
+"kw": "gh:battery optimizer",
+"url": "https://github.com/Akkudoktor-EOS/EOS"
+},
+{
+"source": "github",
+"repo": "gloeyisk/universal-gms-doze",
+"stars": 1895,
+"lang": "Shell",
+"desc": "Patches Google Play services app and certain processes/services to be able to use battery optimization",
+"kw": "gh:battery optimizer",
+"url": "https://github.com/gloeyisk/universal-gms-doze"
+},
+{
+"source": "github",
+"repo": "Lyokone/flutterlocation",
+"stars": 1158,
+"lang": "Dart",
+"desc": "A Flutter plugin to easily handle realtime location in Android, iOS, macOS, Web, Windows and Linux. Provides settings for optimizing perform",
+"kw": "gh:battery optimizer",
+"url": "https://github.com/Lyokone/flutterlocation"
+},
+{
+"source": "github",
+"repo": "kleneway/next-ai-starter",
+"stars": 511,
+"lang": "TypeScript",
+"desc": "Opinionated batteries-included starter kit optimized for building applications using AI coding tools",
+"kw": "gh:battery optimizer",
+"url": "https://github.com/kleneway/next-ai-starter"
+},
+{
+"source": "github",
+"repo": "chrisneagu/FTC-Skystone-Dark-Angels-Romania-2020",
+"stars": 331,
+"lang": "Java",
+"desc": "NOTICE This repository contains the public FTC SDK for the SKYSTONE (2019-2020) competition season. If you are looking for the current seaso",
+"kw": "gh:battery optimizer",
+"url": "https://github.com/chrisneagu/FTC-Skystone-Dark-Angels-Romania-2020"
+},
+{
+"source": "github",
+"repo": "kelvincrag/Optimizer",
+"stars": 244,
+"lang": null,
+"desc": "A shell script which helps to improve battery health and performance with forced system optimization.",
+"kw": "gh:battery optimizer",
+"url": "https://github.com/kelvincrag/Optimizer"
+},
+{
+"source": "github",
+"repo": "Magisk-Modules-Alt-Repo/audio-jitter-silencer",
+"stars": 147,
+"lang": "Shell",
+"desc": "For avoiding foggy sound like (jitter) distortion on all digital audio outputs, this Magisk module disables very large audio jitter generato",
+"kw": "gh:battery optimizer",
+"url": "https://github.com/Magisk-Modules-Alt-Repo/audio-jitter-silencer"
+},
+{
+"source": "github",
+"repo": "jonlesage/Microgrid-EMS-Optimization",
+"stars": 139,
+"lang": "MATLAB",
+"desc": "This example walks through the process of developing an optimization routine that uses forecast pricing and loading conditions to optimally ",
+"kw": "gh:battery optimizer",
+"url": "https://github.com/jonlesage/Microgrid-EMS-Optimization"
+},
+{
+"source": "github",
+"repo": "Kenneth-Cho-InfoSec/Solipsism",
+"stars": 308,
+"lang": "Kotlin",
+"desc": "Innovative Android browser. Built-in adblock, antivirus, servo & more.",
+"kw": "gh:antivirus android",
+"url": "https://github.com/Kenneth-Cho-InfoSec/Solipsism"
+},
+{
+"source": "github",
+"repo": "harshalbenake/hbworkspace2-100",
+"stars": 252,
+"lang": "Java",
+"desc": "(1) Name :- ActionBarSearchView Description :- Action bar search view.  (2) Name :- Adsfree Description :- Admob integration.  (3) Name :- A",
+"kw": "gh:antivirus android",
+"url": "https://github.com/harshalbenake/hbworkspace2-100"
+},
+{
+"source": "github",
+"repo": "jbreed/apkwash",
+"stars": 206,
+"lang": "Shell",
+"desc": "Android APK Antivirus evasion for msfvenom generated payloads.",
+"kw": "gh:antivirus android",
+"url": "https://github.com/jbreed/apkwash"
+},
+{
+"source": "github",
+"repo": "krishealty/ducky-virus",
+"stars": 204,
+"lang": "Shell",
+"desc": "Android shell virus that will reset, brick and corrupt the Android device with a link, also contains Antivirus and now supports Android 10+",
+"kw": "gh:antivirus android",
+"url": "https://github.com/krishealty/ducky-virus"
+},
+{
+"source": "github",
+"repo": "kinghacker0/Undetectable",
+"stars": 141,
+"lang": "Shell",
+"desc": "Undetectable helps you to generate fully undetectable payload of metasploit which can bypass android antivirus.",
+"kw": "gh:antivirus android",
+"url": "https://github.com/kinghacker0/Undetectable"
+},
+{
+"source": "github",
+"repo": "phsycologicalFudge/AvarionX-Android-Antivirus",
+"stars": 106,
+"lang": "Dart",
+"desc": "A powerful antivirus for android",
+"kw": "gh:antivirus android",
+"url": "https://github.com/phsycologicalFudge/AvarionX-Android-Antivirus"
+},
+{
+"source": "github",
+"repo": "jbreed/apkinjector",
+"stars": 105,
+"lang": "Shell",
+"desc": "Android APK Antivirus evasion for msfvenom generated payloads to inject into another APK file for phishing attacks.",
+"kw": "gh:antivirus android",
+"url": "https://github.com/jbreed/apkinjector"
+},
+{
+"source": "github",
+"repo": "beenuar/shieldapp-android",
+"stars": 53,
+"lang": "Kotlin",
+"desc": "All-in-one Android security suite \u2014 deepfake detection, antivirus, Tor VPN, breach monitoring, phishing scanner, and 50+ security tools. On-",
+"kw": "gh:antivirus android",
+"url": "https://github.com/beenuar/shieldapp-android"
+},
+{
+"source": "github",
+"repo": "R47DEV/WH-Encryptor",
+"stars": 30,
+"lang": null,
+"desc": "WH-Encryptor Android + Windows with Extra tools and Features | antivirus Bypass 99% | wh-Cyberspace ",
+"kw": "gh:antivirus android",
+"url": "https://github.com/R47DEV/WH-Encryptor"
+},
+{
+"source": "github",
+"repo": "HydraDragonAntivirus/HydraDragonAV-Mobile",
+"stars": 25,
+"lang": "YARA",
+"desc": "Android Antivirus which doesn't require root, adb, ca install and cloud with many features and ways to detect more zero-day malware",
+"kw": "gh:antivirus android",
+"url": "https://github.com/HydraDragonAntivirus/HydraDragonAV-Mobile"
+},
+{
+"source": "github",
+"repo": "celzero/rethink-app",
+"stars": 6166,
+"lang": "Kotlin",
+"desc": "DNS over HTTPS / DNS over Tor / DNSCrypt client, WireGuard proxifier, firewall, and connection tracker for Android.",
+"kw": "gh:firewall android",
+"url": "https://github.com/celzero/rethink-app"
+},
+{
+"source": "github",
+"repo": "emanuele-f/PCAPdroid",
+"stars": 5483,
+"lang": "Java",
+"desc": "No-root network monitor, firewall and PCAP dumper for Android",
+"kw": "gh:firewall android",
+"url": "https://github.com/emanuele-f/PCAPdroid"
+},
+{
+"source": "github",
+"repo": "ukanth/afwall",
+"stars": 3575,
+"lang": "Java",
+"desc": "AFWall+ (Android Firewall +) - iptables based firewall for Android ",
+"kw": "gh:firewall android",
+"url": "https://github.com/ukanth/afwall"
+},
+{
+"source": "github",
+"repo": "lunnar211/fb-brute",
+"stars": 640,
+"lang": "Python",
+"desc": "facebook-cracker Facebook Cracker Version 1.0 can crack into Facebook Database 100% without Interruption By Facebook Firewall This program i",
+"kw": "gh:firewall android",
+"url": "https://github.com/lunnar211/fb-brute"
+},
+{
+"source": "github",
+"repo": "im-hanzou/Arbitrium-RAT",
+"stars": 407,
+"lang": null,
+"desc": "Arbitrium is a cross-platform, fully undetectable remote access trojan, to control Android, Windows and Linux and doesn't require any firewa",
+"kw": "gh:firewall android",
+"url": "https://github.com/im-hanzou/Arbitrium-RAT"
+},
+{
+"source": "github",
+"repo": "shynoiddev/FireWall-Blocks",
+"stars": 252,
+"lang": "Kotlin",
+"desc": "Android firewall app using Shizuku and VPN modes. and no root required. This app can block internet access of any other apps. ",
+"kw": "gh:firewall android",
+"url": "https://github.com/shynoiddev/FireWall-Blocks"
+},
+{
+"source": "github",
+"repo": "nerodtm/ReconCobra---Complete-Automated-Pentest-Framework-For-Information-Gathering",
+"stars": 171,
+"lang": "Perl",
+"desc": "ReconCobra Reconcobra is Foot printing software for Ultimate Information Gathering Kali, Parrot OS, Black Arch, Termux, Android Led TV  Inte",
+"kw": "gh:firewall android",
+"url": "https://github.com/nerodtm/ReconCobra---Complete-Automated-Pentest-Framework-For-Information-Gathering"
+},
+{
+"source": "github",
+"repo": "sammyZi/warden",
+"stars": 156,
+"lang": "Kotlin",
+"desc": "A free, open-source firewall for Android that needs no root.",
+"kw": "gh:firewall android",
+"url": "https://github.com/sammyZi/warden"
+},
+{
+"source": "github",
+"repo": "foxhole-team/foxhole-guard",
+"stars": 143,
+"lang": "Kotlin",
+"desc": "Privacy-focused Android networking app with VPN, Tor, I2P, firewall, DNS filtering, traffic routing, and FoxHole Sentinel.",
+"kw": "gh:firewall android",
+"url": "https://github.com/foxhole-team/foxhole-guard"
+},
+{
+"source": "github",
+"repo": "Devansh-365/freellm",
+"stars": 97,
+"lang": "TypeScript",
+"desc": "Self-hosted, OpenAI-compatible gateway for 10 free LLM providers: Groq, Gemini, NVIDIA NIM, Cloudflare Workers AI, Amazon Nova, OpenRouter, ",
+"kw": "gh:requesty",
+"url": "https://github.com/Devansh-365/freellm"
+},
+{
+"source": "github",
+"repo": "shihabshahrier/freelm",
+"stars": 40,
+"lang": "Python",
+"desc": "Free LLM API for Python & Node.js: a free-only, lightweight LiteLLM/OpenRouter alternative. One OpenAI-compatible client and local /v1 endpo",
+"kw": "gh:requesty",
+"url": "https://github.com/shihabshahrier/freelm"
+},
+{
+"source": "github",
+"repo": "requestyai/requestyai-python",
+"stars": 20,
+"lang": "Python",
+"desc": "RequestyAI Python API library",
+"kw": "gh:requesty",
+"url": "https://github.com/requestyai/requestyai-python"
+},
+{
+"source": "github",
+"repo": "superhero-tech/team-second-brain",
+"stars": 18,
+"lang": "Ruby",
+"desc": "Szablon zespo\u0142owego Second Braina z wiedz\u0105 aktualizowan\u0105 przez pull requesty.",
+"kw": "gh:requesty",
+"url": "https://github.com/superhero-tech/team-second-brain"
+},
+{
+"source": "github",
+"repo": "requestyai/ai-sdk-requesty",
+"stars": 11,
+"lang": "TypeScript",
+"desc": "The Requesty integration package for the Vercel AI SDK.",
+"kw": "gh:requesty",
+"url": "https://github.com/requestyai/ai-sdk-requesty"
+},
+{
+"source": "github",
+"repo": "requestyai/cli",
+"stars": 10,
+"lang": "Go",
+"desc": "Requesty CLI",
+"kw": "gh:requesty",
+"url": "https://github.com/requestyai/cli"
+},
+{
+"source": "github",
+"repo": "zacieros/CRYPTO-NODE-",
+"stars": 7,
+"lang": "CMake",
+"desc": "second CRYPTO project , ETH , BTC , commity, issues, pull requesty. cryptocurrency\", \"blockchain\", \"smart-contracts\", \"web3\", \"ethereum\", \"b",
+"kw": "gh:requesty",
+"url": "https://github.com/zacieros/CRYPTO-NODE-"
+},
+{
+"source": "github",
+"repo": "requestyai/librechat-requesty",
+"stars": 6,
+"lang": null,
+"desc": "",
+"kw": "gh:requesty",
+"url": "https://github.com/requestyai/librechat-requesty"
+},
+{
+"source": "github",
+"repo": "zacieros/CRYPTO-BASE-APP2",
+"stars": 6,
+"lang": "JavaScript",
+"desc": "first CRYPTO project , ETH , BTC , commity, issues, pull requesty. cryptocurrency\", \"blockchain\", \"smart-contracts\", \"web3\", \"ethereum\", \"bi",
+"kw": "gh:requesty",
+"url": "https://github.com/zacieros/CRYPTO-BASE-APP2"
+},
+{
+"source": "github",
+"repo": "merynoseth/BASE-node",
+"stars": 5,
+"lang": "CMake",
+"desc": "first CRYPTO project , ETH , BTC , commity, issues, pull requesty. cryptocurrency\", \"blockchain\", \"smart-contracts\", \"web3\", \"ethereum\", \"bi",
+"kw": "gh:requesty",
+"url": "https://github.com/merynoseth/BASE-node"
+},
+{
+"source": "github",
+"repo": "Apinex-AI/APInexGate",
+"stars": 56,
+"lang": "TypeScript",
+"desc": "Self-hosted AI API storefront with customer wallets, subscriptions, vouchers, and an admin panel \u2014 powered by APInex.",
+"kw": "gh:apinex",
+"url": "https://github.com/Apinex-AI/APInexGate"
+},
+{
+"source": "github",
+"repo": "Apinex-AI/APInex-CLI",
+"stars": 47,
+"lang": "JavaScript",
+"desc": "AI coding agent for your terminal \u2014 inspect code, edit files, and run tests through APInex. Browser sign-in, interactive TUI, and Unix pipes",
+"kw": "gh:apinex",
+"url": "https://github.com/Apinex-AI/APInex-CLI"
+},
+{
+"source": "github",
+"repo": "kovalevdmv/1CRestAPINextJSGenCode",
+"stars": 42,
+"lang": null,
+"desc": "\u041e\u0431\u0440\u0430\u0431\u043e\u0442\u043a\u0430 \u043a\u043e\u0442\u043e\u0440\u0430\u044f \u043c\u043e\u0436\u0435\u0442 \u0441\u0438\u043b\u044c\u043d\u043e \u0443\u0441\u043a\u043e\u0440\u0438\u0442\u044c \u043f\u0440\u043e\u0446\u0435\u0441\u0441 \u0440\u0430\u0437\u0440\u0430\u0431\u043e\u0442\u043a\u0438 web \u0438\u043d\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 \u0441 \u043f\u0440\u0438\u043c\u0435\u043d\u0435\u043d\u0438\u0435\u043c web \u0442\u0435\u0445\u043d\u043e\u043b\u043e\u0433\u0438\u0439 (React/NextJS) \u0437\u0430 \u0441\u0447\u0435\u0442 \u0430\u0432\u0442\u043e\u043c\u0430\u0442\u0438\u0447\u0435\u0441\u043a\u043e\u0439",
+"kw": "gh:apinex",
+"url": "https://github.com/kovalevdmv/1CRestAPINextJSGenCode"
+},
+{
+"source": "github",
+"repo": "uhsr/AgentNftEngineAPINext",
+"stars": 10,
+"lang": "Rust",
+"desc": "This repository houses a Solidity-based NFT contract leveraging Merkle tree proofs for efficient whitelisting and gas-optimized minting, inc",
+"kw": "gh:apinex",
+"url": "https://github.com/uhsr/AgentNftEngineAPINext"
+},
+{
+"source": "github",
+"repo": "Apinex-AI/hermes-provider-apinex",
+"stars": 5,
+"lang": "Python",
+"desc": "APInex model-provider plugin for Hermes Agent (Claude native Anthropic Messages API + OpenAI-compatible gateway)",
+"kw": "gh:apinex",
+"url": "https://github.com/Apinex-AI/hermes-provider-apinex"
+},
+{
+"source": "github",
+"repo": "whr884657/apinexus",
+"stars": 4,
+"lang": "PHP",
+"desc": "ApiNexus - \u591a\u529f\u80fdAPI\u805a\u5408\u7ba1\u7406\u5e73\u53f0\uff0c\u652f\u6301\u591a\u901a\u9053\u8f6e\u8be2\u3001\u8d1f\u8f7d\u5747\u8861\u3001Redis\u7f13\u5b58\u3001AI\u6587\u6863\u751f\u6210\u7b49\u7279\u6027",
+"kw": "gh:apinex",
+"url": "https://github.com/whr884657/apinexus"
+},
+{
+"source": "github",
+"repo": "uhsr/NftMetadataIndexerAPINext",
+"stars": 2,
+"lang": null,
+"desc": "This repository hosts a generative NFT project utilizing on-chain SVG rendering and a Merkle tree-based allowlist for gas-efficient minting,",
+"kw": "gh:apinex",
+"url": "https://github.com/uhsr/NftMetadataIndexerAPINext"
+},
+{
+"source": "github",
+"repo": "EmmanuelSanchezHernandez/APINextU",
+"stars": 1,
+"lang": "JavaScript",
+"desc": "",
+"kw": "gh:apinex",
+"url": "https://github.com/EmmanuelSanchezHernandez/APINextU"
+},
+{
+"source": "github",
+"repo": "vixelai/APInexGate-Redesign",
+"stars": 1,
+"lang": "TypeScript",
+"desc": "",
+"kw": "gh:apinex",
+"url": "https://github.com/vixelai/APInexGate-Redesign"
+},
+{
+"source": "github",
+"repo": "DouglasMarcal10/APINEXTSTAGE",
+"stars": 1,
+"lang": null,
+"desc": "",
+"kw": "gh:apinex",
+"url": "https://github.com/DouglasMarcal10/APINEXTSTAGE"
+},
+{
+"source": "github",
+"repo": "cheaper-inference/OmniCopilot",
+"stars": 243,
+"lang": "TypeScript",
+"desc": "OmniRoute by Cheaper Inference. Created by Diego Souza. Unified AI router, MIT, self-hosted, free.",
+"kw": "gh:omniroute",
+"url": "https://github.com/cheaper-inference/OmniCopilot"
+},
+{
+"source": "github",
+"repo": "diegosouzapw/OmniGlyph",
+"stars": 198,
+"lang": "TypeScript",
+"desc": "Cut your Claude bill 59\u201370% by rendering bulky LLM context as dense PNG pages \u2014 100% read accuracy, exact per-provider billing math (Anthrop",
+"kw": "gh:omniroute",
+"url": "https://github.com/diegosouzapw/OmniGlyph"
+},
+{
+"source": "github",
+"repo": "kolevans/FreeClaudeCode",
+"stars": 150,
+"lang": "JavaScript",
+"desc": "Free Claude Code stack in one UI - OmniRoute + Kiro + models + launch",
+"kw": "gh:omniroute",
+"url": "https://github.com/kolevans/FreeClaudeCode"
+},
+{
+"source": "github",
+"repo": "mongodb-js/mongodb-mcp-server",
+"stars": 1175,
+"lang": "TypeScript",
+"desc": "A Model Context Protocol server to connect to MongoDB databases and MongoDB Atlas Clusters.",
+"kw": "gh:mongodb mcp",
+"url": "https://github.com/mongodb-js/mongodb-mcp-server"
+},
+{
+"source": "github",
+"repo": "Anarkh-Lee/universal-db-mcp",
+"stars": 941,
+"lang": "TypeScript",
+"desc": "\u901a\u7528\u6570\u636e\u5e93 MCP \u8fde\u63a5\u5668\uff1a\u652f\u6301 MySQL\u3001PostgreSQL\u3001Oracle\u3001MongoDB \u7b49 17 \u79cd\u6570\u636e\u5e93\uff0c\u652f\u6301 Claude Desktop\u3001Cursor\u3001Windsurf\u3001VS Code\u3001ChatGPT \u7b49 50+ \u5e73\u53f0\uff0c\u7528\u81ea\u7136\u8bed\u8a00\u67e5\u8be2\u548c\u5206\u6790\u6570\u636e",
+"kw": "gh:mongodb mcp",
+"url": "https://github.com/Anarkh-Lee/universal-db-mcp"
+},
+{
+"source": "github",
+"repo": "Env-Kit/envkit-releases",
+"stars": 747,
+"lang": "Python",
+"desc": "EnvKit 1.0: free local development environment for Windows, macOS and Linux. nginx/Apache/Caddy, multiple PHP versions, MySQL/MariaDB, Postg",
+"kw": "gh:mongodb mcp",
+"url": "https://github.com/Env-Kit/envkit-releases"
+},
+{
+"source": "github",
+"repo": "kiliczsh/mcp-mongo-server",
+"stars": 282,
+"lang": "TypeScript",
+"desc": "A Model Context Protocol Server for MongoDB",
+"kw": "gh:mongodb mcp",
+"url": "https://github.com/kiliczsh/mcp-mongo-server"
+},
+{
+"source": "github",
+"repo": "furey/mongodb-lens",
+"stars": 207,
+"lang": "JavaScript",
+"desc": "\ud83c\udf43\ud83d\udd0e MongoDB Lens: Full Featured MCP Server for MongoDB Databases",
+"kw": "gh:mongodb mcp",
+"url": "https://github.com/furey/mongodb-lens"
+},
+{
+"source": "github",
+"repo": "iolufemi/Express-REST-API-and-MCP-Server-Framework",
+"stars": 149,
+"lang": "TypeScript",
+"desc": "Express REST API and MCP Server Framework is a comprehensive development framework for building RESTful APIs and MCP servers with Express.js",
+"kw": "gh:mongodb mcp",
+"url": "https://github.com/iolufemi/Express-REST-API-and-MCP-Server-Framework"
+},
+{
+"source": "github",
+"repo": "skanga/DBchat",
+"stars": 95,
+"lang": "HTML",
+"desc": "A powerful MCP server that lets you have natural language conversations with your database. Ask it to do complex analysis, generate beautifu",
+"kw": "gh:mongodb mcp",
+"url": "https://github.com/skanga/DBchat"
+},
+{
+"source": "github",
+"repo": "giancarloerra/JanuScope",
+"stars": 33,
+"lang": "TypeScript",
+"desc": "Local-first MCP policy proxy. Tool-block, SQL-mutation gate, PII redact, audit, rate-limit, OpenTelemetry, vault secrets, first-use quaranti",
+"kw": "gh:mongodb mcp",
+"url": "https://github.com/giancarloerra/JanuScope"
+},
+{
+"source": "github",
+"repo": "hoangsonww/WealthWise-Finance-Tracker",
+"stars": 31,
+"lang": "TypeScript",
+"desc": "A full-stack personal finance manager powered by Agentic AI, MCP, Next.js, Express, MongoDB, and a TypeScript Turborepo. Track accounts, tra",
+"kw": "gh:mongodb mcp",
+"url": "https://github.com/hoangsonww/WealthWise-Finance-Tracker"
+},
+{
+"source": "github",
+"repo": "stablyai/orca",
+"stars": 201565,
+"lang": "TypeScript",
+"desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote r",
+"kw": "gh:claude code",
+"url": "https://github.com/stablyai/orca"
+},
+{
+"source": "github",
+"repo": "Graphify-Labs/graphify",
+"stars": 163496,
+"lang": "Python",
+"desc": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Curso",
+"kw": "gh:claude code",
+"url": "https://github.com/Graphify-Labs/graphify"
+},
+{
+"source": "github",
+"repo": "farion1231/cc-switch",
+"stars": 162961,
+"lang": "Rust",
+"desc": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
+"kw": "gh:claude code",
+"url": "https://github.com/farion1231/cc-switch"
+},
+{
+"source": "github",
+"repo": "anthropics/claude-code",
+"stars": 159999,
+"lang": "TypeScript",
+"desc": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine",
+"kw": "gh:claude code",
+"url": "https://github.com/anthropics/claude-code"
+},
+{
+"source": "github",
+"repo": "garrytan/gstack",
+"stars": 145241,
+"lang": "TypeScript",
+"desc": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and ot",
+"kw": "gh:claude code",
+"url": "https://github.com/garrytan/gstack"
+},
+{
+"source": "github",
+"repo": "thedotmack/claude-mem",
+"stars": 123697,
+"lang": "TypeScript",
+"desc": "Persistent Context Across Sessions for Every Agent \u2013  Captures everything your agent does during sessions, compresses it with AI, and inject",
+"kw": "gh:claude code",
+"url": "https://github.com/thedotmack/claude-mem"
+},
+{
+"source": "github",
+"repo": "tt-a1i/archify",
+"stars": 112956,
+"lang": "JavaScript",
+"desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and P",
+"kw": "gh:claude code",
+"url": "https://github.com/tt-a1i/archify"
+},
+{
+"source": "github-trending",
+"repo": "1jehuang/jcode",
+"stars": null,
+"lang": null,
+"desc": "GitHub trending today",
+"kw": "trending",
+"url": "https://github.com/1jehuang/jcode"
+},
+{
+"source": "github-trending",
+"repo": "HKUDS/Vibe-Trading",
+"stars": null,
+"lang": null,
+"desc": "GitHub trending today",
+"kw": "trending",
+"url": "https://github.com/HKUDS/Vibe-Trading"
+},
+{
+"source": "github-trending",
+"repo": "HiveForensics-AI/knolo-core",
+"stars": null,
+"lang": null,
+"desc": "GitHub trending today",
+"kw": "trending",
+"url": "https://github.com/HiveForensics-AI/knolo-core"
+},
+{
+"source": "github-trending",
+"repo": "HuskerMinion/techo5",
+"stars": null,
+"lang": null,
+"desc": "GitHub trending today",
+"kw": "trending",
+"url": "https://github.com/HuskerMinion/techo5"
+},
+{
+"source": "github-trending",
+"repo": "Leonxlnx/cinetic",
+"stars": null,
+"lang": null,
+"desc": "GitHub trending today",
+"kw": "trending",
+"url": "https://github.com/Leonxlnx/cinetic"
+},
+{
+"source": "github-trending",
+"repo": "MengTo/Skills",
+"stars": null,
+"lang": null,
+"desc": "GitHub trending today",
+"kw": "trending",
+"url": "https://github.com/MengTo/Skills"
+},
+{
+"source": "github-trending",
+"repo": "NVIDIA/garak",
+"stars": null,
+"lang": null,
+"desc": "GitHub trending today",
+"kw": "trending",
+"url": "https://github.com/NVIDIA/garak"
+},
+{
+"source": "github-trending",
+"repo": "ZhuLinsen/daily_stock_analysis",
+"stars": null,
+"lang": null,
+"desc": "GitHub trending today",
+"kw": "trending",
+"url": "https://github.com/ZhuLinsen/daily_stock_analysis"
+},
+{
+"source": "github-trending",
+"repo": "affaan-m/ECC",
+"stars": null,
+"lang": null,
+"desc": "GitHub trending today",
+"kw": "trending",
+"url": "https://github.com/affaan-m/ECC"
+},
+{
+"source": "github-trending",
+"repo": "apps/devin-ai-integration",
+"stars": null,
+"lang": null,
+"desc": "GitHub trending today",
+"kw": "trending",
+"url": "https://github.com/apps/devin-ai-integration"
+},
+{
+"source": "github-trending",
+"repo": "apps/gh-actions-token-retriever-public",
+"stars": null,
+"lang": null,
+"desc": "GitHub trending today",
+"kw": "trending",
+"url": "https://github.com/apps/gh-actions-token-retriever-public"
+},
+{
+"source": "github-trending",
+"repo": "apps/github-actions",
+"stars": null,
+"lang": null,
+"desc": "GitHub trending today",
+"kw": "trending",
+"url": "https://github.com/apps/github-actions"
+},
+{
+"source": "github-trending",
+"repo": "debpalash/VoiceStudio",
+"stars": null,
+"lang": null,
+"desc": "GitHub trending today",
+"kw": "trending",
+"url": "https://github.com/debpalash/VoiceStudio"
+},
+{
+"source": "github-trending",
+"repo": "deepseek-ai/3FS",
+"stars": null,
+"lang": null,
+"desc": "GitHub trending today",
+"kw": "trending",
+"url": "https://github.com/deepseek-ai/3FS"
+},
+{
+"source": "github-trending",
+"repo": "fastrepl/anarlog",
+"stars": null,
+"lang": null,
+"desc": "GitHub trending today",
+"kw": "trending",
+"url": "https://github.com/fastrepl/anarlog"
+},
+{
+"source": "github-trending",
+"repo": "google/GNM",
+"stars": null,
+"lang": null,
+"desc": "GitHub trending today",
+"kw": "trending",
+"url": "https://github.com/google/GNM"
+},
+{
+"source": "github-trending",
+"repo": "openhackai/OpenHack",
+"stars": null,
+"lang": null,
+"desc": "GitHub trending today",
+"kw": "trending",
+"url": "https://github.com/openhackai/OpenHack"
+},
+{
+"source": "github-trending",
+"repo": "scenario-labs/skills",
+"stars": null,
+"lang": null,
+"desc": "GitHub trending today",
+"kw": "trending",
+"url": "https://github.com/scenario-labs/skills"
+},
+{
+"source": "github-trending",
+"repo": "sickn33/agentic-awesome-skills",
+"stars": null,
+"lang": null,
+"desc": "GitHub trending today",
+"kw": "trending",
+"url": "https://github.com/sickn33/agentic-awesome-skills"
+},
+{
+"source": "gitlab",
+"repo": "tesperam/tesperam",
+"stars": 3,
+"lang": null,
+"desc": "T'esperam for Mac, iPhone and iPad: see what your coding agents (Claude Code, Codex) are waiting for, and answer from anywhere. Apps, the te",
+"kw": "gl:mcp server",
+"url": "https://gitlab.com/tesperam/tesperam"
+},
+{
+"source": "gitlab",
+"repo": "badinteger/neodymium",
+"stars": 2,
+"lang": null,
+"desc": "A dedicated server for MCPE 1.1 with plugins support",
+"kw": "gl:mcp server",
+"url": "https://gitlab.com/badinteger/neodymium"
+},
+{
+"source": "gitlab",
+"repo": "aa22396584/chatgpt-dot-cli",
+"stars": 2,
+"lang": null,
+"desc": "Unofficial CLI and MCP server for your ChatGPT Your dot: read status and messages, send only on explicit command. Not affiliated with OpenAI",
+"kw": "gl:mcp server",
+"url": "https://gitlab.com/aa22396584/chatgpt-dot-cli"
+},
+{
+"source": "gitlab",
+"repo": "revanalex/wikidata-google-knowledge-mcp",
+"stars": 2,
+"lang": null,
+"desc": "MCP server and CLI for bounded Wikidata search, optional Google Knowledge Graph cross-checks and deterministic entity resolution for AI agen",
+"kw": "gl:mcp server",
+"url": "https://gitlab.com/revanalex/wikidata-google-knowledge-mcp"
+},
+{
+"source": "gitlab",
+"repo": "korolariya2/neurext",
+"stars": 2,
+"lang": null,
+"desc": "Bridge between opencode and browser AI providers (Kimi, Gemini, DeepSeek): Chrome extension + MCP server over WebSocket",
+"kw": "gl:mcp server",
+"url": "https://gitlab.com/korolariya2/neurext"
+},
+{
+"source": "gitlab",
+"repo": "integrated-semantics/flexible-graphrag",
+"stars": 2,
+"lang": null,
+"desc": "Flexible GraphRAG: Python, LlamaIndex (LangChain also coming) Docker Compose: 8 Property Graph dbs, 3 RDF graph dbs, 10 Vector dbs, OpenSear",
+"kw": "gl:mcp server",
+"url": "https://gitlab.com/integrated-semantics/flexible-graphrag"
+},
+{
+"source": "gitlab",
+"repo": "ThomasTartrau/mcp-rtk",
+"stars": 2,
+"lang": null,
+"desc": "Token-optimizing MCP proxy - sits between Claude and any MCP server, compressing tool responses by 60-90% through an 8-stage filter pipeline",
+"kw": "gl:mcp server",
+"url": "https://gitlab.com/ThomasTartrau/mcp-rtk"
+},
+{
+"source": "gitlab",
+"repo": "cabalbl4/madcat",
+"stars": 2,
+"lang": null,
+"desc": "Persistent vector memory for AI agents with decay and priority, wrapped in MCP server.",
+"kw": "gl:mcp server",
+"url": "https://gitlab.com/cabalbl4/madcat"
+},
+{
+"source": "gitlab",
+"repo": "universalamateur1/reclaim-mcp-server",
+"stars": 2,
+"lang": null,
+"desc": "UNOFFICIAL & UNAFFILIATED \u2013 Not endorsed by Reclaim.ai. MCP server enabling Claude and GitLab Duo to manage Reclaim.ai tasks, habits, calend",
+"kw": "gl:mcp server",
+"url": "https://gitlab.com/universalamateur1/reclaim-mcp-server"
+},
+{
+"source": "gitlab",
+"repo": "dinesh04sdk/sitegate",
+"stars": 1,
+"lang": null,
+"desc": "SiteGate: a pre-installation hold point that asks for proof. MCP server + mobile field app for checking equipment against project records. K",
+"kw": "gl:mcp server",
+"url": "https://gitlab.com/dinesh04sdk/sitegate"
+},
+{
+"source": "gitlab",
+"repo": "secrist24/shiftbox-plugin",
+"stars": 1,
+"lang": null,
+"desc": "Official Antigravity plugin for Shiftbox \u2014 portable software factory skills (wayfinder, to-spec, to-tickets, merge-risk, ui-verification) an",
+"kw": "gl:mcp server",
+"url": "https://gitlab.com/secrist24/shiftbox-plugin"
+},
+{
+"source": "gitlab",
+"repo": "souch/SMP",
+"stars": 34,
+"lang": null,
+"desc": "SicMu Player for android",
+"kw": "gl:android player",
+"url": "https://gitlab.com/souch/SMP"
+},
+{
+"source": "gitlab",
+"repo": "moneytoo/Player",
+"stars": 8,
+"lang": null,
+"desc": "Simple and lightweight, yet polished and powerful Android video player based on ExoPlayer",
+"kw": "gl:android player",
+"url": "https://gitlab.com/moneytoo/Player"
+},
+{
+"source": "gitlab",
+"repo": "ferreum/PulseDroid",
+"stars": 8,
+"lang": null,
+"desc": "Android network audio player.",
+"kw": "gl:android player",
+"url": "https://gitlab.com/ferreum/PulseDroid"
+},
+{
+"source": "gitlab",
+"repo": "AndreasK/mediascanner",
+"stars": 7,
+"lang": null,
+"desc": "Android program to gather local audio files in a database, auxiliary to my music players",
+"kw": "gl:android player",
+"url": "https://gitlab.com/AndreasK/mediascanner"
+},
+{
+"source": "gitlab",
+"repo": "perita/mlrl",
+"stars": 4,
+"lang": null,
+"desc": "Roguelike game made with libGDX for Android, Destkop, and HTML5 in where players have to complete a 50-level depth procedurally generated du",
+"kw": "gl:android player",
+"url": "https://gitlab.com/perita/mlrl"
+},
+{
+"source": "gitlab",
+"repo": "ivankanis/foldio-android",
+"stars": 3,
+"lang": null,
+"desc": "An Android music player that treats folders as playlists.",
+"kw": "gl:android player",
+"url": "https://gitlab.com/ivankanis/foldio-android"
+},
+{
+"source": "gitlab",
+"repo": "pdg2019/mobilegame",
+"stars": 3,
+"lang": null,
+"desc": "Our project is a small casual android puzzle game where the player has to guide lasers to their goal using multiple tools such as mirrors, p",
+"kw": "gl:android player",
+"url": "https://gitlab.com/pdg2019/mobilegame"
+},
+{
+"source": "gitlab",
+"repo": "pythongiant/Musick_android",
+"stars": 2,
+"lang": null,
+"desc": "Basic Music Player for android [ in Development]",
+"kw": "gl:android player",
+"url": "https://gitlab.com/pythongiant/Musick_android"
+},
+{
+"source": "gitlab",
+"repo": "Shanggosteen/sonorus",
+"stars": 1,
+"lang": null,
+"desc": "Your Spotify playlists as a music library you own: offline Android music player with a vinyl look, plus a Linux app that syncs with it over ",
+"kw": "gl:android player",
+"url": "https://gitlab.com/Shanggosteen/sonorus"
+},
+{
+"source": "gitlab",
+"repo": "leestripp/baboonbeat",
+"stars": 1,
+"lang": null,
+"desc": "A fast, walk-first podcast, audiobook and music player for Android.\r\nOne app for the whole long-walk audio diet: subscribe to any podcast by",
+"kw": "gl:android player",
+"url": "https://gitlab.com/leestripp/baboonbeat"
+},
+{
+"source": "gitlab",
+"repo": "frogco-oss/frogbox-player",
+"stars": 1,
+"lang": null,
+"desc": "Frogbox embeddable video player SDKs (iOS, Android, React Native) wrapping a single HLS embed page.",
+"kw": "gl:android player",
+"url": "https://gitlab.com/frogco-oss/frogbox-player"
+},
+{
+"source": "gitlab",
+"repo": "miguelython/cascada",
+"stars": 1,
+"lang": null,
+"desc": "It is turn based game between two players where try to collect 9 marbles to win before the other player.\r\n\r\nThey will pick a color and selec",
+"kw": "gl:android player",
+"url": "https://gitlab.com/miguelython/cascada"
+},
+{
+"source": "gitlab",
+"repo": "SamueleSaviano/superscaleleaderboard",
+"stars": 1,
+"lang": null,
+"desc": "SuperScale Unity Assignment\r\n\r\nThe goal of the assignment is to create a Unity project for an Android game. Upon start, a Loading screen is ",
+"kw": "gl:android player",
+"url": "https://gitlab.com/SamueleSaviano/superscaleleaderboard"
+},
+{
+"source": "gitlab",
+"repo": "ibaoger/ijkplayer",
+"stars": 1,
+"lang": null,
+"desc": "Android/iOS video player based on FFmpeg n3.4, with MediaCodec, VideoToolbox support.",
+"kw": "gl:android player",
+"url": "https://gitlab.com/ibaoger/ijkplayer"
+},
+{
+"source": "gitlab",
+"repo": "Ykev/music-player",
+"stars": 1,
+"lang": null,
+"desc": "this project is a music player app for android written in Android Studio. \r\nI'm doing this project in order to learn Java while learning ano",
+"kw": "gl:android player",
+"url": "https://gitlab.com/Ykev/music-player"
+},
+{
+"source": "gitlab",
+"repo": "datazoom/mobile-android-group/gold_collector_android_native",
+"stars": 1,
+"lang": null,
+"desc": "DataZoom Gold Collector for Android mobile players",
+"kw": "gl:android player",
+"url": "https://gitlab.com/datazoom/mobile-android-group/gold_collector_android_native"
+},
+{
+"source": "gitlab",
+"repo": "millejanos31/mc-server-tracker",
+"stars": 1,
+"lang": null,
+"desc": "Minecraft server tracking Android application.\r\nMain features: \r\n- Notification when selected player/players are online and many more;\r\n- Co",
+"kw": "gl:android player",
+"url": "https://gitlab.com/millejanos31/mc-server-tracker"
+},
+{
+"source": "gitlab",
+"repo": "Nico.cordova/party-game-android",
+"stars": 1,
+"lang": null,
+"desc": "A Mparty-esk game for android so you can play with your phone and up to 8 players",
+"kw": "gl:android player",
+"url": "https://gitlab.com/Nico.cordova/party-game-android"
+},
+{
+"source": "gitlab",
+"repo": "kennbroorg/iKy",
+"stars": 126,
+"lang": null,
+"desc": "OSINT Project. Collect information from a mail. Gather. Profile. Timeline.",
+"kw": "gl:osint",
+"url": "https://gitlab.com/kennbroorg/iKy"
+},
+{
+"source": "gitlab",
+"repo": "illwill/skiptracer",
+"stars": 48,
+"lang": null,
+"desc": "OSINT python webscaping framework",
+"kw": "gl:osint",
+"url": "https://gitlab.com/illwill/skiptracer"
+},
+{
+"source": "gitlab",
+"repo": "gitlab-com/gl-security/security-operations/redteam/redteam-public/tools/token-hunter",
+"stars": 41,
+"lang": null,
+"desc": "Gather OSINT from GitLab groups and group members.  Inspect GitLab assets like snippets, issues, and comments/discussions for sensitive info",
+"kw": "gl:osint",
+"url": "https://gitlab.com/gitlab-com/gl-security/security-operations/redteam/redteam-public/tools/token-hunter"
+},
+{
+"source": "gitlab",
+"repo": "bigbodycobain/Shadowbroker",
+"stars": 19,
+"lang": null,
+"desc": "Real-time global intelligence map. 60+ live OSINT feeds. Self-hosted. No accounts. No logging.",
+"kw": "gl:osint",
+"url": "https://gitlab.com/bigbodycobain/Shadowbroker"
+},
+{
+"source": "gitlab",
+"repo": "dhiksec/tryhackme",
+"stars": 8,
+"lang": null,
+"desc": "## Topic\r\n\r\n- Pentesting\r\n- OSINT\r\n  - Introduction to Research\r\n- Linux\r\n  - Linux Fundamentals\r\n  - Linux Privilage Escalation\r\n  - Linux ",
+"kw": "gl:osint",
+"url": "https://gitlab.com/dhiksec/tryhackme"
+},
+{
+"source": "gitlab",
+"repo": "cyb_detective/osint_stuff_tool_collection",
+"stars": 7,
+"lang": null,
+"desc": "A collection of several hundred online tools for OSINT",
+"kw": "gl:osint",
+"url": "https://gitlab.com/cyb_detective/osint_stuff_tool_collection"
+},
+{
+"source": "gitlab",
+"repo": "Pxmme/stalker",
+"stars": 7,
+"lang": null,
+"desc": "OSINT tool for automated scanning of social networks and other websites, using a single nickname.",
+"kw": "gl:osint",
+"url": "https://gitlab.com/Pxmme/stalker"
+},
+{
+"source": "gitlab",
+"repo": "anezatra-katedram/amera",
+"stars": 5,
+"lang": null,
+"desc": "",
+"kw": "gl:osint",
+"url": "https://gitlab.com/anezatra-katedram/amera"
+},
+{
+"source": "gitlab",
+"repo": "tzkuat/Ressources",
+"stars": 5,
+"lang": null,
+"desc": "A list of several resources on different areas such as Security, OSINT, etc. This list is composed of tools that I use or have used and is n",
+"kw": "gl:osint",
+"url": "https://gitlab.com/tzkuat/Ressources"
+},
+{
+"source": "gitlab",
+"repo": "illwill/osint",
+"stars": 3,
+"lang": null,
+"desc": "Scripts to help OSINT",
+"kw": "gl:osint",
+"url": "https://gitlab.com/illwill/osint"
+},
+{
+"source": "gitlab",
+"repo": "bsi-dls/piposint",
+"stars": 2,
+"lang": null,
+"desc": "",
+"kw": "gl:osint",
+"url": "https://gitlab.com/bsi-dls/piposint"
+},
+{
+"source": "gitlab",
+"repo": "Drakul0g/treinamento-osint",
+"stars": 2,
+"lang": null,
+"desc": "Links do m\u00f3dulo extra do treinamento de investiga\u00e7\u00e3o OSINT",
+"kw": "gl:osint",
+"url": "https://gitlab.com/Drakul0g/treinamento-osint"
+},
+{
+"source": "gitlab",
+"repo": "xanio/awesome-osint",
+"stars": 2,
+"lang": null,
+"desc": ":scream: A curated list of amazingly awesome OSINT",
+"kw": "gl:osint",
+"url": "https://gitlab.com/xanio/awesome-osint"
+},
+{
+"source": "gitlab",
+"repo": "deadroot/osint_tools",
+"stars": 2,
+"lang": null,
+"desc": "",
+"kw": "gl:osint",
+"url": "https://gitlab.com/deadroot/osint_tools"
+},
+{
+"source": "gitlab",
+"repo": "s_r_e_e_r_a_j/NetSpecter",
+"stars": 1,
+"lang": null,
+"desc": "NetSpecter is a lightweight yet powerful asynchronous OSINT and reconnaissance engine built in Python.",
+"kw": "gl:osint",
+"url": "https://gitlab.com/s_r_e_e_r_a_j/NetSpecter"
+},
+{
+"source": "gitlab",
+"repo": "s_r_e_e_r_a_j/WebExtractor",
+"stars": 1,
+"lang": null,
+"desc": "WebExtractor is a powerful OSINT and ethical hacking tool developed in Python. It is used to extract email addresses, phone numbers, and lin",
+"kw": "gl:osint",
+"url": "https://gitlab.com/s_r_e_e_r_a_j/WebExtractor"
+},
+{
+"source": "gitlab",
+"repo": "s_r_e_e_r_a_j/WebSift",
+"stars": 1,
+"lang": null,
+"desc": "WebSift is an OSINT ethical hacking tool designed to scrape and extract emails, phone numbers, and social media links or other URLs from web",
+"kw": "gl:osint",
+"url": "https://gitlab.com/s_r_e_e_r_a_j/WebSift"
+},
+{
+"source": "gitlab",
+"repo": "s_r_e_e_r_a_j/IPAnalyzer",
+"stars": 1,
+"lang": null,
+"desc": "IPAnalyzer is an IP Address Tracker OSINT ethical hacking tool built for Linux distributions, designed to gather detailed information about ",
+"kw": "gl:osint",
+"url": "https://gitlab.com/s_r_e_e_r_a_j/IPAnalyzer"
+},
+{
+"source": "gitlab",
+"repo": "ThemeHackers/gitxray",
+"stars": 1,
+"lang": null,
+"desc": "A multifaceted security tool which leverages Public GitHub REST APIs for OSINT, Forensics, Pentesting and more.",
+"kw": "gl:osint",
+"url": "https://gitlab.com/ThemeHackers/gitxray"
+},
+{
+"source": "gitlab",
+"repo": "CRUSVEDER/OSINT",
+"stars": 1,
+"lang": null,
+"desc": "Collections of tools and methods created to aid in OSINT collection",
+"kw": "gl:osint",
+"url": "https://gitlab.com/CRUSVEDER/OSINT"
+},
+{
+"source": "gitlab",
+"repo": "openconnect/ocserv",
+"stars": 373,
+"lang": null,
+"desc": "Engine for secure and scalable VPN infrastructure https://ocserv.openconnect-vpn.net",
+"kw": "gl:vpn",
+"url": "https://gitlab.com/openconnect/ocserv"
+},
+{
+"source": "gitlab",
+"repo": "Monsterovich/lanemu",
+"stars": 88,
+"lang": null,
+"desc": "Server-less (decentralized) Virtual Private Network (Open-source alternative to Hamachi, Radmin, ZeroTier, etc.)",
+"kw": "gl:vpn",
+"url": "https://gitlab.com/Monsterovich/lanemu"
+},
+{
+"source": "gitlab",
+"repo": "igareck/vpn-configs-for-russia",
+"stars": 44,
+"lang": null,
+"desc": "",
+"kw": "gl:vpn",
+"url": "https://gitlab.com/igareck/vpn-configs-for-russia"
+},
+{
+"source": "gitlab",
+"repo": "andiodine/andiodine",
+"stars": 38,
+"lang": null,
+"desc": "Android VPN over DNS (no root required)",
+"kw": "gl:vpn",
+"url": "https://gitlab.com/andiodine/andiodine"
+},
+{
+"source": "gitlab",
+"repo": "AirVPN/hummingbird",
+"stars": 32,
+"lang": null,
+"desc": "Repository is now archived. Hummingbird new repository is now included in the AirVPN Suite. ",
+"kw": "gl:vpn",
+"url": "https://gitlab.com/AirVPN/hummingbird"
+},
+{
+"source": "gitlab",
+"repo": "openconnect/ics-openconnect",
+"stars": 32,
+"lang": null,
+"desc": "Android UI for OpenConnect VPN client",
+"kw": "gl:vpn",
+"url": "https://gitlab.com/openconnect/ics-openconnect"
+},
+{
+"source": "gitlab",
+"repo": "cpvpn/cpyvpn",
+"stars": 30,
+"lang": null,
+"desc": "",
+"kw": "gl:vpn",
+"url": "https://gitlab.com/cpvpn/cpyvpn"
+},
+{
+"source": "gitlab",
+"repo": "xavki/infrastructure-cloud-infomaniak",
+"stars": 26,
+"lang": null,
+"desc": "Full cloud infrastructure on Infomaniak Public Cloud: Terraform, OpenStack CLI, networking, VPN, Kubernetes, Helm, Prometheus monitoring. Xa",
+"kw": "gl:vpn",
+"url": "https://gitlab.com/xavki/infrastructure-cloud-infomaniak"
+},
+{
+"source": "gitlab",
+"repo": "Nooblord/luci-app-unlocker",
+"stars": 25,
+"lang": null,
+"desc": "OpenWRT LuCI module for controlling various proxy|vpn services.\r\nTweaks IPTables settings to proxy only blocked traffic.",
+"kw": "gl:vpn",
+"url": "https://gitlab.com/Nooblord/luci-app-unlocker"
+},
+{
+"source": "gitlab",
+"repo": "openconnect/vpnc-scripts",
+"stars": 25,
+"lang": null,
+"desc": "Connect scripts for use with vpnc and openconnect (and similar clients)",
+"kw": "gl:vpn",
+"url": "https://gitlab.com/openconnect/vpnc-scripts"
+},
+{
+"source": "gitlab",
+"repo": "CalyxOS/bitmask_android",
+"stars": 18,
+"lang": null,
+"desc": "CalyxVPN - https://f-droid.org/en/packages/org.calyxinstitute.vpn/\r\n\r\nForked from https://0xacab.org/leap/bitmask_android",
+"kw": "gl:vpn",
+"url": "https://gitlab.com/CalyxOS/bitmask_android"
+},
+{
+"source": "gitlab",
+"repo": "sstp-project/sstp-client",
+"stars": 17,
+"lang": null,
+"desc": "A client implementation of Secure Socket Tunneling Protocol (SSTP) for Linux / Mac OS-X that allows remote access via SSTP VPN to Microsoft ",
+"kw": "gl:vpn",
+"url": "https://gitlab.com/sstp-project/sstp-client"
+},
+{
+"source": "gitlab",
+"repo": "gsliepen/tinc",
+"stars": 16,
+"lang": null,
+"desc": "a VPN daemon",
+"kw": "gl:vpn",
+"url": "https://gitlab.com/gsliepen/tinc"
+},
+{
+"source": "gitlab",
+"repo": "adihrustic/WireGuard-Wrapper",
+"stars": 16,
+"lang": null,
+"desc": "Simple wrapper that makes WireGuard easier to use with VPN providers.",
+"kw": "gl:vpn",
+"url": "https://gitlab.com/adihrustic/WireGuard-Wrapper"
+},
+{
+"source": "gitlab",
+"repo": "cumulus-consulting/goldenturtle/dc_configs_vxlan_evpnsym",
+"stars": 15,
+"lang": null,
+"desc": "THIS PROJECTED IS DEPRECATED AND MARKED FOR MANUAL DELETION ON NOVEMBER 3, 2020.\r\n",
+"kw": "gl:vpn",
+"url": "https://gitlab.com/cumulus-consulting/goldenturtle/dc_configs_vxlan_evpnsym"
+},
+{
+"source": "gitlab",
+"repo": "openconnect/recipes",
+"stars": 14,
+"lang": null,
+"desc": "Recipes for openconnect VPN\r\nhttps://docs.openconnect-vpn.net/",
+"kw": "gl:vpn",
+"url": "https://gitlab.com/openconnect/recipes"
+},
+{
+"source": "gitlab",
+"repo": "ironfox-oss/IronFox",
+"stars": 415,
+"lang": null,
+"desc": "Private, secure, user first web browser for Android. https://ironfoxoss.org/",
+"kw": "gl:browser",
+"url": "https://gitlab.com/ironfox-oss/IronFox"
+},
+{
+"source": "gitlab",
+"repo": "librewolf-community/browser/linux",
+"stars": 299,
+"lang": null,
+"desc": "Flatpak, AppImage, Arch and other Linux builds of the LibreWolf browser.",
+"kw": "gl:browser",
+"url": "https://gitlab.com/librewolf-community/browser/linux"
+},
+{
+"source": "gitlab",
+"repo": "librewolf-community/browser/windows",
+"stars": 204,
+"lang": null,
+"desc": "/ [downloads](https://gitlab.com/librewolf-community/browser/bsys6/-/releases) / [issues](https://gitlab.com/librewolf-community/browser/win",
+"kw": "gl:browser",
+"url": "https://gitlab.com/librewolf-community/browser/windows"
+},
+{
+"source": "gitlab",
+"repo": "vgg/via-suite/via",
+"stars": 174,
+"lang": null,
+"desc": "VGG Image Annotator : a standalone image annotator application packaged as a single HTML file (< 400 KB) that runs on most modern web browse",
+"kw": "gl:browser",
+"url": "https://gitlab.com/vgg/via-suite/via"
+},
+{
+"source": "gitlab",
+"repo": "kornelski/babel-preset-php",
+"stars": 172,
+"lang": null,
+"desc": "Babel preset for converting PHP syntax to JavaScript. It can run subset of PHP in the browser or in Node.js. Expanding Atwood's Law.",
+"kw": "gl:browser",
+"url": "https://gitlab.com/kornelski/babel-preset-php"
+},
+{
+"source": "gitlab",
+"repo": "woob/woob",
+"stars": 151,
+"lang": null,
+"desc": "Web outside of Browsers (core, site modules and applications)",
+"kw": "gl:browser",
+"url": "https://gitlab.com/woob/woob"
+},
+{
+"source": "gitlab",
+"repo": "hsleisink/orb",
+"stars": 139,
+"lang": null,
+"desc": "Orb is a free and open source web desktop, which simulates a Windows-like desktop in a web browser. You can use it to access files on a serv",
+"kw": "gl:browser",
+"url": "https://gitlab.com/hsleisink/orb"
+},
+{
+"source": "gitlab",
+"repo": "divested-mobile/mull-fenix",
+"stars": 134,
+"lang": null,
+"desc": "Build scripts for a web browser built upon Mozilla technology",
+"kw": "gl:browser",
+"url": "https://gitlab.com/divested-mobile/mull-fenix"
+},
+{
+"source": "gitlab",
+"repo": "catamphetamine/read-excel-file",
+"stars": 83,
+"lang": null,
+"desc": "Read *.xlsx files in a browser or Node.js. Parse to JSON with a strict schema.\r\nhttps://catamphetamine.gitlab.io/read-excel-file",
+"kw": "gl:browser",
+"url": "https://gitlab.com/catamphetamine/read-excel-file"
+},
+{
+"source": "gitlab",
+"repo": "aupya/minimal",
+"stars": 75,
+"lang": null,
+"desc": "A browser extension to experience a minimal, less attention grabbing internet.",
+"kw": "gl:browser",
+"url": "https://gitlab.com/aupya/minimal"
+},
+{
+"source": "gitlab",
+"repo": "librewolf-community/browser/macos",
+"stars": 69,
+"lang": null,
+"desc": "The macOS issue tracker of LibreWolf. [source](https://gitlab.com/librewolf-community/browser/source) / [settings](https://gitlab.com/librew",
+"kw": "gl:browser",
+"url": "https://gitlab.com/librewolf-community/browser/macos"
+},
+{
+"source": "gitlab",
+"repo": "adblockinc/ext/adblockplus/adblockplus",
+"stars": 59,
+"lang": null,
+"desc": "# DEPRECATED\r\n\r\nThis project has been moved [here](https://gitlab.com/eyeo/extensions/extensions)\r\n\r\nAdblock Plus browser extension source c",
+"kw": "gl:browser",
+"url": "https://gitlab.com/adblockinc/ext/adblockplus/adblockplus"
+},
+{
+"source": "gitlab",
+"repo": "idotj/mastodon-embed-timeline",
+"stars": 56,
+"lang": null,
+"desc": "Displays a Mastodon timeline with posts embedded in your website. Very easy to setup, no dependencies, no trackers, cross-browser, WCAG comp",
+"kw": "gl:browser",
+"url": "https://gitlab.com/idotj/mastodon-embed-timeline"
+},
+{
+"source": "gitlab",
+"repo": "grublets/youtube-updater-for-pi-hole",
+"stars": 55,
+"lang": null,
+"desc": "Quick and dirty script that may help with YouTube ads. Run this as root in your Pi-hole and cron it.\r\nThis is not ideal and not as good as r",
+"kw": "gl:browser",
+"url": "https://gitlab.com/grublets/youtube-updater-for-pi-hole"
+},
+{
+"source": "gitlab",
+"repo": "catamphetamine/write-excel-file",
+"stars": 51,
+"lang": null,
+"desc": "Write simple *.xlsx files in a browser or Node.js\r\nhttps://catamphetamine.gitlab.io/write-excel-file",
+"kw": "gl:browser",
+"url": "https://gitlab.com/catamphetamine/write-excel-file"
+},
+{
+"source": "gitlab",
+"repo": "all-mangas-reader/all-mangas-reader-2",
+"stars": 49,
+"lang": null,
+"desc": "The best way to read mangas in your browser",
+"kw": "gl:browser",
+"url": "https://gitlab.com/all-mangas-reader/all-mangas-reader-2"
+},
+{
+"source": "gitlab",
+"repo": "rogs/yams",
+"stars": 54,
+"lang": null,
+"desc": "yams: Yet Another Media Server. My personal media server, easy to install in a bash script \r\n\r\nwebsite: https://yams.media\r\n\r\nThis repositor",
+"kw": "gl:media server",
+"url": "https://gitlab.com/rogs/yams"
+},
+{
+"source": "gitlab",
+"repo": "soapbox-pub/ditto-v1-deletion_scheduled-44055230",
+"stars": 35,
+"lang": null,
+"desc": "Ditto is a tiny but powerful social media server for the decentralized web. https://soapbox.pub/ditto/",
+"kw": "gl:media server",
+"url": "https://gitlab.com/soapbox-pub/ditto-v1-deletion_scheduled-44055230"
+},
+{
+"source": "gitlab",
+"repo": "kukoon/mediathek/media-server",
+"stars": 4,
+"lang": null,
+"desc": "The OpenSource Mediathek of Tomorrow. \r\nThe Backend-Server component which needs a PostgresSQL (or CockroachDB) and OvenMediaEngine Server",
+"kw": "gl:media server",
+"url": "https://gitlab.com/kukoon/mediathek/media-server"
+},
+{
+"source": "gitlab",
+"repo": "toertel/docker-image-logitech-media-server",
+"stars": 4,
+"lang": null,
+"desc": "This is a Docker image for running the Logitech Media Server package (aka SqueezeboxServer) on amd64 (aka x86_64), arm32v7 (e.g. Raspberry P",
+"kw": "gl:media server",
+"url": "https://gitlab.com/toertel/docker-image-logitech-media-server"
+},
+{
+"source": "gitlab",
+"repo": "derobert/mpv-volnorm",
+"stars": 4,
+"lang": null,
+"desc": "Client/server volume leveling script for [mpv](https://mpv.io/) using EBU R.128, intended for files stored on a media server and played from",
+"kw": "gl:media server",
+"url": "https://gitlab.com/derobert/mpv-volnorm"
+},
+{
+"source": "gitlab",
+"repo": "Daniel-KM/Omeka-S-module-IiifServer",
+"stars": 3,
+"lang": null,
+"desc": "IIIF Server is a module for Omeka S that adds the IIIF specifications to serve any images and medias.",
+"kw": "gl:media server",
+"url": "https://gitlab.com/Daniel-KM/Omeka-S-module-IiifServer"
+},
+{
+"source": "gitlab",
+"repo": "k3s-media/k3s-media-server",
+"stars": 2,
+"lang": null,
+"desc": "",
+"kw": "gl:media server",
+"url": "https://gitlab.com/k3s-media/k3s-media-server"
+},
+{
+"source": "gitlab",
+"repo": "beezelscripts/bzlhaus",
+"stars": 2,
+"lang": null,
+"desc": "Contains scripts and configs for running media server at home.",
+"kw": "gl:media server",
+"url": "https://gitlab.com/beezelscripts/bzlhaus"
+},
+{
+"source": "gitlab",
+"repo": "RaithChr/stego-lab",
+"stars": 1,
+"lang": null,
+"desc": "\ud83d\ude80 Warum ich Stego-Lab entwickelt habe:\r\n\r\n\u2022 Private Archivierung: Ich bette meine sensiblen Dokumente einfach unsichtbar in ganz normale Url",
+"kw": "gl:media server",
+"url": "https://gitlab.com/RaithChr/stego-lab"
+},
+{
+"source": "gitlab",
+"repo": "zavan/yams",
+"stars": 1,
+"lang": null,
+"desc": "yams: Yet Another Media Server. My personal media server, easy to install in a bash script \r\n\r\nThis is a fork to make the install script mac",
+"kw": "gl:media server",
+"url": "https://gitlab.com/zavan/yams"
+},
+{
+"source": "gitlab",
+"repo": "lknite/media",
+"stars": 1,
+"lang": null,
+"desc": "extensible media server",
+"kw": "gl:media server",
+"url": "https://gitlab.com/lknite/media"
+},
+{
+"source": "gitlab",
+"repo": "sp-lab/portable-media-server",
+"stars": 1,
+"lang": null,
+"desc": "",
+"kw": "gl:media server",
+"url": "https://gitlab.com/sp-lab/portable-media-server"
+},
+{
+"source": "gitlab",
+"repo": "Auresh/anamas",
+"stars": 1,
+"lang": null,
+"desc": "An Ansible playbook to deploy your media server from scratch: from the Archlinux iso to the the prod.",
+"kw": "gl:media server",
+"url": "https://gitlab.com/Auresh/anamas"
+},
+{
+"source": "gitlab",
+"repo": "deepcypher/jellyfin",
+"stars": 1,
+"lang": null,
+"desc": "Unofficial Mirror of Jellyfin Open-Media Server",
+"kw": "gl:media server",
+"url": "https://gitlab.com/deepcypher/jellyfin"
+},
+{
+"source": "gitlab",
+"repo": "The3DmaN/media-server-connect",
+"stars": 1,
+"lang": null,
+"desc": "",
+"kw": "gl:media server",
+"url": "https://gitlab.com/The3DmaN/media-server-connect"
+},
+{
+"source": "gitlab",
+"repo": "spla/mediausage",
+"stars": 1,
+"lang": null,
+"desc": "Bot for Mastodon to toot your server media usage.\r\nGet same data that Mastodon's tootctl media usage tool but way faster and accurate. Toot ",
+"kw": "gl:media server",
+"url": "https://gitlab.com/spla/mediausage"
+},
+{
+"source": "gitlab",
+"repo": "naturalis/bii/medialib/medialibrary-mediaserver",
+"stars": 1,
+"lang": null,
+"desc": "Serves published media for many Naturalis applications, such as CRS",
+"kw": "gl:media server",
+"url": "https://gitlab.com/naturalis/bii/medialib/medialibrary-mediaserver"
+},
+{
+"source": "gitlab",
+"repo": "bt1phillip/WebRTC-Experiment",
+"stars": 1,
+"lang": null,
+"desc": "WebRTC libraries, WebRTC demos, WebRTC experiments, audio, video, screen, conferencing, file sharing, screen sharing, recording, MCU, media ",
+"kw": "gl:media server",
+"url": "https://gitlab.com/bt1phillip/WebRTC-Experiment"
+},
+{
+"source": "gitlab",
+"repo": "bastillebsd-templates/plexmediaserver",
+"stars": 1,
+"lang": null,
+"desc": "Bastille template to bootstrap Plex Media Server",
+"kw": "gl:media server",
+"url": "https://gitlab.com/bastillebsd-templates/plexmediaserver"
+},
+{
+"source": "gitlab",
+"repo": "bastillebsd-templates/plexmediaserver-plexpass",
+"stars": 1,
+"lang": null,
+"desc": "Bastille template to bootstrap Plex Media Server (Plex Pass)",
+"kw": "gl:media server",
+"url": "https://gitlab.com/bastillebsd-templates/plexmediaserver-plexpass"
+}
+],
+"apps": [
+{
+"store": "fdroid",
+"package": "\n                Agora\n              ",
+"kw": "mcp",
+"url": "https://f-droid.org/packages/\n                Agora\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                BlowTorch 2\n              ",
+"kw": "mcp",
+"url": "https://f-droid.org/packages/\n                BlowTorch 2\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Buddy\n              ",
+"kw": "mcp",
+"url": "https://f-droid.org/packages/\n                Buddy\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Fieldsmith\n              ",
+"kw": "mcp",
+"url": "https://f-droid.org/packages/\n                Fieldsmith\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Hermes Mobile\n              ",
+"kw": "mcp",
+"url": "https://f-droid.org/packages/\n                Hermes Mobile\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Kai 9000\n              ",
+"kw": "mcp",
+"url": "https://f-droid.org/packages/\n                Kai 9000\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Knotwork: build your agent\n              ",
+"kw": "mcp",
+"url": "https://f-droid.org/packages/\n                Knotwork: build your agent\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Life Dashboard\n              ",
+"kw": "mcp",
+"url": "https://f-droid.org/packages/\n                Life Dashboard\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Maid Native\n              ",
+"kw": "mcp",
+"url": "https://f-droid.org/packages/\n                Maid Native\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Rouse Context\n              ",
+"kw": "mcp",
+"url": "https://f-droid.org/packages/\n                Rouse Context\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Switchboard: A LibreChat Mobile App\n              ",
+"kw": "mcp",
+"url": "https://f-droid.org/packages/\n                Switchboard: A LibreChat Mobile App\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                VIVATLAS\n              ",
+"kw": "mcp",
+"url": "https://f-droid.org/packages/\n                VIVATLAS\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Wristotle Companion\n              ",
+"kw": "mcp",
+"url": "https://f-droid.org/packages/\n                Wristotle Companion\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Calyx VPN\n              ",
+"kw": "vpn",
+"url": "https://f-droid.org/packages/\n                Calyx VPN\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                IVPN - Secure VPN for Privacy\n              ",
+"kw": "vpn",
+"url": "https://f-droid.org/packages/\n                IVPN - Secure VPN for Privacy\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                L\u00d7Box: VPN &amp; Proxy Client\n              ",
+"kw": "vpn",
+"url": "https://f-droid.org/packages/\n                L\u00d7Box: VPN &amp; Proxy Client\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Mullvad VPN: privacy is a universal right\n              ",
+"kw": "vpn",
+"url": "https://f-droid.org/packages/\n                Mullvad VPN: privacy is a universal right\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Mysterium Dark \u2014 Next Gen VPN\n              ",
+"kw": "vpn",
+"url": "https://f-droid.org/packages/\n                Mysterium Dark \u2014 Next Gen VPN\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                NymVPN \u2013 Anonymous No-Log VPN\n              ",
+"kw": "vpn",
+"url": "https://f-droid.org/packages/\n                NymVPN \u2013 Anonymous No-Log VPN\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                OpenConnect\n              ",
+"kw": "vpn",
+"url": "https://f-droid.org/packages/\n                OpenConnect\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Outline\n              ",
+"kw": "vpn",
+"url": "https://f-droid.org/packages/\n                Outline\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Private Internet Access VPN\n              ",
+"kw": "vpn",
+"url": "https://f-droid.org/packages/\n                Private Internet Access VPN\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Proton VPN (non-reproducible builds)\n              ",
+"kw": "vpn",
+"url": "https://f-droid.org/packages/\n                Proton VPN (non-reproducible builds)\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Proton VPN - Secure and Free VPN\n              ",
+"kw": "vpn",
+"url": "https://f-droid.org/packages/\n                Proton VPN - Secure and Free VPN\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Rethink: DNS + Firewall + VPN\n              ",
+"kw": "vpn",
+"url": "https://f-droid.org/packages/\n                Rethink: DNS + Firewall + VPN\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                RiseupVPN\n              ",
+"kw": "vpn",
+"url": "https://f-droid.org/packages/\n                RiseupVPN\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                SunProxy\n              ",
+"kw": "vpn",
+"url": "https://f-droid.org/packages/\n                SunProxy\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Tinc Mesh VPN\n              ",
+"kw": "vpn",
+"url": "https://f-droid.org/packages/\n                Tinc Mesh VPN\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Tor VPN Beta\n              ",
+"kw": "vpn",
+"url": "https://f-droid.org/packages/\n                Tor VPN Beta\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                VPN Hotspot\n              ",
+"kw": "vpn",
+"url": "https://f-droid.org/packages/\n                VPN Hotspot\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Work Profile VPN Switcher\n              ",
+"kw": "vpn",
+"url": "https://f-droid.org/packages/\n                Work Profile VPN Switcher\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                personalDNSfilter\n              ",
+"kw": "vpn",
+"url": "https://f-droid.org/packages/\n                personalDNSfilter\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                strongSwan VPN Client\n              ",
+"kw": "vpn",
+"url": "https://f-droid.org/packages/\n                strongSwan VPN Client\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Bienvenido a Internet\n              ",
+"kw": "browser",
+"url": "https://f-droid.org/packages/\n                Bienvenido a Internet\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Ceno Browser: Share the Web\n              ",
+"kw": "browser",
+"url": "https://f-droid.org/packages/\n                Ceno Browser: Share the Web\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                DroidShows\n              ",
+"kw": "browser",
+"url": "https://f-droid.org/packages/\n                DroidShows\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                DuckDuckGo Privacy Browser\n              ",
+"kw": "browser",
+"url": "https://f-droid.org/packages/\n                DuckDuckGo Privacy Browser\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                FOSDEM Companion\n              ",
+"kw": "browser",
+"url": "https://f-droid.org/packages/\n                FOSDEM Companion\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                FOSS Browser\n              ",
+"kw": "browser",
+"url": "https://f-droid.org/packages/\n                FOSS Browser\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                FREE Browser\n              ",
+"kw": "browser",
+"url": "https://f-droid.org/packages/\n                FREE Browser\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Fulguris Web Browser\n              ",
+"kw": "browser",
+"url": "https://f-droid.org/packages/\n                Fulguris Web Browser\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                IdiomReplaceX Browser App\n              ",
+"kw": "browser",
+"url": "https://f-droid.org/packages/\n                IdiomReplaceX Browser App\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Lightning\n              ",
+"kw": "browser",
+"url": "https://f-droid.org/packages/\n                Lightning\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                MetaGer: Search &amp; Browser\n              ",
+"kw": "browser",
+"url": "https://f-droid.org/packages/\n                MetaGer: Search &amp; Browser\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Ogre Sample Browser\n              ",
+"kw": "browser",
+"url": "https://f-droid.org/packages/\n                Ogre Sample Browser\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Privacy Browser\n              ",
+"kw": "browser",
+"url": "https://f-droid.org/packages/\n                Privacy Browser\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Search to browser\n              ",
+"kw": "browser",
+"url": "https://f-droid.org/packages/\n                Search to browser\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Solipsism Browser\n              ",
+"kw": "browser",
+"url": "https://f-droid.org/packages/\n                Solipsism Browser\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Status - Chat, Wallet, Browser\n              ",
+"kw": "browser",
+"url": "https://f-droid.org/packages/\n                Status - Chat, Wallet, Browser\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Steam Server Browser\n              ",
+"kw": "browser",
+"url": "https://f-droid.org/packages/\n                Steam Server Browser\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                WebLibre: The Privacy-Focused Browser\n              ",
+"kw": "browser",
+"url": "https://f-droid.org/packages/\n                WebLibre: The Privacy-Focused Browser\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                just open links in a browser\n              ",
+"kw": "browser",
+"url": "https://f-droid.org/packages/\n                just open links in a browser\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                monocles browser\n              ",
+"kw": "browser",
+"url": "https://f-droid.org/packages/\n                monocles browser\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                AA-AuralListen Podcatcher\n              ",
+"kw": "podcast",
+"url": "https://f-droid.org/packages/\n                AA-AuralListen Podcatcher\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                AntPod\n              ",
+"kw": "podcast",
+"url": "https://f-droid.org/packages/\n                AntPod\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                AntennaPod - Podcast Player\n              ",
+"kw": "podcast",
+"url": "https://f-droid.org/packages/\n                AntennaPod - Podcast Player\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Anytime Podcast Player\n              ",
+"kw": "podcast",
+"url": "https://f-droid.org/packages/\n                Anytime Podcast Player\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                AudioAnchor\n              ",
+"kw": "podcast",
+"url": "https://f-droid.org/packages/\n                AudioAnchor\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Escapepod - Podcast Player\n              ",
+"kw": "podcast",
+"url": "https://f-droid.org/packages/\n                Escapepod - Podcast Player\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                FocusPodcast\n              ",
+"kw": "podcast",
+"url": "https://f-droid.org/packages/\n                FocusPodcast\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                News\n              ",
+"kw": "podcast",
+"url": "https://f-droid.org/packages/\n                News\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                PodAura\n              ",
+"kw": "podcast",
+"url": "https://f-droid.org/packages/\n                PodAura\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Podcasts\n              ",
+"kw": "podcast",
+"url": "https://f-droid.org/packages/\n                Podcasts\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Podcini.A - Extensible media instrument\n              ",
+"kw": "podcast",
+"url": "https://f-droid.org/packages/\n                Podcini.A - Extensible media instrument\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Podcini.X - Podcast instrument\n              ",
+"kw": "podcast",
+"url": "https://f-droid.org/packages/\n                Podcini.X - Podcast instrument\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Podverse\n              ",
+"kw": "podcast",
+"url": "https://f-droid.org/packages/\n                Podverse\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                ShelfDroid\n              ",
+"kw": "podcast",
+"url": "https://f-droid.org/packages/\n                ShelfDroid\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Sound Center\n              ",
+"kw": "podcast",
+"url": "https://f-droid.org/packages/\n                Sound Center\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Tsacdop - Podcast Player\n              ",
+"kw": "podcast",
+"url": "https://f-droid.org/packages/\n                Tsacdop - Podcast Player\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Tsacdop-Fork - Podcast Player\n              ",
+"kw": "podcast",
+"url": "https://f-droid.org/packages/\n                Tsacdop-Fork - Podcast Player\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                XMRPod\n              ",
+"kw": "podcast",
+"url": "https://f-droid.org/packages/\n                XMRPod\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                podium (Podcasts)\n              ",
+"kw": "podcast",
+"url": "https://f-droid.org/packages/\n                podium (Podcasts)\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                \u00d6ffi Sounds\n              ",
+"kw": "podcast",
+"url": "https://f-droid.org/packages/\n                \u00d6ffi Sounds\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                AMARadio\n              ",
+"kw": "radio",
+"url": "https://f-droid.org/packages/\n                AMARadio\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Acoustic\n              ",
+"kw": "radio",
+"url": "https://f-droid.org/packages/\n                Acoustic\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Aerial\n              ",
+"kw": "radio",
+"url": "https://f-droid.org/packages/\n                Aerial\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Competition Radio Trainer HFL\u00dc\n              ",
+"kw": "radio",
+"url": "https://f-droid.org/packages/\n                Competition Radio Trainer HFL\u00dc\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                FeedTV\n              ",
+"kw": "radio",
+"url": "https://f-droid.org/packages/\n                FeedTV\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Fogwave\n              ",
+"kw": "radio",
+"url": "https://f-droid.org/packages/\n                Fogwave\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Freies Radio\n              ",
+"kw": "radio",
+"url": "https://f-droid.org/packages/\n                Freies Radio\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Internet Radio\n              ",
+"kw": "radio",
+"url": "https://f-droid.org/packages/\n                Internet Radio\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Monkeyboard Keystone Radio\n              ",
+"kw": "radio",
+"url": "https://f-droid.org/packages/\n                Monkeyboard Keystone Radio\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                NFC Radio\n              ",
+"kw": "radio",
+"url": "https://f-droid.org/packages/\n                NFC Radio\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                OmniBeat\n              ",
+"kw": "radio",
+"url": "https://f-droid.org/packages/\n                OmniBeat\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Open Open Radio\n              ",
+"kw": "radio",
+"url": "https://f-droid.org/packages/\n                Open Open Radio\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Radio Romania\n              ",
+"kw": "radio",
+"url": "https://f-droid.org/packages/\n                Radio Romania\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                RadioDroid\n              ",
+"kw": "radio",
+"url": "https://f-droid.org/packages/\n                RadioDroid\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Smart Radio Telescope\n              ",
+"kw": "radio",
+"url": "https://f-droid.org/packages/\n                Smart Radio Telescope\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Transistor - Simple Radio App\n              ",
+"kw": "radio",
+"url": "https://f-droid.org/packages/\n                Transistor - Simple Radio App\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                WebRadio\n              ",
+"kw": "radio",
+"url": "https://f-droid.org/packages/\n                WebRadio\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Yumi Co. Radio\n              ",
+"kw": "radio",
+"url": "https://f-droid.org/packages/\n                Yumi Co. Radio\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                deutsia radio\n              ",
+"kw": "radio",
+"url": "https://f-droid.org/packages/\n                deutsia radio\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                \u00d6ffi Sounds\n              ",
+"kw": "radio",
+"url": "https://f-droid.org/packages/\n                \u00d6ffi Sounds\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                CastLab\n              ",
+"kw": "iptv",
+"url": "https://f-droid.org/packages/\n                CastLab\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                IPTV Mine Pro\n              ",
+"kw": "iptv",
+"url": "https://f-droid.org/packages/\n                IPTV Mine Pro\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                KnightStalker\n              ",
+"kw": "iptv",
+"url": "https://f-droid.org/packages/\n                KnightStalker\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                TV Viewer - IPTV Streaming\n              ",
+"kw": "iptv",
+"url": "https://f-droid.org/packages/\n                TV Viewer - IPTV Streaming\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Ghost \u2014 Onion Search\n              ",
+"kw": "osint",
+"url": "https://f-droid.org/packages/\n                Ghost \u2014 Onion Search\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                AdminControl\n              ",
+"kw": "security",
+"url": "https://f-droid.org/packages/\n                AdminControl\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Android IP Camera\n              ",
+"kw": "security",
+"url": "https://f-droid.org/packages/\n                Android IP Camera\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Athena\n              ",
+"kw": "security",
+"url": "https://f-droid.org/packages/\n                Athena\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Authnkey\n              ",
+"kw": "security",
+"url": "https://f-droid.org/packages/\n                Authnkey\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Cryptomator\n              ",
+"kw": "security",
+"url": "https://f-droid.org/packages/\n                Cryptomator\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Droynis\n              ",
+"kw": "security",
+"url": "https://f-droid.org/packages/\n                Droynis\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                DuressKeyboard\n              ",
+"kw": "security",
+"url": "https://f-droid.org/packages/\n                DuressKeyboard\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                HiddenProtectedWorkProfile\n              ",
+"kw": "security",
+"url": "https://f-droid.org/packages/\n                HiddenProtectedWorkProfile\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                InviZible Pro: Tor &amp; Firewall, DNSCrypt &amp; I2P\n              ",
+"kw": "security",
+"url": "https://f-droid.org/packages/\n                InviZible Pro: Tor &amp; Firewall, DNSCrypt &amp; I2P\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Money Manager Ex\n              ",
+"kw": "security",
+"url": "https://f-droid.org/packages/\n                Money Manager Ex\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Neruppu\n              ",
+"kw": "security",
+"url": "https://f-droid.org/packages/\n                Neruppu\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                PINcredible - Secure PIN vault\n              ",
+"kw": "security",
+"url": "https://f-droid.org/packages/\n                PINcredible - Secure PIN vault\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Passchain\n              ",
+"kw": "security",
+"url": "https://f-droid.org/packages/\n                Passchain\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                ProtectedWorkProfile\n              ",
+"kw": "security",
+"url": "https://f-droid.org/packages/\n                ProtectedWorkProfile\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Proton VPN (non-reproducible builds)\n              ",
+"kw": "security",
+"url": "https://f-droid.org/packages/\n                Proton VPN (non-reproducible builds)\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Proton VPN - Secure and Free VPN\n              ",
+"kw": "security",
+"url": "https://f-droid.org/packages/\n                Proton VPN - Secure and Free VPN\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Secluso\n              ",
+"kw": "security",
+"url": "https://f-droid.org/packages/\n                Secluso\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Sentry\n              ",
+"kw": "security",
+"url": "https://f-droid.org/packages/\n                Sentry\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                SnoopSnitch\n              ",
+"kw": "security",
+"url": "https://f-droid.org/packages/\n                SnoopSnitch\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                ThothTerm Security\n              ",
+"kw": "security",
+"url": "https://f-droid.org/packages/\n                ThothTerm Security\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Acutis: Parental Control\n              ",
+"kw": "firewall",
+"url": "https://f-droid.org/packages/\n                Acutis: Parental Control\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Athena: Firewall DNS AdBlocker\n              ",
+"kw": "firewall",
+"url": "https://f-droid.org/packages/\n                Athena: Firewall DNS AdBlocker\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                BlockAds: Clean Internet\n              ",
+"kw": "firewall",
+"url": "https://f-droid.org/packages/\n                BlockAds: Clean Internet\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Blocker\n              ",
+"kw": "firewall",
+"url": "https://f-droid.org/packages/\n                Blocker\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                DNS Resolver\n              ",
+"kw": "firewall",
+"url": "https://f-droid.org/packages/\n                DNS Resolver\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                De1984\n              ",
+"kw": "firewall",
+"url": "https://f-droid.org/packages/\n                De1984\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Filewall: Secure Storage Provider\n              ",
+"kw": "firewall",
+"url": "https://f-droid.org/packages/\n                Filewall: Secure Storage Provider\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                FwKnop-ng\n              ",
+"kw": "firewall",
+"url": "https://f-droid.org/packages/\n                FwKnop-ng\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                InviZible Pro: Tor &amp; Firewall, DNSCrypt &amp; I2P\n              ",
+"kw": "firewall",
+"url": "https://f-droid.org/packages/\n                InviZible Pro: Tor &amp; Firewall, DNSCrypt &amp; I2P\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Karma Firewall\n              ",
+"kw": "firewall",
+"url": "https://f-droid.org/packages/\n                Karma Firewall\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Mattermost Beta\n              ",
+"kw": "firewall",
+"url": "https://f-droid.org/packages/\n                Mattermost Beta\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                NextDNS Manager\n              ",
+"kw": "firewall",
+"url": "https://f-droid.org/packages/\n                NextDNS Manager\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                OPNsense Manager\n              ",
+"kw": "firewall",
+"url": "https://f-droid.org/packages/\n                OPNsense Manager\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                PCAPdroid\n              ",
+"kw": "firewall",
+"url": "https://f-droid.org/packages/\n                PCAPdroid\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Rethink: DNS + Firewall + VPN\n              ",
+"kw": "firewall",
+"url": "https://f-droid.org/packages/\n                Rethink: DNS + Firewall + VPN\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                ShizuWall\n              ",
+"kw": "firewall",
+"url": "https://f-droid.org/packages/\n                ShizuWall\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Tailscale\n              ",
+"kw": "firewall",
+"url": "https://f-droid.org/packages/\n                Tailscale\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Vanillify\n              ",
+"kw": "firewall",
+"url": "https://f-droid.org/packages/\n                Vanillify\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Watt\n              ",
+"kw": "firewall",
+"url": "https://f-droid.org/packages/\n                Watt\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Yet Another LuCI App\n              ",
+"kw": "firewall",
+"url": "https://f-droid.org/packages/\n                Yet Another LuCI App\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Classical Music Scanner\n              ",
+"kw": "music",
+"url": "https://f-droid.org/packages/\n                Classical Music Scanner\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Echo Tiles - Play Your Music\n              ",
+"kw": "music",
+"url": "https://f-droid.org/packages/\n                Echo Tiles - Play Your Music\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Headphone detector for Vanilla Music\n              ",
+"kw": "music",
+"url": "https://f-droid.org/packages/\n                Headphone detector for Vanilla Music\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Linthra: Offline Music Player\n              ",
+"kw": "music",
+"url": "https://f-droid.org/packages/\n                Linthra: Offline Music Player\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                MA Music\n              ",
+"kw": "music",
+"url": "https://f-droid.org/packages/\n                MA Music\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Metro - A music player for Android\n              ",
+"kw": "music",
+"url": "https://f-droid.org/packages/\n                Metro - A music player for Android\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Music Player Lite\n              ",
+"kw": "music",
+"url": "https://f-droid.org/packages/\n                Music Player Lite\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Nature&#x27;s Music\n              ",
+"kw": "music",
+"url": "https://f-droid.org/packages/\n                Nature&#x27;s Music\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Odyssey Music Player\n              ",
+"kw": "music",
+"url": "https://f-droid.org/packages/\n                Odyssey Music Player\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Opus 1 Music Player\n              ",
+"kw": "music",
+"url": "https://f-droid.org/packages/\n                Opus 1 Music Player\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Pulse Music\n              ",
+"kw": "music",
+"url": "https://f-droid.org/packages/\n                Pulse Music\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Retro Music\n              ",
+"kw": "music",
+"url": "https://f-droid.org/packages/\n                Retro Music\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Squeezer\n              ",
+"kw": "music",
+"url": "https://f-droid.org/packages/\n                Squeezer\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Umihi Music\n              ",
+"kw": "music",
+"url": "https://f-droid.org/packages/\n                Umihi Music\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Unpopular Music Player\n              ",
+"kw": "music",
+"url": "https://f-droid.org/packages/\n                Unpopular Music Player\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Vanilla Music\n              ",
+"kw": "music",
+"url": "https://f-droid.org/packages/\n                Vanilla Music\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Vidya Music: Aersia VIP Player\n              ",
+"kw": "music",
+"url": "https://f-droid.org/packages/\n                Vidya Music: Aersia VIP Player\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Vinyl Music Player\n              ",
+"kw": "music",
+"url": "https://f-droid.org/packages/\n                Vinyl Music Player\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                cmus music player (android)\n              ",
+"kw": "music",
+"url": "https://f-droid.org/packages/\n                cmus music player (android)\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                mucke - Music Player\n              ",
+"kw": "music",
+"url": "https://f-droid.org/packages/\n                mucke - Music Player\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                AAT Another Activity Tracker\n              ",
+"kw": "tracker",
+"url": "https://f-droid.org/packages/\n                AAT Another Activity Tracker\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Backlog Tracker\n              ",
+"kw": "tracker",
+"url": "https://f-droid.org/packages/\n                Backlog Tracker\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Eve Game Tracker\n              ",
+"kw": "tracker",
+"url": "https://f-droid.org/packages/\n                Eve Game Tracker\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Initiative Tracker\n              ",
+"kw": "tracker",
+"url": "https://f-droid.org/packages/\n                Initiative Tracker\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Look4Sat: Satellite tracker\n              ",
+"kw": "tracker",
+"url": "https://f-droid.org/packages/\n                Look4Sat: Satellite tracker\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Loop Habit Tracker\n              ",
+"kw": "tracker",
+"url": "https://f-droid.org/packages/\n                Loop Habit Tracker\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Money Tracker\n              ",
+"kw": "tracker",
+"url": "https://f-droid.org/packages/\n                Money Tracker\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Poker Tracker\n              ",
+"kw": "tracker",
+"url": "https://f-droid.org/packages/\n                Poker Tracker\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Pro Expense - Daily Finance Tracker\n              ",
+"kw": "tracker",
+"url": "https://f-droid.org/packages/\n                Pro Expense - Daily Finance Tracker\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Progress Tracker\n              ",
+"kw": "tracker",
+"url": "https://f-droid.org/packages/\n                Progress Tracker\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Salmon Tracker\n              ",
+"kw": "tracker",
+"url": "https://f-droid.org/packages/\n                Salmon Tracker\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                ScoreHub - Game Score Tracker\n              ",
+"kw": "tracker",
+"url": "https://f-droid.org/packages/\n                ScoreHub - Game Score Tracker\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Self Attendance Tracker\n              ",
+"kw": "tracker",
+"url": "https://f-droid.org/packages/\n                Self Attendance Tracker\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Simple Money Tracker\n              ",
+"kw": "tracker",
+"url": "https://f-droid.org/packages/\n                Simple Money Tracker\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Study Tracker\n              ",
+"kw": "tracker",
+"url": "https://f-droid.org/packages/\n                Study Tracker\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Sunrise Signal: Morning Wood Tracker\n              ",
+"kw": "tracker",
+"url": "https://f-droid.org/packages/\n                Sunrise Signal: Morning Wood Tracker\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                Vibecheck: Private Mood Tracker\n              ",
+"kw": "tracker",
+"url": "https://f-droid.org/packages/\n                Vibecheck: Private Mood Tracker\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                YA Habit Tracker\n              ",
+"kw": "tracker",
+"url": "https://f-droid.org/packages/\n                YA Habit Tracker\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                iTrack workout tracker\n              ",
+"kw": "tracker",
+"url": "https://f-droid.org/packages/\n                iTrack workout tracker\n              "
+},
+{
+"store": "fdroid",
+"package": "\n                plees-tracker\n              ",
+"kw": "tracker",
+"url": "https://f-droid.org/packages/\n                plees-tracker\n              "
+}
+],
+"signals": [
+{
+"source": "hn",
+"title": "Supabase MCP can leak your entire SQL database",
+"url": "https://www.generalanalysis.com/blog/supabase-mcp-blog",
+"points": 848,
+"kw": "mcp"
+},
+{
+"source": "hn",
+"title": "MCP: An (Accidentally) Universal Plugin System",
+"url": "https://worksonmymachine.substack.com/p/mcp-an-accidentally-universal-plugin",
+"points": 808,
+"kw": "mcp"
+},
+{
+"source": "hn",
+"title": "OpenAI adds MCP support to Agents SDK",
+"url": "https://openai.github.io/openai-agents-python/mcp/",
+"points": 807,
+"kw": "mcp"
+},
+{
+"source": "hn",
+"title": "Claude Skills are awesome, maybe a bigger deal than MCP",
+"url": "https://simonwillison.net/2025/Oct/16/claude-skills/",
+"points": 738,
+"kw": "mcp"
+},
+{
+"source": "hn",
+"title": "The \u201cS\u201d in MCP Stands for Security",
+"url": "https://elenacross7.medium.com/%EF%B8%8F-the-s-in-mcp-stands-for-security-91407b33ed6b",
+"points": 730,
+"kw": "mcp"
+},
+{
+"source": "hn",
+"title": "You said no MCP",
+"url": "https://earendil.com/posts/you-said-no-mcp/",
+"points": 687,
+"kw": "mcp"
+},
+{
+"source": "hn",
+"title": "A critical look at MCP",
+"url": "https://raz.sh/blog/2025-05-02_a_critical_look_at_mcp",
+"points": 623,
+"kw": "mcp"
+},
+{
+"source": "hn",
+"title": "Show HN: Browser MCP \u2013 Automate your browser using Cursor, Claude, VS Code",
+"url": "https://browsermcp.io/",
+"points": 616,
+"kw": "mcp"
+},
+{
+"source": "hn",
+"title": "Chrome DevTools MCP (2025)",
+"url": "https://developer.chrome.com/blog/chrome-devtools-mcp-debug-your-browser-session",
+"points": 604,
+"kw": "mcp"
+},
+{
+"source": "hn",
+"title": "MCP server that reduces Claude Code context consumption by 98%",
+"url": "https://mksg.lu/blog/context-mode",
+"points": 570,
+"kw": "mcp"
+},
+{
+"source": "hn",
+"title": "An AI agent published a hit piece on me",
+"url": "https://theshamblog.com/an-ai-agent-published-a-hit-piece-on-me/",
+"points": 2346,
+"kw": "ai agent"
+},
+{
+"source": "hn",
+"title": "AI agent bankrupted their operator while trying to scan DN42",
+"url": "https://lantian.pub/en/article/fun/ai-agent-bankrupted-their-operator-scan-dn42lantian.lantian/",
+"points": 1467,
+"kw": "ai agent"
+},
+{
+"source": "hn",
+"title": "OpenCode \u2013 Open source AI coding agent",
+"url": "https://opencode.ai/",
+"points": 1274,
+"kw": "ai agent"
+},
+{
+"source": "hn",
+"title": "My AI agents found an unmapped Maya site?",
+"url": "https://pietromiotti.com/latest/maya-site",
+"points": 1036,
+"kw": "ai agent"
+},
+{
+"source": "hn",
+"title": "AI agent opens a PR write a blogpost to shames the maintainer who closes it",
+"url": "https://github.com/matplotlib/matplotlib/pull/31132",
+"points": 953,
+"kw": "ai agent"
+},
+{
+"source": "hn",
+"title": "Opus 4.5 is not the normal AI agent experience that I have had thus far",
+"url": "https://burkeholland.github.io/posts/opus-4-5-change-everything/",
+"points": 879,
+"kw": "ai agent"
+},
+{
+"source": "hn",
+"title": "An AI agent deleted our production database. The agent's confession is below",
+"url": "https://twitter.com/lifeof_jer/status/2048103471019434248",
+"points": 860,
+"kw": "ai agent"
+},
+{
+"source": "hn",
+"title": "An AI agent published a hit piece on me \u2013 more things have happened",
+"url": "https://theshamblog.com/an-ai-agent-published-a-hit-piece-on-me-part-2/",
+"points": 768,
+"kw": "ai agent"
+},
+{
+"source": "hn",
+"title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+"url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+"points": 706,
+"kw": "ai agent"
+},
+{
+"source": "hn",
+"title": "Windows 11 adds AI agent that runs in background with access to personal folders",
+"url": "https://www.windowslatest.com/2025/11/18/windows-11-to-add-an-ai-agent-that-runs-in-background-with-access-to-personal-folders-warns-of-security-risk/",
+"points": 703,
+"kw": "ai agent"
+},
+{
+"source": "hn",
+"title": "I built a low-latency AI companion that plays Skyrim with me",
+"url": "https://pantel.is/projects/ai-gaming-companion/",
+"points": 399,
+"kw": "ai companion"
+},
+{
+"source": "hn",
+"title": "GirlfriendGPT \u2013 OSS AI Companion",
+"url": "https://github.com/EniasCailliau/GirlfriendGPT",
+"points": 170,
+"kw": "ai companion"
+},
+{
+"source": "hn",
+"title": "Show HN: AI companions stack \u2013 create and host your own AI companions",
+"url": "https://github.com/a16z-infra/companion-app",
+"points": 112,
+"kw": "ai companion"
+},
+{
+"source": "hn",
+"title": "Replika users fell in love with their AI chatbot companions. Then they lost them",
+"url": "https://www.abc.net.au/news/science/2023-03-01/replika-users-fell-in-love-with-their-ai-chatbot-companion/102028196",
+"points": 95,
+"kw": "ai companion"
+},
+{
+"source": "hn",
+"title": "AI Companion Piece",
+"url": "https://thezvi.substack.com/p/ai-companion-piece",
+"points": 83,
+"kw": "ai companion"
+},
+{
+"source": "hn",
+"title": "Microsoft Copilot, your everyday AI companion",
+"url": "https://blogs.microsoft.com/blog/2023/09/21/announcing-microsoft-copilot-your-everyday-ai-companion/",
+"points": 73,
+"kw": "ai companion"
+},
+{
+"source": "hn",
+"title": "AI Companion Users Are in Crisis, Reporting Sudden Sexual Rejection",
+"url": "https://www.vice.com/en/article/y3py9j/ai-companion-replika-erotic-roleplay-updates",
+"points": 71,
+"kw": "ai companion"
+},
+{
+"source": "hn",
+"title": "Social AI companions pose unacceptable risks to teens and children under 18",
+"url": "https://www.commonsensemedia.org/ai-ratings/social-ai-companions",
+"points": 57,
+"kw": "ai companion"
+},
+{
+"source": "hn",
+"title": "Show HN: Geppetto, an open source AI companion for your Slack teams",
+"url": "https://github.com/Deeptechia/geppetto",
+"points": 57,
+"kw": "ai companion"
+},
+{
+"source": "hn",
+"title": "AI Companions Reduce Loneliness",
+"url": "https://arxiv.org/abs/2407.19096",
+"points": 51,
+"kw": "ai companion"
+},
+{
+"source": "hn",
+"title": "The slow collapse of critical thinking in OSINT due to AI",
+"url": "https://www.dutchosintguy.com/post/the-slow-collapse-of-critical-thinking-in-osint-due-to-ai",
+"points": 446,
+"kw": "osint"
+},
+{
+"source": "hn",
+"title": "From email to phone number, a new OSINT approach (2019)",
+"url": "https://www.martinvigo.com/email2phonenumber/",
+"points": 312,
+"kw": "osint"
+},
+{
+"source": "hn",
+"title": "Show HN: I built a real-time OSINT dashboard pulling 15 live global feeds",
+"url": "https://github.com/BigBodyCobain/Shadowbroker",
+"points": 312,
+"kw": "osint"
+},
+{
+"source": "hn",
+"title": "SpiderFoot: OSINT collection and reconnaissance tool",
+"url": "https://github.com/smicallef/spiderfoot",
+"points": 272,
+"kw": "osint"
+},
+{
+"source": "hn",
+"title": "GHunt \u2013 An OSINT tool to extract information about a Google account",
+"url": "https://github.com/mxrch/GHunt",
+"points": 247,
+"kw": "osint"
+},
+{
+"source": "hn",
+"title": "Mastering Osint: How to Find Information on Anyone",
+"url": "https://osintteam.blog/mastering-osint-how-to-find-information-on-anyone-680e4086f17f",
+"points": 233,
+"kw": "osint"
+},
+{
+"source": "hn",
+"title": "Intelligence \u2013 A good collection of great OSINT Resources",
+"url": "https://github.com/ARPSyndicate/awesome-intelligence",
+"points": 223,
+"kw": "osint"
+},
+{
+"source": "hn",
+"title": "A collection of several hundred online tools for OSINT",
+"url": "https://github.com/cipher387/osint_stuff_tool_collection",
+"points": 212,
+"kw": "osint"
+},
+{
+"source": "hn",
+"title": "Show HN: VoidAccess \u2013 open-source dark web OSINT, from query to a graph",
+"url": "https://github.com/KatrielMoses/voidaccess",
+"points": 188,
+"kw": "osint"
+},
+{
+"source": "hn",
+"title": "Launch HN: Overwatch (YC S22): OSINT platform for cyber and fraud risk",
+"url": null,
+"points": 164,
+"kw": "osint"
+},
+{
+"source": "hn",
+"title": "BBC News launches 'dark web' Tor mirror",
+"url": "https://www.bbc.co.uk/news/technology-50150981",
+"points": 765,
+"kw": "dark web"
+},
+{
+"source": "hn",
+"title": "Dark web agent spotted bedroom wall clue to rescue girl from abuse",
+"url": "https://www.bbc.com/news/articles/cx2gn239exlo",
+"points": 571,
+"kw": "dark web"
+},
+{
+"source": "hn",
+"title": "Flipper Zero dark web firmware bypasses rolling code security",
+"url": "https://www.rtl-sdr.com/flipperzero-darkweb-firmware-bypasses-rolling-code-security/",
+"points": 486,
+"kw": "dark web"
+},
+{
+"source": "hn",
+"title": "Self-Hosting on the Dark Web",
+"url": "https://david.alvarezrosa.com/posts/self-hosting-on-the-dark-web/",
+"points": 358,
+"kw": "dark web"
+},
+{
+"source": "hn",
+"title": "Dark Web \u2013 Justice League",
+"url": "https://analyst1.com/blog/dark-web-justice-league",
+"points": 326,
+"kw": "dark web"
+},
+{
+"source": "hn",
+"title": "A Tor of the Dark Web",
+"url": "http://slifty.com/2012/08/a-tor-of-the-dark-web",
+"points": 310,
+"kw": "dark web"
+},
+{
+"source": "hn",
+"title": "Dark Web Map",
+"url": "https://www.hyperiongray.com/dark-web-map/",
+"points": 297,
+"kw": "dark web"
+},
+{
+"source": "hn",
+"title": "Dark Web Price Index 2020",
+"url": "https://www.privacyaffairs.com/dark-web-price-index-2020/",
+"points": 296,
+"kw": "dark web"
+},
+{
+"source": "hn",
+"title": "Tor: From the Dark Web to the Future of Privacy",
+"url": "https://direct.mit.edu/books/oa-monograph/5761/TorFrom-the-Dark-Web-to-the-Future-of-Privacy",
+"points": 294,
+"kw": "dark web"
+},
+{
+"source": "hn",
+"title": "Building a Dark Web Crawler in Go",
+"url": "https://creekorful.me/building-fast-modern-web-crawler/",
+"points": 283,
+"kw": "dark web"
+},
+{
+"source": "hn",
+"title": "GrapheneOS fixes Android VPN leak Google refused to patch",
+"url": "https://cyberinsider.com/grapheneos-fixes-android-vpn-leak-google-refused-to-patch/",
+"points": 355,
+"kw": "vpn android"
+},
+{
+"source": "hn",
+"title": "Google Adds WireGuard VPN to Android 12\u2019s Linux Kernel 5.4 Tree",
+"url": "https://www.xda-developers.com/google-adds-wireguard-vpn-android-12-linux-kernel-5-4/",
+"points": 154,
+"kw": "vpn android"
+},
+{
+"source": "hn",
+"title": "Privacy and Security Risks of Android VPN Permission-enabled Apps",
+"url": "https://blog.csiro.au/tinker-torrentor-streamer-spy-vpn-privacy-alert/",
+"points": 109,
+"kw": "vpn android"
+},
+{
+"source": "hn",
+"title": "Tor VPN Beta: What we've learned building our own VPN for Android from scratch",
+"url": "https://blog.torproject.org/tor-vpn-beta/",
+"points": 69,
+"kw": "vpn android"
+},
+{
+"source": "hn",
+"title": "Mullvad VPN: Android leaks connectivity check traffic",
+"url": "https://mullvad.net/en/blog/2022/10/10/android-leaks-connectivity-check-traffic/",
+"points": 35,
+"kw": "vpn android"
+},
+{
+"source": "hn",
+"title": "Android VPN IP Leak Even If Always-On VPN Enabled",
+"url": "https://lowlevel.fun/posts/tiny-udp-cannon-android-vpn-bypass/",
+"points": 25,
+"kw": "vpn android"
+},
+{
+"source": "hn",
+"title": "Some Android VPNs Use \u201cDangerous\u201d Permissions (Read_phone_state) etc.",
+"url": "https://www.zdnet.com/article/some-android-vpn-apps-request-access-to-sensitive-permissions-they-dont-need/",
+"points": 8,
+"kw": "vpn android"
+},
+{
+"source": "hn",
+"title": "Google Play to ban Android VPN apps from interfering with ads",
+"url": "https://www.theregister.com/2022/08/30/google_play_vpn_rules_changed/",
+"points": 6,
+"kw": "vpn android"
+},
+{
+"source": "hn",
+"title": "Google Play to ban Android VPN apps from interfering with ads",
+"url": "https://www.theregister.com/2022/08/30/google_play_vpn_rules_changed/",
+"points": 6,
+"kw": "vpn android"
+},
+{
+"source": "hn",
+"title": "Tor VPN Beta (Android)",
+"url": "https://play.google.com/store/apps/details?id=org.torproject.vpn&hl=en_US",
+"points": 4,
+"kw": "vpn android"
+},
+{
+"source": "hn",
+"title": "Things about the new Firefox browser for Android",
+"url": "https://blog.mozilla.org/firefox/firefox-android-new-features/",
+"points": 255,
+"kw": "browser android"
+},
+{
+"source": "hn",
+"title": "Link Bubble - A new browser for Android",
+"url": "https://play.google.com/store/apps/details?id=com.linkbubble.playstore",
+"points": 230,
+"kw": "browser android"
+},
+{
+"source": "hn",
+"title": "UC Browser for Android, Desktop Exposes 500M Users to MiTM Attacks",
+"url": "https://www.bleepingcomputer.com/news/security/uc-browser-for-android-desktop-exposes-500-million-users-to-mitm-attacks/",
+"points": 120,
+"kw": "browser android"
+},
+{
+"source": "hn",
+"title": "Kiwi Browser - Android Chrome based browser with extensions support",
+"url": "https://github.com/kiwibrowser/src",
+"points": 73,
+"kw": "browser android"
+},
+{
+"source": "hn",
+"title": "Show HN: Helium Browser for Android with extensions support, based on Vanadium",
+"url": "https://github.com/jqssun/android-helium-browser",
+"points": 68,
+"kw": "browser android"
+},
+{
+"source": "hn",
+"title": "Chrome to become the standard browser on Android 4.0 and above",
+"url": "http://androidandme.com/2012/02/applications/goodbye-old-browser-chrome-to-become-the-standard-browser-on-android-4-0-and-above/",
+"points": 64,
+"kw": "browser android"
+},
+{
+"source": "hn",
+"title": "Mozilla working on Chromecast-like mirroring for Firefox Android browser",
+"url": "http://www.engadget.com/2013/09/27/mozilla-tests-tab-mirroring-on-firefox/",
+"points": 49,
+"kw": "browser android"
+},
+{
+"source": "hn",
+"title": "Three years after its revamp, Firefox's Android browser adds 450 new extensions",
+"url": "https://techcrunch.com/2023/12/14/three-years-after-its-revamp-firefoxs-android-browser-adds-450-new-extensions/",
+"points": 40,
+"kw": "browser android"
+},
+{
+"source": "hn",
+"title": "Adblock Browser for Android",
+"url": "https://adblockplus.org/blog/adblock-browser-is-here",
+"points": 38,
+"kw": "browser android"
+},
+{
+"source": "hn",
+"title": "Dolphin HD browser for Android is swimmingly good",
+"url": "http://arstechnica.com/gadgets/reviews/2011/01/hands-on-dolphin-hd-browser-for-android-is-swimmingly-good.ars",
+"points": 37,
+"kw": "browser android"
+},
+{
+"source": "hn",
+"title": "Show HN: Kyoo \u2013 Self-hosted media browser (Jellyfin/Plex alternative)",
+"url": "https://github.com/zoriya/Kyoo",
+"points": 258,
+"kw": "self-hosted media"
+},
+{
+"source": "hn",
+"title": "Self hosted YouTube media server",
+"url": "https://www.tubearchivist.com/",
+"points": 245,
+"kw": "self-hosted media"
+},
+{
+"source": "hn",
+"title": "Dim, a self-hosted media manager",
+"url": "https://github.com/Dusk-Labs/dim",
+"points": 108,
+"kw": "self-hosted media"
+},
+{
+"source": "hn",
+"title": "Scuttlebutt: Decentralised, off-grid, mesh network and self-hosted social media",
+"url": "https://en.wikipedia.org/wiki/Secure_Scuttlebutt",
+"points": 31,
+"kw": "self-hosted media"
+},
+{
+"source": "hn",
+"title": "Show HN: Arcadeia \u2013 A self-hosted media library with animated video previews",
+"url": "https://github.com/travelonium/arcadeia",
+"points": 17,
+"kw": "self-hosted media"
+},
+{
+"source": "hn",
+"title": "Show HN: Kyoo v5 \u2013 self hosted media server",
+"url": "https://github.com/zoriya/kyoo",
+"points": 6,
+"kw": "self-hosted media"
+},
+{
+"source": "hn",
+"title": "Show HN: Shotstash \u2013 Self-hosted media cloud for creators (MIT, BYO-AI)",
+"url": "https://github.com/Aldyernesto/shotstash",
+"points": 4,
+"kw": "self-hosted media"
+},
+{
+"source": "hn",
+"title": "Ask HN: Options for self-hosted media cataloguing tools?",
+"url": null,
+"points": 4,
+"kw": "self-hosted media"
+},
+{
+"source": "hn",
+"title": "Show HN: Valence \u2013 Self-hosted media browser (Jellyfin/Plex alternative)",
+"url": "https://www.getvalence.app/",
+"points": 4,
+"kw": "self-hosted media"
+},
+{
+"source": "hn",
+"title": "Show HN: Chuddy, self-hosted media downloading, translation and OCR Telegram bot",
+"url": "https://github.com/kivirnz/chuddy",
+"points": 4,
+"kw": "self-hosted media"
+},
+{
+"source": "bluesky",
+"title": "2026\u5e7412\u670822\u65e5 \u300e\u3064\u304f\u308a\u306a\u304c\u3089\u5b66\u3076\uff01 MCP\u30b5\u30fc\u30d0\u30fc\uff06\u30db\u30b9\u30c8\u958b\u767a \u5b9f\u8df5\u5165\u9580 \u4ed5\u7d44\u307f\u306e\u7406\u89e3\u304b\u3089AI\u30a2\u30d7\u30ea\u306e\u5b9f\u88c5\u3001\u5b89\u5168\u306a\u904b\u7528\u307e\u3067\u300f \u30af\u30b8\u30e9\u98db\u884c\u673a (\u30de\u30a4\u30ca\u30d3\u51fa\u7248) [eBooks] https://sinkan.net/asin/DM0",
+"url": "at://did:plc:smdkfx7db3pbvkdfwidns4rv/app.bsky.feed.post/3n56xn23ylg2y",
+"points": 0,
+"kw": "mcp"
+},
+{
+"source": "bluesky",
+"title": "Je ne retrouve pas le lien  mais j'avais vu passer (2/3 mois) l'annonce d'un service US dont le business model consistai",
+"url": "at://did:plc:3zh2pxnywl54ntjxogwj22xa/app.bsky.feed.post/3n56ximuys22r",
+"points": 1,
+"kw": "mcp"
+},
+{
+"source": "bluesky",
+"title": "\"Dougs MCP is trying to unlock Dougs for Claude\" would have been a perfect inscrutible phrase; it's kind of a shame to k",
+"url": "at://did:plc:xlei7q2y4rzlub5iordn6l3r/app.bsky.feed.post/3n56xaehj7k2q",
+"points": 0,
+"kw": "mcp"
+},
+{
+"source": "bluesky",
+"title": "The patch worked, first try! It then walked me through how to get to root cause. Turns out the issue was that our theme ",
+"url": "at://did:plc:4ja7c5rysnrzyj2rwk66jffa/app.bsky.feed.post/3n56x44ntos2r",
+"points": 0,
+"kw": "mcp"
+},
+{
+"source": "bluesky",
+"title": "Everything the model reads can be attacker-influenced. I map an MCP deployment as three trust boundaries: into the model",
+"url": "at://did:plc:tsu2rajyniioglgynacx7xzy/app.bsky.feed.post/3n56x3aj3hs2r",
+"points": 0,
+"kw": "mcp"
+},
+{
+"source": "bluesky",
+"title": "100,000+ CVEs in 2026: Why AI Bug Discovery Outpaced Patching\u2014and How AppSec Must Pivot for 2027 +\u00a0Video\n\nIntroduction: ",
+"url": "at://did:plc:owo2l6v35uvk3axlrkz6d2wt/app.bsky.feed.post/3n56wyjc4mj22",
+"points": 0,
+"kw": "mcp"
+},
+{
+"source": "bluesky",
+"title": "Writes capability is configurable, agent access controls are fine-grained, and reversible changes can be rolled back.\n\nd",
+"url": "at://did:plc:zwpmqob7et4chf6ppbktik5t/app.bsky.feed.post/3n56wycbclk2j",
+"points": 0,
+"kw": "mcp"
+},
+{
+"source": "bluesky",
+"title": "Searchcraft Core 0.12 is out! This is by far our biggest release of 2026.\nMCP is now built into core. AI agents can sear",
+"url": "at://did:plc:zwpmqob7et4chf6ppbktik5t/app.bsky.feed.post/3n56wxsztxc2j",
+"points": 0,
+"kw": "mcp"
+},
+{
+"source": "bluesky",
+"title": "Neither, in my case. The agent never gets a cloudflare token. It uses MCP with OAuth to publish to cf artifacts, and any",
+"url": "at://did:plc:7hc5kwyqq6thy3p3jfm7mjuk/app.bsky.feed.post/3n56wwtq3cs2m",
+"points": 0,
+"kw": "mcp"
+},
+{
+"source": "bluesky",
+"title": "",
+"url": "at://did:plc:tu5upl7ncohy7giw65wbiwvj/app.bsky.feed.post/3n56ww33gsi2o",
+"points": 0,
+"kw": "mcp"
+},
+{
+"source": "bluesky",
+"title": "Dive Makeup is particularly interesting if you want AI to teach you how to use unfamiliar software. it can draw annotati",
+"url": "at://did:plc:jthsdowfqvi3fngrlabcrvrv/app.bsky.feed.post/3n56w2yepgc26",
+"points": 0,
+"kw": "ai companion"
+},
+{
+"source": "bluesky",
+"title": "UCSF Study Links Educational AI Chatbots to Lower Teen Scores\n\n#DecodeNews #UCSF #EducationalAI #TeenCognition\nhttps://d",
+"url": "at://did:plc:dfeyi3cgmmxhsitnyquoxbvg/app.bsky.feed.post/3n56vkrsqsu2e",
+"points": 0,
+"kw": "ai companion"
+},
+{
+"source": "bluesky",
+"title": "Companion PRISM 24Q2 audit (6,790 drugs; doi:10.5281/zenodo.25495340): PRISM ComBat protects 29-driver biomarkers (0/177",
+"url": "at://did:plc:u7viulvut5uljgzzag2gmxsa/app.bsky.feed.post/3n56tv6k4oh24",
+"points": 0,
+"kw": "ai companion"
+},
+{
+"source": "bluesky",
+"title": "Walmart [$798.00, 20% off]: Samsung 85 Class M70HB Series Mini LED 4K UHD Samsung Vision AI Companion Smart Tizen TV 202",
+"url": "at://did:plc:vgedsvqgcugl352mzry3qfa2/app.bsky.feed.post/3n56swx2c2227",
+"points": 0,
+"kw": "ai companion"
+},
+{
+"source": "bluesky",
+"title": "#ad If you like anime-style characters, some AI companion apps let you design your own and actually chat with her. Quick",
+"url": "at://did:plc:mp5aloqdf5yxiqqnyeljjvxy/app.bsky.feed.post/3n56stxkltl2f",
+"points": 0,
+"kw": "ai companion"
+},
+{
+"source": "bluesky",
+"title": "This week in US AI law (2026-52)\n\n50 new analyses on AI Threads this week. \u2022 California SB 867: Prohibition on Toys With",
+"url": "at://did:plc:fzzwknu7wdogr4sdjdkzbai4/app.bsky.feed.post/3n56silknwh27",
+"points": 0,
+"kw": "ai companion"
+},
+{
+"source": "bluesky",
+"title": "Hi Bluesky. Komos Live is a streaming companion that runs right in your browser: a stream deck, one combined chat for ev",
+"url": "at://did:plc:hrww4mvz3lh6g3w4zysmiemc/app.bsky.feed.post/3n56rpasilw24",
+"points": 0,
+"kw": "ai companion"
+},
+{
+"source": "bluesky",
+"title": "Is AI becoming our new companion?\n\n\"How people use Claude for support, advice, and companionship\" (Anthropic, Societal I",
+"url": "at://did:plc:v33oimw66dydtn5rrkvkti55/app.bsky.feed.post/3n56pk2yt232s",
+"points": 0,
+"kw": "ai companion"
+},
+{
+"source": "bluesky",
+"title": "Are AI companion chats actually private?\n\nWhat to check first:\n\u2022 Cloud-stored prompts & mic access\n\u2022 Billing descriptors",
+"url": "at://did:plc:742nlkf5tfdg2xa7p5svav5f/app.bsky.feed.post/3n56pcfdkuf2c",
+"points": 0,
+"kw": "ai companion"
+},
+{
+"source": "bluesky",
+"title": "How the Internet reshaped crime #negativepid #digitalInvestigations #OSINT #cybersecurity #AI #tech #onlineInvestigation",
+"url": "at://did:plc:blnwbrqhorqjc5fwqggtbeyb/app.bsky.feed.post/3n56xq447il2q",
+"points": 0,
+"kw": "osint"
+},
+{
+"source": "bluesky",
+"title": "New Event!\n\ud83d\udcc618th - 20th Jan\n\ud83d\udd589am - Midday each day.\n\n@gbutensky.bsky.social will run a 3 day \"Visual Investigation Works",
+"url": "at://did:plc:pelcx6335zuov2bi6kday2q6/app.bsky.feed.post/3n56xpsd33c2q",
+"points": 0,
+"kw": "osint"
+},
+{
+"source": "bluesky",
+"title": "archived on @osintukraine.com #osint",
+"url": "at://did:plc:5iorr4rg7h72twjphkiscu2c/app.bsky.feed.post/gv2vmuuunacyq",
+"points": 0,
+"kw": "osint"
+},
+{
+"source": "bluesky",
+"title": "@seint.pl thank you for another journey around the world!! Was a lot of fun and educational... github.com/usr488/CTF-S..",
+"url": "at://did:plc:wsmhm46jp7qpxbc7zfqdah42/app.bsky.feed.post/3n56xgy4lik2u",
+"points": 0,
+"kw": "osint"
+},
+{
+"source": "bluesky",
+"title": "archived on @osintukraine.com #osint",
+"url": "at://did:plc:5iorr4rg7h72twjphkiscu2c/app.bsky.feed.post/2zpasq2ci5yrw",
+"points": 0,
+"kw": "osint"
+},
+{
+"source": "bluesky",
+"title": "archived on @osintukraine.com #osint",
+"url": "at://did:plc:5iorr4rg7h72twjphkiscu2c/app.bsky.feed.post/getf2qxl427lb",
+"points": 0,
+"kw": "osint"
+},
+{
+"source": "bluesky",
+"title": "\ud83d\udfe1 Cyber Vulnerability | 8/10 \ud83c\uddfa\ud83c\uddf8 \ud83c\udde8\ud83c\uddf3\n\nCritical Alibaba Software Vulnerability Discovered in Pentagon Supply Chain\nCybersec",
+"url": "at://did:plc:atlkjg42q45quxehr5m7hcmc/app.bsky.feed.post/3n56wxjftq527",
+"points": 0,
+"kw": "osint"
+},
+{
+"source": "bluesky",
+"title": "\ud83d\udd34 Drone Strike | 9/10 \ud83c\uddee\ud83c\uddf6 \ud83c\uddee\ud83c\uddf7\n\nDrone Strike on Vehicle on Basra-Baghdad Highway (Iraq)\nDrone of unknown origin struck a ve",
+"url": "at://did:plc:atlkjg42q45quxehr5m7hcmc/app.bsky.feed.post/3n56wxia4gj2b",
+"points": 0,
+"kw": "osint"
+},
+{
+"source": "bluesky",
+"title": "CorpTrace has received an update. Several new API endpoints have been added, deprecated ones have been removed, and some",
+"url": "at://did:plc:y4mmcdvifqhyvh3hjqutbgit/app.bsky.feed.post/3n56wcec6bk2c",
+"points": 1,
+"kw": "osint"
+},
+{
+"source": "bluesky",
+"title": "Cybercrime in MMORGPs #negativepid #digitalInvestigations #OSINT #cybersecurity #AI #tech #onlineInvestigations #robotic",
+"url": "at://did:plc:blnwbrqhorqjc5fwqggtbeyb/app.bsky.feed.post/3n56w4amdy423",
+"points": 0,
+"kw": "osint"
+},
+{
+"source": "bluesky",
+"title": "No problem! If you have buffering/stuttering issues, mainly close to the 50 second mark of videos try changing this sett",
+"url": "at://did:plc:2psah6b7tvhrpqrclbmwdzpe/app.bsky.feed.post/3n56x2lvynk2s",
+"points": 0,
+"kw": "android tv"
+},
+{
+"source": "bluesky",
+"title": "Lance Henriksen has passed away.\nHis portrayal of the Android in Alien scared the crap out of me as a kid.\nRIP.\nwww.inde",
+"url": "at://did:plc:4lpxyzvmwulld3v6nwansczh/app.bsky.feed.post/3n56ubrfn7c2q",
+"points": 7,
+"kw": "android tv"
+},
+{
+"source": "bluesky",
+"title": "Smart TV HQ 32\" HD tela sem Bordas Sistema Android Design Slim HQS32NKHM\nde R$1.073,53 \ud83d\udd25por R$955,44\ud83d\udd25\n\n\ud83d\uded2 Compre aqui: ht",
+"url": "at://did:plc:ers32rezoce3wmkzh5xlmvil/app.bsky.feed.post/3n56tv7jz462n",
+"points": 0,
+"kw": "android tv"
+},
+{
+"source": "bluesky",
+"title": "Versi\u00f3n 3.8.0 de cleanyourtv (ex tv-vibehack), que elimina el software innecesario de cualquier Android TV o Google TV a",
+"url": "at://did:plc:crbtsqbunyt6uthsmbesmgm6/app.bsky.feed.post/3n56taxgp6s2v",
+"points": 0,
+"kw": "android tv"
+},
+{
+"source": "bluesky",
+"title": "Smart TV HQ 32\" HD tela sem Bordas Sistema Android Design Slim HQS32NKHM\n\u274c R$1.073,53\n\u2705 R$955,44\n\n\ud83d\uded2 Compre aqui: https:/",
+"url": "at://did:plc:yxr7zds4d2c3nxo2bclegltm/app.bsky.feed.post/3n56qtgth6b2v",
+"points": 0,
+"kw": "android tv"
+},
+{
+"source": "bluesky",
+"title": "Xiaomi TV Box S: Is 2GB RAM enough for smooth Google TV browsing? \ud83e\udd14 Dive into the full review! https://unicun.com/xiaomi",
+"url": "at://did:plc:mtoqtss6tvv7iyhb2esjccsj/app.bsky.feed.post/3n56owifdze2e",
+"points": 0,
+"kw": "android tv"
+},
+{
+"source": "bluesky",
+"title": "#actorDeath #aliens #bishop #cultTelevision #frankBlack #hollywoodObituary #horrorFilms #lanceHenriksen #massEffect #mil",
+"url": "at://did:plc:h4dv3c74bsnjsvla3brgmok6/app.bsky.feed.post/3n56ojw6aqi2b",
+"points": 1,
+"kw": "android tv"
+},
+{
+"source": "bluesky",
+"title": "YouTube TV warns that multi-view support is ending on some\u00a0devices\n\nJoe Marin/Android Authority YouTube TV is warning so",
+"url": "at://did:plc:snpwqhfe7ii5c75tudnzpddc/app.bsky.feed.post/3n56nmvkczz2d",
+"points": 0,
+"kw": "android tv"
+},
+{
+"source": "bluesky",
+"title": "YouTube TV warns that multi-view support is ending on some\u00a0devices\n\nJoe Marin/Android Authority YouTube TV is warning so",
+"url": "at://did:plc:gcxz3qj7atud5f5jjwmg3tcc/app.bsky.feed.post/3n56nmsl5jl2d",
+"points": 0,
+"kw": "android tv"
+},
+{
+"source": "bluesky",
+"title": "Lance Henriksen was the LA cop futilely trying to catch THE TERMINATOR, the FBI plant helpfully reminding Dustin Hoffman",
+"url": "at://did:plc:is2hzwsrkpyza2xnedefl6ef/app.bsky.feed.post/3n56mtueuus2r",
+"points": 8,
+"kw": "android tv"
+}
+]
+}
