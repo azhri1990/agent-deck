@@ -18,7 +18,9 @@ tracker/dashboard/weather.
 | Hacker News (Algolia) | 8 | 80 signals |
 | Bluesky | 4 | 39 signals |
 
-Registry: `~/agent-deck/data/sweep_registry.json` (880 -> 1280 repos).
+Registry: `~/agent-deck/data/sweep_registry.json` (880 -> 1392 repos).
+Wave 2 (same day): 16 more GitHub queries (+134 repos) for the remaining
+objective topics.
 Raw hits: `~/agent-deck/data/mega_sweep_20261222.json` (397 repos, 178 apps,
 119 signals - the repo list includes trending entries not merged into the
 registry).
@@ -41,6 +43,25 @@ registry).
 - Knowledge/memory/optimization: toeverything/AFFiNE (83k),
   mem0ai/mem0 (70k, memory layer for AI agents),
   MemPalace/mempalace (61k, AI memory system).
+
+## Wave 2 topics (targeted GitHub queries)
+
+- weather app android: PranshulGG/WeatherMaster *3220 - multi-source Android weather app
+- dashboard android: sudiptacmd/homedroid *4393 - old Android phone as a home server (SSH, web hosting, Jellyfin)
+- godseye: VrushankPatel/godseye *162 - geospatial OSINT globe with live aircraft
+- voice assistant android: ahmedeltaher/Agnentic-Voice-AI-SDK *2584 - voice AI SDK for Android
+- speech to text android: k2-fsa/sherpa-onnx *16755 - STT/TTS/diarization on-device
+- ip scanner android: Taoviqinvicible/Tools-termux *615 - Termux tool scripts
+- device tracker: seemoo-lab/openhaystack *15269 - self-hosted AirTag-style tracking
+- youtube client android: MetrolistGroup/Metrolist *16479 - Material YouTube Music client
+- self healing agent: Evil0ctal/Douyin_TikTok_Download_API *22055 - download API with MCP
+- research agent: karpathy/autoresearch *102705 - agents running research automatically
+- coding agent: anomalyco/opencode *235011 - the open source coding agent
+- ui customization android: huanghaibin-dev/CalendarView *9420 - Canvas-based custom views
+- offline maps android: organicmaps/organicmaps *16399 - offline maps and navigation
+- camera viewer android: VideoExpertsGroup/RTSP.Player.Android *224 - RTSP/IP camera viewer
+- xxx iptv player: dbak91/another-iptv-player-mit-dab *0 - Fire TV-friendly IPTV fork
+- file organizer android: subinps/TelePlay *131 - self-hosted media streaming
 
 ## AI models/providers (local OmniRoute gateway)
 

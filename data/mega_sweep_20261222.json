@@ -3573,6 +3573,1212 @@
 "desc": "Bastille template to bootstrap Plex Media Server (Plex Pass)",
 "kw": "gl:media server",
 "url": "https://gitlab.com/bastillebsd-templates/plexmediaserver-plexpass"
+},
+{
+"source": "github",
+"repo": "PranshulGG/WeatherMaster",
+"stars": 3220,
+"lang": "Kotlin",
+"desc": "A Weather app for android with multiple sources \ud83c\udf26\ud83c\udf1e\u2614",
+"kw": "gh:weather app android",
+"url": "https://github.com/PranshulGG/WeatherMaster"
+},
+{
+"source": "github",
+"repo": "wdsqjq/FengYunWeather",
+"stars": 2484,
+"lang": "Kotlin",
+"desc": "\u98ce\u4e91\u5929\u6c14\u662fAndroid \u5e73\u53f0\u5f00\u6e90\u5929\u6c14 App\uff0c\u91c7\u7528Kotlin\u3001Room\u3001OKHttp3\u3001 \u534f\u7a0b\u7b49\u6846\u67b6\u5b9e\u73b0\u3002",
+"kw": "gh:weather app android",
+"url": "https://github.com/wdsqjq/FengYunWeather"
+},
+{
+"source": "github",
+"repo": "SilenceDut/KnowWeather",
+"stars": 1202,
+"lang": "Java",
+"desc": "\u4e00\u6b3e\u7f8e\u89c2\u3001\u5b9e\u7528\u7684\u5929\u6c14app\u3002\u5b9e\u8df5\u4e86\u6a21\u5757\u5316\u67b6\u6784 \u548c Android Architecture Components ",
+"kw": "gh:weather app android",
+"url": "https://github.com/SilenceDut/KnowWeather"
+},
+{
+"source": "github",
+"repo": "martykan/forecastie",
+"stars": 902,
+"lang": "Java",
+"desc": "A simple, opensource weather app for Android.",
+"kw": "gh:weather app android",
+"url": "https://github.com/martykan/forecastie"
+},
+{
+"source": "github",
+"repo": "survivingwithandroid/WeatherLib",
+"stars": 633,
+"lang": "Java",
+"desc": "Android Weather Library: android weather lib to develop weather based app fast and easily",
+"kw": "gh:weather app android",
+"url": "https://github.com/survivingwithandroid/WeatherLib"
+},
+{
+"source": "github",
+"repo": "furkanaskin/Weatherapp",
+"stars": 578,
+"lang": "Kotlin",
+"desc": "5 Day Forecast app that works on Android and uses latest tools (Kotlin, Navigation, Room, LiveData, Databinding, Dagger 2)",
+"kw": "gh:weather app android",
+"url": "https://github.com/furkanaskin/Weatherapp"
+},
+{
+"source": "github",
+"repo": "MatteoBattilana/WeatherView",
+"stars": 516,
+"lang": "Kotlin",
+"desc": "WeatherView is an Android Library let you make cool weather animations for your app",
+"kw": "gh:weather app android",
+"url": "https://github.com/MatteoBattilana/WeatherView"
+},
+{
+"source": "github",
+"repo": "ossappscollective/oss-weather",
+"stars": 504,
+"lang": "TypeScript",
+"desc": "An OSS weather app for iOS/Android",
+"kw": "gh:weather app android",
+"url": "https://github.com/ossappscollective/oss-weather"
+},
+{
+"source": "github",
+"repo": "woheller69/weather",
+"stars": 309,
+"lang": "Java",
+"desc": "A privacy friendly weather app for Android with built in rain radar",
+"kw": "gh:weather app android",
+"url": "https://github.com/woheller69/weather"
+},
+{
+"source": "github",
+"repo": "qwd/OpenWeatherPlus-Android",
+"stars": 250,
+"lang": "Java",
+"desc": "An open source weather APP for Android. \u5929\u6c14\u666e\u62c9\u65afAndroid\u7248\uff0c\u81ea\u5e26\u5929\u6c14\u6570\u636e\u7684\u5f00\u6e90\u5929\u6c14APP\u3002",
+"kw": "gh:weather app android",
+"url": "https://github.com/qwd/OpenWeatherPlus-Android"
+},
+{
+"source": "github",
+"repo": "sudiptacmd/homedroid",
+"stars": 4393,
+"lang": "Kotlin",
+"desc": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and ",
+"kw": "gh:dashboard android",
+"url": "https://github.com/sudiptacmd/homedroid"
+},
+{
+"source": "github",
+"repo": "wesbos/photo-frame-dashboard",
+"stars": 2019,
+"lang": "Python",
+"desc": "Getting ADB, root, backups and custom apps onto locked-down Android photo frames (Skylight Calendar, BIUFRAME)",
+"kw": "gh:dashboard android",
+"url": "https://github.com/wesbos/photo-frame-dashboard"
+},
+{
+"source": "github",
+"repo": "mithun50/openclaw-termux",
+"stars": 1767,
+"lang": "Dart",
+"desc": "Run OpenClaw AI Gateway on Android \u2014 standalone Flutter app with built-in terminal, web dashboard, and one-tap setup. Also available as a Te",
+"kw": "gh:dashboard android",
+"url": "https://github.com/mithun50/openclaw-termux"
+},
+{
+"source": "github",
+"repo": "panel-assistant/ha-integration",
+"stars": 1369,
+"lang": "Python",
+"desc": "Home Assistant integration that turns Android wall panels into fast dashboards with hands-free Assist voice control. It installs the panel a",
+"kw": "gh:dashboard android",
+"url": "https://github.com/panel-assistant/ha-integration"
+},
+{
+"source": "github",
+"repo": "hoangsvit/google-ai",
+"stars": 1345,
+"lang": "Python",
+"desc": "A terminal toolkit for Windows and macOS to inspect Google AI Pro offers through Android, ADB, Frida and Google Play. The shared Textual das",
+"kw": "gh:dashboard android",
+"url": "https://github.com/hoangsvit/google-ai"
+},
+{
+"source": "github",
+"repo": "jahirfiquitiva/Blueprint",
+"stars": 956,
+"lang": "Kotlin",
+"desc": "Free, feature-rich, easily customizable Android dashboard for icon packs",
+"kw": "gh:dashboard android",
+"url": "https://github.com/jahirfiquitiva/Blueprint"
+},
+{
+"source": "github",
+"repo": "woxingxiao/DashboardView",
+"stars": 847,
+"lang": "Java",
+"desc": "Android\u81ea\u5b9a\u4e49\u4eea\u8868\u76d8View\uff0c\u4eff\u65b0\u65e7\u4e24\u7248\u829d\u9ebb\u4fe1\u7528\u5206\u3001\u70ab\u9177\u6c7d\u8f66\u901f\u5ea6\u4eea\u8868\u76d8",
+"kw": "gh:dashboard android",
+"url": "https://github.com/woxingxiao/DashboardView"
+},
+{
+"source": "github",
+"repo": "RushB-fr/freekiosk",
+"stars": 812,
+"lang": "TypeScript",
+"desc": "FreeKiosk - Open-Source Android Kiosk Mode & Tablet Lockdown App for Digital Signage, Dashboards, POS & Single-Purpose Devices. Free Alterna",
+"kw": "gh:dashboard android",
+"url": "https://github.com/RushB-fr/freekiosk"
+},
+{
+"source": "github",
+"repo": "VrushankPatel/godseye",
+"stars": 162,
+"lang": "JavaScript",
+"desc": "Godseye 1.0: frontend-only geospatial OSINT globe with live aircraft, satellites, CCTV, traffic, and tactical HUD overlays.",
+"kw": "gh:godseye",
+"url": "https://github.com/VrushankPatel/godseye"
+},
+{
+"source": "github",
+"repo": "KamalDevelopers/GodsEyeView",
+"stars": 106,
+"lang": "C++",
+"desc": "The next most holy operating system.",
+"kw": "gh:godseye",
+"url": "https://github.com/KamalDevelopers/GodsEyeView"
+},
+{
+"source": "github",
+"repo": "AgnellusX1/GodsEye",
+"stars": 31,
+"lang": "JavaScript",
+"desc": "A Web-Based Smart Virtual Exam System, using Machine Learning",
+"kw": "gh:godseye",
+"url": "https://github.com/AgnellusX1/GodsEye"
+},
+{
+"source": "github",
+"repo": "guoyaohua/GodsEYE",
+"stars": 28,
+"lang": "Java",
+"desc": "\u4e0a\u5e1d\u4e4b\u773cGodsEye\u2014\u2014\u5b9a\u4f4d\u76d1\u63a7\uff0c\u5373\u65f6\u901a\u4fe1",
+"kw": "gh:godseye",
+"url": "https://github.com/guoyaohua/GodsEYE"
+},
+{
+"source": "github",
+"repo": "noaRoblesLevy/GodsEye",
+"stars": 24,
+"lang": "JavaScript",
+"desc": "This is a more polished version of my previous project (osint-worldmap) where I discover ways to use publicly available data sources to crea",
+"kw": "gh:godseye",
+"url": "https://github.com/noaRoblesLevy/GodsEye"
+},
+{
+"source": "github",
+"repo": "jkzhao/ansible-godseye",
+"stars": 24,
+"lang": "Shell",
+"desc": "ansible-playbook deploy distributed log system.(godseye is the system name)",
+"kw": "gh:godseye",
+"url": "https://github.com/jkzhao/ansible-godseye"
+},
+{
+"source": "github",
+"repo": "areebahmeddd/GodsEye",
+"stars": 20,
+"lang": "Python",
+"desc": "Automated News Feedback System",
+"kw": "gh:godseye",
+"url": "https://github.com/areebahmeddd/GodsEye"
+},
+{
+"source": "github",
+"repo": "jollncoelho/OsintGodseye",
+"stars": 16,
+"lang": "TypeScript",
+"desc": "Real-time tactical OSINT & GEOINT dashboard. Live flight tracking (ADS-B), maritime vessels, satellites, undersea telecom cables & HUD shade",
+"kw": "gh:godseye",
+"url": "https://github.com/jollncoelho/OsintGodseye"
+},
+{
+"source": "github",
+"repo": "CurlyParadox/Godseye",
+"stars": 14,
+"lang": "Python",
+"desc": "This project is based on Artificial Intelligence & Machine Learning using some libraries like: opencv, numpy & face_recognition.",
+"kw": "gh:godseye",
+"url": "https://github.com/CurlyParadox/Godseye"
+},
+{
+"source": "github",
+"repo": "valiantlynx/godseye",
+"stars": 14,
+"lang": "Jupyter Notebook",
+"desc": " A campus security app that uses machine vision and a trained model to detect violent and non-violent behavior. By tracking individuals with",
+"kw": "gh:godseye",
+"url": "https://github.com/valiantlynx/godseye"
+},
+{
+"source": "github",
+"repo": "ahmedeltaher/Agnentic-Voice-AI-SDK",
+"stars": 2584,
+"lang": "Kotlin",
+"desc": "Voice AI SDK is a reusable Android library that gives any app a full voice-driven AI conversation pipeline in minutes. Voice Assistant + And",
+"kw": "gh:voice assistant android",
+"url": "https://github.com/ahmedeltaher/Agnentic-Voice-AI-SDK"
+},
+{
+"source": "github",
+"repo": "HuskerMinion/techo5",
+"stars": 1610,
+"lang": "Go",
+"desc": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with i",
+"kw": "gh:voice assistant android",
+"url": "https://github.com/HuskerMinion/techo5"
+},
+{
+"source": "github",
+"repo": "Skythinker616/gpt-assistant-android",
+"stars": 911,
+"lang": "Java",
+"desc": "\u3010\u65b0\u589e\u667a\u80fd\u4f53\u6a21\u5f0f\u3011\u5b89\u5353\u7aef\u5168\u573a\u666fGPT\u52a9\u624b\uff0c\u53ef\u7528\u97f3\u91cf\u952e\u5524\u8d77\u5e76\u8fdb\u884c\u8bed\u97f3\u4ea4\u6d41\uff0c\u652f\u6301\u8054\u7f51\u3001\u62cd\u7167\u3001\u6a21\u677f\u3001\u9644\u4ef6\u89e3\u6790\u3001\u667a\u80fd\u4f53\u6a21\u5f0f\u7b49 | GPT assistant for Android, activated via volume keys for voice interaction, sup",
+"kw": "gh:voice assistant android",
+"url": "https://github.com/Skythinker616/gpt-assistant-android"
+},
+{
+"source": "github",
+"repo": "knoop7/Ava-Pro",
+"stars": 625,
+"lang": "Kotlin",
+"desc": "Ava turns any Android 5+ device into a voice-first Home Assistant kiosk. Native C++ under the hood, so a 10-year-old tablet still listens, t",
+"kw": "gh:voice assistant android",
+"url": "https://github.com/knoop7/Ava-Pro"
+},
+{
+"source": "github",
+"repo": "dwr-git/dewiar-app",
+"stars": 579,
+"lang": "Python",
+"desc": "\u0413\u043e\u043b\u043e\u0441\u043e\u0432\u0430\u044f \u043f\u043e\u043c\u043e\u0449\u043d\u0438\u0446\u0430 \u0441 \u043a\u043e\u043c\u0430\u043d\u0434\u043e\u0439 \u0418\u0418-\u043f\u0435\u0440\u0441\u043e\u043d\u0430\u0436\u0435\u0439 \u0434\u043b\u044f Windows, Ubuntu \u0438 Android \u2014 \u0434\u0435\u043b\u0430\u0435\u0442 \u0434\u0435\u043b\u0430 \u0433\u043e\u043b\u043e\u0441\u043e\u043c \u00b7 Voice AI assistant that actually does thi",
+"kw": "gh:voice assistant android",
+"url": "https://github.com/dwr-git/dewiar-app"
+},
+{
+"source": "github",
+"repo": "yuga-hashimoto/openclaw-assistant",
+"stars": 331,
+"lang": "Kotlin",
+"desc": "OpenClaw voice assistant app for Android - Wake word activation & system assistant integration",
+"kw": "gh:voice assistant android",
+"url": "https://github.com/yuga-hashimoto/openclaw-assistant"
+},
+{
+"source": "github",
+"repo": "brownard/Ava",
+"stars": 191,
+"lang": "Kotlin",
+"desc": "An Android voice assistant for Home Assistant using the ESPHome protocol",
+"kw": "gh:voice assistant android",
+"url": "https://github.com/brownard/Ava"
+},
+{
+"source": "github",
+"repo": "gonzaroman/acornix",
+"stars": 177,
+"lang": "Kotlin",
+"desc": "Shortcuts for Android like iPhone Shortcuts (Atajos para Android), Android automation, Tasker alternative. No code app creator, AI app gener",
+"kw": "gh:voice assistant android",
+"url": "https://github.com/gonzaroman/acornix"
+},
+{
+"source": "github",
+"repo": "k2-fsa/sherpa-onnx",
+"stars": 16755,
+"lang": "C++",
+"desc": "Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime wi",
+"kw": "gh:speech to text android",
+"url": "https://github.com/k2-fsa/sherpa-onnx"
+},
+{
+"source": "github",
+"repo": "ciddwd/overlay-translator",
+"stars": 1610,
+"lang": "Kotlin",
+"desc": "\u65e0\u9700 ROOT \u7684\u5f00\u6e90 Android \u5c4f\u5e55\u5b9e\u65f6\u7ffb\u8bd1\u5de5\u5177\uff0c\u9002\u5408\u6e38\u620f\u3001\u89c6\u89c9\u5c0f\u8bf4\u548c\u6f2b\u753b\u3002\u652f\u6301\u7aef\u4fa7\u4e0e\u4e91\u7aef OCR\u3001\u79bb\u7ebf LLM\u3001\u591a\u79cd\u7ffb\u8bd1\u670d\u52a1\u548c\u6587\u5b57\u6717\u8bfb\uff08TTS\uff09\uff0c\u8bd1\u6587\u53ef\u76f4\u63a5\u663e\u793a\u5728\u753b\u9762\u4e0a\u3002Open-source no-root Android real-time screen trans",
+"kw": "gh:speech to text android",
+"url": "https://github.com/ciddwd/overlay-translator"
+},
+{
+"source": "github",
+"repo": "tetherto/qvac",
+"stars": 1007,
+"lang": "TypeScript",
+"desc": "Open-source local AI SDK - run AI on-device with no cloud, no API keys. Supports GGUF, RAG, image, music, and video generation, speech-to-te",
+"kw": "gh:speech to text android",
+"url": "https://github.com/tetherto/qvac"
+},
+{
+"source": "github",
+"repo": "sipeter/CloneTTS",
+"stars": 955,
+"lang": null,
+"desc": "A lightweight, offline Android Text-to-Speech (TTS) engine enabling seamless system-wide voice cloning and high-fidelity text reading. / \u8fd0\u884c\u5728",
+"kw": "gh:speech to text android",
+"url": "https://github.com/sipeter/CloneTTS"
+},
+{
+"source": "github",
+"repo": "cboard-org/cboard",
+"stars": 775,
+"lang": "JavaScript",
+"desc": "Open-source AAC app for people with speech and language impairments. Supports symbols, text-to-speech in 40+ languages, offline use, and swi",
+"kw": "gh:speech to text android",
+"url": "https://github.com/cboard-org/cboard"
+},
+{
+"source": "github",
+"repo": "ak1394/react-native-tts",
+"stars": 696,
+"lang": "Java",
+"desc": "React Native Text-To-Speech library for Android and iOS",
+"kw": "gh:speech to text android",
+"url": "https://github.com/ak1394/react-native-tts"
+},
+{
+"source": "github",
+"repo": "HuangAntimony/Hoshi-Reader-Android",
+"stars": 554,
+"lang": "Kotlin",
+"desc": "Hoshi Reader Android: Japanese EPUB reader with Yomitan lookup, Anki mining, audiobook read-along, text-to-speech(TTS), and e-ink support.",
+"kw": "gh:speech to text android",
+"url": "https://github.com/HuangAntimony/Hoshi-Reader-Android"
+},
+{
+"source": "github",
+"repo": "gotev/android-speech",
+"stars": 535,
+"lang": "Java",
+"desc": "Android speech recognition and text to speech made easy",
+"kw": "gh:speech to text android",
+"url": "https://github.com/gotev/android-speech"
+},
+{
+"source": "github",
+"repo": "CodeBySonu95/VoxSherpa-TTS",
+"stars": 340,
+"lang": "Java",
+"desc": "\ud83c\udf99\ufe0f VoxSherpa TTS   Offline Neural Text-to-Speech Engine for Android  \u26a1 Sherpa-ONNX powered   \ud83d\udd0a Natural voice synthesis   \ud83d\udcf1 Fully offline pro",
+"kw": "gh:speech to text android",
+"url": "https://github.com/CodeBySonu95/VoxSherpa-TTS"
+},
+{
+"source": "github",
+"repo": "khanhuitse05/speech-and-text-unity-ios-android",
+"stars": 325,
+"lang": "C#",
+"desc": "Speed to text in Unity iOS use Native Speech Recognition",
+"kw": "gh:speech to text android",
+"url": "https://github.com/khanhuitse05/speech-and-text-unity-ios-android"
+},
+{
+"source": "github",
+"repo": "Taoviqinvicible/Tools-termux",
+"stars": 615,
+"lang": null,
+"desc": "1.[Script Termux] -Cmatrix *apt-get update *apt-get upgrade *apt-get install nmap *apt-get install python *apt-get install list *apt-get ins",
+"kw": "gh:ip scanner android",
+"url": "https://github.com/Taoviqinvicible/Tools-termux"
+},
+{
+"source": "github",
+"repo": "tnt-wolve/ch3r0",
+"stars": 339,
+"lang": null,
+"desc": "Hackingtool Menu \ud83e\uddf0 AnonSurf Information Gathering Password Attack Wireless Attack SQL Injection Tools Phishing Attack Web Attack Tool Post e",
+"kw": "gh:ip scanner android",
+"url": "https://github.com/tnt-wolve/ch3r0"
+},
+{
+"source": "github",
+"repo": "MGz-Staze/tools-Termux",
+"stars": 151,
+"lang": null,
+"desc": "Cara Update dan Upgrade Termux  pkg update && pkg upgrade  Tools Pendukung untuk Termux  Tools pendukung yang di perlukan agar tools yang la",
+"kw": "gh:ip scanner android",
+"url": "https://github.com/MGz-Staze/tools-Termux"
+},
+{
+"source": "github",
+"repo": "onlyoyrao999/cfnatddnsgo",
+"stars": 105,
+"lang": "Kotlin",
+"desc": "CF IP Scanner & DNS Sync \u662f\u4e00\u6b3e\u57fa\u4e8e Android \u5e73\u53f0\u7684 Cloudflare \u4f18\u9009 IP \u626b\u63cf\u4e0e\u81ea\u52a8 DNS \u89e3\u6790\u540c\u6b65\u5de5\u5177\u3002\u5b83\u53ef\u4ee5\u5e2e\u52a9\u60a8\u5feb\u901f\u626b\u63cf Cloudflare \u8fb9\u7f18\u8282\u70b9\uff0c\u627e\u51fa\u5ef6\u8fdf\u6700\u4f4e\u7684\u4f18\u8d28 IP\uff0c\u5e76\u4e25\u683c\u6309\u7167\u8282\u70b9\u533a\u57df\u81ea\u52a8\u5c06\u5176\u540c\u6b65\u5230\u60a8\u7684 Clou",
+"kw": "gh:ip scanner android",
+"url": "https://github.com/onlyoyrao999/cfnatddnsgo"
+},
+{
+"source": "github",
+"repo": "raspberry-tips/rpi-app",
+"stars": 52,
+"lang": "Dart",
+"desc": "Android App zum Auffinden von Raspberry Pis im Heimnetz - IP Scanner und Tools von raspberry.tips",
+"kw": "gh:ip scanner android",
+"url": "https://github.com/raspberry-tips/rpi-app"
+},
+{
+"source": "github",
+"repo": "dmashuda/networkScanner",
+"stars": 42,
+"lang": "Java",
+"desc": "A network scanner for android. Uses the new UI components Cardview and Recyclview. Displays the IP, Host Name, and MAC address for all of th",
+"kw": "gh:ip scanner android",
+"url": "https://github.com/dmashuda/networkScanner"
+},
+{
+"source": "github",
+"repo": "arshiacomplus/WarpScanner-android-GUI",
+"stars": 40,
+"lang": "Python",
+"desc": "This is an Warp IP Scanner and you can get wireguard config too",
+"kw": "gh:ip scanner android",
+"url": "https://github.com/arshiacomplus/WarpScanner-android-GUI"
+},
+{
+"source": "github",
+"repo": "onlyoyrao999/cfnatddnsgomod-2",
+"stars": 22,
+"lang": "Kotlin",
+"desc": "CF IP Scanner & DNS Sync \u662f\u4e00\u6b3e\u57fa\u4e8e Android \u5e73\u53f0\u7684 Cloudflare \u4f18\u9009 IP \u626b\u63cf\u4e0e\u81ea\u52a8 DNS \u89e3\u6790\u540c\u6b65\u5de5\u5177\u3002\u5b83\u53ef\u4ee5\u5e2e\u52a9\u60a8\u5feb\u901f\u626b\u63cf Cloudflare \u8fb9\u7f18\u8282\u70b9\uff0c\u627e\u51fa\u5ef6\u8fdf\u6700\u4f4e\u7684\u4f18\u8d28 IP\uff0c\u5e76\u4e25\u683c\u6309\u7167\u8282\u70b9\u533a\u57df\u81ea\u52a8\u5c06\u5176\u540c\u6b65\u5230\u60a8\u7684 Clou",
+"kw": "gh:ip scanner android",
+"url": "https://github.com/onlyoyrao999/cfnatddnsgomod-2"
+},
+{
+"source": "github",
+"repo": "lark-eng/cloud-flare-ip-scanner-android",
+"stars": 14,
+"lang": "Kotlin",
+"desc": "\u06cc\u06a9 \u0627\u0633\u06a9\u0646\u0631 \u0628\u0627 \u0642\u0627\u0628\u0644\u06cc\u062a \u0647\u0627\u06cc \u0641\u0631\u0627\u0648\u0627\u0646 \u0628\u0631\u0627 \u06cc\u0627\u0641\u062a\u0646 \u0627\u06cc\u067e\u06cc \u0647\u0627\u06cc \u062a\u0645\u06cc\u0632 \u06a9\u0644\u0648\u062f \u0641\u0644\u0631 \u060c \u0642\u0627\u0628\u0644\u06cc\u062a \u062a\u0633\u062a \u0633\u0631\u0639\u062a \u0648 \u062c\u0633\u062a \u0648 \u062c\u0648 \u0628\u0627 \u06a9\u0627\u0646\u0641\u06cc\u06af \u0647\u0645 \u0641\u0631\u0627\u0647\u0645\u0647",
+"kw": "gh:ip scanner android",
+"url": "https://github.com/lark-eng/cloud-flare-ip-scanner-android"
+},
+{
+"source": "github",
+"repo": "seemoo-lab/openhaystack",
+"stars": 15269,
+"lang": "Swift",
+"desc": "Build your own 'AirTags' \ud83c\udff7 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+"kw": "gh:device tracker",
+"url": "https://github.com/seemoo-lab/openhaystack"
+},
+{
+"source": "github",
+"repo": "YaoApp/yao",
+"stars": 8402,
+"lang": "Go",
+"desc": "\u2728 All your agents and workspaces in one place, on every device you own. Track tasks on a board, accessible from desktop, mobile, browser, or",
+"kw": "gh:device tracker",
+"url": "https://github.com/YaoApp/yao"
+},
+{
+"source": "github",
+"repo": "traccar/traccar",
+"stars": 8380,
+"lang": "Java",
+"desc": "Open source GPS tracking platform - self-hosted or managed, 200+ device protocols",
+"kw": "gh:device tracker",
+"url": "https://github.com/traccar/traccar"
+},
+{
+"source": "github",
+"repo": "gommzystudio/device-activity-tracker",
+"stars": 5332,
+"lang": "TypeScript",
+"desc": "A phone number can reveal whether a device is active, in standby or offline (and more). This PoC demonstrates how delivery receipts + RTT ti",
+"kw": "gh:device tracker",
+"url": "https://github.com/gommzystudio/device-activity-tracker"
+},
+{
+"source": "github",
+"repo": "charles2gan/GDA-android-reversing-Tool",
+"stars": 4889,
+"lang": "Python",
+"desc": "the fastest and most powerful android decompiler(native tool working without Java VM) for the APK, DEX, ODEX, OAT, JAR, AAR, and CLASS file.",
+"kw": "gh:device tracker",
+"url": "https://github.com/charles2gan/GDA-android-reversing-Tool"
+},
+{
+"source": "github",
+"repo": "Javis603/token-monitor",
+"stars": 4845,
+"lang": "JavaScript",
+"desc": "Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sessions across 57+ AI coding tools \u2014 Claude Code, Cod",
+"kw": "gh:device tracker",
+"url": "https://github.com/Javis603/token-monitor"
+},
+{
+"source": "github",
+"repo": "BlackHatDevX/openspot-music-app",
+"stars": 3356,
+"lang": "TypeScript",
+"desc": "OpenSpot is a free, open-source music app that lets you stream and download high-quality tracks across all your devices. With a sleek, intui",
+"kw": "gh:device tracker",
+"url": "https://github.com/BlackHatDevX/openspot-music-app"
+},
+{
+"source": "github",
+"repo": "woop/awesome-quantified-self",
+"stars": 2831,
+"lang": null,
+"desc": ":bar_chart: Websites, Resources, Devices, Wearables, Applications, and Platforms for Self Tracking",
+"kw": "gh:device tracker",
+"url": "https://github.com/woop/awesome-quantified-self"
+},
+{
+"source": "github",
+"repo": "calebmadrigal/trackerjacker",
+"stars": 2748,
+"lang": "Python",
+"desc": "Like nmap for mapping wifi networks you're not connected to, plus device tracking",
+"kw": "gh:device tracker",
+"url": "https://github.com/calebmadrigal/trackerjacker"
+},
+{
+"source": "github",
+"repo": "MatthewKuKanich/FindMyFlipper",
+"stars": 2254,
+"lang": "Python",
+"desc": "The FindMy Flipper app turns your FlipperZero into an AirTag or other tracking device, compatible with Apple AirTags and Samsung SmartTag an",
+"kw": "gh:device tracker",
+"url": "https://github.com/MatthewKuKanich/FindMyFlipper"
+},
+{
+"source": "github",
+"repo": "MetrolistGroup/Metrolist",
+"stars": 16479,
+"lang": "Kotlin",
+"desc": "Material Design YouTube Music client for Android, iOS and desktop",
+"kw": "gh:youtube client android",
+"url": "https://github.com/MetrolistGroup/Metrolist"
+},
+{
+"source": "github",
+"repo": "InfinityLoop1308/PipePipe",
+"stars": 7523,
+"lang": "Shell",
+"desc": "An open-source Android streaming client for YouTube, BiliBili, NicoNico and more, with powerful customization, content filtering and plugin ",
+"kw": "gh:youtube client android",
+"url": "https://github.com/InfinityLoop1308/PipePipe"
+},
+{
+"source": "github",
+"repo": "Clash-Projects/LastWave-Native",
+"stars": 7191,
+"lang": "Kotlin",
+"desc": "Simple Android YouTube Music client with Material UI, Liquid Glass, Bit-Perfect playback, Automix, Lossless addons & advanced audiophile fea",
+"kw": "gh:youtube client android",
+"url": "https://github.com/Clash-Projects/LastWave-Native"
+},
+{
+"source": "github",
+"repo": "z-huang/InnerTune",
+"stars": 6171,
+"lang": "Kotlin",
+"desc": "A Material 3 YouTube Music client for Android",
+"kw": "gh:youtube client android",
+"url": "https://github.com/z-huang/InnerTune"
+},
+{
+"source": "github",
+"repo": "vivizzz007/vivi-music",
+"stars": 4440,
+"lang": "Kotlin",
+"desc": "Vivi-Music is an expressive Material 3\u2013based YouTube Music client for Android.",
+"kw": "gh:youtube client android",
+"url": "https://github.com/vivizzz007/vivi-music"
+},
+{
+"source": "github",
+"repo": "Flow-Tube/Flow",
+"stars": 4218,
+"lang": "Kotlin",
+"desc": "A modern, feature-rich YouTube and YouTube  Music client with local recommendation for Android built with Jetpack Compose",
+"kw": "gh:youtube client android",
+"url": "https://github.com/Flow-Tube/Flow"
+},
+{
+"source": "github",
+"repo": "biolend83/tubehaus",
+"stars": 3527,
+"lang": "JavaScript",
+"desc": "A private YouTube client. Try it now at tube.haus, or self-host it (one docker compose); native apps for Android, Windows, macOS, Linux and ",
+"kw": "gh:youtube client android",
+"url": "https://github.com/biolend83/tubehaus"
+},
+{
+"source": "github",
+"repo": "EchoMusicApp/Echo-Music",
+"stars": 3366,
+"lang": "Kotlin",
+"desc": "A free, open-source YouTube Music client for Android.",
+"kw": "gh:youtube client android",
+"url": "https://github.com/EchoMusicApp/Echo-Music"
+},
+{
+"source": "github",
+"repo": "Avaneesh-Inamdar/Stream-Tube-Desktop",
+"stars": 3071,
+"lang": "Rust",
+"desc": "Native YouTube client for Windows, Linux and Android, with SponsorBlock, DeArrow and Return YouTube Dislike built in. No ads, no tracking.",
+"kw": "gh:youtube client android",
+"url": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop"
+},
+{
+"source": "github",
+"repo": "Evil0ctal/Douyin_TikTok_Download_API",
+"stars": 22055,
+"lang": "Python",
+"desc": "\ud83d\ude80 \u81ea\u6258\u7ba1\u7684\u6296\u97f3\u3001TikTok \u6570\u636e\u91c7\u96c6\u4e0e\u65e0\u6c34\u5370\u89c6\u9891\u4e0b\u8f7d API\uff0c\u652f\u6301 AI agent \u901a\u8fc7 MCP \u8c03\u7528\u4e0e\u79bb\u7ebf\u8bed\u97f3\u8f6c\u6587\u5b57\uff0cDocker \u4e00\u952e\u90e8\u7f72\u3002| Self-hosted TikTok & Douyin scraper and no-watermark video down",
+"kw": "gh:self healing agent",
+"url": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API"
+},
+{
+"source": "github",
+"repo": "superloglabs/superlog",
+"stars": 1541,
+"lang": "TypeScript",
+"desc": "Open-source observability tool that uses AI agents to self-heal your software",
+"kw": "gh:self healing agent",
+"url": "https://github.com/superloglabs/superlog"
+},
+{
+"source": "github",
+"repo": "opencrabs/opencrabs",
+"stars": 1068,
+"lang": "Rust",
+"desc": "The all-in-one AI agent. Build mobile apps, frontend, backend, manages files, deep research, schedule tasks and events. Self-improving, self",
+"kw": "gh:self healing agent",
+"url": "https://github.com/opencrabs/opencrabs"
+},
+{
+"source": "github",
+"repo": "usehelix/helix",
+"stars": 816,
+"lang": "TypeScript",
+"desc": "Self-healing infrastructure for AI agent payments. 90.3% auto-recovery.",
+"kw": "gh:self healing agent",
+"url": "https://github.com/usehelix/helix"
+},
+{
+"source": "github",
+"repo": "mozarkai/optics-framework",
+"stars": 604,
+"lang": "Python",
+"desc": "Open-source test automation for Android, iOS, web, smart TV (Android TV, Tizen, webOS) and Bluetooth (BLE) devices. Write tests as CSV/YAML,",
+"kw": "gh:self healing agent",
+"url": "https://github.com/mozarkai/optics-framework"
+},
+{
+"source": "github",
+"repo": "huanchong-99/SoloDawn",
+"stars": 314,
+"lang": "Go",
+"desc": "Catches and repairs AI hallucinations before delivery: three quality gates, 31 built-in rules, a self-healing loop and a 90-point acceptance",
+"kw": "gh:self healing agent",
+"url": "https://github.com/huanchong-99/SoloDawn"
+},
+{
+"source": "github",
+"repo": "aqstack/sentinel",
+"stars": 286,
+"lang": "Go",
+"desc": "Self-healing edge computing agent with predictive failure detection and partition-resilient orchestration for Kubernetes",
+"kw": "gh:self healing agent",
+"url": "https://github.com/aqstack/sentinel"
+},
+{
+"source": "github",
+"repo": "mldsveda/PyScrappy",
+"stars": 268,
+"lang": "Python",
+"desc": "Adaptive Python web scraping toolkit + MCP server for AI agents. Self-healing selectors that survive site changes, TLS-fingerprint stealth t",
+"kw": "gh:self healing agent",
+"url": "https://github.com/mldsveda/PyScrappy"
+},
+{
+"source": "github",
+"repo": "EthanChan050430/Saki-Panel",
+"stars": 165,
+"lang": "TypeScript",
+"desc": "Next-gen AI-native server ops panel with an in-workspace SRE agent. Crash self-healing, safe rollbacks, Docker/game servers, and local Ollam",
+"kw": "gh:self healing agent",
+"url": "https://github.com/EthanChan050430/Saki-Panel"
+},
+{
+"source": "github",
+"repo": "byt3bl33d3r/figaro",
+"stars": 156,
+"lang": "Python",
+"desc": "Orchestrate fleets of Claude Code & Claude Computer Use agents across containers, VMs, and physical devices. Live desktop streaming, intelli",
+"kw": "gh:self healing agent",
+"url": "https://github.com/byt3bl33d3r/figaro"
+},
+{
+"source": "github",
+"repo": "karpathy/autoresearch",
+"stars": 102705,
+"lang": "Python",
+"desc": "AI agents running research on single-GPU nanochat training automatically",
+"kw": "gh:research agent",
+"url": "https://github.com/karpathy/autoresearch"
+},
+{
+"source": "github",
+"repo": "microsoft/qlib",
+"stars": 51275,
+"lang": "Python",
+"desc": "Qlib is an AI-oriented Quant investment platform that aims to use AI tech to empower Quant Research, from exploring ideas to implementing pr",
+"kw": "gh:research agent",
+"url": "https://github.com/microsoft/qlib"
+},
+{
+"source": "github",
+"repo": "khoj-ai/khoj",
+"stars": 38513,
+"lang": "Python",
+"desc": "Your private AI second brain. Get answers from the web and your docs. Build custom agents, schedule automations, do deep research. Turn any ",
+"kw": "gh:research agent",
+"url": "https://github.com/khoj-ai/khoj"
+},
+{
+"source": "github",
+"repo": "alirezarezvani/claude-skills",
+"stars": 31513,
+"lang": "Python",
+"desc": "410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code",
+"kw": "gh:research agent",
+"url": "https://github.com/alirezarezvani/claude-skills"
+},
+{
+"source": "github",
+"repo": "assafelovic/gpt-researcher",
+"stars": 31274,
+"lang": "Python",
+"desc": "An autonomous agent that conducts deep research on any data using any LLM providers",
+"kw": "gh:research agent",
+"url": "https://github.com/assafelovic/gpt-researcher"
+},
+{
+"source": "github",
+"repo": "virattt/dexter",
+"stars": 28098,
+"lang": "TypeScript",
+"desc": "An autonomous agent for deep financial research",
+"kw": "gh:research agent",
+"url": "https://github.com/virattt/dexter"
+},
+{
+"source": "github",
+"repo": "joonspk-research/generative_agents",
+"stars": 22497,
+"lang": null,
+"desc": "Generative Agents: Interactive Simulacra of Human Behavior",
+"kw": "gh:research agent",
+"url": "https://github.com/joonspk-research/generative_agents"
+},
+{
+"source": "github",
+"repo": "anomalyco/opencode",
+"stars": 235011,
+"lang": "Rust",
+"desc": "The open source coding agent.",
+"kw": "gh:coding agent",
+"url": "https://github.com/anomalyco/opencode"
+},
+{
+"source": "github",
+"repo": "DietrichGebert/ponytail",
+"stars": 217645,
+"lang": "JavaScript",
+"desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+"kw": "gh:coding agent",
+"url": "https://github.com/DietrichGebert/ponytail"
+},
+{
+"source": "github",
+"repo": "ultraworkers/claw-code",
+"stars": 194218,
+"lang": "Rust",
+"desc": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex \u2014 developed and maintained with no human intervention.",
+"kw": "gh:coding agent",
+"url": "https://github.com/ultraworkers/claw-code"
+},
+{
+"source": "github",
+"repo": "VoltAgent/awesome-design-md",
+"stars": 143664,
+"lang": null,
+"desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matchi",
+"kw": "gh:coding agent",
+"url": "https://github.com/VoltAgent/awesome-design-md"
+},
+{
+"source": "github",
+"repo": "openai/codex",
+"stars": 139499,
+"lang": "Rust",
+"desc": "Coding agent that runs in your terminal",
+"kw": "gh:coding agent",
+"url": "https://github.com/openai/codex"
+},
+{
+"source": "github",
+"repo": "huanghaibin-dev/CalendarView",
+"stars": 9420,
+"lang": "Java",
+"desc": "RecyclerView? ListView or ViewGroup? No, it's Canvas! Ultra performance and free customization interface! Vertical and horizontal, Fast rend",
+"kw": "gh:ui customization android",
+"url": "https://github.com/huanghaibin-dev/CalendarView"
+},
+{
+"source": "github",
+"repo": "junixapp/XPopup",
+"stars": 8020,
+"lang": "Java",
+"desc": "\ud83d\udd25XPopup2.0\u7248\u672c\u91cd\u78c5\u6765\u88ad\uff0c2\u500d\u4ee5\u4e0a\u6027\u80fd\u63d0\u5347\uff0c\u5e26\u6765\u53ef\u89c2\u7684\u52a8\u753b\u6027\u80fd\u4f18\u5316\u548c\u4ea4\u4e92\u7ec6\u8282\u7684\u63d0\u5347\uff01\uff01\uff01\u529f\u80fd\u5f3a\u5927\uff0c\u4ea4\u4e92\u4f18\u96c5\uff0c\u52a8\u753b\u4e1d\u6ed1\u7684\u901a\u7528\u5f39\u7a97\uff01\u53ef\u4ee5\u66ff\u4ee3Dialog\uff0cPopupWindow\uff0cPopupMenu\uff0cBottomSheet\uff0cDrawerLayout\uff0cSpinner\u7b49\u7ec4\u4ef6\uff0c\u81ea\u5e26\u5341",
+"kw": "gh:ui customization android",
+"url": "https://github.com/junixapp/XPopup"
+},
+{
+"source": "github",
+"repo": "stfalcon-studio/ChatKit",
+"stars": 3719,
+"lang": "Java",
+"desc": "Android library. Flexible components for chat UI implementation with flexible possibilities for styling, customizing and data management.  M",
+"kw": "gh:ui customization android",
+"url": "https://github.com/stfalcon-studio/ChatKit"
+},
+{
+"source": "github",
+"repo": "Turbo1123/roubao",
+"stars": 2433,
+"lang": "Swift",
+"desc": "\u8089\u5305 Roubao 2.0 for iPhone: open-source iOS AI agent with owner-authorized Micro-X UI control, custom models, resumable tasks and PDF reports.",
+"kw": "gh:ui customization android",
+"url": "https://github.com/Turbo1123/roubao"
+},
+{
+"source": "github",
+"repo": "Hamza417/Inure",
+"stars": 2047,
+"lang": "Kotlin",
+"desc": "An elegant and beautiful premium Android app manager with Root and Shizuku support, a built-in terminal, analytics, virustotal, debloat, sta",
+"kw": "gh:ui customization android",
+"url": "https://github.com/Hamza417/Inure"
+},
+{
+"source": "github",
+"repo": "codenameone/CodenameOne",
+"stars": 1966,
+"lang": "Java",
+"desc": "Open-source framework for native apps from one Java codebase, with a custom-rendered UI you control across iOS, Android, desktop, web, and w",
+"kw": "gh:ui customization android",
+"url": "https://github.com/codenameone/CodenameOne"
+},
+{
+"source": "github",
+"repo": "BakerJQ/Android-InfiniteCards",
+"stars": 1716,
+"lang": "Java",
+"desc": "An infinite card switching UI for Android, support custom animation    \u81ea\u5b9a\u4e49\u5b9e\u73b0\u795e\u5947\u52a8\u6548\u7684\u5361\u7247\u5207\u6362\u89c6\u56fe",
+"kw": "gh:ui customization android",
+"url": "https://github.com/BakerJQ/Android-InfiniteCards"
+},
+{
+"source": "github",
+"repo": "alibaba/Virtualview-Android",
+"stars": 1445,
+"lang": "Java",
+"desc": "A light way to build UI in custom XML.",
+"kw": "gh:ui customization android",
+"url": "https://github.com/alibaba/Virtualview-Android"
+},
+{
+"source": "github",
+"repo": "AGenUI/AGenUI",
+"stars": 1275,
+"lang": "C++",
+"desc": "Native A2UI Renderer for iOS/Android/HarmonyOS. High performance streaming Generative UI. Custom Components, Styles and more. ",
+"kw": "gh:ui customization android",
+"url": "https://github.com/AGenUI/AGenUI"
+},
+{
+"source": "github",
+"repo": "HatsuneMikuUwU/MikuBoxForAndroid",
+"stars": 803,
+"lang": "Kotlin",
+"desc": "MikuBox is based NekoBox with Miku UI and theme custom",
+"kw": "gh:ui customization android",
+"url": "https://github.com/HatsuneMikuUwU/MikuBoxForAndroid"
+},
+{
+"source": "github",
+"repo": "organicmaps/organicmaps",
+"stars": 16399,
+"lang": "C++",
+"desc": "\ud83c\udf43 Organic Maps is a free Android & iOS offline maps app for more than 12M travelers, tourists, hikers, and cyclists. It uses crowd-sourced O",
+"kw": "gh:offline maps android",
+"url": "https://github.com/organicmaps/organicmaps"
+},
+{
+"source": "github",
+"repo": "mapsme/omim",
+"stars": 4606,
+"lang": "C++",
+"desc": "\ud83d\uddfa\ufe0f MAPS.ME \u2014 Offline OpenStreetMap maps for iOS and Android",
+"kw": "gh:offline maps android",
+"url": "https://github.com/mapsme/omim"
+},
+{
+"source": "github",
+"repo": "MerginMaps/mobile",
+"stars": 395,
+"lang": "C++",
+"desc": "Mergin Maps mobile app \ud83d\udcf2 Open QGIS projects and manage vector data on your phone, even offline \ud83d\udcf6 (Android/iOS/Windows app)",
+"kw": "gh:offline maps android",
+"url": "https://github.com/MerginMaps/mobile"
+},
+{
+"source": "github",
+"repo": "maplibre/flutter-maplibre-gl",
+"stars": 387,
+"lang": "Dart",
+"desc": "Flutter plugin for MapLibre: vendor\u2011neutral vector & raster maps on Android, iOS and Web, with custom styles, offline regions, GeoJSON layer",
+"kw": "gh:offline maps android",
+"url": "https://github.com/maplibre/flutter-maplibre-gl"
+},
+{
+"source": "github",
+"repo": "Akylas/alpimaps",
+"stars": 199,
+"lang": "TypeScript",
+"desc": "Offline map app iOS/Android",
+"kw": "gh:offline maps android",
+"url": "https://github.com/Akylas/alpimaps"
+},
+{
+"source": "github",
+"repo": "mapsme/api-android",
+"stars": 185,
+"lang": "Java",
+"desc": "Offline Maps API for Android",
+"kw": "gh:offline maps android",
+"url": "https://github.com/mapsme/api-android"
+},
+{
+"source": "github",
+"repo": "p-lr/TrekMe",
+"stars": 119,
+"lang": null,
+"desc": "Offline maps Android application, for trekking, biking, etc.",
+"kw": "gh:offline maps android",
+"url": "https://github.com/p-lr/TrekMe"
+},
+{
+"source": "github",
+"repo": "ImNoammm/Kav",
+"stars": 93,
+"lang": "Kotlin",
+"desc": "Kav (\u05e7\u05d5), a free public transport app for Israel on Android: live buses, trip planning, trains and light rail, and a map and timetable that ",
+"kw": "gh:offline maps android",
+"url": "https://github.com/ImNoammm/Kav"
+},
+{
+"source": "github",
+"repo": "simovilab/infobus-app",
+"stars": 86,
+"lang": null,
+"desc": "Native mobile application for iOS and Android providing personalized transit experience with offline maps and push notifications",
+"kw": "gh:offline maps android",
+"url": "https://github.com/simovilab/infobus-app"
+},
+{
+"source": "github",
+"repo": "VideoExpertsGroup/RTSP.Player.Android",
+"stars": 224,
+"lang": "Java",
+"desc": "RTSP player for Android / IP camera viewer",
+"kw": "gh:camera viewer android",
+"url": "https://github.com/VideoExpertsGroup/RTSP.Player.Android"
+},
+{
+"source": "github",
+"repo": "warren-bank/Android-RTSP-IPCam-Viewer",
+"stars": 119,
+"lang": "Java",
+"desc": "Android app to view RTSP and RTMP IP camera video streams.",
+"kw": "gh:camera viewer android",
+"url": "https://github.com/warren-bank/Android-RTSP-IPCam-Viewer"
+},
+{
+"source": "github",
+"repo": "ShawnBaker/RPiCameraViewer",
+"stars": 77,
+"lang": "Java",
+"desc": "Android program to play a raw H.264 stream from a Raspberry Pi.",
+"kw": "gh:camera viewer android",
+"url": "https://github.com/ShawnBaker/RPiCameraViewer"
+},
+{
+"source": "github",
+"repo": "OpenIPC/viewer",
+"stars": 51,
+"lang": "C#",
+"desc": "Cross-platform viewer for OpenIPC IP cameras \u2014 live RTSP with HW decode, multi-camera grid, on-device AI detection, recording & two-way audi",
+"kw": "gh:camera viewer android",
+"url": "https://github.com/OpenIPC/viewer"
+},
+{
+"source": "github",
+"repo": "Luehang/react-native-camera-roll-gallery",
+"stars": 41,
+"lang": "JavaScript",
+"desc": " An easy and simple to use React Native component to render a custom layout for CameraRoll  photos (next update will have videos) and displa",
+"kw": "gh:camera viewer android",
+"url": "https://github.com/Luehang/react-native-camera-roll-gallery"
+},
+{
+"source": "github",
+"repo": "icyhoty2k/QuickImageViewer",
+"stars": 15,
+"lang": "C++",
+"desc": "A fast, portable image viewer for Windows \u2014 one 9.7 MB EXE, no installer, no telemetry. Opens HEIC, AVIF, JPEG XL, WebP, SVG and camera RAW.",
+"kw": "gh:camera viewer android",
+"url": "https://github.com/icyhoty2k/QuickImageViewer"
+},
+{
+"source": "github",
+"repo": "abdulmominsakib/tapo-android-tv",
+"stars": 8,
+"lang": "Dart",
+"desc": "Unofficial Tapo camera viewer for Android TV and Google TV: live view, multi-camera grids, pan & tilt and privacy mode with your TV remote. ",
+"kw": "gh:camera viewer android",
+"url": "https://github.com/abdulmominsakib/tapo-android-tv"
+},
+{
+"source": "github",
+"repo": "tolik518/GBxCAM-Viewer",
+"stars": 6,
+"lang": "Java",
+"desc": "Android app to dump photos directly from your GB Camera!",
+"kw": "gh:camera viewer android",
+"url": "https://github.com/tolik518/GBxCAM-Viewer"
+},
+{
+"source": "github",
+"repo": "dbak91/another-iptv-player-mit-dab",
+"stars": 0,
+"lang": "Kotlin",
+"desc": "Clean MIT fork of Another IPTV Player with Fire TV navigation and open Xtream/M3U support. Main new benefits are Live category sort ordering",
+"kw": "gh:xxx iptv player",
+"url": "https://github.com/dbak91/another-iptv-player-mit-dab"
+},
+{
+"source": "github",
+"repo": "subinps/TelePlay",
+"stars": 131,
+"lang": "Kotlin",
+"desc": "A self-hosted media streaming solution that lets you store, organize, and stream your video files from Telegram Servers. Access your media l",
+"kw": "gh:file organizer android",
+"url": "https://github.com/subinps/TelePlay"
+},
+{
+"source": "github",
+"repo": "praveenjuge/teak",
+"stars": 28,
+"lang": "TypeScript",
+"desc": "Save anything. Organize nothing. Your private library for links, images, notes and files, synced across iPhone, iPad, Mac, Android, web, Chr",
+"kw": "gh:file organizer android",
+"url": "https://github.com/praveenjuge/teak"
+},
+{
+"source": "github",
+"repo": "Kpcodo/MyFilesplus",
+"stars": 15,
+"lang": "Kotlin",
+"desc": "A modern, native Android file manager built with Kotlin and Jetpack Compose. Easily browse, manage, and organize your files with a clean and",
+"kw": "gh:file organizer android",
+"url": "https://github.com/Kpcodo/MyFilesplus"
+},
+{
+"source": "github",
+"repo": "ali-abdollahzadeh/teledrive",
+"stars": 14,
+"lang": "Dart",
+"desc": "A Flutter Android application that uses Telegram as a private cloud drive for uploading, organizing, previewing, and downloading files.",
+"kw": "gh:file organizer android",
+"url": "https://github.com/ali-abdollahzadeh/teledrive"
+},
+{
+"source": "github",
+"repo": "nielstron/simple_nextcloud",
+"stars": 10,
+"lang": "Kotlin",
+"desc": "A minimal Android Nextcloud client for file browsing, organizing, sharing",
+"kw": "gh:file organizer android",
+"url": "https://github.com/nielstron/simple_nextcloud"
+},
+{
+"source": "github",
+"repo": "harismuneer/Wanderlust-The-Travellers-App",
+"stars": 9,
+"lang": "Java",
+"desc": "\ud83d\udc5f An android application for travellers which allows them to save their journey experiences at one place in an organizable way. For detailed",
+"kw": "gh:file organizer android",
+"url": "https://github.com/harismuneer/Wanderlust-The-Travellers-App"
+},
+{
+"source": "github",
+"repo": "diptangsu/rainmeter-icon-groups",
+"stars": 7,
+"lang": "PowerShell",
+"desc": "A desktop-style launcher for Rainmeter, inspired by Android folders. It organizes applications and files into independently movable desktop ",
+"kw": "gh:file organizer android",
+"url": "https://github.com/diptangsu/rainmeter-icon-groups"
+},
+{
+"source": "github",
+"repo": "Ruban2205/Notes-android-app",
+"stars": 5,
+"lang": "Java",
+"desc": "This repository contains an Android application for taking and managing notes. The app provides a user-friendly interface and functionality ",
+"kw": "gh:file organizer android",
+"url": "https://github.com/Ruban2205/Notes-android-app"
+},
+{
+"source": "github",
+"repo": "FLEXIY0/Markdown-Editor-for-Android",
+"stars": 5,
+"lang": "Kotlin",
+"desc": "\ud83c\udf3a Lotus \u2013 Smart Markdown Editor for Android is a user-friendly application designed for managing notes in markdown format. Built with Kotlin",
+"kw": "gh:file organizer android",
+"url": "https://github.com/FLEXIY0/Markdown-Editor-for-Android"
+},
+{
+"source": "github",
+"repo": "itsKayWat/APK-MobileStructure",
+"stars": 5,
+"lang": "Python",
+"desc": "APK-MobileStructure: Standardize Android & Flutter projects with one command. Organizes directories, creates documentation, sets up CI/CD wo",
+"kw": "gh:file organizer android",
+"url": "https://github.com/itsKayWat/APK-MobileStructure"
 }
 ],
 "apps": [
