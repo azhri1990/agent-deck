@@ -177,6 +177,8 @@ APP_KNOWLEDGE = [
      "answer": "Remote tab: save SSH hosts, run commands over SSH (BatchMode, key-based), transfer files with SCP, open a PTY terminal over ssh/mosh/local shell with resize/reconnect and quick keys (Ctrl+C/D/Z, Tab, Esc, up), and get a ready mosh+tmux command."},
     {"about": "skills", "keys": ("skill",),
      "answer": "Skills tab searches the local OpenCode skills on this device; tap a skill to read its full SKILL.md."},
+    {"about": "tools", "keys": ("tool", "ide", "editor", "vscode", "rscode", "desktop", "environment"),
+     "answer": "For desktop code work, RSCode is a strong open-source IDE candidate (VS Code-compatible extensions, terminal integration). In-app, the Agents tab and OpenCode sessions cover the same job from the phone; files stay path-sandboxed inside the workspace."},
     {"about": "agents", "keys": ("agent", "opencode", "session", "subagent", "tool loop"),
      "answer": "Agents tab lists OpenCode agents over the /api/oc passthrough, starts sessions, shows this server's sessions and their messages, and runs a tool loop that can list/read/write workspace files from a prompt."},
     {"about": "offline", "keys": ("offline", "outbox", "queue", "retry", "network", "wifi", "data"),

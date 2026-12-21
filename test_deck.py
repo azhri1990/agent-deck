@@ -1059,12 +1059,16 @@ class BackupTest(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
         self.old_db, self.old_ws = server.DECK_DB, server.WORKSPACE
+        self.old_mod_db, self.old_mod_ws = server.api_backup_restore.DECK_DB, server.api_backup_restore.WORKSPACE
         server.DECK_DB = os.path.join(self.tmp.name, "deck.db")
         server.WORKSPACE = os.path.join(self.tmp.name, "ws")
+        server.api_backup_restore.DECK_DB = server.DECK_DB
+        server.api_backup_restore.WORKSPACE = server.WORKSPACE
         os.makedirs(server.WORKSPACE)
 
     def tearDown(self):
         server.DECK_DB, server.WORKSPACE = self.old_db, self.old_ws
+        server.api_backup_restore.DECK_DB, server.api_backup_restore.WORKSPACE = self.old_mod_db, self.old_mod_ws
         self.tmp.cleanup()
 
     def test_backup_roundtrip(self):

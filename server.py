@@ -36,6 +36,7 @@ import urllib.parse
 import urllib.request
 import uuid
 import auth
+import api_backup_restore
 import metrics
 import static
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -426,67 +427,6 @@ def device_stats():
         except (OSError, ValueError):
             continue
     return out
-
-
-def backup_db(tag=""):
-    """Consistent SQLite backup of the durable state into the workspace."""
-    try:
-        base = "deck-backup-" + time.strftime("%Y%m%d-%H%M%S") + (("-" + tag) if tag else "")
-        name = base + ".db"
-        n = 1
-        while os.path.exists(os.path.join(WORKSPACE, name)):  # never overwrite an existing backup
-            n += 1
-            name = f"{base}-{n}.db"
-        dest_path = os.path.join(WORKSPACE, name)
-        src = sqlite3.connect(DECK_DB, timeout=5)
-        dst = sqlite3.connect(dest_path)
-        with dst:
-            src.backup(dst)
-        src.close()
-        dst.close()
-        keep = 20
-        others = [f for f in os.listdir(WORKSPACE)
-                  if f.startswith("deck-backup-") and f.endswith(".db") and f != name]
-        others.sort(key=lambda f: os.path.getmtime(os.path.join(WORKSPACE, f)))
-        for old in others[:max(0, len(others) - (keep - 1))]:
-            try:
-                os.unlink(os.path.join(WORKSPACE, old))
-            except OSError:
-                pass
-        return {"ok": True, "path": name, "bytes": os.path.getsize(dest_path), "kept": min(len(others) + 1, keep)}
-    except Exception as exc:  # noqa: BLE001
-        return {"ok": False, "error": str(exc)[:160]}
-
-
-def restore_db(name=""):
-    """Restore deck.db from a workspace backup; the current state is snapshotted first."""
-    try:
-        if name:
-            if os.path.basename(name) != name:
-                raise ValueError("bad backup name")
-            path = safe_under(WORKSPACE, name)
-        else:
-            cands = [(os.path.getmtime(os.path.join(WORKSPACE, f)), f)
-                     for f in os.listdir(WORKSPACE) if f.startswith("deck-backup-") and f.endswith(".db")]
-            if not cands:
-                raise FileNotFoundError("no backup found in the workspace")
-            path = os.path.join(WORKSPACE, max(cands)[1])
-        if not os.path.isfile(path):
-            raise FileNotFoundError("backup not found")
-        src = sqlite3.connect(path, timeout=5)
-        chk = src.execute("pragma quick_check").fetchone()
-        if not chk or chk[0] != "ok":
-            src.close()
-            raise ValueError("backup is not a healthy sqlite database")
-        safety = backup_db(tag="pre-restore")
-        dst = sqlite3.connect(DECK_DB, timeout=5)
-        with dst:
-            src.backup(dst)
-        src.close()
-        dst.close()
-        return {"ok": True, "restored": os.path.basename(path), "safety_backup": safety.get("path")}
-    except Exception as exc:  # noqa: BLE001
-        return {"ok": False, "error": str(exc)[:160]}
 
 
 def enrich_route(hints, used=None):
@@ -1192,6 +1132,8 @@ def mosh_command(payload):
 LAT = metrics.LAT
 LAT_EXCLUDE = metrics.LAT_EXCLUDE
 REQS = metrics.REQS
+backup_db = api_backup_restore.backup_db
+restore_db = api_backup_restore.restore_db
 
 
 def track_latency(path, ms):
@@ -1567,16 +1509,16 @@ class Handler(BaseHTTPRequestHandler):
         path, _, qs = self.path.partition("?")
         params = dict(p.split("=", 1) for p in qs.split("&") if "=" in p)
         if path in ("/", "/index.html"):
-            if serve_static(self, path):
+            if static.serve_static(self, path):
                 return
         elif path == "/manifest.webmanifest":
-            if serve_static(self, path):
+            if static.serve_static(self, path):
                 return
         elif path == "/sw.js":
-            if serve_static(self, path):
+            if static.serve_static(self, path):
                 return
         elif path == "/icon.svg":
-            if serve_static(self, path):
+            if static.serve_static(self, path):
                 return
         elif path == "/api/models":
             self._send(200, models_payload(force=bool(params.get("force"))))
@@ -1762,9 +1704,9 @@ class Handler(BaseHTTPRequestHandler):
         elif path == "/api/selfheal/gateway":
             self._send(200, gateway_remedy(str(payload.get("name") or "omniroute")))
         elif path == "/api/backup":
-            self._send(200, backup_db())
+            self._send(200, api_backup_restore.backup_db())
         elif path == "/api/restore":
-            self._send(200, restore_db(str(payload.get("path") or "")))
+            self._send(200, api_backup_restore.restore_db(str(payload.get("path") or "")))
         elif path == "/api/selfupdate/apply":
             result = selfheal.update_apply(payload.get("bundle", "")) if selfheal else {"ok": False, "error": "selfheal unavailable"}
             self._send(200, result)
