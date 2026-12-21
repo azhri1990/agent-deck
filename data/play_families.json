@@ -1,0 +1,1765 @@
+{
+ "generated": "2026-12-21T18:34:31+08:00",
+ "source": "pm list packages -3 + play_batch*.json",
+ "total_packages": 358,
+ "families": {
+  "ai.botify": {
+   "label": "ai.botify",
+   "packages": [
+    "ai.botify.app"
+   ]
+  },
+  "ai.casanova": {
+   "label": "ai.casanova",
+   "packages": [
+    "ai.casanova.datingcopilot"
+   ]
+  },
+  "ai.holymolly": {
+   "label": "ai.holymolly",
+   "packages": [
+    "ai.holymolly.tripo3daimodel"
+   ]
+  },
+  "ai.kaion": {
+   "label": "ai.kaion",
+   "packages": [
+    "ai.kaion"
+   ]
+  },
+  "ai.migoo": {
+   "label": "ai.migoo",
+   "packages": [
+    "ai.migoo.app"
+   ]
+  },
+  "ai.mistral": {
+   "label": "ai.mistral",
+   "packages": [
+    "ai.mistral.chat"
+   ]
+  },
+  "ai.okudu": {
+   "label": "ai.okudu",
+   "packages": [
+    "ai.okudu.read"
+   ]
+  },
+  "ai.orionarm": {
+   "label": "ai.orionarm",
+   "packages": [
+    "ai.orionarm.toki"
+   ]
+  },
+  "ai.perplexity": {
+   "label": "ai.perplexity",
+   "packages": [
+    "ai.perplexity.app.android"
+   ]
+  },
+  "ai.sider": {
+   "label": "ai.sider",
+   "packages": [
+    "ai.sider.ChatGPT.android"
+   ]
+  },
+  "ai.x": {
+   "label": "ai.x",
+   "packages": [
+    "ai.x.grok.bot"
+   ]
+  },
+  "androidx.wear": {
+   "label": "androidx.wear",
+   "packages": [
+    "androidx.wear.watchface.samples.app"
+   ]
+  },
+  "app.buddy": {
+   "label": "app.buddy",
+   "packages": [
+    "app.buddy.assistant"
+   ]
+  },
+  "app.codereach": {
+   "label": "app.codereach",
+   "packages": [
+    "app.codereach"
+   ]
+  },
+  "app.cogwheel": {
+   "label": "app.cogwheel",
+   "packages": [
+    "app.cogwheel.conduit"
+   ]
+  },
+  "app.monitorworld": {
+   "label": "app.monitorworld",
+   "packages": [
+    "app.monitorworld"
+   ]
+  },
+  "app.zeniptv": {
+   "label": "app.zeniptv",
+   "packages": [
+    "app.zeniptv.mobile"
+   ]
+  },
+  "appmania.launcher": {
+   "label": "appmania.launcher",
+   "packages": [
+    "appmania.launcher.jarvis"
+   ]
+  },
+  "ceo.jarvis": {
+   "label": "ceo.jarvis",
+   "packages": [
+    "ceo.jarvis.voice"
+   ]
+  },
+  "ch.protonvpn": {
+   "label": "ch.protonvpn",
+   "packages": [
+    "ch.protonvpn.android"
+   ]
+  },
+  "cn.rbc": {
+   "label": "cn.rbc",
+   "packages": [
+    "cn.rbc.termuc"
+   ]
+  },
+  "cn.wps": {
+   "label": "cn.wps",
+   "packages": [
+    "cn.wps.moffice_eng"
+   ]
+  },
+  "co.appnation": {
+   "label": "co.appnation",
+   "packages": [
+    "co.appnation.geniechat"
+   ]
+  },
+  "co.intellect": {
+   "label": "co.intellect",
+   "packages": [
+    "co.intellect.app"
+   ]
+  },
+  "co.you": {
+   "label": "co.you",
+   "packages": [
+    "co.you.youapp"
+   ]
+  },
+  "codingx.coding": {
+   "label": "codingx.coding",
+   "packages": [
+    "codingx.coding.programming.learn.learntocode.code.java.python.program.delevopment.it.apps.dev"
+   ]
+  },
+  "com.KalromSystems": {
+   "label": "com.KalromSystems",
+   "packages": [
+    "com.KalromSystems.VoiceChatGPT"
+   ]
+  },
+  "com.accio": {
+   "label": "com.accio",
+   "packages": [
+    "com.accio.android.app"
+   ]
+  },
+  "com.adobe": {
+   "label": "com.adobe",
+   "packages": [
+    "com.adobe.firefly",
+    "com.adobe.reade",
+    "com.adobe.reader",
+    "com.adobe.spark.post"
+   ]
+  },
+  "com.agoda": {
+   "label": "com.agoda",
+   "packages": [
+    "com.agoda.mobile.consumer"
+   ]
+  },
+  "com.ai": {
+   "label": "com.ai",
+   "packages": [
+    "com.ai.venice"
+   ]
+  },
+  "com.airbrush": {
+   "label": "com.airbrush",
+   "packages": [
+    "com.airbrush.video"
+   ]
+  },
+  "com.airgoat": {
+   "label": "com.airgoat",
+   "packages": [
+    "com.airgoat.goat"
+   ]
+  },
+  "com.ajaxsystems": {
+   "label": "com.ajaxsystems",
+   "packages": [
+    "com.ajaxsystems.pro"
+   ]
+  },
+  "com.akaikingyo": {
+   "label": "com.akaikingyo",
+   "packages": [
+    "com.akaikingyo.ezlinkreader"
+   ]
+  },
+  "com.alightcreative": {
+   "label": "com.alightcreative",
+   "packages": [
+    "com.alightcreative.motion"
+   ]
+  },
+  "com.android": {
+   "label": "com.android",
+   "packages": [
+    "com.android.chrome"
+   ]
+  },
+  "com.anthropic": {
+   "label": "com.anthropic",
+   "packages": [
+    "com.anthropic.claude"
+   ]
+  },
+  "com.apihelper": {
+   "label": "com.apihelper",
+   "packages": [
+    "com.apihelper.myip"
+   ]
+  },
+  "com.apple": {
+   "label": "com.apple",
+   "packages": [
+    "com.apple.atve.androidtv.appletv"
+   ]
+  },
+  "com.arcane": {
+   "label": "com.arcane",
+   "packages": [
+    "com.arcane.incognito"
+   ]
+  },
+  "com.arlosoft": {
+   "label": "com.arlosoft",
+   "packages": [
+    "com.arlosoft.macrodroid"
+   ]
+  },
+  "com.ashnatech": {
+   "label": "com.ashnatech",
+   "packages": [
+    "com.ashnatech.thirdeye.intruderselfie.backgroundvideorecording"
+   ]
+  },
+  "com.ask": {
+   "label": "com.ask",
+   "packages": [
+    "com.ask.browser.ai"
+   ]
+  },
+  "com.askroi": {
+   "label": "com.askroi",
+   "packages": [
+    "com.askroi.app"
+   ]
+  },
+  "com.aspiro": {
+   "label": "com.aspiro",
+   "packages": [
+    "com.aspiro.tidal"
+   ]
+  },
+  "com.asus": {
+   "label": "com.asus",
+   "packages": [
+    "com.asus.aihome"
+   ]
+  },
+  "com.aurora": {
+   "label": "com.aurora",
+   "packages": [
+    "com.aurora.store"
+   ]
+  },
+  "com.autopi": {
+   "label": "com.autopi",
+   "packages": [
+    "com.autopi"
+   ]
+  },
+  "com.axs": {
+   "label": "com.axs",
+   "packages": [
+    "com.axs"
+   ]
+  },
+  "com.base44": {
+   "label": "com.base44",
+   "packages": [
+    "com.base44.android"
+   ]
+  },
+  "com.bikii": {
+   "label": "com.bikii",
+   "packages": [
+    "com.bikii.game"
+   ]
+  },
+  "com.booking": {
+   "label": "com.booking",
+   "packages": [
+    "com.booking"
+   ]
+  },
+  "com.brave": {
+   "label": "com.brave",
+   "packages": [
+    "com.brave.browser"
+   ]
+  },
+  "com.brb": {
+   "label": "com.brb",
+   "packages": [
+    "com.brb.iptools.c"
+   ]
+  },
+  "com.bstar": {
+   "label": "com.bstar",
+   "packages": [
+    "com.bstar.intl"
+   ]
+  },
+  "com.builder": {
+   "label": "com.builder",
+   "packages": [
+    "com.builder.flutterpilot"
+   ]
+  },
+  "com.canal": {
+   "label": "com.canal",
+   "packages": [
+    "com.canal.android.canal"
+   ]
+  },
+  "com.capitalx": {
+   "label": "com.capitalx",
+   "packages": [
+    "com.capitalx.blissfully"
+   ]
+  },
+  "com.cateater": {
+   "label": "com.cateater",
+   "packages": [
+    "com.cateater.stopmotionstudio"
+   ]
+  },
+  "com.cctv": {
+   "label": "com.cctv",
+   "packages": [
+    "com.cctv.home.securitycamera"
+   ]
+  },
+  "com.churan": {
+   "label": "com.churan",
+   "packages": [
+    "com.churan.shizako"
+   ]
+  },
+  "com.circles": {
+   "label": "com.circles",
+   "packages": [
+    "com.circles.selfcare"
+   ]
+  },
+  "com.cisco": {
+   "label": "com.cisco",
+   "packages": [
+    "com.cisco.connect.cloud"
+   ]
+  },
+  "com.clap": {
+   "label": "com.clap",
+   "packages": [
+    "com.clap.tofind.phone.finder.whistle"
+   ]
+  },
+  "com.clicktech": {
+   "label": "com.clicktech",
+   "packages": [
+    "com.clicktech.omni"
+   ]
+  },
+  "com.cliffweitzman": {
+   "label": "com.cliffweitzman",
+   "packages": [
+    "com.cliffweitzman.speechify2"
+   ]
+  },
+  "com.cloudcompilerapp": {
+   "label": "com.cloudcompilerapp",
+   "packages": [
+    "com.cloudcompilerapp"
+   ]
+  },
+  "com.codeninja": {
+   "label": "com.codeninja",
+   "packages": [
+    "com.codeninja.gitmux"
+   ]
+  },
+  "com.collegehumor": {
+   "label": "com.collegehumor",
+   "packages": [
+    "com.collegehumor.chdropout"
+   ]
+  },
+  "com.community": {
+   "label": "com.community",
+   "packages": [
+    "com.community.newroom",
+    "com.community.oneroom"
+   ]
+  },
+  "com.crunchyroll": {
+   "label": "com.crunchyroll",
+   "packages": [
+    "com.crunchyroll.crunchyroid"
+   ]
+  },
+  "com.customuse": {
+   "label": "com.customuse",
+   "packages": [
+    "com.customuse.customuse"
+   ]
+  },
+  "com.cuyikeji": {
+   "label": "com.cuyikeji",
+   "packages": [
+    "com.cuyikeji.popmaker"
+   ]
+  },
+  "com.dbs": {
+   "label": "com.dbs",
+   "packages": [
+    "com.dbs.sg.posbmbanking"
+   ]
+  },
+  "com.deepseek": {
+   "label": "com.deepseek",
+   "packages": [
+    "com.deepseek.chat"
+   ]
+  },
+  "com.deepstash": {
+   "label": "com.deepstash",
+   "packages": [
+    "com.deepstash"
+   ]
+  },
+  "com.devduos": {
+   "label": "com.devduos",
+   "packages": [
+    "com.devduos.programmingfileviewer"
+   ]
+  },
+  "com.disney": {
+   "label": "com.disney",
+   "packages": [
+    "com.disney.disneyplus"
+   ]
+  },
+  "com.easy": {
+   "label": "com.easy",
+   "packages": [
+    "com.easy.ask.browser"
+   ]
+  },
+  "com.ecogpt": {
+   "label": "com.ecogpt",
+   "packages": [
+    "com.ecogpt.app"
+   ]
+  },
+  "com.einnovation": {
+   "label": "com.einnovation",
+   "packages": [
+    "com.einnovation.temu"
+   ]
+  },
+  "com.eklip": {
+   "label": "com.eklip",
+   "packages": [
+    "com.eklip.se"
+   ]
+  },
+  "com.elift": {
+   "label": "com.elift",
+   "packages": [
+    "com.elift.hdplayer"
+   ]
+  },
+  "com.enki": {
+   "label": "com.enki",
+   "packages": [
+    "com.enki.insights"
+   ]
+  },
+  "com.esotech": {
+   "label": "com.esotech",
+   "packages": [
+    "com.esotech.onellm"
+   ]
+  },
+  "com.ex3ndr": {
+   "label": "com.ex3ndr",
+   "packages": [
+    "com.ex3ndr.happy"
+   ]
+  },
+  "com.exitlag": {
+   "label": "com.exitlag",
+   "packages": [
+    "com.exitlag.gamebooster"
+   ]
+  },
+  "com.expressvpn": {
+   "label": "com.expressvpn",
+   "packages": [
+    "com.expressvpn.vpn"
+   ]
+  },
+  "com.facebook": {
+   "label": "com.facebook",
+   "packages": [
+    "com.facebook.aura",
+    "com.facebook.katana",
+    "com.facebook.orca"
+   ]
+  },
+  "com.foxdebug": {
+   "label": "com.foxdebug",
+   "packages": [
+    "com.foxdebug.acodefree"
+   ]
+  },
+  "com.foyer": {
+   "label": "com.foyer",
+   "packages": [
+    "com.foyer.merlin"
+   ]
+  },
+  "com.funnyai": {
+   "label": "com.funnyai",
+   "packages": [
+    "com.funnyai.chatplay"
+   ]
+  },
+  "com.gagasoft": {
+   "label": "com.gagasoft",
+   "packages": [
+    "com.gagasoft.aichat"
+   ]
+  },
+  "com.gamma": {
+   "label": "com.gamma",
+   "packages": [
+    "com.gamma.scan"
+   ]
+  },
+  "com.gearup": {
+   "label": "com.gearup",
+   "packages": [
+    "com.gearup.booster"
+   ]
+  },
+  "com.getmimo": {
+   "label": "com.getmimo",
+   "packages": [
+    "com.getmimo"
+   ]
+  },
+  "com.gitflow": {
+   "label": "com.gitflow",
+   "packages": [
+    "com.gitflow.app"
+   ]
+  },
+  "com.github": {
+   "label": "com.github",
+   "packages": [
+    "com.github.android"
+   ]
+  },
+  "com.globalcomix": {
+   "label": "com.globalcomix",
+   "packages": [
+    "com.globalcomix.mobileapp"
+   ]
+  },
+  "com.gojek": {
+   "label": "com.gojek",
+   "packages": [
+    "com.gojek.app"
+   ]
+  },
+  "com.google": {
+   "label": "com.google",
+   "packages": [
+    "com.google.android.apps.accessibility.voiceaccess",
+    "com.google.android.apps.adm",
+    "com.google.android.apps.bard",
+    "com.google.android.apps.carrier.carrierwifi",
+    "com.google.android.apps.docs",
+    "com.google.android.apps.googleassistant",
+    "com.google.android.apps.kids.familylink",
+    "com.google.android.apps.labs.whisk",
+    "com.google.android.apps.maps",
+    "com.google.android.apps.messaging",
+    "com.google.android.apps.nbu.files",
+    "com.google.android.apps.photos",
+    "com.google.android.apps.tachyon",
+    "com.google.android.apps.wellbeing",
+    "com.google.android.apps.work.clouddpc",
+    "com.google.android.apps.youtube.music",
+    "com.google.android.contactkeys",
+    "com.google.android.glasses.core",
+    "com.google.android.gm",
+    "com.google.android.googlequicksearchbox",
+    "com.google.android.ims",
+    "com.google.android.inputmethod.latin",
+    "com.google.android.keep",
+    "com.google.android.marvin.talkback",
+    "com.google.android.projection.gearhead",
+    "com.google.android.safetycore",
+    "com.google.android.tts",
+    "com.google.android.videos",
+    "com.google.android.youtube",
+    "com.google.ar.core",
+    "com.google.earth"
+   ]
+  },
+  "com.grabtaxi": {
+   "label": "com.grabtaxi",
+   "packages": [
+    "com.grabtaxi.passenger"
+   ]
+  },
+  "com.h4xhdv": {
+   "label": "com.h4xhdv",
+   "packages": [
+    "com.h4xhdv.ffh4xraistarmacrofire"
+   ]
+  },
+  "com.hammersecurity": {
+   "label": "com.hammersecurity",
+   "packages": [
+    "com.hammersecurity"
+   ]
+  },
+  "com.hellofig": {
+   "label": "com.hellofig",
+   "packages": [
+    "com.hellofig.FigApp"
+   ]
+  },
+  "com.henderson": {
+   "label": "com.henderson",
+   "packages": [
+    "com.henderson.prod"
+   ]
+  },
+  "com.hidden": {
+   "label": "com.hidden",
+   "packages": [
+    "com.hidden.devicedetector.camerafinder.spycamdetect"
+   ]
+  },
+  "com.hiddenservices": {
+   "label": "com.hiddenservices",
+   "packages": [
+    "com.hiddenservices.onionservices"
+   ]
+  },
+  "com.holusa": {
+   "label": "com.holusa",
+   "packages": [
+    "com.holusa.internetblocker.noroot.nowifi"
+   ]
+  },
+  "com.ia": {
+   "label": "com.ia",
+   "packages": [
+    "com.ia.repo"
+   ]
+  },
+  "com.ifriend": {
+   "label": "com.ifriend",
+   "packages": [
+    "com.ifriend.app"
+   ]
+  },
+  "com.inspiredandroid": {
+   "label": "com.inspiredandroid",
+   "packages": [
+    "com.inspiredandroid.kai"
+   ]
+  },
+  "com.instabridge": {
+   "label": "com.instabridge",
+   "packages": [
+    "com.instabridge.android"
+   ]
+  },
+  "com.instagram": {
+   "label": "com.instagram",
+   "packages": [
+    "com.instagram.android",
+    "com.instagram.barcelona"
+   ]
+  },
+  "com.ipc360home": {
+   "label": "com.ipc360home",
+   "packages": [
+    "com.ipc360home"
+   ]
+  },
+  "com.iqiyi": {
+   "label": "com.iqiyi",
+   "packages": [
+    "com.iqiyi.i18n"
+   ]
+  },
+  "com.itechgemini": {
+   "label": "com.itechgemini",
+   "packages": [
+    "com.itechgemini.code_ai"
+   ]
+  },
+  "com.jeyluta": {
+   "label": "com.jeyluta",
+   "packages": [
+    "com.jeyluta.timestampcamerafree"
+   ]
+  },
+  "com.joyark": {
+   "label": "com.joyark",
+   "packages": [
+    "com.joyark.cloudgames.community"
+   ]
+  },
+  "com.justwatch": {
+   "label": "com.justwatch",
+   "packages": [
+    "com.justwatch.justwatch"
+   ]
+  },
+  "com.kevinforeman": {
+   "label": "com.kevinforeman",
+   "packages": [
+    "com.kevinforeman.nzb360"
+   ]
+  },
+  "com.kick": {
+   "label": "com.kick",
+   "packages": [
+    "com.kick.mobile"
+   ]
+  },
+  "com.kmplayer": {
+   "label": "com.kmplayer",
+   "packages": [
+    "com.kmplayer"
+   ]
+  },
+  "com.kmzapps": {
+   "label": "com.kmzapps",
+   "packages": [
+    "com.kmzapps.worldmonitor"
+   ]
+  },
+  "com.larus": {
+   "label": "com.larus",
+   "packages": [
+    "com.larus.wolf"
+   ]
+  },
+  "com.lemon": {
+   "label": "com.lemon",
+   "packages": [
+    "com.lemon.lvoverseas"
+   ]
+  },
+  "com.letterboxd": {
+   "label": "com.letterboxd",
+   "packages": [
+    "com.letterboxd.letterboxd"
+   ]
+  },
+  "com.live": {
+   "label": "com.live",
+   "packages": [
+    "com.live.earthmap.streetview.livecam"
+   ]
+  },
+  "com.looker": {
+   "label": "com.looker",
+   "packages": [
+    "com.looker.droidify"
+   ]
+  },
+  "com.maazm7d": {
+   "label": "com.maazm7d",
+   "packages": [
+    "com.maazm7d.termuxhub"
+   ]
+  },
+  "com.machiav3lli": {
+   "label": "com.machiav3lli",
+   "packages": [
+    "com.machiav3lli.fdroid"
+   ]
+  },
+  "com.magicai": {
+   "label": "com.magicai",
+   "packages": [
+    "com.magicai.android"
+   ]
+  },
+  "com.marsvard": {
+   "label": "com.marsvard",
+   "packages": [
+    "com.marsvard.stickermakerforwhatsapp"
+   ]
+  },
+  "com.maxmpz": {
+   "label": "com.maxmpz",
+   "packages": [
+    "com.maxmpz.audioplayer"
+   ]
+  },
+  "com.megogo": {
+   "label": "com.megogo",
+   "packages": [
+    "com.megogo.application"
+   ]
+  },
+  "com.mhealth": {
+   "label": "com.mhealth",
+   "packages": [
+    "com.mhealth.manadr"
+   ]
+  },
+  "com.microsoft": {
+   "label": "com.microsoft",
+   "packages": [
+    "com.microsoft.appmanager",
+    "com.microsoft.rdc.androidx",
+    "com.microsoft.skydrive"
+   ]
+  },
+  "com.minimax": {
+   "label": "com.minimax",
+   "packages": [
+    "com.minimax.ai"
+   ]
+  },
+  "com.mkvvideoplayer": {
+   "label": "com.mkvvideoplayer",
+   "packages": [
+    "com.mkvvideoplayer.mvidplayerapp"
+   ]
+  },
+  "com.mls": {
+   "label": "com.mls",
+   "packages": [
+    "com.mls.nets.reader"
+   ]
+  },
+  "com.modelmakertools": {
+   "label": "com.modelmakertools",
+   "packages": [
+    "com.modelmakertools.simplemindpro"
+   ]
+  },
+  "com.monystudio": {
+   "label": "com.monystudio",
+   "packages": [
+    "com.monystudio.detectorhiddendevices"
+   ]
+  },
+  "com.moonshot": {
+   "label": "com.moonshot",
+   "packages": [
+    "com.moonshot.kimichat"
+   ]
+  },
+  "com.mtmtunnel": {
+   "label": "com.mtmtunnel",
+   "packages": [
+    "com.mtmtunnel.lite"
+   ]
+  },
+  "com.muisandroid": {
+   "label": "com.muisandroid",
+   "packages": [
+    "com.muisandroid.muisandroid"
+   ]
+  },
+  "com.myiptvonline": {
+   "label": "com.myiptvonline",
+   "packages": [
+    "com.myiptvonline.implayerm"
+   ]
+  },
+  "com.netflix": {
+   "label": "com.netflix",
+   "packages": [
+    "com.netflix.mediaclient"
+   ]
+  },
+  "com.nglreactnative": {
+   "label": "com.nglreactnative",
+   "packages": [
+    "com.nglreactnative"
+   ]
+  },
+  "com.nicedayapps": {
+   "label": "com.nicedayapps",
+   "packages": [
+    "com.nicedayapps.iss_free"
+   ]
+  },
+  "com.niksoftware": {
+   "label": "com.niksoftware",
+   "packages": [
+    "com.niksoftware.snapseed"
+   ]
+  },
+  "com.ntathome": {
+   "label": "com.ntathome",
+   "packages": [
+    "com.ntathome"
+   ]
+  },
+  "com.nvidia": {
+   "label": "com.nvidia",
+   "packages": [
+    "com.nvidia.geforcenow"
+   ]
+  },
+  "com.offshore": {
+   "label": "com.offshore",
+   "packages": [
+    "com.offshore.picasso"
+   ]
+  },
+  "com.onebit": {
+   "label": "com.onebit",
+   "packages": [
+    "com.onebit.videoplayer.musicplayer"
+   ]
+  },
+  "com.openai": {
+   "label": "com.openai",
+   "packages": [
+    "com.openai.chatgpt"
+   ]
+  },
+  "com.opencraft": {
+   "label": "com.opencraft",
+   "packages": [
+    "com.opencraft.app"
+   ]
+  },
+  "com.oreon": {
+   "label": "com.oreon",
+   "packages": [
+    "com.oreon.nora"
+   ]
+  },
+  "com.osn": {
+   "label": "com.osn",
+   "packages": [
+    "com.osn.go"
+   ]
+  },
+  "com.overlook": {
+   "label": "com.overlook",
+   "packages": [
+    "com.overlook.android.fing"
+   ]
+  },
+  "com.playbackbone": {
+   "label": "com.playbackbone",
+   "packages": [
+    "com.playbackbone.android"
+   ]
+  },
+  "com.pradhyu": {
+   "label": "com.pradhyu",
+   "packages": [
+    "com.pradhyu.alltoolseveryutility"
+   ]
+  },
+  "com.prism": {
+   "label": "com.prism",
+   "packages": [
+    "com.prism.live"
+   ]
+  },
+  "com.protectx": {
+   "label": "com.protectx",
+   "packages": [
+    "com.protectx.hiddencameradetector"
+   ]
+  },
+  "com.protube": {
+   "label": "com.protube",
+   "packages": [
+    "com.protube.adsfree.vanced"
+   ]
+  },
+  "com.replit": {
+   "label": "com.replit",
+   "packages": [
+    "com.replit.app"
+   ]
+  },
+  "com.rockstargames": {
+   "label": "com.rockstargames",
+   "packages": [
+    "com.rockstargames.gtasa.de",
+    "com.rockstargames.rdr"
+   ]
+  },
+  "com.rollerbush": {
+   "label": "com.rollerbush",
+   "packages": [
+    "com.rollerbush.games"
+   ]
+  },
+  "com.samsung": {
+   "label": "com.samsung",
+   "packages": [
+    "com.samsung.android.oneconnect"
+   ]
+  },
+  "com.scaleup": {
+   "label": "com.scaleup",
+   "packages": [
+    "com.scaleup.chatai"
+   ]
+  },
+  "com.scheung": {
+   "label": "com.scheung",
+   "packages": [
+    "com.scheung.sgbus"
+   ]
+  },
+  "com.sd": {
+   "label": "com.sd",
+   "packages": [
+    "com.sd.ai.deep.search.assistant.app"
+   ]
+  },
+  "com.server": {
+   "label": "com.server",
+   "packages": [
+    "com.server.auditor.ssh.client"
+   ]
+  },
+  "com.sesori": {
+   "label": "com.sesori",
+   "packages": [
+    "com.sesori.app"
+   ]
+  },
+  "com.shallwaystudio": {
+   "label": "com.shallwaystudio",
+   "packages": [
+    "com.shallwaystudio.nodevideo"
+   ]
+  },
+  "com.shenguangyuan": {
+   "label": "com.shenguangyuan",
+   "packages": [
+    "com.shenguangyuan.android.personalhotspot"
+   ]
+  },
+  "com.shopee": {
+   "label": "com.shopee",
+   "packages": [
+    "com.shopee.sg"
+   ]
+  },
+  "com.singaporegp": {
+   "label": "com.singaporegp",
+   "packages": [
+    "com.singaporegp"
+   ]
+  },
+  "com.singapurasia": {
+   "label": "com.singapurasia",
+   "packages": [
+    "com.singapurasia.streets"
+   ]
+  },
+  "com.sobrr": {
+   "label": "com.sobrr",
+   "packages": [
+    "com.sobrr.agnes"
+   ]
+  },
+  "com.sondo": {
+   "label": "com.sondo",
+   "packages": [
+    "com.sondo.music.ai"
+   ]
+  },
+  "com.sony": {
+   "label": "com.sony",
+   "packages": [
+    "com.sony.songpal",
+    "com.sony.songpal.mdr"
+   ]
+  },
+  "com.spf": {
+   "label": "com.spf",
+   "packages": [
+    "com.spf.policesg"
+   ]
+  },
+  "com.spotify": {
+   "label": "com.spotify",
+   "packages": [
+    "com.spotify.music"
+   ]
+  },
+  "com.ss": {
+   "label": "com.ss",
+   "packages": [
+    "com.ss.android.ugc.trill"
+   ]
+  },
+  "com.starhub": {
+   "label": "com.starhub",
+   "packages": [
+    "com.starhub.csselfhelp"
+   ]
+  },
+  "com.streamhub": {
+   "label": "com.streamhub",
+   "packages": [
+    "com.streamhub.next",
+    "com.streamhub.next.benchmark"
+   ]
+  },
+  "com.streamsoftinc": {
+   "label": "com.streamsoftinc",
+   "packages": [
+    "com.streamsoftinc.sony360ramobile"
+   ]
+  },
+  "com.studiolaganne": {
+   "label": "com.studiolaganne",
+   "packages": [
+    "com.studiolaganne.lengendarylens"
+   ]
+  },
+  "com.surfshark": {
+   "label": "com.surfshark",
+   "packages": [
+    "com.surfshark.vpnclient.android"
+   ]
+  },
+  "com.sysadmin": {
+   "label": "com.sysadmin",
+   "packages": [
+    "com.sysadmin.lasstore.wear"
+   ]
+  },
+  "com.teamspeak": {
+   "label": "com.teamspeak",
+   "packages": [
+    "com.teamspeak.ts3client"
+   ]
+  },
+  "com.tencent": {
+   "label": "com.tencent",
+   "packages": [
+    "com.tencent.qqlivei18n"
+   ]
+  },
+  "com.termux": {
+   "label": "com.termux",
+   "packages": [
+    "com.termux",
+    "com.termux.api",
+    "com.termux.boot",
+    "com.termux.godotstarter",
+    "com.termux.gui",
+    "com.termux.styling",
+    "com.termux.tasker",
+    "com.termux.widget",
+    "com.termux.window"
+   ]
+  },
+  "com.thecarousell": {
+   "label": "com.thecarousell",
+   "packages": [
+    "com.thecarousell.Carousell"
+   ]
+  },
+  "com.tongyi": {
+   "label": "com.tongyi",
+   "packages": [
+    "com.tongyi.intl"
+   ]
+  },
+  "com.touchtype": {
+   "label": "com.touchtype",
+   "packages": [
+    "com.touchtype.swiftkey"
+   ]
+  },
+  "com.trackerdetector": {
+   "label": "com.trackerdetector",
+   "packages": [
+    "com.trackerdetector.hiddencamera.microphone.airfinder"
+   ]
+  },
+  "com.turisvpn": {
+   "label": "com.turisvpn",
+   "packages": [
+    "com.turisvpn.tech"
+   ]
+  },
+  "com.tuya": {
+   "label": "com.tuya",
+   "packages": [
+    "com.tuya.smartlife"
+   ]
+  },
+  "com.twitter": {
+   "label": "com.twitter",
+   "packages": [
+    "com.twitter.android"
+   ]
+  },
+  "com.upskew": {
+   "label": "com.upskew",
+   "packages": [
+    "com.upskew.encode"
+   ]
+  },
+  "com.upst": {
+   "label": "com.upst",
+   "packages": [
+    "com.upst.hayu"
+   ]
+  },
+  "com.vayunmathur": {
+   "label": "com.vayunmathur",
+   "packages": [
+    "com.vayunmathur.openassistant"
+   ]
+  },
+  "com.vialsoft": {
+   "label": "com.vialsoft",
+   "packages": [
+    "com.vialsoft.radarbot_free"
+   ]
+  },
+  "com.viva": {
+   "label": "com.viva",
+   "packages": [
+    "com.viva.vivamax",
+    "com.viva.vivaone"
+   ]
+  },
+  "com.voice": {
+   "label": "com.voice",
+   "packages": [
+    "com.voice.command.assistant"
+   ]
+  },
+  "com.vsphone": {
+   "label": "com.vsphone",
+   "packages": [
+    "com.vsphone.overseas"
+   ]
+  },
+  "com.wavvy": {
+   "label": "com.wavvy",
+   "packages": [
+    "com.wavvy.tvplus"
+   ]
+  },
+  "com.waze": {
+   "label": "com.waze",
+   "packages": [
+    "com.waze"
+   ]
+  },
+  "com.wb": {
+   "label": "com.wb",
+   "packages": [
+    "com.wb.goog.dcuniverse"
+   ]
+  },
+  "com.wbd": {
+   "label": "com.wbd",
+   "packages": [
+    "com.wbd.stream"
+   ]
+  },
+  "com.weberdo": {
+   "label": "com.weberdo",
+   "packages": [
+    "com.weberdo.apps.serviceinfo"
+   ]
+  },
+  "com.webtoapp": {
+   "label": "com.webtoapp",
+   "packages": [
+    "com.webtoapp.converter"
+   ]
+  },
+  "com.weenas": {
+   "label": "com.weenas",
+   "packages": [
+    "com.weenas.castbay"
+   ]
+  },
+  "com.whatsapp": {
+   "label": "com.whatsapp",
+   "packages": [
+    "com.whatsapp"
+   ]
+  },
+  "com.wifianalyzer": {
+   "label": "com.wifianalyzer",
+   "packages": [
+    "com.wifianalyzer.ai.speedtools"
+   ]
+  },
+  "com.wispr": {
+   "label": "com.wispr",
+   "packages": [
+    "com.wispr.flowapp"
+   ]
+  },
+  "com.yscoco": {
+   "label": "com.yscoco",
+   "packages": [
+    "com.yscoco.muzikapp"
+   ]
+  },
+  "com.yunolabs": {
+   "label": "com.yunolabs",
+   "packages": [
+    "com.yunolabs.camcheck"
+   ]
+  },
+  "com.zhiyun": {
+   "label": "com.zhiyun",
+   "packages": [
+    "com.zhiyun.cama"
+   ]
+  },
+  "com.ziurmods": {
+   "label": "com.ziurmods",
+   "packages": [
+    "com.ziurmods.gtasa"
+   ]
+  },
+  "com.zzkko": {
+   "label": "com.zzkko",
+   "packages": [
+    "com.zzkko"
+   ]
+  },
+  "ctrip.english": {
+   "label": "ctrip.english",
+   "packages": [
+    "ctrip.english"
+   ]
+  },
+  "de.mxapplications": {
+   "label": "de.mxapplications",
+   "packages": [
+    "de.mxapplications.kmp.app.webdevstudio"
+   ]
+  },
+  "de.radio": {
+   "label": "de.radio",
+   "packages": [
+    "de.radio.android"
+   ]
+  },
+  "de.rwth_aachen": {
+   "label": "de.rwth_aachen",
+   "packages": [
+    "de.rwth_aachen.phyphox"
+   ]
+  },
+  "de.tellonym": {
+   "label": "de.tellonym",
+   "packages": [
+    "de.tellonym.app"
+   ]
+  },
+  "deck.agent": {
+   "label": "deck.agent",
+   "packages": [
+    "deck.agent.app"
+   ]
+  },
+  "dev.chungjungsoo": {
+   "label": "dev.chungjungsoo",
+   "packages": [
+    "dev.chungjungsoo.gptmobile"
+   ]
+  },
+  "dev.openseek": {
+   "label": "dev.openseek",
+   "packages": [
+    "dev.openseek.mobile"
+   ]
+  },
+  "dk.mymovies": {
+   "label": "dk.mymovies",
+   "packages": [
+    "dk.mymovies.mymovies4forandroidfree"
+   ]
+  },
+  "eu.hetko": {
+   "label": "eu.hetko",
+   "packages": [
+    "eu.hetko.xbplayer"
+   ]
+  },
+  "flar2.devcheck": {
+   "label": "flar2.devcheck",
+   "packages": [
+    "flar2.devcheck"
+   ]
+  },
+  "gptos.intelligence": {
+   "label": "gptos.intelligence",
+   "packages": [
+    "gptos.intelligence.assistant"
+   ]
+  },
+  "honor": {
+   "label": "Honor",
+   "packages": [
+    "com.hihonor.android.honorsuite",
+    "com.hihonor.health",
+    "com.hihonor.phoneservice"
+   ]
+  },
+  "id.dana": {
+   "label": "id.dana",
+   "packages": [
+    "id.dana"
+   ]
+  },
+  "id.go": {
+   "label": "id.go",
+   "packages": [
+    "id.go.imigrasi.allindonesia"
+   ]
+  },
+  "im.monica": {
+   "label": "im.monica",
+   "packages": [
+    "im.monica.app.monica"
+   ]
+  },
+  "io.spck": {
+   "label": "io.spck",
+   "packages": [
+    "io.spck"
+   ]
+  },
+  "it.spaace": {
+   "label": "it.spaace",
+   "packages": [
+    "it.spaace.app"
+   ]
+  },
+  "kha.prog": {
+   "label": "kha.prog",
+   "packages": [
+    "kha.prog.mikrotik"
+   ]
+  },
+  "learn.ethical": {
+   "label": "learn.ethical",
+   "packages": [
+    "learn.ethical.hacking.build.hacking.skill"
+   ]
+  },
+  "md.obsidian": {
+   "label": "md.obsidian",
+   "packages": [
+    "md.obsidian"
+   ]
+  },
+  "me.proton": {
+   "label": "me.proton",
+   "packages": [
+    "me.proton.android.lumo"
+   ]
+  },
+  "moe.shizuku": {
+   "label": "moe.shizuku",
+   "packages": [
+    "moe.shizuku.privileged.api"
+   ]
+  },
+  "ms-office": {
+   "label": "Microsoft Office",
+   "packages": [
+    "com.microsoft.office.officehubrow",
+    "com.microsoft.office.outlook"
+   ]
+  },
+  "my.com": {
+   "label": "my.com",
+   "packages": [
+    "my.com.tngdigital.ewallet"
+   ]
+  },
+  "net.asksakis": {
+   "label": "net.asksakis",
+   "packages": [
+    "net.asksakis.massdroidv2",
+    "net.asksakis.massdroidv2.tv"
+   ]
+  },
+  "net.xmind": {
+   "label": "net.xmind",
+   "packages": [
+    "net.xmind.doughnut"
+   ]
+  },
+  "no.abax": {
+   "label": "no.abax",
+   "packages": [
+    "no.abax.admin"
+   ]
+  },
+  "openally.ai": {
+   "label": "openally.ai",
+   "packages": [
+    "openally.ai"
+   ]
+  },
+  "opencode": {
+   "label": "Opencode",
+   "packages": [
+    "ai.opencode.mobilecode",
+    "ai.sol.opencode",
+    "app.getopencode",
+    "com.gws.opencode",
+    "com.opencode.academy",
+    "dev.opencode.mobile"
+   ]
+  },
+  "org.chromium": {
+   "label": "org.chromium",
+   "packages": [
+    "org.chromium.webapk.ac0a31e717339d496_v2",
+    "org.chromium.webapk.ac32a6451f6fbf86a_v2"
+   ]
+  },
+  "org.clipbox": {
+   "label": "org.clipbox",
+   "packages": [
+    "org.clipbox.player"
+   ]
+  },
+  "org.fdroid": {
+   "label": "org.fdroid",
+   "packages": [
+    "org.fdroid.fdroid"
+   ]
+  },
+  "org.jellyfin": {
+   "label": "org.jellyfin",
+   "packages": [
+    "org.jellyfin.mobile"
+   ]
+  },
+  "org.mozilla": {
+   "label": "org.mozilla",
+   "packages": [
+    "org.mozilla.fenix"
+   ]
+  },
+  "org.shano": {
+   "label": "org.shano",
+   "packages": [
+    "org.shano.assistral"
+   ]
+  },
+  "org.telegram": {
+   "label": "org.telegram",
+   "packages": [
+    "org.telegram.messenger"
+   ]
+  },
+  "org.videolan": {
+   "label": "org.videolan",
+   "packages": [
+    "org.videolan.vlc"
+   ]
+  },
+  "protectstar": {
+   "label": "Protectstar",
+   "packages": [
+    "com.protectstar.antispy.android",
+    "com.protectstar.antivirus",
+    "com.protectstar.dnschanger",
+    "com.protectstar.firewall.android"
+   ]
+  },
+  "pw.hexed": {
+   "label": "pw.hexed",
+   "packages": [
+    "pw.hexed.fingerprint"
+   ]
+  },
+  "ru.zdevs": {
+   "label": "ru.zdevs",
+   "packages": [
+    "ru.zdevs.zarchiver"
+   ]
+  },
+  "sg.com": {
+   "label": "sg.com",
+   "packages": [
+    "sg.com.greateasternlife.greateastern",
+    "sg.com.gxs.app",
+    "sg.com.singaporepower.spservices",
+    "sg.com.transitlink"
+   ]
+  },
+  "sg.gov": {
+   "label": "sg.gov",
+   "packages": [
+    "sg.gov.app.mol",
+    "sg.gov.ica.mobile.app",
+    "sg.gov.mnd.OneService",
+    "sg.gov.mom.sgworkpass",
+    "sg.gov.nea"
+   ]
+  },
+  "sg.mediacorp": {
+   "label": "sg.mediacorp",
+   "packages": [
+    "sg.mediacorp.android"
+   ]
+  },
+  "sg.ndi": {
+   "label": "sg.ndi",
+   "packages": [
+    "sg.ndi.sp"
+   ]
+  },
+  "skilldevs.com": {
+   "label": "skilldevs.com",
+   "packages": [
+    "skilldevs.com.manabox"
+   ]
+  },
+  "smart.voice": {
+   "label": "smart.voice",
+   "packages": [
+    "smart.voice.command.alexa"
+   ]
+  },
+  "so.fabric": {
+   "label": "so.fabric",
+   "packages": [
+    "so.fabric.mobile"
+   ]
+  },
+  "tech.augment": {
+   "label": "tech.augment",
+   "packages": [
+    "tech.augment.optimax.officer"
+   ]
+  },
+  "tech.butterfly": {
+   "label": "tech.butterfly",
+   "packages": [
+    "tech.butterfly.app"
+   ]
+  },
+  "to.freedom": {
+   "label": "to.freedom",
+   "packages": [
+    "to.freedom.android2"
+   ]
+  },
+  "torproject": {
+   "label": "Tor Project",
+   "packages": [
+    "org.torproject.android",
+    "org.torproject.torbrowser",
+    "org.torproject.torbrowser_alpha",
+    "org.torproject.vpn"
+   ]
+  },
+  "tplink": {
+   "label": "TP-Link",
+   "packages": [
+    "com.tplink.aginet",
+    "com.tplink.networktoolsbox",
+    "com.tplink.omada",
+    "com.tplink.skylight",
+    "com.tplink.tether"
+   ]
+  },
+  "vibe.coding": {
+   "label": "vibe.coding",
+   "packages": [
+    "vibe.coding.agentic.ai.vibit.app"
+   ]
+  },
+  "video.player": {
+   "label": "video.player",
+   "packages": [
+    "video.player.videoplayer"
+   ]
+  },
+  "vincen.ai": {
+   "label": "vincen.ai",
+   "packages": [
+    "vincen.ai"
+   ]
+  },
+  "zed.rainxch": {
+   "label": "zed.rainxch",
+   "packages": [
+    "zed.rainxch.githubstore"
+   ]
+  }
+ }
+}
