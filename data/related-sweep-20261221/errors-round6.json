@@ -1,0 +1,10 @@
+[
+ {
+  "channel": "accrescent",
+  "error": "/apps is 404; only the root page is served"
+ },
+ {
+  "channel": "codeberg",
+  "error": "HTTP 429 (retry later)"
+ }
+]

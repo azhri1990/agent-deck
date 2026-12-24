@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent Deck Remote</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #0B1220; color: #E6EDF3;
+               font-family: ui-monospace, monospace; }
+  main { max-width: 700px; margin: 0 auto; padding: 16px 12px; }
+  h1 { font-size: 16px; color: #60D394; margin: 0 0 4px; }
+  #state { font-size: 12px; color: #8BA3C7; min-height: 16px; margin-bottom: 10px; }
+  h2 { font-size: 12px; color: #8BA3C7; text-transform: uppercase; letter-spacing: 1px; margin: 16px 0 8px; }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+  button[data-action] { background: #111A2E; border: 1px solid #2C3C5E; border-radius: 10px;
+                        color: #E6EDF3; padding: 12px 14px; font: inherit; cursor: pointer;
+                        touch-action: manipulation; }
+  button[data-action]:active { background: #1B2947; }
+  input { background: #111A2E; border: 1px solid #2C3C5E; border-radius: 10px;
+          color: #E6EDF3; padding: 10px; font: inherit; min-width: 100px; flex: 1; }
+  textarea { background: #111A2E; border: 1px solid #2C3C5E; border-radius: 10px;
+             color: #E6EDF3; padding: 10px; font: inherit; min-width: 100%; min-height: 80px;
+             resize: vertical; }
+  .stat { background: #111A2E; border: 1px solid #1E2A44; border-radius: 10px;
+          padding: 10px 14px; min-width: 100px; text-align: center; flex: 1; }
+  .stat .v { font-size: 20px; font-weight: bold; color: #60D394; display: block; }
+  .stat .l { font-size: 11px; color: #8BA3C7; margin-top: 2px; }
+  .entry { background: #111A2E; border: 1px solid #1E2A44; border-radius: 8px;
+           padding: 8px 12px; margin-bottom: 6px; font-size: 12px; }
+  .entry .k { color: #60D394; margin-bottom: 2px; }
+  .entry .v { color: #E6EDF3; white-space: pre-wrap; word-break: break-word; }
+  .meta { color: #8BA3C7; font-size: 11px; margin-bottom: 4px; }
+  .mono { font-family: ui-monospace, monospace; }
+  .ok { color: #60D394; } .err { color: #F28B82; }
+  #output { margin-top: 12px; background: #111A2E; border: 1px solid #1E2A44;
+            border-radius: 8px; padding: 10px 12px; font-size: 12px;
+            white-space: pre-wrap; min-height: 22px; }
+</style>
+</head>
+<body>
+<main id="panel">
+  <h1>Remote</h1>
+  <div id="state">loading…</div>
+
+  <h2>Hosts</h2>
+  <div class="row" id="hosts-stats"></div>
+  <div id="hosts">—</div>
+  <div class="row">
+    <button type="button" data-action="refresh">Refresh</button>
+  </div>
+
+  <h2>Add host</h2>
+  <div class="row">
+    <input id="rh-alias" type="text" placeholder="alias">
+    <input id="rh-host" type="text" placeholder="host">
+    <input id="rh-user" type="text" placeholder="user">
+    <input id="rh-key" type="text" placeholder="key path">
+    <input id="rh-port" type="text" placeholder="port" value="22">
+    <button type="button" data-action="add-host">Add</button>
+  </div>
+
+  <h2>Remove host</h2>
+  <div class="row">
+    <input id="rh-remove" type="text" placeholder="alias">
+    <button type="button" data-action="remove-host">Remove</button>
+  </div>
+
+  <h2>Exec</h2>
+  <div class="row">
+    <input id="re-host" type="text" placeholder="host or alias">
+  </div>
+  <textarea id="re-cmd" placeholder="command"></textarea>
+  <div class="row">
+    <button type="button" data-action="exec">Exec</button>
+  </div>
+
+  <h2>Mosh</h2>
+  <div class="row">
+    <input id="rm-alias" type="text" placeholder="alias">
+    <input id="rm-session" type="text" placeholder="session" value="deck">
+    <button type="button" data-action="mosh">Mosh</button>
+  </div>
+
+  <div id="output"></div>
+</main>
+<script src="/remote.js"></script>
+</body>
+</html>

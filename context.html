@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent Deck Context Pack</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #0B1220; color: #E6EDF3;
+               font-family: ui-monospace, monospace; }
+  main { max-width: 760px; margin: 0 auto; padding: 16px 12px; }
+  h1 { font-size: 16px; color: #60D394; margin: 0 0 4px; }
+  #state { font-size: 12px; color: #8BA3C7; min-height: 16px; margin-bottom: 10px; }
+  h2 { font-size: 12px; color: #8BA3C7; text-transform: uppercase; letter-spacing: 1px; margin: 16px 0 8px; }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+  button[data-action] { background: #111A2E; border: 1px solid #2C3C5E; border-radius: 10px;
+                        color: #E6EDF3; padding: 12px 14px; font: inherit; cursor: pointer;
+                        touch-action: manipulation; }
+  button[data-action]:active { background: #1B2947; }
+  input, textarea { background: #111A2E; border: 1px solid #2C3C5E; border-radius: 10px;
+          color: #E6EDF3; padding: 10px; font: inherit; min-width: 100px; flex: 1; }
+  textarea { min-width: 100%; min-height: 80px; resize: vertical; }
+  .stat { background: #111A2E; border: 1px solid #1E2A44; border-radius: 10px;
+          padding: 10px 14px; min-width: 90px; text-align: center; flex: 1; }
+  .stat .v { font-size: 18px; font-weight: bold; color: #60D394; display: block; overflow-wrap: anywhere; }
+  .stat .l { font-size: 11px; color: #8BA3C7; margin-top: 2px; }
+  .entry { background: #111A2E; border: 1px solid #1E2A44; border-radius: 8px;
+           padding: 8px 12px; margin-bottom: 6px; font-size: 12px; }
+  button[data-skill] { display: block; width: 100%; text-align: left; margin-bottom: 6px; }
+  .entry .k { color: #60D394; margin-bottom: 2px; }
+  .entry .v { color: #8BA3C7; white-space: pre-wrap; word-break: break-word; font-size: 11px; }
+  #ctx-content, #plan-preview { white-space: pre-wrap; word-break: break-word; font-size: 12px;
+           max-height: 260px; overflow: auto; }
+  .ok { color: #60D394; } .err { color: #F28B82; }
+</style>
+</head>
+<body>
+<main id="panel">
+  <h1>Context Pack · Skill Preview</h1>
+  <div id="state">idle</div>
+
+  <div class="row">
+    <div class="stat"><span class="v" id="c-count">0</span><span class="l">skills</span></div>
+    <div class="stat"><span class="v" id="c-selected">—</span><span class="l">active context</span></div>
+    <div class="stat"><span class="v" id="c-tokens">0</span><span class="l">~context tokens</span></div>
+  </div>
+
+  <h2>Skills</h2>
+  <div class="row">
+    <input id="c-query" type="text" placeholder="filter skills">
+    <button type="button" data-action="search">Search</button>
+    <button type="button" data-action="refresh">Refresh</button>
+  </div>
+  <div id="c-list">—</div>
+
+  <h2>Selected context</h2>
+  <div id="ctx-content">select a skill to load its SKILL.md as specific context</div>
+
+  <h2>Plan preview (before execution)</h2>
+  <textarea id="c-task" placeholder="task for the selected context"></textarea>
+  <div class="row">
+    <input id="c-model" type="text" placeholder="model" value="auto/best-fast">
+    <input id="c-max" type="text" placeholder="max tokens" value="512">
+    <button type="button" data-action="preview">Preview plan</button>
+    <button type="button" data-action="send">Execute with context</button>
+  </div>
+  <div id="plan-preview">—</div>
+</main>
+<script src="/context.js"></script>
+</body>
+</html>

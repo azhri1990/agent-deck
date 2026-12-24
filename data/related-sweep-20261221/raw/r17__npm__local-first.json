@@ -1,0 +1,1433 @@
+[
+ {
+  "downloads": {
+   "monthly": 22634,
+   "weekly": 8952
+  },
+  "dependents": "2",
+  "updated": "2026-12-22T15:57:06.636Z",
+  "searchScore": 266.1138,
+  "package": {
+   "name": "@fragno-dev/lofi",
+   "keywords": [],
+   "version": "0.1.1",
+   "description": "Fragno local-first client",
+   "sanitized_name": "@fragno-dev/lofi",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "87800ac9-0d01-4fee-9bb3-8c09762757d6",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "wilco@rejot.dev",
+     "username": "wilco-rejot"
+    },
+    {
+     "email": "jan@rejot.dev",
+     "username": "schuttejan"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-16T19:08:30.915Z",
+   "links": {
+    "homepage": "https://fragno.dev",
+    "repository": "https://github.com/rejot-dev/fragno.git",
+    "bugs": "https://github.com/rejot-dev/fragno/issues",
+    "npm": "https://www.npmjs.com/package/@fragno-dev/lofi"
+   }
+  },
+  "score": {
+   "final": 266.1138,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 102240,
+   "weekly": 19
+  },
+  "dependents": 0,
+  "updated": "2026-12-17T10:46:20.311Z",
+  "searchScore": 262.79077,
+  "package": {
+   "name": "fence-cli",
+   "keywords": [
+    "filesystem",
+    "snapshot",
+    "recovery",
+    "git",
+    "cli"
+   ],
+   "version": "0.1.0-alpha.2",
+   "description": "Local-first filesystem recovery for coding-agent sessions",
+   "sanitized_name": "fence-cli",
+   "publisher": {
+    "email": "connectarko711@outlook.com",
+    "username": "elix3r"
+   },
+   "maintainers": [
+    {
+     "email": "connectarko711@outlook.com",
+     "username": "elix3r"
+    }
+   ],
+   "license": "MIT OR Apache-2.0",
+   "date": "2026-08-03T14:47:19.036Z",
+   "links": {
+    "homepage": "https://github.com/22elix3r/fence",
+    "repository": "git+https://github.com/22elix3r/fence.git",
+    "bugs": "https://github.com/22elix3r/fence/issues",
+    "npm": "https://www.npmjs.com/package/fence-cli"
+   }
+  },
+  "score": {
+   "final": 262.79077,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 192462,
+   "weekly": 46757
+  },
+  "dependents": "1",
+  "updated": "2026-12-22T10:28:27.190Z",
+  "searchScore": 258.79242,
+  "package": {
+   "name": "@bobfrankston/rmfmail",
+   "keywords": [
+    "email",
+    "imap",
+    "smtp",
+    "mail-client",
+    "webview"
+   ],
+   "version": "1.2.368",
+   "description": "Local-first email client with IMAP sync and standalone native app",
+   "sanitized_name": "@bobfrankston/rmfmail",
+   "publisher": {
+    "email": "npm@bob.ma",
+    "username": "bobfrankston"
+   },
+   "maintainers": [
+    {
+     "email": "npm@bob.ma",
+     "username": "bobfrankston"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-11-16T23:45:31.824Z",
+   "links": {
+    "homepage": "https://github.com/BobFrankston/mailx#readme",
+    "repository": "git+https://github.com/BobFrankston/mailx.git",
+    "bugs": "https://github.com/BobFrankston/mailx/issues",
+    "npm": "https://www.npmjs.com/package/@bobfrankston/rmfmail"
+   }
+  },
+  "score": {
+   "final": 258.79242,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 559810,
+   "weekly": 144526
+  },
+  "dependents": "113",
+  "updated": "2026-12-22T10:36:18.534Z",
+  "searchScore": 242.54793,
+  "package": {
+   "name": "rxdb",
+   "keywords": [
+    "database",
+    "db",
+    "local-first",
+    "offline-first",
+    "nosql",
+    "document database",
+    "embedded database",
+    "reactive",
+    "realtime",
+    "replication",
+    "sync",
+    "rxjs",
+    "jsonschema",
+    "encryption",
+    "indexeddb",
+    "localstorage",
+    "opfs",
+    "sqlite",
+    "pwa",
+    "react-native",
+    "electron",
+    "capacitor",
+    "couchdb",
+    "graphql",
+    "supabase",
+    "firestore"
+   ],
+   "version": "17.7.2",
+   "description": "The local-first database that runs on every JavaScript runtime and replicates with your existing backend - https://rxdb.info/",
+   "sanitized_name": "rxdb",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "actor": {
+     "name": "pubkey",
+     "type": "user",
+     "email": "dieser.daniel@outlook.com"
+    },
+    "trustedPublisher": {
+     "oidcConfigId": "00f64f5b-e315-4499-8353-aebcfcbe34dc",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "dieser.daniel@outlook.com",
+     "username": "pubkey"
+    }
+   ],
+   "license": "Apache-2.0",
+   "date": "2026-12-15T21:45:08.356Z",
+   "links": {
+    "homepage": "https://rxdb.info/",
+    "repository": "git+https://github.com/pubkey/rxdb.git",
+    "bugs": "https://github.com/pubkey/rxdb/issues",
+    "npm": "https://www.npmjs.com/package/rxdb"
+   }
+  },
+  "score": {
+   "final": 242.54793,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 863157,
+   "weekly": 190539
+  },
+  "dependents": "47",
+  "updated": "2026-12-22T10:34:42.214Z",
+  "searchScore": 242.54181,
+  "package": {
+   "name": "@colbymchenry/codegraph",
+   "keywords": [],
+   "version": "1.6.7",
+   "description": "Local-first code intelligence for AI agents (MCP). Self-contained — bundles its own runtime.",
+   "sanitized_name": "@colbymchenry/codegraph",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "b7ea8708-92e4-4890-94cf-b5d47685e88d",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "me@colbymchenry.com",
+     "username": "colbymchenry"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-11-30T15:20:02.512Z",
+   "links": {
+    "homepage": "https://github.com/colbymchenry/codegraph#readme",
+    "repository": "git+https://github.com/colbymchenry/codegraph.git",
+    "bugs": "https://github.com/colbymchenry/codegraph/issues",
+    "npm": "https://www.npmjs.com/package/@colbymchenry/codegraph"
+   }
+  },
+  "score": {
+   "final": 242.54181,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 38932,
+   "weekly": 12090
+  },
+  "dependents": "7",
+  "updated": "2026-12-22T10:28:00.635Z",
+  "searchScore": 241.02777,
+  "package": {
+   "name": "@evolu/common",
+   "keywords": [
+    "evolu",
+    "local-first",
+    "sqlite",
+    "crdt",
+    "e2ee"
+   ],
+   "version": "8.30.0",
+   "description": "Local-first platform and TypeScript library",
+   "sanitized_name": "@evolu/common",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "7ff30732-f6a8-4f7b-af02-5b0316532178",
+     "id": "github"
+    },
+    "approver": {
+     "name": "steida",
+     "email": "daniel@steigerwald.cz"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "daniel@steigerwald.cz",
+     "username": "steida"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-11-21T14:10:28.516Z",
+   "links": {
+    "homepage": "https://evolu.dev",
+    "repository": "git+https://github.com/evoluhq/evolu.git",
+    "bugs": "https://github.com/evoluhq/evolu/issues",
+    "npm": "https://www.npmjs.com/package/@evolu/common"
+   }
+  },
+  "score": {
+   "final": 241.02777,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 6217,
+   "weekly": 1701
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T09:41:11.402Z",
+  "searchScore": 224.11633,
+  "package": {
+   "name": "glotfile",
+   "keywords": [
+    "i18n",
+    "l10n",
+    "translation",
+    "localization",
+    "internationalization",
+    "arb",
+    "gettext",
+    "xliff",
+    "cli"
+   ],
+   "version": "1.5.0",
+   "description": "Local-first, git-native translation management.",
+   "sanitized_name": "glotfile",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "f4e40c72-e6df-4c7e-8e5c-95e8f7d4ab33",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "letssurf@gmail.com",
+     "username": "letssurf"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-11-24T09:22:21.128Z",
+   "links": {
+    "homepage": "https://glotfile.dev",
+    "repository": "git+https://github.com/jdempster/glotfile.git",
+    "bugs": "https://github.com/jdempster/glotfile/issues",
+    "npm": "https://www.npmjs.com/package/glotfile"
+   }
+  },
+  "score": {
+   "final": 224.11633,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 113832,
+   "weekly": 26390
+  },
+  "dependents": "18",
+  "updated": "2026-12-22T10:25:34.381Z",
+  "searchScore": 216.13274,
+  "package": {
+   "name": "tinybase",
+   "keywords": [
+    "tiny",
+    "sync engine",
+    "local-first",
+    "offline-first",
+    "in-memory database",
+    "client-side database",
+    "reactive database",
+    "crdt",
+    "indexeddb",
+    "typescript",
+    "reactive",
+    "state",
+    "data",
+    "react",
+    "solid",
+    "svelte"
+   ],
+   "version": "10.1.0",
+   "description": "A reactive in-memory data store with persistence and synchronization for local-first JavaScript and TypeScript apps.",
+   "sanitized_name": "tinybase",
+   "publisher": {
+    "email": "tinyplex@tripleodeon.com",
+    "actor": {
+     "name": "tinyplex",
+     "type": "user",
+     "email": "tinyplex@tripleodeon.com"
+    },
+    "username": "tinyplex"
+   },
+   "maintainers": [
+    {
+     "email": "tinyplex@tripleodeon.com",
+     "username": "tinyplex"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-11-12T02:30:14.101Z",
+   "links": {
+    "homepage": "https://tinybase.org",
+    "repository": "git+https://github.com/tinyplex/tinybase.git",
+    "bugs": "https://github.com/tinyplex/tinybase/issues",
+    "npm": "https://www.npmjs.com/package/tinybase"
+   }
+  },
+  "score": {
+   "final": 216.13274,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 930,
+   "weekly": 930
+  },
+  "dependents": "1",
+  "updated": "2026-12-17T01:32:50.644Z",
+  "searchScore": 215.85355,
+  "package": {
+   "name": "@loom-sdk/local-first",
+   "keywords": [
+    "hlc",
+    "local-first",
+    "loom",
+    "offline",
+    "sync"
+   ],
+   "version": "0.1.0-alpha.0",
+   "description": "Local-first device state and HTTP sync for Loom.",
+   "sanitized_name": "@loom-sdk/local-first",
+   "publisher": {
+    "email": "martin@martinlindberg.me",
+    "username": "fartinmartin"
+   },
+   "maintainers": [
+    {
+     "email": "martin@martinlindberg.me",
+     "username": "fartinmartin"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-12T04:21:24.058Z",
+   "links": {
+    "repository": "git+https://tangled.org/did:plc:d2tpx4locbrj66jrlyg623ls",
+    "npm": "https://www.npmjs.com/package/@loom-sdk/local-first"
+   }
+  },
+  "score": {
+   "final": 215.85355,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 39705,
+   "weekly": 8337
+  },
+  "dependents": "2",
+  "updated": "2026-12-20T06:28:39.857Z",
+  "searchScore": 214.73909,
+  "package": {
+   "name": "wicked-bus",
+   "keywords": [
+    "event-bus",
+    "sqlite",
+    "local-first",
+    "ai-agents",
+    "developer-tools",
+    "cursor-poll",
+    "at-least-once"
+   ],
+   "version": "2.5.0",
+   "description": "Lightweight, local-first SQLite event bus for AI agents and developer tools",
+   "sanitized_name": "wicked-bus",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "05fa52fe-f11b-4cb9-b643-e269a91721c2",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "mike.parcewski@gmail.com",
+     "username": "mike.parcewski"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-10-10T11:31:51.590Z",
+   "links": {
+    "homepage": "https://github.com/mikeparcewski/wicked-bus#readme",
+    "repository": "git+https://github.com/mikeparcewski/wicked-bus.git",
+    "bugs": "https://github.com/mikeparcewski/wicked-bus/issues",
+    "npm": "https://www.npmjs.com/package/wicked-bus"
+   }
+  },
+  "score": {
+   "final": 214.73909,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 10039,
+   "weekly": 3272
+  },
+  "dependents": 0,
+  "updated": "2026-12-20T06:28:32.882Z",
+  "searchScore": 214.34615,
+  "package": {
+   "name": "@quark-client/quark",
+   "keywords": [],
+   "version": "1.4.59",
+   "description": "A local-first, keyboard-driven HTTP client",
+   "sanitized_name": "@quark-client/quark",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "bfc9f706-3b86-45c4-b8f0-92c2751ad257",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "vedicvarma@gmail.com",
+     "username": "crazy-vedic"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-19T16:09:17.062Z",
+   "links": {
+    "homepage": "https://github.com/crazy-vedic/Quark",
+    "repository": "git+https://github.com/crazy-vedic/Quark.git",
+    "bugs": "https://github.com/crazy-vedic/Quark/issues",
+    "npm": "https://www.npmjs.com/package/@quark-client/quark"
+   }
+  },
+  "score": {
+   "final": 214.34615,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 13610,
+   "weekly": 3335
+  },
+  "dependents": "1",
+  "updated": "2026-12-21T23:37:17.657Z",
+  "searchScore": 213.49286,
+  "package": {
+   "name": "mindoodb",
+   "keywords": [
+    "database",
+    "e2e-encryption",
+    "local-first",
+    "sync",
+    "crdt",
+    "automerge",
+    "react-native",
+    "expo"
+   ],
+   "version": "0.5.0",
+   "description": "End-to-End Encrypted, Local-first Sync Database",
+   "sanitized_name": "mindoodb",
+   "publisher": {
+    "email": "karsten.lehmann@mindoo.de",
+    "username": "mindoo"
+   },
+   "maintainers": [
+    {
+     "email": "karsten.lehmann@mindoo.de",
+     "username": "mindoo"
+    }
+   ],
+   "license": "Apache-2.0",
+   "date": "2026-12-21T23:36:46.341Z",
+   "links": {
+    "homepage": "https://github.com/klehmann/mindoodb#readme",
+    "repository": "git+https://github.com/klehmann/mindoodb.git",
+    "bugs": "https://github.com/klehmann/mindoodb/issues",
+    "npm": "https://www.npmjs.com/package/mindoodb"
+   }
+  },
+  "score": {
+   "final": 213.49286,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 20947,
+   "weekly": 691
+  },
+  "dependents": "3",
+  "updated": "2026-12-21T06:26:14.591Z",
+  "searchScore": 211.83437,
+  "package": {
+   "name": "@dxos/bare-template",
+   "keywords": [],
+   "version": "0.6.13",
+   "description": "An application template for local-first progressive web apps",
+   "sanitized_name": "@dxos/bare-template",
+   "publisher": {
+    "email": "bot@dxos.org",
+    "username": "dxos-bot"
+   },
+   "maintainers": [
+    {
+     "email": "rich.burdon@gmail.com",
+     "username": "richburdon"
+    },
+    {
+     "email": "maretskii@gmail.com",
+     "username": "marik_d"
+    },
+    {
+     "email": "josiah@witt.life",
+     "username": "wittjosiah"
+    },
+    {
+     "email": "bot@dxos.org",
+     "username": "dxos-bot"
+    },
+    {
+     "email": "veremchukmukola@gmail.com",
+     "username": "mykola-vrmchk"
+    }
+   ],
+   "license": "MIT",
+   "date": "2024-10-22T16:05:58.190Z",
+   "links": {
+    "homepage": "https://dxos.org",
+    "bugs": "https://github.com/dxos/dxos/issues",
+    "npm": "https://www.npmjs.com/package/@dxos/bare-template"
+   }
+  },
+  "score": {
+   "final": 211.83437,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 48292,
+   "weekly": 10797
+  },
+  "dependents": "2",
+  "updated": "2026-12-22T10:28:39.238Z",
+  "searchScore": 209.78947,
+  "package": {
+   "name": "@tanstack/rxdb-db-collection",
+   "keywords": [
+    "rxdb",
+    "tanstack",
+    "tanstack-db",
+    "nosql",
+    "realtime",
+    "local-first",
+    "offline-first",
+    "offline",
+    "pwa",
+    "reactive",
+    "database",
+    "sync-engine",
+    "sync",
+    "replication",
+    "opfs",
+    "indexeddb",
+    "localstorage",
+    "optimistic"
+   ],
+   "version": "1.0.0-rc.1.10",
+   "description": "Reactive, Offline-First adapter for TanStack DB using RxDB. Sync, Replication and Local-First support.",
+   "sanitized_name": "@tanstack/rxdb-db-collection",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "593cac89-0bd8-4099-bc7c-e54bd3178ab7",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "tannerlinsley@gmail.com",
+     "username": "tannerlinsley"
+    },
+    {
+     "email": "t.zlak97@gmail.com",
+     "username": "alemtuzlak"
+    },
+    {
+     "email": "kevinvandy656@gmail.com",
+     "username": "kevinvandy"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-16T16:31:51.394Z",
+   "links": {
+    "homepage": "https://tanstack.com/db/latest/docs/collections/rxdb-collection",
+    "repository": "git+https://github.com/TanStack/db.git",
+    "bugs": "https://github.com/TanStack/db/issues",
+    "npm": "https://www.npmjs.com/package/@tanstack/rxdb-db-collection"
+   }
+  },
+  "score": {
+   "final": 209.78947,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 99400,
+   "weekly": 24141
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T10:25:46.973Z",
+  "searchScore": 208.87704,
+  "package": {
+   "name": "@inkeep/open-knowledge",
+   "keywords": [
+    "knowledge-base",
+    "markdown",
+    "local-first",
+    "mcp",
+    "ai",
+    "cli"
+   ],
+   "version": "0.89.23",
+   "description": "Local-first, agent-friendly Markdown knowledge base with a cross-platform CLI and web editor",
+   "sanitized_name": "@inkeep/open-knowledge",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "id": "github",
+     "oidcConfigId": "38b48fb1-40b4-4a8f-a528-c9c6430ef184"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "anuoluwapo-abraham-v@inkeep.com",
+     "username": "abraham-inkeep"
+    },
+    {
+     "email": "nick@inkeep.com",
+     "username": "nick-inkeep"
+    },
+    {
+     "email": "robert@inkeep.com",
+     "username": "robert-inkeep"
+    },
+    {
+     "email": "sarah.niemiec@inkeep.com",
+     "username": "sarah-inkeep"
+    },
+    {
+     "email": "andrew@inkeep.com",
+     "username": "andrew-inkeep"
+    },
+    {
+     "email": "omar@inkeep.com",
+     "username": "omar-inkeep"
+    },
+    {
+     "email": "miles@inkeep.com",
+     "username": "miles-inkeep"
+    },
+    {
+     "email": "dima@inkeep.com",
+     "username": "dima_inkeep"
+    }
+   ],
+   "license": "GPL-3.0-or-later",
+   "date": "2026-12-14T14:46:32.694Z",
+   "links": {
+    "homepage": "https://openknowledge.ai",
+    "repository": "git+https://github.com/inkeep/open-knowledge.git",
+    "bugs": "https://github.com/inkeep/open-knowledge/issues",
+    "npm": "https://www.npmjs.com/package/@inkeep/open-knowledge"
+   }
+  },
+  "score": {
+   "final": 208.87704,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 5671,
+   "weekly": 1863
+  },
+  "dependents": "1",
+  "updated": "2026-12-20T11:21:10.670Z",
+  "searchScore": 207.19894,
+  "package": {
+   "name": "@opengsd/gsd-pi",
+   "keywords": [],
+   "version": "1.23.0",
+   "description": "GSD Pi local-first coding agent",
+   "sanitized_name": "@opengsd/gsd-pi",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "cbe1b9cb-c855-4689-b94d-aa428b3ac58c",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "trekkie@nomorestars.com",
+     "username": "trek-e"
+    },
+    {
+     "email": "colin@solvely.net",
+     "username": "solvely-colin"
+    },
+    {
+     "email": "jeremy@fluxlabs.net",
+     "username": "jeremymcs"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-10-29T02:39:41.293Z",
+   "links": {
+    "homepage": "https://github.com/open-gsd/gsd-pi#readme",
+    "repository": "git+https://github.com/open-gsd/gsd-pi.git",
+    "bugs": "https://github.com/open-gsd/gsd-pi/issues",
+    "npm": "https://www.npmjs.com/package/@opengsd/gsd-pi"
+   }
+  },
+  "score": {
+   "final": 207.19894,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 5810,
+   "weekly": 2591
+  },
+  "dependents": "4",
+  "updated": "2026-12-16T11:48:46.744Z",
+  "searchScore": 203.46162,
+  "package": {
+   "name": "@voltro/local-first",
+   "keywords": [
+    "voltro",
+    "typescript",
+    "framework"
+   ],
+   "version": "0.92.1",
+   "description": "The local-first sync engine (opt-in): crdtText()/crdtDoc() fields on Yjs (or Loro, behind /loro) with a deterministic, server-authoritative merge and the Tiptap rich-text binding (useCrdtEditor); a subject+tenant-partitioned query mirror over IndexedDB th",
+   "sanitized_name": "@voltro/local-first",
+   "publisher": {
+    "email": "dev@voltro.dev",
+    "username": "voltro.dev"
+   },
+   "maintainers": [
+    {
+     "email": "dev@voltro.dev",
+     "username": "voltro.dev"
+    }
+   ],
+   "license": "SEE LICENSE IN LICENSE",
+   "date": "2026-12-08T17:55:52.546Z",
+   "links": {
+    "homepage": "https://voltro.dev",
+    "npm": "https://www.npmjs.com/package/@voltro/local-first"
+   }
+  },
+  "score": {
+   "final": 203.46162,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 15355,
+   "weekly": 2183
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T16:06:36.298Z",
+  "searchScore": 203.05214,
+  "package": {
+   "name": "@fabrika/builder",
+   "keywords": [],
+   "version": "0.8.2",
+   "description": "Local-first guided application design and agent-assisted implementation.",
+   "sanitized_name": "@fabrika/builder",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "70c19d69-c2ca-449d-9a60-5943321059db",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "matej21@matej21.cz",
+     "username": "matej21"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-10-23T08:41:38.482Z",
+   "links": {
+    "homepage": "https://github.com/contember/fabrika-platform#readme",
+    "repository": "git+https://github.com/contember/fabrika-platform.git",
+    "bugs": "https://github.com/contember/fabrika-platform/issues",
+    "npm": "https://www.npmjs.com/package/@fabrika/builder"
+   }
+  },
+  "score": {
+   "final": 203.05214,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 4082,
+   "weekly": 1124
+  },
+  "dependents": "7",
+  "updated": "2026-12-22T19:41:10.535Z",
+  "searchScore": 202.76334,
+  "package": {
+   "name": "tuple-database",
+   "keywords": [],
+   "version": "2.2.4",
+   "description": "> The local-first, \"*end-user database*\" database.",
+   "sanitized_name": "tuple-database",
+   "publisher": {
+    "email": "ccorcos@gmail.com",
+    "username": "ccorcos"
+   },
+   "maintainers": [
+    {
+     "email": "ccorcos@gmail.com",
+     "username": "ccorcos"
+    }
+   ],
+   "license": "MIT",
+   "date": "2023-08-09T22:39:03.212Z",
+   "links": {
+    "homepage": "https://github.com/ccorcos/tuple-database#readme",
+    "repository": "git+https://github.com/ccorcos/tuple-database.git",
+    "bugs": "https://github.com/ccorcos/tuple-database/issues",
+    "npm": "https://www.npmjs.com/package/tuple-database"
+   }
+  },
+  "score": {
+   "final": 202.76334,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 6798,
+   "weekly": 3428
+  },
+  "dependents": 0,
+  "updated": "2026-12-16T11:55:49.590Z",
+  "searchScore": 201.51888,
+  "package": {
+   "name": "@camera.ui/server",
+   "keywords": [
+    "camera.ui",
+    "camera",
+    "nvr",
+    "surveillance",
+    "homekit",
+    "streaming",
+    "webrtc",
+    "motion detection",
+    "object detection",
+    "server",
+    "local-first",
+    "home-assistant",
+    "rtsp",
+    "onvif",
+    "ip-camera",
+    "cctv",
+    "video-surveillance",
+    "security-camera",
+    "homekit-secure-video",
+    "face-recognition"
+   ],
+   "version": "2.6.6",
+   "description": "Server of camera.ui, the local-first camera and NVR platform",
+   "sanitized_name": "@camera-ui/server",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "fdf1fc30-4c2a-4078-bc66-fc808aad69e0",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "hi@seydx.dev",
+     "username": "seydx"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-13T22:52:46.692Z",
+   "links": {
+    "homepage": "https://cameraui.com",
+    "repository": "git+https://github.com/cameraui/camera.ui.git",
+    "bugs": "https://github.com/cameraui/camera.ui/issues",
+    "npm": "https://www.npmjs.com/package/@camera.ui/server"
+   }
+  },
+  "score": {
+   "final": 201.51888,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 8128,
+   "weekly": 1174
+  },
+  "dependents": 0,
+  "updated": "2026-12-21T17:01:09.730Z",
+  "searchScore": 201.0777,
+  "package": {
+   "name": "@amalgm/agents",
+   "keywords": [],
+   "version": "0.2.0",
+   "description": "Local-first agent identities, installations, and immutable revisions.",
+   "sanitized_name": "@amalgm/agents",
+   "publisher": {
+    "email": "aayush@amalgm.ai",
+    "username": "aayush_trivedi"
+   },
+   "maintainers": [
+    {
+     "email": "aayush@amalgm.ai",
+     "username": "aayush_trivedi"
+    }
+   ],
+   "license": "UNLICENSED",
+   "date": "2026-08-26T21:18:06.690Z",
+   "links": {
+    "homepage": "https://github.com/amalgm-inc/amalgm-agents#readme",
+    "repository": "git+https://github.com/amalgm-inc/amalgm-agents.git",
+    "bugs": "https://github.com/amalgm-inc/amalgm-agents/issues",
+    "npm": "https://www.npmjs.com/package/@amalgm/agents"
+   }
+  },
+  "score": {
+   "final": 201.0777,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 103945,
+   "weekly": 22512
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T10:35:53.399Z",
+  "searchScore": 200.35556,
+  "package": {
+   "name": "local-replica",
+   "keywords": [
+    "local-first",
+    "replica",
+    "cache",
+    "offline",
+    "optimistic",
+    "indexeddb",
+    "zustand",
+    "swr"
+   ],
+   "version": "0.4.2",
+   "description": "Local-first replicas: paint the last known state on the first frame, reconcile with the server in the background",
+   "sanitized_name": "local-replica",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "5c97d2ce-8763-4d84-b8b6-b291739c99eb",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "arvinx@foxmail.com",
+     "username": "arvinxx"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-05T05:59:14.371Z",
+   "links": {
+    "homepage": "https://github.com/lobehub/local-replica",
+    "repository": "git+https://github.com/lobehub/local-replica.git",
+    "bugs": "https://github.com/lobehub/local-replica/issues",
+    "npm": "https://www.npmjs.com/package/local-replica"
+   }
+  },
+  "score": {
+   "final": 200.35556,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 80435,
+   "weekly": 7104
+  },
+  "dependents": 0,
+  "updated": "2026-12-15T11:40:52.777Z",
+  "searchScore": 199.00645,
+  "package": {
+   "name": "@trajectonomics/cli",
+   "keywords": [
+    "personal-finance",
+    "financial-planning",
+    "financial-independence",
+    "fire",
+    "plaintext-accounting",
+    "double-entry",
+    "tax",
+    "thailand",
+    "cli",
+    "ai-agents",
+    "agent-skills",
+    "claude-code"
+   ],
+   "version": "0.8.0",
+   "description": "A free, open-source money command line that AI agents operate. Deterministic, local-first, Thai tax first.",
+   "sanitized_name": "@trajectonomics/cli",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "b634fd7d-f038-415c-b5d7-2d99aa077aae",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "preamza02@gmail.com",
+     "username": "supakone"
+    }
+   ],
+   "license": "AGPL-3.0-only",
+   "date": "2026-11-28T11:54:26.581Z",
+   "links": {
+    "homepage": "https://github.com/trajectonomics/trajectonomics/tree/main/apps/cli#readme",
+    "repository": "git+https://github.com/trajectonomics/trajectonomics.git",
+    "bugs": "https://github.com/trajectonomics/trajectonomics/issues",
+    "npm": "https://www.npmjs.com/package/@trajectonomics/cli"
+   }
+  },
+  "score": {
+   "final": 199.00645,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 7841,
+   "weekly": 1010
+  },
+  "dependents": 0,
+  "updated": "2026-12-21T17:01:09.278Z",
+  "searchScore": 198.72803,
+  "package": {
+   "name": "@amalgm/apps",
+   "keywords": [],
+   "version": "0.1.1",
+   "description": "Local-first, versioned application deployment for Amalgm.",
+   "sanitized_name": "@amalgm/apps",
+   "publisher": {
+    "email": "aayush@amalgm.ai",
+    "username": "aayush_trivedi"
+   },
+   "maintainers": [
+    {
+     "email": "aayush@amalgm.ai",
+     "username": "aayush_trivedi"
+    }
+   ],
+   "license": "UNLICENSED",
+   "date": "2026-08-07T06:57:45.015Z",
+   "links": {
+    "homepage": "https://github.com/amalgm-inc/amalgm-apps#readme",
+    "repository": "git+https://github.com/amalgm-inc/amalgm-apps.git",
+    "bugs": "https://github.com/amalgm-inc/amalgm-apps/issues",
+    "npm": "https://www.npmjs.com/package/@amalgm/apps"
+   }
+  },
+  "score": {
+   "final": 198.72803,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 8837,
+   "weekly": 1289
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T11:36:14.880Z",
+  "searchScore": 198.52429,
+  "package": {
+   "name": "@kontextmind/kxm",
+   "keywords": [
+    "pi-package",
+    "pi-extension",
+    "agent-skills",
+    "multi-agent",
+    "webhooks",
+    "workflow-automation",
+    "claude-code-plugin",
+    "mcp"
+   ],
+   "version": "0.7.222",
+   "description": "KXM local-first multi-agent orchestration and operator dashboard",
+   "sanitized_name": "@kontextmind/kxm",
+   "publisher": {
+    "email": "onesmartguy@live.com",
+    "username": "onesmartguy"
+   },
+   "maintainers": [
+    {
+     "email": "onesmartguy@live.com",
+     "username": "onesmartguy"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-05T12:25:35.826Z",
+   "links": {
+    "homepage": "https://github.com/kontextmind/kxm#readme",
+    "repository": "git+https://github.com/kontextmind/kxm.git",
+    "bugs": "https://github.com/kontextmind/kxm/issues",
+    "npm": "https://www.npmjs.com/package/@kontextmind/kxm"
+   }
+  },
+  "score": {
+   "final": 198.52429,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ }
+]

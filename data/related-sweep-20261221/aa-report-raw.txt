@@ -1,0 +1,152 @@
+### ai-assistant (30)
+- tinyhumansai/openhuman | 43285 | The fastest, cheapest, most efficient open-source agent harness. Run more t
+- CopilotKit/CopilotKit | 39380 | The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slac
+- zeroclaw-labs/zeroclaw | 33886 | Fast, small, and fully autonomous AI personal assistant infrastructure, any
+- nanocoai/nanoclaw | 31341 | Your own always-on AI assistant: self-hosted, open source, lightweight. Eac
+- Usagi-org/ai-goofish-monitor | 22706 | 基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从闲鱼海量商品中，找到心仪产品。
+- kortix-ai/CompanyOS | 20947 | Kortix CompanyOS – the open-source operating system for the AI-native compa
+- leon-ai/leon | 17798 | 🧠 Leon is your open-source personal assistant.
+- elie222/rakazo | 12413 | Open-source Grok Bot alternative. Choose your own model and sandbox.
+- makecindy/cindy | 11392 | Consider it done. The open-source AI agent that works out of the box · 想到，就
+- HarnessMD/munder-difflin | 10722 | Coolest app to use agents. A local, multi provider and open source grok bot
+### personal-assistant (30)
+- lobehub/lobehub | 86856 | 🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your t
+- leon-ai/leon | 17798 | 🧠 Leon is your open-source personal assistant.
+- elie222/rakazo | 12413 | Open-source Grok Bot alternative. Choose your own model and sandbox.
+- n8n-io/nod | 7925 | Open source personal agent with its own computer. It chases invoices, preps
+- MycroftAI/mycroft-core | 6608 | Mycroft Core, the Mycroft Artificial Intelligence platform. 
+- xianyu110/awesome-openclaw-tutorial | 4582 | OpenClaw 中文教程（4500+ Star · 已出版纸质书）：安装、配置、Skills、飞书接入与避坑｜作者的 GPT-6 / Codex /
+- AlexAnys/awesome-openclaw-usecases-zh | 4460 | 🇨🇳 OpenClaw中文用例大全 | 50个真实场景 | 国内特色 + 海外案例的国内适配 | 自动化办公·内容创作·运维·AI助理·知识管理 | 
+- sukeesh/Jarvis | 3870 | Personal Assistant for Linux and macOS
+- Mirix-AI/MIRIX | 3536 | Mirix is a multi-agent personal assistant designed to track on-screen activ
+- felinics/Memoh | 2855 | ✨ The open-source multi-agent platform. Every agent gets its own computer, 
+### voice-assistant (30)
+- walidboulanouar/freefall | 40145 | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + 
+- agentscope-ai/agentscope | 37893 | Build and run agents you can see, understand and trust.
+- Fosowl/agenticSeek | 27764 | Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonomous a
+- pipecat-ai/pipecat | 18101 | Open Source framework for voice agents, multimodal apps, and realtime AI. M
+- leon-ai/leon | 17798 | 🧠 Leon is your open-source personal assistant.
+- jianchang512/clone-voice | 8956 | A sound cloning tool with a web interface, using your voice or any sound to
+- saadkamal/opensky | 7423 | The best open-source alternative to OpenAI Skydive for macOS, Windows and L
+- simplexai-labs/linger | 6968 | Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim
+- MycroftAI/mycroft-core | 6608 | Mycroft Core, the Mycroft Artificial Intelligence platform. 
+- Anil-matcha/open-skydive | 4697 | Open-source voice-and-screen agent. Say it, your Mac does it.
+### virtual-assistant (30)
+- leon-ai/leon | 17798 | 🧠 Leon is your open-source personal assistant.
+- Melvin-Abraham/Google-Assistant-Unofficial-Desktop-Client | 3628 | A cross-platform unofficial Google Assistant Client for Desktop (powered by
+- DragonComputer/Dragonfire | 1407 | the open-source virtual assistant for Ubuntu based Linux distributions
+- microsoft/botframework-solutions | 1060 | Welcome to the Bot Framework Solutions repository which is the home for a s
+- Oneirocom/Magick | 852 | Magick is a cutting-edge toolkit for a new kind of AI builder. Make Magick 
+- SlapBot/stephanie-va | 797 | Stephanie is an open-source platform built specifically for voice-controlle
+- totalgood/nlpia | 631 | Examples and libraries for "Natural Language Processing in Action" book
+- rafaballerini/AssistentePessoal | 430 | Assistente pessoal virtual desenvolvida com Python 🤖
+- Dipeshpal/Jarvis_AI | 416 | Jarvis AI is a Python Module which is able to perform task like Chatbot, As
+- ashutoshkrris/Virtual-Personal-Assistant-using-Python | 344 | In this project, we'll be creating a virtual personal assistant for ourselv
+### jarvis (30)
+- codeWithNitish01/OpenUltron | 3090 | Your own voice AI assistant ("Ultron") for your PC, for $0. It knows your v
+- kalliope-project/kalliope | 1800 | Kalliope is a framework that will help you to create your own personal assi
+- GauravSingh9356/J.A.R.V.I.S | 1549 | Personal Assistant built using python libraries. It does almost anything wh
+- swapagarwal/JARVIS-on-Messenger | 1400 | :speech_balloon: A community-driven python bot that aims to be as simple as
+- blogminhquy/javis-os | 1142 | 
+- kishanrajput23/Jarvis-Desktop-Voice-Assistant | 1136 | A python based desktop voice assistant capable of executing system-level co
+- ethanplusai/jarvis | 1101 | JARVIS — a voice assistant for Claude Code. Talk to your Mac and he brainst
+- alexylem/jarvis | 857 | Jarvis.sh is a simple configurable multi-lang assistant. 
+- akshayaggarwal99/jarvis-ai-assistant | 688 | Jarvis AI Assistant - Voice-powered AI assistant for Mac
+- Gladiator07/JARVIS | 687 | Personal Voice Assistant made with Python and has a cool looking GUI
+### chatbot (45)
+- asgeirtj/system_prompts_leaks | 75057 | Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden syste
+- xtekky/gpt4free | 67247 | The official gpt4free repository | various collection of powerful language 
+- FlowiseAI/Flowise | 55625 | Build AI Agents, Visually
+- HKUDS/nanobot | 50933 | Your lightweight open-source personal agent.
+- AstrBotDevs/AstrBot | 48709 | AI Agent Assistant & development framework that integrates lots of IM platf
+- chatboxai/chatbox | 42839 | Powerful AI Client
+- Tencent/WeKnora | 39844 | Open-source LLM knowledge platform: turn raw documents into a queryable RAG
+- The-Vibe-Company/quivr | 39714 | An open-source engine that turns continuous content streams into search and
+- chatchat-space/Langchain-Chatchat | 38720 | Langchain-Chatchat（原Langchain-ChatGLM）基于 Langchain 与 ChatGLM, Qwen 与 Llama 
+- agentscope-ai/QwenPaw | 38666 | Your Personal AI Assistant; easy to install, deploy on your own machine or 
+### ai-companion (55)
+- moeru-ai/airi | 52540 | 💖🧸 Self hosted, you-owned Grok Companion, a container of souls of waifu, cy
+- Open-LLM-VTuber/Open-LLM-VTuber | 15394 | Talk to any LLM with hands-free voice interaction, voice interruption, and 
+- Companion-Inc/feynman | 10259 | The open source AI research agent.
+- duixcom/Duix-Mobile | 8390 | 🚀 The best real-time interactive AI avatar(digital human) with on-premise d
+- clusterzx/paperless-ai | 6300 | The next-gen AI DMS & Paperless-ngx companion. Auto-titles, tags, and files
+- Shaunwei/RealChar | 6219 | 🎙️🤖Create, Customize and Talk to your AI Character/Companion in Realtime (A
+- jacklandrin/OnlySwitch | 6122 | 👑 The all-in-one macOS menu bar companion: customizable controls, system mo
+- a16z-infra/companion-app | 5990 | AI companions with memory: a lightweight stack to create and host your own 
+- AhmadHassan-BTed/B | 5122 | An autonomous, context-aware AI desktop companion. Built with Python, featu
+- Pal-AI-Lab/Coopanion | 4289 | Your tiny AI desktopet companion, built with Cortico 0 0)
+### fdroid
+- fr.mgth.drillpress
+- cc.sovellus.vrcaa
+- ru.henridellal.fsassist
+- de.paradox.screenshotassistant
+- com.adiamas.umpireassistant
+- com.github.gschwind.fiddle_assistant
+- com.vladrip.drgassistant
+- io.homeassistant.companion.android.minimal
+- ca.rmen.android.poetassistant
+- sh.ftp.rocketninelabs.meditationassistant.opensource
+- uk.ac.swansea.eduroamcat
+- org.kde.ktrip
+- com.collotsspot.ensemble
+- com.github.db1996.taskerha
+- org.stypox.dicio
+- app.scrubby.scrubby
+- org.kvj.habtproxy.fdroid.release
+- net.asksakis.massdroidv2.tv
+- home.wyoming_android_tts.indigane
+- me.proton.android.lumo
+- de.goekselcaliskan.kichatassistent.fdroid
+- com.inspiredandroid.kai
+- com.skohscripts.kairos
+### npm
+- @app-apopov/dsh-voice-assistant | Voice assistant for DSH: a floating orb opens a full voice conver
+- @broadreachalliance/q-assistant | A React-based voice assistant
+- @duan-bi-hua-mo/dsh-voice-assistant | Wake-word desktop voice assistant for DeepSeek Harness (Windows):
+- @fractn/react-native-ai-sdk | Fractn AI voice assistant
+- @m1kad0/hannah-proto | Generated TypeScript gRPC-js client stubs for the Hannah voice as
+- @slanglabs/slang-retail-assistant | Slang Voice Assistant for E-commerce apps.
+- create-voice-assistant | CLI scaffolder for SmartPersonalAssistant — spin up a niche AI vo
+- deenex-voice | Voice assistant Deenex
+- dmed-voice-assistant | Voice assistant (Recognize and recorder)
+- dsh-voice-assistant | Voice assistant plugin for dsh web: hands-free wake phrase, dicta
+- gts-chatbot-au_bank | A plug-and-play AI chatbot widget with voice assistant support.
+- iobroker.hannah | Connects ioBroker to Hannah voice assistant via bidirectional gRP
+- npci-rn-voice-assistant | this is a library by NPCI for the use case of voice assistant fea
+- peertube-plugin-yaktube-ondemand | Accessible On-Demand YouTube Import, Live Streams, Smart Recommen
+- pia | Voice assistant
+- react-native-voice-assistant | voice assistant for handling audio messages
+- sinsintro-ai-assistant-dh | A single npm package providing a React-based voice assistant with
+- slang-pharmacy-assistant | Slang Voice Assistant for Pharmacy apps.
+- voice-assistant-widget | Embeddable voice assistant widget for web applications
+- voicegpt-assistant | A voice assistant for GPT.
+- ai-assistant | universal ai chat bot component
+- @n8n_io/ai-assistant-sdk | n8n AI assistant SDK
+- am-i-vibing | Detect agentic coding environments and AI assistant tools
+- @wix/ai-assistant-avatar | `@wix/ai-assistant-avatar` is a React component library that prov
+- @genesislcap/ai-assistant | Genesis AI Assistant micro-frontend
+- @alxxsck/ai-assistant | Embeddable Lola AI assistant library
+- @pushwoosh/rpc-gateway-ai-assistant | AI Assistant api gateway HTTP API Types and Data
+- @kepler.gl/ai-assistant | kepler.gl AI assistant
+- @elementor/angie-sdk | TypeScript SDK for Angie AI assistant
+- @worktango/ai-assistant | A React component for embedding the WorkTango AI Assistant in you
+- @webex/internal-plugin-ai-assistant | A Webex plugin for AI Assistant functionality
+- shadow-claw | ShadowClaw - multi-runtime AI assistant.
+- @anthropic-ai/claude-code | Use Claude, Anthropic's AI assistant, right from your terminal. C
+- @webex/cc-ai-assistant | Webex Contact Center Widgets: AI Assistant
+- @qfei-design/make-ai-assistant | Platform-wide Make AI Assistant contracts, React shell, and conte
+- @elementor/angie-logger | Shared logger utility for Angie AI assistant
+- @aggroot-team/aggroot | AggRoot - AI Assistant (Node.js/TypeScript Version)
+- @saber2pr/ai-assistant | AI Assistant
+- @molecule/app-ai-assistant-default | Default HTTP/SSE AI assistant panel provider
+- @gravity-ui/aikit | Gravity UI base kit for building ai assistant chats
+- @klarety-keplergl/ai-assistant | kepler.gl AI assistant
+- docmd-assistant | Universal headless AI Assistant engine with extensible tool execu
+- ishop-ai-assistant | Ishop specific AI assistant (under development...)
+- @quirekit/ai-assistant | Product-neutral first-party AI assistant parts: model connections
+- @sweetoburrito/backstage-plugin-ai-assistant | Welcome to the ai-assistant plugin!
+- create-voice-ai | Quickly bootstrap an AI-voice assistant
+- vcc-sdk | TypeScript SDK for VCC Backend Voice Assistant API
+- @boyeep/nextjs-python-voice-assistant-kit | Next.js and Python realtime voice assistant starter.
+- kanari-voice-ai | kanari voice assistant package
+- @jeyaprakash120690/ai-voice-assistant | Drop-in floating voice assistant for React/Next.js

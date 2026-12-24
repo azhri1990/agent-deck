@@ -1,0 +1,10 @@
+[
+ {
+  "channel": "codeberg",
+  "error": "HTTP 429 Too Many Requests (retry later)"
+ },
+ {
+  "channel": "pypi",
+  "error": "search page is client-rendered (0 package-snippet in HTML)"
+ }
+]

@@ -1,0 +1,600 @@
+{
+ "github/opencode": [
+  {
+   "repo": "anomalyco/opencode",
+   "stars": 235518,
+   "lang": "Rust",
+   "desc": "The open source coding agent.",
+   "url": "https://github.com/anomalyco/opencode"
+  },
+  {
+   "repo": "lidge-jun/opencodex",
+   "stars": 19190,
+   "lang": "TypeScript",
+   "desc": "Universal provider proxy for OpenAI Codex & Claude Code \u2014 use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama\u2026",
+   "url": "https://github.com/lidge-jun/opencodex"
+  },
+  {
+   "repo": "opencode-ai/opencode",
+   "stars": 13968,
+   "lang": "Go",
+   "desc": "A powerful AI coding agent. Built for the terminal.",
+   "url": "https://github.com/opencode-ai/opencode"
+  },
+  {
+   "repo": "awesome-opencode/awesome-opencode",
+   "stars": 11415,
+   "lang": "JavaScript",
+   "desc": "A curated list of awesome plugins, themes, agents, projects, and resources for https://opencode.ai",
+   "url": "https://github.com/awesome-opencode/awesome-opencode"
+  },
+  {
+   "repo": "NoeFabris/opencode-antigravity-auth",
+   "stars": 11178,
+   "lang": "TypeScript",
+   "desc": "Enable Opencode to authenticate against Antigravity (Google's IDE) via OAuth so you can use Antigravity rate l",
+   "url": "https://github.com/NoeFabris/opencode-antigravity-auth"
+  },
+  {
+   "repo": "alvinunreal/oh-my-opencode-slim",
+   "stars": 10638,
+   "lang": "TypeScript",
+   "desc": "Lean, fine tuned Opencode multi agent suite \u00b7 Mix any models \u00b7 Auto delegate tasks",
+   "url": "https://github.com/alvinunreal/oh-my-opencode-slim"
+  },
+  {
+   "repo": "Tarquinen/opencode-dynamic-context-pruning",
+   "stars": 4629,
+   "lang": "TypeScript",
+   "desc": "Dynamic context pruning plugin for OpenCode - intelligently manages conversation context to optimize token usa",
+   "url": "https://github.com/Tarquinen/opencode-dynamic-context-pruning"
+  },
+  {
+   "repo": "nickjvandyke/opencode.nvim",
+   "stars": 3956,
+   "lang": "Lua",
+   "desc": "Neovim \ud83e\udd1d OpenCode \u2014 standard editor primitives, in the flow that you already know.",
+   "url": "https://github.com/nickjvandyke/opencode.nvim"
+  },
+  {
+   "repo": "anomalyco/opencode-rune",
+   "stars": 2943,
+   "lang": "Rust",
+   "desc": "OpenCode (Rune) desktop client and embeddable Rune session crates",
+   "url": "https://github.com/anomalyco/opencode-rune"
+  },
+  {
+   "repo": "numman-ali/opencode-openai-codex-auth",
+   "stars": 2204,
+   "lang": "TypeScript",
+   "desc": "OAuth authentication plugin for personal coding assistance with ChatGPT Plus/Pro subscriptions - uses OpenAI's",
+   "url": "https://github.com/numman-ali/opencode-openai-codex-auth"
+  }
+ ],
+ "github/termux": [
+  {
+   "repo": "termux/termux-app",
+   "stars": 67705,
+   "lang": "Java",
+   "desc": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
+   "url": "https://github.com/termux/termux-app"
+  },
+  {
+   "repo": "termux/termux-packages",
+   "stars": 17656,
+   "lang": "Shell",
+   "desc": "A package build system for Termux.",
+   "url": "https://github.com/termux/termux-packages"
+  },
+  {
+   "repo": "termux/termux-x11",
+   "stars": 5406,
+   "lang": "Java",
+   "desc": "Termux X-server add-on.",
+   "url": "https://github.com/termux/termux-x11"
+  },
+  {
+   "repo": "may215/awesome-termux-hacking",
+   "stars": 5014,
+   "lang": null,
+   "desc": "\u26a1\ufe0fAn awesome list of the best Termux hacking tools ",
+   "url": "https://github.com/may215/awesome-termux-hacking"
+  },
+  {
+   "repo": "termux/termux-api",
+   "stars": 4913,
+   "lang": "Java",
+   "desc": "Termux add-on app which exposes device functionality as API to command line programs.",
+   "url": "https://github.com/termux/termux-api"
+  },
+  {
+   "repo": "samsesh/SocialBox-Termux",
+   "stars": 4735,
+   "lang": "Shell",
+   "desc": "SocialBox is a Bruteforce Attack Framework [ Facebook , Gmail , Instagram ,Twitter ] , Coded By Belahsan Ouerg",
+   "url": "https://github.com/samsesh/SocialBox-Termux"
+  },
+  {
+   "repo": "termux/proot-distro",
+   "stars": 3720,
+   "lang": "Python",
+   "desc": "A utility for managing proot containers.",
+   "url": "https://github.com/termux/proot-distro"
+  },
+  {
+   "repo": "Hax4us/Nethunter-In-Termux",
+   "stars": 3220,
+   "lang": "Shell",
+   "desc": "This is a script by which you can install Kali nethunter (Kali Linux) in your termux application without roote",
+   "url": "https://github.com/Hax4us/Nethunter-In-Termux"
+  },
+  {
+   "repo": "hanxinhao000/ZeroTermux",
+   "stars": 3210,
+   "lang": "Java",
+   "desc": "",
+   "url": "https://github.com/hanxinhao000/ZeroTermux"
+  },
+  {
+   "repo": "adi1090x/termux-desktop",
+   "stars": 2859,
+   "lang": "CSS",
+   "desc": "Setup A Beautiful Desktop/GUI In Termux",
+   "url": "https://github.com/adi1090x/termux-desktop"
+  }
+ ],
+ "hn/opencode": [
+  {
+   "title": "OpenCode \u2013 Open source AI coding agent",
+   "points": 1274,
+   "comments": 618,
+   "url": "https://opencode.ai/",
+   "hn": "https://news.ycombinator.com/item?id=47460525"
+  },
+  {
+   "title": "OpenCode Hacked: User credentials leaked",
+   "points": 977,
+   "comments": 185,
+   "url": "https://twitter.com/opencode/status/2111516673953935833",
+   "hn": "https://news.ycombinator.com/item?id=50133401"
+  },
+  {
+   "title": "OpenCode 2.0",
+   "points": 890,
+   "comments": 397,
+   "url": "https://anoma.ly/notes/opencode-2-0/",
+   "hn": "https://news.ycombinator.com/item?id=50094994"
+  },
+  {
+   "title": "Claude Code sends 33k tokens before reading the prompt; OpenCode sends 7k",
+   "points": 706,
+   "comments": 395,
+   "url": "https://systima.ai/blog/claude-code-vs-opencode-token-overhead",
+   "hn": "https://news.ycombinator.com/item?id=48883275"
+  },
+  {
+   "title": "OpenCoder: Open Cookbook for Top-Tier Code Large Language Models",
+   "points": 619,
+   "comments": 77,
+   "url": "https://opencoder-llm.github.io/",
+   "hn": "https://news.ycombinator.com/item?id=42095580"
+  },
+  {
+   "title": "Anthropic takes legal action against OpenCode",
+   "points": 483,
+   "comments": 398,
+   "url": "https://github.com/anomalyco/opencode/pull/18186",
+   "hn": "https://news.ycombinator.com/item?id=47444748"
+  },
+  {
+   "title": "Unauthenticated remote code execution in OpenCode",
+   "points": 432,
+   "comments": 142,
+   "url": "https://cy.md/opencode-rce/",
+   "hn": "https://news.ycombinator.com/item?id=46581095"
+  },
+  {
+   "title": "Annoying and alarming things about OpenCode",
+   "points": 420,
+   "comments": 289,
+   "url": "https://wren.wtf/shower-thoughts/stop-using-opencode/",
+   "hn": "https://news.ycombinator.com/item?id=48978112"
+  },
+  {
+   "title": "OpenCode Browse",
+   "points": 338,
+   "comments": 223,
+   "url": "https://opencode.ai/product/browse",
+   "hn": "https://news.ycombinator.com/item?id=50523459"
+  },
+  {
+   "title": "Opencode: AI coding agent, built for the terminal",
+   "points": 319,
+   "comments": 91,
+   "url": "https://github.com/sst/opencode",
+   "hn": "https://news.ycombinator.com/item?id=44482504"
+  }
+ ],
+ "hn/termux": [
+  {
+   "title": "How Chrome OS, Termux, YubiKey and Duo Mobile make for great usable security",
+   "points": 468,
+   "comments": 171,
+   "url": "https://blog.lessonslearned.org/building-a-more-secure-development-chromebook/",
+   "hn": "https://news.ycombinator.com/item?id=14863580"
+  },
+  {
+   "title": "Termux and Android 10",
+   "points": 412,
+   "comments": 314,
+   "url": "https://github.com/termux/termux-packages/wiki/Termux-and-Android-10",
+   "hn": "https://news.ycombinator.com/item?id=23224669"
+  },
+  {
+   "title": "Termux no longer updated on Google Play",
+   "points": 362,
+   "comments": 340,
+   "url": "https://wiki.termux.com/wiki/Termux_Google_Play",
+   "hn": "https://news.ycombinator.com/item?id=25644964"
+  },
+  {
+   "title": "Termux",
+   "points": 360,
+   "comments": 180,
+   "url": "https://github.com/termux/termux-app",
+   "hn": "https://news.ycombinator.com/item?id=46854642"
+  },
+  {
+   "title": "Termux: terminal emulator and Debian-style userland as an Android app",
+   "points": 338,
+   "comments": 139,
+   "url": "https://termux.com/",
+   "hn": "https://news.ycombinator.com/item?id=15529426"
+  },
+  {
+   "title": "Termux is an Android terminal emulator and Linux environment app",
+   "points": 335,
+   "comments": 169,
+   "url": "https://termux.dev/en/",
+   "hn": "https://news.ycombinator.com/item?id=35752756"
+  },
+  {
+   "title": "Termux is an Android terminal emulator and Linux environment app with no rooting",
+   "points": 278,
+   "comments": 208,
+   "url": "https://termux.com/",
+   "hn": "https://news.ycombinator.com/item?id=24979258"
+  },
+  {
+   "title": "Termux on Android 5 or 6",
+   "points": 152,
+   "comments": 119,
+   "url": "https://github.com/termux/termux-app/wiki/Termux-on-android-5-or-6",
+   "hn": "https://news.ycombinator.com/item?id=33691293"
+  },
+  {
+   "title": "ESP32 and Termux",
+   "points": 141,
+   "comments": 54,
+   "url": "https://blog.gavide.dev/blog/esp32-and-termux",
+   "hn": "https://news.ycombinator.com/item?id=45530261"
+  },
+  {
+   "title": "MagiskSSH \u2013 SSH server on Android without Termux",
+   "points": 134,
+   "comments": 81,
+   "url": "https://gitlab.com/d4rcm4rc/MagiskSSH",
+   "hn": "https://news.ycombinator.com/item?id=42365772"
+  }
+ ],
+ "fdroid/termux": [
+  "Termux:Styling\n              ",
+  "Termux:Float\n              ",
+  "Termux:Widget\n              ",
+  "Termux:API\n              ",
+  "Termux:Boot\n              ",
+  "Termux:Tasker\n              ",
+  "OkcAgent\n              ",
+  "Termux:GUI\n              ",
+  "Termux Hub\n              ",
+  "Termux Vault: Secure Command Launcher\n              ",
+  "Termux\n              ",
+  "TermuC\n              ",
+  "CleverKeys\n              ",
+  "Son of Hacker&#x27;s Keyboard\n              ",
+  "Nix-on-Droid\n              ",
+  "Unexpected Keyboard\n              ",
+  "Murem\n              ",
+  "WaveUp Tasker Plugin\n              ",
+  "Azi Demo\n              ",
+  "ReTerminal\n              "
+ ],
+ "fdroid/opencode": [
+  "Ferngeist\n              ",
+  "Buddy\n              ",
+  "Horus\n              ",
+  "AndCode\n              "
+ ],
+ "gitlab/opencode": [
+  {
+   "repo": "jekooo/opencode-infinite",
+   "stars": 69,
+   "desc": "",
+   "url": "https://gitlab.com/jekooo/opencode-infinite"
+  },
+  {
+   "repo": "nagyv/gitlab-opencode",
+   "stars": 59,
+   "desc": "Run any LLM model with a controlled environment in GitLab CI.\n\nUse OpenCode to run a single LLM call with a cu",
+   "url": "https://gitlab.com/nagyv/gitlab-opencode"
+  },
+  {
+   "repo": "ghavenga/opencode-memory",
+   "stars": 17,
+   "desc": "Persistent semantic memory system for OpenCode sessions - MCP server with hybrid FTS/vector search",
+   "url": "https://gitlab.com/ghavenga/opencode-memory"
+  },
+  {
+   "repo": "cryptomilk/ai-playground",
+   "stars": 17,
+   "desc": "A command-line tool to run AI coding agents like\r\n[OpenCode](https://github.com/opencode-ai/opencode) or Claud",
+   "url": "https://gitlab.com/cryptomilk/ai-playground"
+  },
+  {
+   "repo": "Shadowy_Sphinx/opencode-unlimited",
+   "stars": 12,
+   "desc": "Just a simple IPv6 & proxy rotator to keep sessions running nonstop. Leave a STAR \u2728 if it works for you (I kno",
+   "url": "https://gitlab.com/Shadowy_Sphinx/opencode-unlimited"
+  },
+  {
+   "repo": "OpenCodePapers/OpenCodePapers",
+   "stars": 9,
+   "desc": "Collecting benchmark results and code links of research papers",
+   "url": "https://gitlab.com/OpenCodePapers/OpenCodePapers"
+  },
+  {
+   "repo": "gitlab-org/growth/ai/skills",
+   "stars": 7,
+   "desc": "Curated collection of OpenCode agent skills for GitLab development workflows",
+   "url": "https://gitlab.com/gitlab-org/growth/ai/skills"
+  },
+  {
+   "repo": "ghavenga/agents-config",
+   "stars": 5,
+   "desc": "OpenCode/AI agent configuration files for GitLab development",
+   "url": "https://gitlab.com/ghavenga/agents-config"
+  },
+  {
+   "repo": "vglafirov/opencode-gitlab-plugin",
+   "stars": 5,
+   "desc": "",
+   "url": "https://gitlab.com/vglafirov/opencode-gitlab-plugin"
+  },
+  {
+   "repo": "vglafirov/opencode-gitlab-auth",
+   "stars": 3,
+   "desc": "",
+   "url": "https://gitlab.com/vglafirov/opencode-gitlab-auth"
+  }
+ ],
+ "gitlab/termux": [
+  {
+   "repo": "st42/termux-sudo",
+   "stars": 110,
+   "desc": "A bash script that provides sudo for Termux",
+   "url": "https://gitlab.com/st42/termux-sudo"
+  },
+  {
+   "repo": "termux-mirror/termux-packages",
+   "stars": 10,
+   "desc": "Android terminal and Linux environment - packages repository.",
+   "url": "https://gitlab.com/termux-mirror/termux-packages"
+  },
+  {
+   "repo": "st42/termux-run_termux_scripts_from_adb",
+   "stars": 7,
+   "desc": "Run Termux scripts from Android Debug Bridge",
+   "url": "https://gitlab.com/st42/termux-run_termux_scripts_from_adb"
+  },
+  {
+   "repo": "britto8598/Kali-Nethunter-In-Termux",
+   "stars": 6,
+   "desc": "This is a script by which you can install Kali Nethunter (Kali Linux) in your termux application without roote",
+   "url": "https://gitlab.com/britto8598/Kali-Nethunter-In-Termux"
+  },
+  {
+   "repo": "arkanon/bash/termux",
+   "stars": 4,
+   "desc": "Configura\u00e7\u00f5es de shell e app para o Termux.",
+   "url": "https://gitlab.com/arkanon/bash/termux"
+  },
+  {
+   "repo": "termux-mirror/termux-app",
+   "stars": 4,
+   "desc": "Android terminal and Linux environment - app repository.",
+   "url": "https://gitlab.com/termux-mirror/termux-app"
+  },
+  {
+   "repo": "proot/termux-proot",
+   "stars": 4,
+   "desc": "Fork of PRoot for Termux\r\n\r\nhttps://wiki.termux.com/wiki/PRoot",
+   "url": "https://gitlab.com/proot/termux-proot"
+  },
+  {
+   "repo": "metalx1000/Termux-Script-Launcher",
+   "stars": 3,
+   "desc": "Code to Launch a Termux script ",
+   "url": "https://gitlab.com/metalx1000/Termux-Script-Launcher"
+  },
+  {
+   "repo": "vecnathelichking/termux-appium",
+   "stars": 3,
+   "desc": "",
+   "url": "https://gitlab.com/vecnathelichking/termux-appium"
+  },
+  {
+   "repo": "gushmazuko/metasploit_in_termux",
+   "stars": 3,
+   "desc": "Install Metasploit Framework 6 in Termux",
+   "url": "https://gitlab.com/gushmazuko/metasploit_in_termux"
+  }
+ ],
+ "lemmy/opencode": [
+  {
+   "title": "Milvus \u5b98\u65b9 Python SDK \u53d1\u5e03\u6d41\u7a0b\u906d\u5229\u7528\uff0cPyPI \u4e0a 3.0.6 \u7248\u672c\u690d\u5165\u7a83\u5bc6\u4ee3\u7801",
+   "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+   "community": "cybersecurity"
+  },
+  {
+   "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+   "url": "https://github.com/day50-dev/unrefuse",
+   "community": "hackernews"
+  },
+  {
+   "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+   "url": "https://opencode.ai/changelog/v2.6.0",
+   "community": "hackernews"
+  },
+  {
+   "title": "15 bugs in 32 web pages from a local Qwen4-35B fine-tune, sorted by what it takes to notice them",
+   "url": null,
+   "community": "localllama"
+  },
+  {
+   "title": "OpenCode \u2013 Degraded Performance",
+   "url": "https://opencode.ai/status/",
+   "community": "hackernews"
+  }
+ ],
+ "lemmy/termux": [
+  {
+   "title": "Try Linux on Android - Termux XFCE Installation (for beginners)",
+   "url": "https://lemmy.world/pictrs/image/59a9066d-d3eb-425e-a7c0-2a899c0017d0.png",
+   "community": "linux"
+  },
+  {
+   "title": "Try Linux on Android - Termux XFCE Installation (for beginners)",
+   "url": "https://lemmy.world/pictrs/image/59a9066d-d3eb-425e-a7c0-2a899c0017d0.png",
+   "community": "android"
+  },
+  {
+   "title": "Try Linux on Android - Termux XFCE Installation (for beginners)",
+   "url": "https://lemmy.world/pictrs/image/59a9066d-d3eb-425e-a7c0-2a899c0017d0.png",
+   "community": "flossdroid"
+  },
+  {
+   "title": "BakaBlocker: open-source Android debloater that runs on the phone itself (no PC, no root)",
+   "url": "https://gitlab.com/YKupriyanov/BakaBlocker",
+   "community": "opensource"
+  },
+  {
+   "title": "My phone model kept answering from half a document. I built a library that refuses instead of silently losing data \u2014 testers wanted",
+   "url": null,
+   "community": "localllama"
+  }
+ ],
+ "bsky/opencode": [
+  {
+   "text": "[lien] Galinette : le harnais de mon usine \u00e0 vuln\u00e9rabilit\u00e9s passe en open source #security #libre #g"
+  },
+  {
+   "text": "Update at 520 comments:  \ud83e\udd16 Models \ud83e\udd16 1. Astra, Sol, Luna 2. Neon, Hydrogen, Carbon 3. Any open/self-h"
+  },
+  {
+   "text": "6/6 AutoCal has no compaction, progressive disclosure or sub-agents \u2014 those belong to OpenCode. Boun"
+  },
+  {
+   "text": "2/6 AutoCal's control plane and OpenCode session share nothing by default. Four moves control the bo"
+  },
+  {
+   "text": "Opencode go\u5951\u7d04\u3057\u305f\u3051\u3069\u67a0\u4f59\u308a\u307e\u304f\u3063\u3066\u308b\u306a\u3041\u306e\u3060"
+  },
+  {
+   "text": "\u2705 OpenCode has recovered and is operational again. https://aistatus.kominikee.com/opencode"
+  },
+  {
+   "text": "Are you using opencode setup for building this? If Yes, which model? How is it performing.  I am try"
+  },
+  {
+   "text": "Bruh... someone cooked an open-source AI coding agent you can actually own \ud83d\udc80  OpenCode is terminal-f"
+  }
+ ],
+ "bsky/termux": [
+  {
+   "text": "twitter.com/Yanagi_1112/\u2026 \u79c1\u307f\u305f\u3044\u306bTermux\u5165\u308c\u3066\u3042\u308c\u3053\u308c\u3057\u59cb\u3081\u308b\u4eba\u304c\u51fa\u3066\u304f\u308b\u307e\u3067\u3082\u3046\u4e00\u6b69\uff1f"
+  },
+  {
+   "text": "Homedroid transforme le vieux t\u00e9l\u00e9phone Android de votre tiroir en serveur : un seul APK \u00e0 installer"
+  },
+  {
+   "text": "\ud83e\uddea Android\u4eee\u60f3\u5316\u306e iDroid \u3092\u5b9f\u6a5f\u3067\u8a66\u3059\u524d\u63d0\u78ba\u8a8d\u3092\u3057\u307e\u3057\u305f\u3002\u7a7a\u304d\u5bb9\u91cf\u7d04202GB\u30fbRAM 16GB\u30fb\u30ab\u30fc\u30cd\u30eb6.1\u30fbAndroid 17 \u306a\u3069\u3001\u516c\u5f0f\u8981\u4ef6\u306f\u5168\u9805\u76ee\u30af\u30ea\u30a2\u3002\u305f\u3060\u3057\u3053\u306e\u74b0\u5883\u304b\u3089"
+  },
+  {
+   "text": "Here's what I use, regardless of distro. I used to use it in Windows, too, back when I had any PC s "
+  },
+  {
+   "text": "Ironically last night I was reading about how to get OpenCode working in termux"
+  },
+  {
+   "text": "Not my termux"
+  },
+  {
+   "text": "looks great from termux"
+  },
+  {
+   "text": "www.tumblr.com/tracyorama/8..."
+  }
+ ],
+ "reddit/opencode": {
+  "error": "The read operation timed out"
+ },
+ "reddit/termux": {
+  "error": "The read operation timed out"
+ },
+ "r2/github:opencode plugin": [
+  "mksglu/context-mode | 44080 | Free, local plugin that keeps tool output out of your coding agent's context win",
+  "wshobson/agents | 44057 | Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCo",
+  "YishenTu/claudian | 16366 | An Obsidian plugin that embeds Claude Code, Codex and other agents as an AI coll",
+  "awesome-opencode/awesome-opencode | 11415 | A curated list of awesome plugins, themes, agents, projects, and resources for h",
+  "Devin-AXIS/iPolloWork | 7547 | An enterprise collaboration platform for people and multi-agent teams, built on ",
+  "internet-court/internet-court-skill | 7379 | The trust layer for agent-to-agent commerce \u2014 natural-language mandates, ERC-771"
+ ],
+ "r2/github:opencode theme": [
+  "awesome-opencode/awesome-opencode | 11415 | A curated list of awesome plugins, themes, agents, projects, and resources for h",
+  "navarasu/onedark.nvim | 2034 | One Dark & Light themes for Neovim, VS Code, Sublime Text and terminals. One Dar",
+  "FeatherHunter/dsh-opencode-palette | 123 | \ud83c\udfa8 38 \u6b3e\u4e3b\u9898\uff0c\u4e00\u952e\u7ed9 DSH \u6362\u88c5\uff1a37 \u6b3e OpenCode \u7ecf\u5178\u914d\u8272 + 25 \u5957 IP \u4e3b\u9898\u80f6\u56ca\uff08\u54c8\u5229\u6ce2\u7279 / \u8d5b\u535a\u670b\u514b2077 / \u539f\u795e / \u5e93\u6d1b\u7c73",
+  "magimetal/synthwave-themes | 105 | Synthwave Color Scheme for JetBrains, Ghostty, Zed, Opencode, VSCode",
+  "anomalyco/oc-plugin-rainbow | 90 | Theme-aware rainbow post-processing for the OpenCode TUI.",
+  "pantheon-org/opencode-warcraft-notifications | 67 | OpenCode plugin for Warcraft II theme notifications"
+ ],
+ "r2/github:termux proot": [
+  "orailnoor/DroidDesk | 5079 | DroidDesk turns your Android phone into a real Linux desktop using Termux, Termu",
+  "Cateners/tiny_container | 4516 | Click-to-run debian 13 with desktop environment on android!",
+  "DSH-APP/DSHA | 4029 | \u514d ROOT \u514d Termux\uff0c\u5728\u624b\u673a\u4e0a\u8dd1 DeepSeek Harness\u3002\u5b8c\u6574 Ubuntu \u73af\u5883 + proroot \u96f6 ptrace \u5f00\u9500 \u00b7 AI \u8f93",
+  "termux/proot-distro | 3720 | A utility for managing proot containers.",
+  "AndronixApp/AndronixOrigin | 3091 | Andronix: Linux distros on Android without root (Termux + proot), with desktops ",
+  "EXALAB/AnLinux-App | 2383 | AnLinux allow you to run Linux on Android without root access."
+ ],
+ "r2/github:termux x11": [
+  "termux/termux-x11 | 5406 | Termux X-server add-on.",
+  "orailnoor/DroidDesk | 5079 | DroidDesk turns your Android phone into a real Linux desktop using Termux, Termu",
+  "AndronixApp/AndronixOrigin | 3091 | Andronix: Linux distros on Android without root (Termux + proot), with desktops ",
+  "sabamdarif/termux-desktop | 2436 | Install a full Linux desktop environment on your Android device with Termux X11 ",
+  "LinuxDroidMaster/Termux-Desktops | 2266 | Collection of scripts to launch Desktops with audio in Termux X11 and how to use",
+  "termux/x11-packages | 657 | A set of packages using X11 Windows System."
+ ],
+ "r2/github:opencode mcp": [
+  "affaan-m/ECC | 327253 | The agent harness performance optimization system. Skills, instincts, memory, se",
+  "farion1231/cc-switch | 163471 | A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,D",
+  "DeusData/codebase-memory-mcp | 50298 | Local code intelligence for developers and AI agents. Connect code, docs and inf",
+  "mksglu/context-mode | 44080 | Free, local plugin that keeps tool output out of your coding agent's context win",
+  "wshobson/agents | 44057 | Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCo",
+  "different-ai/openwork | 24861 | The open-source alternative to Claude Cowork (powered by opencode)"
+ ],
+ "r2/reddit:termux": [
+  "ERROR HTTP Error 500: Internal Server Error"
+ ],
+ "r2/reddit:opencode": [
+  "ERROR HTTP Error 500: Internal Server Error"
+ ]
+}

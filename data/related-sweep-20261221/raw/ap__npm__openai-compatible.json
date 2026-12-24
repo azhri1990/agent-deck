@@ -1,0 +1,1312 @@
+[
+ {
+  "downloads": {
+   "monthly": 60969573,
+   "weekly": 14915095
+  },
+  "dependents": "1144",
+  "updated": "2026-12-22T10:26:27.799Z",
+  "searchScore": 797.4261,
+  "package": {
+   "name": "@ai-sdk/openai-compatible",
+   "keywords": [
+    "ai",
+    "ai-sdk",
+    "openai-compatible",
+    "ollama",
+    "vllm",
+    "lm-studio",
+    "typescript",
+    "llm",
+    "agents",
+    "streaming"
+   ],
+   "version": "3.0.111",
+   "description": "OpenAI-compatible provider for the AI SDK — connect Ollama, vLLM, LM Studio, and any OpenAI-compatible API to AI SDK's TypeScript primitives.",
+   "sanitized_name": "@ai-sdk/openai-compatible",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "actor": {
+     "name": "vercel-release-bot",
+     "type": "user",
+     "email": "infra+release@vercel.com"
+    },
+    "trustedPublisher": {
+     "oidcConfigId": "9c5e2cb2-3b02-4598-9d76-1c911931d83f",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "matheus.frndes@gmail.com",
+     "username": "matheuss"
+    },
+    {
+     "email": "matt.j.straka@gmail.com",
+     "username": "matt.straka"
+    }
+   ],
+   "license": "Apache-2.0",
+   "date": "2026-12-21T20:17:51.077Z",
+   "links": {
+    "homepage": "https://ai-sdk.dev/docs",
+    "repository": "https://github.com/vercel/ai",
+    "bugs": "https://github.com/vercel/ai/issues",
+    "npm": "https://www.npmjs.com/package/@ai-sdk/openai-compatible"
+   }
+  },
+  "score": {
+   "final": 797.4261,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 26302,
+   "weekly": 6345
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T10:27:30.704Z",
+  "searchScore": 426.57504,
+  "package": {
+   "name": "@opeoginni/github-copilot-openai-compatible",
+   "keywords": [
+    "ai",
+    "ai-sdk",
+    "github",
+    "copilot",
+    "openai",
+    "compatible",
+    "llm"
+   ],
+   "version": "1.0.0",
+   "description": "GitHub Copilot API OpenAI-Compatible Provider for AI SDK",
+   "sanitized_name": "@opeoginni/github-copilot-openai-compatible",
+   "publisher": {
+    "email": "brightoginni123@gmail.com",
+    "username": "opeoginni"
+   },
+   "maintainers": [
+    {
+     "email": "brightoginni123@gmail.com",
+     "username": "opeoginni"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-01-01T13:06:22.826Z",
+   "links": {
+    "homepage": "https://github.com/OpeOginni/github-copilot-openai-compatible#readme",
+    "repository": "git+https://github.com/OpeOginni/github-copilot-openai-compatible.git",
+    "bugs": "https://github.com/OpeOginni/github-copilot-openai-compatible/issues",
+    "npm": "https://www.npmjs.com/package/@opeoginni/github-copilot-openai-compatible"
+   }
+  },
+  "score": {
+   "final": 426.57504,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 11277,
+   "weekly": 10748
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T10:29:30.681Z",
+  "searchScore": 405.01163,
+  "package": {
+   "name": "@1kbirds/chidori-integrations-openai-compatible",
+   "keywords": [],
+   "version": "0.1.0",
+   "description": "OpenAI-compatible provider tools for Chidori TypeScript agents.",
+   "sanitized_name": "@1kbirds/chidori-integrations-openai-compatible",
+   "publisher": {
+    "email": "colton@thousandbirds.ai",
+    "username": "thousandbirds"
+   },
+   "maintainers": [
+    {
+     "email": "colton@thousandbirds.ai",
+     "username": "thousandbirds"
+    }
+   ],
+   "license": "Apache-2.0",
+   "date": "2026-05-31T06:24:56.748Z",
+   "links": {
+    "homepage": "https://github.com/ThousandBirdsInc/chidori-integrations/tree/main/packages/openai-compatible",
+    "repository": "git+https://github.com/ThousandBirdsInc/chidori-integrations.git",
+    "bugs": "https://github.com/ThousandBirdsInc/chidori-integrations/issues",
+    "npm": "https://www.npmjs.com/package/@1kbirds/chidori-integrations-openai-compatible"
+   }
+  },
+  "score": {
+   "final": 405.01163,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 13732,
+   "weekly": 13261
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T10:37:04.465Z",
+  "searchScore": 390.39297,
+  "package": {
+   "name": "openai-compatible-provider-registry",
+   "keywords": [
+    "openai",
+    "openai-compatible",
+    "provider-registry",
+    "llm",
+    "ai",
+    "models",
+    "model-list",
+    "typescript",
+    "fetch"
+   ],
+   "version": "0.1.0",
+   "description": "Registry metadata and fetch helper for OpenAI-compatible provider model list APIs.",
+   "sanitized_name": "openai-compatible-provider-registry",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "oidc:21b0b3b9-96f0-481c-9f08-c088320ac1c2",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "orchardyz@outlook.com",
+     "username": "orchardyz"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-07-25T14:28:53.471Z",
+   "links": {
+    "homepage": "https://github.com/Orchardxyz/openai-compatible-provider-registry#readme",
+    "repository": "git+https://github.com/Orchardxyz/openai-compatible-provider-registry.git",
+    "bugs": "https://github.com/Orchardxyz/openai-compatible-provider-registry/issues",
+    "npm": "https://www.npmjs.com/package/openai-compatible-provider-registry"
+   }
+  },
+  "score": {
+   "final": 390.39297,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 2775,
+   "weekly": 1264
+  },
+  "dependents": "7",
+  "updated": "2026-12-21T20:36:08.688Z",
+  "searchScore": 382.13147,
+  "package": {
+   "name": "@metorial/openai-compatible",
+   "keywords": [],
+   "version": "3.0.9",
+   "description": "OpenAI-compatible provider base for Metorial. Provides common functionality for OpenAI-compatible API providers.",
+   "sanitized_name": "@metorial/openai-compatible",
+   "publisher": {
+    "email": "tobihrbr@gmail.com",
+    "username": "tobihrbr"
+   },
+   "maintainers": [
+    {
+     "email": "tobihrbr@gmail.com",
+     "username": "tobihrbr"
+    },
+    {
+     "email": "karim.w.rahme@gmail.com",
+     "username": "wenkr"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-10-16T11:34:02.353Z",
+   "links": {
+    "homepage": "https://github.com/metorial/metorial-node#readme",
+    "repository": "git+https://github.com/metorial/metorial-node.git",
+    "bugs": "https://github.com/metorial/metorial-node/issues",
+    "npm": "https://www.npmjs.com/package/@metorial/openai-compatible"
+   }
+  },
+  "score": {
+   "final": 382.13147,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 8701,
+   "weekly": 3687
+  },
+  "dependents": "12",
+  "updated": "2026-12-19T10:24:34.125Z",
+  "searchScore": 378.82193,
+  "package": {
+   "name": "@dsh-ai-providers/openai-compatible",
+   "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "openai-compatible",
+    "ai-provider"
+   ],
+   "version": "0.10.0",
+   "description": "Reusable OpenAI-compatible protocol transports for DSH AI providers.",
+   "sanitized_name": "@dsh-ai-providers/openai-compatible",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "709354d4-b65e-4298-b803-c8ce2958e160",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "wangyunze16@gmail.com",
+     "username": "firefox2100"
+    }
+   ],
+   "license": "GPL-3.0-only",
+   "date": "2026-12-14T12:20:02.984Z",
+   "links": {
+    "homepage": "https://firefox2100.github.io/dsh-ai-providers/docs/reference/packages",
+    "repository": "git+https://github.com/Firefox2100/dsh-ai-providers.git",
+    "bugs": "https://github.com/Firefox2100/dsh-ai-providers/issues",
+    "npm": "https://www.npmjs.com/package/@dsh-ai-providers/openai-compatible"
+   }
+  },
+  "score": {
+   "final": 378.82193,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 6209,
+   "weekly": 2626
+  },
+  "dependents": "4",
+  "updated": "2026-12-22T04:04:27.204Z",
+  "searchScore": 367.309,
+  "package": {
+   "name": "@tokedex/openai-compatible",
+   "keywords": [
+    "llm",
+    "ai",
+    "llm-gateway",
+    "tokedex",
+    "artificial-analysis",
+    "openai-compatible"
+   ],
+   "version": "0.1.13",
+   "description": "OpenAI-compatible provider plugin for Tokedex. The generic OpenAI-shaped-upstream provider for any hosted or local OpenAI-compatible endpoint (Fireworks, Together, vLLM, LM Studio, Ollama, ...).",
+   "sanitized_name": "@tokedex/openai-compatible",
+   "publisher": {
+    "email": "bobby@artificialanalysis.ai",
+    "username": "bobby_aa"
+   },
+   "maintainers": [
+    {
+     "email": "louis@artificialanalysis.ai",
+     "username": "louis-aa"
+    },
+    {
+     "email": "grmcameron@gmail.com",
+     "username": "georgecameron"
+    },
+    {
+     "email": "brenton@artificialanalysis.ai",
+     "username": "brenton_on_npm"
+    },
+    {
+     "email": "bobby@artificialanalysis.ai",
+     "username": "bobby_aa"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-22T04:03:56.135Z",
+   "links": {
+    "homepage": "https://tokedex.artificialanalysis.ai/",
+    "repository": "git+https://github.com/ArtificialAnalysis/Tokedex.git",
+    "bugs": "https://github.com/ArtificialAnalysis/Tokedex/issues",
+    "npm": "https://www.npmjs.com/package/@tokedex/openai-compatible"
+   }
+  },
+  "score": {
+   "final": 367.309,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 6213,
+   "weekly": 1210
+  },
+  "dependents": 0,
+  "updated": "2026-12-21T06:11:09.809Z",
+  "searchScore": 363.65332,
+  "package": {
+   "name": "@prompt-judy/openai-compatible-llm-proxy",
+   "keywords": [],
+   "version": "0.0.89",
+   "description": "Prompt Judy LLM Proxy Adapter for OpenAI Compatible LLM's",
+   "sanitized_name": "@prompt-judy/openai-compatible-llm-proxy",
+   "publisher": {
+    "email": "lambdagenie@gmail.com",
+    "username": "ezgrid"
+   },
+   "maintainers": [
+    {
+     "email": "lambdagenie@gmail.com",
+     "username": "ezgrid"
+    }
+   ],
+   "date": "2025-05-11T18:01:05.875Z",
+   "links": {
+    "homepage": "https://github.com/flexicious/prompt-judy-libs#readme",
+    "repository": "git+https://github.com/flexicious/prompt-judy-libs.git",
+    "bugs": "https://github.com/flexicious/prompt-judy-libs/issues",
+    "npm": "https://www.npmjs.com/package/@prompt-judy/openai-compatible-llm-proxy"
+   }
+  },
+  "score": {
+   "final": 363.65332,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 3559,
+   "weekly": 835
+  },
+  "dependents": "1",
+  "updated": "2026-12-19T00:11:08.643Z",
+  "searchScore": 355.91376,
+  "package": {
+   "name": "@alisio/plugin-openai-compatible",
+   "keywords": [],
+   "version": "0.11.12",
+   "description": "Built-in OpenAI-compatible model provider for Alisio.",
+   "sanitized_name": "@alisio/plugin-openai-compatible",
+   "publisher": {
+    "email": "gustavogutierrezmercado@gmail.com",
+    "username": "gustavogutierrez"
+   },
+   "maintainers": [
+    {
+     "email": "gustavogutierrezmercado@gmail.com",
+     "username": "gustavogutierrez"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-11-13T23:45:56.608Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/@alisio/plugin-openai-compatible"
+   }
+  },
+  "score": {
+   "final": 355.91376,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 109174,
+   "weekly": 24142
+  },
+  "dependents": "1",
+  "updated": "2026-12-22T10:26:57.202Z",
+  "searchScore": 336.77527,
+  "package": {
+   "name": "@alint-js/model-adapter-acp",
+   "keywords": [
+    "alint",
+    "agent-client-protocol",
+    "acp",
+    "openai-compatible",
+    "ai",
+    "gateway"
+   ],
+   "version": "0.11.0",
+   "description": "OpenAI-compatible HTTP gateway for Agent Client Protocol coding agents",
+   "sanitized_name": "@alint-js/model-adapter-acp",
+   "publisher": {
+    "email": "neko@ayaka.moe",
+    "username": "nekomeowww"
+   },
+   "maintainers": [
+    {
+     "email": "neko@ayaka.moe",
+     "username": "nekomeowww"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-22T07:58:19.332Z",
+   "links": {
+    "repository": "git+https://github.com/moeru-ai/alint.git",
+    "npm": "https://www.npmjs.com/package/@alint-js/model-adapter-acp"
+   }
+  },
+  "score": {
+   "final": 336.77527,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 2865,
+   "weekly": 1161
+  },
+  "dependents": "1",
+  "updated": "2026-12-22T04:36:29.034Z",
+  "searchScore": 333.99704,
+  "package": {
+   "name": "@agentplat/model-openai-compatible",
+   "keywords": [],
+   "version": "1.12.0",
+   "description": "Dependency-light OpenAI-compatible Chat Completions model adapter for AgentPlat.",
+   "sanitized_name": "@agentplat/model-openai-compatible",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "02d47ca3-e232-43c1-8595-85ba2b2e0a97",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "douglas@grishen.com",
+     "username": "douglas-grishen"
+    }
+   ],
+   "license": "Apache-2.0",
+   "date": "2026-12-15T04:30:10.658Z",
+   "links": {
+    "homepage": "https://github.com/Agentplat/agentplat#readme",
+    "repository": "git+https://github.com/Agentplat/agentplat.git",
+    "bugs": "https://github.com/Agentplat/agentplat/issues",
+    "npm": "https://www.npmjs.com/package/@agentplat/model-openai-compatible"
+   }
+  },
+  "score": {
+   "final": 333.99704,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 10486,
+   "weekly": 3709
+  },
+  "dependents": "2",
+  "updated": "2026-12-21T06:19:52.220Z",
+  "searchScore": 332.20197,
+  "package": {
+   "name": "@godspeedai/cognate-provider-openai-compatible",
+   "keywords": [],
+   "version": "0.28.6",
+   "description": "ModelProvider for OpenAI-compatible chat completion endpoints (llama.cpp, vLLM, Ollama's /v1, hosted APIs) over fetch; no SDK.",
+   "sanitized_name": "@godspeedai/cognate-provider-openai-compatible",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "3ad36ea6-b660-4c9f-a6d1-012065561401",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "sprime01@gspeedai.com",
+     "username": "sprime01"
+    }
+   ],
+   "license": "Apache-2.0",
+   "date": "2026-12-20T07:02:56.511Z",
+   "links": {
+    "homepage": "https://github.com/GodSpeedAI/Cognate#readme",
+    "repository": "git+https://github.com/GodSpeedAI/Cognate.git",
+    "bugs": "https://github.com/GodSpeedAI/Cognate/issues",
+    "npm": "https://www.npmjs.com/package/@godspeedai/cognate-provider-openai-compatible"
+   }
+  },
+  "score": {
+   "final": 332.20197,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 3251,
+   "weekly": 331
+  },
+  "dependents": "1",
+  "updated": "2026-12-19T10:51:07.868Z",
+  "searchScore": 314.0876,
+  "package": {
+   "name": "@speeq/llm-openai-compatible",
+   "keywords": [
+    "speeq",
+    "voice",
+    "agent",
+    "conversational-ai",
+    "headless"
+   ],
+   "version": "0.2.0",
+   "description": "OpenAI-compatible chat completions LLMProvider for speeq (Groq, OpenRouter, Ollama, OpenAI) using plain fetch.",
+   "sanitized_name": "@speeq/llm-openai-compatible",
+   "publisher": {
+    "email": "mudavathgirinaik444@gmail.com",
+    "username": "girinaik"
+   },
+   "maintainers": [
+    {
+     "email": "mudavathgirinaik444@gmail.com",
+     "username": "girinaik"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-11-25T20:56:09.440Z",
+   "links": {
+    "homepage": "https://github.com/Mudavath-Giri-Naik/speeq#readme",
+    "repository": "git+https://github.com/Mudavath-Giri-Naik/speeq.git",
+    "npm": "https://www.npmjs.com/package/@speeq/llm-openai-compatible"
+   }
+  },
+  "score": {
+   "final": 314.0876,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 30224,
+   "weekly": 7245
+  },
+  "dependents": 0,
+  "updated": "2026-12-16T11:49:00.593Z",
+  "searchScore": 311.2996,
+  "package": {
+   "name": "@remnic/connector-weclone",
+   "keywords": [
+    "remnic",
+    "memory",
+    "weclone",
+    "proxy",
+    "ai-agent"
+   ],
+   "version": "9.69.56",
+   "description": "OpenAI-compatible proxy adding Remnic persistent memory to WeClone avatars",
+   "sanitized_name": "@remnic/connector-weclone",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "oidc:496b7d3e-2db3-45dd-946f-f5c4230beb65",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "joshua.s.warren@gmail.com",
+     "username": "joshuaswarren"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-08-26T14:53:16.533Z",
+   "links": {
+    "homepage": "https://github.com/joshuaswarren/remnic#readme",
+    "repository": "git+https://github.com/joshuaswarren/remnic.git",
+    "bugs": "https://github.com/joshuaswarren/remnic/issues",
+    "npm": "https://www.npmjs.com/package/@remnic/connector-weclone"
+   }
+  },
+  "score": {
+   "final": 311.2996,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 21073,
+   "weekly": 2755
+  },
+  "dependents": "1",
+  "updated": "2026-12-20T06:41:10.041Z",
+  "searchScore": 306.89114,
+  "package": {
+   "name": "@agentic-kit/openai",
+   "keywords": [],
+   "version": "1.18.3",
+   "description": "OpenAI (and OpenAI-compatible) adapter for agentic-kit",
+   "sanitized_name": "@agentic-kit/openai",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "a418003d-0523-41dc-bc3b-da3fd70a648f",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "pyramation@gmail.com",
+     "username": "pyramation"
+    }
+   ],
+   "license": "SEE LICENSE IN LICENSE",
+   "date": "2026-12-04T23:44:40.860Z",
+   "links": {
+    "homepage": "https://github.com/constructive-io/constructive",
+    "repository": "git+https://github.com/constructive-io/constructive.git",
+    "bugs": "https://github.com/constructive-io/constructive/issues",
+    "npm": "https://www.npmjs.com/package/@agentic-kit/openai"
+   }
+  },
+  "score": {
+   "final": 306.89114,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 12211,
+   "weekly": 11499
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T10:26:23.224Z",
+  "searchScore": 304.7028,
+  "package": {
+   "name": "@bbugs280/openai-compatible-paperclip-adapter",
+   "keywords": [],
+   "version": "0.2.15",
+   "description": "A [Paperclip](https://github.com/paperclipai/paperclip) adapter that connects agents to any OpenAI-compatible LLM API — Dashscope (Qwen), DeepSeek, OpenRouter, Ollama, and more.",
+   "sanitized_name": "@bbugs280/openai-compatible-paperclip-adapter",
+   "publisher": {
+    "email": "yeung.vincent@gmail.com",
+    "username": "bbugs280"
+   },
+   "maintainers": [
+    {
+     "email": "yeung.vincent@gmail.com",
+     "username": "bbugs280"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-04-10T14:35:48.387Z",
+   "links": {
+    "homepage": "https://github.com/paperclipai/paperclip#readme",
+    "repository": "git+https://github.com/paperclipai/paperclip.git",
+    "bugs": "https://github.com/paperclipai/paperclip/issues",
+    "npm": "https://www.npmjs.com/package/@bbugs280/openai-compatible-paperclip-adapter"
+   }
+  },
+  "score": {
+   "final": 304.7028,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 4047,
+   "weekly": 1595
+  },
+  "dependents": 0,
+  "updated": "2026-12-21T10:58:21.607Z",
+  "searchScore": 300.6202,
+  "package": {
+   "name": "@vinhnt-sdk/provider-openai-compatible",
+   "keywords": [
+    "vnt",
+    "openai",
+    "provider",
+    "llm",
+    "sse",
+    "streaming"
+   ],
+   "version": "0.29.2",
+   "description": "OpenAI-compatible model provider - raw fetch + SSE streaming, zero AI SDK, retry/backoff with ERR_UPSTREAM_* errors",
+   "sanitized_name": "@vinhnt-sdk/provider-openai-compatible",
+   "publisher": {
+    "email": "vinhtrikhanh@gmail.com",
+    "username": "vinhnt.vn"
+   },
+   "maintainers": [
+    {
+     "email": "vinhtrikhanh@gmail.com",
+     "username": "vinhnt.vn"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-21T10:57:50.661Z",
+   "links": {
+    "homepage": "https://github.com/vinhnt-develop/vinhnt-sdk/tree/main/packages/provider-openai-compatible",
+    "repository": "git+https://github.com/vinhnt-develop/vinhnt-sdk.git",
+    "bugs": "https://github.com/vinhnt-develop/vinhnt-sdk/issues",
+    "npm": "https://www.npmjs.com/package/@vinhnt-sdk/provider-openai-compatible"
+   }
+  },
+  "score": {
+   "final": 300.6202,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 922,
+   "weekly": 400
+  },
+  "dependents": 0,
+  "updated": "2026-12-16T17:26:14.525Z",
+  "searchScore": 297.74576,
+  "package": {
+   "name": "@mac110/opencode-openai-compatible",
+   "keywords": [
+    "opencode",
+    "openai-compatible",
+    "litellm",
+    "ollama",
+    "localai",
+    "llm",
+    "ai",
+    "provider",
+    "plugin"
+   ],
+   "version": "1.0.0",
+   "description": "OpenAI-compatible provider for OpenCode — connect any OpenAI-compatible API endpoint (kiro-gateway, LiteLLM, LocalAI, Ollama, etc.)",
+   "sanitized_name": "@mac110/opencode-openai-compatible",
+   "publisher": {
+    "email": "macguyver110@gmail.com",
+    "username": "mac110"
+   },
+   "maintainers": [
+    {
+     "email": "macguyver110@gmail.com",
+     "username": "mac110"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-04-01T14:24:22.094Z",
+   "links": {
+    "homepage": "https://github.com/mac-110/opencode-openai-compatible#readme",
+    "repository": "git+https://github.com/mac-110/opencode-openai-compatible.git",
+    "bugs": "https://github.com/mac-110/opencode-openai-compatible/issues",
+    "npm": "https://www.npmjs.com/package/@mac110/opencode-openai-compatible"
+   }
+  },
+  "score": {
+   "final": 297.74576,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 13342,
+   "weekly": 11525
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T10:29:00.413Z",
+  "searchScore": 297.50687,
+  "package": {
+   "name": "@omp-provider-capabilities/qwen",
+   "keywords": [
+    "omp-package",
+    "omp-plugin",
+    "omp-extension",
+    "oh-my-pi"
+   ],
+   "version": "0.3.0",
+   "description": "Qwen/Alibaba provider extension: batch execution (OpenAI-compatible).",
+   "sanitized_name": "@omp-provider-capabilities/qwen",
+   "publisher": {
+    "email": "enver.francisco@gmail.com",
+    "username": "efrancisco"
+   },
+   "maintainers": [
+    {
+     "email": "enver.francisco@gmail.com",
+     "username": "efrancisco"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-11-23T10:09:38.872Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/@omp-provider-capabilities/qwen"
+   }
+  },
+  "score": {
+   "final": 297.50687,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 20948,
+   "weekly": 6440
+  },
+  "dependents": "8",
+  "updated": "2026-12-17T11:50:17.101Z",
+  "searchScore": 294.99197,
+  "package": {
+   "name": "@openai-oauth/core",
+   "keywords": [
+    "openai",
+    "oauth",
+    "chatgpt",
+    "codex",
+    "transport"
+   ],
+   "version": "2.0.0",
+   "description": "Core auth and in-memory OpenAI-compatible transport for openai-oauth.",
+   "sanitized_name": "@openai-oauth/core",
+   "publisher": {
+    "email": "evanzhoudev@gmail.com",
+    "username": "evanzhoudev"
+   },
+   "maintainers": [
+    {
+     "email": "evanzhoudev@gmail.com",
+     "username": "evanzhoudev"
+    }
+   ],
+   "license": "Apache-2.0",
+   "date": "2026-07-15T15:36:50.481Z",
+   "links": {
+    "homepage": "https://github.com/EvanZhouDev/openai-oauth#readme",
+    "repository": "git+https://github.com/EvanZhouDev/openai-oauth.git",
+    "bugs": "https://github.com/EvanZhouDev/openai-oauth/issues",
+    "npm": "https://www.npmjs.com/package/@openai-oauth/core"
+   }
+  },
+  "score": {
+   "final": 294.99197,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 76479,
+   "weekly": 20432
+  },
+  "dependents": "1",
+  "updated": "2026-12-22T10:32:15.264Z",
+  "searchScore": 293.98172,
+  "package": {
+   "name": "aiplug",
+   "keywords": [
+    "aiplug",
+    "llm",
+    "llm-providers",
+    "ai-providers",
+    "ai-agent",
+    "assistants",
+    "agents",
+    "automation",
+    "multi-agent",
+    "agentic-framework",
+    "universal-ai",
+    "core",
+    "cli",
+    "framework",
+    "interface",
+    "channels",
+    "adapters",
+    "tools",
+    "skills",
+    "local-ai",
+    "local-llm",
+    "openai",
+    "anthropic",
+    "gemini",
+    "groq",
+    "chatgpt",
+    "deepseek",
+    "ollama"
+   ],
+   "version": "0.3.1",
+   "description": "A lightweight runtime that unifies 430+ official AI providers behind a single, OpenAI-compatible API.",
+   "sanitized_name": "aiplug",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "7cd53384-63cf-4781-8714-2422c65521ad",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "hello@mgks.dev",
+     "username": "mgks"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-21T09:06:12.173Z",
+   "links": {
+    "homepage": "https://docs.docmd.io/aiplug/",
+    "repository": "git+https://github.com/docmd-io/aiplug.git",
+    "bugs": "https://github.com/docmd-io/aiplug/issues",
+    "npm": "https://www.npmjs.com/package/aiplug"
+   }
+  },
+  "score": {
+   "final": 293.98172,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 1256,
+   "weekly": 544
+  },
+  "dependents": "3",
+  "updated": "2026-12-19T20:21:11.978Z",
+  "searchScore": 288.02335,
+  "package": {
+   "name": "@truss-harness/provider-openai-compatible",
+   "keywords": [
+    "ai",
+    "coding-agent",
+    "ollama",
+    "lm-studio",
+    "openai-compatible"
+   ],
+   "version": "0.1.18",
+   "description": "OpenAI-compatible streaming model provider for Truss.",
+   "sanitized_name": "@truss-harness/provider-openai-compatible",
+   "publisher": {
+    "email": "hookerhillstudios@gmail.com",
+    "username": "truss-ai"
+   },
+   "maintainers": [
+    {
+     "email": "hookerhillstudios@gmail.com",
+     "username": "truss-ai"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-11-14T19:59:55.012Z",
+   "links": {
+    "homepage": "https://github.com/truss-agent/truss-harness#readme",
+    "repository": "git+https://github.com/truss-agent/truss-harness.git",
+    "bugs": "https://github.com/truss-agent/truss-harness/issues",
+    "npm": "https://www.npmjs.com/package/@truss-harness/provider-openai-compatible"
+   }
+  },
+  "score": {
+   "final": 288.02335,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 44362,
+   "weekly": 14086
+  },
+  "dependents": 0,
+  "updated": "2026-12-20T06:28:02.224Z",
+  "searchScore": 286.95212,
+  "package": {
+   "name": "@urun-sh/openai",
+   "keywords": [],
+   "version": "0.6.118",
+   "description": "OpenAI-compatible Realtime + Responses SDK over uRun session primitives (not websockets).",
+   "sanitized_name": "@urun-sh/openai",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "a2ac63ac-ec28-40c9-b51a-24b2383ec7b2",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "keegan@urun.sh",
+     "username": "keegan-urun"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-19T17:26:55.082Z",
+   "links": {
+    "homepage": "https://github.com/urun-sh/urun-ts#readme",
+    "repository": "git+https://github.com/urun-sh/urun-ts.git",
+    "bugs": "https://github.com/urun-sh/urun-ts/issues",
+    "npm": "https://www.npmjs.com/package/@urun-sh/openai"
+   }
+  },
+  "score": {
+   "final": 286.95212,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 18652,
+   "weekly": 5892
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T16:09:57.290Z",
+  "searchScore": 286.91647,
+  "package": {
+   "name": "@openclaw/amazon-bedrock-mantle-provider",
+   "keywords": [],
+   "version": "2026.12.18",
+   "description": "OpenClaw Amazon Bedrock Mantle provider plugin for OpenAI-compatible model routing.",
+   "sanitized_name": "@openclaw/amazon-bedrock-mantle-provider",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "9fe194ec-1f4e-4b19-83d2-7f4afe296605",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "steipete@gmail.com",
+     "username": "steipete"
+    },
+    {
+     "email": "vincentkoc@ieee.org",
+     "username": "vincentkoc"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-22T16:09:25.907Z",
+   "links": {
+    "homepage": "https://github.com/openclaw/openclaw#readme",
+    "repository": "git+https://github.com/openclaw/openclaw.git",
+    "bugs": "https://github.com/openclaw/openclaw/issues",
+    "npm": "https://www.npmjs.com/package/@openclaw/amazon-bedrock-mantle-provider"
+   }
+  },
+  "score": {
+   "final": 286.91647,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 18954,
+   "weekly": 14079
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T10:36:56.761Z",
+  "searchScore": 286.57428,
+  "package": {
+   "name": "pi-provider-alibaba-bailian",
+   "keywords": [
+    "pi-package",
+    "pi-provider"
+   ],
+   "version": "0.2.0",
+   "description": "pi provider extension for Alibaba Bailian (DashScope, OpenAI-compatible mode)",
+   "sanitized_name": "pi-provider-alibaba-bailian",
+   "publisher": {
+    "email": "yuanmengyu_88@me.com",
+    "username": "ymy88"
+   },
+   "maintainers": [
+    {
+     "email": "yuanmengyu_88@me.com",
+     "username": "ymy88"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-08-09T06:57:19.856Z",
+   "links": {
+    "homepage": "https://github.com/ymy88/pi-provider-alibaba-bailian#readme",
+    "repository": "git+https://github.com/ymy88/pi-provider-alibaba-bailian.git",
+    "bugs": "https://github.com/ymy88/pi-provider-alibaba-bailian/issues",
+    "npm": "https://www.npmjs.com/package/pi-provider-alibaba-bailian"
+   }
+  },
+  "score": {
+   "final": 286.57428,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ }
+]

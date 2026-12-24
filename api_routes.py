@@ -11,6 +11,7 @@ import shutil
 import urllib.parse
 
 import static
+import work
 
 
 def _srv():
@@ -23,7 +24,27 @@ def handle_get(handler, path, params):
     """Serve a general GET route. Returns True when the path was handled."""
     srv = _srv()
     handled = True
-    if path in ("/", "/index.html", "/manifest.webmanifest", "/sw.js", "/icon.svg"):
+    if path in ("/", "/index.html", "/manifest.webmanifest", "/sw.js", "/icon.svg",
+                "/term.html", "/term.js", "/vendor/xterm.js", "/vendor/xterm.css",
+                "/vendor/addon-fit.js", "/voice.html", "/voice.js", "/avatar.js",
+                "/mobile-bar.html", "/mobile-bar.js",
+                "/wake-watch.html", "/wake-watch.js",
+                "/crdt.html", "/crdt.js",
+                "/hub.html", "/hub.js",
+                "/work.html", "/work.js",
+                "/spend.html", "/spend.js",
+                "/usagemodels.html", "/usagemodels.js",
+                "/usagedaily.html", "/usagedaily.js",
+                "/companiondigest.html", "/companiondigest.js",
+                "/companionbriefing.html", "/companionbriefing.js",
+                "/selfhealerrors.html", "/selfhealerrors.js",
+                "/selfhealstatus.html", "/selfhealstatus.js",
+                "/version.html", "/version.js",
+                "/selfheallast.html", "/selfheallast.js",
+                "/companionprofile.html", "/companionprofile.js",
+                "/selfupdatecheck.html", "/selfupdatecheck.js"):
+        static.serve_static(handler, path)
+    elif path in static._ASSETS:
         static.serve_static(handler, path)
     elif path == "/api/models":
         handler._send(200, srv.models_payload(force=bool(params.get("force"))))
@@ -37,6 +58,26 @@ def handle_get(handler, path, params):
         handler._send(200, srv.usage_daily(int(params.get("days", 7) or 7)))
     elif path == "/api/usage/models":
         handler._send(200, srv.usage_top_models())
+    elif path == "/api/traces":
+        handler._send(200, srv.traces_payload(int(params.get("limit", 20) or 20)))
+    elif path == "/api/spend":
+        handler._send(200, srv.spend_payload())
+    elif path == "/api/sessions/graph":
+        handler._send(200, srv.sessions_graph(int(params.get("limit", 80) or 80)))
+    elif path == "/api/voice/status":
+        handler._send(200, srv.voice_status())
+    elif path == "/api/mobile-bar":
+        handler._send(200, srv.mobile_bar_status())
+    elif path == "/api/voice/wake-watch":
+        handler._send(200, srv.wake_watch_status())
+    elif path == "/api/sync":
+        handler._send(200, srv.sync_pull(params.get("since", 0), params.get("limit", 200)))
+    elif path == "/api/sync/state":
+        handler._send(200, srv.sync_state())
+    elif path == "/api/crdt":
+        handler._send(200, srv.crdt_state(params.get("key")))
+    elif path == "/api/companion/state":
+        handler._send(200, srv.companion_state())
     elif path == "/api/skills":
         handler._send(200, srv.skills_payload(urllib.parse.unquote(params.get("q", ""))))
     elif path == "/api/docs":
@@ -44,6 +85,10 @@ def handle_get(handler, path, params):
             handler._send(200, srv.read_doc(params.get("name", "README")))
         except Exception as exc:  # noqa: BLE001
             handler._send(404, {"ok": False, "error": str(exc)[:160]})
+    elif path == "/api/mining":
+        handler._send(200, srv.mining_payload())
+    elif path == "/api/agents":
+        handler._send(200, srv.agents_payload(force=bool(params.get("force"))))
     elif path.startswith("/api/skills/"):
         try:
             handler._send(200, srv.read_skill(urllib.parse.unquote(path[len("/api/skills/"):])))
@@ -55,6 +100,11 @@ def handle_get(handler, path, params):
                                                                    params.get("before") or None)})
     elif path == "/api/queue":
         handler._send(200, {"ok": True, "items": srv.queue_list()})
+    elif path == "/api/work":
+        try:
+            handler._send(200, work.payload())
+        except Exception as exc:  # noqa: BLE001
+            handler._send(500, {"ok": False, "error": str(exc)[:160]})
     elif path == "/api/logs":
         handler._send(200, srv.tail_log(params.get("lines", 100)))
     elif path == "/api/logs/stream":
@@ -78,7 +128,8 @@ def handle_get(handler, path, params):
         handler._send(200, {"ok": True, "app": "agent-deck", "version": srv.selfheal.VERSION if srv.selfheal else "0.2",
                             "workspace": srv.WORKSPACE, "remote": bool(shutil.which("ssh")),
                             "mosh": bool(shutil.which("mosh")), "requests": dict(srv.REQS),
-                            "providers": provs, "auto_heal": srv.AUTO_HEAL["last"]})
+                            "providers": provs, "auto_heal": srv.AUTO_HEAL["last"],
+                            "apk": {"package": "deck.agent.app", "versionName": "0.4.212", "versionCode": 611}})
     elif path == "/api/fs/list":
         try:
             p = srv.safe_under(srv.WORKSPACE, urllib.parse.unquote(params.get("path", ".")))
@@ -112,6 +163,16 @@ def handle_get(handler, path, params):
     return handled
 
 
+def _work_send(handler, fn, payload):
+    """Run a work-board operation and map its errors to HTTP codes."""
+    try:
+        handler._send(200, fn(payload))
+    except work.WorkError as exc:
+        handler._send(exc.status, {"ok": False, "error": str(exc)})
+    except Exception as exc:  # noqa: BLE001
+        handler._send(500, {"ok": False, "error": str(exc)[:160]})
+
+
 def handle_post(handler, path, payload):
     """Serve a general POST route. Returns True when the path was handled."""
     srv = _srv()
@@ -130,6 +191,16 @@ def handle_post(handler, path, payload):
         handler._send(200, srv.queue_flush())
     elif path == "/api/queue/clear":
         handler._send(200, srv.queue_clear())
+    elif path == "/api/work/create-project":
+        _work_send(handler, work.create_project, payload)
+    elif path == "/api/work/create-task":
+        _work_send(handler, work.create_task, payload)
+    elif path == "/api/work/update-task":
+        _work_send(handler, work.update_task, payload)
+    elif path == "/api/work/delete-task":
+        _work_send(handler, work.delete_task, payload)
+    elif path == "/api/work/assign":
+        _work_send(handler, work.assign_task, payload)
     elif path == "/api/settings":
         handler._send(200, srv.save_settings(payload))
     elif path.startswith("/api/oc/"):
@@ -172,6 +243,24 @@ def handle_post(handler, path, payload):
     elif path == "/api/remote/mosh":
         code, body = srv.mosh_command(payload)
         handler._send(code, body)
+    elif path == "/api/voice/turn":
+        handler._send(200, srv.voice_turn(payload))
+    elif path == "/api/voice/wake":
+        handler._send(200, srv.voice_wake(payload))
+    elif path == "/api/mobile-bar":
+        handler._send(200, srv.mobile_bar_perform(payload))
+    elif path == "/api/voice/wake-watch":
+        handler._send(200, srv.wake_watch_action(payload))
+    elif path == "/api/voice/wake-watch/feed-audio":
+        handler._send(200, srv.wake_watch_feed_audio(payload))
+    elif path == "/api/sync":
+        handler._send(200, srv.sync_push(payload))
+    elif path == "/api/sync/merge":
+        handler._send(200, srv.sync_merge(payload))
+    elif path == "/api/crdt/merge":
+        handler._send(200, srv.crdt_merge(payload))
+    elif path == "/api/companion/ask":
+        handler._send(200, srv.companion_ask_api(payload))
     elif path == "/api/remote/scp":
         code, body = srv.remote_scp(payload)
         handler._send(code, body)

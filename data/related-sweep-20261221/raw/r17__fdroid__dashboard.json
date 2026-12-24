@@ -1,0 +1,62 @@
+[
+ {
+  "package": "de.storchp.opentracks.osmplugin.offline"
+ },
+ {
+  "package": "com.werdeil.lyriondashboard"
+ },
+ {
+  "package": "net.xtlive.EDL.Dashboard"
+ },
+ {
+  "package": "com.owen282000.lifedashboard"
+ },
+ {
+  "package": "de.storchp.opentracks.osmplugin"
+ },
+ {
+  "package": "fr.bux.rollingdashboard"
+ },
+ {
+  "package": "dk.cocode.lifemeter"
+ },
+ {
+  "package": "com.homelab.app"
+ },
+ {
+  "package": "app.clearsms"
+ },
+ {
+  "package": "de.kewl.fullscreendy"
+ },
+ {
+  "package": "app.nasmanager"
+ },
+ {
+  "package": "com.ashkanrafiee.balance"
+ },
+ {
+  "package": "bombvault.halleluja.design"
+ },
+ {
+  "package": "com.shinydiscoballsdev.kifossk"
+ },
+ {
+  "package": "com.m57.hermescontrol"
+ },
+ {
+  "package": "tech.mmarca.openvitals"
+ },
+ {
+  "package": "io.perfice.app"
+ },
+ {
+  "package": "com.checkmk.unofficial_checkmk_monitoring"
+ },
+ {
+  "package": "io.github.adrian2414745.coffeelog"
+ },
+ {
+  "package": "com.Obscrum.pchwmonitor"
+ }
+]

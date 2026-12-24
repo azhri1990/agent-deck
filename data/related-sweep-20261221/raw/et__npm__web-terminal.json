@@ -1,0 +1,1393 @@
+[
+ {
+  "downloads": {
+   "monthly": 285,
+   "weekly": 138
+  },
+  "dependents": "2",
+  "updated": "2026-12-17T21:56:10.415Z",
+  "searchScore": 706.89453,
+  "package": {
+   "name": "web-terminal",
+   "keywords": [
+    "command",
+    "shell",
+    "command-line",
+    "text",
+    "terminal",
+    "browser",
+    "web",
+    "node",
+    "TTY",
+    "JavaScript",
+    "REPL"
+   ],
+   "version": "0.7.0",
+   "description": "Web-Terminal is a terminal server that provides remote CLI via standard web browser and HTTP protocol.",
+   "sanitized_name": "web-terminal",
+   "publisher": {
+    "email": "boyan@rabchev.com",
+    "username": "rabchev"
+   },
+   "maintainers": [
+    {
+     "email": "boyan@rabchev.com",
+     "username": "rabchev"
+    }
+   ],
+   "license": "MIT",
+   "date": "2015-04-14T14:14:54.649Z",
+   "links": {
+    "homepage": "https://github.com/rabchev/web-terminal",
+    "repository": "https://github.com/rabchev/web-terminal.git",
+    "bugs": "https://github.com/rabchev/web-terminal/issues",
+    "npm": "https://www.npmjs.com/package/web-terminal"
+   }
+  },
+  "score": {
+   "final": 706.89453,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 18912,
+   "weekly": 6467
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T19:10:08.068Z",
+  "searchScore": 239.32431,
+  "package": {
+   "name": "@cplieger/web-terminal-ui",
+   "keywords": [
+    "terminal",
+    "terminal-ui",
+    "web-terminal",
+    "touch",
+    "mobile",
+    "tabs",
+    "ime",
+    "browser",
+    "typescript"
+   ],
+   "version": "9.0.0",
+   "description": "Reference touch-first browser UI for @cplieger/web-terminal-engine: a composable kernel + feature modules (tabs, activity monitor, mobile toolbar, context menu, IME, predictive echo, viewport handling) and CSS. One createTerminal() call.",
+   "sanitized_name": "@cplieger/web-terminal-ui",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "324cbfd3-5409-43e9-b1d2-050437e94f6c",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "plieger@outlook.com",
+     "username": "cplieger"
+    }
+   ],
+   "license": "MPL-2.0",
+   "date": "2026-11-13T10:10:33.446Z",
+   "links": {
+    "homepage": "https://github.com/cplieger/web-terminal-ui",
+    "repository": "git+https://github.com/cplieger/web-terminal-ui.git",
+    "bugs": "https://github.com/cplieger/web-terminal-ui/issues",
+    "npm": "https://www.npmjs.com/package/@cplieger/web-terminal-ui"
+   }
+  },
+  "score": {
+   "final": 239.32431,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 4302,
+   "weekly": 2085
+  },
+  "dependents": "0",
+  "updated": "2026-12-20T20:51:08.640Z",
+  "searchScore": 229.259,
+  "package": {
+   "name": "gritty",
+   "keywords": [
+    "console",
+    "terminal",
+    "emulator",
+    "express"
+   ],
+   "version": "10.3.0",
+   "description": "Web terminal emulator",
+   "sanitized_name": "gritty",
+   "publisher": {
+    "email": "mnemonic.enemy@gmail.com",
+    "username": "coderaiser"
+   },
+   "maintainers": [
+    {
+     "email": "mnemonic.enemy@gmail.com",
+     "username": "coderaiser"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-13T20:48:28.065Z",
+   "links": {
+    "homepage": "https://github.com/cloudcmd/gritty#readme",
+    "repository": "git+https://github.com/cloudcmd/gritty.git",
+    "bugs": "https://github.com/cloudcmd/gritty/issues",
+    "npm": "https://www.npmjs.com/package/gritty"
+   }
+  },
+  "score": {
+   "final": 229.259,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 10132,
+   "weekly": 257
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T13:30:18.277Z",
+  "searchScore": 223.0327,
+  "package": {
+   "name": "@flinbein/pappai-web",
+   "keywords": [],
+   "version": "0.2.57",
+   "description": "The pappai workspace and web terminal",
+   "sanitized_name": "@flinbein/pappai-web",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "57a53103-9491-45fa-a417-9da4775999be",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "dpohvar@gmail.com",
+     "username": "dpohvar"
+    },
+    {
+     "email": "myxomopx@gmail.com",
+     "username": "myxomopx"
+    }
+   ],
+   "date": "2026-12-22T13:29:47.202Z",
+   "links": {
+    "homepage": "https://github.com/flinbein/pappai-web#readme",
+    "repository": "git+https://github.com/flinbein/pappai-web.git",
+    "bugs": "https://github.com/flinbein/pappai-web/issues",
+    "npm": "https://www.npmjs.com/package/@flinbein/pappai-web"
+   }
+  },
+  "score": {
+   "final": 223.0327,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 1101,
+   "weekly": 604
+  },
+  "dependents": "2",
+  "updated": "2026-12-17T11:54:45.954Z",
+  "searchScore": 218.10468,
+  "package": {
+   "name": "@cliz/web-terminal",
+   "keywords": [
+    "cliz",
+    "terminal",
+    "webTerminal"
+   ],
+   "version": "1.2.3",
+   "description": "Online web terminal in one command",
+   "sanitized_name": "@cliz/web-terminal",
+   "publisher": {
+    "email": "tobewhatwewant@outlook.com",
+    "username": "uniquecolesmith"
+   },
+   "maintainers": [
+    {
+     "email": "tobewhatwewant@outlook.com",
+     "username": "uniquecolesmith"
+    }
+   ],
+   "license": "MIT",
+   "date": "2025-07-28T00:30:32.880Z",
+   "links": {
+    "homepage": "https://github.com/koexjs/koex#readme",
+    "repository": "git+https://github.com/koexjs/koex.git",
+    "bugs": "https://github.com/koexjs/koex/issues",
+    "npm": "https://www.npmjs.com/package/@cliz/web-terminal"
+   }
+  },
+  "score": {
+   "final": 218.10468,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 3131,
+   "weekly": 1699
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T21:11:28.707Z",
+  "searchScore": 215.25044,
+  "package": {
+   "name": "jq-console",
+   "keywords": [
+    "jq-console",
+    "console",
+    "terminal"
+   ],
+   "version": "2.13.2",
+   "description": "Feature complete web terminal",
+   "sanitized_name": "jq-console",
+   "publisher": {
+    "email": "amjad.masad@gmail.com",
+    "username": "amasad"
+   },
+   "maintainers": [
+    {
+     "email": "amjad.masad@gmail.com",
+     "username": "amasad"
+    }
+   ],
+   "license": "MIT",
+   "date": "2015-11-25T21:20:57.815Z",
+   "links": {
+    "homepage": "https://github.com/replit/jq-console",
+    "repository": "git://github.com/replit/jq-console.git",
+    "bugs": "https://github.com/replit/jq-console/issues",
+    "npm": "https://www.npmjs.com/package/jq-console"
+   }
+  },
+  "score": {
+   "final": 215.25044,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 4629,
+   "weekly": 1410
+  },
+  "dependents": 0,
+  "updated": "2026-12-16T12:16:19.578Z",
+  "searchScore": 191.57088,
+  "package": {
+   "name": "@ably/react-web-cli",
+   "keywords": [
+    "ably",
+    "cli",
+    "react",
+    "terminal",
+    "xterm"
+   ],
+   "version": "1.0.0",
+   "description": "React component for embedding the Ably CLI in a web terminal",
+   "sanitized_name": "@ably/react-web-cli",
+   "publisher": {
+    "email": "account.owners@ably.com",
+    "actor": {
+     "name": "jhenson",
+     "type": "user",
+     "email": "jamie@jamiehenson.com"
+    },
+    "username": "ably-realtime"
+   },
+   "maintainers": [
+    {
+     "email": "mike@christensen.codes",
+     "username": "mschristensen"
+    },
+    {
+     "email": "account.owners@ably.com",
+     "username": "ably-realtime"
+    },
+    {
+     "email": "simon.woolf@ably.com",
+     "username": "simonw_ably"
+    },
+    {
+     "email": "owen.pearson@ably.com",
+     "username": "owenpearson"
+    },
+    {
+     "email": "khokhlov.e.n@gmail.com",
+     "username": "ttypic"
+    },
+    {
+     "email": "andrii.bulat@ably.com",
+     "username": "andrii.bulat.ably"
+    },
+    {
+     "email": "andyford993@gmail.com",
+     "username": "andytwf"
+    },
+    {
+     "email": "steven.lindsay@ably.com",
+     "username": "splind06"
+    },
+    {
+     "email": "chris.bannister@ably.com",
+     "username": "zariel-ably"
+    },
+    {
+     "email": "matthew.oriordan@gmail.com",
+     "username": "mattheworiordan"
+    },
+    {
+     "email": "vlad.velici@ably.com",
+     "username": "vlad.velici.ably"
+    },
+    {
+     "email": "kenneth.kalmer@gmail.com",
+     "username": "kennethkalmer"
+    },
+    {
+     "email": "jamie@jamiehenson.com",
+     "username": "jhenson"
+    },
+    {
+     "email": "mark.hulbert@ably.com",
+     "username": "mhulbert"
+    }
+   ],
+   "license": "Apache-2.0",
+   "date": "2026-05-01T12:24:27.998Z",
+   "links": {
+    "homepage": "https://github.com/ably/ably-cli#readme",
+    "repository": "git+https://github.com/ably/ably-cli.git",
+    "bugs": "https://github.com/ably/ably-cli/issues",
+    "npm": "https://www.npmjs.com/package/@ably/react-web-cli"
+   }
+  },
+  "score": {
+   "final": 191.57088,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 1259,
+   "weekly": 362
+  },
+  "dependents": 0,
+  "updated": "2026-12-17T21:08:27.984Z",
+  "searchScore": 186.65263,
+  "package": {
+   "name": "@dadigua/web-terminal",
+   "keywords": [],
+   "version": "0.1.20",
+   "description": "Web Terminal：共享 PTY、图片与文本附件、文件预览及 VS Code 客户端",
+   "sanitized_name": "@dadigua/web-terminal",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "c889fbc0-c0dd-46a1-8383-d4605623c45a",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "0laopo0@gmail.com",
+     "username": "dadigua"
+    }
+   ],
+   "date": "2026-12-17T21:07:57.001Z",
+   "links": {
+    "homepage": "https://github.com/laopo001/web-terminal#readme",
+    "repository": "git+https://github.com/laopo001/web-terminal.git",
+    "bugs": "https://github.com/laopo001/web-terminal/issues",
+    "npm": "https://www.npmjs.com/package/@dadigua/web-terminal"
+   }
+  },
+  "score": {
+   "final": 186.65263,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 2426,
+   "weekly": 1680
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T11:50:59.129Z",
+  "searchScore": 174.48155,
+  "package": {
+   "name": "@ghostty-web/demo",
+   "keywords": [
+    "terminal",
+    "terminal-emulator",
+    "ghostty",
+    "demo",
+    "pty",
+    "shell"
+   ],
+   "version": "0.4.0",
+   "description": "Cross-platform demo server for ghostty-web terminal emulator",
+   "sanitized_name": "@ghostty-web/demo",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "oidc:9c60d466-5a21-4cb6-9103-19d64d41398a",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "ash+bot@coder.com",
+     "username": "coder-bot"
+    }
+   ],
+   "license": "MIT",
+   "date": "2025-12-09T03:11:51.751Z",
+   "links": {
+    "homepage": "https://github.com/coder/ghostty-web/tree/main/demo#readme",
+    "repository": "git+https://github.com/coder/ghostty-web.git",
+    "bugs": "https://github.com/coder/ghostty-web/issues",
+    "npm": "https://www.npmjs.com/package/@ghostty-web/demo"
+   }
+  },
+  "score": {
+   "final": 174.48155,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 183,
+   "weekly": 49
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T07:31:33.145Z",
+  "searchScore": 174.00877,
+  "package": {
+   "name": "web-terminal-addon",
+   "keywords": [
+    "express",
+    "web-terminal",
+    "webterminal",
+    "administration",
+    "repl",
+    "sandbox"
+   ],
+   "version": "0.0.10",
+   "description": "web-terminal for easy express integration",
+   "sanitized_name": "web-terminal-addon",
+   "publisher": {
+    "email": "marcel.link@t-online.de",
+    "username": "mlink"
+   },
+   "maintainers": [
+    {
+     "email": "marcel.link@t-online.de",
+     "username": "mlink"
+    }
+   ],
+   "date": "2018-04-05T15:32:02.557Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/web-terminal-addon"
+   }
+  },
+  "score": {
+   "final": 174.00877,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 6510,
+   "weekly": 1796
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T11:46:17.612Z",
+  "searchScore": 151.59323,
+  "package": {
+   "name": "@aion0/forge",
+   "keywords": [
+    "ai",
+    "workflow",
+    "claude",
+    "task-orchestration",
+    "terminal",
+    "tmux",
+    "multi-model",
+    "telegram"
+   ],
+   "version": "0.15.56",
+   "description": "Unified AI workflow platform — multi-model task orchestration, persistent sessions, web terminal, remote access",
+   "sanitized_name": "@aion0/forge",
+   "publisher": {
+    "email": "aiwatching2024@gmail.com",
+    "username": "aion0"
+   },
+   "maintainers": [
+    {
+     "email": "aiwatching2024@gmail.com",
+     "username": "aion0"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-10-09T21:40:51.455Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/@aion0/forge"
+   }
+  },
+  "score": {
+   "final": 151.59323,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 56032,
+   "weekly": 22933
+  },
+  "dependents": "4",
+  "updated": "2026-12-22T10:26:20.694Z",
+  "searchScore": 150.98322,
+  "package": {
+   "name": "@linxin666/dsh-ssh",
+   "keywords": [],
+   "version": "0.4.33",
+   "description": "Remote SSH operations for the dsh web GUI: host config store (~/.dsh/dsh-ssh.json, import from ~/.ssh/config), a persistent ssh2 connection pool with jump-host support, exec / PTY web terminal / SFTP transfer / local port-forward tunnels / cluster executi",
+   "sanitized_name": "@linxin666/dsh-ssh",
+   "publisher": {
+    "email": "linxin@linux.do",
+    "username": "linxin666"
+   },
+   "maintainers": [
+    {
+     "email": "linxin@linux.do",
+     "username": "linxin666"
+    }
+   ],
+   "license": "Apache-2.0",
+   "date": "2026-12-21T04:42:54.380Z",
+   "links": {
+    "repository": "https://github.com/zhu1090093659/dsh-web.git",
+    "npm": "https://www.npmjs.com/package/@linxin666/dsh-ssh"
+   }
+  },
+  "score": {
+   "final": 150.98322,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 1054,
+   "weekly": 333
+  },
+  "dependents": 0,
+  "updated": "2026-12-16T18:51:22.592Z",
+  "searchScore": 150.97269,
+  "package": {
+   "name": "pm2-gui",
+   "keywords": [
+    "monitor",
+    "dashboard",
+    "PM2",
+    "PM2 interface",
+    "PM2 web",
+    "PM2 ui",
+    "PM2 gui",
+    "PM2 dashboard",
+    "PM2 monitor"
+   ],
+   "version": "0.1.4",
+   "description": "An elegant web & terminal interface for Unitech/PM2.",
+   "sanitized_name": "pm2-gui",
+   "publisher": {
+    "email": "thisnamemeansnothing@gmail.com",
+    "username": "tjatse"
+   },
+   "maintainers": [
+    {
+     "email": "thisnamemeansnothing@gmail.com",
+     "username": "tjatse"
+    }
+   ],
+   "license": "MIT",
+   "date": "2016-05-13T09:38:46.254Z",
+   "links": {
+    "homepage": "https://github.com/Tjatse/pm2-gui",
+    "repository": "git://github.com/Tjatse/pm2-gui.git",
+    "bugs": "https://github.com/Tjatse/pm2-gui/issues",
+    "npm": "https://www.npmjs.com/package/pm2-gui"
+   }
+  },
+  "score": {
+   "final": 150.97269,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 4612,
+   "weekly": 1690
+  },
+  "dependents": 0,
+  "updated": "2026-12-19T04:26:08.239Z",
+  "searchScore": 150.06195,
+  "package": {
+   "name": "nterminal",
+   "keywords": [
+    "self-hosted",
+    "web-terminal",
+    "terminal",
+    "browser-terminal",
+    "pty",
+    "tmux",
+    "codex",
+    "claude-code",
+    "ai-agents",
+    "remote-server",
+    "multi-server",
+    "devtools"
+   ],
+   "version": "1.3.48",
+   "description": "Self-hosted web terminal and browser workspace for real shells, Codex, Claude Code, files, and multiple servers.",
+   "sanitized_name": "nterminal",
+   "publisher": {
+    "email": "nuttyflavors@gmail.com",
+    "username": "nuttyflavors"
+   },
+   "maintainers": [
+    {
+     "email": "nuttyflavors@gmail.com",
+     "username": "nuttyflavors"
+    }
+   ],
+   "license": "GPL-3.0-only",
+   "date": "2026-12-12T04:23:00.399Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/nterminal"
+   }
+  },
+  "score": {
+   "final": 150.06195,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 191,
+   "weekly": 102
+  },
+  "dependents": "0",
+  "updated": "2026-12-20T00:31:07.669Z",
+  "searchScore": 149.28064,
+  "package": {
+   "name": "@freestyle-sh/with-web-terminal",
+   "keywords": [
+    "ttyd",
+    "terminal",
+    "web-terminal",
+    "freestyle"
+   ],
+   "version": "0.0.9",
+   "description": "Web terminal for freestyle sandboxes",
+   "sanitized_name": "@freestyle-sh/with-web-terminal",
+   "publisher": {
+    "email": "swerdlowbenjamin@gmail.com",
+    "username": "theswerd"
+   },
+   "maintainers": [
+    {
+     "email": "zwang.jacob@gmail.com",
+     "username": "jacobzwang"
+    },
+    {
+     "email": "bewerner23@gmail.com",
+     "username": "ben2w"
+    },
+    {
+     "email": "swerdlowbenjamin@gmail.com",
+     "username": "theswerd"
+    }
+   ],
+   "date": "2026-04-21T19:12:46.883Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/@freestyle-sh/with-web-terminal"
+   }
+  },
+  "score": {
+   "final": 149.28064,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 1776,
+   "weekly": 913
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T20:42:25.530Z",
+  "searchScore": 148.64417,
+  "package": {
+   "name": "webtun",
+   "keywords": [
+    "terminal",
+    "web-terminal",
+    "ssh",
+    "ssh-alternative",
+    "remote-access",
+    "remote-terminal",
+    "cloudflare",
+    "tunnel",
+    "file-manager",
+    "pwa",
+    "self-hosted",
+    "homelab",
+    "electron",
+    "xterm",
+    "git",
+    "devtools"
+   ],
+   "version": "2.4.8",
+   "description": "Self-hosted web terminal with Cloudflare Tunnel, file explorer, and PWA support",
+   "sanitized_name": "webtun",
+   "publisher": {
+    "email": "ptelgm@gmail.com",
+    "username": "unn_known1"
+   },
+   "maintainers": [
+    {
+     "email": "ptelgm@gmail.com",
+     "username": "unn_known1"
+    }
+   ],
+   "license": "PolyForm-Noncommercial-1.0.0",
+   "date": "2026-12-22T20:41:54.579Z",
+   "links": {
+    "homepage": "https://unn-known1.github.io/webtun/public/docs.html",
+    "repository": "git+https://github.com/unn-Known1/webtun.git",
+    "bugs": "https://github.com/unn-Known1/webtun/issues",
+    "npm": "https://www.npmjs.com/package/webtun"
+   }
+  },
+  "score": {
+   "final": 148.64417,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 317,
+   "weekly": 168
+  },
+  "dependents": 0,
+  "updated": "2026-12-18T09:41:17.051Z",
+  "searchScore": 148.17593,
+  "package": {
+   "name": "mobitty",
+   "keywords": [
+    "terminal",
+    "web-terminal",
+    "mobile",
+    "pty",
+    "xterm",
+    "pwa",
+    "touch",
+    "ssh"
+   ],
+   "version": "0.7.0",
+   "description": "Mobile-friendly web terminal",
+   "sanitized_name": "mobitty",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "7e1da272-ea67-4b05-b503-667b2a0cff44",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "info@mobitty.dev",
+     "username": "mobittydev"
+    }
+   ],
+   "license": "BSL-1.1",
+   "date": "2026-11-06T09:02:32.986Z",
+   "links": {
+    "homepage": "https://github.com/mobitty/mobitty",
+    "repository": "git+https://github.com/mobitty/mobitty.git",
+    "bugs": "https://github.com/mobitty/mobitty/issues",
+    "npm": "https://www.npmjs.com/package/mobitty"
+   }
+  },
+  "score": {
+   "final": 148.17593,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 651,
+   "weekly": 430
+  },
+  "dependents": 0,
+  "updated": "2026-12-19T11:26:08.571Z",
+  "searchScore": 140.0718,
+  "package": {
+   "name": "@lijuneleven/easy-terminal",
+   "keywords": [],
+   "version": "0.1.48",
+   "description": "Local web terminal with Feishu remote session control.",
+   "sanitized_name": "@lijuneleven/easy-terminal",
+   "publisher": {
+    "email": "lijuneleven2025@gmail.com",
+    "username": "lijuneleven"
+   },
+   "maintainers": [
+    {
+     "email": "lijuneleven2025@gmail.com",
+     "username": "lijuneleven"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-08-21T09:55:12.869Z",
+   "links": {
+    "homepage": "https://github.com/elevenlj/easy_terminal#readme",
+    "repository": "git+https://github.com/elevenlj/easy_terminal.git",
+    "bugs": "https://github.com/elevenlj/easy_terminal/issues",
+    "npm": "https://www.npmjs.com/package/@lijuneleven/easy-terminal"
+   }
+  },
+  "score": {
+   "final": 140.0718,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 141,
+   "weekly": 68
+  },
+  "dependents": 0,
+  "updated": "2026-12-17T03:21:17.103Z",
+  "searchScore": 137.7573,
+  "package": {
+   "name": "mkterm-cli",
+   "keywords": [
+    "Local web terminal"
+   ],
+   "version": "0.36.0",
+   "description": "Local Web Terminal",
+   "sanitized_name": "mkterm-cli",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "oidc:e9f42f25-7562-44d4-87a0-57a17142b221",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "muralikrishna8811@gmail.com",
+     "username": "muralikrishna8811"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-04-30T00:37:49.192Z",
+   "links": {
+    "homepage": "https://github.com/muralikrishnat/mkterm-cli#readme",
+    "repository": "git+https://github.com/muralikrishnat/mkterm-cli.git",
+    "bugs": "https://github.com/muralikrishnat/mkterm-cli/issues",
+    "npm": "https://www.npmjs.com/package/mkterm-cli"
+   }
+  },
+  "score": {
+   "final": 137.7573,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 52,
+   "weekly": 6
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T02:31:33.347Z",
+  "searchScore": 134.87308,
+  "package": {
+   "name": "@web-terminal/terminal",
+   "keywords": [
+    "terminal",
+    "web",
+    "embed",
+    "console",
+    "javascript",
+    "xterm"
+   ],
+   "version": "1.0.11",
+   "description": "Embeddable web terminal component",
+   "sanitized_name": "@web-terminal/terminal",
+   "publisher": {
+    "email": "luc.juggery@gmail.com",
+    "username": "lucjuggery"
+   },
+   "maintainers": [
+    {
+     "email": "luc.juggery@gmail.com",
+     "username": "lucjuggery"
+    }
+   ],
+   "license": "MIT",
+   "date": "2025-06-09T15:43:15.452Z",
+   "links": {
+    "homepage": "https://web-terminal.gitlab.io/www/",
+    "repository": "git+https://gitlab.com/web-terminal/www.git",
+    "bugs": "https://gitlab.com/web-terminal/www/-/issues",
+    "npm": "https://www.npmjs.com/package/@web-terminal/terminal"
+   }
+  },
+  "score": {
+   "final": 134.87308,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 7247,
+   "weekly": 2392
+  },
+  "dependents": "1",
+  "updated": "2026-12-16T12:56:15.582Z",
+  "searchScore": 134.29555,
+  "package": {
+   "name": "vue-web-terminal",
+   "keywords": [
+    "terminal",
+    "vue",
+    "vue3",
+    "web-terminal",
+    "vue-terminal",
+    "console",
+    "web-console",
+    "vue-console"
+   ],
+   "version": "3.4.2",
+   "description": "A beautiful web-side command line window plugin (native simulation). 一个漂亮的网页命令行插件（原生模拟）",
+   "sanitized_name": "vue-web-terminal",
+   "publisher": {
+    "email": "beifengtz@qq.com",
+    "username": "beifengtz"
+   },
+   "maintainers": [
+    {
+     "email": "beifengtz@qq.com",
+     "username": "beifengtz"
+    }
+   ],
+   "license": "Apache-2.0",
+   "date": "2026-03-25T09:45:38.158Z",
+   "links": {
+    "homepage": "https://tzfun.github.io/vue-web-terminal/",
+    "repository": "git+https://github.com/tzfun/vue-web-terminal.git",
+    "bugs": "https://github.com/tzfun/vue-web-terminal/issues",
+    "npm": "https://www.npmjs.com/package/vue-web-terminal"
+   }
+  },
+  "score": {
+   "final": 134.29555,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 1837,
+   "weekly": 1010
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T02:31:26.325Z",
+  "searchScore": 133.45583,
+  "package": {
+   "name": "termbeam",
+   "keywords": [
+    "terminal",
+    "pty",
+    "mobile",
+    "web-terminal",
+    "remote-terminal",
+    "xterm",
+    "websocket",
+    "ssh-alternative",
+    "mobile-terminal",
+    "terminal-sharing",
+    "browser-terminal",
+    "remote-access",
+    "qr-code",
+    "touch-terminal",
+    "terminal-emulator",
+    "devtools",
+    "cli"
+   ],
+   "version": "1.25.5",
+   "description": "Beam your terminal to any device — mobile-optimized web terminal with multi-session support",
+   "sanitized_name": "termbeam",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "29e55b40-5ecd-47ab-b970-65a46d57e637",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "dorlugasigal@gmail.com",
+     "username": "dorlugasigal"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-10-20T00:00:24.449Z",
+   "links": {
+    "homepage": "https://dorlugasigal.github.io/TermBeam",
+    "repository": "git+https://github.com/dorlugasigal/TermBeam.git",
+    "bugs": "https://github.com/dorlugasigal/TermBeam/issues",
+    "npm": "https://www.npmjs.com/package/termbeam"
+   }
+  },
+  "score": {
+   "final": 133.45583,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 15602,
+   "weekly": 4128
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T19:18:36.248Z",
+  "searchScore": 131.47124,
+  "package": {
+   "name": "@cplieger/web-terminal-engine",
+   "keywords": [
+    "terminal",
+    "terminal-emulator",
+    "vt100",
+    "vt220",
+    "vt500",
+    "ansi",
+    "escape-sequences",
+    "renderer",
+    "websocket",
+    "pty",
+    "typescript"
+   ],
+   "version": "6.5.0",
+   "description": "Browser terminal engine: VT500 screen buffer, DOM renderer, and binary wire protocol",
+   "sanitized_name": "@cplieger/web-terminal-engine",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "831cd189-a7d3-4ff4-a4b2-a94d1e6d190d",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "plieger@outlook.com",
+     "username": "cplieger"
+    }
+   ],
+   "license": "MPL-2.0",
+   "date": "2026-11-13T08:40:06.107Z",
+   "links": {
+    "homepage": "https://github.com/cplieger/web-terminal-engine",
+    "repository": "git+https://github.com/cplieger/web-terminal-engine.git",
+    "bugs": "https://github.com/cplieger/web-terminal-engine/issues",
+    "npm": "https://www.npmjs.com/package/@cplieger/web-terminal-engine"
+   }
+  },
+  "score": {
+   "final": 131.47124,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 186,
+   "weekly": 65
+  },
+  "dependents": 0,
+  "updated": "2026-12-16T19:31:35.982Z",
+  "searchScore": 130.98546,
+  "package": {
+   "name": "@tickerall/web-terminal",
+   "keywords": [
+    "tickerall",
+    "trading",
+    "terminal",
+    "mt5",
+    "mt4",
+    "forex",
+    "charts"
+   ],
+   "version": "0.3.1",
+   "description": "The TickerAll web terminal — chart any symbol and trade live against any MT4/MT5 broker through the TickerAll API, in the browser.",
+   "sanitized_name": "@tickerall/web-terminal",
+   "publisher": {
+    "email": "hello@tickerall.com",
+    "username": "hello-tickerall"
+   },
+   "maintainers": [
+    {
+     "email": "hello@tickerall.com",
+     "username": "hello-tickerall"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-10-28T17:36:37.428Z",
+   "links": {
+    "homepage": "https://tickerall.com",
+    "repository": "git+https://github.com/TickerAll/tickerall-web-terminal.git",
+    "bugs": "https://github.com/TickerAll/tickerall-web-terminal/issues",
+    "npm": "https://www.npmjs.com/package/@tickerall/web-terminal"
+   }
+  },
+  "score": {
+   "final": 130.98546,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 538,
+   "weekly": 300
+  },
+  "dependents": 0,
+  "updated": "2026-12-21T06:11:13.334Z",
+  "searchScore": 130.01482,
+  "package": {
+   "name": "create-claude-terminal",
+   "keywords": [
+    "claude",
+    "terminal",
+    "claude-code",
+    "remote",
+    "web-terminal",
+    "pwa",
+    "tmux",
+    "ttyd"
+   ],
+   "version": "0.9.1",
+   "description": "Set up Claude Web Terminal — access Claude Code from anywhere via browser",
+   "sanitized_name": "create-claude-terminal",
+   "publisher": {
+    "email": "whdgurtpqms@gmail.com",
+    "username": "jack_j_choi"
+   },
+   "maintainers": [
+    {
+     "email": "whdgurtpqms@gmail.com",
+     "username": "jack_j_choi"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-03-16T02:50:07.822Z",
+   "links": {
+    "homepage": "https://github.com/BaskBoomy/claude-terminal#readme",
+    "repository": "git+https://github.com/BaskBoomy/claude-terminal.git",
+    "bugs": "https://github.com/BaskBoomy/claude-terminal/issues",
+    "npm": "https://www.npmjs.com/package/create-claude-terminal"
+   }
+  },
+  "score": {
+   "final": 130.01482,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ }
+]

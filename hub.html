@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent Deck Hub</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #0B1220; color: #E6EDF3;
+               font-family: ui-monospace, monospace; }
+  main { max-width: 680px; margin: 0 auto; padding: 18px 14px 28px; }
+  h1 { font-size: 18px; color: #E6EDF3; margin: 0; }
+  h2 { font-size: 12px; color: #8BA3C7; text-transform: uppercase; letter-spacing: 1px; margin: 20px 0 8px; }
+  #state { font-size: 12px; color: #8BA3C7; min-height: 16px; margin-top: 4px; }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+  button[data-action] { background: #111A2E; border: 1px solid #2C3C5E; border-radius: 10px;
+                        color: #E6EDF3; padding: 10px 14px; font: inherit; cursor: pointer;
+                        touch-action: manipulation; }
+  button[data-action]:active { background: #1B2947; }
+  button[data-action]:focus-visible, a.tile:focus-visible { outline: 2px solid #60D394; outline-offset: 2px; }
+  .topbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+  .brand { font-size: 12px; color: #60D394; }
+  .hero { display: flex; gap: 12px; align-items: center; }
+  .orb { flex: 0 0 auto; width: 44px; height: 44px; border-radius: 50%;
+         border: 2px solid #1E2A44; box-shadow: 0 0 14px rgba(96,211,148,0.35); }
+  .orb.live { animation: breathe 2.5s ease-in-out infinite; }
+  .orb.off { box-shadow: none; background: #111A2E; }
+  @keyframes breathe { 0%,100%{transform:scale(1);opacity:1} 50%{transform:scale(1.06);opacity:0.85} }
+  @media (prefers-reduced-motion: reduce) { .orb.live { animation: none; } }
+  #subline { font-size: 12px; color: #8BA3C7; margin-top: 4px; word-break: break-all; }
+  .stat { background: #111A2E; border: 1px solid #1E2A44; border-radius: 10px;
+          padding: 10px 14px; min-width: 100px; text-align: center; flex: 1; }
+  .stat .v { font-size: 20px; font-weight: bold; color: #60D394; display: block; }
+  .stat .l { font-size: 11px; color: #8BA3C7; margin-top: 2px; }
+  .tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  @media (min-width: 560px) { .tiles { grid-template-columns: repeat(4, 1fr); } }
+  a.tile { display: flex; gap: 10px; align-items: center; background: #111A2E;
+           border: 1px solid #2C3C5E; border-radius: 12px; padding: 12px;
+           color: #E6EDF3; text-decoration: none; touch-action: manipulation; }
+  a.tile:active { background: #1B2947; }
+  .badge { flex: 0 0 auto; width: 34px; height: 34px; border-radius: 9px; background: #1B2947;
+           color: #60D394; display: grid; place-items: center; font-size: 11px; font-weight: bold; }
+  .tile .t { font-size: 13px; }
+  .tile .h { font-size: 11px; color: #8BA3C7; margin-top: 2px; }
+  .entry { background: #111A2E; border: 1px solid #1E2A44; border-radius: 8px;
+           padding: 8px 12px; margin-bottom: 8px; font-size: 12px; }
+  .entry .k { color: #60D394; margin-bottom: 2px; }
+  .entry .v { color: #E6EDF3; white-space: pre-wrap; word-break: break-all; }
+</style>
+</head>
+<body>
+<main id="panel">
+  <div class="topbar">
+    <div class="brand">Agent Deck</div>
+    <button type="button" data-action="refresh">Refresh</button>
+  </div>
+
+  <div class="hero">
+    <div id="orb" class="orb" aria-hidden="true"></div>
+    <div>
+      <h1 id="greeting">Your deck</h1>
+      <div id="subline">checking sources…</div>
+    </div>
+  </div>
+  <div id="state">loading…</div>
+
+  <h2>At a glance</h2>
+  <div class="row" id="stats"></div>
+
+  <h2>Open a panel</h2>
+  <div class="tiles">
+    <a class="tile" data-action="go" href="/chat.html"><span class="badge">CH</span><span><span class="t">Chat</span><div class="h">Start a conversation</div></span></a>
+    <a class="tile" data-action="go" href="/context.html"><span class="badge">CX</span><span><span class="t">Context</span><div class="h">Skill context + plan</div></span></a>
+    <a class="tile" data-action="go" href="/agent.html"><span class="badge">AG</span><span><span class="t">Agents</span><div class="h">Dispatch a task</div></span></a>
+    <a class="tile" data-action="go" href="/oc.html"><span class="badge">OC</span><span><span class="t">OpenCode</span><div class="h">OpenCode sessions</div></span></a>
+    <a class="tile" data-action="go" href="/term.html"><span class="badge">TE</span><span><span class="t">Terminal</span><div class="h">Run commands</div></span></a>
+    <a class="tile" data-action="go" href="/sessions.html"><span class="badge">SE</span><span><span class="t">Sessions</span><div class="h">Conversation graph</div></span></a>
+    <a class="tile" data-action="go" href="/companion.html"><span class="badge">CO</span><span><span class="t">Companion</span><div class="h">Orb, memory, topics</div></span></a>
+    <a class="tile" data-action="go" href="/wakewatch.html"><span class="badge">WK</span><span><span class="t">Wake-watch</span><div class="h">Voice wake word</div></span></a>
+  </div>
+
+  <h2>Right now</h2>
+  <div id="now">—</div>
+</main>
+<script src="/hub.js"></script>
+</body>
+</html>

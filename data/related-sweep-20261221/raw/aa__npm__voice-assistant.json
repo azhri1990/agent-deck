@@ -1,0 +1,1261 @@
+[
+ {
+  "downloads": {
+   "monthly": 3360,
+   "weekly": 594
+  },
+  "dependents": "1",
+  "updated": "2026-12-21T06:31:42.640Z",
+  "searchScore": 322.42987,
+  "package": {
+   "name": "@fractn/react-native-ai-sdk",
+   "keywords": [
+    "react-native",
+    "ios",
+    "android"
+   ],
+   "version": "1.0.171",
+   "description": "Fractn AI voice assistant",
+   "sanitized_name": "@fractn/react-native-ai-sdk",
+   "publisher": {
+    "email": "fractnmoney@gmail.com",
+    "username": "fractnai"
+   },
+   "maintainers": [
+    {
+     "email": "fractnmoney@gmail.com",
+     "username": "fractnai"
+    }
+   ],
+   "license": "MIT",
+   "date": "2025-11-16T21:20:38.115Z",
+   "links": {
+    "homepage": "https://github.com/CodaBae/FractnAI#readme",
+    "repository": "git+https://github.com/CodaBae/FractnAI.git",
+    "bugs": "https://github.com/CodaBae/FractnAI/issues",
+    "npm": "https://www.npmjs.com/package/@fractn/react-native-ai-sdk"
+   }
+  },
+  "score": {
+   "final": 322.42987,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 563,
+   "weekly": 191
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T18:51:15.961Z",
+  "searchScore": 310.04285,
+  "package": {
+   "name": "voice-assistant-widget",
+   "keywords": [
+    "voice-assistant",
+    "widget",
+    "websocket",
+    "speech-recognition",
+    "text-to-speech",
+    "noise-suppression"
+   ],
+   "version": "3.2.4",
+   "description": "Embeddable voice assistant widget for web applications",
+   "sanitized_name": "voice-assistant-widget",
+   "publisher": {
+    "email": "anshgravity@gmail.com",
+    "actor": {
+     "name": "anshkumar",
+     "type": "user",
+     "email": "anshgravity@gmail.com"
+    },
+    "username": "anshkumar"
+   },
+   "maintainers": [
+    {
+     "email": "anshgravity@gmail.com",
+     "username": "anshkumar"
+    }
+   ],
+   "license": "MIT",
+   "date": "2025-09-09T13:15:05.321Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/voice-assistant-widget"
+   }
+  },
+  "score": {
+   "final": 310.04285,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 533,
+   "weekly": 303
+  },
+  "dependents": 0,
+  "updated": "2026-12-17T03:31:25.107Z",
+  "searchScore": 308.39893,
+  "package": {
+   "name": "dmed-voice-assistant",
+   "keywords": [
+    "react",
+    "voice",
+    "assistant",
+    "dmed",
+    "stt"
+   ],
+   "version": "1.2.17",
+   "description": "Voice assistant (Recognize and recorder)",
+   "sanitized_name": "dmed-voice-assistant",
+   "publisher": {
+    "email": "frank.ku@origintechx.ai",
+    "username": "frank.ku"
+   },
+   "maintainers": [
+    {
+     "email": "frank.ku@origintechx.ai",
+     "username": "frank.ku"
+    }
+   ],
+   "license": "MIT",
+   "date": "2025-02-19T08:36:03.835Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/dmed-voice-assistant"
+   }
+  },
+  "score": {
+   "final": 308.39893,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 1154,
+   "weekly": 757
+  },
+  "dependents": "1",
+  "updated": "2026-12-18T16:21:10.395Z",
+  "searchScore": 276.3369,
+  "package": {
+   "name": "@broadreachalliance/q-assistant",
+   "keywords": [
+    "chat",
+    "voice-chat",
+    "react-chat",
+    "messaging-ui",
+    "q-assistant"
+   ],
+   "version": "0.0.90",
+   "description": "A React-based voice assistant",
+   "sanitized_name": "@broadreachalliance/q-assistant",
+   "publisher": {
+    "email": "sajith@broadreachalliance.com",
+    "actor": {
+     "name": "broadreachalliance",
+     "type": "user",
+     "email": "sajith@broadreachalliance.com"
+    },
+    "username": "broadreachalliance"
+   },
+   "maintainers": [
+    {
+     "email": "sajith@broadreachalliance.com",
+     "username": "broadreachalliance"
+    }
+   ],
+   "date": "2025-08-01T10:20:27.587Z",
+   "links": {
+    "homepage": "https://www.npmjs.com/package/@broadreachalliance/q-assistant",
+    "npm": "https://www.npmjs.com/package/@broadreachalliance/q-assistant"
+   }
+  },
+  "score": {
+   "final": 276.3369,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 926,
+   "weekly": 221
+  },
+  "dependents": 0,
+  "updated": "2026-12-16T02:41:09.922Z",
+  "searchScore": 274.1811,
+  "package": {
+   "name": "dsh-voice-assistant",
+   "keywords": [],
+   "version": "0.5.9",
+   "description": "Voice assistant plugin for dsh web: hands-free wake phrase, dictation, voice edit commands, and Chinese TTS.",
+   "sanitized_name": "dsh-voice-assistant",
+   "publisher": {
+    "email": "syh572268@gmail.com",
+    "username": "supersyh"
+   },
+   "maintainers": [
+    {
+     "email": "syh572268@gmail.com",
+     "username": "supersyh"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-09-02T01:25:13.401Z",
+   "links": {
+    "homepage": "https://github.com/supersyh-sss/dsh-voice-assistant#readme",
+    "repository": "git+https://github.com/supersyh-sss/dsh-voice-assistant.git",
+    "bugs": "https://github.com/supersyh-sss/dsh-voice-assistant/issues",
+    "npm": "https://www.npmjs.com/package/dsh-voice-assistant"
+   }
+  },
+  "score": {
+   "final": 274.1811,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 470,
+   "weekly": 221
+  },
+  "dependents": 0,
+  "updated": "2026-12-21T02:41:07.383Z",
+  "searchScore": 250.39906,
+  "package": {
+   "name": "deenex-voice",
+   "keywords": [],
+   "version": "1.0.32",
+   "description": "Voice assistant Deenex",
+   "sanitized_name": "deenex-voice",
+   "publisher": {
+    "email": "leandrorebequidev@gmail.com",
+    "username": "leandro.rebequi.dev"
+   },
+   "maintainers": [
+    {
+     "email": "leandrorebequidev@gmail.com",
+     "username": "leandro.rebequi.dev"
+    }
+   ],
+   "license": "MIT",
+   "date": "2025-02-02T18:31:40.041Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/deenex-voice"
+   }
+  },
+  "score": {
+   "final": 250.39906,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 221,
+   "weekly": 72
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T19:16:37.220Z",
+  "searchScore": 238.18518,
+  "package": {
+   "name": "pia",
+   "keywords": [],
+   "version": "0.1.2",
+   "description": "Voice assistant",
+   "sanitized_name": "pia",
+   "publisher": {
+    "email": "contact@pia.im",
+    "username": "benbucksch"
+   },
+   "maintainers": [
+    {
+     "email": "contact@pia.im",
+     "username": "benbucksch"
+    }
+   ],
+   "license": "AGPL-3.0",
+   "date": "2023-05-30T02:56:22.633Z",
+   "links": {
+    "homepage": "https://pia.im",
+    "repository": "git://github.com/benbucksch/pia.git",
+    "bugs": "https://github.com/benbucksch/pia/issues",
+    "npm": "https://www.npmjs.com/package/pia"
+   }
+  },
+  "score": {
+   "final": 238.18518,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 2108,
+   "weekly": 477
+  },
+  "dependents": 0,
+  "updated": "2026-12-16T11:48:50.208Z",
+  "searchScore": 237.08737,
+  "package": {
+   "name": "gts-chatbot-au_bank",
+   "keywords": [
+    "chatbot",
+    "react",
+    "ai",
+    "rag",
+    "voice",
+    "widget"
+   ],
+   "version": "1.0.9",
+   "description": "A plug-and-play AI chatbot widget with voice assistant support.",
+   "sanitized_name": "gts-chatbot-au_bank",
+   "publisher": {
+    "email": "anugrahmishra15@gmail.com",
+    "username": "anugrah17"
+   },
+   "maintainers": [
+    {
+     "email": "anugrahmishra15@gmail.com",
+     "username": "anugrah17"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-16T11:45:39.048Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/gts-chatbot-au_bank"
+   }
+  },
+  "score": {
+   "final": 237.08737,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 303,
+   "weekly": 187
+  },
+  "dependents": 0,
+  "updated": "2026-12-17T21:11:11.583Z",
+  "searchScore": 226.40755,
+  "package": {
+   "name": "react-native-voice-assistant",
+   "keywords": [],
+   "version": "1.2.5",
+   "description": "voice assistant for handling audio messages",
+   "sanitized_name": "react-native-voice-assistant",
+   "publisher": {
+    "email": "siva.nandhan@abrightlab.com",
+    "username": "sivanandhan"
+   },
+   "maintainers": [
+    {
+     "email": "siva.nandhan@abrightlab.com",
+     "username": "sivanandhan"
+    }
+   ],
+   "license": "ISC",
+   "date": "2024-12-05T12:08:51.073Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/react-native-voice-assistant"
+   }
+  },
+  "score": {
+   "final": 226.40755,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 193,
+   "weekly": 42
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T12:56:23.463Z",
+  "searchScore": 213.18787,
+  "package": {
+   "name": "npci-rn-voice-assistant",
+   "keywords": [
+    "react-native",
+    "ios",
+    "android"
+   ],
+   "version": "0.1.12",
+   "description": "this is a library by NPCI for the use case of voice assistant feature",
+   "sanitized_name": "npci-rn-voice-assistant",
+   "publisher": {
+    "email": "swara.team5@gmail.com",
+    "username": "swara-npci"
+   },
+   "maintainers": [
+    {
+     "email": "swara.team5@gmail.com",
+     "username": "swara-npci"
+    }
+   ],
+   "license": "MIT",
+   "date": "2024-02-14T06:19:32.445Z",
+   "links": {
+    "homepage": "https://git.npci.org.in/swara-package/frontend.git#readme",
+    "repository": "git+https://git.npci.org.in/swara-package/frontend.git.git",
+    "bugs": "https://git.npci.org.in/swara-package/frontend.git/issues",
+    "npm": "https://www.npmjs.com/package/npci-rn-voice-assistant"
+   }
+  },
+  "score": {
+   "final": 213.18787,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 385,
+   "weekly": 227
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T07:46:19.225Z",
+  "searchScore": 209.146,
+  "package": {
+   "name": "create-voice-ai",
+   "keywords": [],
+   "version": "0.0.7",
+   "description": "Quickly bootstrap an AI-voice assistant",
+   "sanitized_name": "create-voice-ai",
+   "publisher": {
+    "email": "charles.yu108@gmail.com",
+    "username": "charlesyu108"
+   },
+   "maintainers": [
+    {
+     "email": "charles.yu108@gmail.com",
+     "username": "charlesyu108"
+    }
+   ],
+   "license": "MIT",
+   "date": "2024-07-02T00:24:13.404Z",
+   "links": {
+    "homepage": "https://github.com/botany-labs/voice-ai-js-starter#readme",
+    "repository": "git+https://github.com/botany-labs/voice-ai-js-starter.git",
+    "bugs": "https://github.com/botany-labs/voice-ai-js-starter/issues",
+    "npm": "https://www.npmjs.com/package/create-voice-ai"
+   }
+  },
+  "score": {
+   "final": 209.146,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 21916,
+   "weekly": 5392
+  },
+  "dependents": 0,
+  "updated": "2026-12-17T16:51:06.710Z",
+  "searchScore": 203.40816,
+  "package": {
+   "name": "peertube-plugin-yaktube-ondemand",
+   "keywords": [
+    "peertube",
+    "peertube-plugin",
+    "ondemand",
+    "youtube",
+    "yt-dlp",
+    "recommendations",
+    "accessibility",
+    "a11y",
+    "screen-reader",
+    "sleep-timer",
+    "touch-gestures",
+    "voice-assistant",
+    "qr-transfer",
+    "fediverse",
+    "voice-search",
+    "speech-recognition",
+    "speech-to-text",
+    "clear-search"
+   ],
+   "version": "1.8.1",
+   "description": "Accessible On-Demand YouTube Import, Live Streams, Smart Recommendations, Sleep Timer, Touch Gestures, Voice Assistant & A11y Engine for PeerTube",
+   "sanitized_name": "peertube-plugin-yaktube-ondemand",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "d9bce9dc-34f2-4b1d-915c-23e785f5c29d",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "yakistir98@gmail.com",
+     "username": "yaknet"
+    }
+   ],
+   "license": "AGPL-3.0-or-later",
+   "date": "2026-12-10T16:46:12.954Z",
+   "links": {
+    "homepage": "https://yaktube.yakhub.com.tr",
+    "repository": "git+https://github.com/yakistir98/peertube-plugin-yaktube-ondemand.git",
+    "bugs": "https://github.com/yakistir98/peertube-plugin-yaktube-ondemand/issues",
+    "npm": "https://www.npmjs.com/package/peertube-plugin-yaktube-ondemand"
+   }
+  },
+  "score": {
+   "final": 203.40816,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 1405,
+   "weekly": 756
+  },
+  "dependents": "1",
+  "updated": "2026-12-18T00:26:09.202Z",
+  "searchScore": 197.42732,
+  "package": {
+   "name": "@m1kad0/hannah-proto",
+   "keywords": [],
+   "version": "5.6.0",
+   "description": "Generated TypeScript gRPC-js client stubs for the Hannah voice assistant proto schema",
+   "sanitized_name": "@m1kad0/hannah-proto",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "ecfd9bfe-1f93-4e9a-9179-0aa163c1ba37",
+     "id": "gitlab"
+    },
+    "username": "GitLab CI/CD"
+   },
+   "maintainers": [
+    {
+     "email": "leonie+npm@sgessinger.de",
+     "username": "m1kad0"
+    }
+   ],
+   "license": "UNLICENSED",
+   "date": "2026-11-05T23:59:07.588Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/@m1kad0/hannah-proto"
+   }
+  },
+  "score": {
+   "final": 197.42732,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 305,
+   "weekly": 166
+  },
+  "dependents": 0,
+  "updated": "2026-12-17T13:51:09.365Z",
+  "searchScore": 195.21931,
+  "package": {
+   "name": "@app-apopov/dsh-voice-assistant",
+   "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "voice",
+    "assistant",
+    "speech"
+   ],
+   "version": "0.1.0",
+   "description": "Voice assistant for DSH: a floating orb opens a full voice conversation with barge-in, local Russian speech recognition (GigaAM) and local Piper speech synthesis.",
+   "sanitized_name": "@app-apopov/dsh-voice-assistant",
+   "publisher": {
+    "email": "theelephant88@gmail.com",
+    "approver": {
+     "name": "ruelephant88",
+     "email": "theelephant88@gmail.com"
+    },
+    "username": "ruelephant88"
+   },
+   "maintainers": [
+    {
+     "email": "i@apopov.app",
+     "username": "ruelephant"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-11-01T02:48:16.081Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/@app-apopov/dsh-voice-assistant"
+   }
+  },
+  "score": {
+   "final": 195.21931,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 129,
+   "weekly": 103
+  },
+  "dependents": 0,
+  "updated": "2026-12-16T01:56:23.378Z",
+  "searchScore": 194.6662,
+  "package": {
+   "name": "create-voice-assistant",
+   "keywords": [
+    "voice-assistant",
+    "cli",
+    "scaffolder",
+    "livekit",
+    "ai",
+    "template",
+    "create"
+   ],
+   "version": "0.1.1",
+   "description": "CLI scaffolder for SmartPersonalAssistant — spin up a niche AI voice assistant in one command.",
+   "sanitized_name": "create-voice-assistant",
+   "publisher": {
+    "email": "miguebrito5@gmail.com",
+    "username": "absol3m"
+   },
+   "maintainers": [
+    {
+     "email": "miguebrito5@gmail.com",
+     "username": "absol3m"
+    }
+   ],
+   "license": "UNLICENSED",
+   "date": "2026-05-26T22:37:19.800Z",
+   "links": {
+    "homepage": "https://github.com/Makishima09/SmartPersonalAssistant#readme",
+    "repository": "git+https://github.com/Makishima09/SmartPersonalAssistant.git",
+    "bugs": "https://github.com/Makishima09/SmartPersonalAssistant/issues",
+    "npm": "https://www.npmjs.com/package/create-voice-assistant"
+   }
+  },
+  "score": {
+   "final": 194.6662,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 236,
+   "weekly": 114
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T18:06:16.086Z",
+  "searchScore": 191.12564,
+  "package": {
+   "name": "vcc-sdk",
+   "keywords": [
+    "voice-assistant",
+    "api",
+    "sdk",
+    "typescript",
+    "vcc",
+    "vapi"
+   ],
+   "version": "1.1.0",
+   "description": "TypeScript SDK for VCC Backend Voice Assistant API",
+   "sanitized_name": "vcc-sdk",
+   "publisher": {
+    "email": "wistler4u@gmail.com",
+    "username": "sistermagret"
+   },
+   "maintainers": [
+    {
+     "email": "wistler4u@gmail.com",
+     "username": "sistermagret"
+    }
+   ],
+   "license": "MIT",
+   "date": "2025-12-09T11:59:08.834Z",
+   "links": {
+    "homepage": "https://github.com/hexalabstech/vcc-backend#readme",
+    "repository": "git+https://github.com/hexalabstech/vcc-backend.git",
+    "bugs": "https://github.com/hexalabstech/vcc-backend/issues",
+    "npm": "https://www.npmjs.com/package/vcc-sdk"
+   }
+  },
+  "score": {
+   "final": 191.12564,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 820,
+   "weekly": 487
+  },
+  "dependents": 0,
+  "updated": "2026-12-16T23:26:19.416Z",
+  "searchScore": 189.22224,
+  "package": {
+   "name": "sinsintro-ai-assistant-dh",
+   "keywords": [
+    "voice",
+    "assistant",
+    "openai",
+    "react"
+   ],
+   "version": "1.8.3",
+   "description": "A single npm package providing a React-based voice assistant with OpenAI function-calling, purely client-side.",
+   "sanitized_name": "sinsintro-ai-assistant-dh",
+   "publisher": {
+    "email": "sinsintro@gmail.com",
+    "username": "sinsintro"
+   },
+   "maintainers": [
+    {
+     "email": "sinsintro@gmail.com",
+     "username": "sinsintro"
+    }
+   ],
+   "license": "MIT",
+   "date": "2025-05-27T08:50:58.458Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/sinsintro-ai-assistant-dh"
+   }
+  },
+  "score": {
+   "final": 189.22224,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 2642,
+   "weekly": 668
+  },
+  "dependents": 0,
+  "updated": "2026-12-20T22:16:08.652Z",
+  "searchScore": 188.47238,
+  "package": {
+   "name": "iobroker.hannah",
+   "keywords": [
+    "hannah",
+    "gRPC",
+    "voice assistant",
+    "ioBroker"
+   ],
+   "version": "1.10.1",
+   "description": "Connects ioBroker to Hannah voice assistant via bidirectional gRPC — streams device states, presence and commands in real time.",
+   "sanitized_name": "iobroker-hannah",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "78bd7777-7b60-4a83-a038-49a20401c6b2",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "dogafox@gmail.com",
+     "username": "bluefox"
+    },
+    {
+     "email": "leonie+npm@sgessinger.de",
+     "username": "m1kad0"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-11-29T22:04:05.999Z",
+   "links": {
+    "homepage": "https://github.com/NurPech/ioBroker.hannah",
+    "repository": "git+https://github.com/NurPech/ioBroker.hannah.git",
+    "bugs": "https://github.com/NurPech/ioBroker.hannah/issues",
+    "npm": "https://www.npmjs.com/package/iobroker.hannah"
+   }
+  },
+  "score": {
+   "final": 188.47238,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 175,
+   "weekly": 68
+  },
+  "dependents": 0,
+  "updated": "2026-12-17T08:41:29.897Z",
+  "searchScore": 188.2963,
+  "package": {
+   "name": "voicegpt-assistant",
+   "keywords": [],
+   "version": "1.0.7",
+   "description": "A voice assistant for GPT.",
+   "sanitized_name": "voicegpt-assistant",
+   "publisher": {
+    "email": "lamiaadev@gmail.com",
+    "username": "lamiaagebriel"
+   },
+   "maintainers": [
+    {
+     "email": "lamiaadev@gmail.com",
+     "username": "lamiaagebriel"
+    }
+   ],
+   "license": "MIT",
+   "date": "2024-10-24T20:36:33.689Z",
+   "links": {
+    "homepage": "https://github.com/lamiaagebriel/voicegpt-assistant#readme",
+    "repository": "git+https://github.com/lamiaagebriel/voicegpt-assistant.git",
+    "bugs": "https://github.com/lamiaagebriel/voicegpt-assistant/issues",
+    "npm": "https://www.npmjs.com/package/voicegpt-assistant"
+   }
+  },
+  "score": {
+   "final": 188.2963,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 590,
+   "weekly": 306
+  },
+  "dependents": 0,
+  "updated": "2026-12-16T02:21:23.085Z",
+  "searchScore": 187.87526,
+  "package": {
+   "name": "@slanglabs/slang-retail-assistant",
+   "keywords": [
+    "web",
+    "slang",
+    "voice",
+    "assistant",
+    "voice",
+    "wrapper"
+   ],
+   "version": "8.6.13",
+   "description": "Slang Voice Assistant for E-commerce apps.",
+   "sanitized_name": "@slanglabs/slang-retail-assistant",
+   "publisher": {
+    "email": "mihir@slanglabs.in",
+    "username": "msrivastava574"
+   },
+   "maintainers": [
+    {
+     "email": "ashrita@slanglabs.in",
+     "username": "ashrita"
+    },
+    {
+     "email": "harsh@slanglabs.in",
+     "username": "harsh_slang"
+    },
+    {
+     "email": "mihir@slanglabs.in",
+     "username": "msrivastava574"
+    },
+    {
+     "email": "devops@slanglabs.in",
+     "username": "slanglabs.in"
+    },
+    {
+     "email": "thakur@slanglabs.in",
+     "username": "thakur_slanglabs"
+    },
+    {
+     "email": "ritinkar@slanglabs.in",
+     "username": "ritinkar-slang"
+    },
+    {
+     "email": "vishal@slanglabs.in",
+     "username": "vishal_slang_labs"
+    },
+    {
+     "email": "mohsin@slanglabs.in",
+     "username": "immohsin"
+    }
+   ],
+   "license": "Private",
+   "date": "2023-12-08T06:51:57.082Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/@slanglabs/slang-retail-assistant"
+   }
+  },
+  "score": {
+   "final": 187.87526,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 70,
+   "weekly": 27
+  },
+  "dependents": 0,
+  "updated": "2026-12-21T21:01:31.336Z",
+  "searchScore": 185.99133,
+  "package": {
+   "name": "@boyeep/nextjs-python-voice-assistant-kit",
+   "keywords": [
+    "boyeep",
+    "starter",
+    "scaffold",
+    "template"
+   ],
+   "version": "0.3.0",
+   "description": "Next.js and Python realtime voice assistant starter.",
+   "sanitized_name": "@boyeep/nextjs-python-voice-assistant-kit",
+   "publisher": {
+    "email": "boy.sb.aritonang@gmail.com",
+    "username": "boyeep"
+   },
+   "maintainers": [
+    {
+     "email": "boy.sb.aritonang@gmail.com",
+     "username": "boyeep"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-08-24T18:05:11.680Z",
+   "links": {
+    "homepage": "https://github.com/Boyeep/nextjs-python-voice-assistant-kit#readme",
+    "repository": "git+https://github.com/Boyeep/nextjs-python-voice-assistant-kit.git",
+    "bugs": "https://github.com/Boyeep/nextjs-python-voice-assistant-kit/issues",
+    "npm": "https://www.npmjs.com/package/@boyeep/nextjs-python-voice-assistant-kit"
+   }
+  },
+  "score": {
+   "final": 185.99133,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 99,
+   "weekly": 29
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T11:51:26.931Z",
+  "searchScore": 184.98038,
+  "package": {
+   "name": "kanari-voice-ai",
+   "keywords": [],
+   "version": "1.0.2",
+   "description": "kanari voice assistant package",
+   "sanitized_name": "kanari-voice-ai",
+   "publisher": {
+    "email": "manu.r@sakhaglobal.com",
+    "username": "manur"
+   },
+   "maintainers": [
+    {
+     "email": "manu.r@sakhaglobal.com",
+     "username": "manur"
+    }
+   ],
+   "license": "ISC",
+   "date": "2024-06-13T05:19:08.176Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/kanari-voice-ai"
+   }
+  },
+  "score": {
+   "final": 184.98038,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 64,
+   "weekly": 30
+  },
+  "dependents": 0,
+  "updated": "2026-12-17T20:26:08.805Z",
+  "searchScore": 180.96715,
+  "package": {
+   "name": "@jeyaprakash120690/ai-voice-assistant",
+   "keywords": [],
+   "version": "0.1.3",
+   "description": "Drop-in floating voice assistant for React/Next.js",
+   "sanitized_name": "@jeyaprakash120690/ai-voice-assistant",
+   "publisher": {
+    "email": "jeyaprakash120690@gmail.com",
+    "username": "jeyaprakash120690"
+   },
+   "maintainers": [
+    {
+     "email": "jeyaprakash120690@gmail.com",
+     "username": "jeyaprakash120690"
+    }
+   ],
+   "license": "MIT",
+   "date": "2025-08-21T14:43:07.136Z",
+   "links": {
+    "repository": "https://example.com/your/repo.git",
+    "npm": "https://www.npmjs.com/package/@jeyaprakash120690/ai-voice-assistant"
+   }
+  },
+  "score": {
+   "final": 180.96715,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 511,
+   "weekly": 511
+  },
+  "dependents": 0,
+  "updated": "2026-12-19T10:06:12.680Z",
+  "searchScore": 179.16884,
+  "package": {
+   "name": "@duan-bi-hua-mo/dsh-voice-assistant",
+   "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "voice",
+    "speech",
+    "asr",
+    "tts",
+    "wake-word",
+    "windows"
+   ],
+   "version": "0.1.1",
+   "description": "Wake-word desktop voice assistant for DeepSeek Harness (Windows): local SenseVoice speech recognition, spoken-text cleanup, neural read-aloud, hands-free app launching and music playback.",
+   "sanitized_name": "@duan-bi-hua-mo/dsh-voice-assistant",
+   "publisher": {
+    "email": "zhanghairui2022@163.com",
+    "approver": {
+     "name": "duan-bi-hua-mo",
+     "email": "zhanghairui2022@163.com"
+    },
+    "username": "duan-bi-hua-mo"
+   },
+   "maintainers": [
+    {
+     "email": "zhanghairui2022@163.com",
+     "username": "duan-bi-hua-mo"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-12T10:02:08.302Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/@duan-bi-hua-mo/dsh-voice-assistant"
+   }
+  },
+  "score": {
+   "final": 179.16884,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 148,
+   "weekly": 77
+  },
+  "dependents": 0,
+  "updated": "2026-12-17T06:36:27.636Z",
+  "searchScore": 178.8764,
+  "package": {
+   "name": "slang-pharmacy-assistant",
+   "keywords": [
+    "react-native",
+    "slang",
+    "voice",
+    "assistant",
+    "voice",
+    "wrapper"
+   ],
+   "version": "1.0.11",
+   "description": "Slang Voice Assistant for Pharmacy apps.",
+   "sanitized_name": "slang-pharmacy-assistant",
+   "publisher": {
+    "email": "ritinkar@slanglabs.in",
+    "username": "ritinkar-slang"
+   },
+   "maintainers": [
+    {
+     "email": "ritinkar@slanglabs.in",
+     "username": "ritinkar-slang"
+    }
+   ],
+   "license": "MIT",
+   "date": "2020-06-26T18:36:40.758Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/slang-pharmacy-assistant"
+   }
+  },
+  "score": {
+   "final": 178.8764,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ }
+]

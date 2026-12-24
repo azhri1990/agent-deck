@@ -1,0 +1,193 @@
+### code-editor (30)
+- lapce/lapce | 39265 | Lightning-fast and Powerful Code Editor written in Rust
+- CodeEditApp/CodeEdit | 23163 | 📝 CodeEdit App for macOS – Elevate your code editing experience. Open 
+- JetBrains/intellij-community | 20818 | IntelliJ IDEA & IntelliJ Platform
+- l0ng-ai/openidea | 16395 | The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool wi
+- iggredible/Learn-Vim | 15387 | Learning Vim and Vimscript doesn't have to be hard. This is the guide 
+- crynta/terax-ai | 9532 | Lightweight (7MB) terminal-first agentic development environment
+- Acode-Foundation/Acode | 8300 | Acode - powerful text/code editor for android/ios
+- lite-xl/lite-xl | 6624 | A lightweight text editor written in Lua
+- prasathmani/tinyfilemanager | 6040 | Single-file PHP file manager, browser and manage your files efficientl
+- securingsincity/react-ace | 4203 | React Ace Component
+### ide (57)
+- florinpop17/app-ideas | 98953 | A Collection of application ideas which can be used to improve your co
+- Alishahryar1/free-claude-code | 81404 | Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 o
+- coder/code-server | 80137 | VS Code in the browser
+- cline/cline | 72273 | Autonomous coding agent as an SDK, IDE extension, or CLI assistant.
+- code-yeongyu/oh-my-openagent | 71624 | OmO: Just type "mass ulw" keyword with your prompt. Now you are the ma
+- usebruno/bruno | 48945 | Opensource IDE For Exploring and Testing API's (lightweight alternativ
+- can1357/oh-my-pi | 41809 | ⌥ Coding agent with the IDE wired in. Built by Stencil Labs.
+- VSCodium/vscodium | 34595 | binary releases of VS Code without MS branding/telemetry/licensing
+- TabbyML/tabby | 33920 | Self-hosted AI coding assistant
+- oraios/serena | 32458 | A powerful MCP toolkit for coding, providing semantic retrieval and ed
+### terminal (45)
+- stablyai/orca | 204799 | Orca lets you run a fleet of bots with your own subscription (e.g. Cla
+- ohmyzsh/ohmyzsh | 191503 | 🙃 A delightful, community-driven framework for managing your zsh confi
+- microsoft/terminal | 105737 | The new Windows Terminal and the original Windows console host, all in
+- jesseduffield/lazygit | 84614 | simple terminal UI for git commands
+- Eugeny/tabby | 75944 | A terminal for a more modern age
+- termux/termux-app | 67661 | Termux - a terminal emulator application for Android OS extendible by 
+- alacritty/alacritty | 66611 | A cross-platform, OpenGL terminal emulator.
+- warpdotdev/warp | 66398 | Warp is an agentic development environment, born out of the terminal.
+- tldr-pages/tldr | 64500 | Collaborative cheatsheets for console commands 📚.
+- sharkdp/bat | 61950 | A cat(1) clone with wings.
+### terminal-emulator (30)
+- wezterm/wezterm | 30039 | A GPU-accelerated cross-platform terminal emulator and multiplexer wri
+- binaricat/Netcatty | 8133 | SSH workspace, SFTP, and terminals in one
+- raphamorim/rio | 7839 | A hardware-accelerated GPU terminal emulator focusing to run in deskto
+- Gaurav-Gosain/tuios | 7029 | A terminal window manager that knows what your agents are doing. Tilin
+- tw93/Kaku | 6322 | A fast, AI-friendly Mac terminal.
+- Guake/guake | 4668 | Drop-down terminal for GNOME
+- Kuddev/pebrel | 4155 | A fast, GPU-accelerated cross-platform terminal, SSH workspace, and na
+- orhun/ratty | 3361 | A GPU-rendered terminal emulator with inline 3D graphics 🐀🧀 
+- mskyaxl/wsl-terminal | 3124 | Terminal emulator for Windows Subsystem for Linux (WSL)
+- liamg/darktile | 3081 | :waning_crescent_moon: Darktile is an experimental/abandoned GPU rende
+### web-terminal (30)
+- jcubic/jquery.terminal | 3242 | jQuery Terminal Emulator - JavaScript library for creating web-based t
+- ovis-sh/ovis | 2469 | Your coding agents, on desktop, phone and browser. Chat with Claude Co
+- liyupi/yuindex | 2112 | 程序员鱼皮编程导航原创全栈项目，一款极客范儿的命令行浏览器主页与开源 Web 终端组件（Geek Browser Startpage & W
+- m4tt72/terminal | 1571 | Terminal style website
+- ixrjog/opscloud4 | 1384 | 云上运维
+- allswebtech/hoprig | 1181 | Hoprig sets up and keeps Claude Code and OpenCode on any computer or s
+- GMSSH/GMSSH | 841 | No Panel to Install. Just SSH. Visual Linux server desktop over SSH wi
+- xichan96/dinotty | 742 | Multi-device terminal server for AI coding agents. Server-side VTE, se
+- jeroenpeeters/docker-ssh | 654 | SSH Server for Docker containers  ~ Because every container should be 
+- MarketingPipeline/Termino.js | 645 | Create a web based terminal on any website - great for games, animatio
+### tui (30)
+- code-yeongyu/oh-my-openagent | 71624 | OmO: Just type "mass ulw" keyword with your prompt. Now you are the ma
+- Textualize/rich | 58141 | Rich is a Python library for rich text and beautiful formatting in the
+- herdrdev/herdr | 56210 | the runtime your coding agents live on
+- wagoodman/dive | 54829 | A tool for exploring each layer in a docker image
+- charmbracelet/bubbletea | 46213 | A powerful little TUI framework 🏗
+- sxyazi/yazi | 44255 | 💥 Blazing fast terminal file manager written in Rust, based on async I
+- can1357/oh-my-pi | 41809 | ⌥ Coding agent with the IDE wired in. Built by Stencil Labs.
+- codewhale-hq/Codewhale | 41313 | Open-source Rust coding agent for terminal, web, and desktop. Any mode
+- Textualize/textual | 37946 | The lean application framework for Python.  Build sophisticated user i
+- esengine/DeepSeek-Reasonix | 35908 | A reliable coding agent for complex software engineering tasks.
+### text-editor (30)
+- neovim/neovim | 104540 | Vim-fork focused on extensibility and usability
+- zed-industries/zed | 97415 | Code at the speed of thought – Zed is a high-performance, multiplayer 
+- helix-editor/helix | 47375 | A post-modern modal text editor.
+- vim/vim | 41489 | The official Vim repository
+- lapce/lapce | 39265 | Lightning-fast and Powerful Code Editor written in Rust
+- ianstormtaylor/slate | 31761 | A completely customizable framework for building rich text editors. (C
+- micro-editor/micro | 30138 | A modern and intuitive terminal-based text editor
+- basecamp/trix | 20025 | A rich text editor for everyday writing
+- limetext/lime | 15281 | Open source API-compatible alternative to the text editor Sublime Text
+- microsoft/edit | 14886 | We all edit.
+### fdroid
+- com.scariflabs.horus | agent
+- com.termoneplus | terminal
+- com.vermont.possin | terminal
+- net.taler.merchantpos | terminal
+- com.termux.styling | terminal
+- com.foxdebug.acode | terminal
+- com.termux | terminal
+- com.termux.window | terminal
+- fr.jnda.android.flashalert | terminal
+- com.rk.terminal | terminal
+- com.inspiredandroid.linuxcommandbibliotheca | terminal
+- io.paperterm.app | terminal
+- com.terminator.app | terminal
+- com.thothterm.ubuntu | terminal
+- com.jarves.mh | terminal
+- com.thothterm.arch | terminal
+- com.devwithzachary.completelinuxinstaller | terminal
+- com.yugahashimoto.andcode | terminal
+- com.termux.gui | terminal
+- com.thothterm.debian | terminal
+- io.github.devhyper.openvideoeditor | editor
+- com.trianguloy.clipboardeditor | editor
+- org.thayyil.ringdroid | editor
+- org.billthefarmer.editor | editor
+- org.exbin.bined.editor.android | editor
+- com.burhanrashid52.photoediting | editor
+- eu.artectrex.bunny | editor
+- com.nathaniel.motus.umlclasseditor | editor
+- tech.brianrayburn.csv_editor | editor
+- io.github.jqssun.maceditor | editor
+- com.kompact | editor
+- org.segin.ttleditor | editor
+- com.kanedias.vanilla.audiotag | editor
+- de.blau.android | editor
+- org.godotengine.editor.v3 | editor
+- com.adeeteya.markdown_editor | editor
+- com.rk.xededitor | editor
+- de.markusfisch.android.shadereditor | editor
+- com.cg.lrceditor | editor
+- com.apk.editor | editor
+### npm
+- @battlefieldduck/xterm-svelte | A SvelteKit wrapper for Xterm.js, enabling terminal embeddin
+- @codingame/monaco-vscode-xterm-addons-common | VSCode public API plugged on the monaco editor - common pack
+- @codingame/monaco-vscode-xterm-common | VSCode public API plugged on the monaco editor - common pack
+- @electerm/xterm | xterm.js fork used by electerm — full xterm terminal, in you
+- @plannotator/webtui | Importable Xterm terminal sessions for coding agents with a 
+- @xterm/headless | A headless terminal component that runs in Node.js
+- @xterm/xterm | Full xterm terminal, in your browser
+- @ylzcc/xterm | ```ts     import Xterm from '@ylzcc/xterm';
+- ansi-256-colors | 256 xterm color codes
+- antsy | draw full-color (xterm-256) ansi graphics into a buffer
+- blessed-xterm | XTerm Widget for Blessed Curses Environment
+- sshx-xterm | Full xterm terminal, in your browser (forked for sshx)
+- vscode-xterm | Full xterm terminal, in your browser
+- x256 | find the nearest xterm 256 color index for an rgb
+- xterm-addon-search-bar | [![Build Status](https://github.com/yinshuxun/xterm-addon-se
+- xterm-colors | xterm 256 color palette
+- xterm-react | React component wrapper for xterm
+- xterm-readline | xterm-js readline addon
+- xterm-style | xterm样式
+- xterm-wasm-parts | Temporary project for xterm wasm parts.
+- @xterm-stack/client-redux | Redux for Xterm
+- @xterm/addon-fit | An addon for [xterm.js](https://github.com/xtermjs/xterm.js)
+- @xterm-stack/graphql-schema | Xterm-Stack Schema Module
+- @termless/xtermjs | xterm.js backend for termless — headless terminal emulation 
+- xterm-ex | Full xterm terminal, in your browser
+- node-pty | Fork pseudoterminals in Node.JS
+- @lydell/node-pty | Smaller distribution of node-pty.
+- @lydell/node-pty-linux-x64 | The node-pty package, stripped down only for linux-x64.
+- @lydell/node-pty-darwin-arm64 | The node-pty package, stripped down only for darwin-arm64.
+- @lydell/node-pty-win32-arm64 | The node-pty package, stripped down only for win32-arm64.
+- @lydell/node-pty-win32-x64 | The node-pty package, stripped down only for win32-x64.
+- @lydell/node-pty-linux-arm64 | The node-pty package, stripped down only for linux-arm64.
+- @lydell/node-pty-darwin-x64 | The node-pty package, stripped down only for darwin-x64.
+- @rivet-dev/agentos-node-pty | AgentOS-backed node-pty compatibility layer
+- @xiaobaidadada/node-pty-prebuilt | node-pty for prebuilt 使用预构建
+- @mmmbuto/node-pty-android-arm64 | Android/Termux-only fork of node-pty for ARM64 (bionic)
+- @terminus-term/node-pty | A Temporary Fork of node-pty
+- @eduardo191labs/lydell-node-pty | Smaller distribution of node-pty.
+- @qwqo/node-pty | Cross-platform prebuilt distribution of microsoft/node-pty
+- node-pty-prebuilt | A parallel fork of node-pty providing prebuilt packages for 
+- @qwqo/node-pty-win32-arm64 | Cross-platform prebuilt distribution of microsoft/node-pty
+- @qwqo/node-pty-win32-x64 | Cross-platform prebuilt distribution of microsoft/node-pty
+- @qwqo/node-pty-linux-x64-glibc | Cross-platform prebuilt distribution of microsoft/node-pty
+- node-pty-win | Windows prebuilt for node-pty
+- @wanderxuhq/anther-node-pty | Windows-only node-pty loader for anther
+- @qwqo/node-pty-linux-x64-musl | Cross-platform prebuilt distribution of microsoft/node-pty
+- @qwqo/node-pty-linux-arm64-musl | Cross-platform prebuilt distribution of microsoft/node-pty
+- @qwqo/node-pty-linux-arm64-glibc | Cross-platform prebuilt distribution of microsoft/node-pty
+- @qwqo/node-pty-android-arm64 | Cross-platform prebuilt distribution of microsoft/node-pty
+- web-terminal | Web-Terminal is a terminal server that provides remote CLI v
+- @cplieger/web-terminal-ui | Reference touch-first browser UI for @cplieger/web-terminal-
+- gritty | Web terminal emulator
+- @flinbein/pappai-web | The pappai workspace and web terminal
+- @cliz/web-terminal | Online web terminal in one command
+- jq-console | Feature complete web terminal
+- @ably/react-web-cli | React component for embedding the Ably CLI in a web terminal
+- @dadigua/web-terminal | Web Terminal：共享 PTY、图片与文本附件、文件预览及 VS Code 客户端
+- @ghostty-web/demo | Cross-platform demo server for ghostty-web terminal emulator
+- web-terminal-addon | web-terminal for easy express integration
+- @aion0/forge | Unified AI workflow platform — multi-model task orchestratio
+- @linxin666/dsh-ssh | Remote SSH operations for the dsh web GUI: host config store
+- pm2-gui | An elegant web & terminal interface for Unitech/PM2.
+- nterminal | Self-hosted web terminal and browser workspace for real shel
+- @freestyle-sh/with-web-terminal | Web terminal for freestyle sandboxes
+- webtun | Self-hosted web terminal with Cloudflare Tunnel, file explor
+- mobitty | Mobile-friendly web terminal
+- @lijuneleven/easy-terminal | Local web terminal with Feishu remote session control.
+- mkterm-cli | Local Web Terminal
+- @web-terminal/terminal | Embeddable web terminal component
+- vue-web-terminal | A beautiful web-side command line window plugin (native simu
+- termbeam | Beam your terminal to any device — mobile-optimized web term
+- @cplieger/web-terminal-engine | Browser terminal engine: VT500 screen buffer, DOM renderer, 
+- @tickerall/web-terminal | The TickerAll web terminal — chart any symbol and trade live
+- create-claude-terminal | Set up Claude Web Terminal — access Claude Code from anywher

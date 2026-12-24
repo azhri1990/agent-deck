@@ -1,0 +1,6 @@
+{
+ "default_model": "",
+ "local_model": "qwen2.5-coder:3b",
+ "max_tokens": "512",
+ "system_prompt": ""
+}

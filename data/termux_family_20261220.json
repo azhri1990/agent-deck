@@ -1,0 +1,51 @@
+{
+ "generated": "2026-12-20T21:32:07+08:00",
+ "scope": "Termux family + Aurora Store on F-Droid main (round-2 probe); IzzyOnDroid cross-check attempted",
+ "apps": [
+  {
+   "package": "com.termux",
+   "name": "Termux",
+   "license": "NOASSERTION (repo)",
+   "repo": "https://github.com/termux/termux-app",
+   "f-droid": "https://f-droid.org/packages/com.termux/",
+   "latest": "0.119.0-beta.3",
+   "note": "Terminal emulator + Linux env; the runtime this app and the agent work on"
+  },
+  {
+   "package": "com.termux.api",
+   "name": "Termux:API",
+   "license": "NOASSERTION (repo)",
+   "repo": "https://github.com/termux/termux-api",
+   "f-droid": "https://f-droid.org/packages/com.termux.api/",
+   "latest": "0.54.1",
+   "note": "Termux add-on: camera, clipboard, SMS, sensors, notifications"
+  },
+  {
+   "package": "com.termux.boot",
+   "name": "Termux:Boot",
+   "license": "NOASSERTION (repo)",
+   "repo": "https://github.com/termux/termux-boot",
+   "f-droid": "https://f-droid.org/packages/com.termux.boot/",
+   "latest": "0.8.1",
+   "note": "Runs ~/.termux/boot scripts on device start"
+  },
+  {
+   "package": "com.termux.widget",
+   "name": "Termux:Widget",
+   "license": "NOASSERTION (repo)",
+   "repo": "https://github.com/termux/termux-widget",
+   "f-droid": "https://f-droid.org/packages/com.termux.widget/",
+   "latest": "0.15.0",
+   "note": "Home-screen shortcuts for Termux scripts"
+  },
+  {
+   "package": "com.aurora.store",
+   "name": "Aurora Store",
+   "license": "GPL-3.0",
+   "repo": "https://github.com/AuroraOSS/AuroraStore",
+   "f-droid": "https://f-droid.org/packages/com.aurora.store/",
+   "latest": "4.8.5",
+   "note": "Open-source Google Play client (no login) for app updates"
+  }
+ ]
+}

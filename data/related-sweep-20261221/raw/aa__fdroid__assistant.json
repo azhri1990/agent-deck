@@ -1,0 +1,62 @@
+[
+ {
+  "package": "fr.mgth.drillpress"
+ },
+ {
+  "package": "cc.sovellus.vrcaa"
+ },
+ {
+  "package": "ru.henridellal.fsassist"
+ },
+ {
+  "package": "de.paradox.screenshotassistant"
+ },
+ {
+  "package": "com.adiamas.umpireassistant"
+ },
+ {
+  "package": "com.github.gschwind.fiddle_assistant"
+ },
+ {
+  "package": "com.vladrip.drgassistant"
+ },
+ {
+  "package": "io.homeassistant.companion.android.minimal"
+ },
+ {
+  "package": "ca.rmen.android.poetassistant"
+ },
+ {
+  "package": "sh.ftp.rocketninelabs.meditationassistant.opensource"
+ },
+ {
+  "package": "uk.ac.swansea.eduroamcat"
+ },
+ {
+  "package": "org.kde.ktrip"
+ },
+ {
+  "package": "com.collotsspot.ensemble"
+ },
+ {
+  "package": "com.github.db1996.taskerha"
+ },
+ {
+  "package": "org.stypox.dicio"
+ },
+ {
+  "package": "app.scrubby.scrubby"
+ },
+ {
+  "package": "org.kvj.habtproxy.fdroid.release"
+ },
+ {
+  "package": "net.asksakis.massdroidv2.tv"
+ },
+ {
+  "package": "home.wyoming_android_tts.indigane"
+ },
+ {
+  "package": "me.proton.android.lumo"
+ }
+]

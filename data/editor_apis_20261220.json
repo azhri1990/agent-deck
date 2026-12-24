@@ -1,0 +1,69 @@
+{
+ "generated": "2026-12-20T21:30:34+08:00",
+ "scope": "all-open-source editor/text apps on F-Droid main repo + IzzyOnDroid cross-check",
+ "editors": [
+  {
+   "package": "com.foxdebug.acode",
+   "name": "Acode IDE: Terminal & AI Code",
+   "license": "MIT",
+   "repo": "https://github.com/deadlyjack/Acode",
+   "f-droid": "https://f-droid.org/packages/com.foxdebug.acode/",
+   "latest": "1.13.8",
+   "note": "Code editor + web IDE, terminal, Git/SSH, AI tools; F-Droid build matches source"
+  },
+  {
+   "package": "com.blacksquircle.ui",
+   "name": "Squircle CE",
+   "license": "Apache-2.0",
+   "repo": "https://github.com/massivemadness/Squircle-CE",
+   "f-droid": "https://f-droid.org/packages/com.blacksquircle.ui/",
+   "latest": "2025.1.3",
+   "note": "Fast multi-language editor + file manager, SFTP/FTP/Git, 30+ languages"
+  },
+  {
+   "package": "com.rk.xededitor",
+   "name": "Xed Editor",
+   "license": "GPL-3.0",
+   "repo": "https://github.com/Xed-Editor/Xed-Editor",
+   "f-droid": "https://f-droid.org/packages/com.rk.xededitor/",
+   "latest": "3.4.5",
+   "note": "Advanced text/code editor, F-Droid 3.4.5"
+  },
+  {
+   "package": "net.gsantner.markor",
+   "name": "Markor",
+   "license": "NOASSERTION (repo)",
+   "repo": "https://github.com/gsantner/markor",
+   "f-droid": "https://f-droid.org/packages/net.gsantner.markor/",
+   "latest": "2026.10.0",
+   "note": "Markdown/text notebook, sync, task planner; 6.6k stars"
+  },
+  {
+   "package": "com.adeeteya.markdown_editor",
+   "name": "Markdown Editor",
+   "license": "MIT",
+   "repo": "https://github.com/adeeteya/FlutterMarkdownEditor",
+   "f-droid": "https://f-droid.org/packages/com.adeeteya.markdown_editor/",
+   "latest": "2.1.0",
+   "note": "Flutter markdown editor for .md files"
+  },
+  {
+   "package": "com.wbrawner.simplemarkdown.free",
+   "name": "SimpleMarkdown",
+   "license": "Apache-2.0",
+   "repo": "https://github.com/sponsors/wbrawner",
+   "f-droid": "https://f-droid.org/packages/com.wbrawner.simplemarkdown.free/",
+   "latest": "2026.10-free",
+   "note": "Quick markdown editor/share"
+  },
+  {
+   "package": "org.billthefarmer.notes",
+   "name": "Notes (billthefarmer)",
+   "license": "GPL-3.0",
+   "repo": "https://github.com/billthefarmer/notes",
+   "f-droid": "https://f-droid.org/packages/org.billthefarmer.notes/",
+   "latest": "1.42",
+   "note": "Markdown notebook with encryption/export"
+  }
+ ]
+}

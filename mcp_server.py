@@ -14,12 +14,77 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-BASE = os.environ.get("AGENT_DECK_URL", "http://127.0.0.1:8099")
+HERE = os.path.dirname(os.path.abspath(__file__))
+REGISTRY = os.path.join(HERE, "data", "endpoints.json")
+DEFAULT_URL = "http://127.0.0.1:8099"
+
+
+def _pid_alive(pid):
+    try:
+        os.kill(int(pid), 0)
+        return True
+    except Exception:  # noqa: BLE001 - any failure means "not provably alive"
+        return False
+
+
+def load_endpoints(path=None, alive=None):
+    """Live Agent Deck endpoints from the registry (entries with dead pids dropped).
+
+    Read fresh on every request: the server's port is per-process, so a client
+    must never cache it.
+    """
+    alive = _pid_alive if alive is None else alive
+    try:
+        with open(path or REGISTRY, encoding="utf-8") as fh:
+            entries = json.load(fh)
+    except Exception:  # noqa: BLE001 - no registry yet is a normal state
+        return []
+    out = []
+    for e in entries if isinstance(entries, list) else []:
+        if not isinstance(e, dict) or not e.get("url"):
+            continue
+        if e.get("pid") and not alive(e["pid"]):
+            continue
+        out.append(e)
+    return out
+
+
+def _match_len(workspace, cwd):
+    ws = os.path.normpath(workspace or "")
+    cur = os.path.normpath(cwd or "")
+    if not ws or not cur or ws == "." or cur == ".":
+        return 0
+    if cur == ws:
+        return len(ws) + 1
+    return len(ws) if cur.startswith(ws + os.sep) else 0
+
+
+def resolve_base(entries=None, cwd=None, env_url=None):
+    """Pick the live endpoint for this client.
+
+    Order: the endpoint whose workspace contains the client's cwd (longest
+    prefix wins), else the most recently updated one, else AGENT_DECK_URL,
+    else the default. Never cached across requests.
+    """
+    entries = load_endpoints() if entries is None else entries
+    cwd = os.getcwd() if cwd is None else cwd
+    env_url = (os.environ.get("AGENT_DECK_URL") if env_url is None else env_url) or ""
+    best, best_score = None, 0
+    for e in entries:
+        score = _match_len(e.get("workspace"), cwd)
+        if score > best_score:
+            best, best_score = e, score
+    if best:
+        return best["url"]
+    if entries:
+        return sorted(entries, key=lambda e: str(e.get("updated_at") or ""))[-1]["url"]
+    return env_url or DEFAULT_URL
 
 
 def call(method, path, payload=None, timeout=120):
+    base = resolve_base()  # per request: the endpoint can move between calls
     data = json.dumps(payload).encode() if payload is not None else None
-    req = urllib.request.Request(BASE + path, data=data, method=method,
+    req = urllib.request.Request(base + path, data=data, method=method,
                                  headers={"Content-Type": "application/json"})
     try:
         with urllib.request.urlopen(req, timeout=timeout) as resp:
@@ -54,6 +119,15 @@ TOOLS = [
      {"host": {"type": "string"}, "direction": {"type": "string", "enum": ["push", "pull"]},
       "local": {"type": "string", "description": "path inside the workspace"}, "remote": {"type": "string", "description": "path on the remote host"}},
      ["host", "local", "remote"]),
+    ("deck_memory_blocks", "Read or write the companion's persistent memory blocks (letta-style labeled memory sections).",
+     {"action": {"type": "string", "enum": ["list", "get", "set", "delete"], "description": "default list"},
+      "label": {"type": "string", "description": "block label slug (e.g. user, project, persona)"},
+      "value": {"type": "string", "description": "new block content for set (max 4000 chars)"}}, ["action"]),
+    ("deck_session_memory", "Search or add companion session memories (append-only notes about what happened in a session).",
+     {"action": {"type": "string", "enum": ["search", "remember"], "description": "default search"},
+      "q": {"type": "string", "description": "search text (search)"},
+      "session_id": {"type": "string"}, "title": {"type": "string"},
+      "detail": {"type": "string", "description": "max 2000 chars"}}, ["action"]),
     ("deck_oc_get", "GET a path from the local OpenCode server through Agent Deck (e.g. /api/info).",
      {"path": {"type": "string", "description": "path starting with /api/"}}, ["path"]),
 ]
@@ -91,6 +165,27 @@ def handle(name, args):
     if name == "deck_remote_scp":
         return call("POST", "/api/remote/scp", {"host": args.get("host", ""), "direction": args.get("direction", "push"),
                                                  "local": args.get("local", ""), "remote": args.get("remote", "")}, timeout=150)
+    if name == "deck_memory_blocks":
+        action = args.get("action") or "list"
+        if action == "list":
+            return call("GET", "/api/companion/blocks")
+        if action == "get":
+            return call("GET", "/api/companion/blocks?label=" + urllib.parse.quote(args.get("label", "")))
+        if action == "set":
+            return call("POST", "/api/companion/blocks",
+                        {"label": args.get("label", ""), "value": args.get("value", "")})
+        if action == "delete":
+            return call("POST", "/api/companion/blocks/delete", {"label": args.get("label", "")})
+        return {"ok": False, "error": "unknown action " + str(action)}
+    if name == "deck_session_memory":
+        action = args.get("action") or "search"
+        if action == "search":
+            return call("GET", "/api/companion/memories?q=" + urllib.parse.quote(args.get("q", "")))
+        if action == "remember":
+            return call("POST", "/api/companion/memories",
+                        {"session_id": args.get("session_id", ""), "title": args.get("title", ""),
+                         "detail": args.get("detail", "")})
+        return {"ok": False, "error": "unknown action " + str(action)}
     if name == "deck_oc_get":
         return call("GET", "/api/oc" + urllib.parse.quote(args.get("path", ""), safe="/:?=&"), timeout=40)
     return {"ok": False, "error": "unknown tool " + name}
@@ -110,6 +205,8 @@ def main():
             msg = json.loads(line)
         except ValueError:
             continue
+        if not isinstance(msg, dict):
+            continue
         method, msg_id = msg.get("method"), msg.get("id")
         if method == "initialize":
             reply(msg_id, {"protocolVersion": "2024-11-05", "capabilities": {"tools": {}},
@@ -120,9 +217,15 @@ def main():
                                      for n, d, p, req in TOOLS]})
         elif method == "tools/call":
             params = msg.get("params") or {}
-            res = handle(params.get("name"), params.get("arguments") or {})
-            reply(msg_id, {"content": [{"type": "text", "text": json.dumps(res)[:6000]}],
-                           "isError": not bool(res.get("ok", True))})
+            try:
+                res = handle(params.get("name"), params.get("arguments") or {})
+                text = json.dumps(res)[:6000]
+                reply(msg_id, {"content": [{"type": "text", "text": text}],
+                               "isError": not bool(res.get("ok", True))})
+            except Exception as exc:  # noqa: BLE001 - never kill the stdio server on a bad call
+                reply(msg_id, {"content": [{"type": "text", "text": json.dumps(
+                    {"ok": False, "error": f"{type(exc).__name__}: {str(exc)[:200]}"})}],
+                    "isError": True})
         elif method == "ping":
             reply(msg_id, {})
         elif method in ("notifications/initialized", "notifications/cancelled"):

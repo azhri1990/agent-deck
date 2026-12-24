@@ -1,0 +1,23 @@
+# Runtime state vs source separation (REBUILD-MAP gap)
+# Python runtime
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Logs
+*.log
+
+# Runtime database (sqlite + wal/shm)
+data/deck.db
+data/deck.db-wal
+data/deck.db-shm
+
+# Workspace runtime backups (db snapshots)
+workspace/*.db
+
+# Android build outputs (source scripts stay tracked: android/build.sh)
+android/build/
+
+# OS / editor noise
+.DS_Store
+*.swp

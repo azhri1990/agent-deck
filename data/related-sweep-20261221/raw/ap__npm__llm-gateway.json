@@ -1,0 +1,1820 @@
+[
+ {
+  "downloads": {
+   "monthly": 1022,
+   "weekly": 182
+  },
+  "dependents": 0,
+  "updated": "2026-12-21T11:16:11.260Z",
+  "searchScore": 1010.014,
+  "package": {
+   "name": "llm-gateway",
+   "keywords": [
+    "llm",
+    "gateway",
+    "openai",
+    "anthropic",
+    "azure"
+   ],
+   "version": "0.0.5",
+   "description": "LLM Gateway with direct request to provider",
+   "sanitized_name": "llm-gateway",
+   "publisher": {
+    "email": "dmitry@ottic.ai",
+    "username": "dmitry_ottic_ai"
+   },
+   "maintainers": [
+    {
+     "email": "dmitry@ottic.ai",
+     "username": "dmitry_ottic_ai"
+    }
+   ],
+   "license": "MIT",
+   "date": "2024-12-23T02:32:43.986Z",
+   "links": {
+    "homepage": "https://github.com/ottic-ai/llm-gateway#readme",
+    "repository": "git+https://github.com/ottic-ai/llm-gateway.git",
+    "bugs": "https://github.com/ottic-ai/llm-gateway/issues",
+    "npm": "https://www.npmjs.com/package/llm-gateway"
+   }
+  },
+  "score": {
+   "final": 1010.014,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 37590,
+   "weekly": 17192
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T21:36:34.544Z",
+  "searchScore": 467.0843,
+  "package": {
+   "name": "@uipath/llm-gateway-tool",
+   "keywords": [
+    "cli-tool"
+   ],
+   "version": "1.208.1",
+   "description": "CLI plugin for UiPath LLM Gateway model discovery.",
+   "sanitized_name": "@uipath/llm-gateway-tool",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "943370d2-ac54-4603-bda9-9667b7f43315",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "qbrandon@gmail.com",
+     "username": "qbrandon"
+    },
+    {
+     "email": "pavel.dragan@uipath.com",
+     "username": "pavel_dragan"
+    },
+    {
+     "email": "david.barzi@uipath.com",
+     "username": "david.barzi"
+    },
+    {
+     "email": "mihhdu@gmail.com",
+     "username": "mihhdu"
+    },
+    {
+     "email": "bogdan.nikolov@uipath.com",
+     "username": "0xr3ngar"
+    },
+    {
+     "email": "alex@navigheaza.ro",
+     "username": "toxik"
+    },
+    {
+     "email": "sergiu.calin.bologa@gmail.com",
+     "username": "sergiunet"
+    },
+    {
+     "email": "andrei_vasy2009@yahoo.com",
+     "username": "vasyop"
+    },
+    {
+     "email": "naren.venkateswaran@uipath.com",
+     "username": "vnaren23"
+    },
+    {
+     "email": "chibivikram@gmail.com",
+     "username": "chibionos"
+    },
+    {
+     "email": "adrian.macuc@gmail.com",
+     "username": "ady_mc"
+    },
+    {
+     "email": "cristycalina@gmail.com",
+     "username": "cristiancalina"
+    },
+    {
+     "email": "ruud.andriessen@gmail.com",
+     "username": "ruud.andriessen"
+    },
+    {
+     "email": "danut.boanta@uipath.com",
+     "username": "danboanta"
+    },
+    {
+     "email": "andreirbalasescu@gmail.com",
+     "username": "andbalase"
+    },
+    {
+     "email": "catalin.bajenaru@uipath.com",
+     "username": "catalinb7"
+    },
+    {
+     "email": "turluianu.petre.madalin@gmail.com",
+     "username": "madalin-turluianu"
+    },
+    {
+     "email": "georgescu.vlad@uipath.com",
+     "username": "georgescu.vlad"
+    },
+    {
+     "email": "cosmin.vancea@uipath.com",
+     "username": "csvancea-uipath"
+    },
+    {
+     "email": "kitty.yue.li97@gmail.com",
+     "username": "peachfaun"
+    },
+    {
+     "email": "marius.bughiu@uipath.com",
+     "username": "mbughiuuip"
+    },
+    {
+     "email": "andrei.balint@uipath.com",
+     "username": "andrei-balint"
+    },
+    {
+     "email": "mihai.chirculescu@uipath.com",
+     "username": "mihaichirculescuuipath"
+    },
+    {
+     "email": "ana.radu@uipath.com",
+     "username": "anamariaradu"
+    },
+    {
+     "email": "gabriela.vaduva@uipath.com",
+     "username": "gabrielavaduva"
+    },
+    {
+     "email": "michael.viton@uipath.com",
+     "username": "mviton_uiapth"
+    },
+    {
+     "email": "alexandru.oltean@uipath.com",
+     "username": "aoltean16"
+    },
+    {
+     "email": "eduard.dumitru@uipath.com",
+     "username": "eduard.dumitru.uipath"
+    },
+    {
+     "email": "dustin.metzgar@uipath.com",
+     "username": "dmetzgaruipath"
+    },
+    {
+     "email": "luca.rachiteanu@uipath.com",
+     "username": "luca.rachiteanu"
+    },
+    {
+     "email": "rene.winkler@uipath.com",
+     "username": "renejeneweinuipath"
+    },
+    {
+     "email": "andreihodoroaga36@gmail.com",
+     "username": "andreihodoroaga"
+    }
+   ],
+   "license": "SEE LICENSE IN LICENSE.txt",
+   "date": "2026-12-22T15:24:14.155Z",
+   "links": {
+    "homepage": "https://github.com/UiPath/cli#readme",
+    "repository": "git+https://github.com/UiPath/cli.git",
+    "bugs": "https://github.com/UiPath/cli/issues",
+    "npm": "https://www.npmjs.com/package/@uipath/llm-gateway-tool"
+   }
+  },
+  "score": {
+   "final": 467.0843,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 5561,
+   "weekly": 1399
+  },
+  "dependents": 0,
+  "updated": "2026-12-18T16:50:22.992Z",
+  "searchScore": 384.63382,
+  "package": {
+   "name": "@nebulaos/llm-gateway",
+   "keywords": [],
+   "version": "0.2.6",
+   "description": "NebulaOS LLM Gateway provider - OpenAI-compatible chat completions",
+   "sanitized_name": "@nebulaos/llm-gateway",
+   "publisher": {
+    "email": "services@starya.ai",
+    "username": "starya"
+   },
+   "maintainers": [
+    {
+     "email": "services@starya.ai",
+     "username": "starya"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-18T16:49:52.183Z",
+   "links": {
+    "homepage": "https://github.com/Psyco-AI-Tech/nebulaos#readme",
+    "repository": "git+https://github.com/Psyco-AI-Tech/nebulaos.git",
+    "bugs": "https://github.com/Psyco-AI-Tech/nebulaos/issues",
+    "npm": "https://www.npmjs.com/package/@nebulaos/llm-gateway"
+   }
+  },
+  "score": {
+   "final": 384.63382,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 9843,
+   "weekly": 3650
+  },
+  "dependents": 0,
+  "updated": "2026-12-16T21:45:53.253Z",
+  "searchScore": 350.3609,
+  "package": {
+   "name": "@salesforce/lds-adapters-sfap-einstein-ai-gateway",
+   "keywords": [],
+   "version": "1.472.0",
+   "description": "LLM Gateway API's",
+   "sanitized_name": "@salesforce/lds-adapters-sfap-einstein-ai-gateway",
+   "publisher": {
+    "email": "admin@lwcjs.org",
+    "actor": {
+     "name": "dme722",
+     "type": "user",
+     "email": "dellison@salesforce.com"
+    },
+    "username": "lwc-admin"
+   },
+   "maintainers": [
+    {
+     "email": "industriesEngineeringDevOps@salesforce.com",
+     "username": "ire-npm-team-user"
+    },
+    {
+     "email": "jimjag@gmail.com",
+     "username": "jimjag"
+    },
+    {
+     "email": "alm-cli@salesforce.com",
+     "username": "salesforce-releases"
+    },
+    {
+     "email": "jschroeder@salesforce.com",
+     "username": "jasonschroeder-sfdc"
+    },
+    {
+     "email": "dev@mobify.com",
+     "username": "mobify"
+    },
+    {
+     "email": "admin@lwcjs.org",
+     "username": "lwc-admin"
+    },
+    {
+     "email": "osscore@salesforce.com",
+     "username": "salesforce-admin"
+    }
+   ],
+   "license": "SEE LICENSE IN LICENSE.txt",
+   "date": "2026-12-16T21:45:20.395Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/@salesforce/lds-adapters-sfap-einstein-ai-gateway"
+   }
+  },
+  "score": {
+   "final": 350.3609,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 1241,
+   "weekly": 328
+  },
+  "dependents": "0",
+  "updated": "2026-12-16T01:56:22.247Z",
+  "searchScore": 329.40634,
+  "package": {
+   "name": "@salesforce/llm-gateway-sdk",
+   "keywords": [],
+   "version": "0.14.0",
+   "description": "Salesforce LLM Gateway SDK",
+   "sanitized_name": "@salesforce/llm-gateway-sdk",
+   "publisher": {
+    "email": "alm-cli@salesforce.com",
+    "username": "salesforce-releases"
+   },
+   "maintainers": [
+    {
+     "email": "industriesEngineeringDevOps@salesforce.com",
+     "username": "ire-npm-team-user"
+    },
+    {
+     "email": "jimjag@gmail.com",
+     "username": "jimjag"
+    },
+    {
+     "email": "alm-cli@salesforce.com",
+     "username": "salesforce-releases"
+    },
+    {
+     "email": "jschroeder@salesforce.com",
+     "username": "jasonschroeder-sfdc"
+    },
+    {
+     "email": "dev@mobify.com",
+     "username": "mobify"
+    },
+    {
+     "email": "admin@lwcjs.org",
+     "username": "lwc-admin"
+    },
+    {
+     "email": "osscore@salesforce.com",
+     "username": "salesforce-admin"
+    }
+   ],
+   "license": "SEE LICENSE IN LICENSE.txt",
+   "date": "2026-06-09T15:58:00.084Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/@salesforce/llm-gateway-sdk"
+   }
+  },
+  "score": {
+   "final": 329.40634,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 33855,
+   "weekly": 14907
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T21:37:37.312Z",
+  "searchScore": 301.1919,
+  "package": {
+   "name": "@uipath/coder-tool",
+   "keywords": [],
+   "version": "1.208.1",
+   "description": "Interactive coding agent (Pi) with UiPath LLM Gateway and BYO provider support.",
+   "sanitized_name": "@uipath/coder-tool",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "43b0b25e-3ab9-442e-b230-85bfc96221dd",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "qbrandon@gmail.com",
+     "username": "qbrandon"
+    },
+    {
+     "email": "pavel.dragan@uipath.com",
+     "username": "pavel_dragan"
+    },
+    {
+     "email": "david.barzi@uipath.com",
+     "username": "david.barzi"
+    },
+    {
+     "email": "mihhdu@gmail.com",
+     "username": "mihhdu"
+    },
+    {
+     "email": "bogdan.nikolov@uipath.com",
+     "username": "0xr3ngar"
+    },
+    {
+     "email": "alex@navigheaza.ro",
+     "username": "toxik"
+    },
+    {
+     "email": "sergiu.calin.bologa@gmail.com",
+     "username": "sergiunet"
+    },
+    {
+     "email": "andrei_vasy2009@yahoo.com",
+     "username": "vasyop"
+    },
+    {
+     "email": "naren.venkateswaran@uipath.com",
+     "username": "vnaren23"
+    },
+    {
+     "email": "chibivikram@gmail.com",
+     "username": "chibionos"
+    },
+    {
+     "email": "adrian.macuc@gmail.com",
+     "username": "ady_mc"
+    },
+    {
+     "email": "cristycalina@gmail.com",
+     "username": "cristiancalina"
+    },
+    {
+     "email": "ruud.andriessen@gmail.com",
+     "username": "ruud.andriessen"
+    },
+    {
+     "email": "danut.boanta@uipath.com",
+     "username": "danboanta"
+    },
+    {
+     "email": "andreirbalasescu@gmail.com",
+     "username": "andbalase"
+    },
+    {
+     "email": "catalin.bajenaru@uipath.com",
+     "username": "catalinb7"
+    },
+    {
+     "email": "turluianu.petre.madalin@gmail.com",
+     "username": "madalin-turluianu"
+    },
+    {
+     "email": "georgescu.vlad@uipath.com",
+     "username": "georgescu.vlad"
+    },
+    {
+     "email": "cosmin.vancea@uipath.com",
+     "username": "csvancea-uipath"
+    },
+    {
+     "email": "kitty.yue.li97@gmail.com",
+     "username": "peachfaun"
+    },
+    {
+     "email": "marius.bughiu@uipath.com",
+     "username": "mbughiuuip"
+    },
+    {
+     "email": "andrei.balint@uipath.com",
+     "username": "andrei-balint"
+    },
+    {
+     "email": "mihai.chirculescu@uipath.com",
+     "username": "mihaichirculescuuipath"
+    },
+    {
+     "email": "ana.radu@uipath.com",
+     "username": "anamariaradu"
+    },
+    {
+     "email": "gabriela.vaduva@uipath.com",
+     "username": "gabrielavaduva"
+    },
+    {
+     "email": "michael.viton@uipath.com",
+     "username": "mviton_uiapth"
+    },
+    {
+     "email": "alexandru.oltean@uipath.com",
+     "username": "aoltean16"
+    },
+    {
+     "email": "eduard.dumitru@uipath.com",
+     "username": "eduard.dumitru.uipath"
+    },
+    {
+     "email": "dustin.metzgar@uipath.com",
+     "username": "dmetzgaruipath"
+    },
+    {
+     "email": "luca.rachiteanu@uipath.com",
+     "username": "luca.rachiteanu"
+    },
+    {
+     "email": "rene.winkler@uipath.com",
+     "username": "renejeneweinuipath"
+    },
+    {
+     "email": "andreihodoroaga36@gmail.com",
+     "username": "andreihodoroaga"
+    }
+   ],
+   "license": "SEE LICENSE IN LICENSE.txt",
+   "date": "2026-12-22T15:22:57.088Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/@uipath/coder-tool"
+   }
+  },
+  "score": {
+   "final": 301.1919,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 30079,
+   "weekly": 3924
+  },
+  "dependents": "0",
+  "updated": "2026-12-19T10:24:58.453Z",
+  "searchScore": 287.71698,
+  "package": {
+   "name": "agentic-server",
+   "keywords": [
+    "express",
+    "llm",
+    "gateway",
+    "openai",
+    "ollama",
+    "anthropic",
+    "proxy",
+    "metering",
+    "constructive"
+   ],
+   "version": "0.31.5",
+   "description": "Standalone OpenAI-compatible LLM gateway — multi-provider proxy with pluggable inference metering",
+   "sanitized_name": "agentic-server",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "c942300b-7098-4bcf-a9d7-e4a141599968",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "pyramation@gmail.com",
+     "username": "pyramation"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-04T23:44:21.268Z",
+   "links": {
+    "homepage": "https://github.com/constructive-io/constructive",
+    "repository": "git+https://github.com/constructive-io/constructive.git",
+    "bugs": "https://github.com/constructive-io/constructive/issues",
+    "npm": "https://www.npmjs.com/package/agentic-server"
+   }
+  },
+  "score": {
+   "final": 287.71698,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 33141,
+   "weekly": 14326
+  },
+  "dependents": "0",
+  "updated": "2026-12-22T21:37:11.866Z",
+  "searchScore": 274.3474,
+  "package": {
+   "name": "@uipath/model-hub-tool",
+   "keywords": [
+    "cli-tool"
+   ],
+   "version": "1.208.1",
+   "description": "CLI plugin for the UiPath Model Hub (LLM Gateway organization-scoped views).",
+   "sanitized_name": "@uipath/model-hub-tool",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "e446f052-3432-498d-9e14-21041eb07aa9",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "qbrandon@gmail.com",
+     "username": "qbrandon"
+    },
+    {
+     "email": "pavel.dragan@uipath.com",
+     "username": "pavel_dragan"
+    },
+    {
+     "email": "david.barzi@uipath.com",
+     "username": "david.barzi"
+    },
+    {
+     "email": "mihhdu@gmail.com",
+     "username": "mihhdu"
+    },
+    {
+     "email": "bogdan.nikolov@uipath.com",
+     "username": "0xr3ngar"
+    },
+    {
+     "email": "alex@navigheaza.ro",
+     "username": "toxik"
+    },
+    {
+     "email": "sergiu.calin.bologa@gmail.com",
+     "username": "sergiunet"
+    },
+    {
+     "email": "andrei_vasy2009@yahoo.com",
+     "username": "vasyop"
+    },
+    {
+     "email": "naren.venkateswaran@uipath.com",
+     "username": "vnaren23"
+    },
+    {
+     "email": "chibivikram@gmail.com",
+     "username": "chibionos"
+    },
+    {
+     "email": "adrian.macuc@gmail.com",
+     "username": "ady_mc"
+    },
+    {
+     "email": "cristycalina@gmail.com",
+     "username": "cristiancalina"
+    },
+    {
+     "email": "ruud.andriessen@gmail.com",
+     "username": "ruud.andriessen"
+    },
+    {
+     "email": "danut.boanta@uipath.com",
+     "username": "danboanta"
+    },
+    {
+     "email": "andreirbalasescu@gmail.com",
+     "username": "andbalase"
+    },
+    {
+     "email": "catalin.bajenaru@uipath.com",
+     "username": "catalinb7"
+    },
+    {
+     "email": "turluianu.petre.madalin@gmail.com",
+     "username": "madalin-turluianu"
+    },
+    {
+     "email": "georgescu.vlad@uipath.com",
+     "username": "georgescu.vlad"
+    },
+    {
+     "email": "cosmin.vancea@uipath.com",
+     "username": "csvancea-uipath"
+    },
+    {
+     "email": "kitty.yue.li97@gmail.com",
+     "username": "peachfaun"
+    },
+    {
+     "email": "marius.bughiu@uipath.com",
+     "username": "mbughiuuip"
+    },
+    {
+     "email": "andrei.balint@uipath.com",
+     "username": "andrei-balint"
+    },
+    {
+     "email": "mihai.chirculescu@uipath.com",
+     "username": "mihaichirculescuuipath"
+    },
+    {
+     "email": "ana.radu@uipath.com",
+     "username": "anamariaradu"
+    },
+    {
+     "email": "gabriela.vaduva@uipath.com",
+     "username": "gabrielavaduva"
+    },
+    {
+     "email": "michael.viton@uipath.com",
+     "username": "mviton_uiapth"
+    },
+    {
+     "email": "alexandru.oltean@uipath.com",
+     "username": "aoltean16"
+    },
+    {
+     "email": "eduard.dumitru@uipath.com",
+     "username": "eduard.dumitru.uipath"
+    },
+    {
+     "email": "dustin.metzgar@uipath.com",
+     "username": "dmetzgaruipath"
+    },
+    {
+     "email": "luca.rachiteanu@uipath.com",
+     "username": "luca.rachiteanu"
+    },
+    {
+     "email": "rene.winkler@uipath.com",
+     "username": "renejeneweinuipath"
+    },
+    {
+     "email": "andreihodoroaga36@gmail.com",
+     "username": "andreihodoroaga"
+    }
+   ],
+   "license": "SEE LICENSE IN LICENSE.txt",
+   "date": "2026-12-22T15:27:17.053Z",
+   "links": {
+    "homepage": "https://github.com/UiPath/cli#readme",
+    "repository": "git+https://github.com/UiPath/cli.git",
+    "bugs": "https://github.com/UiPath/cli/issues",
+    "npm": "https://www.npmjs.com/package/@uipath/model-hub-tool"
+   }
+  },
+  "score": {
+   "final": 274.3474,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 12874,
+   "weekly": 4609
+  },
+  "dependents": 0,
+  "updated": "2026-12-16T18:58:15.030Z",
+  "searchScore": 269.87506,
+  "package": {
+   "name": "busbar-ai",
+   "keywords": [
+    "busbar",
+    "llm",
+    "gateway",
+    "proxy",
+    "openai",
+    "anthropic",
+    "gemini"
+   ],
+   "version": "1.0.79",
+   "description": "Fast, zero-bloat local LLM gateway and multiplexer for 290+ providers",
+   "sanitized_name": "busbar-ai",
+   "publisher": {
+    "email": "tejas22feb@gmail.com",
+    "username": "visa2code"
+   },
+   "maintainers": [
+    {
+     "email": "tejas22feb@gmail.com",
+     "username": "visa2code"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-16T18:57:43.918Z",
+   "links": {
+    "homepage": "https://github.com/TejasLamba2006/busbar#readme",
+    "repository": "git+https://github.com/TejasLamba2006/busbar.git",
+    "bugs": "https://github.com/TejasLamba2006/busbar/issues",
+    "npm": "https://www.npmjs.com/package/busbar-ai"
+   }
+  },
+  "score": {
+   "final": 269.87506,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 1218,
+   "weekly": 225
+  },
+  "dependents": 0,
+  "updated": "2026-12-21T20:36:11.482Z",
+  "searchScore": 269.65118,
+  "package": {
+   "name": "@nullplatform/llm-gateway",
+   "keywords": [
+    "llm",
+    "gateway",
+    "proxy",
+    "ai",
+    "openai",
+    "anthropic"
+   ],
+   "version": "2.0.11",
+   "description": "LLM Gateway Core - Main proxy server",
+   "sanitized_name": "@nullplatform/llm-gateway",
+   "publisher": {
+    "actor": {
+     "name": "geisbruch",
+     "type": "user",
+     "email": "gabrieleisbruch@gmail.com"
+    },
+    "email": "gabrieleisbruch@gmail.com",
+    "username": "geisbruch"
+   },
+   "maintainers": [
+    {
+     "email": "gabrieleisbruch@gmail.com",
+     "username": "geisbruch"
+    },
+    {
+     "email": "pablovilas89@gmail.com",
+     "username": "pablovilas"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-02-23T21:06:16.421Z",
+   "links": {
+    "homepage": "https://github.com/nullplatform/llmgateway#readme",
+    "repository": "git+https://github.com/nullplatform/llmgateway.git",
+    "bugs": "https://github.com/nullplatform/llmgateway/issues",
+    "npm": "https://www.npmjs.com/package/@nullplatform/llm-gateway"
+   }
+  },
+  "score": {
+   "final": 269.65118,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 952,
+   "weekly": 208
+  },
+  "dependents": 0,
+  "updated": "2026-12-17T08:36:26.124Z",
+  "searchScore": 257.55292,
+  "package": {
+   "name": "@affaqahmed/llm-gateway",
+   "keywords": [
+    "llm",
+    "gateway",
+    "anthropic",
+    "openai",
+    "openrouter",
+    "streaming",
+    "failover",
+    "circuit-breaker",
+    "structured-output",
+    "prompt-caching"
+   ],
+   "version": "0.1.2",
+   "description": "TypeScript LLM gateway with provider failover, streaming, validated structured outputs, and cost telemetry.",
+   "sanitized_name": "@affaqahmed/llm-gateway",
+   "publisher": {
+    "email": "affaqahmed165@gmail.com",
+    "username": "affaqahmed"
+   },
+   "maintainers": [
+    {
+     "email": "affaqahmed165@gmail.com",
+     "username": "affaqahmed"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-10-08T06:17:42.113Z",
+   "links": {
+    "homepage": "https://github.com/Affaq-Ahmed/llm-gateway#readme",
+    "repository": "git+https://github.com/Affaq-Ahmed/llm-gateway.git",
+    "bugs": "https://github.com/Affaq-Ahmed/llm-gateway/issues",
+    "npm": "https://www.npmjs.com/package/@affaqahmed/llm-gateway"
+   }
+  },
+  "score": {
+   "final": 257.55292,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 21387,
+   "weekly": 6267
+  },
+  "dependents": "3",
+  "updated": "2026-12-22T10:26:16.736Z",
+  "searchScore": 255.40268,
+  "package": {
+   "name": "@ultimat3/ai",
+   "keywords": [
+    "ultimate",
+    "bun",
+    "framework",
+    "ai",
+    "llm",
+    "agents",
+    "evals",
+    "rag",
+    "embeddings"
+   ],
+   "version": "33.1.3",
+   "description": "LLM gateway, versioned prompts, evals as tests, embeddings, hybrid vector search, RAG",
+   "sanitized_name": "@ultimat3/ai",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "0967048c-aa5f-4daa-a723-0499a5e23dcd",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "sebastian.buza1@gmail.com",
+     "username": "sebyx07"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-21T12:19:50.644Z",
+   "links": {
+    "homepage": "https://github.com/developerz-ai/ultimate/wiki/MCP-And-AI",
+    "repository": "git+https://github.com/developerz-ai/ultimate.git",
+    "bugs": "https://github.com/developerz-ai/ultimate/issues",
+    "npm": "https://www.npmjs.com/package/@ultimat3/ai"
+   }
+  },
+  "score": {
+   "final": 255.40268,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 49942,
+   "weekly": 17084
+  },
+  "dependents": "2",
+  "updated": "2026-12-22T22:38:23.229Z",
+  "searchScore": 254.69954,
+  "package": {
+   "name": "@llmgateway/models",
+   "keywords": [],
+   "version": "1.518.1",
+   "description": "Model and provider definitions for [LLM Gateway](https://llmgateway.io) - the unified API for all LLM providers.",
+   "sanitized_name": "@llmgateway/models",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "bc500490-c63a-4ccf-b676-90cf03c4522b",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "contact@luca-steeb.com",
+     "username": "steebchen"
+    }
+   ],
+   "license": "SEE LICENSE IN ../../LICENSE",
+   "date": "2026-12-22T22:37:51.790Z",
+   "links": {
+    "homepage": "https://github.com/theopenco/llmgateway#readme",
+    "repository": "git+https://github.com/theopenco/llmgateway.git",
+    "bugs": "https://github.com/theopenco/llmgateway/issues",
+    "npm": "https://www.npmjs.com/package/@llmgateway/models"
+   }
+  },
+  "score": {
+   "final": 254.69954,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 900,
+   "weekly": 140
+  },
+  "dependents": "6",
+  "updated": "2026-12-21T20:36:11.519Z",
+  "searchScore": 254.09723,
+  "package": {
+   "name": "@nullplatform/llm-gateway-sdk",
+   "keywords": [
+    "llm",
+    "gateway",
+    "sdk",
+    "plugin",
+    "typescript"
+   ],
+   "version": "2.0.2",
+   "description": "SDK for LLM Gateway plugin development",
+   "sanitized_name": "@nullplatform/llm-gateway-sdk",
+   "publisher": {
+    "email": "gabrieleisbruch@gmail.com",
+    "actor": {
+     "name": "geisbruch",
+     "type": "user",
+     "email": "gabrieleisbruch@gmail.com"
+    },
+    "username": "geisbruch"
+   },
+   "maintainers": [
+    {
+     "email": "gabrieleisbruch@gmail.com",
+     "username": "geisbruch"
+    },
+    {
+     "email": "pablovilas89@gmail.com",
+     "username": "pablovilas"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-02-23T21:06:06.464Z",
+   "links": {
+    "homepage": "https://github.com/nullplatform/llmgateway#readme",
+    "repository": "git+https://github.com/nullplatform/llmgateway.git",
+    "bugs": "https://github.com/nullplatform/llmgateway/issues",
+    "npm": "https://www.npmjs.com/package/@nullplatform/llm-gateway-sdk"
+   }
+  },
+  "score": {
+   "final": 254.09723,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 743,
+   "weekly": 147
+  },
+  "dependents": 0,
+  "updated": "2026-12-19T02:56:11.913Z",
+  "searchScore": 250.3446,
+  "package": {
+   "name": "nano-llm-gateway",
+   "keywords": [
+    "llm",
+    "gateway",
+    "fallback",
+    "groq",
+    "gemini",
+    "openrouter",
+    "openai",
+    "anthropic",
+    "zero-dependencies"
+   ],
+   "version": "1.0.1",
+   "description": "Zero-dependency multi-provider LLM gateway with automatic fallback, cooldown, and token usage tracking.",
+   "sanitized_name": "nano-llm-gateway",
+   "publisher": {
+    "email": "bmj3112005@gmail.com",
+    "username": "bhagyoday"
+   },
+   "maintainers": [
+    {
+     "email": "bmj3112005@gmail.com",
+     "username": "bhagyoday"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-05T02:49:56.814Z",
+   "links": {
+    "homepage": "https://github.com/bhagyoday-j/nano-llm-gateway#readme",
+    "repository": "git+https://github.com/bhagyoday-j/nano-llm-gateway.git",
+    "bugs": "https://github.com/bhagyoday-j/nano-llm-gateway/issues",
+    "npm": "https://www.npmjs.com/package/nano-llm-gateway"
+   }
+  },
+  "score": {
+   "final": 250.3446,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 1046,
+   "weekly": 159
+  },
+  "dependents": 0,
+  "updated": "2026-12-21T20:31:17.890Z",
+  "searchScore": 249.56117,
+  "package": {
+   "name": "@nullplatform/llm-gateway-clickhouse-tracer-plugin",
+   "keywords": [
+    "llm",
+    "gateway",
+    "proxy",
+    "ai",
+    "openai",
+    "anthropic"
+   ],
+   "version": "2.0.2",
+   "description": "LLM Gateway - Regex Hidder Plugin",
+   "sanitized_name": "@nullplatform/llm-gateway-clickhouse-tracer-plugin",
+   "publisher": {
+    "email": "gabrieleisbruch@gmail.com",
+    "actor": {
+     "name": "geisbruch",
+     "type": "user",
+     "email": "gabrieleisbruch@gmail.com"
+    },
+    "username": "geisbruch"
+   },
+   "maintainers": [
+    {
+     "email": "gabrieleisbruch@gmail.com",
+     "username": "geisbruch"
+    },
+    {
+     "email": "pablovilas89@gmail.com",
+     "username": "pablovilas"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-02-23T21:06:33.637Z",
+   "links": {
+    "homepage": "https://github.com/nullplatform/llmgateway#readme",
+    "repository": "git+https://github.com/nullplatform/llmgateway.git",
+    "bugs": "https://github.com/nullplatform/llmgateway/issues",
+    "npm": "https://www.npmjs.com/package/@nullplatform/llm-gateway-clickhouse-tracer-plugin"
+   }
+  },
+  "score": {
+   "final": 249.56117,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 1250,
+   "weekly": 300
+  },
+  "dependents": "0",
+  "updated": "2026-12-19T00:41:09.420Z",
+  "searchScore": 239.24947,
+  "package": {
+   "name": "@krdn/llm-gateway",
+   "keywords": [
+    "llm",
+    "ai",
+    "gateway",
+    "multi-provider",
+    "claude",
+    "openai",
+    "gemini",
+    "deepseek",
+    "ollama",
+    "vercel-ai-sdk",
+    "structured-output",
+    "json-repair"
+   ],
+   "version": "5.2.0",
+   "description": "Multi-provider LLM gateway — unified interface for Anthropic, OpenAI, Gemini, DeepSeek, Ollama, and more. Structured output with JSON repair, retry with backoff, token normalization.",
+   "sanitized_name": "@krdn/llm-gateway",
+   "publisher": {
+    "email": "krdn.net@gmail.com",
+    "username": "krdn"
+   },
+   "maintainers": [
+    {
+     "email": "krdn.net@gmail.com",
+     "username": "krdn"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-09-23T15:35:19.496Z",
+   "links": {
+    "homepage": "https://github.com/krdn/llm-gateway#readme",
+    "repository": "git+https://github.com/krdn/llm-gateway.git",
+    "bugs": "https://github.com/krdn/llm-gateway/issues",
+    "npm": "https://www.npmjs.com/package/@krdn/llm-gateway"
+   }
+  },
+  "score": {
+   "final": 239.24947,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 336,
+   "weekly": 110
+  },
+  "dependents": 0,
+  "updated": "2026-12-19T15:21:10.186Z",
+  "searchScore": 238.78876,
+  "package": {
+   "name": "@simontan/llm-gateway",
+   "keywords": [],
+   "version": "0.3.0",
+   "description": "Prebuilt llm-gateway binary wrapper for macOS, Linux, and Windows",
+   "sanitized_name": "@simontan/llm-gateway",
+   "publisher": {
+    "email": "tanhp@outlook.com",
+    "username": "simontan"
+   },
+   "maintainers": [
+    {
+     "email": "tanhp@outlook.com",
+     "username": "simontan"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-04-11T12:22:04.589Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/@simontan/llm-gateway"
+   }
+  },
+  "score": {
+   "final": 238.78876,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 3594,
+   "weekly": 990
+  },
+  "dependents": 0,
+  "updated": "2026-12-18T06:16:37.672Z",
+  "searchScore": 238.16684,
+  "package": {
+   "name": "@holokai/holo-provider-gemini",
+   "keywords": [
+    "holokai",
+    "holo",
+    "plugin",
+    "provider",
+    "gemini",
+    "google",
+    "ai",
+    "llm"
+   ],
+   "version": "1.12.1",
+   "description": "Google Gemini provider plugin for Holo LLM Gateway",
+   "sanitized_name": "@holokai/holo-provider-gemini",
+   "publisher": {
+    "email": "david.kang@holokai.ai",
+    "username": "davinion"
+   },
+   "maintainers": [
+    {
+     "email": "alex.duan@holokai.ai",
+     "username": "duanamo"
+    },
+    {
+     "email": "david.kang@holokai.ai",
+     "username": "davinion"
+    },
+    {
+     "email": "gregory.shuster@holokai.ai",
+     "username": "gshuster"
+    },
+    {
+     "email": "peter.scott@holokai.ai",
+     "username": "peterscott"
+    },
+    {
+     "email": "veronica.carr@holokai.ai",
+     "username": "vcarr"
+    },
+    {
+     "email": "peter.baxter@holokai.ai",
+     "username": "peeceebee"
+    },
+    {
+     "email": "jerome.ajot@holokai.ai",
+     "username": "jeromeajot"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-11-18T23:19:59.855Z",
+   "links": {
+    "homepage": "https://github.com/holok-ai/holo-provider-gemini#readme",
+    "repository": "git+https://github.com/holok-ai/holo-provider-gemini.git",
+    "bugs": "https://github.com/holok-ai/holo-provider-gemini/issues",
+    "npm": "https://www.npmjs.com/package/@holokai/holo-provider-gemini"
+   }
+  },
+  "score": {
+   "final": 238.16684,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 2846,
+   "weekly": 702
+  },
+  "dependents": "3",
+  "updated": "2026-12-18T06:16:39.402Z",
+  "searchScore": 232.88283,
+  "package": {
+   "name": "@holokai/holo-provider-openai",
+   "keywords": [
+    "holokai",
+    "holo",
+    "plugin",
+    "provider",
+    "openai",
+    "ai",
+    "llm"
+   ],
+   "version": "1.12.1",
+   "description": "OpenAI provider plugin for Holo LLM Gateway",
+   "sanitized_name": "@holokai/holo-provider-openai",
+   "publisher": {
+    "email": "david.kang@holokai.ai",
+    "username": "davinion"
+   },
+   "maintainers": [
+    {
+     "email": "alex.duan@holokai.ai",
+     "username": "duanamo"
+    },
+    {
+     "email": "david.kang@holokai.ai",
+     "username": "davinion"
+    },
+    {
+     "email": "gregory.shuster@holokai.ai",
+     "username": "gshuster"
+    },
+    {
+     "email": "peter.scott@holokai.ai",
+     "username": "peterscott"
+    },
+    {
+     "email": "veronica.carr@holokai.ai",
+     "username": "vcarr"
+    },
+    {
+     "email": "peter.baxter@holokai.ai",
+     "username": "peeceebee"
+    },
+    {
+     "email": "jerome.ajot@holokai.ai",
+     "username": "jeromeajot"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-11-18T23:21:02.566Z",
+   "links": {
+    "homepage": "https://github.com/holok-ai/holo-provider-openai#readme",
+    "repository": "git+https://github.com/holok-ai/holo-provider-openai.git",
+    "bugs": "https://github.com/holok-ai/holo-provider-openai/issues",
+    "npm": "https://www.npmjs.com/package/@holokai/holo-provider-openai"
+   }
+  },
+  "score": {
+   "final": 232.88283,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 362,
+   "weekly": 81
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T02:31:20.192Z",
+  "searchScore": 226.22357,
+  "package": {
+   "name": "@nullplatform/llm-gateway-logger-plugin",
+   "keywords": [
+    "llm",
+    "gateway",
+    "proxy",
+    "ai",
+    "openai",
+    "anthropic"
+   ],
+   "version": "2.0.2",
+   "description": "LLM Gateway - Logger Plugin",
+   "sanitized_name": "@nullplatform/llm-gateway-logger-plugin",
+   "publisher": {
+    "email": "gabrieleisbruch@gmail.com",
+    "username": "geisbruch"
+   },
+   "maintainers": [
+    {
+     "email": "gabrieleisbruch@gmail.com",
+     "username": "geisbruch"
+    },
+    {
+     "email": "pablovilas89@gmail.com",
+     "username": "pablovilas"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-02-23T21:06:43.051Z",
+   "links": {
+    "homepage": "https://github.com/nullplatform/llmgateway#readme",
+    "repository": "git+https://github.com/nullplatform/llmgateway.git",
+    "bugs": "https://github.com/nullplatform/llmgateway/issues",
+    "npm": "https://www.npmjs.com/package/@nullplatform/llm-gateway-logger-plugin"
+   }
+  },
+  "score": {
+   "final": 226.22357,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 1804,
+   "weekly": 620
+  },
+  "dependents": "1",
+  "updated": "2026-12-18T06:16:37.758Z",
+  "searchScore": 225.78528,
+  "package": {
+   "name": "@holokai/holo-provider-claude",
+   "keywords": [
+    "holokai",
+    "holo",
+    "plugin",
+    "provider",
+    "claude",
+    "anthropic",
+    "ai",
+    "llm"
+   ],
+   "version": "1.12.1",
+   "description": "Claude provider plugin for Holo LLM Gateway",
+   "sanitized_name": "@holokai/holo-provider-claude",
+   "publisher": {
+    "email": "david.kang@holokai.ai",
+    "username": "davinion"
+   },
+   "maintainers": [
+    {
+     "email": "alex.duan@holokai.ai",
+     "username": "duanamo"
+    },
+    {
+     "email": "david.kang@holokai.ai",
+     "username": "davinion"
+    },
+    {
+     "email": "gregory.shuster@holokai.ai",
+     "username": "gshuster"
+    },
+    {
+     "email": "peter.scott@holokai.ai",
+     "username": "peterscott"
+    },
+    {
+     "email": "veronica.carr@holokai.ai",
+     "username": "vcarr"
+    },
+    {
+     "email": "peter.baxter@holokai.ai",
+     "username": "peeceebee"
+    },
+    {
+     "email": "jerome.ajot@holokai.ai",
+     "username": "jeromeajot"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-11-18T23:19:35.677Z",
+   "links": {
+    "homepage": "https://github.com/holok-ai/holo-provider-claude#readme",
+    "repository": "git+https://github.com/holok-ai/holo-provider-claude.git",
+    "bugs": "https://github.com/holok-ai/holo-provider-claude/issues",
+    "npm": "https://www.npmjs.com/package/@holokai/holo-provider-claude"
+   }
+  },
+  "score": {
+   "final": 225.78528,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 3773,
+   "weekly": 733
+  },
+  "dependents": 0,
+  "updated": "2026-12-18T15:31:09.980Z",
+  "searchScore": 222.51201,
+  "package": {
+   "name": "ldrouter",
+   "keywords": [
+    "llm",
+    "gateway",
+    "router",
+    "openai",
+    "anthropic",
+    "proxy",
+    "self-hosted"
+   ],
+   "version": "2.2.1",
+   "description": "LateDev Router — lightweight self-hosted LLM gateway with admin UI",
+   "sanitized_name": "ldrouter",
+   "publisher": {
+    "email": "admin@latedev.com",
+    "username": "thinhlp"
+   },
+   "maintainers": [
+    {
+     "email": "admin@latedev.com",
+     "username": "thinhlp"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-11-27T15:15:28.987Z",
+   "links": {
+    "homepage": "https://github.com/lethinh26/ldrouter#readme",
+    "repository": "git+https://github.com/lethinh26/ldrouter.git",
+    "bugs": "https://github.com/lethinh26/ldrouter/issues",
+    "npm": "https://www.npmjs.com/package/ldrouter"
+   }
+  },
+  "score": {
+   "final": 222.51201,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 330,
+   "weekly": 101
+  },
+  "dependents": 0,
+  "updated": "2026-12-15T19:21:34.096Z",
+  "searchScore": 222.28168,
+  "package": {
+   "name": "@nebutra/llm-gateway",
+   "keywords": [],
+   "version": "0.1.1",
+   "description": "Capability-based LLM gateway with routing, fallback, prefix cache, and usage ledger",
+   "sanitized_name": "@nebutra/llm-gateway",
+   "publisher": {
+    "email": "contact@tsekaluk.dev",
+    "username": "tseka_luk"
+   },
+   "maintainers": [
+    {
+     "email": "contact@tsekaluk.dev",
+     "username": "tseka_luk"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-05-19T08:16:06.812Z",
+   "links": {
+    "homepage": "https://github.com/Nebutra/Nebutra-Sailor/tree/main/packages/ai/llm-gateway#readme",
+    "repository": "git+https://github.com/Nebutra/Nebutra-Sailor.git",
+    "bugs": "https://github.com/Nebutra/Nebutra-Sailor/issues",
+    "npm": "https://www.npmjs.com/package/@nebutra/llm-gateway"
+   }
+  },
+  "score": {
+   "final": 222.28168,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 771,
+   "weekly": 228
+  },
+  "dependents": 0,
+  "updated": "2026-12-18T20:31:07.912Z",
+  "searchScore": 221.72906,
+  "package": {
+   "name": "@nuwa-ai/llm-gateway",
+   "keywords": [
+    "llm",
+    "gateway",
+    "openai",
+    "openrouter",
+    "litellm",
+    "did",
+    "authentication",
+    "payment",
+    "blockchain",
+    "rooch",
+    "cli",
+    "proxy",
+    "api-gateway",
+    "nuwa"
+   ],
+   "version": "0.6.11",
+   "description": "LLM Gateway - A backend API service for routing LLM requests through multiple providers with DID authentication and payment integration",
+   "sanitized_name": "@nuwa-ai/llm-gateway",
+   "publisher": {
+    "email": "jolestar@gmail.com",
+    "username": "jolestar"
+   },
+   "maintainers": [
+    {
+     "email": "jolestar@gmail.com",
+     "username": "jolestar"
+    },
+    {
+     "email": "sven.tan@icloud.com",
+     "username": "sven-rooch"
+    },
+    {
+     "email": "haichaozhu77@gmail.com",
+     "username": "mine77"
+    }
+   ],
+   "license": "Apache-2.0",
+   "date": "2025-10-24T15:31:57.474Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/@nuwa-ai/llm-gateway"
+   }
+  },
+  "score": {
+   "final": 221.72906,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ }
+]

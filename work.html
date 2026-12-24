@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Work board</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.45 system-ui, sans-serif; background: #0b1220; color: #e6eef8; }
+  #panel { max-width: 760px; margin: 0 auto; padding: 16px 14px 40px; }
+  header { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; }
+  h1 { font-size: 20px; margin: 0; }
+  h2 { font-size: 14px; text-transform: uppercase; letter-spacing: .08em; color: #8be3b4; margin: 0 0 8px; }
+  .state { color: #9fb3c9; font-size: 13px; margin-left: auto; }
+  .card { background: #121b2a; border: 1px solid #22314a; border-radius: 14px; padding: 14px; margin-bottom: 14px; }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+  input, select, button { font: inherit; padding: 9px 11px; border-radius: 10px; border: 1px solid #2b3b55; background: #0e1626; color: #e6eef8; }
+  button { background: #1b2a41; border-color: #2f4468; cursor: pointer; }
+  button:active { transform: translateY(1px); }
+  button.primary { background: #1d4d3a; border-color: #2f7d5f; }
+  .chips { display: flex; gap: 8px; flex-wrap: wrap; }
+  .chip { background: #0e1626; border: 1px solid #2b3b55; border-radius: 999px; padding: 6px 12px; font-size: 13px; }
+  .tasks { display: grid; gap: 10px; }
+  .task { background: #0e1626; border: 1px solid #22314a; border-radius: 12px; padding: 12px; }
+  .task.overdue { border-color: #7d4a4a; }
+  .top { display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; }
+  .title { font-weight: 600; }
+  .meta { color: #9fb3c9; font-size: 13px; }
+  .badge { font-size: 11px; text-transform: uppercase; letter-spacing: .06em; padding: 3px 8px; border-radius: 999px; border: 1px solid #2f4468; color: #b9c9dc; }
+  .badge.high { color: #f0b27a; border-color: #7d5a3a; }
+  .badge.done { color: #8be3b4; border-color: #2f7d5f; }
+  .actions { display: flex; gap: 6px; margin-top: 10px; flex-wrap: wrap; }
+  .actions button { padding: 6px 10px; font-size: 13px; }
+  .empty { color: #7f8fa6; font-size: 14px; }
+</style>
+</head>
+<body>
+<div id="panel" data-panel="work">
+  <header>
+    <h1>Work board</h1>
+    <span id="state" class="state">loading…</span>
+    <button data-action="refresh">Refresh</button>
+  </header>
+
+  <section class="card">
+    <h2>Projects</h2>
+    <div id="projects" class="chips"></div>
+    <form id="project-form" class="row">
+      <input id="project-name" placeholder="New project name" maxlength="120" autocomplete="off">
+      <button data-action="create-project" class="primary">Add project</button>
+    </form>
+  </section>
+
+  <section class="card">
+    <h2>Tasks</h2>
+    <div id="tasks" class="tasks"></div>
+    <form id="task-form" class="row">
+      <select id="task-project" aria-label="Project"></select>
+      <input id="task-title" placeholder="Task title" maxlength="200" autocomplete="off">
+      <select id="task-priority" aria-label="Priority">
+        <option value="normal">normal</option>
+        <option value="high">high</option>
+        <option value="low">low</option>
+      </select>
+      <input id="task-due" type="date" aria-label="Due date">
+      <button data-action="create-task" class="primary">Add task</button>
+    </form>
+  </section>
+</div>
+<script src="/work.js"></script>
+</body>
+</html>

@@ -1,0 +1,1444 @@
+[
+ {
+  "downloads": {
+   "monthly": 917,
+   "weekly": 150
+  },
+  "dependents": "1",
+  "updated": "2026-12-22T09:51:13.807Z",
+  "searchScore": 780.76984,
+  "package": {
+   "name": "ai-assistant",
+   "keywords": [
+    "ai",
+    "chat",
+    "bot",
+    "assistant",
+    "react",
+    "vue",
+    "angular",
+    "solid",
+    "svelte",
+    "next",
+    "javascript",
+    "framework-agnostic",
+    "component",
+    "web-component"
+   ],
+   "version": "0.0.69",
+   "description": "universal ai chat bot component",
+   "sanitized_name": "ai-assistant",
+   "publisher": {
+    "email": "oparsiunas@googlemail.com",
+    "username": "ovidijusparsiunas"
+   },
+   "maintainers": [
+    {
+     "email": "oparsiunas@googlemail.com",
+     "username": "ovidijusparsiunas"
+    }
+   ],
+   "license": "MIT",
+   "date": "2023-06-02T03:11:25.921Z",
+   "links": {
+    "homepage": "https://github.com/OvidijusParsiunas/ai-assistant#readme",
+    "repository": "git+https://github.com/OvidijusParsiunas/ai-assistant.git",
+    "bugs": "https://github.com/OvidijusParsiunas/ai-assistant/issues",
+    "npm": "https://www.npmjs.com/package/ai-assistant"
+   }
+  },
+  "score": {
+   "final": 780.76984,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 551970,
+   "weekly": 142522
+  },
+  "dependents": "18",
+  "updated": "2026-12-22T10:35:44.295Z",
+  "searchScore": 561.9569,
+  "package": {
+   "name": "@n8n_io/ai-assistant-sdk",
+   "keywords": [],
+   "version": "1.27.0",
+   "description": "n8n AI assistant SDK",
+   "sanitized_name": "@n8n_io/ai-assistant-sdk",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "actor": {
+     "name": "jan_n8n_io",
+     "type": "user",
+     "email": "jan@n8n.io"
+    },
+    "trustedPublisher": {
+     "oidcConfigId": "oidc:73ed3cd3-f3c3-416c-a6f5-0f8b3ed140ed",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "jan@n8n.io",
+     "username": "jan_n8n_io"
+    },
+    {
+     "email": "matias.huhta@n8n.io",
+     "username": "n8n-matsuuu"
+    },
+    {
+     "email": "charlie@n8n.io",
+     "username": "n8n-charliekolb"
+    }
+   ],
+   "license": "LicenseRef-n8n-enterprise",
+   "date": "2026-09-07T10:33:42.406Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/@n8n_io/ai-assistant-sdk"
+   }
+  },
+  "score": {
+   "final": 561.9569,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 40627979,
+   "weekly": 10297678
+  },
+  "dependents": "7",
+  "updated": "2026-12-22T10:27:25.861Z",
+  "searchScore": 485.54248,
+  "package": {
+   "name": "am-i-vibing",
+   "keywords": [
+    "ai",
+    "agentic",
+    "coding",
+    "detection",
+    "llm",
+    "assistant"
+   ],
+   "version": "0.5.0",
+   "description": "Detect agentic coding environments and AI assistant tools",
+   "sanitized_name": "am-i-vibing",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "oidc:a8aedab7-8882-4e8a-9bbb-4e7f1eeaf2e8",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "m@mk.gg",
+     "username": "ascorbic"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-06-23T15:54:00.577Z",
+   "links": {
+    "homepage": "https://github.com/ascorbic/am-i-vibing",
+    "repository": "git+https://github.com/ascorbic/am-i-vibing.git",
+    "bugs": "https://github.com/ascorbic/am-i-vibing/issues",
+    "npm": "https://www.npmjs.com/package/am-i-vibing"
+   }
+  },
+  "score": {
+   "final": 485.54248,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 111319,
+   "weekly": 24817
+  },
+  "dependents": "1",
+  "updated": "2026-12-22T10:36:50.012Z",
+  "searchScore": 361.37665,
+  "package": {
+   "name": "@wix/ai-assistant-avatar",
+   "keywords": [],
+   "version": "0.49.0",
+   "description": "`@wix/ai-assistant-avatar` is a React component library that provides an animated avatar (Astro) for AI assistant interfaces. The avatar uses `@wix/aria-ai-avatar` to provide smooth, interactive animations including eye tracking, state transitions, and mo",
+   "sanitized_name": "@wix/ai-assistant-avatar",
+   "publisher": {
+    "email": "falcon-ci-user@wix.com",
+    "username": "wix-ci-publisher"
+   },
+   "maintainers": [
+    {
+     "email": "ci@wix.com",
+     "username": "wix-ci"
+    },
+    {
+     "email": "yurym@wix.com",
+     "username": "wixnpm"
+    },
+    {
+     "email": "shahart@wix.com",
+     "username": "wix-ambassador"
+    },
+    {
+     "email": "falcon-ci-user@wix.com",
+     "username": "wix-ci-publisher"
+    },
+    {
+     "email": "alterman@wix.com",
+     "username": "wix-bi-publisher"
+    },
+    {
+     "email": "yardenp@wixpress.com",
+     "username": "usability-sessions"
+    },
+    {
+     "email": "bryanp@wix.com",
+     "username": "bryanp-wix"
+    },
+    {
+     "email": "eliasb@wix.com",
+     "username": "eliasb13"
+    },
+    {
+     "email": "ethanp@wix.com",
+     "username": "ethanp"
+    },
+    {
+     "email": "wix-org-headless@wix.com",
+     "username": "wix-org-headless"
+    }
+   ],
+   "license": "UNLICENSED",
+   "date": "2026-12-01T16:05:04.228Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/@wix/ai-assistant-avatar"
+   }
+  },
+  "score": {
+   "final": 361.37665,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 33596,
+   "weekly": 9550
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T17:31:03.576Z",
+  "searchScore": 358.8701,
+  "package": {
+   "name": "@genesislcap/ai-assistant",
+   "keywords": [],
+   "version": "15.128.1",
+   "description": "Genesis AI Assistant micro-frontend",
+   "sanitized_name": "@genesislcap/ai-assistant",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "50807f1c-8076-4052-ae11-806419b5aa92",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "npm.hosting@genesis.global",
+     "username": "genesisnpm"
+    }
+   ],
+   "license": "SEE LICENSE IN license.txt",
+   "date": "2026-12-22T17:30:31.220Z",
+   "links": {
+    "homepage": "https://github.com/genesislcap/foundation-ui#readme",
+    "repository": "git+https://github.com/genesislcap/foundation-ui.git",
+    "bugs": "https://github.com/genesislcap/foundation-ui/issues",
+    "npm": "https://www.npmjs.com/package/@genesislcap/ai-assistant"
+   }
+  },
+  "score": {
+   "final": 358.8701,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 3488,
+   "weekly": 991
+  },
+  "dependents": 0,
+  "updated": "2026-12-21T08:32:28.350Z",
+  "searchScore": 332.16986,
+  "package": {
+   "name": "@alxxsck/ai-assistant",
+   "keywords": [],
+   "version": "3.34.0",
+   "description": "Embeddable Lola AI assistant library",
+   "sanitized_name": "@alxxsck/ai-assistant",
+   "publisher": {
+    "email": "alexeygolubev921@gmail.com",
+    "username": "alxxsck"
+   },
+   "maintainers": [
+    {
+     "email": "alexeygolubev921@gmail.com",
+     "username": "alxxsck"
+    }
+   ],
+   "date": "2026-12-21T08:31:56.938Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/@alxxsck/ai-assistant"
+   }
+  },
+  "score": {
+   "final": 332.16986,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 35856,
+   "weekly": 13989
+  },
+  "dependents": "0",
+  "updated": "2026-12-22T15:02:46.259Z",
+  "searchScore": 321.93817,
+  "package": {
+   "name": "@pushwoosh/rpc-gateway-ai-assistant",
+   "keywords": [
+    "RPC",
+    "Pushwoosh",
+    "API"
+   ],
+   "version": "0.1.795",
+   "description": "AI Assistant api gateway HTTP API Types and Data",
+   "sanitized_name": "@pushwoosh/rpc-gateway-ai-assistant",
+   "publisher": {
+    "email": "pushwoosh@pushwoosh.com",
+    "username": "pushwoosh-dev"
+   },
+   "maintainers": [
+    {
+     "email": "services@pushwoosh.com",
+     "username": "pushwoosh-max"
+    },
+    {
+     "email": "pushwoosh@pushwoosh.com",
+     "username": "pushwoosh-dev"
+    }
+   ],
+   "date": "2026-12-22T15:02:13.909Z",
+   "links": {
+    "repository": "https://gitlab.corp.pushwoosh.com/uds/onyx-mcp",
+    "npm": "https://www.npmjs.com/package/@pushwoosh/rpc-gateway-ai-assistant"
+   }
+  },
+  "score": {
+   "final": 321.93817,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 2066,
+   "weekly": 723
+  },
+  "dependents": 0,
+  "updated": "2026-12-17T04:31:23.523Z",
+  "searchScore": 318.72202,
+  "package": {
+   "name": "@kepler.gl/ai-assistant",
+   "keywords": [
+    "babel",
+    "es6",
+    "react",
+    "webgl",
+    "visualization",
+    "deck.gl"
+   ],
+   "version": "3.3.0-alpha.8",
+   "description": "kepler.gl AI assistant",
+   "sanitized_name": "@kepler-gl/ai-assistant",
+   "publisher": {
+    "email": "dikhta.igor@gmail.com",
+    "username": "igordykhta"
+   },
+   "maintainers": [
+    {
+     "email": "macri.giuseppe@gmail.com",
+     "username": "gmacri"
+    },
+    {
+     "email": "dikhta.igor@gmail.com",
+     "username": "igordykhta"
+    },
+    {
+     "email": "heshan0131@gmail.com",
+     "username": "heshan0131"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-08-26T12:32:06.238Z",
+   "links": {
+    "homepage": "https://github.com/keplergl/kepler.gl#readme",
+    "repository": "git+https://github.com/keplergl/kepler.gl.git",
+    "bugs": "https://github.com/keplergl/kepler.gl/issues",
+    "npm": "https://www.npmjs.com/package/@kepler.gl/ai-assistant"
+   }
+  },
+  "score": {
+   "final": 318.72202,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 33396,
+   "weekly": 11832
+  },
+  "dependents": "2",
+  "updated": "2026-12-22T10:28:40.834Z",
+  "searchScore": 309.68643,
+  "package": {
+   "name": "@elementor/angie-sdk",
+   "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "angie",
+    "elementor",
+    "ai",
+    "sdk"
+   ],
+   "version": "1.12.0",
+   "description": "TypeScript SDK for Angie AI assistant",
+   "sanitized_name": "@elementor/angie-sdk",
+   "publisher": {
+    "actor": {
+     "name": "mati1000",
+     "type": "user",
+     "email": "mati@elementor.com"
+    },
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "8e2463ac-6055-405f-a981-f6298befc177",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "yakir@elementor.com",
+     "username": "kingyes"
+    },
+    {
+     "email": "mati@elementor.com",
+     "username": "mati1000"
+    },
+    {
+     "email": "chene@elementor.com",
+     "username": "chene"
+    },
+    {
+     "email": "cloud-devops@elementor.com",
+     "username": "cloud-devops"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-17T12:52:09.649Z",
+   "links": {
+    "homepage": "https://github.com/elementor/angie-sdk",
+    "repository": "git+https://github.com/elementor/angie-sdk.git",
+    "bugs": "https://github.com/elementor/angie-sdk/issues",
+    "npm": "https://www.npmjs.com/package/@elementor/angie-sdk"
+   }
+  },
+  "score": {
+   "final": 309.68643,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 7023,
+   "weekly": 832
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T11:31:13.456Z",
+  "searchScore": 303.9202,
+  "package": {
+   "name": "@worktango/ai-assistant",
+   "keywords": [],
+   "version": "1.0.160",
+   "description": "A React component for embedding the WorkTango AI Assistant in your web application.",
+   "sanitized_name": "@worktango/ai-assistant",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "actor": {
+     "name": "worktango",
+     "type": "user",
+     "email": "developers@worktango.com"
+    },
+    "trustedPublisher": {
+     "oidcConfigId": "a5215a21-496a-42a6-98f4-469b83616ada",
+     "id": "circleci"
+    },
+    "username": "CircleCI"
+   },
+   "maintainers": [
+    {
+     "email": "developers@worktango.com",
+     "username": "worktango"
+    }
+   ],
+   "date": "2026-12-14T16:35:58.847Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/@worktango/ai-assistant"
+   }
+  },
+  "score": {
+   "final": 303.9202,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 5335,
+   "weekly": 1401
+  },
+  "dependents": 0,
+  "updated": "2026-12-16T11:46:06.500Z",
+  "searchScore": 303.16232,
+  "package": {
+   "name": "@webex/internal-plugin-ai-assistant",
+   "keywords": [],
+   "version": "3.13.1",
+   "description": "A Webex plugin for AI Assistant functionality",
+   "sanitized_name": "@webex/internal-plugin-ai-assistant",
+   "publisher": {
+    "actor": {
+     "name": "webex-jenkins",
+     "type": "user",
+     "email": "webex-jenkins.gen@cisco.com"
+    },
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "0efd31ca-a59a-45d2-a22f-4e961a7c40c1",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "webex-jenkins.gen@cisco.com",
+     "username": "webex-jenkins"
+    },
+    {
+     "email": "arun3528@gmail.com",
+     "username": "arun3528"
+    },
+    {
+     "email": "me@adamweeks.com",
+     "username": "adamweeks"
+    },
+    {
+     "email": "webex-components@cisco.com",
+     "username": "webex-components-publisher"
+    },
+    {
+     "email": "spark-web-client.gen@cisco.com",
+     "username": "webex-web-client"
+    },
+    {
+     "email": "webex_web_client.gen@cisco.com",
+     "username": "webex-web-client-gen"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-11-27T11:50:47.005Z",
+   "links": {
+    "repository": "https://github.com/webex/webex-js-sdk.git",
+    "npm": "https://www.npmjs.com/package/@webex/internal-plugin-ai-assistant"
+   }
+  },
+  "score": {
+   "final": 303.16232,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 18282,
+   "weekly": 5936
+  },
+  "dependents": 0,
+  "updated": "2026-12-20T21:55:32.269Z",
+  "searchScore": 288.66748,
+  "package": {
+   "name": "shadow-claw",
+   "keywords": [],
+   "version": "1.79.0",
+   "description": "ShadowClaw - multi-runtime AI assistant.",
+   "sanitized_name": "shadow-claw",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "4be344c8-efae-4dd7-8954-c5478a1923b4",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "npm@karlherrick.com",
+     "username": "kherrick"
+    }
+   ],
+   "license": "AGPL-3.0",
+   "date": "2026-12-20T21:55:00.907Z",
+   "links": {
+    "homepage": "https://github.com/xt-ml/shadow-claw#readme",
+    "repository": "git+https://github.com/xt-ml/shadow-claw.git",
+    "bugs": "https://github.com/xt-ml/shadow-claw/issues",
+    "npm": "https://www.npmjs.com/package/shadow-claw"
+   }
+  },
+  "score": {
+   "final": 288.66748,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 56365457,
+   "weekly": 14880579
+  },
+  "dependents": "281",
+  "updated": "2026-12-22T18:53:43.353Z",
+  "searchScore": 282.61908,
+  "package": {
+   "name": "@anthropic-ai/claude-code",
+   "keywords": [],
+   "version": "2.1.356",
+   "description": "Use Claude, Anthropic's AI assistant, right from your terminal. Claude can understand your codebase, edit files, run terminal commands, and handle entire workflows for you.",
+   "sanitized_name": "@anthropic-ai/claude-code",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "actor": {
+     "name": "wolffiex",
+     "type": "user",
+     "email": "wolffiex@anthropic.com"
+    },
+    "trustedPublisher": {
+     "oidcConfigId": "79befccb-0986-4cfd-98d4-36fe287f8d9d",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "zak@anthropic.com",
+     "username": "zak-anthropic"
+    },
+    {
+     "email": "dylanc@anthropic.com",
+     "username": "dylanc-anthropic"
+    },
+    {
+     "email": "ben@anthropic.com",
+     "username": "benjmann"
+    },
+    {
+     "email": "nikhil@anthropic.com",
+     "username": "nikhil-anthropic"
+    },
+    {
+     "email": "ethan.langevin@anthropic.com",
+     "username": "ejlangev-ant"
+    },
+    {
+     "email": "jv@anthropic.com",
+     "username": "jv-anthropic"
+    },
+    {
+     "email": "ollie@anthropic.com",
+     "username": "ollie-ant-2025"
+    },
+    {
+     "email": "packy@anthropic.com",
+     "username": "packy-anthropic"
+    },
+    {
+     "email": "claude-code-npm@anthropic.com",
+     "username": "claude-code-npm"
+    },
+    {
+     "email": "noahz@anthropic.com",
+     "username": "noahz-anthropic"
+    },
+    {
+     "email": "sbidasaria@anthropic.com",
+     "username": "sbidasaria"
+    },
+    {
+     "email": "wolffiex@anthropic.com",
+     "username": "wolffiex"
+    },
+    {
+     "email": "meorphis@anthropic.com",
+     "username": "meorphis-anthropic"
+    },
+    {
+     "email": "f@anthropic.com",
+     "username": "felixrieseberg-anthropic"
+    },
+    {
+     "email": "joan@anthropic.com",
+     "username": "joan-anthropic"
+    }
+   ],
+   "license": "SEE LICENSE IN README.md",
+   "date": "2026-12-22T18:39:24.378Z",
+   "links": {
+    "homepage": "https://github.com/anthropics/claude-code",
+    "bugs": "https://github.com/anthropics/claude-code/issues",
+    "npm": "https://www.npmjs.com/package/@anthropic-ai/claude-code"
+   }
+  },
+  "score": {
+   "final": 282.61908,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 3261,
+   "weekly": 938
+  },
+  "dependents": 0,
+  "updated": "2026-12-17T06:23:21.133Z",
+  "searchScore": 273.28476,
+  "package": {
+   "name": "@webex/cc-ai-assistant",
+   "keywords": [],
+   "version": "0.0.0-next.1",
+   "description": "Webex Contact Center Widgets: AI Assistant",
+   "sanitized_name": "@webex/cc-ai-assistant",
+   "publisher": {
+    "email": "webex-jenkins.gen@cisco.com",
+    "username": "webex-jenkins"
+   },
+   "maintainers": [
+    {
+     "email": "webex-jenkins.gen@cisco.com",
+     "username": "webex-jenkins"
+    },
+    {
+     "email": "arun3528@gmail.com",
+     "username": "arun3528"
+    },
+    {
+     "email": "me@adamweeks.com",
+     "username": "adamweeks"
+    },
+    {
+     "email": "webex-components@cisco.com",
+     "username": "webex-components-publisher"
+    },
+    {
+     "email": "spark-web-client.gen@cisco.com",
+     "username": "webex-web-client"
+    },
+    {
+     "email": "webex_web_client.gen@cisco.com",
+     "username": "webex-web-client-gen"
+    }
+   ],
+   "license": "Cisco's General Terms (https://www.cisco.com/site/us/en/about/legal/contract-experience/index.html)",
+   "date": "2026-07-30T12:47:44.936Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/@webex/cc-ai-assistant"
+   }
+  },
+  "score": {
+   "final": 273.28476,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 2831,
+   "weekly": 1014
+  },
+  "dependents": 0,
+  "updated": "2026-12-21T12:51:09.434Z",
+  "searchScore": 258.5867,
+  "package": {
+   "name": "@qfei-design/make-ai-assistant",
+   "keywords": [],
+   "version": "0.4.10",
+   "description": "Platform-wide Make AI Assistant contracts, React shell, and context-aware artifact templates.",
+   "sanitized_name": "@qfei-design/make-ai-assistant",
+   "publisher": {
+    "email": "xunzou@gmail.com",
+    "username": "xunzou"
+   },
+   "maintainers": [
+    {
+     "email": "liguang@qfei.cn",
+     "username": "liguangwuya"
+    },
+    {
+     "email": "bshengtong@163.com",
+     "username": "caojianbo1001"
+    },
+    {
+     "email": "accounts@qfei.cn",
+     "username": "qifeius"
+    },
+    {
+     "email": "xunzou@gmail.com",
+     "username": "xunzou"
+    },
+    {
+     "email": "2209424251@qq.com",
+     "username": "piaoziyue"
+    }
+   ],
+   "date": "2026-12-07T12:41:31.298Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/@qfei-design/make-ai-assistant"
+   }
+  },
+  "score": {
+   "final": 258.5867,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 30561,
+   "weekly": 11072
+  },
+  "dependents": "2",
+  "updated": "2026-12-22T10:33:59.751Z",
+  "searchScore": 258.5086,
+  "package": {
+   "name": "@elementor/angie-logger",
+   "keywords": [
+    "logger",
+    "angie",
+    "elementor",
+    "ai",
+    "utility"
+   ],
+   "version": "0.3.2",
+   "description": "Shared logger utility for Angie AI assistant",
+   "sanitized_name": "@elementor/angie-logger",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "d1fb222f-4af1-41e3-b588-938ec5e7b98a",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "yakir@elementor.com",
+     "username": "kingyes"
+    },
+    {
+     "email": "mati@elementor.com",
+     "username": "mati1000"
+    },
+    {
+     "email": "chene@elementor.com",
+     "username": "chene"
+    },
+    {
+     "email": "cloud-devops@elementor.com",
+     "username": "cloud-devops"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-11-09T15:14:23.902Z",
+   "links": {
+    "homepage": "https://github.com/elementor/elementor-ai/tree/master/packages/angie-logger",
+    "repository": "git+https://github.com/elementor/elementor-ai.git",
+    "bugs": "https://github.com/elementor/elementor-ai/issues",
+    "npm": "https://www.npmjs.com/package/@elementor/angie-logger"
+   }
+  },
+  "score": {
+   "final": 258.5086,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 4159,
+   "weekly": 1856
+  },
+  "dependents": 0,
+  "updated": "2026-12-18T10:13:24.376Z",
+  "searchScore": 255.51468,
+  "package": {
+   "name": "@aggroot-team/aggroot",
+   "keywords": [
+    "ai",
+    "assistant",
+    "llm",
+    "agent"
+   ],
+   "version": "1.14.3",
+   "description": "AggRoot - AI Assistant (Node.js/TypeScript Version)",
+   "sanitized_name": "@aggroot-team/aggroot",
+   "publisher": {
+    "email": "630482521@qq.com",
+    "approver": {
+     "name": "aggroot-team",
+     "email": "630482521@qq.com"
+    },
+    "username": "aggroot-team"
+   },
+   "maintainers": [
+    {
+     "email": "630482521@qq.com",
+     "username": "aggroot-team"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-18T10:12:53.343Z",
+   "links": {
+    "repository": "https://gitcode.com/Mario_z/aita.git",
+    "npm": "https://www.npmjs.com/package/@aggroot-team/aggroot"
+   }
+  },
+  "score": {
+   "final": 255.51468,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 338,
+   "weekly": 176
+  },
+  "dependents": 0,
+  "updated": "2026-12-20T09:06:12.206Z",
+  "searchScore": 255.41591,
+  "package": {
+   "name": "@saber2pr/ai-assistant",
+   "keywords": [
+    "AI Assistant"
+   ],
+   "version": "0.0.18",
+   "description": "AI Assistant",
+   "sanitized_name": "@saber2pr/ai-assistant",
+   "publisher": {
+    "email": "saber2pr@gmail.com",
+    "username": "saber2pr"
+   },
+   "maintainers": [
+    {
+     "email": "saber2pr@gmail.com",
+     "username": "saber2pr"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-01-25T05:11:26.621Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/@saber2pr/ai-assistant"
+   }
+  },
+  "score": {
+   "final": 255.41591,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 1094,
+   "weekly": 475
+  },
+  "dependents": 0,
+  "updated": "2026-12-20T12:01:08.909Z",
+  "searchScore": 252.43326,
+  "package": {
+   "name": "@molecule/app-ai-assistant-default",
+   "keywords": [
+    "molecule",
+    "ai",
+    "assistant",
+    "default"
+   ],
+   "version": "1.0.6",
+   "description": "Default HTTP/SSE AI assistant panel provider",
+   "sanitized_name": "@molecule/app-ai-assistant-default",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "4608573b-7650-42f7-8086-1b96a96b3d98",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "npm@vialoh.me",
+     "username": "vialoh"
+    }
+   ],
+   "license": "Apache-2.0",
+   "date": "2026-11-29T11:46:30.416Z",
+   "links": {
+    "homepage": "https://www.molecule.dev/packages/app-ai-assistant-default",
+    "repository": "git+https://github.com/molecule-dev/molecule.git",
+    "bugs": "https://github.com/molecule-dev/molecule/issues",
+    "npm": "https://www.npmjs.com/package/@molecule/app-ai-assistant-default"
+   }
+  },
+  "score": {
+   "final": 252.43326,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 61720,
+   "weekly": 13965
+  },
+  "dependents": "1",
+  "updated": "2026-12-22T21:27:03.434Z",
+  "searchScore": 252.15744,
+  "package": {
+   "name": "@gravity-ui/aikit",
+   "keywords": [],
+   "version": "3.21.0",
+   "description": "Gravity UI base kit for building ai assistant chats",
+   "sanitized_name": "@gravity-ui/aikit",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "0598ce19-1c1e-4c12-815a-889cdbfacd69",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "resure@yandex.com",
+     "username": "resure"
+    },
+    {
+     "email": "amje@yandex.com",
+     "username": "amje"
+    },
+    {
+     "email": "gravity-ui-bot@yandex.com",
+     "username": "gravity-ui-bot"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-22T21:26:17.984Z",
+   "links": {
+    "homepage": "https://github.com/gravity-ui/aikit#readme",
+    "repository": "git+https://github.com/gravity-ui/aikit.git",
+    "bugs": "https://github.com/gravity-ui/aikit/issues",
+    "npm": "https://www.npmjs.com/package/@gravity-ui/aikit"
+   }
+  },
+  "score": {
+   "final": 252.15744,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 1123,
+   "weekly": 692
+  },
+  "dependents": "1",
+  "updated": "2026-12-16T15:21:16.323Z",
+  "searchScore": 251.96101,
+  "package": {
+   "name": "@klarety-keplergl/ai-assistant",
+   "keywords": [
+    "babel",
+    "es6",
+    "react",
+    "webgl",
+    "visualization",
+    "deck.gl"
+   ],
+   "version": "2.1.395",
+   "description": "kepler.gl AI assistant",
+   "sanitized_name": "@klarety-keplergl/ai-assistant",
+   "publisher": {
+    "email": "admin@klarety.ai",
+    "username": "klarety-ai"
+   },
+   "maintainers": [
+    {
+     "email": "admin@klarety.ai",
+     "username": "klarety-ai"
+    }
+   ],
+   "license": "MIT",
+   "date": "2025-05-28T08:39:02.158Z",
+   "links": {
+    "homepage": "https://github.com/keplergl/kepler.gl#readme",
+    "repository": "git+https://github.com/keplergl/kepler.gl.git",
+    "bugs": "https://github.com/keplergl/kepler.gl/issues",
+    "npm": "https://www.npmjs.com/package/@klarety-keplergl/ai-assistant"
+   }
+  },
+  "score": {
+   "final": 251.96101,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 73381,
+   "weekly": 19748
+  },
+  "dependents": "1",
+  "updated": "2026-12-22T10:33:28.501Z",
+  "searchScore": 248.86107,
+  "package": {
+   "name": "docmd-assistant",
+   "keywords": [
+    "assistant",
+    "ai",
+    "chat",
+    "widget",
+    "documentation",
+    "docmd",
+    "aiplug",
+    "rag"
+   ],
+   "version": "0.1.25",
+   "description": "Universal headless AI Assistant engine with extensible tool execution and custom relay support.",
+   "sanitized_name": "docmd-assistant",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "0a3fd504-48e1-4312-9806-a42ecd0bfc63",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "hello@mgks.dev",
+     "username": "mgks"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-21T09:09:54.913Z",
+   "links": {
+    "homepage": "https://docs.docmd.io/assistant/",
+    "repository": "git+https://github.com/docmd-io/docmd-assistant.git",
+    "bugs": "https://github.com/docmd-io/docmd-assistant/issues",
+    "npm": "https://www.npmjs.com/package/docmd-assistant"
+   }
+  },
+  "score": {
+   "final": 248.86107,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 751,
+   "weekly": 142
+  },
+  "dependents": 0,
+  "updated": "2026-12-21T17:31:10.544Z",
+  "searchScore": 247.90451,
+  "package": {
+   "name": "ishop-ai-assistant",
+   "keywords": [
+    "ishop-ai-assistant",
+    "ishop",
+    "ai",
+    "assistant"
+   ],
+   "version": "1.1.26",
+   "description": "Ishop specific AI assistant (under development...)",
+   "sanitized_name": "ishop-ai-assistant",
+   "publisher": {
+    "email": "643246557@qq.com",
+    "username": "not_name"
+   },
+   "maintainers": [
+    {
+     "email": "643246557@qq.com",
+     "username": "not_name"
+    }
+   ],
+   "date": "2025-01-20T09:14:11.918Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/ishop-ai-assistant"
+   }
+  },
+  "score": {
+   "final": 247.90451,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 1965,
+   "weekly": 201
+  },
+  "dependents": "3",
+  "updated": "2026-12-20T11:04:46.223Z",
+  "searchScore": 240.89244,
+  "package": {
+   "name": "@quirekit/ai-assistant",
+   "keywords": [],
+   "version": "0.4.0",
+   "description": "Product-neutral first-party AI assistant parts: model connections, provider settings, preference stores and the Pi responder.",
+   "sanitized_name": "@quirekit/ai-assistant",
+   "publisher": {
+    "email": "1244943563@qq.com",
+    "username": "shuai01"
+   },
+   "maintainers": [
+    {
+     "email": "1244943563@qq.com",
+     "username": "shuai01"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-20T11:04:15.377Z",
+   "links": {
+    "homepage": "https://github.com/quirekit/quirekit/tree/main/packages/ai/assistant#readme",
+    "repository": "git+https://github.com/quirekit/quirekit.git",
+    "bugs": "https://github.com/quirekit/quirekit/issues",
+    "npm": "https://www.npmjs.com/package/@quirekit/ai-assistant"
+   }
+  },
+  "score": {
+   "final": 240.89244,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 786,
+   "weekly": 446
+  },
+  "dependents": 0,
+  "updated": "2026-12-17T14:26:11.167Z",
+  "searchScore": 238.97258,
+  "package": {
+   "name": "@sweetoburrito/backstage-plugin-ai-assistant",
+   "keywords": [],
+   "version": "0.15.1",
+   "description": "Welcome to the ai-assistant plugin!",
+   "sanitized_name": "@sweetoburrito/backstage-plugin-ai-assistant",
+   "publisher": {
+    "email": "jarredchanner@gmail.com",
+    "username": "sweetoburrito"
+   },
+   "maintainers": [
+    {
+     "email": "jarredchanner@gmail.com",
+     "username": "sweetoburrito"
+    }
+   ],
+   "license": "Apache-2.0",
+   "date": "2026-05-07T11:49:17.338Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/@sweetoburrito/backstage-plugin-ai-assistant"
+   }
+  },
+  "score": {
+   "final": 238.97258,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ }
+]

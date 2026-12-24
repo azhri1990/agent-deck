@@ -1,0 +1,1401 @@
+[
+ {
+  "downloads": {
+   "monthly": 3213,
+   "weekly": 361
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T01:51:29.678Z",
+  "searchScore": 938.81256,
+  "package": {
+   "name": "ai-agent",
+   "keywords": [],
+   "version": "0.0.0",
+   "description": "",
+   "sanitized_name": "ai-agent",
+   "publisher": {
+    "email": "jacoblincool@gmail.com",
+    "username": "jacoblincool"
+   },
+   "maintainers": [
+    {
+     "email": "jacoblincool@gmail.com",
+     "username": "jacoblincool"
+    }
+   ],
+   "license": "MIT",
+   "date": "2023-03-16T18:33:18.124Z",
+   "links": {
+    "homepage": "https://jacoblincool.github.io/ai-agent",
+    "repository": "git+https://github.com/JacobLinCool/ai-agent.git",
+    "bugs": "https://github.com/JacobLinCool/ai-agent/issues",
+    "npm": "https://www.npmjs.com/package/ai-agent"
+   }
+  },
+  "score": {
+   "final": 938.81256,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 36529306,
+   "weekly": 8685494
+  },
+  "dependents": "82",
+  "updated": "2026-12-22T10:35:49.684Z",
+  "searchScore": 361.46964,
+  "package": {
+   "name": "@vercel/detect-agent",
+   "keywords": [
+    "ai",
+    "agent",
+    "detection",
+    "environment",
+    "cursor",
+    "claude",
+    "devin",
+    "automation",
+    "ai-agent"
+   ],
+   "version": "2.0.2",
+   "description": "Detect if code is running in an AI agent or automated development environment",
+   "sanitized_name": "@vercel/detect-agent",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "12e8ebe0-33a0-433d-96b1-9c2dad09afe6",
+     "id": "github"
+    },
+    "approver": {
+     "name": "melkey",
+     "email": "melkeydev@gmail.com"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "matheus.frndes@gmail.com",
+     "username": "matheuss"
+    },
+    {
+     "email": "tknickman@gmail.com",
+     "username": "tknickman"
+    },
+    {
+     "email": "matt.j.straka@gmail.com",
+     "username": "matt.straka"
+    },
+    {
+     "email": "infra+release@vercel.com",
+     "username": "vercel-release-bot"
+    },
+    {
+     "email": "melkeydev@gmail.com",
+     "username": "melkey"
+    },
+    {
+     "email": "team@zeit.co",
+     "username": "zeit-bot"
+    }
+   ],
+   "license": "Apache-2.0",
+   "date": "2026-12-21T21:47:21.198Z",
+   "links": {
+    "homepage": "https://github.com/vercel/vercel/tree/main/packages/detect-agent#readme",
+    "repository": "git+https://github.com/vercel/vercel.git",
+    "bugs": "https://github.com/vercel/vercel/issues",
+    "npm": "https://www.npmjs.com/package/@vercel/detect-agent"
+   }
+  },
+  "score": {
+   "final": 361.46964,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 49997,
+   "weekly": 10620
+  },
+  "dependents": "3",
+  "updated": "2026-12-22T10:53:05.271Z",
+  "searchScore": 352.8888,
+  "package": {
+   "name": "@telnyx/ai-agent-lib",
+   "keywords": [],
+   "version": "0.8.0",
+   "description": "[![npm version](https://img.shields.io/npm/v/@telnyx/ai-agent-lib.svg)](https://www.npmjs.com/package/@telnyx/ai-agent-lib) [![npm downloads](https://img.shields.io/npm/dm/@telnyx/ai-agent-lib.svg)](https://www.npmjs.com/package/@telnyx/ai-agent-lib) [![C",
+   "sanitized_name": "@telnyx/ai-agent-lib",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "b87a3691-2c7e-4073-8fbb-3cada889626b",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "admin@telnyx.com",
+     "username": "team-telnyx"
+    },
+    {
+     "email": "frontend.squad@telnyx.com",
+     "username": "frontend-squad-telnyx"
+    },
+    {
+     "email": "danilo@telnyx.com",
+     "username": "danilo-telnyx"
+    },
+    {
+     "email": "lucas@telnyx.com",
+     "username": "lucasassisrosa"
+    },
+    {
+     "email": "rudra@telnyx.com",
+     "username": "rudra-telnyx"
+    },
+    {
+     "email": "isaac@telnyx.com",
+     "username": "isaad3v"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-11-19T21:36:30.453Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/@telnyx/ai-agent-lib"
+   }
+  },
+  "score": {
+   "final": 352.8888,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 28283,
+   "weekly": 4804
+  },
+  "dependents": "1",
+  "updated": "2026-12-21T06:16:05.529Z",
+  "searchScore": 293.63593,
+  "package": {
+   "name": "@telnyx/ai-agent-widget",
+   "keywords": [],
+   "version": "0.37.0",
+   "description": "A widget for Telnyx AI Agent",
+   "sanitized_name": "@telnyx/ai-agent-widget",
+   "publisher": {
+    "actor": {
+     "name": "frontend-squad-telnyx",
+     "type": "user",
+     "email": "frontend.squad@telnyx.com"
+    },
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "8126a30d-015d-48bc-980d-16ebd8296dc9",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "admin@telnyx.com",
+     "username": "team-telnyx"
+    },
+    {
+     "email": "frontend.squad@telnyx.com",
+     "username": "frontend-squad-telnyx"
+    },
+    {
+     "email": "danilo@telnyx.com",
+     "username": "danilo-telnyx"
+    },
+    {
+     "email": "lucas@telnyx.com",
+     "username": "lucasassisrosa"
+    },
+    {
+     "email": "rudra@telnyx.com",
+     "username": "rudra-telnyx"
+    },
+    {
+     "email": "isaac@telnyx.com",
+     "username": "isaad3v"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-11-19T21:45:39.842Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/@telnyx/ai-agent-widget"
+   }
+  },
+  "score": {
+   "final": 293.63593,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 21877,
+   "weekly": 3695
+  },
+  "dependents": 0,
+  "updated": "2026-12-18T04:02:51.356Z",
+  "searchScore": 293.46777,
+  "package": {
+   "name": "@sendbird/ai-agent-messenger-react",
+   "keywords": [],
+   "version": "1.50.0",
+   "description": "Delight AI Agent Messenger for React",
+   "sanitized_name": "@sendbird/ai-agent-messenger-react",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "actor": {
+     "name": "sendbird",
+     "type": "user",
+     "email": "applications@sendbird.com"
+    },
+    "trustedPublisher": {
+     "oidcConfigId": "d18567ea-5504-49f2-bafc-140ccf674e9d",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "applications@sendbird.com",
+     "username": "sendbird"
+    }
+   ],
+   "date": "2026-12-18T04:02:20.292Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/@sendbird/ai-agent-messenger-react"
+   }
+  },
+  "score": {
+   "final": 293.46777,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 165208,
+   "weekly": 48031
+  },
+  "dependents": "14",
+  "updated": "2026-12-22T10:31:16.779Z",
+  "searchScore": 289.44012,
+  "package": {
+   "name": "@voltagent/core",
+   "keywords": [],
+   "version": "2.11.1",
+   "description": "VoltAgent Core - AI agent framework for JavaScript",
+   "sanitized_name": "@voltagent/core",
+   "publisher": {
+    "email": "omeraplak@gmail.com",
+    "actor": {
+     "name": "omerfarukaplak",
+     "type": "user",
+     "email": "omeraplak@gmail.com"
+    },
+    "username": "omerfarukaplak"
+   },
+   "maintainers": [
+    {
+     "email": "omeraplak@gmail.com",
+     "username": "omerfarukaplak"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-11-04T16:43:46.473Z",
+   "links": {
+    "homepage": "https://github.com/VoltAgent/voltagent#readme",
+    "repository": "git+https://github.com/VoltAgent/voltagent.git",
+    "bugs": "https://github.com/VoltAgent/voltagent/issues",
+    "npm": "https://www.npmjs.com/package/@voltagent/core"
+   }
+  },
+  "score": {
+   "final": 289.44012,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 605595,
+   "weekly": 160597
+  },
+  "dependents": "1",
+  "updated": "2026-12-22T16:39:10.963Z",
+  "searchScore": 289.32825,
+  "package": {
+   "name": "oci-generativeaiagent",
+   "keywords": [],
+   "version": "2.150.1",
+   "description": "OCI NodeJS client for Generative Ai Agent Service",
+   "sanitized_name": "oci-generativeaiagent",
+   "publisher": {
+    "email": "oci-dex-releases-bot_ww@oracle.com",
+    "actor": {
+     "name": "oci-dex-release-bot",
+     "type": "user",
+     "email": "oci-dex-releases-bot_ww@oracle.com"
+    },
+    "username": "oci-dex-release-bot"
+   },
+   "maintainers": [
+    {
+     "email": "oci-dex-releases-bot_ww@oracle.com",
+     "username": "oci-dex-release-bot"
+    }
+   ],
+   "license": "(UPL-1.0 OR Apache-2.0)",
+   "date": "2026-12-22T16:38:39.747Z",
+   "links": {
+    "homepage": "https://github.com/oracle/oci-typescript-sdk#readme",
+    "repository": "git+https://github.com/oracle/oci-typescript-sdk.git",
+    "bugs": "https://github.com/oracle/oci-typescript-sdk/issues",
+    "npm": "https://www.npmjs.com/package/oci-generativeaiagent"
+   }
+  },
+  "score": {
+   "final": 289.32825,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 18554,
+   "weekly": 13487
+  },
+  "dependents": "1",
+  "updated": "2026-12-22T10:31:35.362Z",
+  "searchScore": 279.52432,
+  "package": {
+   "name": "@veai-ru/ai-agent",
+   "keywords": [
+    "pi-package"
+   ],
+   "version": "0.8.2",
+   "description": "Veai AI Agent: a terminal AI coding agent",
+   "sanitized_name": "@veai-ru/ai-agent",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "86449e26-92db-412f-bf8e-ea3c3d9998c7",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "chatgpt2@explyt.com",
+     "username": "explyt-owner"
+    }
+   ],
+   "license": "SEE LICENSE IN LICENSE",
+   "date": "2026-12-22T08:19:24.233Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/@veai-ru/ai-agent"
+   }
+  },
+  "score": {
+   "final": 279.52432,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 10712,
+   "weekly": 2460
+  },
+  "dependents": "5",
+  "updated": "2026-12-22T18:35:45.393Z",
+  "searchScore": 271.89465,
+  "package": {
+   "name": "@cobol-ts/ai-agent",
+   "keywords": [
+    "indexing"
+   ],
+   "version": "2.0.1",
+   "description": "Configured AI agent and conversation projection",
+   "sanitized_name": "@cobol-ts/ai-agent",
+   "publisher": {
+    "email": "phil.rice@validoc.org",
+    "username": "phil-rice"
+   },
+   "maintainers": [
+    {
+     "email": "phil.rice@validoc.org",
+     "username": "phil-rice"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-22T18:35:14.216Z",
+   "links": {
+    "homepage": "https://github.com/cobol-ts/cobol#readme",
+    "repository": "git+https://github.com/cobol-ts/cobol.git",
+    "bugs": "https://github.com/cobol-ts/cobol/issues",
+    "npm": "https://www.npmjs.com/package/@cobol-ts/ai-agent"
+   }
+  },
+  "score": {
+   "final": 271.89465,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 605707,
+   "weekly": 160799
+  },
+  "dependents": "2",
+  "updated": "2026-12-22T16:39:43.339Z",
+  "searchScore": 268.21976,
+  "package": {
+   "name": "oci-generativeaiagentruntime",
+   "keywords": [],
+   "version": "2.150.1",
+   "description": "OCI NodeJS client for Generative Ai Agent Runtime Service",
+   "sanitized_name": "oci-generativeaiagentruntime",
+   "publisher": {
+    "email": "oci-dex-releases-bot_ww@oracle.com",
+    "actor": {
+     "name": "oci-dex-release-bot",
+     "type": "user",
+     "email": "oci-dex-releases-bot_ww@oracle.com"
+    },
+    "username": "oci-dex-release-bot"
+   },
+   "maintainers": [
+    {
+     "email": "oci-dex-releases-bot_ww@oracle.com",
+     "username": "oci-dex-release-bot"
+    }
+   ],
+   "license": "(UPL-1.0 OR Apache-2.0)",
+   "date": "2026-12-22T16:39:11.771Z",
+   "links": {
+    "homepage": "https://github.com/oracle/oci-typescript-sdk#readme",
+    "repository": "git+https://github.com/oracle/oci-typescript-sdk.git",
+    "bugs": "https://github.com/oracle/oci-typescript-sdk/issues",
+    "npm": "https://www.npmjs.com/package/oci-generativeaiagentruntime"
+   }
+  },
+  "score": {
+   "final": 268.21976,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 5500,
+   "weekly": 222
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T11:41:14.158Z",
+  "searchScore": 265.06924,
+  "package": {
+   "name": "@tencent-ai/agent-server",
+   "keywords": [
+    "agent-server"
+   ],
+   "version": "0.0.23-beta",
+   "description": "Tencent AI Agent Server",
+   "sanitized_name": "@tencent-ai/agent-server",
+   "publisher": {
+    "email": "1239746898@qq.com",
+    "actor": {
+     "name": "code_faker",
+     "type": "user",
+     "email": "1239746898@qq.com"
+    },
+    "username": "code_faker"
+   },
+   "maintainers": [
+    {
+     "email": "zhangyunhao116@gmail.com",
+     "username": "eldenzhang"
+    },
+    {
+     "email": "ninoyi@tencent.com",
+     "username": "ninoyi"
+    },
+    {
+     "email": "chuanxuduan@tencent.com",
+     "username": "chuanxuduan"
+    }
+   ],
+   "license": "MIT",
+   "date": "2025-11-17T07:32:55.138Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/@tencent-ai/agent-server"
+   }
+  },
+  "score": {
+   "final": 265.06924,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 19187,
+   "weekly": 11159
+  },
+  "dependents": "1",
+  "updated": "2026-12-22T10:26:33.949Z",
+  "searchScore": 247.88858,
+  "package": {
+   "name": "@explyt/ai-agent",
+   "keywords": [
+    "pi-package"
+   ],
+   "version": "0.8.2",
+   "description": "Explyt AI Agent: a complete AI coding toolkit in a polished terminal UI, with ACP support",
+   "sanitized_name": "@explyt/ai-agent",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "d60b65a5-59ff-4eb5-b107-d5e402c2cf18",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "chatgpt2@explyt.com",
+     "username": "explyt-owner"
+    }
+   ],
+   "license": "SEE LICENSE IN LICENSE",
+   "date": "2026-12-22T08:19:43.296Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/@explyt/ai-agent"
+   }
+  },
+  "score": {
+   "final": 247.88858,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 2234,
+   "weekly": 1135
+  },
+  "dependents": 0,
+  "updated": "2026-12-19T19:46:07.072Z",
+  "searchScore": 245.62323,
+  "package": {
+   "name": "@blade-ai/agent-sdk",
+   "keywords": [
+    "sdk",
+    "blade",
+    "ai",
+    "assistant",
+    "agent",
+    "llm",
+    "node"
+   ],
+   "version": "7.4.16",
+   "description": "Blade AI Agent SDK",
+   "sanitized_name": "@blade-ai/agent-sdk",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "d7231ba4-4421-4eb9-85c5-89d345006d40",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "137844255@qq.com",
+     "username": "echovic"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-10-17T19:03:20.940Z",
+   "links": {
+    "homepage": "https://github.com/echoVic/blade-agent-sdk#readme",
+    "repository": "git+https://github.com/echoVic/blade-agent-sdk.git",
+    "bugs": "https://github.com/echoVic/blade-agent-sdk/issues",
+    "npm": "https://www.npmjs.com/package/@blade-ai/agent-sdk"
+   }
+  },
+  "score": {
+   "final": 245.62323,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 949129,
+   "weekly": 188790
+  },
+  "dependents": "2",
+  "updated": "2026-12-22T10:29:02.365Z",
+  "searchScore": 243.64667,
+  "package": {
+   "name": "rosie-skills",
+   "keywords": [],
+   "version": "0.8.5",
+   "description": "A fast, cross-platform package manager for AI agent skills",
+   "sanitized_name": "rosie-skills",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "oidc:9ae7c2b6-858a-46b7-a83f-259057c410b3",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "matthew@matthewphillips.info",
+     "username": "matthewp"
+    }
+   ],
+   "license": "BSD-3-Clause",
+   "date": "2026-06-29T13:49:47.998Z",
+   "links": {
+    "homepage": "https://github.com/withastro/rosie",
+    "repository": "git+https://github.com/withastro/rosie.git",
+    "bugs": "https://github.com/withastro/rosie/issues",
+    "npm": "https://www.npmjs.com/package/rosie-skills"
+   }
+  },
+  "score": {
+   "final": 243.64667,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 32415,
+   "weekly": 17115
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T10:29:31.534Z",
+  "searchScore": 241.41489,
+  "package": {
+   "name": "@taptap/cli",
+   "keywords": [],
+   "version": "2026.12.20",
+   "description": "TapTap AI Agent CLI",
+   "sanitized_name": "@taptap/cli",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "3ca6008f-ea3d-41ce-af60-d8f546322711",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "xdanger@gmail.com",
+     "username": "xdanger"
+    },
+    {
+     "email": "passport@taptap.com",
+     "username": "taptap-passport"
+    },
+    {
+     "email": "icepro@xd.com",
+     "username": "icepro-taptap"
+    },
+    {
+     "email": "zhoufeng@xd.com",
+     "username": "zhoufeng7z7"
+    },
+    {
+     "email": "ding3725371@hotmail.com",
+     "username": "mikoto_zero"
+    },
+    {
+     "email": "shengyongkang@xd.com",
+     "username": "noahsheng"
+    },
+    {
+     "email": "zhouxianli@xd.com",
+     "username": "xianli"
+    },
+    {
+     "email": "chenke@xd.com",
+     "username": "hellovass"
+    },
+    {
+     "email": "apollopy@xd.com",
+     "username": "apollopy-xd"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-21T08:39:20.056Z",
+   "links": {
+    "homepage": "https://github.com/taptap/cli#readme",
+    "repository": "git+https://github.com/taptap/cli.git",
+    "bugs": "https://github.com/taptap/cli/issues",
+    "npm": "https://www.npmjs.com/package/@taptap/cli"
+   }
+  },
+  "score": {
+   "final": 241.41489,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 6360,
+   "weekly": 1394
+  },
+  "dependents": "2",
+  "updated": "2026-12-18T15:14:32.544Z",
+  "searchScore": 238.6761,
+  "package": {
+   "name": "@multiplayer-app/ai-agent-db",
+   "keywords": [],
+   "version": "0.4.53",
+   "description": "Shared MongoDB schemas and connection for Multiplayer AI agent services",
+   "sanitized_name": "@multiplayer-app/ai-agent-db",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "d1fe1a91-6744-4517-b3d5-37952ac11502",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "tomjohnson3@gmail.com",
+     "username": "tomjohnson3"
+    },
+    {
+     "email": "prp@pobox.com",
+     "username": "ppessoa"
+    },
+    {
+     "email": "dmytro@multiplayer.app",
+     "username": "dmytro.shvaika.multiplayer"
+    },
+    {
+     "email": "natalia@multiplayer.app",
+     "username": "natalia_molchanova"
+    },
+    {
+     "email": "gegham@multiplayer.app",
+     "username": "gegham-mp"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-18T15:14:01.534Z",
+   "links": {
+    "homepage": "https://github.com/multiplayer-app/multiplayer-ai-agents#readme",
+    "repository": "git+https://github.com/multiplayer-app/multiplayer-ai-agents.git",
+    "bugs": "https://github.com/multiplayer-app/multiplayer-ai-agents/issues",
+    "npm": "https://www.npmjs.com/package/@multiplayer-app/ai-agent-db"
+   }
+  },
+  "score": {
+   "final": 238.6761,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 6017,
+   "weekly": 1326
+  },
+  "dependents": "1",
+  "updated": "2026-12-18T15:16:40.566Z",
+  "searchScore": 235.78372,
+  "package": {
+   "name": "@multiplayer-app/ai-agent-node",
+   "keywords": [
+    "ai-agent",
+    "library"
+   ],
+   "version": "0.4.53",
+   "description": "AI Agent Node.js library for multiplayer ai agents",
+   "sanitized_name": "@multiplayer-app/ai-agent-node",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "25593cf9-a554-4e9d-adf6-5b5aaab86cba",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "tomjohnson3@gmail.com",
+     "username": "tomjohnson3"
+    },
+    {
+     "email": "prp@pobox.com",
+     "username": "ppessoa"
+    },
+    {
+     "email": "dmytro@multiplayer.app",
+     "username": "dmytro.shvaika.multiplayer"
+    },
+    {
+     "email": "natalia@multiplayer.app",
+     "username": "natalia_molchanova"
+    },
+    {
+     "email": "gegham@multiplayer.app",
+     "username": "gegham-mp"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-18T15:16:09.218Z",
+   "links": {
+    "homepage": "https://github.com/multiplayer-app/multiplayer-ai-agents#readme",
+    "repository": "git+https://github.com/multiplayer-app/multiplayer-ai-agents.git",
+    "bugs": "https://github.com/multiplayer-app/multiplayer-ai-agents/issues",
+    "npm": "https://www.npmjs.com/package/@multiplayer-app/ai-agent-node"
+   }
+  },
+  "score": {
+   "final": 235.78372,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 32255,
+   "weekly": 10882
+  },
+  "dependents": "2",
+  "updated": "2026-12-17T11:45:42.863Z",
+  "searchScore": 235.6553,
+  "package": {
+   "name": "@21st-extension/toolbar",
+   "keywords": [
+    "21st.dev",
+    "toolbar",
+    "ai",
+    "devtool",
+    "agent",
+    "interaction"
+   ],
+   "version": "0.5.14",
+   "description": "21st.dev toolbar SDK for AI Agent interaction.",
+   "sanitized_name": "@21st-extension/toolbar",
+   "publisher": {
+    "actor": {
+     "name": "danverr",
+     "type": "user",
+     "email": "ddmaryakhin@mail.ru"
+    },
+    "email": "ddmaryakhin@mail.ru",
+    "username": "danverr"
+   },
+   "maintainers": [
+    {
+     "email": "ddmaryakhin@mail.ru",
+     "username": "danverr"
+    }
+   ],
+   "license": "AGPL-3.0-only",
+   "date": "2025-07-07T14:17:23.610Z",
+   "links": {
+    "homepage": "https://21st.dev",
+    "repository": "git+https://github.com/21st-dev/21st-extension.git",
+    "bugs": "https://github.com/21st-dev/21st-extension/issues",
+    "npm": "https://www.npmjs.com/package/@21st-extension/toolbar"
+   }
+  },
+  "score": {
+   "final": 235.6553,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 23909,
+   "weekly": 13685
+  },
+  "dependents": "2",
+  "updated": "2026-12-22T10:32:29.271Z",
+  "searchScore": 233.38824,
+  "package": {
+   "name": "@cydm/pie",
+   "keywords": [
+    "cli",
+    "ai",
+    "agent",
+    "coding"
+   ],
+   "version": "4.25.1",
+   "description": "Pie AI Agent CLI",
+   "sanitized_name": "@cydm/pie",
+   "publisher": {
+    "email": "npm@cydream.tech",
+    "username": "cydm"
+   },
+   "maintainers": [
+    {
+     "email": "npm@cydream.tech",
+     "username": "cydm"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-22T10:15:06.358Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/@cydm/pie"
+   }
+  },
+  "score": {
+   "final": 233.38824,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 4805,
+   "weekly": 1388
+  },
+  "dependents": 0,
+  "updated": "2026-12-16T11:48:46.120Z",
+  "searchScore": 233.35725,
+  "package": {
+   "name": "@sendbird/ai-agent-messenger-react-native",
+   "keywords": [
+    "react-native",
+    "ios",
+    "android",
+    "sendbird",
+    "ai-agent",
+    "messenger",
+    "chat",
+    "chatbot"
+   ],
+   "version": "1.34.1",
+   "description": "Delight AI Agent Messenger for React Native",
+   "sanitized_name": "@sendbird/ai-agent-messenger-react-native",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "f741d502-eb3e-4398-b9c5-b8d0f130263c",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "applications@sendbird.com",
+     "username": "sendbird"
+    }
+   ],
+   "date": "2026-12-09T11:35:31.603Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/@sendbird/ai-agent-messenger-react-native"
+   }
+  },
+  "score": {
+   "final": 233.35725,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 1366,
+   "weekly": 723
+  },
+  "dependents": 0,
+  "updated": "2026-12-16T13:06:15.424Z",
+  "searchScore": 231.5823,
+  "package": {
+   "name": "eternal-ai-agent-studio",
+   "keywords": [],
+   "version": "0.1.1",
+   "description": "Eternal Ai Agent Studio",
+   "sanitized_name": "eternal-ai-agent-studio",
+   "publisher": {
+    "email": "peter@newbitcoincity.com",
+    "username": "peterparkernho"
+   },
+   "maintainers": [
+    {
+     "email": "peter@newbitcoincity.com",
+     "username": "peterparkernho"
+    }
+   ],
+   "license": "MIT",
+   "date": "2025-02-12T04:55:57.383Z",
+   "links": {
+    "homepage": "https://github.com/TrustlessComputer/eternalai-agent-studio",
+    "npm": "https://www.npmjs.com/package/eternal-ai-agent-studio"
+   }
+  },
+  "score": {
+   "final": 231.5823,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 13762,
+   "weekly": 11061
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T10:30:18.411Z",
+  "searchScore": 230.52788,
+  "package": {
+   "name": "@alvin0/ai-agent-sdk-provider-openai",
+   "keywords": [],
+   "version": "0.1.19",
+   "description": "Universal OpenAI adapter and provider plugin for ai-agent-sdk",
+   "sanitized_name": "@alvin0/ai-agent-sdk-provider-openai",
+   "publisher": {
+    "email": "chaulamdinhai@gmail.com",
+    "username": "alvin0"
+   },
+   "maintainers": [
+    {
+     "email": "chaulamdinhai@gmail.com",
+     "username": "alvin0"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-03T12:38:10.367Z",
+   "links": {
+    "homepage": "https://github.com/alvin0/ai-agent-sdk/tree/main/packages/provider-openai#readme",
+    "repository": "git+https://github.com/alvin0/ai-agent-sdk.git",
+    "bugs": "https://github.com/alvin0/ai-agent-sdk/issues",
+    "npm": "https://www.npmjs.com/package/@alvin0/ai-agent-sdk-provider-openai"
+   }
+  },
+  "score": {
+   "final": 230.52788,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 318787,
+   "weekly": 50109
+  },
+  "dependents": "1",
+  "updated": "2026-12-22T10:29:56.400Z",
+  "searchScore": 229.96214,
+  "package": {
+   "name": "detect-agent",
+   "keywords": [
+    "ai",
+    "agent",
+    "detection",
+    "environment",
+    "cursor",
+    "claude",
+    "devin",
+    "automation",
+    "ai-agent"
+   ],
+   "version": "1.2.0",
+   "description": "Detect if code is running in an AI agent or automated development environment",
+   "sanitized_name": "detect-agent",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "oidc:6972cc2d-a027-4b50-9519-65a89febaae0",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "qual1337@gmail.com",
+     "username": "quuu"
+    }
+   ],
+   "license": "Apache-2.0",
+   "date": "2026-08-11T18:10:13.954Z",
+   "links": {
+    "homepage": "https://github.com/vercel/detect-agent#readme",
+    "repository": "git+https://github.com/vercel/detect-agent.git",
+    "bugs": "https://github.com/vercel/detect-agent/issues",
+    "npm": "https://www.npmjs.com/package/detect-agent"
+   }
+  },
+  "score": {
+   "final": 229.96214,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 340338,
+   "weekly": 112025
+  },
+  "dependents": "1",
+  "updated": "2026-12-22T23:03:21.034Z",
+  "searchScore": 229.53816,
+  "package": {
+   "name": "paperclipai",
+   "keywords": [
+    "paperclip",
+    "ai",
+    "agents",
+    "orchestration",
+    "cli"
+   ],
+   "version": "2026.1221.0",
+   "description": "Paperclip CLI — orchestrate AI agent teams to run a business",
+   "sanitized_name": "paperclipai",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "a7864838-062f-42f3-8176-02907102e1da",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "bippadotta@protonmail.com",
+     "username": "dotta"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-22T00:28:30.427Z",
+   "links": {
+    "homepage": "https://github.com/paperclipai/paperclip",
+    "repository": "git+https://github.com/paperclipai/paperclip.git",
+    "bugs": "https://github.com/paperclipai/paperclip/issues",
+    "npm": "https://www.npmjs.com/package/paperclipai"
+   }
+  },
+  "score": {
+   "final": 229.53816,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 58935,
+   "weekly": 25171
+  },
+  "dependents": "1",
+  "updated": "2026-12-22T15:18:33.713Z",
+  "searchScore": 228.29933,
+  "package": {
+   "name": "@sema-agent/core",
+   "keywords": [
+    "ai",
+    "agent",
+    "llm",
+    "tools",
+    "mcp",
+    "openai-compatible",
+    "tidb",
+    "stateless"
+   ],
+   "version": "7.82.0",
+   "description": "Stateless, task-oriented AI agent core",
+   "sanitized_name": "@sema-agent/core",
+   "publisher": {
+    "email": "clayboby@outlook.com",
+    "username": "vivi-ai"
+   },
+   "maintainers": [
+    {
+     "email": "clayboby@outlook.com",
+     "username": "vivi-ai"
+    }
+   ],
+   "license": "BUSL-1.1",
+   "date": "2026-12-20T03:05:14.750Z",
+   "links": {
+    "homepage": "https://github.com/sema-agent/sema-core#readme",
+    "repository": "git+https://github.com/sema-agent/sema-core.git",
+    "bugs": "https://github.com/sema-agent/sema-core/issues",
+    "npm": "https://www.npmjs.com/package/@sema-agent/core"
+   }
+  },
+  "score": {
+   "final": 228.29933,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ }
+]

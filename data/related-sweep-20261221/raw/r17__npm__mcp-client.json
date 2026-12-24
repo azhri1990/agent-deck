@@ -1,0 +1,1470 @@
+[
+ {
+  "downloads": {
+   "monthly": 19245,
+   "weekly": 5259
+  },
+  "dependents": "20",
+  "updated": "2026-12-20T06:29:11.294Z",
+  "searchScore": 1360.2621,
+  "package": {
+   "name": "mcp-client",
+   "keywords": [
+    "MCP",
+    "Client",
+    "EventSource",
+    "SSE"
+   ],
+   "version": "1.13.1",
+   "description": "An MCP client for Node.js",
+   "sanitized_name": "mcp-client",
+   "publisher": {
+    "email": "frank@glama.ai",
+    "actor": {
+     "name": "punkpeye",
+     "type": "user",
+     "email": "frank@glama.ai"
+    },
+    "username": "punkpeye"
+   },
+   "maintainers": [
+    {
+     "email": "frank@glama.ai",
+     "username": "punkpeye"
+    }
+   ],
+   "license": "MIT",
+   "date": "2025-08-07T14:00:40.256Z",
+   "links": {
+    "homepage": "https://glama.ai/mcp",
+    "repository": "git+https://github.com/punkpeye/mcp-client.git",
+    "bugs": "https://github.com/punkpeye/mcp-client/issues",
+    "npm": "https://www.npmjs.com/package/mcp-client"
+   }
+  },
+  "score": {
+   "final": 1360.2621,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 3198453,
+   "weekly": 832976
+  },
+  "dependents": "114",
+  "updated": "2026-12-22T10:26:30.160Z",
+  "searchScore": 351.28708,
+  "package": {
+   "name": "@deepseek-ai/dsh-mcp-client",
+   "keywords": [],
+   "version": "0.0.1-rc.1",
+   "description": "MCP client bridge: connects to MCP servers and registers their tools on ctx.tools",
+   "sanitized_name": "@deepseek-ai/dsh-mcp-client",
+   "publisher": {
+    "email": "imccyu@gmail.com",
+    "username": "imccyu"
+   },
+   "maintainers": [
+    {
+     "email": "imccyu@gmail.com",
+     "username": "imccyu"
+    },
+    {
+     "email": "tianyi@deepseek.com",
+     "username": "tianyicui-deepseek"
+    }
+   ],
+   "license": "BSD-3-Clause",
+   "date": "2026-08-10T19:38:15.865Z",
+   "links": {
+    "homepage": "https://github.com/deepseek-ai/deepseek-harness#readme",
+    "repository": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "bugs": "https://github.com/deepseek-ai/deepseek-harness/issues",
+    "npm": "https://www.npmjs.com/package/@deepseek-ai/dsh-mcp-client"
+   }
+  },
+  "score": {
+   "final": 351.28708,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 286811,
+   "weekly": 69433
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T10:30:43.868Z",
+  "searchScore": 248.71967,
+  "package": {
+   "name": "n8n-nodes-mcp-client",
+   "keywords": [
+    "n8n",
+    "4Runr",
+    "mcp",
+    "automation",
+    "ai-agent",
+    "custom-node",
+    "sse"
+   ],
+   "version": "0.2.12",
+   "description": "4Runr's custom MCP Client node for n8n — connects to a self-hosted MCP server via SSE and streams tool definitions to n8n AI Agents.",
+   "sanitized_name": "n8n-nodes-mcp-client",
+   "publisher": {
+    "email": "KyanBergeron@4runrtech.com",
+    "username": "kyanbergeron.4runr"
+   },
+   "maintainers": [
+    {
+     "email": "KyanBergeron@4runrtech.com",
+     "username": "kyanbergeron.4runr"
+    }
+   ],
+   "license": "MIT",
+   "date": "2025-05-17T23:55:22.533Z",
+   "links": {
+    "homepage": "https://github.com/KyanBergeron4Runr/4Runr-N8N-MCP-Node#readme",
+    "repository": "git+https://github.com/KyanBergeron4Runr/4Runr-N8N-MCP-Node.git",
+    "bugs": "https://github.com/KyanBergeron4Runr/4Runr-N8N-MCP-Node/issues",
+    "npm": "https://www.npmjs.com/package/n8n-nodes-mcp-client"
+   }
+  },
+  "score": {
+   "final": 248.71967,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 2617,
+   "weekly": 492
+  },
+  "dependents": "4",
+  "updated": "2026-12-21T22:36:18.089Z",
+  "searchScore": 240.65512,
+  "package": {
+   "name": "@dxos/mcp-client",
+   "keywords": [],
+   "version": "0.17.0",
+   "description": "MCP client.",
+   "sanitized_name": "@dxos/mcp-client",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "8403583e-9c9e-4a79-b5c8-1ee74678e3c2",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "rich.burdon@gmail.com",
+     "username": "richburdon"
+    },
+    {
+     "email": "maretskii@gmail.com",
+     "username": "marik_d"
+    },
+    {
+     "email": "josiah@witt.life",
+     "username": "wittjosiah"
+    },
+    {
+     "email": "bot@dxos.org",
+     "username": "dxos-bot"
+    },
+    {
+     "email": "veremchukmukola@gmail.com",
+     "username": "mykola-vrmchk"
+    }
+   ],
+   "license": "FSL-1.1-Apache-2.0",
+   "date": "2026-11-20T01:48:33.124Z",
+   "links": {
+    "homepage": "https://dxos.org",
+    "repository": "https://github.com/dxos/dxos",
+    "bugs": "https://github.com/dxos/dxos/issues",
+    "npm": "https://www.npmjs.com/package/@dxos/mcp-client"
+   }
+  },
+  "score": {
+   "final": 240.65512,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 2707,
+   "weekly": 607
+  },
+  "dependents": "1",
+  "updated": "2026-12-22T12:33:35.926Z",
+  "searchScore": 228.50276,
+  "package": {
+   "name": "@eggjs/tegg-mcp-client",
+   "keywords": [
+    "egg",
+    "plugin",
+    "typescript",
+    "module",
+    "tegg",
+    "mcp"
+   ],
+   "version": "3.88.7",
+   "description": "mcp client for egg",
+   "sanitized_name": "@eggjs/tegg-mcp-client",
+   "publisher": {
+    "email": "644171127@qq.com",
+    "username": "akitasummer"
+   },
+   "maintainers": [
+    {
+     "email": "gxkl203@gmail.com",
+     "username": "gxkl"
+    },
+    {
+     "email": "fengmk2+eggjs@gmail.com",
+     "username": "eggjs-admin"
+    },
+    {
+     "email": "fengmk2@gmail.com",
+     "username": "fengmk2"
+    },
+    {
+     "email": "atian25@qq.com",
+     "username": "atian25"
+    },
+    {
+     "email": "yeekwanvong@gmail.com",
+     "username": "hyj1991"
+    },
+    {
+     "email": "killa07071201@gmail.com",
+     "username": "killagu"
+    },
+    {
+     "email": "2001-wms@163.com",
+     "username": "coolme200"
+    },
+    {
+     "email": "644171127@qq.com",
+     "username": "akitasummer"
+    },
+    {
+     "email": "elrrrrrrr@gmail.com",
+     "username": "elrrrrrrr"
+    },
+    {
+     "email": "ljracm@gmail.com",
+     "username": "niania"
+    },
+    {
+     "email": "dddDipper30@gmail.com",
+     "username": "nuonuo30"
+    }
+   ],
+   "date": "2026-12-22T12:33:05.016Z",
+   "links": {
+    "homepage": "https://github.com/eggjs/tegg",
+    "repository": "git+ssh://git@github.com/eggjs/tegg.git",
+    "bugs": "https://github.com/eggjs/tegg/issues",
+    "npm": "https://www.npmjs.com/package/@eggjs/tegg-mcp-client"
+   }
+  },
+  "score": {
+   "final": 228.50276,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 46584,
+   "weekly": 14304
+  },
+  "dependents": "1",
+  "updated": "2026-12-21T06:21:05.862Z",
+  "searchScore": 227.21683,
+  "package": {
+   "name": "@lushly-dev/afd-client",
+   "keywords": [
+    "afd",
+    "mcp",
+    "ai-agents",
+    "sse",
+    "client"
+   ],
+   "version": "3.3.0",
+   "description": "MCP client library for Agent-First Development",
+   "sanitized_name": "@lushly-dev/afd-client",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "1a5d29f4-232f-4d99-8636-e1272c3b002a",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "falkicon@gmail.com",
+     "username": "lushly-admin"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-18T22:19:39.830Z",
+   "links": {
+    "homepage": "https://github.com/lushly-dev/afd#readme",
+    "repository": "git+https://github.com/lushly-dev/afd.git",
+    "bugs": "https://github.com/lushly-dev/afd/issues",
+    "npm": "https://www.npmjs.com/package/@lushly-dev/afd-client"
+   }
+  },
+  "score": {
+   "final": 227.21683,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 16957,
+   "weekly": 2692
+  },
+  "dependents": "8",
+  "updated": "2026-12-17T11:26:23.924Z",
+  "searchScore": 226.64598,
+  "package": {
+   "name": "@agent-infra/mcp-client",
+   "keywords": [],
+   "version": "1.2.29",
+   "description": "An MCP Client to run servers for Electron apps, support same-process approaching",
+   "sanitized_name": "@agent-infra/mcp-client",
+   "publisher": {
+    "email": "oanakiaja@gmail.com",
+    "actor": {
+     "name": "ycjcl868",
+     "type": "user",
+     "email": "45808948@qq.com"
+    },
+    "username": "oanakiaja"
+   },
+   "maintainers": [
+    {
+     "email": "songhn233@gmail.com",
+     "username": "songhn"
+    },
+    {
+     "email": "oanakiaja@gmail.com",
+     "username": "oanakiaja"
+    },
+    {
+     "email": "472590061@qq.com",
+     "username": "ulivz"
+    },
+    {
+     "email": "45808948@qq.com",
+     "username": "ycjcl868"
+    },
+    {
+     "email": "skychx@hotmail.com",
+     "username": "skychx"
+    },
+    {
+     "email": "zhaoqinghao@bytedance.com",
+     "username": "zhaoheh"
+    },
+    {
+     "email": "chenjianpersonal@gmail.com",
+     "username": "chenjian-bzh"
+    }
+   ],
+   "date": "2025-12-15T06:31:48.258Z",
+   "links": {
+    "homepage": "https://github.com/bytedance/UI-TARS-desktop",
+    "repository": "git+https://github.com/bytedance/UI-TARS-desktop.git",
+    "bugs": "https://github.com/bytedance/UI-TARS-desktop/issues",
+    "npm": "https://www.npmjs.com/package/@agent-infra/mcp-client"
+   }
+  },
+  "score": {
+   "final": 226.64598,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 14781,
+   "weekly": 3096
+  },
+  "dependents": 0,
+  "updated": "2026-12-21T16:48:52.665Z",
+  "searchScore": 226.57803,
+  "package": {
+   "name": "@amerged/ohmyhost-mcp",
+   "keywords": [],
+   "version": "0.1.120",
+   "description": "ohmyho.st mcp client",
+   "sanitized_name": "@amerged/ohmyhost-mcp",
+   "publisher": {
+    "email": "smertens@amerged.com",
+    "username": "amerged"
+   },
+   "maintainers": [
+    {
+     "email": "smertens@amerged.com",
+     "username": "amerged"
+    }
+   ],
+   "license": "Apache-2.0",
+   "date": "2026-12-21T16:48:21.667Z",
+   "links": {
+    "homepage": "https://docs.ohmyho.st/",
+    "repository": "git+https://github.com/amerged-org/ohmyhost-mcp.git",
+    "bugs": "https://docs.ohmyho.st/support",
+    "npm": "https://www.npmjs.com/package/@amerged/ohmyhost-mcp"
+   }
+  },
+  "score": {
+   "final": 226.57803,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 99469,
+   "weekly": 16981
+  },
+  "dependents": "3",
+  "updated": "2026-12-22T10:33:30.038Z",
+  "searchScore": 225.49074,
+  "package": {
+   "name": "@gleanwork/mcp-config-schema",
+   "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "glean",
+    "configuration",
+    "schema"
+   ],
+   "version": "5.4.1",
+   "description": "Type-safe schemas and builders for MCP client configurations",
+   "sanitized_name": "@gleanwork/mcp-config-schema",
+   "publisher": {
+    "email": "steve.calvert@glean.com",
+    "username": "steve-calvert-glean"
+   },
+   "maintainers": [
+    {
+     "email": "vardhman.singh@glean.com",
+     "username": "vardhman-singh"
+    },
+    {
+     "email": "travis.hoover@glean.com",
+     "username": "travis-hoover-glean"
+    },
+    {
+     "email": "tao.zhou@glean.com",
+     "username": "taozhou-glean"
+    },
+    {
+     "email": "dejim.juang@glean.com",
+     "username": "dejim-juang-glean"
+    },
+    {
+     "email": "chris.freeman@glean.com",
+     "username": "cfreeman-glean"
+    },
+    {
+     "email": "chenhao.yang@glean.com",
+     "username": "chenhao-yang-glean"
+    },
+    {
+     "email": "nathaniel.furniss@glean.com",
+     "username": "nlfurniss-glean"
+    },
+    {
+     "email": "steve.calvert@glean.com",
+     "username": "steve-calvert-glean"
+    },
+    {
+     "email": "robert.jackson@glean.com",
+     "username": "rwjblue-glean"
+    },
+    {
+     "email": "david.hamilton@glean.com",
+     "username": "david-hamilton-glean"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-07-29T20:49:42.434Z",
+   "links": {
+    "homepage": "https://github.com/gleanwork/mcp-config#readme",
+    "repository": "git+ssh://git@github.com/gleanwork/mcp-config.git",
+    "bugs": "https://github.com/gleanwork/mcp-config/issues",
+    "npm": "https://www.npmjs.com/package/@gleanwork/mcp-config-schema"
+   }
+  },
+  "score": {
+   "final": 225.49074,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 1612,
+   "weekly": 145
+  },
+  "dependents": 0,
+  "updated": "2026-12-16T17:11:25.900Z",
+  "searchScore": 223.38722,
+  "package": {
+   "name": "mockfly-mcp-client",
+   "keywords": [],
+   "version": "2.0.2",
+   "description": "Mockfly MCP Client",
+   "sanitized_name": "mockfly-mcp-client",
+   "publisher": {
+    "email": "sergiozamarro@hotmail.com",
+    "username": "zamarrowski"
+   },
+   "maintainers": [
+    {
+     "email": "sergiozamarro@hotmail.com",
+     "username": "zamarrowski"
+    }
+   ],
+   "license": "ISC",
+   "date": "2026-09-30T11:45:07.451Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/mockfly-mcp-client"
+   }
+  },
+  "score": {
+   "final": 223.38722,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 3293,
+   "weekly": 775
+  },
+  "dependents": "4",
+  "updated": "2026-12-22T12:31:43.721Z",
+  "searchScore": 219.99045,
+  "package": {
+   "name": "@eggjs/mcp-client",
+   "keywords": [
+    "egg",
+    "mcp",
+    "tegg",
+    "typescript"
+   ],
+   "version": "4.1.0",
+   "description": "tegg mcp client",
+   "sanitized_name": "@eggjs/mcp-client",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "1bc8e3e0-64b9-4a09-9764-8497333c402f",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "gxkl203@gmail.com",
+     "username": "gxkl"
+    },
+    {
+     "email": "fengmk2+eggjs@gmail.com",
+     "username": "eggjs-admin"
+    },
+    {
+     "email": "fengmk2@gmail.com",
+     "username": "fengmk2"
+    },
+    {
+     "email": "atian25@qq.com",
+     "username": "atian25"
+    },
+    {
+     "email": "yeekwanvong@gmail.com",
+     "username": "hyj1991"
+    },
+    {
+     "email": "killa07071201@gmail.com",
+     "username": "killagu"
+    },
+    {
+     "email": "2001-wms@163.com",
+     "username": "coolme200"
+    },
+    {
+     "email": "644171127@qq.com",
+     "username": "akitasummer"
+    },
+    {
+     "email": "elrrrrrrr@gmail.com",
+     "username": "elrrrrrrr"
+    },
+    {
+     "email": "ljracm@gmail.com",
+     "username": "niania"
+    },
+    {
+     "email": "dddDipper30@gmail.com",
+     "username": "nuonuo30"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-10-07T08:24:10.857Z",
+   "links": {
+    "homepage": "https://github.com/eggjs/egg/tree/next/tegg/core/mcp-client",
+    "repository": "git+https://github.com/eggjs/egg.git",
+    "bugs": "https://github.com/eggjs/egg/issues",
+    "npm": "https://www.npmjs.com/package/@eggjs/mcp-client"
+   }
+  },
+  "score": {
+   "final": 219.99045,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 1309165,
+   "weekly": 455263
+  },
+  "dependents": "9",
+  "updated": "2026-12-22T10:27:36.644Z",
+  "searchScore": 218.98894,
+  "package": {
+   "name": "@deepseek-ai/dsh-mcp-manager",
+   "keywords": [],
+   "version": "0.2.2-rc.2",
+   "description": "MCP server manager: a settings-driven fleet of mcp-client instances with runtime status, restart, and probe",
+   "sanitized_name": "@deepseek-ai/dsh-mcp-manager",
+   "publisher": {
+    "email": "imccyu@gmail.com",
+    "username": "imccyu"
+   },
+   "maintainers": [
+    {
+     "email": "imccyu@gmail.com",
+     "username": "imccyu"
+    },
+    {
+     "email": "tianyi@deepseek.com",
+     "username": "tianyicui-deepseek"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-11-12T02:14:12.444Z",
+   "links": {
+    "homepage": "https://github.com/deepseek-ai/deepseek-harness#readme",
+    "repository": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "bugs": "https://github.com/deepseek-ai/deepseek-harness/issues",
+    "npm": "https://www.npmjs.com/package/@deepseek-ai/dsh-mcp-manager"
+   }
+  },
+  "score": {
+   "final": 218.98894,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 46469890,
+   "weekly": 12181800
+  },
+  "dependents": "233",
+  "updated": "2026-12-22T10:34:21.157Z",
+  "searchScore": 215.07191,
+  "package": {
+   "name": "@ai-sdk/mcp",
+   "keywords": [
+    "ai",
+    "mcp"
+   ],
+   "version": "2.0.121",
+   "description": "The **Model Context Protocol (MCP) client** for the [AI SDK](https://ai-sdk.dev/docs) lets you connect to MCP servers and use their tools with AI SDK functions like `generateText` and `streamText`.",
+   "sanitized_name": "@ai-sdk/mcp",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "89789df1-3c61-42f5-8b4f-1fcbd5455d78",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "matheus.frndes@gmail.com",
+     "username": "matheuss"
+    },
+    {
+     "email": "matt.j.straka@gmail.com",
+     "username": "matt.straka"
+    }
+   ],
+   "license": "Apache-2.0",
+   "date": "2026-12-21T20:17:50.572Z",
+   "links": {
+    "homepage": "https://ai-sdk.dev/docs",
+    "repository": "https://github.com/vercel/ai",
+    "bugs": "https://github.com/vercel/ai/issues",
+    "npm": "https://www.npmjs.com/package/@ai-sdk/mcp"
+   }
+  },
+  "score": {
+   "final": 215.07191,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 1466,
+   "weekly": 93
+  },
+  "dependents": 0,
+  "updated": "2026-12-18T06:56:09.375Z",
+  "searchScore": 215.00377,
+  "package": {
+   "name": "@slvrio/storyblok-mcp-client",
+   "keywords": [
+    "modelcontextprotocol",
+    "llm",
+    "ai",
+    "stdio",
+    "storyblok",
+    "client"
+   ],
+   "version": "0.0.1",
+   "description": "Storyblok MCP client",
+   "sanitized_name": "@slvrio/storyblok-mcp-client",
+   "publisher": {
+    "email": "slvrltd@gmail.com",
+    "username": "kshevitskiy"
+   },
+   "maintainers": [
+    {
+     "email": "slvrltd@gmail.com",
+     "username": "kshevitskiy"
+    }
+   ],
+   "license": "MIT",
+   "date": "2025-03-13T23:17:15.755Z",
+   "links": {
+    "homepage": "https://github.com/kshevitskiy/mcp-tool#readme",
+    "repository": "git+https://github.com/kshevitskiy/mcp-tool.git",
+    "bugs": "https://github.com/kshevitskiy/mcp-tool/issues",
+    "npm": "https://www.npmjs.com/package/@slvrio/storyblok-mcp-client"
+   }
+  },
+  "score": {
+   "final": 215.00377,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 11941,
+   "weekly": 2442
+  },
+  "dependents": "2",
+  "updated": "2026-12-22T03:24:04.139Z",
+  "searchScore": 212.8152,
+  "package": {
+   "name": "@memberjunction/ai-mcp-client",
+   "keywords": [],
+   "version": "6.2.7",
+   "description": "MemberJunction: Model Context Protocol (MCP) - Client Implementation for consuming external MCP servers",
+   "sanitized_name": "@memberjunction/ai-mcp-client",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "c9227163-6530-4ba1-af86-1ed548b99560",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "craig.adam@bluecypress.io",
+     "username": "craig.adam.bc"
+    },
+    {
+     "email": "ethan.lin@bluecypress.io",
+     "username": "ethan-bc"
+    },
+    {
+     "email": "jordan.fanapour@bluecypress.io",
+     "username": "jordanfanapour"
+    },
+    {
+     "email": "madhav.subramaniyam@bluecypress.io",
+     "username": "ms-bc"
+    },
+    {
+     "email": "caitlin.tuttle@bluecypress.io",
+     "username": "ct_bc"
+    },
+    {
+     "email": "caeleb.balanesi@bluecypress.io",
+     "username": "caeleb.balanesi"
+    },
+    {
+     "email": "ian.zygmunt@bluecypress.io",
+     "username": "ianzygmunt"
+    },
+    {
+     "email": "amith@bluecypress.io",
+     "username": "anag123"
+    },
+    {
+     "email": "hilton@memberjunction.com",
+     "username": "hiltongr"
+    },
+    {
+     "email": "soham.desai@bluecypress.io",
+     "username": "sdesai-bc"
+    },
+    {
+     "email": "josue.garcia@bluecypress.io",
+     "username": "josue-garcia-bc"
+    },
+    {
+     "email": "arie.glazier@bluecypress.io",
+     "username": "arie.glazier"
+    },
+    {
+     "email": "boston.gunderson@bluecypress.io",
+     "username": "bg-bc"
+    },
+    {
+     "email": "robert.kihm@bluecypress.io",
+     "username": "rkihm-bc"
+    }
+   ],
+   "license": "BUSL-1.1",
+   "date": "2026-12-21T07:35:53.949Z",
+   "links": {
+    "homepage": "https://github.com/MemberJunction/MJ#readme",
+    "repository": "git+https://github.com/MemberJunction/MJ.git",
+    "bugs": "https://github.com/MemberJunction/MJ/issues",
+    "npm": "https://www.npmjs.com/package/@memberjunction/ai-mcp-client"
+   }
+  },
+  "score": {
+   "final": 212.8152,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 1286,
+   "weekly": 128
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T07:06:32.444Z",
+  "searchScore": 210.22784,
+  "package": {
+   "name": "ctrl-mcp-client",
+   "keywords": [
+    "mcp",
+    "cli",
+    "client"
+   ],
+   "version": "1.1.2",
+   "description": "An MCP Client SDK",
+   "sanitized_name": "ctrl-mcp-client",
+   "publisher": {
+    "email": "urgeforcode@gmail.com",
+    "username": "codeurge316"
+   },
+   "maintainers": [
+    {
+     "email": "urgeforcode@gmail.com",
+     "username": "codeurge316"
+    }
+   ],
+   "license": "ISC",
+   "date": "2026-12-22T07:06:01.522Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/ctrl-mcp-client"
+   }
+  },
+  "score": {
+   "final": 210.22784,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 1523,
+   "weekly": 153
+  },
+  "dependents": 0,
+  "updated": "2026-12-17T10:46:13.051Z",
+  "searchScore": 207.45178,
+  "package": {
+   "name": "celp-mcp-client",
+   "keywords": [
+    "cli",
+    "mcp",
+    "ai",
+    "model-context-protocol",
+    "celp"
+   ],
+   "version": "1.0.32",
+   "description": "CELP MCP Client with CLI functionality",
+   "sanitized_name": "celp-mcp-client",
+   "publisher": {
+    "email": "alex.hamilton.2016@gmail.com",
+    "actor": {
+     "name": "miltonian33",
+     "type": "user",
+     "email": "alex.hamilton.2016@gmail.com"
+    },
+    "username": "miltonian33"
+   },
+   "maintainers": [
+    {
+     "email": "alex.hamilton.2016@gmail.com",
+     "username": "miltonian33"
+    }
+   ],
+   "license": "ISC",
+   "date": "2025-06-26T04:14:41.293Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/celp-mcp-client"
+   }
+  },
+  "score": {
+   "final": 207.45178,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 3773,
+   "weekly": 189
+  },
+  "dependents": "13",
+  "updated": "2026-12-21T06:41:15.941Z",
+  "searchScore": 200.45781,
+  "package": {
+   "name": "@weaveintel/mcp-client",
+   "keywords": [],
+   "version": "0.1.5",
+   "description": "MCP client — connect to MCP servers and expose their tools",
+   "sanitized_name": "@weaveintel/mcp-client",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "0a748ab0-003f-4193-9559-977799e3c1ab",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "giby.varghese@tech-lunch.com",
+     "username": "gibyvarghese"
+    }
+   ],
+   "date": "2026-11-30T06:12:35.182Z",
+   "links": {
+    "homepage": "https://github.com/gibyvarghese/weaveintel#readme",
+    "repository": "git+https://github.com/gibyvarghese/weaveintel.git",
+    "bugs": "https://github.com/gibyvarghese/weaveintel/issues",
+    "npm": "https://www.npmjs.com/package/@weaveintel/mcp-client"
+   }
+  },
+  "score": {
+   "final": 200.45781,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 1438,
+   "weekly": 103
+  },
+  "dependents": 0,
+  "updated": "2026-12-16T15:26:11.719Z",
+  "searchScore": 199.13437,
+  "package": {
+   "name": "suresync-mcp-client",
+   "keywords": [
+    "mcp",
+    "suresync"
+   ],
+   "version": "0.3.2",
+   "description": "MCP client for SureSync gMCP server",
+   "sanitized_name": "suresync-mcp-client",
+   "publisher": {
+    "email": "tijmen.henrich@suresync.nl",
+    "username": "tijmenhenrich"
+   },
+   "maintainers": [
+    {
+     "email": "tijmen.henrich@suresync.nl",
+     "username": "tijmenhenrich"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-06-24T13:22:01.322Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/suresync-mcp-client"
+   }
+  },
+  "score": {
+   "final": 199.13437,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 1381,
+   "weekly": 142
+  },
+  "dependents": 0,
+  "updated": "2026-12-19T19:06:10.971Z",
+  "searchScore": 198.71506,
+  "package": {
+   "name": "@leonidasjf/mcp-client",
+   "keywords": [
+    "mcp",
+    "client"
+   ],
+   "version": "1.0.5",
+   "description": "MCP client configuration",
+   "sanitized_name": "@leonidasjf/mcp-client",
+   "publisher": {
+    "email": "leonidasjf@gmail.com",
+    "username": "leonidasjf"
+   },
+   "maintainers": [
+    {
+     "email": "leonidasjf@gmail.com",
+     "username": "leonidasjf"
+    }
+   ],
+   "license": "ISC",
+   "date": "2025-10-18T14:06:20.668Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/@leonidasjf/mcp-client"
+   }
+  },
+  "score": {
+   "final": 198.71506,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 1915,
+   "weekly": 351
+  },
+  "dependents": 0,
+  "updated": "2026-12-16T01:46:21.992Z",
+  "searchScore": 198.17665,
+  "package": {
+   "name": "@nqminds/mcp-client",
+   "keywords": [
+    "mcp",
+    "ai",
+    "chat",
+    "react",
+    "component"
+   ],
+   "version": "1.0.7",
+   "description": "Reusable MCP client component with AI chat interface",
+   "sanitized_name": "@nqminds/mcp-client",
+   "publisher": {
+    "email": "ionut@nquiringminds.com",
+    "username": "ionut_nqm"
+   },
+   "maintainers": [
+    {
+     "email": "npm-bot@nquiringminds.com",
+     "username": "nqminds-bot"
+    },
+    {
+     "email": "nqminds@gmail.com",
+     "username": "nqminds-org"
+    },
+    {
+     "email": "mereacre@gmail.com",
+     "username": "mereacre"
+    },
+    {
+     "email": "antmcc49@gmail.com",
+     "username": "antmcc"
+    },
+    {
+     "email": "toby.ealden@gmail.com",
+     "username": "toby.ealden"
+    },
+    {
+     "email": "ash@nquiringminds.com",
+     "username": "ashleysetter"
+    },
+    {
+     "email": "ionut@nquiringminds.com",
+     "username": "ionut_nqm"
+    }
+   ],
+   "license": "UNLICENSED",
+   "date": "2026-02-18T10:40:55.709Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/@nqminds/mcp-client"
+   }
+  },
+  "score": {
+   "final": 198.17665,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 1398,
+   "weekly": 82
+  },
+  "dependents": 0,
+  "updated": "2026-12-17T23:56:14.371Z",
+  "searchScore": 197.47058,
+  "package": {
+   "name": "searxng-mcp-client",
+   "keywords": [
+    "mcp",
+    "search",
+    "searxng",
+    "metasearch",
+    "model-context-protocol"
+   ],
+   "version": "1.0.0",
+   "description": "MCP client for SearXNG metasearch engine",
+   "sanitized_name": "searxng-mcp-client",
+   "publisher": {
+    "email": "leonardo@utiliza.ai",
+    "username": "leoviri"
+   },
+   "maintainers": [
+    {
+     "email": "leonardo@utiliza.ai",
+     "username": "leoviri"
+    }
+   ],
+   "license": "MIT",
+   "date": "2025-06-05T17:17:48.750Z",
+   "links": {
+    "homepage": "https://github.com/yourusername/searxng-mcp-client#readme",
+    "repository": "git+https://github.com/yourusername/searxng-mcp-client.git",
+    "bugs": "https://github.com/yourusername/searxng-mcp-client/issues",
+    "npm": "https://www.npmjs.com/package/searxng-mcp-client"
+   }
+  },
+  "score": {
+   "final": 197.47058,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 1452,
+   "weekly": 174
+  },
+  "dependents": 0,
+  "updated": "2026-12-19T16:46:09.733Z",
+  "searchScore": 196.9662,
+  "package": {
+   "name": "create-mcp-client-app",
+   "keywords": [
+    "mcp",
+    "modelcontextprotocol",
+    "mcp-client-app",
+    "mcp-app"
+   ],
+   "version": "0.0.8",
+   "description": "Quickly create MCP client app",
+   "sanitized_name": "create-mcp-client-app",
+   "publisher": {
+    "email": "786506@gmail.com",
+    "username": "boguan"
+   },
+   "maintainers": [
+    {
+     "email": "786506@gmail.com",
+     "username": "boguan"
+    }
+   ],
+   "license": "MIT",
+   "date": "2025-04-26T09:35:26.784Z",
+   "links": {
+    "homepage": "https://github.com/boguan/create-mcp-app#readme",
+    "repository": "git+https://github.com/boguan/create-mcp-app.git",
+    "bugs": "https://github.com/boguan/create-mcp-app/issues",
+    "npm": "https://www.npmjs.com/package/create-mcp-client-app"
+   }
+  },
+  "score": {
+   "final": 196.9662,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 1426,
+   "weekly": 178
+  },
+  "dependents": 0,
+  "updated": "2026-12-21T20:36:08.260Z",
+  "searchScore": 194.92415,
+  "package": {
+   "name": "cellium-mcp-client",
+   "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "cellium",
+    "client"
+   ],
+   "version": "2.0.10",
+   "description": "MCP client for connecting to remote Cellium processor server",
+   "sanitized_name": "cellium-mcp-client",
+   "publisher": {
+    "email": "e.lopezruiz123@gmail.com",
+    "username": "ethanlopez99"
+   },
+   "maintainers": [
+    {
+     "email": "e.lopezruiz123@gmail.com",
+     "username": "ethanlopez99"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-02-27T22:27:52.996Z",
+   "links": {
+    "homepage": "https://github.com/cellium/mcp-client#readme",
+    "repository": "git+https://github.com/cellium/mcp-client.git",
+    "bugs": "https://github.com/cellium/mcp-client/issues",
+    "npm": "https://www.npmjs.com/package/cellium-mcp-client"
+   }
+  },
+  "score": {
+   "final": 194.92415,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 1176,
+   "weekly": 89
+  },
+  "dependents": 0,
+  "updated": "2026-12-21T15:51:30.291Z",
+  "searchScore": 193.81541,
+  "package": {
+   "name": "@lmquang/mcp-client-cli",
+   "keywords": [],
+   "version": "1.0.2",
+   "description": "MCP client for CLI",
+   "sanitized_name": "@lmquang/mcp-client-cli",
+   "publisher": {
+    "email": "quanglm.ops@gmail.com",
+    "username": "lmquang"
+   },
+   "maintainers": [
+    {
+     "email": "quanglm.ops@gmail.com",
+     "username": "lmquang"
+    }
+   ],
+   "date": "2025-05-12T08:15:22.983Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/@lmquang/mcp-client-cli"
+   }
+  },
+  "score": {
+   "final": 193.81541,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ }
+]

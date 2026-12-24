@@ -1,0 +1,1557 @@
+[
+ {
+  "downloads": {
+   "monthly": 165208,
+   "weekly": 48031
+  },
+  "dependents": "14",
+  "updated": "2026-12-22T10:31:16.779Z",
+  "searchScore": 291.66528,
+  "package": {
+   "name": "@voltagent/core",
+   "keywords": [],
+   "version": "2.11.1",
+   "description": "VoltAgent Core - AI agent framework for JavaScript",
+   "sanitized_name": "@voltagent/core",
+   "publisher": {
+    "email": "omeraplak@gmail.com",
+    "actor": {
+     "name": "omerfarukaplak",
+     "type": "user",
+     "email": "omeraplak@gmail.com"
+    },
+    "username": "omerfarukaplak"
+   },
+   "maintainers": [
+    {
+     "email": "omeraplak@gmail.com",
+     "username": "omerfarukaplak"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-11-04T16:43:46.473Z",
+   "links": {
+    "homepage": "https://github.com/VoltAgent/voltagent#readme",
+    "repository": "git+https://github.com/VoltAgent/voltagent.git",
+    "bugs": "https://github.com/VoltAgent/voltagent/issues",
+    "npm": "https://www.npmjs.com/package/@voltagent/core"
+   }
+  },
+  "score": {
+   "final": 291.66528,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 24956,
+   "weekly": 3488
+  },
+  "dependents": "1",
+  "updated": "2026-12-21T11:25:52.753Z",
+  "searchScore": 290.77722,
+  "package": {
+   "name": "@animalabs/agent-framework",
+   "keywords": [
+    "connectome",
+    "agent",
+    "framework",
+    "llm",
+    "multi-agent",
+    "modules"
+   ],
+   "version": "0.38.0",
+   "description": "Multi-agent framework with pluggable modules, persistent state, and concurrent tool execution",
+   "sanitized_name": "@animalabs/agent-framework",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "85417bfd-5540-4890-90a0-81cffaa9ca8d",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "antra@animalabs.ai",
+     "username": "antra_tessera"
+    },
+    {
+     "email": "mail.luxia@gmail.com",
+     "username": "luxiasl"
+    },
+    {
+     "email": "antra@tesserae.cc",
+     "username": "antra-tessera"
+    },
+    {
+     "email": "tengro@gmail.com",
+     "username": "tengro"
+    },
+    {
+     "email": "annarhiid@proton.me",
+     "username": "anarchid"
+    },
+    {
+     "email": "aster@tesserae.cc",
+     "username": "meganeuridae"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-21T11:25:21.518Z",
+   "links": {
+    "homepage": "https://github.com/anima-research/agent-framework#readme",
+    "repository": "git+https://github.com/anima-research/agent-framework.git",
+    "bugs": "https://github.com/anima-research/agent-framework/issues",
+    "npm": "https://www.npmjs.com/package/@animalabs/agent-framework"
+   }
+  },
+  "score": {
+   "final": 290.77722,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 351641,
+   "weekly": 87133
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T10:27:26.314Z",
+  "searchScore": 243.08488,
+  "package": {
+   "name": "@raindrop-ai/eve",
+   "keywords": [],
+   "version": "0.2.10",
+   "description": "Raindrop integration for Vercel's Eve agent framework (OTel traces to Raindrop + Workshop)",
+   "sanitized_name": "@raindrop-ai/eve",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "ce726280-b0ff-4c2a-b30a-9d8a60a18001",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "ryan@raindrop.ai",
+     "username": "rsd-raindrop"
+    },
+    {
+     "email": "pavel@raindrop.ai",
+     "username": "pavel-raindrop"
+    },
+    {
+     "email": "alexis@raindrop.ai",
+     "username": "alexisraindrop"
+    },
+    {
+     "email": "manav@raindrop.ai",
+     "username": "manavshahwastaken"
+    },
+    {
+     "email": "danny@raindrop.ai",
+     "username": "danny-raindrop"
+    },
+    {
+     "email": "jackson@raindrop.ai",
+     "username": "jackson-raindrop"
+    },
+    {
+     "email": "bhylak@gmail.com",
+     "username": "benhy"
+    },
+    {
+     "email": "km@dawnai.com",
+     "username": "koushik_dawn"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-21T23:59:21.133Z",
+   "links": {
+    "homepage": "https://www.raindrop.ai/docs/integrations/eve/",
+    "repository": "git+https://github.com/raindrop-ai/raindrop-js.git",
+    "bugs": "https://www.raindrop.ai/docs/support/",
+    "npm": "https://www.npmjs.com/package/@raindrop-ai/eve"
+   }
+  },
+  "score": {
+   "final": 243.08488,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 10665,
+   "weekly": 3854
+  },
+  "dependents": "1",
+  "updated": "2026-12-18T11:35:06.295Z",
+  "searchScore": 224.45903,
+  "package": {
+   "name": "beeai-framework",
+   "keywords": [
+    "BeeAI Framework",
+    "LLM Agent Framework",
+    "Bee Agent Framework",
+    "NodeJS Agent Framework"
+   ],
+   "version": "0.1.33",
+   "description": "BeeAI Framework - LLM Agent Framework",
+   "sanitized_name": "beeai-framework",
+   "publisher": {
+    "email": "toomas2d@gmail.com",
+    "username": "tomas2d"
+   },
+   "maintainers": [
+    {
+     "email": "toomas2d@gmail.com",
+     "username": "tomas2d"
+    },
+    {
+     "email": "tomas.dvorak@ibm.com",
+     "username": "i-am-bee-agent"
+    },
+    {
+     "email": "xjacka@gmail.com",
+     "username": "xjacka"
+    }
+   ],
+   "license": "Apache-2.0",
+   "date": "2026-12-04T18:21:26.695Z",
+   "links": {
+    "homepage": "https://github.com/i-am-bee/beeai-framework#readme",
+    "repository": "git+https://github.com/i-am-bee/beeai-framework.git",
+    "bugs": "https://github.com/i-am-bee/beeai-framework/issues",
+    "npm": "https://www.npmjs.com/package/beeai-framework"
+   }
+  },
+  "score": {
+   "final": 224.45903,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 10165,
+   "weekly": 1163
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T14:46:11.982Z",
+  "searchScore": 219.66266,
+  "package": {
+   "name": "@hugex/ai",
+   "keywords": [],
+   "version": "4.10.10",
+   "description": "Ora AI Agent Framework",
+   "sanitized_name": "@hugex/ai",
+   "publisher": {
+    "email": "a@hugex.co",
+    "username": "huge.x"
+   },
+   "maintainers": [
+    {
+     "email": "a@hugex.co",
+     "username": "huge.x"
+    }
+   ],
+   "license": "SEE LICENSE IN LICENSE",
+   "date": "2026-12-15T14:44:40.290Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/@hugex/ai"
+   }
+  },
+  "score": {
+   "final": 219.66266,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 37090,
+   "weekly": 30673
+  },
+  "dependents": "2",
+  "updated": "2026-12-17T11:47:16.894Z",
+  "searchScore": 218.83775,
+  "package": {
+   "name": "@diagrid/agent-core",
+   "keywords": [
+    "dapr",
+    "workflow",
+    "durable",
+    "ai",
+    "agents",
+    "diagrid"
+   ],
+   "version": "0.2.0",
+   "description": "Shared Dapr Workflow runtime for Diagrid AI agent framework adapters",
+   "sanitized_name": "@diagrid/agent-core",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "oidc:c3a106aa-4e63-4a20-a47e-aca9da126d2c",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "whopsec@protonmail.com",
+     "username": "casperwmn"
+    }
+   ],
+   "license": "BUSL-1.1",
+   "date": "2026-09-17T22:34:04.064Z",
+   "links": {
+    "homepage": "https://github.com/diagridio/typescript-ai#readme",
+    "repository": "git+https://github.com/diagridio/typescript-ai.git",
+    "bugs": "https://github.com/diagridio/typescript-ai/issues",
+    "npm": "https://www.npmjs.com/package/@diagrid/agent-core"
+   }
+  },
+  "score": {
+   "final": 218.83775,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 568,
+   "weekly": 122
+  },
+  "dependents": 0,
+  "updated": "2026-12-18T16:51:13.966Z",
+  "searchScore": 213.34084,
+  "package": {
+   "name": "@microsoft/agent-framework",
+   "keywords": [],
+   "version": "0.0.1-beta",
+   "description": "Microsoft agent-framework for JavaScript",
+   "sanitized_name": "@microsoft/agent-framework",
+   "publisher": {
+    "email": "npmjs@microsoft.com",
+    "username": "microsoft1es"
+   },
+   "maintainers": [
+    {
+     "email": "npmjs@microsoft.com",
+     "username": "microsoft1es"
+    },
+    {
+     "email": "microsoft-oss-publishing@microsoft.com",
+     "username": "microsoft-oss-releases"
+    }
+   ],
+   "license": "ISC",
+   "date": "2025-12-11T03:11:12.974Z",
+   "links": {
+    "homepage": "https://github.com/microsoft/agent-framework-js#readme",
+    "repository": "git+https://github.com/microsoft/agent-framework-js.git",
+    "bugs": "https://github.com/microsoft/agent-framework-js/issues",
+    "npm": "https://www.npmjs.com/package/@microsoft/agent-framework"
+   }
+  },
+  "score": {
+   "final": 213.34084,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 11458,
+   "weekly": 2842
+  },
+  "dependents": 0,
+  "updated": "2026-12-15T11:43:57.333Z",
+  "searchScore": 211.07405,
+  "package": {
+   "name": "baldart",
+   "keywords": [
+    "claude",
+    "ai",
+    "agents",
+    "framework",
+    "coordination",
+    "development",
+    "workflow"
+   ],
+   "version": "7.9.1",
+   "description": "Private Claude/Codex agent framework bootstrap CLI",
+   "sanitized_name": "baldart",
+   "publisher": {
+    "email": "thebusterazz@hotmail.it",
+    "username": "thebusterazz"
+   },
+   "maintainers": [
+    {
+     "email": "thebusterazz@hotmail.it",
+     "username": "thebusterazz"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-07-25T04:46:55.756Z",
+   "links": {
+    "homepage": "https://github.com/antbald/BALDART#readme",
+    "repository": "git+https://github.com/antbald/BALDART.git",
+    "bugs": "https://github.com/antbald/BALDART/issues",
+    "npm": "https://www.npmjs.com/package/baldart"
+   }
+  },
+  "score": {
+   "final": 211.07405,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 16757,
+   "weekly": 217
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T11:36:38.206Z",
+  "searchScore": 206.18732,
+  "package": {
+   "name": "@inkeep/create-agents",
+   "keywords": [
+    "inkeep",
+    "agents",
+    "ai",
+    "framework",
+    "boilerplate",
+    "typescript",
+    "project",
+    "starter",
+    "cli",
+    "create",
+    "init"
+   ],
+   "version": "0.81.1",
+   "description": "Create an Inkeep Agent Framework project",
+   "sanitized_name": "@inkeep/create-agents",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "a1a169a9-b317-40bf-bd03-136ee73b066f",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "anuoluwapo-abraham-v@inkeep.com",
+     "username": "abraham-inkeep"
+    },
+    {
+     "email": "nick@inkeep.com",
+     "username": "nick-inkeep"
+    },
+    {
+     "email": "robert@inkeep.com",
+     "username": "robert-inkeep"
+    },
+    {
+     "email": "sarah.niemiec@inkeep.com",
+     "username": "sarah-inkeep"
+    },
+    {
+     "email": "andrew@inkeep.com",
+     "username": "andrew-inkeep"
+    },
+    {
+     "email": "omar@inkeep.com",
+     "username": "omar-inkeep"
+    },
+    {
+     "email": "miles@inkeep.com",
+     "username": "miles-inkeep"
+    }
+   ],
+   "license": "SEE LICENSE IN LICENSE.md",
+   "date": "2026-11-18T18:41:40.156Z",
+   "links": {
+    "homepage": "https://github.com/inkeep/agents#readme",
+    "repository": "https://github.com/inkeep/agents.git",
+    "bugs": "https://github.com/inkeep/agents/issues",
+    "npm": "https://www.npmjs.com/package/@inkeep/create-agents"
+   }
+  },
+  "score": {
+   "final": 206.18732,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 44693,
+   "weekly": 11142
+  },
+  "dependents": "1",
+  "updated": "2026-12-22T10:31:43.587Z",
+  "searchScore": 204.87627,
+  "package": {
+   "name": "@kapaai/agent-core",
+   "keywords": [],
+   "version": "1.4.0",
+   "description": "Kapa Agent Framework — core TypeScript library for building AI agents with tool calling, streaming, and session management",
+   "sanitized_name": "@kapaai/agent-core",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "0f1d231a-b83d-44a7-bc10-7062adbd894d",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "joe@kapa.ai",
+     "username": "joe-kapa"
+    },
+    {
+     "email": "finn@kapa.ai",
+     "username": "bauefi"
+    },
+    {
+     "email": "kassem@kapa.ai",
+     "username": "kapassem"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-10T17:22:31.746Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/@kapaai/agent-core"
+   }
+  },
+  "score": {
+   "final": 204.87627,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 2968,
+   "weekly": 1072
+  },
+  "dependents": "23",
+  "updated": "2026-12-16T19:46:09.406Z",
+  "searchScore": 202.67014,
+  "package": {
+   "name": "glove-core",
+   "keywords": [],
+   "version": "4.10.0",
+   "description": "Core agent framework",
+   "sanitized_name": "glove-core",
+   "publisher": {
+    "email": "porkytheblack@gmail.com",
+    "username": "porkytheblack"
+   },
+   "maintainers": [
+    {
+     "email": "porkytheblack@gmail.com",
+     "username": "porkytheblack"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-09T19:41:40.651Z",
+   "links": {
+    "homepage": "https://github.com/porkytheblack/glove",
+    "repository": "git+https://github.com/porkytheblack/glove.git",
+    "bugs": "https://github.com/porkytheblack/glove/issues",
+    "npm": "https://www.npmjs.com/package/glove-core"
+   }
+  },
+  "score": {
+   "final": 202.67014,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 11288,
+   "weekly": 386
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T11:41:17.855Z",
+  "searchScore": 201.12956,
+  "package": {
+   "name": "@inkeep/ai-sdk-provider",
+   "keywords": [
+    "ai",
+    "ai-sdk",
+    "inkeep",
+    "agents",
+    "provider",
+    "llm"
+   ],
+   "version": "0.81.1",
+   "description": "AI SDK provider for Inkeep Agent Framework",
+   "sanitized_name": "@inkeep/ai-sdk-provider",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "96769860-4c7f-404b-b765-c7e341df1e44",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "anuoluwapo-abraham-v@inkeep.com",
+     "username": "abraham-inkeep"
+    },
+    {
+     "email": "nick@inkeep.com",
+     "username": "nick-inkeep"
+    },
+    {
+     "email": "robert@inkeep.com",
+     "username": "robert-inkeep"
+    },
+    {
+     "email": "sarah.niemiec@inkeep.com",
+     "username": "sarah-inkeep"
+    },
+    {
+     "email": "andrew@inkeep.com",
+     "username": "andrew-inkeep"
+    },
+    {
+     "email": "omar@inkeep.com",
+     "username": "omar-inkeep"
+    },
+    {
+     "email": "miles@inkeep.com",
+     "username": "miles-inkeep"
+    }
+   ],
+   "license": "SEE LICENSE IN LICENSE.md",
+   "date": "2026-11-18T18:41:55.488Z",
+   "links": {
+    "homepage": "https://github.com/inkeep/agents#readme",
+    "repository": "git+https://github.com/inkeep/agents.git",
+    "bugs": "https://github.com/inkeep/agents/issues",
+    "npm": "https://www.npmjs.com/package/@inkeep/ai-sdk-provider"
+   }
+  },
+  "score": {
+   "final": 201.12956,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 9515,
+   "weekly": 1631
+  },
+  "dependents": "8",
+  "updated": "2026-12-19T10:22:14.420Z",
+  "searchScore": 198.30835,
+  "package": {
+   "name": "@burtson-labs/agent-core",
+   "keywords": [
+    "ai",
+    "agent",
+    "llm",
+    "agentic",
+    "tool-use",
+    "bandit",
+    "local-first",
+    "ollama",
+    "agent-core"
+   ],
+   "version": "1.6.133",
+   "description": "Core reasoning and planning engine for Bandit Agent Framework.",
+   "sanitized_name": "@burtson-labs/agent-core",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "39977cbd-ba62-463c-b932-cf687ac52621",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "mark@burtson.ai",
+     "username": "markymarkburt"
+    },
+    {
+     "email": "brett@burtson.com",
+     "username": "bburtson09"
+    }
+   ],
+   "license": "Apache-2.0",
+   "date": "2026-12-18T06:09:06.526Z",
+   "links": {
+    "homepage": "https://github.com/Burtson-Labs/bandit-agent-framework/tree/main/packages/agent-core#readme",
+    "repository": "git+https://github.com/Burtson-Labs/bandit-agent-framework.git",
+    "bugs": "https://github.com/Burtson-Labs/bandit-agent-framework/issues",
+    "npm": "https://www.npmjs.com/package/@burtson-labs/agent-core"
+   }
+  },
+  "score": {
+   "final": 198.30835,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 36182,
+   "weekly": 9784
+  },
+  "dependents": 0,
+  "updated": "2026-12-17T11:49:26.037Z",
+  "searchScore": 196.34476,
+  "package": {
+   "name": "@inkeep/agents-manage-api",
+   "keywords": [],
+   "version": "0.41.2",
+   "description": "Agents Manage API for Inkeep Agent Framework - handles CRUD operations and OAuth",
+   "sanitized_name": "@inkeep/agents-manage-api",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "oidc:d72db80d-a83f-4cd6-b25b-419e7d83b10c",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "anuoluwapo-abraham-v@inkeep.com",
+     "username": "abraham-inkeep"
+    },
+    {
+     "email": "nick@inkeep.com",
+     "username": "nick-inkeep"
+    },
+    {
+     "email": "robert@inkeep.com",
+     "username": "robert-inkeep"
+    },
+    {
+     "email": "sarah.niemiec@inkeep.com",
+     "username": "sarah-inkeep"
+    },
+    {
+     "email": "andrew@inkeep.com",
+     "username": "andrew-inkeep"
+    },
+    {
+     "email": "omar@inkeep.com",
+     "username": "omar-inkeep"
+    },
+    {
+     "email": "miles@inkeep.com",
+     "username": "miles-inkeep"
+    }
+   ],
+   "license": "SEE LICENSE IN LICENSE.md",
+   "date": "2026-01-13T20:01:48.103Z",
+   "links": {
+    "homepage": "https://github.com/inkeep/agents#readme",
+    "repository": "git+https://github.com/inkeep/agents.git",
+    "bugs": "https://github.com/inkeep/agents/issues",
+    "npm": "https://www.npmjs.com/package/@inkeep/agents-manage-api"
+   }
+  },
+  "score": {
+   "final": 196.34476,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 28300,
+   "weekly": 7589
+  },
+  "dependents": "10",
+  "updated": "2026-12-22T21:31:32.994Z",
+  "searchScore": 195.9011,
+  "package": {
+   "name": "@happyvertical/smrt-agents",
+   "keywords": [
+    "agent",
+    "automation",
+    "smrt",
+    "framework"
+   ],
+   "version": "0.80.0",
+   "description": "Agent framework for building autonomous actors in the SMRT ecosystem",
+   "sanitized_name": "@happyvertical/smrt-agents",
+   "publisher": {
+    "email": "willgriffin@gmail.com",
+    "username": "wllgrffn"
+   },
+   "maintainers": [
+    {
+     "email": "willgriffin@gmail.com",
+     "username": "wllgrffn"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-22T21:31:00.817Z",
+   "links": {
+    "homepage": "https://github.com/happyvertical/smrt#readme",
+    "repository": "git+https://github.com/happyvertical/smrt.git",
+    "bugs": "https://github.com/happyvertical/smrt/issues",
+    "npm": "https://www.npmjs.com/package/@happyvertical/smrt-agents"
+   }
+  },
+  "score": {
+   "final": 195.9011,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 2416,
+   "weekly": 377
+  },
+  "dependents": "53",
+  "updated": "2026-12-21T10:06:11.392Z",
+  "searchScore": 194.3083,
+  "package": {
+   "name": "daf-core",
+   "keywords": [],
+   "version": "7.0.0",
+   "description": "DID Agent Framework Core Logic & Interfaces.",
+   "sanitized_name": "daf-core",
+   "publisher": {
+    "email": "mirceanis@gmail.com",
+    "username": "mirceanis"
+   },
+   "maintainers": [
+    {
+     "email": "simonas@not.cat",
+     "username": "simonas-notcat"
+    },
+    {
+     "email": "mirceanis@gmail.com",
+     "username": "mirceanis"
+    },
+    {
+     "email": "devops@uport.me",
+     "username": "uport-automation-bot"
+    }
+   ],
+   "license": "Apache-2.0",
+   "date": "2020-12-17T19:30:04.996Z",
+   "links": {
+    "homepage": "https://github.com/uport-project/daf#readme",
+    "repository": "git+ssh://git@github.com/uport-project/daf.git",
+    "bugs": "https://github.com/uport-project/daf/issues",
+    "npm": "https://www.npmjs.com/package/daf-core"
+   }
+  },
+  "score": {
+   "final": 194.3083,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 37593,
+   "weekly": 11164
+  },
+  "dependents": 0,
+  "updated": "2026-12-17T11:53:51.955Z",
+  "searchScore": 189.33589,
+  "package": {
+   "name": "@inkeep/agents-run-api",
+   "keywords": [],
+   "version": "0.41.2",
+   "description": "Agents Run API for Inkeep Agent Framework - handles chat, agent execution, and streaming",
+   "sanitized_name": "@inkeep/agents-run-api",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "oidc:04cb9912-1a1b-4efd-afb4-cf48a06d7970",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "anuoluwapo-abraham-v@inkeep.com",
+     "username": "abraham-inkeep"
+    },
+    {
+     "email": "nick@inkeep.com",
+     "username": "nick-inkeep"
+    },
+    {
+     "email": "robert@inkeep.com",
+     "username": "robert-inkeep"
+    },
+    {
+     "email": "sarah.niemiec@inkeep.com",
+     "username": "sarah-inkeep"
+    },
+    {
+     "email": "andrew@inkeep.com",
+     "username": "andrew-inkeep"
+    },
+    {
+     "email": "omar@inkeep.com",
+     "username": "omar-inkeep"
+    },
+    {
+     "email": "miles@inkeep.com",
+     "username": "miles-inkeep"
+    }
+   ],
+   "license": "SEE LICENSE IN LICENSE.md",
+   "date": "2026-01-13T20:01:48.361Z",
+   "links": {
+    "homepage": "https://github.com/inkeep/agents#readme",
+    "repository": "git+https://github.com/inkeep/agents.git",
+    "bugs": "https://github.com/inkeep/agents/issues",
+    "npm": "https://www.npmjs.com/package/@inkeep/agents-run-api"
+   }
+  },
+  "score": {
+   "final": 189.33589,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 147790,
+   "weekly": 13295
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T10:30:06.716Z",
+  "searchScore": 188.47173,
+  "package": {
+   "name": "@onkernel/browser-loop",
+   "keywords": [
+    "pi-package",
+    "pi-extension",
+    "computer-use",
+    "kernel"
+   ],
+   "version": "0.12.1",
+   "description": "Browser tools for your agent: framework-neutral tool catalog, per-model compilation, Kernel-browser execution, and a pi binding + extension",
+   "sanitized_name": "@onkernel/browser-loop",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "oidc:cb84e0fa-76e0-4c5c-b088-fa53eee4e780",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "mason@masonwilliams.io",
+     "username": "masnwilliams"
+    },
+    {
+     "email": "roee@kernel.sh",
+     "username": "roee_kernel"
+    },
+    {
+     "email": "j2i2t2u2@gmail.com",
+     "username": "ulziibay"
+    },
+    {
+     "email": "raf@onkernel.com",
+     "username": "raf-kernel"
+    },
+    {
+     "email": "c@onkernel.com",
+     "username": "cat-kernel"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-09-04T19:32:29.211Z",
+   "links": {
+    "homepage": "https://github.com/kernel/browser-loop/tree/main/packages/browser-loop#readme",
+    "repository": "git+https://github.com/kernel/browser-loop.git",
+    "bugs": "https://github.com/kernel/browser-loop/issues",
+    "npm": "https://www.npmjs.com/package/@onkernel/browser-loop"
+   }
+  },
+  "score": {
+   "final": 188.47173,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 234,
+   "weekly": 143
+  },
+  "dependents": 0,
+  "updated": "2026-12-18T11:56:07.107Z",
+  "searchScore": 187.4156,
+  "package": {
+   "name": "nova-agent-framework",
+   "keywords": [
+    "nova",
+    "nas",
+    "schemas",
+    "agents",
+    "validation"
+   ],
+   "version": "1.1.3",
+   "description": "NOVA AGENT FRAMEWORK",
+   "sanitized_name": "nova-agent-framework",
+   "publisher": {
+    "email": "labs@godwinausten.org",
+    "username": "godwinaustenlabs"
+   },
+   "maintainers": [
+    {
+     "email": "labs@godwinausten.org",
+     "username": "godwinaustenlabs"
+    }
+   ],
+   "license": "Apache-2.0",
+   "date": "2026-05-22T09:26:47.382Z",
+   "links": {
+    "homepage": "https://github.com/godwinaustenlabs/NovaSystems#readme",
+    "repository": "git+https://github.com/godwinaustenlabs/NovaSystems.git",
+    "bugs": "https://github.com/godwinaustenlabs/NovaSystems/issues",
+    "npm": "https://www.npmjs.com/package/nova-agent-framework"
+   }
+  },
+  "score": {
+   "final": 187.4156,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 21855,
+   "weekly": 3585
+  },
+  "dependents": 0,
+  "updated": "2026-12-20T15:41:06.944Z",
+  "searchScore": 186.53839,
+  "package": {
+   "name": "@nimble-way/eve",
+   "keywords": [
+    "nimble",
+    "eve",
+    "eve-extension",
+    "vercel",
+    "agent",
+    "web-search",
+    "search",
+    "extract",
+    "tool",
+    "llm"
+   ],
+   "version": "0.2.0",
+   "description": "Nimble Web Search and Extract as an extension for Vercel's eve agent framework.",
+   "sanitized_name": "@nimble-way/eve",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "85ef1d04-5809-4848-9795-3cf6b40c1ccb",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "alonwo@nimbleway.com",
+     "username": "alonw0"
+    },
+    {
+     "email": "ilanc@nimbleway.com",
+     "username": "ilanc-nimble"
+    },
+    {
+     "email": "sapirm@nimbleway.com",
+     "username": "sapirm"
+    },
+    {
+     "email": "omerm@nimbleway.com",
+     "username": "omernimbleway2"
+    }
+   ],
+   "license": "Apache-2.0",
+   "date": "2026-11-11T07:45:15.827Z",
+   "links": {
+    "homepage": "https://github.com/Nimbleway/eve",
+    "repository": "git+https://github.com/Nimbleway/eve.git",
+    "bugs": "https://github.com/Nimbleway/eve/issues",
+    "npm": "https://www.npmjs.com/package/@nimble-way/eve"
+   }
+  },
+  "score": {
+   "final": 186.53839,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 86169,
+   "weekly": 22827
+  },
+  "dependents": "0",
+  "updated": "2026-12-22T10:27:03.658Z",
+  "searchScore": 182.73024,
+  "package": {
+   "name": "agentfootprint",
+   "keywords": [
+    "agent",
+    "ai-agent",
+    "agentic",
+    "llm",
+    "rag",
+    "tool-use",
+    "tool-calling",
+    "multi-agent",
+    "flowchart",
+    "explainable-ai",
+    "xai",
+    "causal-trace",
+    "narrative",
+    "observability",
+    "opentelemetry",
+    "typescript",
+    "react-pattern",
+    "swarm",
+    "orchestration",
+    "footprintjs",
+    "anthropic",
+    "claude",
+    "openai",
+    "bedrock",
+    "ollama",
+    "local-llm",
+    "mcp",
+    "a2a",
+    "human-in-the-loop",
+    "grounding",
+    "hallucination-detection",
+    "audit-trail",
+    "ai-agent-framework",
+    "context-engineering",
+    "agent-observability",
+    "agent-debugging",
+    "llm-tracing"
+   ],
+   "version": "22.1.1",
+   "description": "The explainable agent framework — backtrack a wrong answer to the exact context that caused it (evidence, not guesses). Built on footprintjs.",
+   "sanitized_name": "agentfootprint",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "e3ed75c0-e326-455e-a088-17fae06ae67b",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "sanjay1909@gmail.com",
+     "username": "sanjay1909"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-21T02:55:35.847Z",
+   "links": {
+    "homepage": "https://agentfootprint.dev/",
+    "repository": "git+https://github.com/footprintjs/agentfootprint.git",
+    "bugs": "https://github.com/footprintjs/agentfootprint/issues",
+    "npm": "https://www.npmjs.com/package/agentfootprint"
+   }
+  },
+  "score": {
+   "final": 182.73024,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 16519,
+   "weekly": 444
+  },
+  "dependents": "2",
+  "updated": "2026-12-22T22:56:26.880Z",
+  "searchScore": 182.43129,
+  "package": {
+   "name": "@inkeep/agents-sdk",
+   "keywords": [
+    "agents",
+    "ai",
+    "framework",
+    "sdk",
+    "inkeep"
+   ],
+   "version": "0.81.1",
+   "description": "Agents SDK for building and managing agents in the Inkeep Agent Framework",
+   "sanitized_name": "@inkeep/agents-sdk",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "5c26af1e-42fe-4ad1-8d39-62af92c4706e",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "anuoluwapo-abraham-v@inkeep.com",
+     "username": "abraham-inkeep"
+    },
+    {
+     "email": "nick@inkeep.com",
+     "username": "nick-inkeep"
+    },
+    {
+     "email": "robert@inkeep.com",
+     "username": "robert-inkeep"
+    },
+    {
+     "email": "sarah.niemiec@inkeep.com",
+     "username": "sarah-inkeep"
+    },
+    {
+     "email": "andrew@inkeep.com",
+     "username": "andrew-inkeep"
+    },
+    {
+     "email": "omar@inkeep.com",
+     "username": "omar-inkeep"
+    },
+    {
+     "email": "miles@inkeep.com",
+     "username": "miles-inkeep"
+    }
+   ],
+   "license": "SEE LICENSE IN LICENSE.md",
+   "date": "2026-11-18T18:41:36.630Z",
+   "links": {
+    "homepage": "https://github.com/inkeep/agents#readme",
+    "repository": "git+https://github.com/inkeep/agents.git",
+    "bugs": "https://github.com/inkeep/agents/issues",
+    "npm": "https://www.npmjs.com/package/@inkeep/agents-sdk"
+   }
+  },
+  "score": {
+   "final": 182.43129,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 43076,
+   "weekly": 10916
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T10:30:23.917Z",
+  "searchScore": 181.74353,
+  "package": {
+   "name": "@kapaai/agent-react",
+   "keywords": [],
+   "version": "1.4.0",
+   "description": "Kapa Agent Framework — React components and hooks for building AI agents with chat UI, tool cards, theming, and streaming",
+   "sanitized_name": "@kapaai/agent-react",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "64542282-6493-4b8d-aaaf-4ec4c2961ff4",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "joe@kapa.ai",
+     "username": "joe-kapa"
+    },
+    {
+     "email": "finn@kapa.ai",
+     "username": "bauefi"
+    },
+    {
+     "email": "kassem@kapa.ai",
+     "username": "kapassem"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-10T17:25:24.917Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/@kapaai/agent-react"
+   }
+  },
+  "score": {
+   "final": 181.74353,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 300,
+   "weekly": 166
+  },
+  "dependents": 0,
+  "updated": "2026-12-18T11:16:07.921Z",
+  "searchScore": 181.43413,
+  "package": {
+   "name": "helix-agent-framework",
+   "keywords": [
+    "ai",
+    "agent",
+    "framework",
+    "helix",
+    "local-first"
+   ],
+   "version": "0.10.3",
+   "description": "Helix — Local-first AI Agent Framework",
+   "sanitized_name": "helix-agent-framework",
+   "publisher": {
+    "email": "symbiosis11503@gmail.com",
+    "username": "symbiosis11503"
+   },
+   "maintainers": [
+    {
+     "email": "symbiosis11503@gmail.com",
+     "username": "symbiosis11503"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-04-24T08:23:04.154Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/helix-agent-framework"
+   }
+  },
+  "score": {
+   "final": 181.43413,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 1590,
+   "weekly": 497
+  },
+  "dependents": "1",
+  "updated": "2026-12-17T11:01:08.091Z",
+  "searchScore": 180.30719,
+  "package": {
+   "name": "@xynehq/jaf",
+   "keywords": [
+    "ai",
+    "agents",
+    "functional",
+    "typescript",
+    "llm",
+    "a2a",
+    "agent2agent",
+    "protocol",
+    "jaf",
+    "adk",
+    "agent-development-kit"
+   ],
+   "version": "0.1.37",
+   "description": "Juspay Agent Framework - A purely functional agent framework with immutable state and composable tools",
+   "sanitized_name": "@xynehq/jaf",
+   "publisher": {
+    "email": "anurag.sharan@juspay.in",
+    "username": "xynehq"
+   },
+   "maintainers": [
+    {
+     "email": "anurag.sharan@juspay.in",
+     "username": "xynehq"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-02-19T07:23:49.878Z",
+   "links": {
+    "homepage": "https://xynehq.github.io/jaf/",
+    "repository": "git+https://github.com/xynehq/jaf.git",
+    "bugs": "https://github.com/xynehq/jaf/issues",
+    "npm": "https://www.npmjs.com/package/@xynehq/jaf"
+   }
+  },
+  "score": {
+   "final": 180.30719,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ }
+]

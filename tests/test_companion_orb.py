@@ -68,6 +68,20 @@ class CompanionOrbTest(unittest.TestCase):
         self.assertEqual(out["mood"], "alert")
         self.assertGreaterEqual(out["intensity"], 0.8)
 
+    def test_avatar_overlay_contract_matches_orb_state(self):
+        root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        js = open(os.path.join(root, "avatar.js"), encoding="utf-8").read()
+        self.assertIn("/api/companion/state", js)
+        for field in ("mood", "color", "pulse", "intensity"):
+            self.assertIn("o." + field, js)
+        for mood in ("idle", "thinking", "alert"):
+            self.assertIn(mood + ":", js)
+        self.assertIn("AvatarOverlay.mount", js)
+        self.assertIn("d.orb || d", js)
+        voice_js = open(os.path.join(root, "voice.js"), encoding="utf-8").read()
+        self.assertIn("AvatarOverlay.mount", voice_js)
+        self.assertIn("setMood", voice_js)
+
 
 if __name__ == "__main__":
     unittest.main()

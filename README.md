@@ -186,6 +186,12 @@ Every endpoint the server exposes (GET unless marked POST/DELETE). `*` = prefix 
 | GET | `/api/queue` | Offline retry queue. |
 | POST | `/api/queue/flush` | Retry pending items. |
 | POST | `/api/queue/clear` | Discard pending items. |
+| GET | `/api/work` | Projects, tasks and aggregate counts. |
+| POST | `/api/work/create-project` | Create a project (`name`, `notes`). |
+| POST | `/api/work/create-task` | Create a task (`project_id`, `title`, `status`, `priority`, `assignee`, `due`). |
+| POST | `/api/work/update-task` | Update fields (`id` plus any of `project_id`, `title`, `notes`, `status`, `priority`, `assignee`, `due`). |
+| POST | `/api/work/delete-task` | Delete a task (`id`). |
+| POST | `/api/work/assign` | Assign a task (`task_id`, `assignee`). |
 | GET | `/api/usage` | Today/all-time aggregate from the OmniRoute DB (read-only). |
 | GET | `/api/usage/daily?days=` | Per-day message counts (sparkline). |
 | GET | `/api/usage/models` | Busiest models from local history. |
@@ -203,12 +209,17 @@ Every endpoint the server exposes (GET unless marked POST/DELETE). `*` = prefix 
 | GET | `/api/companion/plan` | Next best actions (update / heal / queue / learn). |
 | GET | `/api/companion/events?limit=` | Recently observed interactions. |
 | GET | `/api/companion/export` | Portable memory dump. |
+| GET | `/api/companion/blocks?label=` | List memory blocks, or one block by label (letta-style named memory sections). |
+| GET | `/api/companion/memories?q=&limit=` | Search append-only session memories (claude-mem style). |
 | POST | `/api/companion/summarize` | Summarize a conversation with a model (decisions, errors, open questions). |
 | POST | `/api/companion/ask` | Answer an open question with a model, grounded in app knowledge. |
 | POST | `/api/companion/counsel` | JARVIS-style tactical brief for `{q}`: tone, advice, next actions, confidence. |
 | POST | `/api/companion/import` | Merge a memory dump. |
 | POST | `/api/companion/learn` | Record `{kind, detail}`. |
 | POST | `/api/companion/forget-pref` | Forget one `{key}`. |
+| POST | `/api/companion/blocks` | Save a memory block `{label, value}` (slug label, 4000-char cap). |
+| POST | `/api/companion/blocks/delete` | Delete a memory block `{label}`. |
+| POST | `/api/companion/memories` | Remember a session memory `{session_id, title, detail}` (append-only, searchable). |
 | POST | `/api/companion/forget` | Forget everything. |
 
 ### Self-heal, update & data
@@ -230,7 +241,27 @@ Every endpoint the server exposes (GET unless marked POST/DELETE). `*` = prefix 
 | Method | Path | What it does |
 | --- | --- | --- |
 | GET | `/api/skills?q=` | Search installed skills. |
-| GET | `/api/docs?name=` | The app's own documentation (README or CHANGELOG). |
+| GET | `/api/docs?name=` | The app's own documentation (README, CHANGELOG, REBUILD-MAP, MINING-* reports). |
+| GET | `/api/mining` | Mining artifacts: report list + sweep-registry summary (counts, channels). |
+| GET | `/api/agents` | Agent CLIs installed on this device with their versions (cached; `?force=1` to refresh). |
+| GET | `/api/traces?limit=` | Recent OmniRoute call logs (read-only trace view: model, provider, status, duration, tokens) plus stats (calls, errors, avg ms, top models). |
+| GET | `/api/spend` | Today's token usage vs the daily budget (status ok/warn/over; `DAILY_TOKEN_BUDGET`, default 60M). |
+| GET | `/api/sessions/graph?limit=` | Recent OpenCode sessions as a parent/child graph (agent, model, cost, tokens; no content). |
+| GET | `/api/voice/status` | Voice companion pipeline stages and their current backends. |
+| GET | `/api/mobile-bar` | State of the 8-action cross-genre command bar (`/mobile-bar.html`): focus, structure, combo, cooldowns, points/heat, history. |
+| GET | `/api/crdt` | CRDT state beyond LWW/tombstones (MVReg multi-value registers + OR-Sets), persisted in `sync_state` under `crdt:<mode>:<key>`; panel at `/crdt.html`. Optional `?key=` filter. |
+| POST | `/api/crdt/merge` | Merge CRDT values `{mode, origin, changes}` (mvreg or orset); each applied change is persisted to `sync_state` and reported with `persisted: true/false`. |
+| POST | `/api/mobile-bar` | Perform one of the 8 mined actions `{action, dt?, ctx?}` (takedown, hack, interrogate, strike, salvage, bankDrift, bulletTime, recover) on the deck's companion, self-heal, mining registry and sync journal. |
+| GET | `/avatar.js` | Companion avatar overlay (`AvatarOverlay.mount(el)`): canvas orb whose mood/color/pulse/intensity follow `/api/companion/state`; mounted on `/voice.html`. |
+| GET | `/api/sync?since=&limit=` | Pull logged changes after a cursor from the append-only sync journal (mesh-sync base). |
+| GET | `/api/sync/state` | The merged state (`key -> {value, clock, origin}`) after LWW conflict resolution. |
+| GET | `/api/voice/wake-watch` | Continuous wake-word watcher state (`/wake-watch.html`): listening, triggers/suppressed/captures, armed command window, history. |
+| POST | `/api/voice/wake-watch` | Drive the watcher `{action: start|stop|reset|feed|tick|status, transcript?, dt?}`; a wake fires the companion effect and arms the command window. |
+| POST | `/api/voice/wake-watch/feed-audio` | Feed one recorded audio chunk `{audio_b64, format, dt?}` (or `{audio}` wav path / `{text}`) to the watcher: VAD+STT via whisper.cpp, then the same wake/cooldown/armed logic. This is the input a background mic service would stream to. |
+| POST | `/api/voice/turn` | One voice-companion turn `{text, or audio (wav path), or audio_b64+format (recorded mic audio, ffmpeg->wav), model, tts_mode}` through VAD -> STT -> LLM -> TTS (whisper.cpp STT, espeak/termux TTS when installed, stubs otherwise). |
+| POST | `/api/voice/wake` | Wake-word detection over a transcript `{text}`: matches hey deck / hey agent / agent deck / jarvis and returns the command after it. |
+| POST | `/api/sync` | Append changes `{origin, changes: [{kind, payload}]}` to the sync journal; returns the new head cursor. |
+| POST | `/api/sync/merge` | CRDT-style LWW merge `{origin, changes: [{key, value, clock, delete?}]}`; losers are reported as rejected, deletes leave tombstones. |
 | GET | `/api/skills/<name>` | Read one skill's SKILL.md. |
 | \* | `/api/oc/*` | Passthrough to the local OpenCode server (GET/POST/DELETE). |
 

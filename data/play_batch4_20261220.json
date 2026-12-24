@@ -1,0 +1,1117 @@
+{
+ "ru.zdevs.zarchiver": {
+  "dev": "ZDevs",
+  "rating": 4.21,
+  "ratings": 1448324,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "The easy 7zip app!"
+ },
+ "com.tplink.networktoolsbox": {
+  "dev": "TP-LINK SYSTEMS INC.",
+  "rating": 4.47,
+  "ratings": 6249,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "The Wi-Fi Toolkit provides various network diagnosis tools for you."
+ },
+ "cn.wps.moffice_eng": {
+  "dev": "WPS SOFTWARE PTE. LTD.",
+  "rating": 4.53,
+  "ratings": 6213384,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "PDF, Word, Sheet, PowerPoint, Form \\u0026 Notes"
+ },
+ "com.kmzapps.worldmonitor": {
+  "dev": "Appricott Dijital Teknoliji ve Yazilim A.S.",
+  "rating": null,
+  "ratings": null,
+  "cat": "NEWS_AND_MAGAZINES",
+  "price": "0",
+  "desc": "Live world news map with breaking news alerts"
+ },
+ "dev.opencode.mobile": {
+  "dev": "RawPotato",
+  "rating": null,
+  "ratings": null,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Unofficial opencode client: follow sessions, approve actions, review diffs."
+ },
+ "com.turisvpn.tech": {
+  "dev": "TURIS TECH ONLINE PRIVATE LIMITED",
+  "rating": 4.06,
+  "ratings": 408,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "TurisVPN - Secure \\u0026 Fast VPN Proxy"
+ },
+ "com.google.android.apps.youtube.music": {
+  "dev": "Google LLC",
+  "rating": 4.41,
+  "ratings": 7954676,
+  "cat": "MUSIC_AND_AUDIO",
+  "price": "0",
+  "desc": "The world of music dedicated to you"
+ },
+ "com.google.android.youtube": {
+  "dev": "Google LLC",
+  "rating": 4.03,
+  "ratings": 172734276,
+  "cat": "VIDEO_PLAYERS",
+  "price": "0",
+  "desc": "Enjoy your favorite videos and channels with the official YouTube app."
+ },
+ "com.twitter.android": {
+  "dev": "X Corp.",
+  "rating": 4.85,
+  "ratings": 25229346,
+  "cat": "NEWS_AND_MAGAZINES",
+  "price": "0",
+  "desc": "Breaking News \\u0026 Social Media | Fully Rebuilt for Android"
+ },
+ "com.whatsapp": {
+  "dev": "WhatsApp LLC",
+  "rating": 4.67,
+  "ratings": 250133958,
+  "cat": "COMMUNICATION",
+  "price": "0",
+  "desc": "Simple. Reliable. Private."
+ },
+ "com.waze": {
+  "dev": "Waze",
+  "rating": 3.98,
+  "ratings": 8919115,
+  "cat": "MAPS_AND_NAVIGATION",
+  "price": "0",
+  "desc": "Avoid delays. Get real-time GPS navigation, safety alerts and live traffic."
+ },
+ "video.player.videoplayer": {
+  "dev": "InShot Inc.",
+  "rating": 4.82,
+  "ratings": 1930975,
+  "cat": "VIDEO_PLAYERS",
+  "price": "0",
+  "desc": "Play ALL formats in 4K \\u0026 HD. Video downloader, MP3 player, Chromecast \\u0026 more."
+ },
+ "com.onebit.videoplayer.musicplayer": {
+  "dev": "1 Bit",
+  "rating": null,
+  "ratings": null,
+  "cat": "VIDEO_PLAYERS",
+  "price": "0",
+  "desc": "HD Video player \\u0026 Music Player: Mixed Playlists, 4K Support \\u0026 Private Folder."
+ },
+ "ctrip.english": {
+  "dev": "Trip.com Group",
+  "rating": 4.8,
+  "ratings": 1035878,
+  "cat": "TRAVEL_AND_LOCAL",
+  "price": "0",
+  "desc": "Get exclusive travel deals and enjoy the award-winning customer service!"
+ },
+ "com.tplink.skylight": {
+  "dev": "TP-LINK SYSTEMS INC.",
+  "rating": 4.27,
+  "ratings": 21503,
+  "cat": "LIBRARIES_AND_DEMO",
+  "price": "0",
+  "desc": "View your cameras anywhere and anytime"
+ },
+ "com.tplink.tether": {
+  "dev": "TP-LINK SYSTEMS INC.",
+  "rating": 4.65,
+  "ratings": 864124,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "TP-Link Tether provides the easiest way to access and manage your devices."
+ },
+ "com.tplink.omada": {
+  "dev": "TP-LINK SYSTEMS INC.",
+  "rating": 4.92,
+  "ratings": 8653,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Omada app is used for configuring and managing your Omada devices."
+ },
+ "com.tplink.aginet": {
+  "dev": "TP-LINK SYSTEMS INC.",
+  "rating": 4.45,
+  "ratings": 9746,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Easily set up and manage your wireless network at all times with Aginet."
+ },
+ "my.com.tngdigital.ewallet": {
+  "dev": "TNG Digital Sdn Bhd",
+  "rating": 4.67,
+  "ratings": 1036234,
+  "cat": "FINANCE",
+  "price": "0",
+  "desc": "Spend, Save, Earn, and Invest conveniently - all in one app!"
+ },
+ "co.you.youapp": {
+  "dev": "You Technologies Group (Singapore) Pte. Ltd",
+  "rating": 4.79,
+  "ratings": 36440,
+  "cat": "FINANCE",
+  "price": "0",
+  "desc": "Best rates all day"
+ },
+ "org.torproject.torbrowser_alpha": {
+  "dev": "The Tor Project",
+  "rating": 3.84,
+  "ratings": 28182,
+  "cat": "COMMUNICATION",
+  "price": "0",
+  "desc": "Experience real private browsing without tracking, surveillance, or censorship."
+ },
+ "org.torproject.torbrowser": {
+  "dev": "The Tor Project",
+  "rating": 4.38,
+  "ratings": 294064,
+  "cat": "COMMUNICATION",
+  "price": "0",
+  "desc": "Experience real private browsing without tracking, surveillance, or censorship."
+ },
+ "com.jeyluta.timestampcamerafree": {
+  "dev": "Bian Di",
+  "rating": 4.64,
+  "ratings": 440562,
+  "cat": "PHOTOGRAPHY",
+  "price": "0",
+  "desc": "Add date and time watermark to photos and videos"
+ },
+ "com.ss.android.ugc.trill": {
+  "dev": "TikTok Pte. Ltd.",
+  "rating": 4.13,
+  "ratings": 24173254,
+  "cat": "VIDEO_PLAYERS",
+  "price": "0",
+  "desc": "global video community"
+ },
+ "com.ashnatech.thirdeye.intruderselfie.backgroundvideorecording": {
+  "dev": "DOSA Apps",
+  "rating": 4.82,
+  "ratings": 88889,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Third Eye Hidden Camera Detector helps check for hidden infrared cameras."
+ },
+ "com.server.auditor.ssh.client": {
+  "dev": "Termius Corporation",
+  "rating": 4.78,
+  "ratings": 47373,
+  "cat": "BUSINESS",
+  "price": "0",
+  "desc": "Beautifully designed terminal with built-in SSH, SFTP, Telnet and Mosh"
+ },
+ "com.einnovation.temu": {
+  "dev": "Temu",
+  "rating": 4.78,
+  "ratings": 13489485,
+  "cat": "SHOPPING",
+  "price": "0",
+  "desc": "Shop on Temu for exclusive offers"
+ },
+ "de.tellonym.app": {
+  "dev": "Callosum Software",
+  "rating": 4.3,
+  "ratings": 361990,
+  "cat": "SOCIAL",
+  "price": "0",
+  "desc": "Get your Tellonym Link for Q\\u0026A and anonymous messages on Instagram und Snapchat!"
+ },
+ "org.telegram.messenger": {
+  "dev": "Telegram FZ-LLC",
+  "rating": 3.62,
+  "ratings": 17503990,
+  "cat": "COMMUNICATION",
+  "price": "0",
+  "desc": "Telegram is a messaging app with a focus on speed and security."
+ },
+ "com.surfshark.vpnclient.android": {
+  "dev": "Surfshark B.V.",
+  "rating": 4.63,
+  "ratings": 338723,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Fast, secure VPN \\u0026 ad blocker. Unlimited devices, 100+ locations."
+ },
+ "com.marsvard.stickermakerforwhatsapp": {
+  "dev": "Viko \\u0026 Co",
+  "rating": 4.72,
+  "ratings": 2349953,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Create your own sticker packs for WhatsApp, cut out your photos or import memes!"
+ },
+ "com.starhub.csselfhelp": {
+  "dev": "StarHub Ltd",
+  "rating": 2.36,
+  "ratings": 34845,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Simplify life with StarHub: Everything you need, now in one app!"
+ },
+ "com.spotify.music": {
+  "dev": "Spotify AB",
+  "rating": 4.41,
+  "ratings": 36796366,
+  "cat": "MUSIC_AND_AUDIO",
+  "price": "0",
+  "desc": "Listen to songs, play podcasts, create playlists and discover music you\\u0027ll love"
+ },
+ "com.google.android.tts": {
+  "dev": "Google LLC",
+  "rating": 4.39,
+  "ratings": 4381650,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Speech recognition and synthesis for your device."
+ },
+ "io.spck": {
+  "dev": "Leaf Stack Studio",
+  "rating": 4.62,
+  "ratings": 15451,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Make changes, preview, push to git repo with this tiny code editor."
+ },
+ "sg.com.singaporepower.spservices": {
+  "dev": "Singapore Power Limited",
+  "rating": 4.07,
+  "ratings": 9600,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Utilities, bills and EV"
+ },
+ "sg.ndi.sp": {
+  "dev": "Government Technology Agency",
+  "rating": 4.78,
+  "ratings": 275015,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Your trusted digital identity"
+ },
+ "com.akaikingyo.ezlinkreader": {
+  "dev": "Akaikingyo Apps",
+  "rating": 4.54,
+  "ratings": 1522,
+  "cat": "LIFESTYLE",
+  "price": "0",
+  "desc": "A simple app that displays transactions of your EZ-Link and NETS FlashPay cards."
+ },
+ "sg.com.transitlink": {
+  "dev": "SimplyGo Pte. Ltd.",
+  "rating": 4.61,
+  "ratings": 43390,
+  "cat": "TRAVEL_AND_LOCAL",
+  "price": "0",
+  "desc": "Keep track of your travel expenditure and other services anytime and anywhere!"
+ },
+ "com.shopee.sg": {
+  "dev": "Shopee",
+  "rating": 4.59,
+  "ratings": 216143,
+  "cat": "SHOPPING",
+  "price": "0",
+  "desc": "Enjoy daily 12 Dollar Birthday Deals plus fast delivery and ShopeeVIP cashback"
+ },
+ "com.zzkko": {
+  "dev": "Roadget Business PTE. LTD.",
+  "rating": 4.78,
+  "ratings": 14024156,
+  "cat": "SHOPPING",
+  "price": "0",
+  "desc": "Fashion for Everyone"
+ },
+ "sg.gov.mom.sgworkpass": {
+  "dev": "Ministry of Manpower",
+  "rating": 4.65,
+  "ratings": 18372,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "SGWorkPass is a mobile app to check the validity of Singapore work passes"
+ },
+ "com.scheung.sgbus": {
+  "dev": "SG Bus App",
+  "rating": 4.58,
+  "ratings": 5644,
+  "cat": "TRAVEL_AND_LOCAL",
+  "price": "0",
+  "desc": "Live SG bus arrival times \\u0026 tracker, MRT \\u0026 LRT train times, NUS/NTU shuttles."
+ },
+ "com.sesori.app": {
+  "dev": "Digitalblock Labs LTD",
+  "rating": null,
+  "ratings": null,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Control OpenCode, Codex, GitHub Copilot, Cursor \\u0026 Claude Code from your phone."
+ },
+ "com.oreon.nora": {
+  "dev": "Oreon LLC",
+  "rating": null,
+  "ratings": null,
+  "cat": "HOUSE_AND_HOME",
+  "price": "0",
+  "desc": "Need a security camera? Turn your Phone into a Security Camera with this app."
+ },
+ "com.vialsoft.radarbot_free": {
+  "dev": "Radarbot Company",
+  "rating": 4.41,
+  "ratings": 666098,
+  "cat": "MAPS_AND_NAVIGATION",
+  "price": "0",
+  "desc": "Speedcam alerts and navigation. 100% Legal and Reliable. Never pay another fine!"
+ },
+ "com.gamma.scan": {
+  "dev": "Gamma Play",
+  "rating": 4.86,
+  "ratings": 4921663,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "The fastest QR code reader and Barcode scanner."
+ },
+ "com.protube.adsfree.vanced": {
+  "dev": "The Developer Season",
+  "rating": 4.44,
+  "ratings": 108876,
+  "cat": "VIDEO_PLAYERS",
+  "price": "0",
+  "desc": "You can watch ad-free videos with Pro Tube app."
+ },
+ "ch.protonvpn.android": {
+  "dev": "Proton AG",
+  "rating": 4.55,
+  "ratings": 1591113,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Fast VPN servers in 190+ locations for a private, secure VPN proxy connection."
+ },
+ "com.maxmpz.audioplayer": {
+  "dev": "Poweramp Software Design (Max MP)",
+  "rating": 4.47,
+  "ratings": 1367081,
+  "cat": "MUSIC_AND_AUDIO",
+  "price": "0",
+  "desc": "The ultimate music player for Android with equalizer and bass boost"
+ },
+ "com.dbs.sg.posbmbanking": {
+  "dev": "DBS Bank Ltd",
+  "rating": 4.61,
+  "ratings": 160943,
+  "cat": "FINANCE",
+  "price": "0",
+  "desc": "POSB digibank (mobile) \u2013 virtually invisible mobile banking."
+ },
+ "com.spf.policesg": {
+  "dev": "Singapore Police Force",
+  "rating": 3.5,
+  "ratings": 709,
+  "cat": "NEWS_AND_MAGAZINES",
+  "price": "0",
+  "desc": "Police@SG is the official mobile app from the Singapore Police Force"
+ },
+ "ai.sol.opencode": {
+  "dev": "User Deep",
+  "rating": null,
+  "ratings": null,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Run OpenCode on Android. Keep coding away from your desk."
+ },
+ "org.torproject.android": {
+  "dev": "The Tor Project",
+  "rating": 4.13,
+  "ratings": 197228,
+  "cat": "COMMUNICATION",
+  "price": "0",
+  "desc": "Enhance your privacy and break through firewalls."
+ },
+ "tech.augment.optimax.officer": {
+  "dev": "Augmen+ Technologies Pte Ltd",
+  "rating": 4.71,
+  "ratings": 16,
+  "cat": "BUSINESS",
+  "price": "0",
+  "desc": "A feature-rich Workforce Operations Management Platform"
+ },
+ "dev.openseek.mobile": {
+  "dev": "SunnyOrange LLC",
+  "rating": null,
+  "ratings": null,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Follow, approve and steer the coding agent on your Mac from your phone."
+ },
+ "com.opencraft.app": {
+  "dev": "Zynith Studio",
+  "rating": null,
+  "ratings": null,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Your AI coding agent. Build, edit, debug, and manage projects with AI."
+ },
+ "com.gws.opencode": {
+  "dev": "GlobalWebSolutions",
+  "rating": null,
+  "ratings": null,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Unofficial OpenCode client \u2014 your sessions and agent replies, live"
+ },
+ "app.getopencode": {
+  "dev": "alvarolorentedev",
+  "rating": null,
+  "ratings": null,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Review, approve, and guide OpenCode agents anywhere."
+ },
+ "com.opencode.academy": {
+  "dev": "Mente y Habla",
+  "rating": null,
+  "ratings": null,
+  "cat": "EDUCATION",
+  "price": "0",
+  "desc": "Learn OpenCode from scratch with lessons, practices, and AI challenges."
+ },
+ "ai.opencode.mobilecode": {
+  "dev": "Anomaly Innovations, Inc.",
+  "rating": 4.43,
+  "ratings": 467,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Companion app for OpenCode: keep your coding agent moving from your phone"
+ },
+ "openally.ai": {
+  "dev": "Matterward Labs Private Limited",
+  "rating": null,
+  "ratings": null,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Your personal AI for reminders and business invoices, inventory, PDFs, orders."
+ },
+ "sg.gov.mnd.OneService": {
+  "dev": "Ministry of National Development (Singapore)",
+  "rating": 4.76,
+  "ratings": 12359,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "For neighbourhood needs"
+ },
+ "com.esotech.onellm": {
+  "dev": "OneAI",
+  "rating": null,
+  "ratings": null,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Private offline AI chat, local LLMs and remote agents with Hermes and Ollama."
+ },
+ "com.henderson.prod": {
+  "dev": "Henderson Apps",
+  "rating": null,
+  "ratings": null,
+  "cat": "BUSINESS",
+  "price": "0",
+  "desc": "Your Henderson workplace, all in one app."
+ },
+ "com.kevinforeman.nzb360": {
+  "dev": "Kevin Foreman",
+  "rating": 3.91,
+  "ratings": 7757,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Manage Sonarr, Radarr, SABnzbd, Torrents, Unraid + much more all within one app."
+ },
+ "com.nglreactnative": {
+  "dev": "NGL App",
+  "rating": 4.51,
+  "ratings": 2140004,
+  "cat": "SOCIAL",
+  "price": "0",
+  "desc": "Get your NGL Link"
+ },
+ "com.mls.nets.reader": {
+  "dev": "Network for Electronic Transfers (SG) Pte Ltd.",
+  "rating": 1.92,
+  "ratings": 8108,
+  "cat": "LIFESTYLE",
+  "price": "0",
+  "desc": "NETS App features the new NETS Prepaid Card \\u0026 the NETS Motoring/FlashPay Card."
+ },
+ "com.netflix.mediaclient": {
+  "dev": "Netflix, Inc.",
+  "rating": 4.84,
+  "ratings": 17357282,
+  "cat": "ENTERTAINMENT",
+  "price": "0",
+  "desc": "Netflix is the leading subscription service for watching TV episodes and movies."
+ },
+ "sg.gov.ica.mobile.app": {
+  "dev": "Immigration \\u0026 Checkpoints Authority",
+  "rating": 4.08,
+  "ratings": 7960,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "This application is a service of the Singapore Government."
+ },
+ "com.hihonor.phoneservice": {
+  "dev": "Honor Device Co., Ltd.",
+  "rating": 4.43,
+  "ratings": 55867,
+  "cat": "SHOPPING",
+  "price": "0",
+  "desc": "My Honor is an official platform for fans, including Honor Store, Service, etc."
+ },
+ "im.monica.app.monica": {
+  "dev": "BUTTERFLY EFFECT PTE. LTD.",
+  "rating": 4.44,
+  "ratings": 161355,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "All-in-one AI Assistant: Chat, search, translate, write, create images \\u0026 videos"
+ },
+ "com.facebook.aura": {
+  "dev": "Meta Platforms, Inc.",
+  "rating": 4.88,
+  "ratings": 674584,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Your personal AI agent"
+ },
+ "com.mkvvideoplayer.mvidplayerapp": {
+  "dev": "Boss Inc",
+  "rating": null,
+  "ratings": null,
+  "cat": "VIDEO_PLAYERS",
+  "price": "0",
+  "desc": "4K Video Player with TV Cast, Subtitle Download, Music \\u0026 Background Play"
+ },
+ "com.touchtype.swiftkey": {
+  "dev": "SwiftKey",
+  "rating": 4.38,
+  "ratings": 4607723,
+  "cat": "PERSONALIZATION",
+  "price": "0",
+  "desc": "AI-powered Copilot. Personalized keyboard with gifs, stickers \\u0026 themes"
+ },
+ "com.microsoft.office.outlook": {
+  "dev": "Microsoft Corporation",
+  "rating": 4.46,
+  "ratings": 10769937,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Stay on top of multiple accounts with emails, calendars \\u0026 contacts in one place"
+ },
+ "com.microsoft.skydrive": {
+  "dev": "Microsoft Corporation",
+  "rating": 4.67,
+  "ratings": 7464811,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Keep photos and files backed up, protected, and in sync everywhere."
+ },
+ "com.microsoft.office.officehubrow": {
+  "dev": "Microsoft Corporation",
+  "rating": 4.62,
+  "ratings": 9330583,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "AI writing assistant \\u0026 chatbot: Ask AI, summarize M365 documents \\u0026 spreadsheets"
+ },
+ "sg.mediacorp.android": {
+  "dev": "Mediacorp Pte Ltd",
+  "rating": 4.2,
+  "ratings": 32683,
+  "cat": "ENTERTAINMENT",
+  "price": "0",
+  "desc": "Enjoy free access to on-demand programmes, TV shows, Original series \\u0026 movies"
+ },
+ "com.facebook.orca": {
+  "dev": "Meta Platforms, Inc.",
+  "rating": 4.68,
+  "ratings": 115436574,
+  "cat": "COMMUNICATION",
+  "price": "0",
+  "desc": "Useful. Social. Expressive."
+ },
+ "com.mhealth.manadr": {
+  "dev": "Mobile Health Pte Ltd",
+  "rating": 4.8,
+  "ratings": 5148,
+  "cat": "MEDICAL",
+  "price": "0",
+  "desc": "Your Round The Clock Trusted Lifelong Healthcare Companion"
+ },
+ "com.arlosoft.macrodroid": {
+  "dev": "ArloSoft",
+  "rating": 4.4,
+  "ratings": 96864,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Number one automation app for Android - Over 30 million Downloads."
+ },
+ "com.microsoft.appmanager": {
+  "dev": "Microsoft Corporation",
+  "rating": 4.38,
+  "ratings": 1352357,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Access your phone\\u0027s notifications, calls, apps, photos \\u0026 texts on your PC"
+ },
+ "sg.gov.app.mol": {
+  "dev": "Government Technology Agency",
+  "rating": 4.7,
+  "ratings": 14911,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "An easy way for citizens to access government services in one, convenient app."
+ },
+ "com.ipc360home": {
+  "dev": "Puwell Technology Inc",
+  "rating": 3.69,
+  "ratings": 7477,
+  "cat": "VIDEO_PLAYERS",
+  "price": "0",
+  "desc": "IPC360 Home is a family-oriented panoramic camera mobile platform applications."
+ },
+ "com.instagram.android": {
+  "dev": "Instagram",
+  "rating": 4.17,
+  "ratings": 169741388,
+  "cat": "SOCIAL",
+  "price": "0",
+  "desc": "Create \\u0026 share photos, stories, \\u0026 reels with friends you love"
+ },
+ "com.hihonor.health": {
+  "dev": "Honor Device Co., Ltd.",
+  "rating": 4.2,
+  "ratings": 65272,
+  "cat": "HEALTH_AND_FITNESS",
+  "price": "0",
+  "desc": "Wise and empathetic assistant for sports and health"
+ },
+ "com.elift.hdplayer": {
+  "dev": "iMediaStar",
+  "rating": 4.55,
+  "ratings": 340556,
+  "cat": "VIDEO_PLAYERS",
+  "price": "0",
+  "desc": "The most easiest and powerful video player. Quick search and HD playback."
+ },
+ "com.ex3ndr.happy": {
+  "dev": "Bulka, LLC",
+  "rating": 4.93,
+  "ratings": 3381,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "One place for you, your team, and your AI coding agents. Open source."
+ },
+ "sg.com.gxs.app": {
+  "dev": "GXS Bank Pte Ltd",
+  "rating": 3.25,
+  "ratings": 1786,
+  "cat": "FINANCE",
+  "price": "0",
+  "desc": "Banking made better for personal and business"
+ },
+ "sg.com.greateasternlife.greateastern": {
+  "dev": "Great Eastern Life",
+  "rating": 4.73,
+  "ratings": 11482,
+  "cat": "FINANCE",
+  "price": "0",
+  "desc": "Access your Great Eastern investment and insurance policies on the go!"
+ },
+ "com.grabtaxi.passenger": {
+  "dev": "Grab Holdings",
+  "rating": 4.76,
+  "ratings": 16954927,
+  "cat": "TRAVEL_AND_LOCAL",
+  "price": "0",
+  "desc": "Cosy up at your favourite restaurant for less with Grab\\u0027s tasty Dine Out Deals"
+ },
+ "com.google.android.videos": {
+  "dev": "Google LLC",
+  "rating": 4.26,
+  "ratings": 2918822,
+  "cat": "VIDEO_PLAYERS",
+  "price": "0",
+  "desc": "Easily discover, watch, and stream your favorite movies and shows in one place"
+ },
+ "com.google.android.apps.photos": {
+  "dev": "Google LLC",
+  "rating": 4.52,
+  "ratings": 54337530,
+  "cat": "PHOTOGRAPHY",
+  "price": "0",
+  "desc": "The home for your memories. Relive, share, and organize your photos."
+ },
+ "com.google.android.apps.messaging": {
+  "dev": "Google LLC",
+  "rating": 4.71,
+  "ratings": 52830403,
+  "cat": "COMMUNICATION",
+  "price": "0",
+  "desc": "Simple, helpful messaging by Google"
+ },
+ "com.google.android.apps.tachyon": {
+  "dev": "Google LLC",
+  "rating": 4.38,
+  "ratings": 12050560,
+  "cat": "COMMUNICATION",
+  "price": "0",
+  "desc": "High quality video calling for Android \\u0026 iOS phones, tablets, Google Nest \\u0026 web."
+ },
+ "com.google.android.apps.maps": {
+  "dev": "Google LLC",
+  "rating": 3.9,
+  "ratings": 19641311,
+  "cat": "TRAVEL_AND_LOCAL",
+  "price": "0",
+  "desc": "Real-time GPS navigation \\u0026 local suggestions for food, events, \\u0026 activities"
+ },
+ "com.google.android.keep": {
+  "dev": "Google LLC",
+  "rating": 4.7,
+  "ratings": 2704877,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Google Keep"
+ },
+ "com.google.android.apps.docs": {
+  "dev": "Google LLC",
+  "rating": 4.33,
+  "ratings": 10876453,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Store, access, and share securely with Google Drive, part of Google Workspace."
+ },
+ "com.android.chrome": {
+  "dev": "Google LLC",
+  "rating": 4.39,
+  "ratings": 49686130,
+  "cat": "COMMUNICATION",
+  "price": "0",
+  "desc": "Google\\u0027s fast and secure browser"
+ },
+ "com.google.android.googlequicksearchbox": {
+  "dev": "Google LLC",
+  "rating": 4.48,
+  "ratings": 29598883,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Find what you need with Google"
+ },
+ "com.gojek.app": {
+  "dev": "PT. GoTo Gojek Tokopedia Tbk",
+  "rating": 4.46,
+  "ratings": 6758277,
+  "cat": "TRAVEL_AND_LOCAL",
+  "price": "0",
+  "desc": "The app for your ride-hailing needs. Choose Gojek to get there when you need to."
+ },
+ "com.airgoat.goat": {
+  "dev": "GOAT",
+  "rating": 3.91,
+  "ratings": 36976,
+  "cat": "SHOPPING",
+  "price": "0",
+  "desc": "Shop authentic sneakers and designer brands from the past, present and future."
+ },
+ "com.google.android.gm": {
+  "dev": "Google LLC",
+  "rating": 4.5,
+  "ratings": 14552424,
+  "cat": "COMMUNICATION",
+  "price": "0",
+  "desc": "Connect, create, and collaborate with Gmail, part of Google Workspace."
+ },
+ "com.google.android.inputmethod.latin": {
+  "dev": "Google LLC",
+  "rating": 4.52,
+  "ratings": 18981746,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Fast and smart typing with Emojis, GIFs, and more"
+ },
+ "com.protectstar.firewall.android": {
+  "dev": "Protectstar Inc.",
+  "rating": 3.09,
+  "ratings": 2160,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "No-root firewall and internet blocker: control app access and view connections."
+ },
+ "org.mozilla.fenix": {
+  "dev": "Mozilla",
+  "rating": 4.39,
+  "ratings": 66743,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Nightly is built for testers. Help us make Firefox the best browser it can be."
+ },
+ "com.google.android.apps.nbu.files": {
+  "dev": "Google LLC",
+  "rating": 4.51,
+  "ratings": 9160862,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Clean up your phone, find files, play media, and share files offline"
+ },
+ "com.facebook.katana": {
+  "dev": "Meta Platforms, Inc.",
+  "rating": 4.62,
+  "ratings": 188923390,
+  "cat": "SOCIAL",
+  "price": "0",
+  "desc": "A little connection can go a long way"
+ },
+ "com.expressvpn.vpn": {
+  "dev": "ExpressVPN",
+  "rating": 4.61,
+  "ratings": 501618,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Secure VPN with fast servers in 113 countries. Be invisible in one tap."
+ },
+ "com.exitlag.gamebooster": {
+  "dev": "ExitLag",
+  "rating": 3.75,
+  "ratings": 53859,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "ExitLag is the ultimate AI-powered app to elevate your mobile gaming experience!"
+ },
+ "com.enki.insights": {
+  "dev": "enki.com",
+  "rating": 4.58,
+  "ratings": 28566,
+  "cat": "EDUCATION",
+  "price": "0",
+  "desc": "Your personal AI tutor: learn to code or level up AI, coding and data skills."
+ },
+ "com.upskew.encode": {
+  "dev": "Upskew Pty. Ltd.",
+  "rating": 4.76,
+  "ratings": 6921,
+  "cat": "EDUCATION",
+  "price": "0",
+  "desc": "Everyone can learn to code"
+ },
+ "com.protectstar.dnschanger": {
+  "dev": "Protectstar Inc.",
+  "rating": 3.67,
+  "ratings": 4696,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Change DNS without root. Choose DNS filters. Compare servers with PRO."
+ },
+ "com.google.android.apps.wellbeing": {
+  "dev": "Google LLC",
+  "rating": 4.14,
+  "ratings": 1521605,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Improve your wellbeing and disconnect more easily"
+ },
+ "com.devduos.programmingfileviewer": {
+  "dev": "DevDuo Software",
+  "rating": null,
+  "ratings": null,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Pro mobile IDE: Write, edit \\u0026 run code with AI. Build Python, Java \\u0026 HTML apps."
+ },
+ "id.dana": {
+  "dev": "PT Espay Debit Indonesia Koe",
+  "rating": 4.77,
+  "ratings": 11233186,
+  "cat": "FINANCE",
+  "price": "0",
+  "desc": "A digital wallet (e-Wallet) for all cashless \\u0026 card-less transactions"
+ },
+ "com.webtoapp.converter": {
+  "dev": "Afex Digital",
+  "rating": null,
+  "ratings": null,
+  "cat": "BUSINESS",
+  "price": "0",
+  "desc": "Convert websites into Android apps. Fast, secure, no coding required."
+ },
+ "app.cogwheel.conduit": {
+  "dev": "cogwheel",
+  "rating": null,
+  "ratings": null,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Native client for Open WebUI, LibreChat, model APIs, and self-hosted agents."
+ },
+ "com.cloudcompilerapp": {
+  "dev": "Mobibean, LLC",
+  "rating": null,
+  "ratings": null,
+  "cat": "EDUCATION",
+  "price": "0",
+  "desc": "Real IDE on your phone: code editor, compiler, Linux terminal and an AI Agent."
+ },
+ "app.codereach": {
+  "dev": "CultivX Pty Ltd",
+  "rating": null,
+  "ratings": null,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "Remote coding for your opencode coding agent"
+ },
+ "com.itechgemini.code_ai": {
+  "dev": "iTechGemini",
+  "rating": 4.5,
+  "ratings": 6611,
+  "cat": "PRODUCTIVITY",
+  "price": "0",
+  "desc": "AI coder to write, debug \\u0026 fix code with a smart coding assistant"
+ },
+ "com.circles.selfcare": {
+  "dev": "CirclesLife Technology Pte Ltd",
+  "rating": 4.63,
+  "ratings": 24447,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Manage plan, earn rewards and shop discounts (tickets too!) with Circles.Life"
+ },
+ "com.google.android.ims": {
+  "dev": "Google LLC",
+  "rating": 4.4,
+  "ratings": 1989995,
+  "cat": "COMMUNICATION",
+  "price": "0",
+  "desc": "Carrier Services enables the latest communication services from mobile carriers."
+ },
+ "com.thecarousell.Carousell": {
+  "dev": "Carousell",
+  "rating": 4.43,
+  "ratings": 379806,
+  "cat": "SHOPPING",
+  "price": "0",
+  "desc": "Buy and sell fashion \\u0026 luxury items, electronics, home services, cars or houses"
+ },
+ "com.lemon.lvoverseas": {
+  "dev": "Bytedance Pte. Ltd.",
+  "rating": 4.24,
+  "ratings": 13263632,
+  "cat": "VIDEO_PLAYERS",
+  "price": "0",
+  "desc": "Make trending content with AI"
+ },
+ "com.yunolabs.camcheck": {
+  "dev": "YUNOLABS",
+  "rating": null,
+  "ratings": null,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "A 3-minute room check: spot hidden cameras, bugs and trackers around you."
+ },
+ "com.brave.browser": {
+  "dev": "Brave Software",
+  "rating": 4.75,
+  "ratings": 4132898,
+  "cat": "COMMUNICATION",
+  "price": "0",
+  "desc": "Fast internet with AI, Adblock \\u0026 VPN. Browse on a safe, incognito web browser."
+ },
+ "com.booking": {
+  "dev": "Booking.com Hotels \\u0026 Vacation Rentals",
+  "rating": 4.8,
+  "ratings": 6643496,
+  "cat": "TRAVEL_AND_LOCAL",
+  "price": "0",
+  "desc": "Book your whole trip in one app"
+ },
+ "com.axs": {
+  "dev": "AXS Pte Ltd",
+  "rating": 4.54,
+  "ratings": 57203,
+  "cat": "FINANCE",
+  "price": "0",
+  "desc": "Make payments conveniently, anytime, anywhere."
+ },
+ "com.easy.ask.browser": {
+  "dev": "InnovaLife",
+  "rating": null,
+  "ratings": null,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Experience the ultimate in speed and security with all-in-one Ask Browser!"
+ },
+ "gptos.intelligence.assistant": {
+  "dev": "BrutalStrike",
+  "rating": 4.72,
+  "ratings": 3013,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "AI coding assistant with 5 powerful coding agents to build apps \\u0026 code on the go"
+ },
+ "com.protectstar.antivirus": {
+  "dev": "Protectstar Inc.",
+  "rating": 4.58,
+  "ratings": 31069,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "AI antivirus and malware scanner. Scan apps, files and APKs. No ads."
+ },
+ "com.protectstar.antispy.android": {
+  "dev": "Protectstar Inc.",
+  "rating": 4.56,
+  "ratings": 40824,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Find spyware, stalkerware and hidden spy apps. Real-time protection with Pro."
+ },
+ "id.go.imigrasi.allindonesia": {
+  "dev": "Direktorat Jenderal Imigrasi Kemenimipas RI",
+  "rating": 2.63,
+  "ratings": 1633,
+  "cat": "BUSINESS",
+  "price": "0",
+  "desc": "All Indonesia is an application that provides easy access to various services."
+ },
+ "com.monystudio.detectorhiddendevices": {
+  "dev": "DOSA Apps",
+  "rating": 4.56,
+  "ratings": 51645,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Guard your privacy - Detect hidden devices instantly!"
+ },
+ "com.ajaxsystems.pro": {
+  "dev": "Ajax Systems Inc",
+  "rating": null,
+  "ratings": null,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "App for professional Ajax system installation, configuration, and maintenance"
+ },
+ "com.ask.browser.ai": {
+  "dev": "InnovaLife",
+  "rating": 4.61,
+  "ratings": 16787,
+  "cat": "TOOLS",
+  "price": "0",
+  "desc": "Have a Private \\u0026 Smart online browsing experience!"
+ },
+ "com.agoda.mobile.consumer": {
+  "dev": "agoda.com",
+  "rating": 4.58,
+  "ratings": 2306073,
+  "cat": "TRAVEL_AND_LOCAL",
+  "price": "0",
+  "desc": "Book stays at 6M+ properties worldwide. Explore flights and activities."
+ },
+ "com.adobe.reade": {
+  "error": "HTTP Error 404: Not Found"
+ }
+}

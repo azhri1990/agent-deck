@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Agent Deck is a local/LAN control plane; cleartext is needed for localhost and LAN servers.
+         Scoping is impossible by design: the user configures arbitrary server hosts (127.0.0.1,
+         *.local, LAN IPs), so a domain-config allowlist cannot enumerate them. Cleartext is therefore
+         permitted for all hosts, and HTTPS is still used for every hardcoded remote endpoint.
+         Documented 2026-12-23 (REBUILD-MAP gap). -->
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+            <certificates src="user" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

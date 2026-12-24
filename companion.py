@@ -34,7 +34,22 @@ create table if not exists companion_events (
     kind text,
     detail text
 );
+create table if not exists companion_blocks (
+    label text primary key,
+    value text,
+    updated text default current_timestamp
+);
+create table if not exists companion_memories (
+    id integer primary key autoincrement,
+    ts text default current_timestamp,
+    session_id text,
+    title text,
+    detail text
+);
 """
+
+BLOCK_LABEL_RE = r"^[a-z0-9][a-z0-9_.-]{0,39}$"
+BLOCK_MAX_CHARS = 4000
 
 
 def _con(db_path=None):
@@ -90,6 +105,111 @@ def _bump(con, key, value=None, inc=0.1, cap=0.99):
 
 def _log(con, kind, detail):
     con.execute("insert into companion_events(kind, detail) values(?,?)", (kind, str(detail)[:500]))
+
+
+# Letta-style memory blocks: named, editable memory sections the agent can
+# rewrite through MCP, instead of only inferred prefs.
+
+def block_list(db_path=None):
+    """All memory blocks (label, value, updated, chars), ordered by label."""
+    def op():
+        con = _con(db_path)
+        rows = con.execute("select label, value, updated from companion_blocks order by label").fetchall()
+        con.close()
+        return [{"label": r[0], "value": r[1] or "", "updated": r[2], "chars": len(r[1] or "")} for r in rows]
+    return _safe(op, [])
+
+
+def block_get(label, db_path=None):
+    """One memory block by label, or None."""
+    def op():
+        con = _con(db_path)
+        row = con.execute("select label, value, updated from companion_blocks where label=?",
+                          (str(label or "").lower()[:40],)).fetchone()
+        con.close()
+        return {"label": row[0], "value": row[1] or "", "updated": row[2]} if row else None
+    return _safe(op)
+
+
+def block_set(label, value, db_path=None):
+    """Insert or replace a memory block. Labels are slugs, values are capped."""
+    label = str(label or "").strip().lower()
+    if not re.fullmatch(BLOCK_LABEL_RE, label):
+        return {"ok": False, "error": "label must be a slug (a-z, 0-9, dot, dash, underscore; max 40)"}
+    value = str(value if value is not None else "")[:BLOCK_MAX_CHARS]
+
+    def op():
+        con = _con(db_path)
+        con.execute("insert into companion_blocks(label, value, updated) values(?,?,current_timestamp) "
+                    "on conflict(label) do update set value=excluded.value, updated=current_timestamp",
+                    (label, value))
+        con.execute("insert into companion_events(kind, detail) values(?,?)", ("block", f"{label} ({len(value)} chars)"))
+        con.commit()
+        con.close()
+        return {"ok": True, "label": label, "chars": len(value)}
+    return _safe(op, {"ok": False, "error": "could not save block"})
+
+
+def block_delete(label, db_path=None):
+    """Delete a memory block. Returns how many rows were removed."""
+    def op():
+        con = _con(db_path)
+        n = con.execute("delete from companion_blocks where label=?", (str(label or "").lower()[:40],)).rowcount
+        con.commit()
+        con.close()
+        return {"ok": True, "deleted": n}
+    return _safe(op, {"ok": False, "error": "could not delete block"})
+
+
+# Append-only session memories (claude-mem pattern): what happened in a
+# session, searchable later by any connected agent.
+
+MEMORY_MAX_CHARS = 2000
+
+
+def memory_remember(session_id, title, detail="", db_path=None):
+    """Store one session memory (append-only)."""
+    title = str(title or "").strip()[:200]
+    if not title:
+        return {"ok": False, "error": "title required"}
+    detail = str(detail or "")[:MEMORY_MAX_CHARS]
+    session_id = str(session_id or "")[:120]
+
+    def op():
+        con = _con(db_path)
+        cur = con.execute("insert into companion_memories(session_id, title, detail) values(?,?,?)",
+                          (session_id, title, detail))
+        con.commit()
+        rid = cur.lastrowid
+        con.close()
+        return {"ok": True, "id": rid, "title": title}
+    return _safe(op, {"ok": False, "error": "could not save memory"})
+
+
+def memory_search(q="", limit=20, db_path=None):
+    """Search session memories (LIKE over title/detail/session), newest first."""
+    try:
+        limit = max(1, min(int(limit), 100))
+    except (TypeError, ValueError):
+        limit = 20
+    q = str(q or "").strip()
+
+    def op():
+        con = _con(db_path)
+        if q:
+            like = f"%{q}%"
+            rows = con.execute(
+                "select id, ts, session_id, title, detail from companion_memories "
+                "where title like ? or detail like ? or session_id like ? "
+                "order by id desc limit ?", (like, like, like, limit)).fetchall()
+        else:
+            rows = con.execute(
+                "select id, ts, session_id, title, detail from companion_memories "
+                "order by id desc limit ?", (limit,)).fetchall()
+        con.close()
+        return [{"id": r[0], "ts": r[1], "session_id": r[2], "title": r[3],
+                 "detail": r[4] or ""} for r in rows]
+    return _safe(op, [])
 
 
 def learn_from_message(text, model="", via="", db_path=None):
@@ -193,6 +313,8 @@ APP_KNOWLEDGE = [
      "answer": "The 🎤 button dictates into the composer using the browser's speech recognition when available; it hides itself when the platform has none."},
     {"about": "theme", "keys": ("theme", "dark", "light", "appearance", "amoled"),
      "answer": "The ☾/☀ button in the header switches between the dark and light palettes; the choice is remembered on this device."},
+    {"about": "rebuild", "keys": ("rebuild", "rewire", "redesign", "system", "architecture", "map", "ecc"),
+     "answer": "REBUILD-MAP.md (served by /api/docs?name=REBUILD-MAP) is the merged wiring map: chat fallback/queue, sandboxed tools with risk+audit, self-heal/update, companion memory, OpenCode MCP integration, and the rebuild sequence. The design follows an agent-system pattern: route/plan -> act with guardrails -> verify/self-heal -> remember."},
 ]
 
 
@@ -220,7 +342,7 @@ def answer(question):
     if scored:
         return {"ok": True, "about": scored[0][1]["about"], "answer": scored[0][1]["answer"]}
     return {"ok": True, "about": None,
-            "answer": "I know every feature of this app - chat, models, files, remote SSH/Mosh terminals, skills, agents, offline queue, self-heal and self-update. Ask about any of them, or ask me for a recommendation."}
+            "answer": "I know every feature of this app - chat, models, files, remote SSH/Mosh terminals, skills, agents, offline queue, self-heal, self-update, and the rebuild/system map. Ask about any of them, or ask me for a recommendation."}
 
 
 # --------------------------------------------------------- recommendations --

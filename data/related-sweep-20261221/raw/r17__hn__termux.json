@@ -1,0 +1,4449 @@
+[
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "walterbell"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "How Chrome OS, <em>Termux</em>, YubiKey and Duo Mobile make for great usable security"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://blog.lessonslearned.org/building-a-more-secure-development-chromebook/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_walterbell",
+   "story_14863580"
+  ],
+  "author": "walterbell",
+  "children": [
+   14863680,
+   14863684,
+   14863720,
+   14863726,
+   14863740,
+   14863753,
+   14863855,
+   14863884,
+   14863977,
+   14864014,
+   14864021,
+   14864299,
+   14864353,
+   14864441,
+   14864452,
+   14864542,
+   14864612,
+   14864633,
+   14864699,
+   14864710,
+   14864827,
+   14864938,
+   14864971,
+   14864987,
+   14865045,
+   14865091,
+   14865109,
+   14865425,
+   14865602,
+   14865789,
+   14866125,
+   14866156,
+   14867456,
+   14867654,
+   14868023,
+   14868170,
+   14868887,
+   14869020,
+   14869167,
+   14869785,
+   14870133,
+   14870212,
+   14870911,
+   14878708,
+   14904473
+  ],
+  "created_at": "2017-07-27T08:36:20Z",
+  "created_at_i": 1501144580,
+  "num_comments": 171,
+  "objectID": "14863580",
+  "points": 468,
+  "story_id": 14863580,
+  "title": "How Chrome OS, Termux, YubiKey and Duo Mobile make for great usable security",
+  "updated_at": "2025-09-21T20:52:36Z",
+  "url": "https://blog.lessonslearned.org/building-a-more-secure-development-chromebook/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "cft"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "<em>Termux</em> and Android 10"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://github.com/<em>termux</em>/<em>termux</em>-packages/wiki/<em>Termux</em>-and-Android-10"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_cft",
+   "story_23224669"
+  ],
+  "author": "cft",
+  "children": [
+   23224912,
+   23224996,
+   23225814,
+   23225852,
+   23226139,
+   23226463,
+   23226490,
+   23226737,
+   23226749,
+   23226862,
+   23226865,
+   23226877,
+   23226979,
+   23227272,
+   23227336,
+   23227669,
+   23227749,
+   23227798,
+   23227849,
+   23227889,
+   23228027,
+   23228130,
+   23228140,
+   23228152,
+   23228198,
+   23228284,
+   23228346,
+   23228489,
+   23228854,
+   23229155,
+   23229389,
+   23229617,
+   23229661,
+   23229922,
+   23230434,
+   23230527,
+   23231144,
+   23231384,
+   23232922
+  ],
+  "created_at": "2020-05-18T16:35:11Z",
+  "created_at_i": 1589819711,
+  "num_comments": 314,
+  "objectID": "23224669",
+  "points": 412,
+  "story_id": 23224669,
+  "title": "Termux and Android 10",
+  "updated_at": "2025-05-24T14:41:21Z",
+  "url": "https://github.com/termux/termux-packages/wiki/Termux-and-Android-10"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "martinlaz"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "<em>Termux</em> no longer updated on Google Play"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://wiki.<em>termux</em>.com/wiki/<em>Termux</em>_Google_Play"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_martinlaz",
+   "story_25644964"
+  ],
+  "author": "martinlaz",
+  "children": [
+   25645258,
+   25645287,
+   25645361,
+   25645387,
+   25645402,
+   25645408,
+   25645415,
+   25645451,
+   25645465,
+   25645509,
+   25645618,
+   25645657,
+   25645687,
+   25645726,
+   25645770,
+   25645774,
+   25645855,
+   25646418,
+   25648690,
+   25649273,
+   25649511,
+   25650210,
+   25653647
+  ],
+  "created_at": "2021-01-05T12:50:03Z",
+  "created_at_i": 1609851003,
+  "num_comments": 340,
+  "objectID": "25644964",
+  "points": 362,
+  "story_id": 25644964,
+  "title": "Termux no longer updated on Google Play",
+  "updated_at": "2024-09-20T07:39:30Z",
+  "url": "https://wiki.termux.com/wiki/Termux_Google_Play"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "tosh"
+   },
+   "title": {
+    "fullyHighlighted": true,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "<em>Termux</em>"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://github.com/<em>termux</em>/<em>termux</em>-app"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_tosh",
+   "story_46854642"
+  ],
+  "author": "tosh",
+  "children": [
+   46855160,
+   46855166,
+   46855168,
+   46855258,
+   46855260,
+   46855265,
+   46855295,
+   46855306,
+   46855324,
+   46855340,
+   46855342,
+   46855347,
+   46855382,
+   46855413,
+   46855518,
+   46855523,
+   46855564,
+   46855589,
+   46855709,
+   46855719,
+   46855732,
+   46855738,
+   46855810,
+   46855920,
+   46855961,
+   46855978,
+   46855997,
+   46856159,
+   46856160,
+   46856173,
+   46856336,
+   46856391,
+   46856451,
+   46856461,
+   46856619,
+   46856714,
+   46856930,
+   46857165,
+   46857220,
+   46857262,
+   46857428,
+   46857718,
+   46858127,
+   46858347,
+   46858551,
+   46858613,
+   46859538,
+   46859678,
+   46861161,
+   46862111,
+   46863393
+  ],
+  "created_at": "2026-02-02T11:03:44Z",
+  "created_at_i": 1770030224,
+  "num_comments": 180,
+  "objectID": "46854642",
+  "points": 360,
+  "story_id": 46854642,
+  "title": "Termux",
+  "updated_at": "2026-09-27T09:57:31Z",
+  "url": "https://github.com/termux/termux-app"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "fanf2"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "<em>Termux</em>: terminal emulator and Debian-style userland as an Android app"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://<em>termux</em>.com/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_fanf2",
+   "story_15529426"
+  ],
+  "author": "fanf2",
+  "children": [
+   15529443,
+   15529823,
+   15529907,
+   15529912,
+   15530051,
+   15530077,
+   15530085,
+   15530138,
+   15530169,
+   15530193,
+   15530196,
+   15530227,
+   15530277,
+   15530297,
+   15530384,
+   15530436,
+   15530451,
+   15530615,
+   15530882,
+   15531071,
+   15531111,
+   15531140,
+   15531369,
+   15531528,
+   15531708,
+   15531771,
+   15531878,
+   15532555,
+   15532795,
+   15532840,
+   15533891,
+   15535066,
+   15536955,
+   15537046,
+   15537261,
+   15539368,
+   15553856
+  ],
+  "created_at": "2017-10-22T22:43:04Z",
+  "created_at_i": 1508712184,
+  "num_comments": 139,
+  "objectID": "15529426",
+  "points": 338,
+  "story_id": 15529426,
+  "title": "Termux: terminal emulator and Debian-style userland as an Android app",
+  "updated_at": "2026-01-17T11:03:35Z",
+  "url": "https://termux.com/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "thunderbong"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "<em>Termux</em> is an Android terminal emulator and Linux environment app"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://<em>termux</em>.dev/en/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_thunderbong",
+   "story_35752756"
+  ],
+  "author": "thunderbong",
+  "children": [
+   35753261,
+   35753430,
+   35753433,
+   35753546,
+   35753581,
+   35753623,
+   35753690,
+   35753935,
+   35753946,
+   35753994,
+   35754016,
+   35754078,
+   35754108,
+   35754229,
+   35754248,
+   35754363,
+   35754374,
+   35754694,
+   35754698,
+   35755037,
+   35755339,
+   35755402,
+   35755709,
+   35755893,
+   35756354,
+   35756529,
+   35756584,
+   35757379,
+   35757970,
+   35758013,
+   35758126,
+   35758669,
+   35759088,
+   35759151,
+   35759818,
+   35762772
+  ],
+  "created_at": "2023-04-29T13:38:12Z",
+  "created_at_i": 1682775492,
+  "num_comments": 169,
+  "objectID": "35752756",
+  "points": 335,
+  "story_id": 35752756,
+  "title": "Termux is an Android terminal emulator and Linux environment app",
+  "updated_at": "2026-10-16T23:14:36Z",
+  "url": "https://termux.dev/en/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "ZnZirconium"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "<em>Termux</em> is an Android terminal emulator and Linux environment app with no rooting"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://<em>termux</em>.com/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_ZnZirconium",
+   "story_24979258"
+  ],
+  "author": "ZnZirconium",
+  "children": [
+   24982720,
+   24982730,
+   24982948,
+   24983121,
+   24983200,
+   24983286,
+   24983440,
+   24983839,
+   24984160,
+   24984442,
+   24984515,
+   24985103,
+   24985492,
+   24985922,
+   24985925,
+   24986952,
+   24987344,
+   24990945
+  ],
+  "created_at": "2020-11-03T13:08:26Z",
+  "created_at_i": 1604408906,
+  "num_comments": 208,
+  "objectID": "24979258",
+  "points": 278,
+  "story_id": 24979258,
+  "title": "Termux is an Android terminal emulator and Linux environment app with no rooting",
+  "updated_at": "2025-11-19T16:29:55Z",
+  "url": "https://termux.com/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "app4soft"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "<em>Termux</em> on Android 5 or 6"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://github.com/<em>termux</em>/<em>termux</em>-app/wiki/<em>Termux</em>-on-android-5-or-6"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_app4soft",
+   "story_33691293"
+  ],
+  "author": "app4soft",
+  "children": [
+   33691573,
+   33691598,
+   33691712,
+   33691782,
+   33691845,
+   33691999,
+   33692003,
+   33692182,
+   33692397,
+   33693201,
+   33695961,
+   33696878,
+   33697633,
+   33700611,
+   33700613,
+   33700616,
+   33700629
+  ],
+  "created_at": "2022-11-21T11:14:42Z",
+  "created_at_i": 1669029282,
+  "num_comments": 119,
+  "objectID": "33691293",
+  "points": 152,
+  "story_id": 33691293,
+  "title": "Termux on Android 5 or 6",
+  "updated_at": "2025-09-16T20:12:50Z",
+  "url": "https://github.com/termux/termux-app/wiki/Termux-on-android-5-or-6"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "gavide"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "ESP32 and <em>Termux</em>"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://blog.gavide.dev/blog/esp32-and-<em>termux</em>"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_gavide",
+   "story_45530261"
+  ],
+  "author": "gavide",
+  "children": [
+   45530651,
+   45530716,
+   45531292,
+   45531366,
+   45532019,
+   45532663,
+   45532939,
+   45534438,
+   45535049,
+   45535739,
+   45537380,
+   45537852,
+   45539290,
+   45539547
+  ],
+  "created_at": "2025-10-09T16:56:52Z",
+  "created_at_i": 1760029012,
+  "num_comments": 54,
+  "objectID": "45530261",
+  "points": 141,
+  "story_id": 45530261,
+  "title": "ESP32 and Termux",
+  "updated_at": "2026-03-05T22:48:54Z",
+  "url": "https://blog.gavide.dev/blog/esp32-and-termux"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "Oxodao"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "MagiskSSH – SSH server on Android without <em>Termux</em>"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://gitlab.com/d4rcm4rc/MagiskSSH"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_Oxodao",
+   "story_42365772"
+  ],
+  "author": "Oxodao",
+  "children": [
+   42366588,
+   42366739,
+   42366970,
+   42367180,
+   42367455,
+   42367550,
+   42368334,
+   42369402,
+   42371241
+  ],
+  "created_at": "2024-12-09T12:45:10Z",
+  "created_at_i": 1733748310,
+  "num_comments": 81,
+  "objectID": "42365772",
+  "points": 134,
+  "story_id": 42365772,
+  "title": "MagiskSSH – SSH server on Android without Termux",
+  "updated_at": "2026-03-11T15:29:47Z",
+  "url": "https://gitlab.com/d4rcm4rc/MagiskSSH"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "app4soft"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "Build APKs on Android devices with <em>Termux</em>"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://github.com/BuildAPKs/buildAPKs"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_app4soft",
+   "story_21800724"
+  ],
+  "author": "app4soft",
+  "children": [
+   21800956,
+   21801103,
+   21801124,
+   21801270,
+   21801418,
+   21801671,
+   21801708,
+   21801714,
+   21802043,
+   21802215,
+   21803612,
+   21804379,
+   21856555
+  ],
+  "created_at": "2019-12-16T04:07:30Z",
+  "created_at_i": 1576469250,
+  "num_comments": 39,
+  "objectID": "21800724",
+  "points": 123,
+  "story_id": 21800724,
+  "title": "Build APKs on Android devices with Termux",
+  "updated_at": "2024-09-20T05:15:47Z",
+  "url": "https://github.com/BuildAPKs/buildAPKs"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "ggzor"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "Nix-on-droid: Nix-enabled environment for your Android device (<em>termux</em>-based)"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://github.com/t184256/nix-on-droid"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_ggzor",
+   "story_35759159"
+  ],
+  "author": "ggzor",
+  "children": [
+   35759192,
+   35759708,
+   35759918,
+   35760198,
+   35760464,
+   35760465,
+   35760662,
+   35760847,
+   35761029,
+   35763592
+  ],
+  "created_at": "2023-04-30T02:16:25Z",
+  "created_at_i": 1682820985,
+  "num_comments": 37,
+  "objectID": "35759159",
+  "points": 120,
+  "story_id": 35759159,
+  "title": "Nix-on-droid: Nix-enabled environment for your Android device (termux-based)",
+  "updated_at": "2025-11-14T02:12:06Z",
+  "url": "https://github.com/t184256/nix-on-droid"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "sipofwater"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "USB disk as /dev/sda on a not-rooted smartphone using <em>Termux</em>, QEMU, Alpine Linux"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://gist.github.com/NoteAfterNote/7a197233de3d60ff1e23ca90ed2f595a"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_sipofwater",
+   "story_40507319"
+  ],
+  "author": "sipofwater",
+  "children": [
+   40507727,
+   40508801,
+   40509246,
+   40509301,
+   40510014,
+   40510056,
+   40511261,
+   40511444
+  ],
+  "created_at": "2024-05-29T01:27:09Z",
+  "created_at_i": 1716946029,
+  "num_comments": 25,
+  "objectID": "40507319",
+  "points": 114,
+  "story_id": 40507319,
+  "title": "USB disk as /dev/sda on a not-rooted smartphone using Termux, QEMU, Alpine Linux",
+  "updated_at": "2024-09-20T17:07:37Z",
+  "url": "https://gist.github.com/NoteAfterNote/7a197233de3d60ff1e23ca90ed2f595a"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "fredrikfornwall"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "Show HN: <em>Termux</em> – Terminal emulator and Unix environment for Android"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://play.google.com/store/apps/details?id=com.<em>termux</em>"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_fredrikfornwall",
+   "story_9905391",
+   "show_hn"
+  ],
+  "author": "fredrikfornwall",
+  "children": [
+   9906442,
+   9906493,
+   9906613,
+   9907045,
+   9907086,
+   9907195,
+   9907778,
+   9908007
+  ],
+  "created_at": "2015-07-17T21:18:49Z",
+  "created_at_i": 1437167929,
+  "num_comments": 28,
+  "objectID": "9905391",
+  "points": 94,
+  "story_id": 9905391,
+  "title": "Show HN: Termux – Terminal emulator and Unix environment for Android",
+  "updated_at": "2023-09-07T03:13:57Z",
+  "url": "https://play.google.com/store/apps/details?id=com.termux"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "matheusmoreira"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "<em>Termux</em>: Linux Applications on Android"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://lwn.net/Articles/936953/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_matheusmoreira",
+   "story_38332037"
+  ],
+  "author": "matheusmoreira",
+  "children": [
+   38337833,
+   38339902,
+   38340329,
+   38340456,
+   38340558,
+   38340767,
+   38340908,
+   38341115,
+   38341897,
+   38342236,
+   38344000,
+   38344435,
+   38344494
+  ],
+  "created_at": "2023-11-19T12:27:58Z",
+  "created_at_i": 1700396878,
+  "num_comments": 33,
+  "objectID": "38332037",
+  "points": 79,
+  "story_id": 38332037,
+  "title": "Termux: Linux Applications on Android",
+  "updated_at": "2025-08-14T22:52:26Z",
+  "url": "https://lwn.net/Articles/936953/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "user070223"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "Running PostmarketOS on Android <em>Termux</em> proot without a custom ROM (2024)"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://ivonblog.com/en-us/posts/postmarketos-in-<em>termux</em>-proot/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_user070223",
+   "story_44656624"
+  ],
+  "author": "user070223",
+  "children": [
+   44689481,
+   44690594,
+   44691122
+  ],
+  "created_at": "2025-07-23T07:28:58Z",
+  "created_at_i": 1753255738,
+  "num_comments": 7,
+  "objectID": "44656624",
+  "points": 48,
+  "story_id": 44656624,
+  "title": "Running PostmarketOS on Android Termux proot without a custom ROM (2024)",
+  "updated_at": "2025-12-18T19:01:19Z",
+  "url": "https://ivonblog.com/en-us/posts/postmarketos-in-termux-proot/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "sipofwater"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "\"<em>Termux</em> + X11 on my Android tablet...feels pretty close to a real Linux setup.\""
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://old.reddit.com/r/linuxhardware/comments/1jecn31/does_it_count_as_linux_hardware_if_its_android_i/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_sipofwater",
+   "story_43412298"
+  ],
+  "author": "sipofwater",
+  "children": [
+   43412326,
+   43412368,
+   43412473,
+   43445766,
+   43445946,
+   43446136,
+   43446141,
+   43446286
+  ],
+  "created_at": "2025-03-19T14:14:10Z",
+  "created_at_i": 1742393650,
+  "num_comments": 19,
+  "objectID": "43412298",
+  "points": 33,
+  "story_id": 43412298,
+  "title": "\"Termux + X11 on my Android tablet...feels pretty close to a real Linux setup.\"",
+  "updated_at": "2025-05-05T04:32:57Z",
+  "url": "https://old.reddit.com/r/linuxhardware/comments/1jecn31/does_it_count_as_linux_hardware_if_its_android_i/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "ta988"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "<em>Termux</em> – Response Following GooglePlayStore App Updates"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://github.com/<em>termux</em>/<em>termux</em>-app/discussions/4000"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_ta988",
+   "story_40621769"
+  ],
+  "author": "ta988",
+  "children": [
+   40622670,
+   40622808,
+   40623582,
+   40631070
+  ],
+  "created_at": "2024-06-09T03:23:35Z",
+  "created_at_i": 1717903415,
+  "num_comments": 5,
+  "objectID": "40621769",
+  "points": 26,
+  "story_id": 40621769,
+  "title": "Termux – Response Following GooglePlayStore App Updates",
+  "updated_at": "2024-09-20T17:12:20Z",
+  "url": "https://github.com/termux/termux-app/discussions/4000"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "apvcode"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "Show HN: Devx – Autonomous AI coding agent built for Android <em>Termux</em> and desktop"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://github.com/apvcode/<em>Termux</em>-Dev"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_apvcode",
+   "story_49455537",
+   "show_hn"
+  ],
+  "author": "apvcode",
+  "children": [
+   49455606,
+   49455736,
+   49458950
+  ],
+  "created_at": "2026-08-26T20:37:12Z",
+  "created_at_i": 1787776632,
+  "num_comments": 1,
+  "objectID": "49455537",
+  "points": 13,
+  "story_id": 49455537,
+  "title": "Show HN: Devx – Autonomous AI coding agent built for Android Termux and desktop",
+  "updated_at": "2026-08-28T20:51:29Z",
+  "url": "https://github.com/apvcode/Termux-Dev"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "LorenDB"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "Using <em>Termux</em> on Android for Self Hosting"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://thin.computer/index.php/2024/03/21/using-<em>termux</em>-on-android-for-self-hosting-yes-really/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_LorenDB",
+   "story_39785487"
+  ],
+  "author": "LorenDB",
+  "children": [
+   39785856,
+   39785908,
+   39786876
+  ],
+  "created_at": "2024-03-21T23:01:51Z",
+  "created_at_i": 1711062111,
+  "num_comments": 6,
+  "objectID": "39785487",
+  "points": 12,
+  "story_id": 39785487,
+  "title": "Using Termux on Android for Self Hosting",
+  "updated_at": "2024-09-20T16:41:59Z",
+  "url": "https://thin.computer/index.php/2024/03/21/using-termux-on-android-for-self-hosting-yes-really/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "sipofwater"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "No-Root-Access Smartphone, Alpine Linux, QEMU, <em>Termux</em>: File System Ops and LUKS"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://old.reddit.com/r/<em>termux</em>/comments/190np1k/a_smartphone_with_no_root_access_alpine_linux/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_sipofwater",
+   "story_38912671"
+  ],
+  "author": "sipofwater",
+  "children": [
+   38915006,
+   38917740
+  ],
+  "created_at": "2024-01-08T14:47:34Z",
+  "created_at_i": 1704725254,
+  "num_comments": 1,
+  "objectID": "38912671",
+  "points": 11,
+  "story_id": 38912671,
+  "title": "No-Root-Access Smartphone, Alpine Linux, QEMU, Termux: File System Ops and LUKS",
+  "updated_at": "2024-09-20T16:00:53Z",
+  "url": "https://old.reddit.com/r/termux/comments/190np1k/a_smartphone_with_no_root_access_alpine_linux/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "sipofwater"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "Android 10 Smartphone and <em>Termux</em>: Booting Alpine Linux with QEMU 8.0.2 and 8.2.5"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://gist.github.com/NoteAfterNote/7614b0137ac6959e3bba35df66eaa75a"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_sipofwater",
+   "story_40729673"
+  ],
+  "author": "sipofwater",
+  "children": [
+   40729956,
+   40730035
+  ],
+  "created_at": "2024-06-19T16:17:36Z",
+  "created_at_i": 1718813856,
+  "num_comments": 1,
+  "objectID": "40729673",
+  "points": 10,
+  "story_id": 40729673,
+  "title": "Android 10 Smartphone and Termux: Booting Alpine Linux with QEMU 8.0.2 and 8.2.5",
+  "updated_at": "2024-09-20T17:14:32Z",
+  "url": "https://gist.github.com/NoteAfterNote/7614b0137ac6959e3bba35df66eaa75a"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "sipofwater"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "Motorola moto g play 2024 Phone, <em>Termux</em>: LUKS–No root, No proot-distro, No QEMU"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://old.reddit.com/r/MotoG/comments/1jkl0f8/motorola_moto_g_play_2024_smartphone_android_14/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_sipofwater",
+   "story_43486814"
+  ],
+  "author": "sipofwater",
+  "created_at": "2025-03-26T20:21:14Z",
+  "created_at_i": 1743020474,
+  "num_comments": 0,
+  "objectID": "43486814",
+  "points": 10,
+  "story_id": 43486814,
+  "title": "Motorola moto g play 2024 Phone, Termux: LUKS–No root, No proot-distro, No QEMU",
+  "updated_at": "2025-03-27T14:12:58Z",
+  "url": "https://old.reddit.com/r/MotoG/comments/1jkl0f8/motorola_moto_g_play_2024_smartphone_android_14/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "ingve"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "<em>Termux</em>: terminal emulator and Linux environment for Android"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://<em>termux</em>.com/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_ingve",
+   "story_11570596"
+  ],
+  "author": "ingve",
+  "children": [
+   11570904,
+   11570912,
+   11572218
+  ],
+  "created_at": "2016-04-26T10:01:43Z",
+  "created_at_i": 1461664903,
+  "num_comments": 5,
+  "objectID": "11570596",
+  "points": 8,
+  "story_id": 11570596,
+  "title": "Termux: terminal emulator and Linux environment for Android",
+  "updated_at": "2024-09-19T23:10:02Z",
+  "url": "https://termux.com/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "gruesome"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "Why is the Play Store blocking updates for <em>Termux</em> but not UserLAnd?"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://twitter.com/UserLAndTech/status/1446172114822656000"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_gruesome",
+   "story_28815910"
+  ],
+  "author": "gruesome",
+  "children": [
+   28815911
+  ],
+  "created_at": "2021-10-10T05:07:26Z",
+  "created_at_i": 1633842446,
+  "num_comments": 2,
+  "objectID": "28815910",
+  "points": 8,
+  "story_id": 28815910,
+  "title": "Why is the Play Store blocking updates for Termux but not UserLAnd?",
+  "updated_at": "2024-09-20T09:34:03Z",
+  "url": "https://twitter.com/UserLAndTech/status/1446172114822656000"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "FerretFred"
+   },
+   "story_text": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "My new Lenovo M8 Android 14 tablet seems to run <em>Termux</em> just fine, so I'd like to spend some idle time learning a programming language - ideally one that doesn't need gigabytes of libraries to work. IDE of choice will be vi. Not trying to run the Evil Empire - just do some basic text handling/parsing and file I/O. I'm from a Perl background :)  TIA"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "Ask HN: Which programming language can I learn on my <em>Termux</em>-enabled Android tab?"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_FerretFred",
+   "story_41408964",
+   "ask_hn"
+  ],
+  "author": "FerretFred",
+  "children": [
+   41411825,
+   41415215,
+   41423970,
+   41439578,
+   41449927
+  ],
+  "created_at": "2024-08-31T14:05:27Z",
+  "created_at_i": 1725113127,
+  "num_comments": 6,
+  "objectID": "41408964",
+  "points": 7,
+  "story_id": 41408964,
+  "story_text": "My new Lenovo M8 Android 14 tablet seems to run Termux just fine, so I&#x27;d like to spend some idle time learning a programming language - ideally one that doesn&#x27;t need gigabytes of libraries to work. IDE of choice will be vi. Not trying to run the Evil Empire - just do some basic text handling&#x2F;parsing and file I&#x2F;O. I&#x27;m from a Perl background :)  TIA",
+  "title": "Ask HN: Which programming language can I learn on my Termux-enabled Android tab?",
+  "updated_at": "2024-09-20T17:41:24Z"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "sipofwater"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "Got a full Windows XP desktop working inside <em>Termux</em> on Android"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://old.reddit.com/r/<em>termux</em>/comments/1p1yb9m/got_a_full_windows_xp_desktop_working_inside/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_sipofwater",
+   "story_45997661"
+  ],
+  "author": "sipofwater",
+  "children": [
+   45997670,
+   45997690
+  ],
+  "created_at": "2025-11-20T21:01:00Z",
+  "created_at_i": 1763672460,
+  "num_comments": 3,
+  "objectID": "45997661",
+  "points": 7,
+  "story_id": 45997661,
+  "title": "Got a full Windows XP desktop working inside Termux on Android",
+  "updated_at": "2026-03-05T23:04:00Z",
+  "url": "https://old.reddit.com/r/termux/comments/1p1yb9m/got_a_full_windows_xp_desktop_working_inside/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "sipofwater"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "<em>Termux</em> vs Android's upcoming Terminal app: <em>Termux</em> developer explains differences"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://www.threads.net/@mishaal_rahman/post/DCZorPpvv-C"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_sipofwater",
+   "story_43305819"
+  ],
+  "author": "sipofwater",
+  "children": [
+   43305826,
+   43306186
+  ],
+  "created_at": "2025-03-09T03:11:44Z",
+  "created_at_i": 1741489904,
+  "num_comments": 3,
+  "objectID": "43305819",
+  "points": 6,
+  "story_id": 43305819,
+  "title": "Termux vs Android's upcoming Terminal app: Termux developer explains differences",
+  "updated_at": "2026-04-21T14:23:50Z",
+  "url": "https://www.threads.net/@mishaal_rahman/post/DCZorPpvv-C"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "sebmaynard"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "Alpine-term: x86_64 under QEMU with <em>termux</em> on Android"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://github.com/xeffyr/alpine-term"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_sebmaynard",
+   "story_24667508"
+  ],
+  "author": "sebmaynard",
+  "children": [
+   24667509,
+   24668030
+  ],
+  "created_at": "2020-10-02T22:06:59Z",
+  "created_at_i": 1601676419,
+  "num_comments": 3,
+  "objectID": "24667508",
+  "points": 6,
+  "story_id": 24667508,
+  "title": "Alpine-term: x86_64 under QEMU with termux on Android",
+  "updated_at": "2024-10-31T08:06:21Z",
+  "url": "https://github.com/xeffyr/alpine-term"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "sipofwater"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "Motorola moto g play 2024 phone, <em>Termux</em>, usbredirect, QEMU: Disks, GPT partition"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://old.reddit.com/r/MotoG/comments/1j2g5gz/motorola_moto_g_play_2024_smartphone_<em>termux</em>/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_sipofwater",
+   "story_43240864"
+  ],
+  "author": "sipofwater",
+  "children": [
+   43241026
+  ],
+  "created_at": "2025-03-03T11:52:16Z",
+  "created_at_i": 1741002736,
+  "num_comments": 0,
+  "objectID": "43240864",
+  "points": 6,
+  "story_id": 43240864,
+  "title": "Motorola moto g play 2024 phone, Termux, usbredirect, QEMU: Disks, GPT partition",
+  "updated_at": "2025-03-04T08:20:29Z",
+  "url": "https://old.reddit.com/r/MotoG/comments/1j2g5gz/motorola_moto_g_play_2024_smartphone_termux/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "sipofwater"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "LUKS on USB drive attached to not-rooted phone using <em>Termux</em>, QEMU, Alpine Linux"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://old.reddit.com/r/privacy/comments/1ci5lu0/luks_encryptiondecryption_on_a_usb_drive/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_sipofwater",
+   "story_40296261"
+  ],
+  "author": "sipofwater",
+  "created_at": "2024-05-08T10:14:30Z",
+  "created_at_i": 1715163270,
+  "num_comments": 0,
+  "objectID": "40296261",
+  "points": 6,
+  "story_id": 40296261,
+  "title": "LUKS on USB drive attached to not-rooted phone using Termux, QEMU, Alpine Linux",
+  "updated_at": "2024-09-20T17:05:35Z",
+  "url": "https://old.reddit.com/r/privacy/comments/1ci5lu0/luks_encryptiondecryption_on_a_usb_drive/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "fabiospampinato"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "Show HN: I just put a dev environment on my phone via <em>Termux</em>"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://github.com/fabiospampinato/<em>termux</em>-env"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_fabiospampinato",
+   "story_19120504",
+   "show_hn"
+  ],
+  "author": "fabiospampinato",
+  "created_at": "2019-02-09T03:26:49Z",
+  "created_at_i": 1549682809,
+  "num_comments": 0,
+  "objectID": "19120504",
+  "points": 6,
+  "story_id": 19120504,
+  "title": "Show HN: I just put a dev environment on my phone via Termux",
+  "updated_at": "2024-09-20T03:40:50Z",
+  "url": "https://github.com/fabiospampinato/termux-env"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "skeptrune"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "How I Use Claude Code on My Phone with <em>Termux</em> and Tailscale"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://www.skeptrune.com/posts/claude-code-on-mobile-<em>termux</em>-tailscale/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_skeptrune",
+   "story_45644472"
+  ],
+  "author": "skeptrune",
+  "children": [
+   45644691
+  ],
+  "created_at": "2025-10-20T14:43:21Z",
+  "created_at_i": 1760971401,
+  "num_comments": 1,
+  "objectID": "45644472",
+  "points": 5,
+  "story_id": 45644472,
+  "title": "How I Use Claude Code on My Phone with Termux and Tailscale",
+  "updated_at": "2026-03-05T22:51:05Z",
+  "url": "https://www.skeptrune.com/posts/claude-code-on-mobile-termux-tailscale/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "spking"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "Are bad designers hiding behind the <em>term “UX</em>”?"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://uxdesign.cc/are-bad-designers-hiding-behind-the-<em>term-ux</em>-c3e30f0a4778"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_spking",
+   "story_20744630"
+  ],
+  "author": "spking",
+  "children": [
+   20744804
+  ],
+  "created_at": "2019-08-20T07:39:01Z",
+  "created_at_i": 1566286741,
+  "num_comments": 1,
+  "objectID": "20744630",
+  "points": 5,
+  "story_id": 20744630,
+  "title": "Are bad designers hiding behind the term “UX”?",
+  "updated_at": "2024-09-20T04:47:14Z",
+  "url": "https://uxdesign.cc/are-bad-designers-hiding-behind-the-term-ux-c3e30f0a4778"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "sipofwater"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "Motorola moto g play 2024: Alpine Linux boot times, <em>Termux</em> 0.119.0-beta.1, QEMU"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://old.reddit.com/r/MotoG/comments/1hzbwe9/motorola_moto_g_play_2024_smartphone_running_the/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_sipofwater",
+   "story_42671101"
+  ],
+  "author": "sipofwater",
+  "created_at": "2025-01-12T03:37:06Z",
+  "created_at_i": 1736653026,
+  "num_comments": 0,
+  "objectID": "42671101",
+  "points": 5,
+  "story_id": 42671101,
+  "title": "Motorola moto g play 2024: Alpine Linux boot times, Termux 0.119.0-beta.1, QEMU",
+  "updated_at": "2025-01-13T19:52:41Z",
+  "url": "https://old.reddit.com/r/MotoG/comments/1hzbwe9/motorola_moto_g_play_2024_smartphone_running_the/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "sipofwater"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "Google's \"Linux development environment\" for Android: Is this the end of <em>termux</em>?"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://old.reddit.com/r/<em>termux</em>/comments/1mugsih/is_this_the_end_of_<em>termux</em>/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_sipofwater",
+   "story_44965123"
+  ],
+  "author": "sipofwater",
+  "children": [
+   44965146,
+   44965236,
+   44965335
+  ],
+  "created_at": "2025-08-20T19:03:49Z",
+  "created_at_i": 1755716629,
+  "num_comments": 4,
+  "objectID": "44965123",
+  "points": 4,
+  "story_id": 44965123,
+  "title": "Google's \"Linux development environment\" for Android: Is this the end of termux?",
+  "updated_at": "2026-03-05T22:32:05Z",
+  "url": "https://old.reddit.com/r/termux/comments/1mugsih/is_this_the_end_of_termux/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "tetris11"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "GNU Guix into <em>Termux</em>"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://github.com/<em>termux</em>/<em>termux</em>-packages/issues/3240"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_tetris11",
+   "story_38290875"
+  ],
+  "author": "tetris11",
+  "children": [
+   38290924
+  ],
+  "created_at": "2023-11-16T15:39:57Z",
+  "created_at_i": 1700149197,
+  "num_comments": 1,
+  "objectID": "38290875",
+  "points": 4,
+  "story_id": 38290875,
+  "title": "GNU Guix into Termux",
+  "updated_at": "2024-09-20T15:43:02Z",
+  "url": "https://github.com/termux/termux-packages/issues/3240"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "apjana"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "Nnn file manager on <em>Termux</em> (Android)"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://www.youtube.com/watch?v=AbaauM7gUJw"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_apjana",
+   "story_22474342"
+  ],
+  "author": "apjana",
+  "children": [
+   22474349
+  ],
+  "created_at": "2020-03-03T13:44:03Z",
+  "created_at_i": 1583243043,
+  "num_comments": 1,
+  "objectID": "22474342",
+  "points": 4,
+  "story_id": 22474342,
+  "title": "Nnn file manager on Termux (Android)",
+  "updated_at": "2024-09-20T05:45:08Z",
+  "url": "https://www.youtube.com/watch?v=AbaauM7gUJw"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "sipofwater"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "<em>Termux</em>, QEMU, Alpine Linux: Reset root Password, /etc/shadow On Disk Image, awk"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://gist.github.com/NoteAfterNote/1a5dc912d01b05350e178c30fbb18510"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_sipofwater",
+   "story_40704475"
+  ],
+  "author": "sipofwater",
+  "created_at": "2024-06-17T11:25:10Z",
+  "created_at_i": 1718623510,
+  "num_comments": 0,
+  "objectID": "40704475",
+  "points": 4,
+  "story_id": 40704475,
+  "title": "Termux, QEMU, Alpine Linux: Reset root Password, /etc/shadow On Disk Image, awk",
+  "updated_at": "2024-09-20T17:11:31Z",
+  "url": "https://gist.github.com/NoteAfterNote/1a5dc912d01b05350e178c30fbb18510"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "bawaviki"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "Use YouTube-dl in Android without root or <em>termux</em>"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://github.com/bawaviki/youtube-dl-android"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_bawaviki",
+   "story_23479755"
+  ],
+  "author": "bawaviki",
+  "children": [
+   23484737
+  ],
+  "created_at": "2020-06-10T17:32:11Z",
+  "created_at_i": 1591810331,
+  "num_comments": 0,
+  "objectID": "23479755",
+  "points": 4,
+  "story_id": 23479755,
+  "title": "Use YouTube-dl in Android without root or termux",
+  "updated_at": "2024-09-20T06:26:29Z",
+  "url": "https://github.com/bawaviki/youtube-dl-android"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "cyberpanther"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "<em>Termux</em> turns Android into a Linux development environment"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://opensource.com/article/18/5/<em>termux</em>"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_cyberpanther",
+   "story_17074317"
+  ],
+  "author": "cyberpanther",
+  "created_at": "2018-05-15T14:50:21Z",
+  "created_at_i": 1526395821,
+  "num_comments": 0,
+  "objectID": "17074317",
+  "points": 4,
+  "story_id": 17074317,
+  "title": "Termux turns Android into a Linux development environment",
+  "updated_at": "2024-09-20T02:27:48Z",
+  "url": "https://opensource.com/article/18/5/termux"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "nikolay"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "<em>Termux</em> – Terminal Emulator and Linux Environment for Android"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://<em>termux</em>.com/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_nikolay",
+   "story_11688525"
+  ],
+  "author": "nikolay",
+  "created_at": "2016-05-13T03:54:00Z",
+  "created_at_i": 1463111640,
+  "num_comments": 0,
+  "objectID": "11688525",
+  "points": 4,
+  "story_id": 11688525,
+  "title": "Termux – Terminal Emulator and Linux Environment for Android",
+  "updated_at": "2024-09-19T23:14:49Z",
+  "url": "https://termux.com/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "morphles"
+   },
+   "story_text": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "I have created Android on screen keyboard, that takes no screen space and allows apps to utilize full screen. Should be particularly useful for apps involving heavy text, terminal/<em>termux</em> would likely be of particular interest for this sites audience :). And it also allows simple use of modifier combinations like Ctrl+Shift+Left and similar."
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "Show HN: Android keyboard, keeping screen for app (i.e. <em>termux</em>)"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://play.google.com/store/apps/details?id=morphles.CarrotKeys&hl=en_US"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_morphles",
+   "story_39691488",
+   "show_hn"
+  ],
+  "author": "morphles",
+  "children": [
+   39691995,
+   39696707
+  ],
+  "created_at": "2024-03-13T14:17:53Z",
+  "created_at_i": 1710339473,
+  "num_comments": 5,
+  "objectID": "39691488",
+  "points": 3,
+  "story_id": 39691488,
+  "story_text": "I have created Android on screen keyboard, that takes no screen space and allows apps to utilize full screen. Should be particularly useful for apps involving heavy text, terminal&#x2F;termux would likely be of particular interest for this sites audience :). And it also allows simple use of modifier combinations like Ctrl+Shift+Left and similar.",
+  "title": "Show HN: Android keyboard, keeping screen for app (i.e. termux)",
+  "updated_at": "2024-09-20T16:41:55Z",
+  "url": "https://play.google.com/store/apps/details?id=morphles.CarrotKeys&hl=en_US"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "black_out"
+   },
+   "story_text": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "Is <em>termux</em> useful on android?\ni mean for hacking purpose?"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "<em>Termux</em> Useful or Not"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_black_out",
+   "story_19778637",
+   "ask_hn"
+  ],
+  "author": "black_out",
+  "children": [
+   19778696,
+   19778709,
+   19779115,
+   19782770
+  ],
+  "created_at": "2019-04-29T14:29:52Z",
+  "created_at_i": 1556548192,
+  "num_comments": 4,
+  "objectID": "19778637",
+  "points": 3,
+  "story_id": 19778637,
+  "story_text": "Is termux useful on android?\ni mean for hacking purpose?",
+  "title": "Termux Useful or Not",
+  "updated_at": "2024-09-20T04:08:28Z"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "tfeayush"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "Show HN: A terminal AI coding agent that compiles natively on <em>Termux</em> – no root"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://www.reddit.com/r/<em>termux</em>/s/FqS76rc2z3"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_tfeayush",
+   "story_49177151",
+   "show_hn"
+  ],
+  "author": "tfeayush",
+  "children": [
+   49177172,
+   49177479
+  ],
+  "created_at": "2026-08-05T00:33:11Z",
+  "created_at_i": 1785889991,
+  "num_comments": 3,
+  "objectID": "49177151",
+  "points": 3,
+  "story_id": 49177151,
+  "title": "Show HN: A terminal AI coding agent that compiles natively on Termux – no root",
+  "updated_at": "2026-08-05T07:54:48Z",
+  "url": "https://www.reddit.com/r/termux/s/FqS76rc2z3"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "thekosmix"
+   },
+   "story_text": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "I tried Android native terminal app, it still says Experimental, the experience was super bad. I used Pixel 10, because it has HDMI over USB-C support, throw in a Keybowrd and mouse and you're looking at a system with 12GBs of RAM. But there multiple issues:\n1. Terminal crashed as soon as I connected the display port, needed restarting, multiple times.\n2. The display output is 1080p, ie it looks very bad or a low resolution system on a 4K monitor, while Samsung Dex or Motorola's &quot;ready for&quot; gives 4K output.\n3. Web authentication of cli apps like Gemini, firebase, qwen etc is tedious as it gives a callback on some local port. You'll have to open the chrome browser and copy the URL manually and then paste it, before that ensure there's no whitespace while copying and before that you'll have to open the port.\n4. Even after multiple tries, terminal kept crashing, while <em>termux</em> is performing amazing, like natively opening the browser for auth, speed etc.<p>Hoping with Android 17 launch, it gets better. Care to share your experience? \n3."
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "<em>Termux</em> vs. Terminal on Pixel 10"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_thekosmix",
+   "story_47850155",
+   "ask_hn"
+  ],
+  "author": "thekosmix",
+  "children": [
+   47872641
+  ],
+  "created_at": "2026-04-21T15:25:46Z",
+  "created_at_i": 1776785146,
+  "num_comments": 1,
+  "objectID": "47850155",
+  "points": 3,
+  "story_id": 47850155,
+  "story_text": "I tried Android native terminal app, it still says Experimental, the experience was super bad. I used Pixel 10, because it has HDMI over USB-C support, throw in a Keybowrd and mouse and you&#x27;re looking at a system with 12GBs of RAM. But there multiple issues:\n1. Terminal crashed as soon as I connected the display port, needed restarting, multiple times.\n2. The display output is 1080p, ie it looks very bad or a low resolution system on a 4K monitor, while Samsung Dex or Motorola&#x27;s &quot;ready for&quot; gives 4K output.\n3. Web authentication of cli apps like Gemini, firebase, qwen etc is tedious as it gives a callback on some local port. You&#x27;ll have to open the chrome browser and copy the URL manually and then paste it, before that ensure there&#x27;s no whitespace while copying and before that you&#x27;ll have to open the port.\n4. Even after multiple tries, terminal kept crashing, while termux is performing amazing, like natively opening the browser for auth, speed etc.<p>Hoping with Android 17 launch, it gets better. Care to share your experience? \n3.",
+  "title": "Termux vs. Terminal on Pixel 10",
+  "updated_at": "2026-04-23T05:57:54Z"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "sipofwater"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "Share Your Best Use Cases for <em>Termux</em> (2024)"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://old.reddit.com/r/<em>termux</em>/comments/1h3xfd7/share_your_best_use_cases_for_<em>termux</em>/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_sipofwater",
+   "story_46422430"
+  ],
+  "author": "sipofwater",
+  "children": [
+   46422658
+  ],
+  "created_at": "2025-12-29T16:44:31Z",
+  "created_at_i": 1767026671,
+  "num_comments": 1,
+  "objectID": "46422430",
+  "points": 3,
+  "story_id": 46422430,
+  "title": "Share Your Best Use Cases for Termux (2024)",
+  "updated_at": "2026-03-05T23:15:17Z",
+  "url": "https://old.reddit.com/r/termux/comments/1h3xfd7/share_your_best_use_cases_for_termux/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "sipofwater"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "\"Android Developer Verification Discourse\" by agnostic-apollo, <em>Termux</em> developer"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://old.reddit.com/r/<em>termux</em>/comments/1ourtxj/android_developer_verification_discourse/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_sipofwater",
+   "story_45898536"
+  ],
+  "author": "sipofwater",
+  "children": [
+   45898655
+  ],
+  "created_at": "2025-11-12T10:30:42Z",
+  "created_at_i": 1762943442,
+  "num_comments": 1,
+  "objectID": "45898536",
+  "points": 3,
+  "story_id": 45898536,
+  "title": "\"Android Developer Verification Discourse\" by agnostic-apollo, Termux developer",
+  "updated_at": "2026-03-05T23:02:23Z",
+  "url": "https://old.reddit.com/r/termux/comments/1ourtxj/android_developer_verification_discourse/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "sipofwater"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "\"I've managed to communicate with a RPi Pico using <em>termux</em>-usb.\""
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://old.reddit.com/r/<em>termux</em>/comments/1k70z8c/ive_managed_to_communicate_with_a_rpi_pico_using/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_sipofwater",
+   "story_43884270"
+  ],
+  "author": "sipofwater",
+  "children": [
+   43884275,
+   43884284,
+   43884321
+  ],
+  "created_at": "2025-05-04T03:32:18Z",
+  "created_at_i": 1746329538,
+  "num_comments": 1,
+  "objectID": "43884270",
+  "points": 3,
+  "story_id": 43884270,
+  "title": "\"I've managed to communicate with a RPi Pico using termux-usb.\"",
+  "updated_at": "2025-05-04T12:14:36Z",
+  "url": "https://old.reddit.com/r/termux/comments/1k70z8c/ive_managed_to_communicate_with_a_rpi_pico_using/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "peiyuanix"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "Install Debion on Android from Scratch. No <em>Termux</em>/Linux Deploy. No Black Box"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://blog.lpypl.top/2023/12/02/Android%20as%20Server:%20Install%20Debian%20from%20Scratch/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_peiyuanix",
+   "story_38507428"
+  ],
+  "author": "peiyuanix",
+  "children": [
+   38507429
+  ],
+  "created_at": "2023-12-03T14:47:31Z",
+  "created_at_i": 1701614851,
+  "num_comments": 1,
+  "objectID": "38507428",
+  "points": 3,
+  "story_id": 38507428,
+  "title": "Install Debion on Android from Scratch. No Termux/Linux Deploy. No Black Box",
+  "updated_at": "2024-09-20T15:45:56Z",
+  "url": "https://blog.lpypl.top/2023/12/02/Android%20as%20Server:%20Install%20Debian%20from%20Scratch/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "ivo8n52"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "<em>Termux</em>: X11 is a fledged X server built with Android NDK"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://github.com/<em>termux</em>/<em>termux</em>-x11"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_ivo8n52",
+   "story_48354999"
+  ],
+  "author": "ivo8n52",
+  "created_at": "2026-06-01T10:37:31Z",
+  "created_at_i": 1780310251,
+  "num_comments": 0,
+  "objectID": "48354999",
+  "points": 3,
+  "story_id": 48354999,
+  "title": "Termux: X11 is a fledged X server built with Android NDK",
+  "updated_at": "2026-06-02T17:44:40Z",
+  "url": "https://github.com/termux/termux-x11"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "thunderbong"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "<em>Termux</em>: Differences from Linux"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://wiki.<em>termux</em>.com/wiki/Differences_from_Linux"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_thunderbong",
+   "story_47657655"
+  ],
+  "author": "thunderbong",
+  "created_at": "2026-04-06T06:38:03Z",
+  "created_at_i": 1775457483,
+  "num_comments": 0,
+  "objectID": "47657655",
+  "points": 3,
+  "story_id": 47657655,
+  "title": "Termux: Differences from Linux",
+  "updated_at": "2026-04-06T07:11:03Z",
+  "url": "https://wiki.termux.com/wiki/Differences_from_Linux"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "tosh"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "Android + <em>termux</em> + pi"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://twitter.com/badlogicgames/status/2018200939979526335"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_tosh",
+   "story_46854704"
+  ],
+  "author": "tosh",
+  "created_at": "2026-02-02T11:14:31Z",
+  "created_at_i": 1770030871,
+  "num_comments": 0,
+  "objectID": "46854704",
+  "points": 3,
+  "story_id": 46854704,
+  "title": "Android + termux + pi",
+  "updated_at": "2026-03-05T23:29:07Z",
+  "url": "https://twitter.com/badlogicgames/status/2018200939979526335"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "sipofwater"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "Yes, <em>Termux</em> works just the same on Android-based \"dumbphones\""
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://old.reddit.com/r/<em>termux</em>/comments/1ptzzyz/in_case_anyones_curious_yes_<em>termux</em>_works_just_the/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_sipofwater",
+   "story_46373906"
+  ],
+  "author": "sipofwater",
+  "created_at": "2025-12-24T09:12:21Z",
+  "created_at_i": 1766567541,
+  "num_comments": 0,
+  "objectID": "46373906",
+  "points": 3,
+  "story_id": 46373906,
+  "title": "Yes, Termux works just the same on Android-based \"dumbphones\"",
+  "updated_at": "2026-03-05T23:17:36Z",
+  "url": "https://old.reddit.com/r/termux/comments/1ptzzyz/in_case_anyones_curious_yes_termux_works_just_the/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "indigodaddy"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "Use <em>Termux</em> as the Default Launcher"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://github.com/z3r0n3br4instorm/TermUi"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_indigodaddy",
+   "story_45158077"
+  ],
+  "author": "indigodaddy",
+  "created_at": "2025-09-07T13:42:54Z",
+  "created_at_i": 1757252574,
+  "num_comments": 0,
+  "objectID": "45158077",
+  "points": 3,
+  "story_id": 45158077,
+  "title": "Use Termux as the Default Launcher",
+  "updated_at": "2026-03-05T22:40:31Z",
+  "url": "https://github.com/z3r0n3br4instorm/TermUi"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "sipofwater"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "<em>Termux</em>: Using a tar archive with \"mkfs.ext4 -d\" to populate the ext4 filesystem"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://gist.github.com/NoteAfterNote/65a139ce70cbf27c4875aaaee0e779cc"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_sipofwater",
+   "story_43608835"
+  ],
+  "author": "sipofwater",
+  "children": [
+   43609002
+  ],
+  "created_at": "2025-04-07T07:33:22Z",
+  "created_at_i": 1744011202,
+  "num_comments": 0,
+  "objectID": "43608835",
+  "points": 3,
+  "story_id": 43608835,
+  "title": "Termux: Using a tar archive with \"mkfs.ext4 -d\" to populate the ext4 filesystem",
+  "updated_at": "2025-04-07T11:00:48Z",
+  "url": "https://gist.github.com/NoteAfterNote/65a139ce70cbf27c4875aaaee0e779cc"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "billwear"
+   },
+   "story_text": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "I've got this running, sometimes haltingly, but running and reasonably persistent. Anyone else tried this? Bit of a learning curve here."
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "Ask HN: FreeBSD on QEMU on <em>Termux</em> on Android?"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_billwear",
+   "story_42448355",
+   "ask_hn"
+  ],
+  "author": "billwear",
+  "created_at": "2024-12-18T05:35:55Z",
+  "created_at_i": 1734500155,
+  "num_comments": 0,
+  "objectID": "42448355",
+  "points": 3,
+  "story_id": 42448355,
+  "story_text": "I&#x27;ve got this running, sometimes haltingly, but running and reasonably persistent. Anyone else tried this? Bit of a learning curve here.",
+  "title": "Ask HN: FreeBSD on QEMU on Termux on Android?",
+  "updated_at": "2024-12-18T09:12:23Z"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "sipofwater"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "<em>Termux</em> Processes Killed On Android 15 For OnePlus Devices"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://github.com/<em>termux</em>/<em>termux</em>-app/issues/4219"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_sipofwater",
+   "story_42060006"
+  ],
+  "author": "sipofwater",
+  "created_at": "2024-11-06T11:05:10Z",
+  "created_at_i": 1730891110,
+  "num_comments": 0,
+  "objectID": "42060006",
+  "points": 3,
+  "story_id": 42060006,
+  "title": "Termux Processes Killed On Android 15 For OnePlus Devices",
+  "updated_at": "2024-11-07T03:51:33Z",
+  "url": "https://github.com/termux/termux-app/issues/4219"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "wantguns"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "IPC Between <em>Termux</em> and Other Android Apps Using ZMQ"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://wantguns.dev/blog/ipc-on-<em>termux</em>/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_wantguns",
+   "story_36421846"
+  ],
+  "author": "wantguns",
+  "created_at": "2023-06-21T17:45:56Z",
+  "created_at_i": 1687369556,
+  "num_comments": 0,
+  "objectID": "36421846",
+  "points": 3,
+  "story_id": 36421846,
+  "title": "IPC Between Termux and Other Android Apps Using ZMQ",
+  "updated_at": "2024-09-20T14:23:33Z",
+  "url": "https://wantguns.dev/blog/ipc-on-termux/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "adgad"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "Using Obsidian with <em>Termux</em> and Vim"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://www.thegadhian.com/posts/using-obsidian-with-<em>termux</em>-and-vim/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_adgad",
+   "story_25166209"
+  ],
+  "author": "adgad",
+  "created_at": "2020-11-20T23:07:44Z",
+  "created_at_i": 1605913664,
+  "num_comments": 0,
+  "objectID": "25166209",
+  "points": 3,
+  "story_id": 25166209,
+  "title": "Using Obsidian with Termux and Vim",
+  "updated_at": "2024-09-20T07:20:04Z",
+  "url": "https://www.thegadhian.com/posts/using-obsidian-with-termux-and-vim/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "ckrailo"
+   },
+   "story_text": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "If you try to link to <em>termux</em>.com or wiki.<em>termux</em>.com on Messenger, you'll be told it goes against community standards.<p>If you try to link it in a post, the preview disappears.<p>(I've already done the &quot;tell us we're wrong&quot; process, but figured HN would find this interesting and/or add additional reports.)"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "Tell HN: Facebook Blocking <em>Termux</em>.com Links"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_ckrailo",
+   "story_22008666",
+   "ask_hn"
+  ],
+  "author": "ckrailo",
+  "created_at": "2020-01-10T05:58:40Z",
+  "created_at_i": 1578635920,
+  "num_comments": 0,
+  "objectID": "22008666",
+  "points": 3,
+  "story_id": 22008666,
+  "story_text": "If you try to link to termux.com or wiki.termux.com on Messenger, you&#x27;ll be told it goes against community standards.<p>If you try to link it in a post, the preview disappears.<p>(I&#x27;ve already done the &quot;tell us we&#x27;re wrong&quot; process, but figured HN would find this interesting and&#x2F;or add additional reports.)",
+  "title": "Tell HN: Facebook Blocking Termux.com Links",
+  "updated_at": "2024-09-20T05:26:35Z"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "kinduff"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "Are bad designers hiding behind the <em>term “UX</em>”?"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://uxdesign.cc/are-bad-designers-hiding-behind-the-<em>term-ux</em>-c3e30f0a4778"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_kinduff",
+   "story_20796928"
+  ],
+  "author": "kinduff",
+  "created_at": "2019-08-26T02:00:46Z",
+  "created_at_i": 1566784846,
+  "num_comments": 0,
+  "objectID": "20796928",
+  "points": 3,
+  "story_id": 20796928,
+  "title": "Are bad designers hiding behind the term “UX”?",
+  "updated_at": "2024-09-20T04:52:33Z",
+  "url": "https://uxdesign.cc/are-bad-designers-hiding-behind-the-term-ux-c3e30f0a4778"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "sipofwater"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "Windows Server 2016 in <em>Termux</em>"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://old.reddit.com/r/<em>termux</em>/comments/1of8zxc/windows_server_2016_in_<em>termux</em>/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_sipofwater",
+   "story_45707362"
+  ],
+  "author": "sipofwater",
+  "children": [
+   45707366,
+   45707368
+  ],
+  "created_at": "2025-10-25T22:06:08Z",
+  "created_at_i": 1761429968,
+  "num_comments": 2,
+  "objectID": "45707362",
+  "points": 2,
+  "story_id": 45707362,
+  "title": "Windows Server 2016 in Termux",
+  "updated_at": "2026-03-05T22:55:04Z",
+  "url": "https://old.reddit.com/r/termux/comments/1of8zxc/windows_server_2016_in_termux/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "GalaxySnail"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "<em>Termux</em> Selected for NLnet NGI Mobifree Grant"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://<em>termux</em>.dev/en/posts/general/2024/11/11/<em>termux</em>-selected-for-nlnet-ngi-mobifree-grant.html"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_GalaxySnail",
+   "story_42145606"
+  ],
+  "author": "GalaxySnail",
+  "children": [
+   42145727,
+   42146336,
+   42146697
+  ],
+  "created_at": "2024-11-15T10:36:15Z",
+  "created_at_i": 1731666975,
+  "num_comments": 2,
+  "objectID": "42145606",
+  "points": 2,
+  "story_id": 42145606,
+  "title": "Termux Selected for NLnet NGI Mobifree Grant",
+  "updated_at": "2025-05-17T15:39:09Z",
+  "url": "https://termux.dev/en/posts/general/2024/11/11/termux-selected-for-nlnet-ngi-mobifree-grant.html"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "thunderbong"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "<em>Termux</em> – An Android terminal emulator and Linux environment on your phone"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://<em>termux</em>.dev/en/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_thunderbong",
+   "story_32648424"
+  ],
+  "author": "thunderbong",
+  "children": [
+   32648529,
+   32652356
+  ],
+  "created_at": "2022-08-30T09:40:14Z",
+  "created_at_i": 1661852414,
+  "num_comments": 2,
+  "objectID": "32648424",
+  "points": 2,
+  "story_id": 32648424,
+  "title": "Termux – An Android terminal emulator and Linux environment on your phone",
+  "updated_at": "2024-09-20T11:54:17Z",
+  "url": "https://termux.dev/en/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "cft"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "Android 10 breaks <em>Termux</em>: no apt install"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://github.com/<em>termux</em>/<em>termux</em>-packages/wiki/<em>Termux</em>-and-Android-10"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_cft",
+   "story_23022697"
+  ],
+  "author": "cft",
+  "children": [
+   23022874
+  ],
+  "created_at": "2020-04-29T18:48:18Z",
+  "created_at_i": 1588186098,
+  "num_comments": 2,
+  "objectID": "23022697",
+  "points": 2,
+  "story_id": 23022697,
+  "title": "Android 10 breaks Termux: no apt install",
+  "updated_at": "2024-09-20T06:02:07Z",
+  "url": "https://github.com/termux/termux-packages/wiki/Termux-and-Android-10"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "hapnin"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "How <em>Termux</em> saved my ass"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://hackernoon.com/how-<em>termux</em>-saved-my-ass-73db53b2dea1"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_hapnin",
+   "story_17048691"
+  ],
+  "author": "hapnin",
+  "children": [
+   17048745
+  ],
+  "created_at": "2018-05-11T16:33:29Z",
+  "created_at_i": 1526056409,
+  "num_comments": 2,
+  "objectID": "17048691",
+  "points": 2,
+  "story_id": 17048691,
+  "title": "How Termux saved my ass",
+  "updated_at": "2024-09-20T02:25:22Z",
+  "url": "https://hackernoon.com/how-termux-saved-my-ass-73db53b2dea1"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "sipofwater"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "enhance(main/libusb): Add integration with <em>termux</em>-usb -E"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://github.com/<em>termux</em>/<em>termux</em>-packages/pull/21620"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_sipofwater",
+   "story_43418995"
+  ],
+  "author": "sipofwater",
+  "children": [
+   43419007
+  ],
+  "created_at": "2025-03-20T01:12:12Z",
+  "created_at_i": 1742433132,
+  "num_comments": 1,
+  "objectID": "43418995",
+  "points": 2,
+  "story_id": 43418995,
+  "title": "enhance(main/libusb): Add integration with termux-usb -E",
+  "updated_at": "2025-03-20T10:22:10Z",
+  "url": "https://github.com/termux/termux-packages/pull/21620"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "mann99"
+   },
+   "story_text": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "Is there any way to do that?"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "Ask HN: Access images in w3M, links, lynx or e links in <em>termux</em> Android"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_mann99",
+   "story_39410985",
+   "ask_hn"
+  ],
+  "author": "mann99",
+  "children": [
+   39417152
+  ],
+  "created_at": "2024-02-17T16:37:49Z",
+  "created_at_i": 1708187869,
+  "num_comments": 1,
+  "objectID": "39410985",
+  "points": 2,
+  "story_id": 39410985,
+  "story_text": "Is there any way to do that?",
+  "title": "Ask HN: Access images in w3M, links, lynx or e links in termux Android",
+  "updated_at": "2024-09-20T16:22:36Z"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "myblog"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "How to install new <em>termux</em> from GitHub?"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_myblog",
+   "story_31011570",
+   "ask_hn"
+  ],
+  "author": "myblog",
+  "children": [
+   31013857
+  ],
+  "created_at": "2022-04-13T05:46:13Z",
+  "created_at_i": 1649828773,
+  "num_comments": 1,
+  "objectID": "31011570",
+  "points": 2,
+  "story_id": 31011570,
+  "title": "How to install new termux from GitHub?",
+  "updated_at": "2024-09-20T10:52:42Z"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "apjana"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "nnn file manager on <em>Termux</em> (Android)"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://vimeo.com/346719001"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_apjana",
+   "story_20376119"
+  ],
+  "author": "apjana",
+  "children": [
+   20376126
+  ],
+  "created_at": "2019-07-07T17:00:06Z",
+  "created_at_i": 1562518806,
+  "num_comments": 1,
+  "objectID": "20376119",
+  "points": 2,
+  "story_id": 20376119,
+  "title": "nnn file manager on Termux (Android)",
+  "updated_at": "2024-09-20T04:30:32Z",
+  "url": "https://vimeo.com/346719001"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "thunderbong"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "UProot: Rootless Linux containers on <em>Termux</em> without ptrace or Libc"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://github.com/wahyuzero/uproot"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_thunderbong",
+   "story_50740828"
+  ],
+  "author": "thunderbong",
+  "created_at": "2026-12-03T04:43:13Z",
+  "created_at_i": 1796272993,
+  "num_comments": 0,
+  "objectID": "50740828",
+  "points": 2,
+  "story_id": 50740828,
+  "title": "UProot: Rootless Linux containers on Termux without ptrace or Libc",
+  "updated_at": "2026-12-03T05:31:51Z",
+  "url": "https://github.com/wahyuzero/uproot"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "KrypticKode007"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "I built an open-source multi-agent DAG orchestrator and AST RAG engine on <em>Termux</em>"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://github.com/KrypticKode007/Golden-Agent"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_KrypticKode007",
+   "story_50511715"
+  ],
+  "author": "KrypticKode007",
+  "children": [
+   50511716,
+   50511798,
+   50628897
+  ],
+  "created_at": "2026-11-15T22:48:40Z",
+  "created_at_i": 1794782920,
+  "num_comments": 0,
+  "objectID": "50511715",
+  "points": 2,
+  "story_id": 50511715,
+  "title": "I built an open-source multi-agent DAG orchestrator and AST RAG engine on Termux",
+  "updated_at": "2026-11-29T02:31:52Z",
+  "url": "https://github.com/KrypticKode007/Golden-Agent"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "simonpure"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "Google Antigravity Ships Native Android <em>Termux</em> Binaries"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://antigravity.google/docs/changelog?tab=cli&version=1.2.15"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_simonpure",
+   "story_50009435"
+  ],
+  "author": "simonpure",
+  "created_at": "2026-10-08T17:59:24Z",
+  "created_at_i": 1791482364,
+  "num_comments": 0,
+  "objectID": "50009435",
+  "points": 2,
+  "story_id": 50009435,
+  "title": "Google Antigravity Ships Native Android Termux Binaries",
+  "updated_at": "2026-10-08T21:29:27Z",
+  "url": "https://antigravity.google/docs/changelog?tab=cli&version=1.2.15"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "bouhafarabot"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "Decrypting iOS 1.0 (2007) from Android/<em>Termux</em>"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://gist.github.com/bouhafara-bot/10ed249b1005d61397a621621edf4892"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_bouhafarabot",
+   "story_49974478"
+  ],
+  "author": "bouhafarabot",
+  "created_at": "2026-10-06T05:15:44Z",
+  "created_at_i": 1791263744,
+  "num_comments": 0,
+  "objectID": "49974478",
+  "points": 2,
+  "story_id": 49974478,
+  "title": "Decrypting iOS 1.0 (2007) from Android/Termux",
+  "updated_at": "2026-10-06T06:55:30Z",
+  "url": "https://gist.github.com/bouhafara-bot/10ed249b1005d61397a621621edf4892"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "bleaknarratives"
+   },
+   "story_text": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "Zeroclaw is a Rust-based Nostr client/relay tool. As of a few hours ago, no one had compiled it natively on Android.<p>Gemini CLI tried. Gemini Android tried. Both failed.<p>The blockers:\n— koffi's build script passes `make -j` bare, which <em>Termux</em>'s make rejects\n— The default linker OOM-kills during the final link step (Android blocks swapon for unprivileged processes)<p>The fix: mold linker + codegen-units=1 + lto=thin + opt-level=z in a .cargo/config.toml<p>Binary: 15.5MB. Build time: 23m 55s. Kernel: Linux 5.4.284-moto. Completed at 04:11:47 CST.<p>Repo with binary, build config, and full reproduction steps:\n<a href=\"https://github.com/BleakNarratives/zeroclaw-android\" rel=\"nofollow\">https://github.com/BleakNarratives/zeroclaw-android</a>"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "Show HN: First native zeroclaw build on Android/<em>Termux</em> (aarch64, no proot)"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_bleaknarratives",
+   "story_47151385",
+   "show_hn"
+  ],
+  "author": "bleaknarratives",
+  "created_at": "2026-02-25T13:46:45Z",
+  "created_at_i": 1772027205,
+  "num_comments": 0,
+  "objectID": "47151385",
+  "points": 2,
+  "story_id": 47151385,
+  "story_text": "Zeroclaw is a Rust-based Nostr client&#x2F;relay tool. As of a few hours ago, no one had compiled it natively on Android.<p>Gemini CLI tried. Gemini Android tried. Both failed.<p>The blockers:\n— koffi&#x27;s build script passes `make -j` bare, which Termux&#x27;s make rejects\n— The default linker OOM-kills during the final link step (Android blocks swapon for unprivileged processes)<p>The fix: mold linker + codegen-units=1 + lto=thin + opt-level=z in a .cargo&#x2F;config.toml<p>Binary: 15.5MB. Build time: 23m 55s. Kernel: Linux 5.4.284-moto. Completed at 04:11:47 CST.<p>Repo with binary, build config, and full reproduction steps:\n<a href=\"https:&#x2F;&#x2F;github.com&#x2F;BleakNarratives&#x2F;zeroclaw-android\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;BleakNarratives&#x2F;zeroclaw-android</a>",
+  "title": "Show HN: First native zeroclaw build on Android/Termux (aarch64, no proot)",
+  "updated_at": "2026-03-05T23:37:05Z"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "sipofwater"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "What do you want in <em>Termux</em> but you can't find a way to achieve it?"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://old.reddit.com/r/<em>termux</em>/comments/1ntdrvp/what_do_you_want_in_<em>termux</em>_but_you_cant_find_a/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_sipofwater",
+   "story_45603937"
+  ],
+  "author": "sipofwater",
+  "created_at": "2025-10-16T11:07:08Z",
+  "created_at_i": 1760612828,
+  "num_comments": 0,
+  "objectID": "45603937",
+  "points": 2,
+  "story_id": 45603937,
+  "title": "What do you want in Termux but you can't find a way to achieve it?",
+  "updated_at": "2026-03-05T22:48:09Z",
+  "url": "https://old.reddit.com/r/termux/comments/1ntdrvp/what_do_you_want_in_termux_but_you_cant_find_a/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "sipofwater"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "Motorola moto g play 2024 phone, <em>Termux</em>, and QEMU: Booting Debian GNU/Linux 12"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://old.reddit.com/r/MotoG/comments/1mcje6p/motorola_moto_g_play_2024_smartphone_<em>termux</em>/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_sipofwater",
+   "story_44732814"
+  ],
+  "author": "sipofwater",
+  "created_at": "2025-07-30T11:13:27Z",
+  "created_at_i": 1753874007,
+  "num_comments": 0,
+  "objectID": "44732814",
+  "points": 2,
+  "story_id": 44732814,
+  "title": "Motorola moto g play 2024 phone, Termux, and QEMU: Booting Debian GNU/Linux 12",
+  "updated_at": "2025-07-30T11:26:54Z",
+  "url": "https://old.reddit.com/r/MotoG/comments/1mcje6p/motorola_moto_g_play_2024_smartphone_termux/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "goodburb"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "<em>Termux</em> Udocker: Run Docker images in <em>Termux</em> using proot"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://github.com/George-Seven/<em>Termux</em>-Udocker"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_goodburb",
+   "story_44150446"
+  ],
+  "author": "goodburb",
+  "created_at": "2025-06-01T12:40:49Z",
+  "created_at_i": 1748781649,
+  "num_comments": 0,
+  "objectID": "44150446",
+  "points": 2,
+  "story_id": 44150446,
+  "title": "Termux Udocker: Run Docker images in Termux using proot",
+  "updated_at": "2025-06-01T13:36:52Z",
+  "url": "https://github.com/George-Seven/Termux-Udocker"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "sipofwater"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "SystemRescue 11.03 on a Motorola moto g play 2024 phone using <em>Termux</em> and QEMU"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://old.reddit.com/r/MotoG/comments/1ioy90b/systemrescue_1103_systemrescue1103amd64iso/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_sipofwater",
+   "story_43043576"
+  ],
+  "author": "sipofwater",
+  "created_at": "2025-02-14T01:20:21Z",
+  "created_at_i": 1739496021,
+  "num_comments": 0,
+  "objectID": "43043576",
+  "points": 2,
+  "story_id": 43043576,
+  "title": "SystemRescue 11.03 on a Motorola moto g play 2024 phone using Termux and QEMU",
+  "updated_at": "2025-02-14T01:48:44Z",
+  "url": "https://old.reddit.com/r/MotoG/comments/1ioy90b/systemrescue_1103_systemrescue1103amd64iso/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "sipofwater"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "Fedora Linux 41 Server on a Motorola moto g play 2024 phone with <em>Termux</em> and QEMU"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://old.reddit.com/r/MotoG/comments/1im8eue/fedora_linux_41_server_operating_system/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_sipofwater",
+   "story_43005278"
+  ],
+  "author": "sipofwater",
+  "created_at": "2025-02-10T21:18:35Z",
+  "created_at_i": 1739222315,
+  "num_comments": 0,
+  "objectID": "43005278",
+  "points": 2,
+  "story_id": 43005278,
+  "title": "Fedora Linux 41 Server on a Motorola moto g play 2024 phone with Termux and QEMU",
+  "updated_at": "2025-02-10T21:54:32Z",
+  "url": "https://old.reddit.com/r/MotoG/comments/1im8eue/fedora_linux_41_server_operating_system/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "sipofwater"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "<em>Termux</em>, usbredir, QEMU: \"Use an Android smartphone as a 'serial modem' with DOS\""
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "http://www.win3x.org/win3board/viewtopic.php?t=28143"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_sipofwater",
+   "story_42565720"
+  ],
+  "author": "sipofwater",
+  "created_at": "2025-01-01T12:51:39Z",
+  "created_at_i": 1735735899,
+  "num_comments": 0,
+  "objectID": "42565720",
+  "points": 2,
+  "story_id": 42565720,
+  "title": "Termux, usbredir, QEMU: \"Use an Android smartphone as a 'serial modem' with DOS\"",
+  "updated_at": "2025-01-01T18:52:50Z",
+  "url": "http://www.win3x.org/win3board/viewtopic.php?t=28143"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "sipofwater"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "<em>Termux</em>: Making A Filesystem(s) Mounted On The QEMU Linux Server More Accessible"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://old.reddit.com/r/qemu_kvm/comments/1cuberw/making_a_filesystems_mounted_on_the_qemu_linux/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_sipofwater",
+   "story_40393197"
+  ],
+  "author": "sipofwater",
+  "created_at": "2024-05-17T19:02:06Z",
+  "created_at_i": 1715972526,
+  "num_comments": 0,
+  "objectID": "40393197",
+  "points": 2,
+  "story_id": 40393197,
+  "title": "Termux: Making A Filesystem(s) Mounted On The QEMU Linux Server More Accessible",
+  "updated_at": "2024-09-20T17:07:55Z",
+  "url": "https://old.reddit.com/r/qemu_kvm/comments/1cuberw/making_a_filesystems_mounted_on_the_qemu_linux/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "sipofwater"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "\"Connecting a USB device to QEMU using <em>termux</em>, <em>termux</em>-usb, usbredirect\""
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://github.com/<em>termux</em>/<em>termux</em>-packages/issues/19635"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_sipofwater",
+   "story_39915169"
+  ],
+  "author": "sipofwater",
+  "created_at": "2024-04-03T09:30:50Z",
+  "created_at_i": 1712136650,
+  "num_comments": 0,
+  "objectID": "39915169",
+  "points": 2,
+  "story_id": 39915169,
+  "title": "\"Connecting a USB device to QEMU using termux, termux-usb, usbredirect\"",
+  "updated_at": "2024-09-20T16:45:39Z",
+  "url": "https://github.com/termux/termux-packages/issues/19635"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "sipofwater"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "ISO File And LUKS: <em>Termux</em>, GNU xorriso, cryptsetup, proot-distro, Alpine Linux"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://old.reddit.com/r/<em>termux</em>/comments/19862gd/iso_file_and_luks_<em>termux</em>_gnu_xorriso_cryptsetup/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_sipofwater",
+   "story_39018891"
+  ],
+  "author": "sipofwater",
+  "created_at": "2024-01-16T20:46:03Z",
+  "created_at_i": 1705437963,
+  "num_comments": 0,
+  "objectID": "39018891",
+  "points": 2,
+  "story_id": 39018891,
+  "title": "ISO File And LUKS: Termux, GNU xorriso, cryptsetup, proot-distro, Alpine Linux",
+  "updated_at": "2024-09-20T16:09:39Z",
+  "url": "https://old.reddit.com/r/termux/comments/19862gd/iso_file_and_luks_termux_gnu_xorriso_cryptsetup/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "sipofwater"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "cryptsetup v2.6.1, <em>Termux</em>, And proot-distro Using Alpine Linux minirootfs"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://old.reddit.com/r/<em>termux</em>/comments/19573gg/encryption_decryption_android_11_operating_system/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_sipofwater",
+   "story_38989872"
+  ],
+  "author": "sipofwater",
+  "created_at": "2024-01-14T12:33:24Z",
+  "created_at_i": 1705235604,
+  "num_comments": 0,
+  "objectID": "38989872",
+  "points": 2,
+  "story_id": 38989872,
+  "title": "cryptsetup v2.6.1, Termux, And proot-distro Using Alpine Linux minirootfs",
+  "updated_at": "2024-09-20T16:09:24Z",
+  "url": "https://old.reddit.com/r/termux/comments/19573gg/encryption_decryption_android_11_operating_system/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "puutaro"
+   },
+   "story_text": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "・Web browser powerd by javascript and shellscript(<em>termux</em>)\nJavascript engine.\n・Easily turn javascript and shellscript into a GUI application in android.\n・Not only web browser but also <em>termux</em> gui client."
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "Show HN: Web Browser enforced by JavaScript and shellscript(<em>termux</em>)"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://github.com/puutaro/CommandClick"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_puutaro",
+   "story_35534816",
+   "show_hn"
+  ],
+  "author": "puutaro",
+  "children": [
+   35534853
+  ],
+  "created_at": "2023-04-12T03:53:12Z",
+  "created_at_i": 1681271592,
+  "num_comments": 0,
+  "objectID": "35534816",
+  "points": 2,
+  "story_id": 35534816,
+  "story_text": "・Web browser powerd by javascript and shellscript(termux)\nJavascript engine.\n・Easily turn javascript and shellscript into a GUI application in android.\n・Not only web browser but also termux gui client.",
+  "title": "Show HN: Web Browser enforced by JavaScript and shellscript(termux)",
+  "updated_at": "2024-12-19T07:25:28Z",
+  "url": "https://github.com/puutaro/CommandClick"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "sipofwater"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "<em>Termux</em> And The ext4 Filesystem, Part 1 Of 5: Reading And Writing, No Root"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://gist.github.com/NoteAfterNote/2558deec94bac7ec9fa58aa5ad5e9d1b"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_sipofwater",
+   "story_35499173"
+  ],
+  "author": "sipofwater",
+  "created_at": "2023-04-09T00:57:03Z",
+  "created_at_i": 1681001823,
+  "num_comments": 0,
+  "objectID": "35499173",
+  "points": 2,
+  "story_id": 35499173,
+  "title": "Termux And The ext4 Filesystem, Part 1 Of 5: Reading And Writing, No Root",
+  "updated_at": "2024-09-20T13:54:04Z",
+  "url": "https://gist.github.com/NoteAfterNote/2558deec94bac7ec9fa58aa5ad5e9d1b"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "puutaro"
+   },
+   "story_text": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "CommandClick is low code android app making tool.\nOn the surface, CommandClick is web browser. In fact, this is low code android app making tool. Surely, CommandClick can customize brosser But feature. Futher more, you can original android app by low code. Please check my readme!"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "Show HN: CommandClick: WebBrowser enforced by JavaScript and shellscript(<em>Termux</em>)"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://github.com/puutaro/CommandClick"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_puutaro",
+   "story_35299387",
+   "show_hn"
+  ],
+  "author": "puutaro",
+  "created_at": "2023-03-25T04:28:59Z",
+  "created_at_i": 1679718539,
+  "num_comments": 0,
+  "objectID": "35299387",
+  "points": 2,
+  "story_id": 35299387,
+  "story_text": "CommandClick is low code android app making tool.\nOn the surface, CommandClick is web browser. In fact, this is low code android app making tool. Surely, CommandClick can customize brosser But feature. Futher more, you can original android app by low code. Please check my readme!",
+  "title": "Show HN: CommandClick: WebBrowser enforced by JavaScript and shellscript(Termux)",
+  "updated_at": "2024-09-20T13:43:41Z",
+  "url": "https://github.com/puutaro/CommandClick"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "amichail"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "Mogan fork of TeXmacs running on Android via <em>Termux</em>"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://twitter.com/gnu_texmacs/status/1613207192366202884"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_amichail",
+   "story_34343369"
+  ],
+  "author": "amichail",
+  "created_at": "2023-01-11T19:34:39Z",
+  "created_at_i": 1673465679,
+  "num_comments": 0,
+  "objectID": "34343369",
+  "points": 2,
+  "story_id": 34343369,
+  "title": "Mogan fork of TeXmacs running on Android via Termux",
+  "updated_at": "2024-09-20T13:02:48Z",
+  "url": "https://twitter.com/gnu_texmacs/status/1613207192366202884"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "ducktective"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "<em>Termux</em> plugin to use native Android GUI components from CLI"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://github.com/<em>termux</em>/<em>termux</em>-gui"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_ducktective",
+   "story_33011500"
+  ],
+  "author": "ducktective",
+  "created_at": "2022-09-28T18:33:06Z",
+  "created_at_i": 1664389986,
+  "num_comments": 0,
+  "objectID": "33011500",
+  "points": 2,
+  "story_id": 33011500,
+  "title": "Termux plugin to use native Android GUI components from CLI",
+  "updated_at": "2024-09-20T12:08:49Z",
+  "url": "https://github.com/termux/termux-gui"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "EntICOnc"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "<em>Termux</em> Apps Vulnerability Disclosures"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://<em>termux</em>.org/general/2022/02/15/<em>termux</em>-apps-vulnerability-disclosures.html"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_EntICOnc",
+   "story_30476711"
+  ],
+  "author": "EntICOnc",
+  "created_at": "2022-02-26T11:16:35Z",
+  "created_at_i": 1645874195,
+  "num_comments": 0,
+  "objectID": "30476711",
+  "points": 2,
+  "story_id": 30476711,
+  "title": "Termux Apps Vulnerability Disclosures",
+  "updated_at": "2024-09-20T10:38:33Z",
+  "url": "https://termux.org/general/2022/02/15/termux-apps-vulnerability-disclosures.html"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "magneticmonkey"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "<em>Termux</em> Apps Vulnerability Disclosures"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://<em>termux</em>.org/general/2022/02/15/<em>termux</em>-apps-vulnerability-disclosures.html"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_magneticmonkey",
+   "story_30468679"
+  ],
+  "author": "magneticmonkey",
+  "created_at": "2022-02-25T16:02:31Z",
+  "created_at_i": 1645804951,
+  "num_comments": 0,
+  "objectID": "30468679",
+  "points": 2,
+  "story_id": 30468679,
+  "title": "Termux Apps Vulnerability Disclosures",
+  "updated_at": "2024-09-20T10:37:46Z",
+  "url": "https://termux.org/general/2022/02/15/termux-apps-vulnerability-disclosures.html"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "MikusR"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "<em>Termux</em> Apps Vulnerability Disclosures"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://<em>termux</em>.github.io/general/2022/02/15/<em>termux</em>-apps-vulnerability-disclosures.html"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_MikusR",
+   "story_30357335"
+  ],
+  "author": "MikusR",
+  "created_at": "2022-02-16T07:41:00Z",
+  "created_at_i": 1644997260,
+  "num_comments": 0,
+  "objectID": "30357335",
+  "points": 2,
+  "story_id": 30357335,
+  "title": "Termux Apps Vulnerability Disclosures",
+  "updated_at": "2024-09-20T10:32:11Z",
+  "url": "https://termux.github.io/general/2022/02/15/termux-apps-vulnerability-disclosures.html"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "indigodaddy"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "Running Tmux for <em>Termux</em> on a Chromebook (2018)"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://www.campingcoder.com/2018/03/running-tmux-for-<em>termux</em>-on-a-chromebook/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_indigodaddy",
+   "story_23002732"
+  ],
+  "author": "indigodaddy",
+  "created_at": "2020-04-28T02:33:59Z",
+  "created_at_i": 1588041239,
+  "num_comments": 0,
+  "objectID": "23002732",
+  "points": 2,
+  "story_id": 23002732,
+  "title": "Running Tmux for Termux on a Chromebook (2018)",
+  "updated_at": "2024-09-20T05:59:43Z",
+  "url": "https://www.campingcoder.com/2018/03/running-tmux-for-termux-on-a-chromebook/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "meir_shamay"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "A list of the best <em>Termux</em> hacking tools"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://github.com/may215/awesome-<em>termux</em>-hacking"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_meir_shamay",
+   "story_21760399"
+  ],
+  "author": "meir_shamay",
+  "created_at": "2019-12-11T07:34:02Z",
+  "created_at_i": 1576049642,
+  "num_comments": 0,
+  "objectID": "21760399",
+  "points": 2,
+  "story_id": 21760399,
+  "title": "A list of the best Termux hacking tools",
+  "updated_at": "2024-09-20T05:21:24Z",
+  "url": "https://github.com/may215/awesome-termux-hacking"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "lagilogi"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "<em>Termux</em>: Linux Environment for Android"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://<em>termux</em>.com/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_lagilogi",
+   "story_20886471"
+  ],
+  "author": "lagilogi",
+  "created_at": "2019-09-05T13:32:59Z",
+  "created_at_i": 1567690379,
+  "num_comments": 0,
+  "objectID": "20886471",
+  "points": 2,
+  "story_id": 20886471,
+  "title": "Termux: Linux Environment for Android",
+  "updated_at": "2024-09-20T04:52:14Z",
+  "url": "https://termux.com/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "ourarash"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "Show HN: Stock-Crypto-Monitor Monitor Bitcoin and Stock in NPM. Great for <em>Termux</em>"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://www.npmjs.com/package/stock-crypto-monitor"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_ourarash",
+   "story_20662044",
+   "show_hn"
+  ],
+  "author": "ourarash",
+  "created_at": "2019-08-10T13:56:49Z",
+  "created_at_i": 1565445409,
+  "num_comments": 0,
+  "objectID": "20662044",
+  "points": 2,
+  "story_id": 20662044,
+  "title": "Show HN: Stock-Crypto-Monitor Monitor Bitcoin and Stock in NPM. Great for Termux",
+  "updated_at": "2024-09-20T04:39:23Z",
+  "url": "https://www.npmjs.com/package/stock-crypto-monitor"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "axiomdata316"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "<em>Termux</em>/<em>termux</em>-packages: Android terminal and Linux environment"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "https://github.com/<em>termux</em>/<em>termux</em>-packages"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_axiomdata316",
+   "story_19847041"
+  ],
+  "author": "axiomdata316",
+  "created_at": "2019-05-07T06:19:52Z",
+  "created_at_i": 1557209992,
+  "num_comments": 0,
+  "objectID": "19847041",
+  "points": 2,
+  "story_id": 19847041,
+  "title": "Termux/termux-packages: Android terminal and Linux environment",
+  "updated_at": "2024-09-20T04:13:02Z",
+  "url": "https://github.com/termux/termux-packages"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "pwdonald"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "termux"
+    ],
+    "value": "QEMU and Docker on Stock ChromeOS with <em>Termux</em>"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://github.com/pwdonald/chromeos-qemu-docker"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_pwdonald",
+   "story_16348911"
+  ],
+  "author": "pwdonald",
+  "created_at": "2018-02-10T19:08:29Z",
+  "created_at_i": 1518289709,
+  "num_comments": 0,
+  "objectID": "16348911",
+  "points": 2,
+  "story_id": 16348911,
+  "title": "QEMU and Docker on Stock ChromeOS with Termux",
+  "updated_at": "2024-09-20T02:03:43Z",
+  "url": "https://github.com/pwdonald/chromeos-qemu-docker"
+ }
+]

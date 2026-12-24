@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent Deck Sync</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #0B1220; color: #E6EDF3;
+               font-family: ui-monospace, monospace; }
+  main { max-width: 700px; margin: 0 auto; padding: 16px 12px; }
+  h1 { font-size: 16px; color: #60D394; margin: 0 0 4px; }
+  #state { font-size: 12px; color: #8BA3C7; min-height: 16px; margin-bottom: 10px; }
+  h2 { font-size: 12px; color: #8BA3C7; text-transform: uppercase; letter-spacing: 1px; margin: 16px 0 8px; }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+  button[data-action] { background: #111A2E; border: 1px solid #2C3C5E; border-radius: 10px;
+                        color: #E6EDF3; padding: 12px 14px; font: inherit; cursor: pointer;
+                        touch-action: manipulation; }
+  button[data-action]:active { background: #1B2947; }
+  input { background: #111A2E; border: 1px solid #2C3C5E; border-radius: 10px;
+          color: #E6EDF3; padding: 10px; font: inherit; min-width: 110px; flex: 1; }
+  .entry { background: #111A2E; border: 1px solid #1E2A44; border-radius: 8px;
+           padding: 8px 12px; margin-bottom: 8px; font-size: 12px; }
+  .entry .k { color: #60D394; margin-bottom: 2px; }
+  .entry .v { color: #E6EDF3; white-space: pre-wrap; word-break: break-all; }
+  .meta { color: #8BA3C7; font-size: 11px; margin-bottom: 4px; }
+  table { width: 100%; border-collapse: collapse; font-size: 12px; }
+  th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid #1E2A44; }
+  th { color: #8BA3C7; }
+  .mono { font-family: ui-monospace, monospace; }
+  #output { margin-top: 12px; background: #111A2E; border: 1px solid #1E2A44;
+            border-radius: 8px; padding: 10px 12px; font-size: 12px;
+            white-space: pre-wrap; min-height: 22px; }
+</style>
+</head>
+<body>
+<main id="panel">
+  <h1>Sync</h1>
+  <div id="state">loading…</div>
+  <div class="row">
+    <button type="button" data-action="refresh">Refresh</button>
+    <button type="button" data-action="pull">Pull changes</button>
+    <button type="button" data-action="push">Push changes</button>
+    <button type="button" data-action="merge">Merge (CRDT)</button>
+  </div>
+
+  <h2>Merged state</h2>
+  <table id="state-table">
+    <thead><tr><th style="width:34%">key</th><th>value</th><th style="width:14%">clock</th><th style="width:18%">origin</th><th style="width:22%">updated</th></tr></thead>
+    <tbody id="state-rows"></tbody>
+  </table>
+
+  <h2>Change journal</h2>
+  <div id="journal">—</div>
+
+  <h2>Push / merge changes</h2>
+  <div class="row">
+    <input id="push-origin" type="text" placeholder="origin (device id)" value="panel">
+    <input id="push-kind" type="text" placeholder="kind" value="manual">
+    <input id="push-key" type="text" placeholder="key (for merge)">
+    <input id="push-value" type="text" placeholder="value (JSON)">
+  </div>
+  <div class="row">
+    <input id="push-clock" type="text" placeholder="clock (merge only)" value="1">
+    <button type="button" data-action="push-change">Push change</button>
+    <button type="button" data-action="merge-change">Merge change</button>
+  </div>
+
+  <div id="output"></div>
+</main>
+<script src="/sync.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+[
+ {
+  "package": "com.mobilefork.hermesagent"
+ },
+ {
+  "package": "org.glpi.inventory.agent"
+ },
+ {
+  "package": "org.ocsinventoryng.android.agent"
+ },
+ {
+  "package": "com.hmdm.launcher"
+ },
+ {
+  "package": "com.shifenmiao.app"
+ },
+ {
+  "package": "app.knotwork.android"
+ },
+ {
+  "package": "com.m57.hermescontrol"
+ },
+ {
+  "package": "com.lord1egypt.pocketclaw"
+ },
+ {
+  "package": "com.app.pockethermes"
+ },
+ {
+  "package": "com.hermesagent.hermes_android"
+ },
+ {
+  "package": "org.sherpr.app"
+ },
+ {
+  "package": "com.tamimarafat.ferngeist"
+ },
+ {
+  "package": "com.tutpro.baresip.plus"
+ },
+ {
+  "package": "com.lazydevs.wristotle"
+ },
+ {
+  "package": "com.tutpro.baresip"
+ },
+ {
+  "package": "com.gwitko.conduit"
+ },
+ {
+  "package": "app.buddy.assistant"
+ },
+ {
+  "package": "com.scariflabs.horus"
+ },
+ {
+  "package": "it.allard.rassh"
+ },
+ {
+  "package": "com.tachibana.downloader"
+ }
+]

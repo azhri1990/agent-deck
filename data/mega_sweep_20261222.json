@@ -4779,6 +4779,303 @@
 "desc": "APK-MobileStructure: Standardize Android & Flutter projects with one command. Organizes directories, creates documentation, sets up CI/CD wo",
 "kw": "gh:file organizer android",
 "url": "https://github.com/itsKayWat/APK-MobileStructure"
+},
+{
+"source": "github",
+"repo": "dovecoteescapee/ByeDPIAndroid",
+"stars": 5664,
+"lang": "Kotlin",
+"desc": "App to bypass censorship on Android",
+"kw": "gh:bypass android",
+"url": "https://github.com/dovecoteescapee/ByeDPIAndroid"
+},
+{
+"source": "github",
+"repo": "LSPosed/AndroidHiddenApiBypass",
+"stars": 2641,
+"lang": "Java",
+"desc": "LSPass: Bypass restrictions on non-SDK interfaces",
+"kw": "gh:bypass android",
+"url": "https://github.com/LSPosed/AndroidHiddenApiBypass"
+},
+{
+"source": "github",
+"repo": "Uncodin/bypass",
+"stars": 1526,
+"lang": "C",
+"desc": "Skip the HTML, Bypass takes markdown and renders it directly on Android and iOS.",
+"kw": "gh:bypass android",
+"url": "https://github.com/Uncodin/bypass"
+},
+{
+"source": "github",
+"repo": "qx-software/CPosed",
+"stars": 1154,
+"lang": "Java",
+"desc": "\u26a1 Continuously updated Android framework forked from Lsposed, enhanced with advanced detection bypass and fundamental modifications",
+"kw": "gh:bypass android",
+"url": "https://github.com/qx-software/CPosed"
+},
+{
+"source": "github",
+"repo": "suifei/fridare",
+"stars": 1015,
+"lang": "Go",
+"desc": "\u5f3a\u5927\u7684 Frida \u91cd\u6253\u5305\u5de5\u5177\uff0c\u7528\u4e8e iOS \u548c Android\u3002\u8f7b\u677e\u4fee\u6539 Frida \u7279\u5f81\uff0c\u589e\u5f3a\u9690\u853d\u6027\uff0c\u7ed5\u8fc7\u68c0\u6d4b\u3002\u7b80\u5316\u9006\u5411\u5de5\u7a0b\u548c\u5b89\u5168\u6d4b\u8bd5\u3002Powerful Frida repackaging tool for iOS and Android. Easily modify Fri",
+"kw": "gh:bypass android",
+"url": "https://github.com/suifei/fridare"
+},
+{
+"source": "github",
+"repo": "ac-pm/SSLUnpinning_Xposed",
+"stars": 906,
+"lang": "Java",
+"desc": "Android Xposed Module to bypass SSL certificate validation (Certificate Pinning).",
+"kw": "gh:bypass android",
+"url": "https://github.com/ac-pm/SSLUnpinning_Xposed"
+},
+{
+"source": "github",
+"repo": "ajavadinezhad/zyrln",
+"stars": 768,
+"lang": "Go",
+"desc": "Domain-fronting relay that routes traffic through Google infrastructure to bypass DPI-based censorship,  Android VPN    app + desktop proxy ",
+"kw": "gh:bypass android",
+"url": "https://github.com/ajavadinezhad/zyrln"
+},
+{
+"source": "github",
+"repo": "ChickenHook/RestrictionBypass",
+"stars": 759,
+"lang": "Java",
+"desc": "Android API restriction bypass for all Android Versions",
+"kw": "gh:bypass android",
+"url": "https://github.com/ChickenHook/RestrictionBypass"
+},
+{
+"source": "github",
+"repo": "iSECPartners/Android-SSL-TrustKiller",
+"stars": 728,
+"lang": "Java",
+"desc": "Bypass SSL certificate pinning for most applications",
+"kw": "gh:bypass android",
+"url": "https://github.com/iSECPartners/Android-SSL-TrustKiller"
+},
+{
+"source": "github",
+"repo": "alibaba/p3c",
+"stars": 30847,
+"lang": "Kotlin",
+"desc": "Alibaba Java Coding Guidelines pmd implements and IDE plugin",
+"kw": "gh:ide plugin",
+"url": "https://github.com/alibaba/p3c"
+},
+{
+"source": "github",
+"repo": "INK-Q/agy-fast",
+"stars": 6118,
+"lang": "TypeScript",
+"desc": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic ",
+"kw": "gh:ide plugin",
+"url": "https://github.com/INK-Q/agy-fast"
+},
+{
+"source": "github",
+"repo": "go-lang-plugin-org/go-lang-idea-plugin",
+"stars": 4520,
+"lang": "Java",
+"desc": "Google Go language IDE built using the IntelliJ Platform",
+"kw": "gh:ide plugin",
+"url": "https://github.com/go-lang-plugin-org/go-lang-idea-plugin"
+},
+{
+"source": "github",
+"repo": "DisposaBoy/GoSublime",
+"stars": 3392,
+"lang": "Go",
+"desc": "A Golang plugin collection for SublimeText 3, providing code completion and other IDE-like features.",
+"kw": "gh:ide plugin",
+"url": "https://github.com/DisposaBoy/GoSublime"
+},
+{
+"source": "github",
+"repo": "willcrichton/flowistry",
+"stars": 3082,
+"lang": "Rust",
+"desc": "Flowistry is an IDE plugin for Rust that helps you focus on relevant code.",
+"kw": "gh:ide plugin",
+"url": "https://github.com/willcrichton/flowistry"
+},
+{
+"source": "github",
+"repo": "pbreault/adb-idea",
+"stars": 2146,
+"lang": "Kotlin",
+"desc": "A plugin for Android Studio and Intellij IDEA that speeds up your day to day android development.",
+"kw": "gh:ide plugin",
+"url": "https://github.com/pbreault/adb-idea"
+},
+{
+"source": "github",
+"repo": "jez/vim-as-an-ide",
+"stars": 1939,
+"lang": "VimL",
+"desc": "Workshop on how to use Vim Plugins.",
+"kw": "gh:ide plugin",
+"url": "https://github.com/jez/vim-as-an-ide"
+},
+{
+"source": "github",
+"repo": "EmmyLua/IntelliJ-EmmyLua",
+"stars": 1834,
+"lang": "Kotlin",
+"desc": "Lua IDE/Debugger Plugin for IntelliJ IDEA",
+"kw": "gh:ide plugin",
+"url": "https://github.com/EmmyLua/IntelliJ-EmmyLua"
+},
+{
+"source": "github",
+"repo": "JetBrains/idea-gitignore",
+"stars": 1324,
+"lang": "Kotlin",
+"desc": ".ignore support plugin for IntelliJ IDEA",
+"kw": "gh:ide plugin",
+"url": "https://github.com/JetBrains/idea-gitignore"
+},
+{
+"source": "github",
+"repo": "Digital-EDA/Digital-IDE",
+"stars": 1199,
+"lang": "Verilog",
+"desc": "All in one vscode plugin for HDL development",
+"kw": "gh:ide plugin",
+"url": "https://github.com/Digital-EDA/Digital-IDE"
+},
+{
+"source": "github",
+"repo": "wshobson/agents",
+"stars": 44004,
+"lang": "Python",
+"desc": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in",
+"kw": "gh:cli tool",
+"url": "https://github.com/wshobson/agents"
+},
+{
+"source": "github",
+"repo": "mksglu/context-mode",
+"stars": 43604,
+"lang": "JavaScript",
+"desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in cont",
+"kw": "gh:cli tool",
+"url": "https://github.com/mksglu/context-mode"
+},
+{
+"source": "github",
+"repo": "zeromicro/go-zero",
+"stars": 33480,
+"lang": "Go",
+"desc": "A cloud-native Go microservices framework with cli tool for productivity.",
+"kw": "gh:cli tool",
+"url": "https://github.com/zeromicro/go-zero"
+},
+{
+"source": "github",
+"repo": "tirth8205/code-review-graph",
+"stars": 33243,
+"lang": "Python",
+"desc": "Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, wit",
+"kw": "gh:cli tool",
+"url": "https://github.com/tirth8205/code-review-graph"
+},
+{
+"source": "github",
+"repo": "iawia002/lux",
+"stars": 31888,
+"lang": "Go",
+"desc": "\ud83d\udc7e Fast and simple video download library and CLI tool written in Go",
+"kw": "gh:cli tool",
+"url": "https://github.com/iawia002/lux"
+},
+{
+"source": "github",
+"repo": "vuejs/vue-cli",
+"stars": 29468,
+"lang": "JavaScript",
+"desc": "\ud83d\udee0\ufe0f webpack-based tooling for Vue.js Development",
+"kw": "gh:cli tool",
+"url": "https://github.com/vuejs/vue-cli"
+},
+{
+"source": "github",
+"repo": "angular/angular-cli",
+"stars": 27020,
+"lang": "TypeScript",
+"desc": "CLI tool for Angular",
+"kw": "gh:cli tool",
+"url": "https://github.com/angular/angular-cli"
+},
+{
+"source": "github",
+"repo": "spicetify/cli",
+"stars": 25976,
+"lang": "JavaScript",
+"desc": "Command-line tool to customize Spotify client. Supports Windows, macOS, and Linux.",
+"kw": "gh:cli tool",
+"url": "https://github.com/spicetify/cli"
+},
+{
+"source": "github",
+"repo": "hxh19950701/WebViewTvLive",
+"stars": 5492,
+"lang": "Kotlin",
+"desc": "A TV Live Streaming App developed using Tencent X5 WebView",
+"kw": "gh:live tv web",
+"url": "https://github.com/hxh19950701/WebViewTvLive"
+},
+{
+"source": "github",
+"repo": "technomancer702/nodecast-tv",
+"stars": 1621,
+"lang": "JavaScript",
+"desc": "A self-hosted web application that lets you stream Live TV, Movies, and Series from your Xtream Codes or M3U provider directly in your brows",
+"kw": "gh:live tv web",
+"url": "https://github.com/technomancer702/nodecast-tv"
+},
+{
+"source": "github",
+"repo": "horsemail/yourtv",
+"stars": 1366,
+"lang": "Kotlin",
+"desc": "\u5b89\u5353\u7535\u89c6\u76f4\u64adAPK\uff1aIPTV/\u7db2\u9801\u8996\u983b\u652f\u6301X5\uff0c\u53ef\u81ea\u5b9a\u7fa9\u6e90(\u652f\u6301webview://\u683c\u5f0f)\uff0cIPTV\u652f\u6301\u756b\u4e2d\u756b\u548c\u7184\u5c4f\u64ad\u653e\u3002 Android TV Live APK: IPTV/web video supports X5, customizable sources (support",
+"kw": "gh:live tv web",
+"url": "https://github.com/horsemail/yourtv"
+},
+{
+"source": "github",
+"repo": "guyijie1211/JustLive-Web",
+"stars": 800,
+"lang": "JavaScript",
+"desc": ":tv:\u4e00\u4e2a\u6574\u5408\u56fd\u5185\u591a\u4e2a\u76f4\u64ad\u5e73\u53f0\u5185\u5bb9\u7684\u7f51\u7ad9",
+"kw": "gh:live tv web",
+"url": "https://github.com/guyijie1211/JustLive-Web"
+},
+{
+"source": "github",
+"repo": "danielthejoker18/FreeMyTvWebOS",
+"stars": 358,
+"lang": "HTML",
+"desc": "Fast, ad-free 60fps home screen for LG webOS TVs: frosted glass app shelf, live weather, trending picks. Open source, unrooted, no telemetry",
+"kw": "gh:live tv web",
+"url": "https://github.com/danielthejoker18/FreeMyTvWebOS"
+},
+{
+"source": "github",
+"repo": "mifi/hls-vod",
+"stars": 281,
+"lang": "JavaScript",
+"desc": "HTTP Live Streaming with on-the-fly encoding of any video file for Web/Apple TV/iPhone/iPad/iPod",
+"kw": "gh:live tv web",
+"url": "https://github.com/mifi/hls-vod"
 }
 ],
 "apps": [
@@ -6683,6 +6980,342 @@
 "title": "Lance Henriksen was the LA cop futilely trying to catch THE TERMINATOR, the FBI plant helpfully reminding Dustin Hoffman",
 "url": "at://did:plc:is2hzwsrkpyza2xnedefl6ef/app.bsky.feed.post/3n56mtueuus2r",
 "points": 8,
+"kw": "android tv"
+},
+{
+"source": "lemmy",
+"title": "First New Mammal Discovered in US Since 1938",
+"url": "https://lemmy.world/pictrs/image/0b91bc30-7042-4fe6-811d-c5849b196741.jpeg",
+"points": 243,
+"kw": "iptv"
+},
+{
+"source": "lemmy",
+"title": "5+5 equals?",
+"url": "https://africasacountry.com/2026/12/five-plus-five-equals",
+"points": 1,
+"kw": "iptv"
+},
+{
+"source": "lemmy",
+"title": "sendspin audio INPUT, as in, not from a music file?",
+"url": null,
+"points": 9,
+"kw": "iptv"
+},
+{
+"source": "lemmy",
+"title": "Feedback wanted: a TV guide and player I built for my own IPTV subscription. No sources, no provider names, just the app",
+"url": "https://www.reddit.com/gallery/1xlm153",
+"points": 0,
+"kw": "iptv"
+},
+{
+"source": "lemmy",
+"title": "IPTVnator il player IPTV open source per Linux, Windows e macOS",
+"url": null,
+"points": 1,
+"kw": "iptv"
+},
+{
+"source": "lemmy",
+"title": "Report Links Pirate IPTV to Hezbollah TV, Calls for U.S. Site-Blocking",
+"url": "https://torrentfreak.com/report-links-pirate-iptv-to-hezbollah-tv-calls-for-u-s-site-blocking/",
+"points": 4,
+"kw": "iptv"
+},
+{
+"source": "lemmy",
+"title": "Report Links Pirate IPTV to Hezbollah TV, Calls for U.S. Site-Blocking",
+"url": "https://torrentfreak.com/report-links-pirate-iptv-to-hezbollah-tv-calls-for-u-s-site-blocking/",
+"points": 6,
+"kw": "iptv"
+},
+{
+"source": "lemmy",
+"title": "Pirate IPTV Operators Face $32.7 Million Judgment and Self-Expanding Blocking Injunction",
+"url": "https://torrentfreak.com/pirate-iptv-operators-face-32-7-million-judgment-and-self-expanding-blocking-injunction/",
+"points": 6,
+"kw": "iptv"
+},
+{
+"source": "lemmy",
+"title": "[News] OSINT Shows Deformed Arch, Damage on Crimean Bridge After Attack",
+"url": "https://www.kyivpost.com/post/93502",
+"points": 5,
+"kw": "osint"
+},
+{
+"source": "lemmy",
+"title": "Ukrainian forces capture Russian GRU special forces near Zaporizhzhia",
+"url": "https://kyivindependent.com/ukrainian-forces-capture-russian-gru-special-forces-near-zaporizhzhia/",
+"points": 121,
+"kw": "osint"
+},
+{
+"source": "lemmy",
+"title": "Mutual of Omaha breach: 1 million people, Social Security numbers taken. What to expect and what to do",
+"url": null,
+"points": 15,
+"kw": "osint"
+},
+{
+"source": "lemmy",
+"title": "NexusSec OS: an Alpine-based live distro for pentesting, forensics and OSINT that installs tools on demand (open source, solo dev)",
+"url": "https://infosec.pub/pictrs/image/c0abc6f0-797a-486e-9dba-665c28c42e17.png",
+"points": 2,
+"kw": "osint"
+},
+{
+"source": "lemmy",
+"title": "\ud83d\udd0d\ud83d\udc00 Hai mai provato a fare un'audit di te stesso: cerca il tuo nome (o nickname) su Have I Been Pwned, controlla i vecchi account. Troverai tanti account compressi spazzatura. Disiscriviti da tutto",
+"url": "https://osintframework.com/",
+"points": 1,
+"kw": "osint"
+},
+{
+"source": "lemmy",
+"title": "colsto (OSINT)",
+"url": "https://www.youtube.com/channel/UCyeWuyC3eSJgmOEyDCpZbPw",
+"points": 2,
+"kw": "osint"
+},
+{
+"source": "lemmy",
+"title": "DoorDash breach: 274 million emails just landed in Have I Been Pwned. What was taken and the texts to expect",
+"url": null,
+"points": 9,
+"kw": "osint"
+},
+{
+"source": "lemmy",
+"title": "A New Tanker Is Hit by an Unknown Projectile off the Coast of UAE",
+"url": "https://www.telesurenglish.net/a-new-tanker-is-hit-by-an-unknown-projectile-off-the-coast-of-uae/",
+"points": 4,
+"kw": "osint"
+},
+{
+"source": "lemmy",
+"title": "Lance Henriksen, actor known for \u2018Aliens,\u2019 \u2018The Terminator\u2019, \u2018Near Dark,\u2019 and \u2018Millennium\u2019 dies at 86 | cityonfire.com",
+"url": "https://cityonfire.com/lance-henriksen-actor-known-for-aliens-the-terminator-and-near-dark-dies-at-86/",
+"points": 12,
+"kw": "android tv"
+},
+{
+"source": "lemmy",
+"title": "Downloader for android TV without playstore.",
+"url": null,
+"points": 11,
+"kw": "android tv"
+},
+{
+"source": "lemmy",
+"title": "Letting a friend's TV play from my media server without giving it any path into my network",
+"url": null,
+"points": 9,
+"kw": "android tv"
+},
+{
+"source": "lemmy",
+"title": "Samsung Galaxy S3 Gets Android 5.1.1 Lollipop via crDroid [Steps to Install]",
+"url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQk00bGpWODEtZE5KLWVaZXdjcFBZMm02MlFJNVZMRUk2ZUttNEVVY1Y2Tkw0bjRHLXZpbkd4T051OGwtaTF4Vjk2d3RIcXZ6QTVQdmFXSlhBUjlPXy0xU3ZaT21VQUcwV1JuYTlUNmlBcmZoZDBoQTBwVW42czJWWE5SbGJuTEFGZ0FVd3A5R0N4SndVSDJSaHR2cGNnNWV1ZF9JNC1Hcw?oc=5",
+"points": 2,
+"kw": "android tv"
+},
+{
+"source": "lemmy",
+"title": "Update crDroid Android 5.0.2 Lollipop Custom ROM on Samsung Galaxy Note 2 [How to Install]",
+"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa2wtTERFd2FoSTlOZ3hSRm1CTTVxUndmdUxTZFlfTTZuTlhiWFIxWkY0T3plWTVseGNPRHN4LXM2SDBpNXdzLVhhU3J0VnFCOUtfRC1pRHhya1FuZllSNDYydG1Yc1hDa3VkRlBiNDI4OHd6UDM0UGQweG5xQ3FBdnFhdzRWVTB6ZGxWQllMY05IRUR3Yjc2Y1JHTU9pN3RqdjZjcHdHMktEbWFqZVluNzVfWGZHZw?oc=5",
+"points": 1,
+"kw": "android tv"
+},
+{
+"source": "lemmy",
+"title": "Install crDroid Android 5.0.2 Lollipop on Motorola Moto E (1 Gen) [How to Update]",
+"url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc0sxcy1rX2ZyajJHNzM4TVBKSW9xNnpaVVdRVkxycTlqRzdNZ1BjOExHb05laFNTN3Y2WGY3eERYWS1DYWxFS2xyTzhRN0lBS2J3VEtEWWxhal9YclRvSzM3d283VFVudXFfSjVnNzZUSFp6a0FiZlZrZ3loLUNHSS0wUmdoMzdwZDhrUlZZYVI1N1AwZGRZUnRnYjdXXzdUWV9YWHdaWQ?oc=5",
+"points": 1,
+"kw": "android tv"
+},
+{
+"source": "lemmy",
+"title": "Samsung Galaxy S4 gets Android Nougat via crDroid custom ROM [How to install]",
+"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcnNUM0hjaDJQalJTNnJfUEx1X1F0T0w5bHRaa0gzRHBsUE9GVkVEanoxR19OU2tpNzZaU1BoMlgwck5YY0YtLUZya2sxX3BoT2RaOXFfbUh6T1Z3WmdmTlBUbEhiZ0ZlV1RYbi14Y1ZzRUxoU1RjeFpnQTV5czhoeDNoZU82WmRrTjNtMTd3MmN0eWZPRHB2SlhyTmVzcDlCcG1QR2ZnVkQ?oc=5",
+"points": 1,
+"kw": "android tv"
+},
+{
+"source": "lemmy",
+"title": "crDroid OS Supported Devices List (October 2026): crDroid 13 Android 17, Official and Unofficial",
+"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80LU9pSldndXpQTEg1X2JJOEhSa0JTUWV2VkdTTTBRU3V3X29qN0UtVzFac3FrS1Q1U0gzQ0tzV1FuRHBoVUl1UzI3X1R3OTYwdzVFT3FEWHFFMzh4aTl6QndwZm1VM2dFSGUtRnBlZWZRLW5E?oc=5",
+"points": 1,
+"kw": "android tv"
+},
+{
+"source": "lemmy",
+"title": "First New Mammal Discovered in US Since 1938",
+"url": "https://lemmy.world/pictrs/image/0b91bc30-7042-4fe6-811d-c5849b196741.jpeg",
+"points": 244,
+"kw": "iptv"
+},
+{
+"source": "lemmy",
+"title": "5+5 equals?",
+"url": "https://africasacountry.com/2026/12/five-plus-five-equals",
+"points": 1,
+"kw": "iptv"
+},
+{
+"source": "lemmy",
+"title": "sendspin audio INPUT, as in, not from a music file?",
+"url": null,
+"points": 9,
+"kw": "iptv"
+},
+{
+"source": "lemmy",
+"title": "Feedback wanted: a TV guide and player I built for my own IPTV subscription. No sources, no provider names, just the app",
+"url": "https://www.reddit.com/gallery/1xlm153",
+"points": 0,
+"kw": "iptv"
+},
+{
+"source": "lemmy",
+"title": "IPTVnator il player IPTV open source per Linux, Windows e macOS",
+"url": null,
+"points": 1,
+"kw": "iptv"
+},
+{
+"source": "lemmy",
+"title": "Report Links Pirate IPTV to Hezbollah TV, Calls for U.S. Site-Blocking",
+"url": "https://torrentfreak.com/report-links-pirate-iptv-to-hezbollah-tv-calls-for-u-s-site-blocking/",
+"points": 4,
+"kw": "iptv"
+},
+{
+"source": "lemmy",
+"title": "Report Links Pirate IPTV to Hezbollah TV, Calls for U.S. Site-Blocking",
+"url": "https://torrentfreak.com/report-links-pirate-iptv-to-hezbollah-tv-calls-for-u-s-site-blocking/",
+"points": 6,
+"kw": "iptv"
+},
+{
+"source": "lemmy",
+"title": "Pirate IPTV Operators Face $32.7 Million Judgment and Self-Expanding Blocking Injunction",
+"url": "https://torrentfreak.com/pirate-iptv-operators-face-32-7-million-judgment-and-self-expanding-blocking-injunction/",
+"points": 6,
+"kw": "iptv"
+},
+{
+"source": "lemmy",
+"title": "Exclusive: Official Govt Docs Reveal State Department\u2019s Attempts to Smear & Disappear MintPress",
+"url": "https://www.mintpressnews.com/exclusive-official-govt-docs-reveal-state-departments-attempts-to-smear-disappear-mintpress/291365/",
+"points": 4,
+"kw": "osint"
+},
+{
+"source": "lemmy",
+"title": "[News] OSINT Shows Deformed Arch, Damage on Crimean Bridge After Attack",
+"url": "https://www.kyivpost.com/post/93502",
+"points": 5,
+"kw": "osint"
+},
+{
+"source": "lemmy",
+"title": "Ukrainian forces capture Russian GRU special forces near Zaporizhzhia",
+"url": "https://kyivindependent.com/ukrainian-forces-capture-russian-gru-special-forces-near-zaporizhzhia/",
+"points": 121,
+"kw": "osint"
+},
+{
+"source": "lemmy",
+"title": "Mutual of Omaha breach: 1 million people, Social Security numbers taken. What to expect and what to do",
+"url": null,
+"points": 15,
+"kw": "osint"
+},
+{
+"source": "lemmy",
+"title": "NexusSec OS: an Alpine-based live distro for pentesting, forensics and OSINT that installs tools on demand (open source, solo dev)",
+"url": "https://infosec.pub/pictrs/image/c0abc6f0-797a-486e-9dba-665c28c42e17.png",
+"points": 2,
+"kw": "osint"
+},
+{
+"source": "lemmy",
+"title": "\ud83d\udd0d\ud83d\udc00 Hai mai provato a fare un'audit di te stesso: cerca il tuo nome (o nickname) su Have I Been Pwned, controlla i vecchi account. Troverai tanti account compressi spazzatura. Disiscriviti da tutto",
+"url": "https://osintframework.com/",
+"points": 1,
+"kw": "osint"
+},
+{
+"source": "lemmy",
+"title": "colsto (OSINT)",
+"url": "https://www.youtube.com/channel/UCyeWuyC3eSJgmOEyDCpZbPw",
+"points": 2,
+"kw": "osint"
+},
+{
+"source": "lemmy",
+"title": "DoorDash breach: 274 million emails just landed in Have I Been Pwned. What was taken and the texts to expect",
+"url": null,
+"points": 9,
+"kw": "osint"
+},
+{
+"source": "lemmy",
+"title": "Lance Henriksen, actor known for \u2018Aliens,\u2019 \u2018The Terminator\u2019, \u2018Near Dark,\u2019 and \u2018Millennium\u2019 dies at 86 | cityonfire.com",
+"url": "https://cityonfire.com/lance-henriksen-actor-known-for-aliens-the-terminator-and-near-dark-dies-at-86/",
+"points": 15,
+"kw": "android tv"
+},
+{
+"source": "lemmy",
+"title": "Downloader for android TV without playstore.",
+"url": null,
+"points": 13,
+"kw": "android tv"
+},
+{
+"source": "lemmy",
+"title": "Letting a friend's TV play from my media server without giving it any path into my network",
+"url": null,
+"points": 8,
+"kw": "android tv"
+},
+{
+"source": "lemmy",
+"title": "Samsung Galaxy S3 Gets Android 5.1.1 Lollipop via crDroid [Steps to Install]",
+"url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQk00bGpWODEtZE5KLWVaZXdjcFBZMm02MlFJNVZMRUk2ZUttNEVVY1Y2Tkw0bjRHLXZpbkd4T051OGwtaTF4Vjk2d3RIcXZ6QTVQdmFXSlhBUjlPXy0xU3ZaT21VQUcwV1JuYTlUNmlBcmZoZDBoQTBwVW42czJWWE5SbGJuTEFGZ0FVd3A5R0N4SndVSDJSaHR2cGNnNWV1ZF9JNC1Hcw?oc=5",
+"points": 2,
+"kw": "android tv"
+},
+{
+"source": "lemmy",
+"title": "Update crDroid Android 5.0.2 Lollipop Custom ROM on Samsung Galaxy Note 2 [How to Install]",
+"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa2wtTERFd2FoSTlOZ3hSRm1CTTVxUndmdUxTZFlfTTZuTlhiWFIxWkY0T3plWTVseGNPRHN4LXM2SDBpNXdzLVhhU3J0VnFCOUtfRC1pRHhya1FuZllSNDYydG1Yc1hDa3VkRlBiNDI4OHd6UDM0UGQweG5xQ3FBdnFhdzRWVTB6ZGxWQllMY05IRUR3Yjc2Y1JHTU9pN3RqdjZjcHdHMktEbWFqZVluNzVfWGZHZw?oc=5",
+"points": 1,
+"kw": "android tv"
+},
+{
+"source": "lemmy",
+"title": "Install crDroid Android 5.0.2 Lollipop on Motorola Moto E (1 Gen) [How to Update]",
+"url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc0sxcy1rX2ZyajJHNzM4TVBKSW9xNnpaVVdRVkxycTlqRzdNZ1BjOExHb05laFNTN3Y2WGY3eERYWS1DYWxFS2xyTzhRN0lBS2J3VEtEWWxhal9YclRvSzM3d283VFVudXFfSjVnNzZUSFp6a0FiZlZrZ3loLUNHSS0wUmdoMzdwZDhrUlZZYVI1N1AwZGRZUnRnYjdXXzdUWV9YWHdaWQ?oc=5",
+"points": 1,
+"kw": "android tv"
+},
+{
+"source": "lemmy",
+"title": "Samsung Galaxy S4 gets Android Nougat via crDroid custom ROM [How to install]",
+"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcnNUM0hjaDJQalJTNnJfUEx1X1F0T0w5bHRaa0gzRHBsUE9GVkVEanoxR19OU2tpNzZaU1BoMlgwck5YY0YtLUZya2sxX3BoT2RaOXFfbUh6T1Z3WmdmTlBUbEhiZ0ZlV1RYbi14Y1ZzRUxoU1RjeFpnQTV5czhoeDNoZU82WmRrTjNtMTd3MmN0eWZPRHB2SlhyTmVzcDlCcG1QR2ZnVkQ?oc=5",
+"points": 1,
+"kw": "android tv"
+},
+{
+"source": "lemmy",
+"title": "crDroid OS Supported Devices List (October 2026): crDroid 13 Android 17, Official and Unofficial",
+"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80LU9pSldndXpQTEg1X2JJOEhSa0JTUWV2VkdTTTBRU3V3X29qN0UtVzFac3FrS1Q1U0gzQ0tzV1FuRHBoVUl1UzI3X1R3OTYwdzVFT3FEWHFFMzh4aTl6QndwZm1VM2dFSGUtRnBlZWZRLW5E?oc=5",
+"points": 1,
 "kw": "android tv"
 }
 ]

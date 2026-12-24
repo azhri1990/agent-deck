@@ -1,0 +1,214 @@
+{
+ "generated": "2026-12-23 07:48:25",
+ "source": "open-free-llm-api/awesome-freellm-apis",
+ "count": 23,
+ "providers": [
+  {
+   "name": "NVIDIA NIM",
+   "tier": "⚡ Permanent Free Tiers",
+   "free_models": 83,
+   "signup": "Phone verification",
+   "max_context": "1M",
+   "modalities": "Multimodal",
+   "key_url": "https://build.nvidia.com/settings/api-keys"
+  },
+  {
+   "name": "ModelScope",
+   "tier": "⚡ Permanent Free Tiers",
+   "free_models": 35,
+   "signup": "Registration",
+   "max_context": "1M",
+   "modalities": "Multimodal",
+   "key_url": "https://modelscope.cn/my/myaccesstoken"
+  },
+  {
+   "name": "Cloudflare Workers AI",
+   "tier": "⚡ Permanent Free Tiers",
+   "free_models": 25,
+   "signup": "No",
+   "max_context": "256K",
+   "modalities": "Text, Vision, Reasoning",
+   "key_url": "https://dash.cloudflare.com/profile/api-tokens"
+  },
+  {
+   "name": "OpenCode Zen",
+   "tier": "⚡ Permanent Free Tiers",
+   "free_models": 20,
+   "signup": "Registration",
+   "max_context": "4M",
+   "modalities": "Multimodal",
+   "key_url": "https://opencode.ai/auth"
+  },
+  {
+   "name": "Kilo Code",
+   "tier": "⚡ Permanent Free Tiers",
+   "free_models": 18,
+   "signup": "No",
+   "max_context": "1M",
+   "modalities": "Multimodal",
+   "key_url": "https://app.kilo.ai/profile"
+  },
+  {
+   "name": "Google Gemini",
+   "tier": "⚡ Permanent Free Tiers",
+   "free_models": 15,
+   "signup": "No",
+   "max_context": "1M",
+   "modalities": "Multimodal",
+   "key_url": "https://aistudio.google.com/app/apikey"
+  },
+  {
+   "name": "LLM7.io",
+   "tier": "⚡ Permanent Free Tiers",
+   "free_models": 11,
+   "signup": "No",
+   "max_context": "1M",
+   "modalities": "Multimodal",
+   "key_url": "https://token.llm7.io"
+  },
+  {
+   "name": "Mistral AI",
+   "tier": "⚡ Permanent Free Tiers",
+   "free_models": 10,
+   "signup": "No",
+   "max_context": "256K",
+   "modalities": "Multimodal",
+   "key_url": "https://console.mistral.ai/api-keys"
+  },
+  {
+   "name": "Cohere",
+   "tier": "⚡ Permanent Free Tiers",
+   "free_models": 10,
+   "signup": "No",
+   "max_context": "256K",
+   "modalities": "Text, Vision",
+   "key_url": "https://dashboard.cohere.com/api-keys"
+  },
+  {
+   "name": "Groq",
+   "tier": "⚡ Permanent Free Tiers",
+   "free_models": 9,
+   "signup": "No",
+   "max_context": "131K",
+   "modalities": "Multimodal",
+   "key_url": "https://console.groq.com/keys"
+  },
+  {
+   "name": "OVHcloud AI Endpoints",
+   "tier": "⚡ Permanent Free Tiers",
+   "free_models": 8,
+   "signup": "No",
+   "max_context": "262K",
+   "modalities": "Multimodal",
+   "key_url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/"
+  },
+  {
+   "name": "Agnes AI",
+   "tier": "⚡ Permanent Free Tiers",
+   "free_models": 6,
+   "signup": "No",
+   "max_context": "256K",
+   "modalities": "Multimodal",
+   "key_url": "https://platform.agnes-ai.com/settings/apiKeys"
+  },
+  {
+   "name": "Aion Labs",
+   "tier": "⚡ Permanent Free Tiers",
+   "free_models": 4,
+   "signup": "No",
+   "max_context": "128K",
+   "modalities": "Text, Reasoning",
+   "key_url": "https://www.aionlabs.ai/app/api-keys/"
+  },
+  {
+   "name": "Gonka Broker",
+   "tier": "⚡ Permanent Free Tiers",
+   "free_models": 4,
+   "signup": "No",
+   "max_context": "400K",
+   "modalities": "Multimodal",
+   "key_url": "https://app.gonkabroker.com/signup"
+  },
+  {
+   "name": "Z AI (Zhipu AI)",
+   "tier": "⚡ Permanent Free Tiers",
+   "free_models": 4,
+   "signup": "No",
+   "max_context": "200K",
+   "modalities": "Multimodal",
+   "key_url": "https://open.bigmodel.cn/usercenter/apikeys"
+  },
+  {
+   "name": "Perch AI",
+   "tier": "⚡ Permanent Free Tiers",
+   "free_models": 3,
+   "signup": "No",
+   "max_context": "0",
+   "modalities": "Multimodal",
+   "key_url": null
+  },
+  {
+   "name": "Chutes.ai",
+   "tier": "⚡ Permanent Free Tiers",
+   "free_models": 2,
+   "signup": "No",
+   "max_context": "131K",
+   "modalities": "Text, Reasoning",
+   "key_url": "https://chutes.ai/"
+  },
+  {
+   "name": "Glhf.chat",
+   "tier": "⚡ Permanent Free Tiers",
+   "free_models": 2,
+   "signup": "No",
+   "max_context": "131K",
+   "modalities": "Text",
+   "key_url": "https://glhf.chat/"
+  },
+  {
+   "name": "Grok (xAI)",
+   "tier": "⚡ Permanent Free Tiers",
+   "free_models": 2,
+   "signup": "Registration",
+   "max_context": "131K",
+   "modalities": "Text",
+   "key_url": "https://console.x.ai/"
+  },
+  {
+   "name": "SiliconFlow",
+   "tier": "⚡ Permanent Free Tiers",
+   "free_models": 2,
+   "signup": "No",
+   "max_context": "0",
+   "modalities": "Text",
+   "key_url": "https://cloud.siliconflow.cn/account/ak"
+  },
+  {
+   "name": "Ollama Cloud",
+   "tier": "⚡ Permanent Free Tiers",
+   "free_models": 2,
+   "signup": "No",
+   "max_context": "1M",
+   "modalities": "Multimodal",
+   "key_url": "https://ollama.com/settings/keys"
+  },
+  {
+   "name": "Cline",
+   "tier": "⚡ Permanent Free Tiers",
+   "free_models": 2,
+   "signup": "Registration",
+   "max_context": "0",
+   "modalities": "Text, Vision, Reasoning",
+   "key_url": null
+  },
+  {
+   "name": "OpenRouter",
+   "tier": "💰 Renewable Credits",
+   "free_models": 26,
+   "signup": "Free tier + $10 topup → 1K RPD",
+   "max_context": "1M",
+   "modalities": "Multimodal",
+   "key_url": "https://openrouter.ai/workspaces/default/keys"
+  }
+ ]
+}

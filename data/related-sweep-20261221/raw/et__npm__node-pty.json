@@ -1,0 +1,1258 @@
+[
+ {
+  "downloads": {
+   "monthly": 28768987,
+   "weekly": 7197121
+  },
+  "dependents": "2669",
+  "updated": "2026-12-22T10:28:52.903Z",
+  "searchScore": 2128.6365,
+  "package": {
+   "name": "node-pty",
+   "keywords": [
+    "pty",
+    "tty",
+    "terminal",
+    "pseudoterminal",
+    "forkpty",
+    "openpty"
+   ],
+   "version": "1.1.0",
+   "description": "Fork pseudoterminals in Node.JS",
+   "sanitized_name": "node-pty",
+   "publisher": {
+    "email": "npmjs@microsoft.com",
+    "username": "microsoft1es"
+   },
+   "maintainers": [
+    {
+     "email": "npmjs@microsoft.com",
+     "username": "microsoft1es"
+    },
+    {
+     "email": "microsoft-oss-publishing@microsoft.com",
+     "username": "microsoft-oss-releases"
+    },
+    {
+     "email": "alexdima@microsoft.com",
+     "username": "alexandrudima"
+    },
+    {
+     "email": "lszomoru@microsoft.com",
+     "username": "lszomoru"
+    },
+    {
+     "email": "vscode-bot-npm@microsoft.com",
+     "username": "vscode-bot"
+    }
+   ],
+   "license": "MIT",
+   "date": "2025-12-22T13:51:43.876Z",
+   "links": {
+    "homepage": "https://github.com/microsoft/node-pty",
+    "repository": "git://github.com/microsoft/node-pty.git",
+    "bugs": "https://github.com/microsoft/node-pty/issues",
+    "npm": "https://www.npmjs.com/package/node-pty"
+   }
+  },
+  "score": {
+   "final": 2128.6365,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 15067005,
+   "weekly": 3555841
+  },
+  "dependents": "666",
+  "updated": "2026-12-22T10:35:11.666Z",
+  "searchScore": 868.46014,
+  "package": {
+   "name": "@lydell/node-pty",
+   "keywords": [
+    "pty",
+    "tty",
+    "terminal",
+    "pseudoterminal",
+    "forkpty",
+    "openpty",
+    "prebuild",
+    "prebuilt"
+   ],
+   "version": "1.2.0-beta.19",
+   "description": "Smaller distribution of node-pty.",
+   "sanitized_name": "@lydell/node-pty",
+   "publisher": {
+    "email": "simon.lydell@gmail.com",
+    "username": "lydell"
+   },
+   "maintainers": [
+    {
+     "email": "simon.lydell@gmail.com",
+     "username": "lydell"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-14T18:49:14.878Z",
+   "links": {
+    "homepage": "https://github.com/lydell/node-pty#readme",
+    "repository": "git://github.com/lydell/node-pty.git",
+    "bugs": "https://github.com/lydell/node-pty/issues",
+    "npm": "https://www.npmjs.com/package/@lydell/node-pty"
+   }
+  },
+  "score": {
+   "final": 868.46014,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 12625604,
+   "weekly": 2994122
+  },
+  "dependents": "5",
+  "updated": "2026-12-22T10:33:47.241Z",
+  "searchScore": 722.1266,
+  "package": {
+   "name": "@lydell/node-pty-linux-x64",
+   "keywords": [],
+   "version": "1.2.0-beta.19",
+   "description": "The node-pty package, stripped down only for linux-x64.",
+   "sanitized_name": "@lydell/node-pty-linux-x64",
+   "publisher": {
+    "email": "simon.lydell@gmail.com",
+    "username": "lydell"
+   },
+   "maintainers": [
+    {
+     "email": "simon.lydell@gmail.com",
+     "username": "lydell"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-14T18:44:14.276Z",
+   "links": {
+    "homepage": "https://github.com/lydell/node-pty#readme",
+    "repository": "git://github.com/lydell/node-pty.git",
+    "bugs": "https://github.com/lydell/node-pty/issues",
+    "npm": "https://www.npmjs.com/package/@lydell/node-pty-linux-x64"
+   }
+  },
+  "score": {
+   "final": 722.1266,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 7737670,
+   "weekly": 516374
+  },
+  "dependents": "6",
+  "updated": "2026-12-22T10:34:24.739Z",
+  "searchScore": 701.0544,
+  "package": {
+   "name": "@lydell/node-pty-darwin-arm64",
+   "keywords": [],
+   "version": "1.2.0-beta.19",
+   "description": "The node-pty package, stripped down only for darwin-arm64.",
+   "sanitized_name": "@lydell/node-pty-darwin-arm64",
+   "publisher": {
+    "email": "simon.lydell@gmail.com",
+    "username": "lydell"
+   },
+   "maintainers": [
+    {
+     "email": "simon.lydell@gmail.com",
+     "username": "lydell"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-14T18:45:30.796Z",
+   "links": {
+    "homepage": "https://github.com/lydell/node-pty#readme",
+    "repository": "git://github.com/lydell/node-pty.git",
+    "bugs": "https://github.com/lydell/node-pty/issues",
+    "npm": "https://www.npmjs.com/package/@lydell/node-pty-darwin-arm64"
+   }
+  },
+  "score": {
+   "final": 701.0544,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 7407846,
+   "weekly": 431110
+  },
+  "dependents": "3",
+  "updated": "2026-12-22T10:26:10.445Z",
+  "searchScore": 689.49927,
+  "package": {
+   "name": "@lydell/node-pty-win32-arm64",
+   "keywords": [],
+   "version": "1.2.0-beta.19",
+   "description": "The node-pty package, stripped down only for win32-arm64.",
+   "sanitized_name": "@lydell/node-pty-win32-arm64",
+   "publisher": {
+    "email": "simon.lydell@gmail.com",
+    "username": "lydell"
+   },
+   "maintainers": [
+    {
+     "email": "simon.lydell@gmail.com",
+     "username": "lydell"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-14T18:47:10.706Z",
+   "links": {
+    "homepage": "https://github.com/lydell/node-pty#readme",
+    "repository": "git://github.com/lydell/node-pty.git",
+    "bugs": "https://github.com/lydell/node-pty/issues",
+    "npm": "https://www.npmjs.com/package/@lydell/node-pty-win32-arm64"
+   }
+  },
+  "score": {
+   "final": 689.49927,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 8514672,
+   "weekly": 706409
+  },
+  "dependents": "3",
+  "updated": "2026-12-22T10:27:57.545Z",
+  "searchScore": 688.53314,
+  "package": {
+   "name": "@lydell/node-pty-win32-x64",
+   "keywords": [],
+   "version": "1.2.0-beta.19",
+   "description": "The node-pty package, stripped down only for win32-x64.",
+   "sanitized_name": "@lydell/node-pty-win32-x64",
+   "publisher": {
+    "email": "simon.lydell@gmail.com",
+    "username": "lydell"
+   },
+   "maintainers": [
+    {
+     "email": "simon.lydell@gmail.com",
+     "username": "lydell"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-14T18:45:11.674Z",
+   "links": {
+    "homepage": "https://github.com/lydell/node-pty#readme",
+    "repository": "git://github.com/lydell/node-pty.git",
+    "bugs": "https://github.com/lydell/node-pty/issues",
+    "npm": "https://www.npmjs.com/package/@lydell/node-pty-win32-x64"
+   }
+  },
+  "score": {
+   "final": 688.53314,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 8078379,
+   "weekly": 608144
+  },
+  "dependents": "3",
+  "updated": "2026-12-22T10:26:49.284Z",
+  "searchScore": 676.8737,
+  "package": {
+   "name": "@lydell/node-pty-linux-arm64",
+   "keywords": [],
+   "version": "1.2.0-beta.19",
+   "description": "The node-pty package, stripped down only for linux-arm64.",
+   "sanitized_name": "@lydell/node-pty-linux-arm64",
+   "publisher": {
+    "email": "simon.lydell@gmail.com",
+    "username": "lydell"
+   },
+   "maintainers": [
+    {
+     "email": "simon.lydell@gmail.com",
+     "username": "lydell"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-14T18:44:34.642Z",
+   "links": {
+    "homepage": "https://github.com/lydell/node-pty#readme",
+    "repository": "git://github.com/lydell/node-pty.git",
+    "bugs": "https://github.com/lydell/node-pty/issues",
+    "npm": "https://www.npmjs.com/package/@lydell/node-pty-linux-arm64"
+   }
+  },
+  "score": {
+   "final": 676.8737,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 7204283,
+   "weekly": 389966
+  },
+  "dependents": "5",
+  "updated": "2026-12-22T10:31:52.550Z",
+  "searchScore": 671.7781,
+  "package": {
+   "name": "@lydell/node-pty-darwin-x64",
+   "keywords": [],
+   "version": "1.2.0-beta.19",
+   "description": "The node-pty package, stripped down only for darwin-x64.",
+   "sanitized_name": "@lydell/node-pty-darwin-x64",
+   "publisher": {
+    "email": "simon.lydell@gmail.com",
+    "username": "lydell"
+   },
+   "maintainers": [
+    {
+     "email": "simon.lydell@gmail.com",
+     "username": "lydell"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-14T18:45:33.231Z",
+   "links": {
+    "homepage": "https://github.com/lydell/node-pty#readme",
+    "repository": "git://github.com/lydell/node-pty.git",
+    "bugs": "https://github.com/lydell/node-pty/issues",
+    "npm": "https://www.npmjs.com/package/@lydell/node-pty-darwin-x64"
+   }
+  },
+  "score": {
+   "final": 671.7781,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 2369,
+   "weekly": 675
+  },
+  "dependents": 0,
+  "updated": "2026-12-21T21:31:35.823Z",
+  "searchScore": 361.05585,
+  "package": {
+   "name": "@rivet-dev/agentos-node-pty",
+   "keywords": [],
+   "version": "0.4.9",
+   "description": "AgentOS-backed node-pty compatibility layer",
+   "sanitized_name": "@rivet-dev/agentos-node-pty",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "d86beadb-a05e-4a9e-ae05-8dc22d87260c",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "andrew@rivet.gg",
+     "username": "anticipate-brave-cookies"
+    },
+    {
+     "email": "hgielo+npm@gmail.com",
+     "username": "jogit"
+    },
+    {
+     "email": "sreeaadhi07@gmail.com",
+     "username": "eersnington"
+    },
+    {
+     "email": "npm@nathanflurry.com",
+     "username": "nathanflurry"
+    }
+   ],
+   "license": "Apache-2.0",
+   "date": "2026-11-19T23:04:41.442Z",
+   "links": {
+    "homepage": "https://github.com/rivet-dev/agentos#readme",
+    "repository": "git+https://github.com/rivet-dev/agentos.git",
+    "bugs": "https://github.com/rivet-dev/agentos/issues",
+    "npm": "https://www.npmjs.com/package/@rivet-dev/agentos-node-pty"
+   }
+  },
+  "score": {
+   "final": 361.05585,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 166831,
+   "weekly": 18361
+  },
+  "dependents": "3",
+  "updated": "2026-12-22T10:30:40.655Z",
+  "searchScore": 348.87106,
+  "package": {
+   "name": "@plannotator/webtui",
+   "keywords": [
+    "terminal",
+    "tui",
+    "xterm",
+    "pty",
+    "agent",
+    "react"
+   ],
+   "version": "0.1.0",
+   "description": "Importable Xterm terminal sessions for coding agents with a local node-pty backend.",
+   "sanitized_name": "@plannotator/webtui",
+   "publisher": {
+    "email": "backnotprop@gmail.com",
+    "username": "backnotprop"
+   },
+   "maintainers": [
+    {
+     "email": "backnotprop@gmail.com",
+     "username": "backnotprop"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-06-18T21:54:15.607Z",
+   "links": {
+    "homepage": "https://github.com/plannotator/webtui#readme",
+    "repository": "git+https://github.com/plannotator/webtui.git",
+    "bugs": "https://github.com/plannotator/webtui/issues",
+    "npm": "https://www.npmjs.com/package/@plannotator/webtui"
+   }
+  },
+  "score": {
+   "final": 348.87106,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 1236,
+   "weekly": 450
+  },
+  "dependents": 0,
+  "updated": "2026-12-19T15:56:12.914Z",
+  "searchScore": 306.82306,
+  "package": {
+   "name": "@xiaobaidadada/node-pty-prebuilt",
+   "keywords": [
+    "prebuilt",
+    "pty",
+    "tty",
+    "terminal",
+    "pseudoterminal",
+    "forkpty",
+    "openpty"
+   ],
+   "version": "1.1.0",
+   "description": "node-pty for prebuilt 使用预构建",
+   "sanitized_name": "@xiaobaidadada/node-pty-prebuilt",
+   "publisher": {
+    "email": "1643220580@qq.com",
+    "username": "xiaobaidadada"
+   },
+   "maintainers": [
+    {
+     "email": "1643220580@qq.com",
+     "username": "xiaobaidadada"
+    }
+   ],
+   "license": "MIT",
+   "date": "2025-09-06T10:21:56.853Z",
+   "links": {
+    "homepage": "https://github.com/microsoft/node-pty",
+    "repository": "git+ssh://git@github.com/xiaobaidadada/node-pty-prebuilt.git",
+    "bugs": "https://github.com/microsoft/node-pty/issues",
+    "npm": "https://www.npmjs.com/package/@xiaobaidadada/node-pty-prebuilt"
+   }
+  },
+  "score": {
+   "final": 306.82306,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 1170,
+   "weekly": 269
+  },
+  "dependents": 0,
+  "updated": "2026-12-20T15:01:14.183Z",
+  "searchScore": 292.18658,
+  "package": {
+   "name": "@mmmbuto/node-pty-android-arm64",
+   "keywords": [
+    "pty",
+    "tty",
+    "terminal",
+    "pseudoterminal",
+    "forkpty",
+    "openpty",
+    "android",
+    "termux"
+   ],
+   "version": "1.1.2",
+   "description": "Android/Termux-only fork of node-pty for ARM64 (bionic)",
+   "sanitized_name": "@mmmbuto/node-pty-android-arm64",
+   "publisher": {
+    "email": "dev@mmmbuto.com",
+    "username": "dionanos"
+   },
+   "maintainers": [
+    {
+     "email": "dev@mmmbuto.com",
+     "username": "dionanos"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-07-12T13:09:34.598Z",
+   "links": {
+    "homepage": "https://github.com/DioNanos/node-pty-android-arm64",
+    "repository": "git+https://github.com/DioNanos/node-pty-android-arm64.git",
+    "bugs": "https://github.com/DioNanos/node-pty-android-arm64/issues",
+    "npm": "https://www.npmjs.com/package/@mmmbuto/node-pty-android-arm64"
+   }
+  },
+  "score": {
+   "final": 292.18658,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 546,
+   "weekly": 398
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T04:26:10.870Z",
+  "searchScore": 284.94318,
+  "package": {
+   "name": "@terminus-term/node-pty",
+   "keywords": [
+    "pty",
+    "tty",
+    "terminal",
+    "pseudoterminal",
+    "forkpty",
+    "openpty"
+   ],
+   "version": "0.10.0-terminus.3",
+   "description": "A Temporary Fork of node-pty",
+   "sanitized_name": "@terminus-term/node-pty",
+   "publisher": {
+    "email": "john.pankov@gmail.com",
+    "username": "eugenepankov"
+   },
+   "maintainers": [
+    {
+     "email": "john.pankov@gmail.com",
+     "username": "eugenepankov"
+    }
+   ],
+   "license": "MIT",
+   "date": "2021-02-13T13:53:45.894Z",
+   "links": {
+    "homepage": "https://github.com/Tyriar/node-pty",
+    "repository": "git://github.com/Tyriar/node-pty.git",
+    "bugs": "https://github.com/Tyriar/node-pty/issues",
+    "npm": "https://www.npmjs.com/package/@terminus-term/node-pty"
+   }
+  },
+  "score": {
+   "final": 284.94318,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 446,
+   "weekly": 25
+  },
+  "dependents": 0,
+  "updated": "2026-12-19T09:16:08.296Z",
+  "searchScore": 282.38864,
+  "package": {
+   "name": "@eduardo191labs/lydell-node-pty",
+   "keywords": [
+    "pty",
+    "tty",
+    "terminal",
+    "pseudoterminal",
+    "forkpty",
+    "openpty",
+    "prebuild",
+    "prebuilt"
+   ],
+   "version": "1.2.0-beta.18",
+   "description": "Smaller distribution of node-pty.",
+   "sanitized_name": "@eduardo191labs/lydell-node-pty",
+   "publisher": {
+    "email": "software@echosmart.me",
+    "username": "eduardo191-star"
+   },
+   "maintainers": [
+    {
+     "email": "software@echosmart.me",
+     "username": "eduardo191-star"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-11-28T09:00:21.671Z",
+   "links": {
+    "homepage": "https://github.com/lydell/node-pty#readme",
+    "repository": "git://github.com/lydell/node-pty.git",
+    "bugs": "https://github.com/lydell/node-pty/issues",
+    "npm": "https://www.npmjs.com/package/@eduardo191labs/lydell-node-pty"
+   }
+  },
+  "score": {
+   "final": 282.38864,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 465,
+   "weekly": 159
+  },
+  "dependents": 0,
+  "updated": "2026-12-16T10:46:09.200Z",
+  "searchScore": 278.49838,
+  "package": {
+   "name": "@qwqo/node-pty",
+   "keywords": [],
+   "version": "1.1.2",
+   "description": "Cross-platform prebuilt distribution of microsoft/node-pty",
+   "sanitized_name": "@qwqo/node-pty",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "457e2431-bd16-48e7-b0f2-52be3e8f4746",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "qwqojs@gmail.com",
+     "username": "qwqojs"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-11-03T09:13:09.850Z",
+   "links": {
+    "homepage": "https://github.com/sj817/node-pty#readme",
+    "repository": "git+https://github.com/sj817/node-pty.git",
+    "bugs": "https://github.com/sj817/node-pty/issues",
+    "npm": "https://www.npmjs.com/package/@qwqo/node-pty"
+   }
+  },
+  "score": {
+   "final": 278.49838,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 869,
+   "weekly": 198
+  },
+  "dependents": "5",
+  "updated": "2026-12-16T03:11:14.309Z",
+  "searchScore": 273.826,
+  "package": {
+   "name": "node-pty-prebuilt",
+   "keywords": [
+    "pty",
+    "tty",
+    "terminal",
+    "pseudoterminal",
+    "forkpty",
+    "openpty"
+   ],
+   "version": "0.7.6",
+   "description": "A parallel fork of node-pty providing prebuilt packages for Node.js and Electron",
+   "sanitized_name": "node-pty-prebuilt",
+   "publisher": {
+    "email": "daviwil@github.com",
+    "username": "daviwil"
+   },
+   "maintainers": [
+    {
+     "email": "daviwil@github.com",
+     "username": "daviwil"
+    }
+   ],
+   "license": "MIT",
+   "date": "2018-08-14T14:02:55.987Z",
+   "links": {
+    "homepage": "https://github.com/daviwil/node-pty-prebuilt",
+    "repository": "git://github.com/daviwil/node-pty-prebuilt.git",
+    "bugs": "https://github.com/daviwil/node-pty-prebuilt/issues",
+    "npm": "https://www.npmjs.com/package/node-pty-prebuilt"
+   }
+  },
+  "score": {
+   "final": 273.826,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 542,
+   "weekly": 165
+  },
+  "dependents": 0,
+  "updated": "2026-12-16T10:46:07.519Z",
+  "searchScore": 268.37085,
+  "package": {
+   "name": "@qwqo/node-pty-win32-arm64",
+   "keywords": [],
+   "version": "1.1.2",
+   "description": "Cross-platform prebuilt distribution of microsoft/node-pty",
+   "sanitized_name": "@qwqo/node-pty-win32-arm64",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "b1347e29-88d5-4fd9-b5c0-425b98572ed2",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "qwqojs@gmail.com",
+     "username": "qwqojs"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-11-03T09:05:54.499Z",
+   "links": {
+    "homepage": "https://github.com/sj817/node-pty#readme",
+    "repository": "git+https://github.com/sj817/node-pty.git",
+    "bugs": "https://github.com/sj817/node-pty/issues",
+    "npm": "https://www.npmjs.com/package/@qwqo/node-pty-win32-arm64"
+   }
+  },
+  "score": {
+   "final": 268.37085,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 467,
+   "weekly": 166
+  },
+  "dependents": 0,
+  "updated": "2026-12-16T10:41:08.492Z",
+  "searchScore": 264.57242,
+  "package": {
+   "name": "@qwqo/node-pty-win32-x64",
+   "keywords": [],
+   "version": "1.1.2",
+   "description": "Cross-platform prebuilt distribution of microsoft/node-pty",
+   "sanitized_name": "@qwqo/node-pty-win32-x64",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "79f3c350-7701-4add-a1cd-82888de9d6fd",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "qwqojs@gmail.com",
+     "username": "qwqojs"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-11-03T09:03:06.366Z",
+   "links": {
+    "homepage": "https://github.com/sj817/node-pty#readme",
+    "repository": "git+https://github.com/sj817/node-pty.git",
+    "bugs": "https://github.com/sj817/node-pty/issues",
+    "npm": "https://www.npmjs.com/package/@qwqo/node-pty-win32-x64"
+   }
+  },
+  "score": {
+   "final": 264.57242,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 461,
+   "weekly": 175
+  },
+  "dependents": 0,
+  "updated": "2026-12-16T10:46:08.033Z",
+  "searchScore": 257.3395,
+  "package": {
+   "name": "@qwqo/node-pty-linux-x64-glibc",
+   "keywords": [],
+   "version": "1.1.2",
+   "description": "Cross-platform prebuilt distribution of microsoft/node-pty",
+   "sanitized_name": "@qwqo/node-pty-linux-x64-glibc",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "cc58fcc0-39e4-4f4e-a7b2-465ac7bc44f9",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "qwqojs@gmail.com",
+     "username": "qwqojs"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-11-03T09:02:57.243Z",
+   "links": {
+    "homepage": "https://github.com/sj817/node-pty#readme",
+    "repository": "git+https://github.com/sj817/node-pty.git",
+    "bugs": "https://github.com/sj817/node-pty/issues",
+    "npm": "https://www.npmjs.com/package/@qwqo/node-pty-linux-x64-glibc"
+   }
+  },
+  "score": {
+   "final": 257.3395,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 212,
+   "weekly": 24
+  },
+  "dependents": "2",
+  "updated": "2026-12-22T14:51:26.628Z",
+  "searchScore": 256.84573,
+  "package": {
+   "name": "node-pty-win",
+   "keywords": [
+    "pty",
+    "tty",
+    "terminal",
+    "pseudoterminal",
+    "forkpty",
+    "openpty"
+   ],
+   "version": "0.0.1",
+   "description": "Windows prebuilt for node-pty",
+   "sanitized_name": "node-pty-win",
+   "publisher": {
+    "email": "ultimus@gmail.com",
+    "username": "kazmer"
+   },
+   "maintainers": [
+    {
+     "email": "ultimus@gmail.com",
+     "username": "kazmer"
+    }
+   ],
+   "license": "MIT",
+   "date": "2017-12-28T13:05:39.291Z",
+   "links": {
+    "homepage": "https://github.com/modulesio/node-pty-win",
+    "repository": "git://github.com/modulesio/node-pty-win.git",
+    "bugs": "https://github.com/modulesio/node-pty-win/issues",
+    "npm": "https://www.npmjs.com/package/node-pty-win"
+   }
+  },
+  "score": {
+   "final": 256.84573,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 306,
+   "weekly": 24
+  },
+  "dependents": 0,
+  "updated": "2026-12-19T14:21:13.238Z",
+  "searchScore": 254.91338,
+  "package": {
+   "name": "@wanderxuhq/anther-node-pty",
+   "keywords": [],
+   "version": "1.0.0",
+   "description": "Windows-only node-pty loader for anther",
+   "sanitized_name": "@wanderxuhq/anther-node-pty",
+   "publisher": {
+    "email": "wanderxuhq@gmail.com",
+    "username": "wanderxuhq"
+   },
+   "maintainers": [
+    {
+     "email": "wanderxuhq@gmail.com",
+     "username": "wanderxuhq"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-11-21T14:01:03.233Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/@wanderxuhq/anther-node-pty"
+   }
+  },
+  "score": {
+   "final": 254.91338,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 437,
+   "weekly": 167
+  },
+  "dependents": 0,
+  "updated": "2026-12-16T10:46:09.370Z",
+  "searchScore": 252.57037,
+  "package": {
+   "name": "@qwqo/node-pty-linux-x64-musl",
+   "keywords": [],
+   "version": "1.1.2",
+   "description": "Cross-platform prebuilt distribution of microsoft/node-pty",
+   "sanitized_name": "@qwqo/node-pty-linux-x64-musl",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "9101324f-d1f0-41de-b9bf-9ca6406e3f1a",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "qwqojs@gmail.com",
+     "username": "qwqojs"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-11-03T09:03:32.390Z",
+   "links": {
+    "homepage": "https://github.com/sj817/node-pty#readme",
+    "repository": "git+https://github.com/sj817/node-pty.git",
+    "bugs": "https://github.com/sj817/node-pty/issues",
+    "npm": "https://www.npmjs.com/package/@qwqo/node-pty-linux-x64-musl"
+   }
+  },
+  "score": {
+   "final": 252.57037,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 417,
+   "weekly": 162
+  },
+  "dependents": 0,
+  "updated": "2026-12-16T11:06:09.384Z",
+  "searchScore": 251.90337,
+  "package": {
+   "name": "@qwqo/node-pty-linux-arm64-musl",
+   "keywords": [],
+   "version": "1.1.2",
+   "description": "Cross-platform prebuilt distribution of microsoft/node-pty",
+   "sanitized_name": "@qwqo/node-pty-linux-arm64-musl",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "20d7e55d-cbb5-4a8b-a0de-22380c4fb3ad",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "qwqojs@gmail.com",
+     "username": "qwqojs"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-11-03T09:01:45.812Z",
+   "links": {
+    "homepage": "https://github.com/sj817/node-pty#readme",
+    "repository": "git+https://github.com/sj817/node-pty.git",
+    "bugs": "https://github.com/sj817/node-pty/issues",
+    "npm": "https://www.npmjs.com/package/@qwqo/node-pty-linux-arm64-musl"
+   }
+  },
+  "score": {
+   "final": 251.90337,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 450,
+   "weekly": 190
+  },
+  "dependents": 0,
+  "updated": "2026-12-16T10:46:07.321Z",
+  "searchScore": 251.79878,
+  "package": {
+   "name": "@qwqo/node-pty-linux-arm64-glibc",
+   "keywords": [],
+   "version": "1.1.2",
+   "description": "Cross-platform prebuilt distribution of microsoft/node-pty",
+   "sanitized_name": "@qwqo/node-pty-linux-arm64-glibc",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "48569ffa-5bcd-4679-8fde-edaa5de1346c",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "qwqojs@gmail.com",
+     "username": "qwqojs"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-11-03T09:02:52.054Z",
+   "links": {
+    "homepage": "https://github.com/sj817/node-pty#readme",
+    "repository": "git+https://github.com/sj817/node-pty.git",
+    "bugs": "https://github.com/sj817/node-pty/issues",
+    "npm": "https://www.npmjs.com/package/@qwqo/node-pty-linux-arm64-glibc"
+   }
+  },
+  "score": {
+   "final": 251.79878,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 437,
+   "weekly": 159
+  },
+  "dependents": 0,
+  "updated": "2026-12-16T10:41:09.955Z",
+  "searchScore": 251.71954,
+  "package": {
+   "name": "@qwqo/node-pty-android-arm64",
+   "keywords": [],
+   "version": "1.1.2",
+   "description": "Cross-platform prebuilt distribution of microsoft/node-pty",
+   "sanitized_name": "@qwqo/node-pty-android-arm64",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "e8cd7eb8-e9db-4548-bffb-c23dbbef6b54",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "qwqojs@gmail.com",
+     "username": "qwqojs"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-11-03T09:01:06.869Z",
+   "links": {
+    "homepage": "https://github.com/sj817/node-pty#readme",
+    "repository": "git+https://github.com/sj817/node-pty.git",
+    "bugs": "https://github.com/sj817/node-pty/issues",
+    "npm": "https://www.npmjs.com/package/@qwqo/node-pty-android-arm64"
+   }
+  },
+  "score": {
+   "final": 251.71954,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ }
+]

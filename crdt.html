@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent Deck CRDT Panel</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #0B1220; color: #E6EDF3;
+               font-family: ui-monospace, monospace; }
+  main { max-width: 680px; margin: 0 auto; padding: 18px 14px; }
+  h1 { font-size: 16px; color: #60D394; margin: 0 0 4px; }
+  h2 { font-size: 12px; color: #8BA3C7; text-transform: uppercase; letter-spacing: 1px; margin: 18px 0 8px; }
+  #state { font-size: 12px; color: #8BA3C7; min-height: 16px; margin-bottom: 10px; }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+  button[data-action] { background: #111A2E; border: 1px solid #2C3C5E; border-radius: 10px;
+                        color: #E6EDF3; padding: 12px 14px; font: inherit; cursor: pointer;
+                        touch-action: manipulation; }
+  button[data-action]:active { background: #1B2947; }
+  input { background: #111A2E; border: 1px solid #2C3C5E; border-radius: 10px; color: #E6EDF3;
+          padding: 12px; font: inherit; min-width: 110px; flex: 1; }
+  .entry { background: #111A2E; border: 1px solid #1E2A44; border-radius: 8px;
+           padding: 10px 12px; margin-bottom: 8px; font-size: 12px; }
+  .entry .k { color: #60D394; margin-bottom: 4px; word-break: break-all; }
+  .entry .b { color: #E6EDF3; white-space: pre-wrap; word-break: break-all; }
+  #output { margin-top: 14px; background: #111A2E; border: 1px solid #1E2A44;
+            border-radius: 8px; padding: 10px 12px; font-size: 12px;
+            white-space: pre-wrap; min-height: 20px; }
+</style>
+</head>
+<body>
+<main id="panel">
+  <h1>CRDT Panel</h1>
+  <div id="state">loading…</div>
+  <div class="row"><button type="button" data-action="refresh">Refresh</button></div>
+
+  <h2>State</h2>
+  <div id="list">—</div>
+
+  <h2>MVReg merge</h2>
+  <div class="row">
+    <input id="mv-key" type="text" placeholder="key (e.g. theme)" autocomplete="off">
+    <input id="mv-value" type="text" placeholder="value" autocomplete="off">
+  </div>
+  <div class="row"><button type="button" data-action="mvreg">Merge value</button></div>
+
+  <h2>OR-Set</h2>
+  <div class="row">
+    <input id="set-key" type="text" placeholder="key (e.g. tags)" autocomplete="off">
+    <input id="set-element" type="text" placeholder="element" autocomplete="off">
+  </div>
+  <div class="row">
+    <button type="button" data-action="orset-add">Add element</button>
+    <button type="button" data-action="orset-remove">Remove element</button>
+  </div>
+
+  <h2>Origin</h2>
+  <div class="row"><input id="origin" type="text" value="web" autocomplete="off"></div>
+
+  <div id="output"></div>
+</main>
+<script src="/crdt.js"></script>
+</body>
+</html>

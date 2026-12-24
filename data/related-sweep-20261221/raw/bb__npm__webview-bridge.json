@@ -1,0 +1,1308 @@
+[
+ {
+  "downloads": {
+   "monthly": 349609,
+   "weekly": 78800
+  },
+  "dependents": "3",
+  "updated": "2026-12-22T10:35:57.316Z",
+  "searchScore": 729.1606,
+  "package": {
+   "name": "@webview-bridge/utils",
+   "keywords": [],
+   "version": "1.9.0",
+   "description": "webview-bridge internal package",
+   "sanitized_name": "@webview-bridge/utils",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "dc58d983-8457-498a-9933-d35f45c7a2a3",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "gron1gh1@gmail.com",
+     "username": "gronxb"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-11-11T05:06:38.383Z",
+   "links": {
+    "homepage": "https://github.com/gronxb/webview-bridge#readme",
+    "repository": "git+https://github.com/gronxb/webview-bridge.git",
+    "bugs": "https://github.com/gronxb/webview-bridge/issues",
+    "npm": "https://www.npmjs.com/package/@webview-bridge/utils"
+   }
+  },
+  "score": {
+   "final": 729.1606,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 345552,
+   "weekly": 81359
+  },
+  "dependents": "4",
+  "updated": "2026-12-22T10:30:32.146Z",
+  "searchScore": 728.4555,
+  "package": {
+   "name": "@webview-bridge/types",
+   "keywords": [],
+   "version": "1.9.0",
+   "description": "webview-bridge internal package",
+   "sanitized_name": "@webview-bridge/types",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "8351118e-8b74-4f1b-9752-2cc6e95ce1b4",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "gron1gh1@gmail.com",
+     "username": "gronxb"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-11-11T05:09:30.768Z",
+   "links": {
+    "homepage": "https://github.com/gronxb/webview-bridge#readme",
+    "repository": "git+https://github.com/gronxb/webview-bridge.git",
+    "bugs": "https://github.com/gronxb/webview-bridge/issues",
+    "npm": "https://www.npmjs.com/package/@webview-bridge/types"
+   }
+  },
+  "score": {
+   "final": 728.4555,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 95,
+   "weekly": 51
+  },
+  "dependents": 0,
+  "updated": "2026-12-17T00:46:11.996Z",
+  "searchScore": 664.41486,
+  "package": {
+   "name": "webview-bridge",
+   "keywords": [
+    "hybrid",
+    "bridge",
+    "webview",
+    "WebView",
+    "native"
+   ],
+   "version": "1.1.0",
+   "description": "Native/Webview bridge for Hybrid",
+   "sanitized_name": "webview-bridge",
+   "publisher": {
+    "email": "1025357509@qq.com",
+    "username": "yangjunhua"
+   },
+   "maintainers": [
+    {
+     "email": "1025357509@qq.com",
+     "username": "yangjunhua"
+    }
+   ],
+   "license": "ISC",
+   "date": "2018-01-16T03:30:15.053Z",
+   "links": {
+    "homepage": "https://github.com/yjh30/webview-bridge#readme",
+    "repository": "git+ssh://git@github.com/yjh30/webview-bridge.git",
+    "bugs": "https://github.com/yjh30/webview-bridge/issues",
+    "npm": "https://www.npmjs.com/package/webview-bridge"
+   }
+  },
+  "score": {
+   "final": 664.41486,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 137895,
+   "weekly": 51771
+  },
+  "dependents": 0,
+  "updated": "2026-12-23T00:23:03.437Z",
+  "searchScore": 365.68436,
+  "package": {
+   "name": "@mentra/engine",
+   "keywords": [
+    "react-native",
+    "expo",
+    "engine",
+    "Engine",
+    "miniapp"
+   ],
+   "version": "3.5.0",
+   "description": "Mentra Engine — miniapp registry, WebView bridge, and miniapp store",
+   "sanitized_name": "@mentra/engine",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "c723dbf6-f253-499e-b0cc-8feafa9e8317",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "philippe@mentraglass.com",
+     "username": "philippefds"
+    },
+    {
+     "email": "alex1115alex@gmail.com",
+     "username": "alex1115alex"
+    },
+    {
+     "email": "nicolo@mentra.glass",
+     "username": "nic--olo"
+    }
+   ],
+   "license": "Apache-2.0",
+   "date": "2026-12-18T18:42:42.659Z",
+   "links": {
+    "homepage": "https://github.com/Mentra-Community/MentraOS/tree/dev/mobile/modules/engine#readme",
+    "repository": "git+https://github.com/Mentra-Community/MentraOS.git",
+    "bugs": "https://github.com/Mentra-Community/MentraOS/issues",
+    "npm": "https://www.npmjs.com/package/@mentra/engine"
+   }
+  },
+  "score": {
+   "final": 365.68436,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 65042,
+   "weekly": 19488
+  },
+  "dependents": 0,
+  "updated": "2026-12-23T00:27:01.680Z",
+  "searchScore": 323.39456,
+  "package": {
+   "name": "@glassly/engine",
+   "keywords": [
+    "react-native",
+    "expo",
+    "engine",
+    "Engine",
+    "miniapp"
+   ],
+   "version": "0.5.4",
+   "description": "Glassly Engine — miniapp registry, WebView bridge, and miniapp store",
+   "sanitized_name": "@glassly/engine",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "aa081161-1dec-42d7-bd7c-381f05697d57",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "fossephate@gmail.com",
+     "username": "fosse"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-22T11:59:56.317Z",
+   "links": {
+    "homepage": "https://github.com/tetramo-labs/glassly/tree/dev/mobile/modules/engine#readme",
+    "repository": "git+https://github.com/tetramo-labs/glassly.git",
+    "bugs": "https://github.com/tetramo-labs/glassly/issues",
+    "npm": "https://www.npmjs.com/package/@glassly/engine"
+   }
+  },
+  "score": {
+   "final": 323.39456,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 272587,
+   "weekly": 71896
+  },
+  "dependents": "1",
+  "updated": "2026-12-22T10:26:41.447Z",
+  "searchScore": 271.88098,
+  "package": {
+   "name": "@webview-bridge/web",
+   "keywords": [],
+   "version": "1.9.0",
+   "description": "Fully Type-Safe Integration for React Native WebView and Web",
+   "sanitized_name": "@webview-bridge/web",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "3100b281-94d0-4430-b264-9cc50bf933e5",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "gron1gh1@gmail.com",
+     "username": "gronxb"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-11-11T05:06:43.504Z",
+   "links": {
+    "homepage": "https://github.com/gronxb/webview-bridge#readme",
+    "repository": "git+https://github.com/gronxb/webview-bridge.git",
+    "bugs": "https://github.com/gronxb/webview-bridge/issues",
+    "npm": "https://www.npmjs.com/package/@webview-bridge/web"
+   }
+  },
+  "score": {
+   "final": 271.88098,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 551,
+   "weekly": 455
+  },
+  "dependents": "1",
+  "updated": "2026-12-20T12:11:09.226Z",
+  "searchScore": 264.49243,
+  "package": {
+   "name": "@wvb/bridge",
+   "keywords": [],
+   "version": "0.3.0",
+   "description": "WebView bridge",
+   "sanitized_name": "@wvb/bridge",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "approver": {
+     "name": "seokju-na",
+     "email": "seokju.me@gmail.com"
+    },
+    "trustedPublisher": {
+     "oidcConfigId": "7f9a01e9-89df-46d2-9cba-59616e1054f2",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "seokju.me@gmail.com",
+     "username": "seokju-na"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-10-11T17:51:50.673Z",
+   "links": {
+    "homepage": "https://github.com/webview-bundle/webview-bundle",
+    "repository": "https://github.com/webview-bundle/webview-bundle",
+    "bugs": "https://github.com/webview-bundle/webview-bundle/issues",
+    "npm": "https://www.npmjs.com/package/@wvb/bridge"
+   }
+  },
+  "score": {
+   "final": 264.49243,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 327,
+   "weekly": 96
+  },
+  "dependents": 0,
+  "updated": "2026-12-17T06:41:11.573Z",
+  "searchScore": 255.30658,
+  "package": {
+   "name": "@vois/webview-bridge",
+   "keywords": [
+    "bridge",
+    "jsbridge",
+    "vois",
+    "webview",
+    "weila"
+   ],
+   "version": "0.6.0",
+   "description": "JS → native WebView bridge protocol for Vois / Weila H5 pages (uniBridgeCall).",
+   "sanitized_name": "@vois/webview-bridge",
+   "publisher": {
+    "email": "a1176079417@qq.com",
+    "username": "kvoon9"
+   },
+   "maintainers": [
+    {
+     "email": "a1176079417@qq.com",
+     "username": "kvoon9"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-10-22T06:02:10.185Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/@vois/webview-bridge"
+   }
+  },
+  "score": {
+   "final": 255.30658,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 368,
+   "weekly": 229
+  },
+  "dependents": 0,
+  "updated": "2026-12-17T02:26:11.200Z",
+  "searchScore": 236.06673,
+  "package": {
+   "name": "minip-bridge",
+   "keywords": [],
+   "version": "1.0.31",
+   "description": "minip webview bridge",
+   "sanitized_name": "minip-bridge",
+   "publisher": {
+    "email": "lzyat2016@foxmail.com",
+    "username": "yosorable"
+   },
+   "maintainers": [
+    {
+     "email": "lzyat2016@foxmail.com",
+     "username": "yosorable"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-03-06T18:58:27.493Z",
+   "links": {
+    "homepage": "https://github.com/Yosorable/minip-bridge#readme",
+    "repository": "git+https://github.com/Yosorable/minip-bridge.git",
+    "bugs": "https://github.com/Yosorable/minip-bridge/issues",
+    "npm": "https://www.npmjs.com/package/minip-bridge"
+   }
+  },
+  "score": {
+   "final": 236.06673,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 1613,
+   "weekly": 524
+  },
+  "dependents": 0,
+  "updated": "2026-12-21T21:16:19.022Z",
+  "searchScore": 235.83249,
+  "package": {
+   "name": "@fawadmahmoodwashmen/washmen-js-native-bridge",
+   "keywords": [
+    "react",
+    "react-native",
+    "webview",
+    "json-rpc",
+    "native-bridge",
+    "washmen"
+   ],
+   "version": "1.5.42",
+   "description": "WM bidirectional JSON-RPC WebView bridge for React (web) + React Native (wm:2 protocol)",
+   "sanitized_name": "@fawadmahmoodwashmen/washmen-js-native-bridge",
+   "publisher": {
+    "email": "fawad@washmen.com",
+    "username": "fawadmahmoodwashmen"
+   },
+   "maintainers": [
+    {
+     "email": "fawad@washmen.com",
+     "username": "fawadmahmoodwashmen"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-10-05T19:51:19.308Z",
+   "links": {
+    "homepage": "https://github.com/fawadmahmoodwashmen/washmen-js-native-bridge#readme",
+    "repository": "git+https://github.com/fawadmahmoodwashmen/washmen-js-native-bridge.git",
+    "bugs": "https://github.com/fawadmahmoodwashmen/washmen-js-native-bridge/issues",
+    "npm": "https://www.npmjs.com/package/@fawadmahmoodwashmen/washmen-js-native-bridge"
+   }
+  },
+  "score": {
+   "final": 235.83249,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 559,
+   "weekly": 353
+  },
+  "dependents": 0,
+  "updated": "2026-12-18T13:36:08.440Z",
+  "searchScore": 234.97469,
+  "package": {
+   "name": "wovvmap-webview-bridge",
+   "keywords": [],
+   "version": "1.1.8",
+   "description": "`wovvmap-webview-bridge` is the host-side SDK for embedding a WovvMap viewer inside a web iframe or a React Native WebView.",
+   "sanitized_name": "wovvmap-webview-bridge",
+   "publisher": {
+    "email": "krushnkantv1@gmail.com",
+    "username": "krishnakantv1"
+   },
+   "maintainers": [
+    {
+     "email": "krushnkantv1@gmail.com",
+     "username": "krishnakantv1"
+    }
+   ],
+   "date": "2026-10-30T13:01:45.995Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/wovvmap-webview-bridge"
+   }
+  },
+  "score": {
+   "final": 234.97469,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 983,
+   "weekly": 395
+  },
+  "dependents": "2",
+  "updated": "2026-12-17T02:01:25.217Z",
+  "searchScore": 234.43861,
+  "package": {
+   "name": "lepont",
+   "keywords": [
+    "react-native",
+    "native-bridge"
+   ],
+   "version": "0.11.4",
+   "description": "A native <-> browser (webview) bridge library for react-native",
+   "sanitized_name": "lepont",
+   "publisher": {
+    "email": "stibium121@gmail.com",
+    "username": "kt3k"
+   },
+   "maintainers": [
+    {
+     "email": "stibium121@gmail.com",
+     "username": "kt3k"
+    }
+   ],
+   "license": "MIT",
+   "date": "2020-08-29T05:05:10.227Z",
+   "links": {
+    "homepage": "https://github.com/kt3k/lepont#readme",
+    "repository": "git+https://github.com/kt3k/lepont.git",
+    "bugs": "https://github.com/kt3k/lepont/issues",
+    "npm": "https://www.npmjs.com/package/lepont"
+   }
+  },
+  "score": {
+   "final": 234.43861,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 459,
+   "weekly": 202
+  },
+  "dependents": 0,
+  "updated": "2026-12-18T07:51:06.998Z",
+  "searchScore": 233.27675,
+  "package": {
+   "name": "@hackler/react-native-webview-plugin",
+   "keywords": [
+    "react-native",
+    "webview",
+    "hackle",
+    "bridge",
+    "ios",
+    "android"
+   ],
+   "version": "2.1.0",
+   "description": "Hackle WebView bridge for React Native",
+   "sanitized_name": "@hackler/react-native-webview-plugin",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "e76f8a8f-50bc-4af5-8947-9a3d70dc5ec0",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "platform@hackle.io",
+     "username": "hackler"
+    },
+    {
+     "email": "sungwoo.yeo@hackle.io",
+     "username": "sungwoo-hackle"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-11-13T07:25:34.268Z",
+   "links": {
+    "homepage": "https://hackle.io",
+    "npm": "https://www.npmjs.com/package/@hackler/react-native-webview-plugin"
+   }
+  },
+  "score": {
+   "final": 233.27675,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 782,
+   "weekly": 575
+  },
+  "dependents": 0,
+  "updated": "2026-12-18T18:31:15.233Z",
+  "searchScore": 228.82127,
+  "package": {
+   "name": "@balancy/bridge",
+   "keywords": [],
+   "version": "1.10.0",
+   "description": "Balancy WebView Bridge - Unity-like component system for HTML/JavaScript",
+   "sanitized_name": "@balancy/bridge",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "fd0bfb1b-7b03-40fb-a709-4f56e6034883",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "mark@balancy.co",
+     "username": "mark-balancy"
+    },
+    {
+     "email": "pavel@balancy.co",
+     "username": "pavelbalancy"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-11T18:27:14.784Z",
+   "links": {
+    "homepage": "https://github.com/balancy-liveops/plugin_cpp_typescript#readme",
+    "repository": "git+https://github.com/balancy-liveops/plugin_cpp_typescript.git",
+    "bugs": "https://github.com/balancy-liveops/plugin_cpp_typescript/issues",
+    "npm": "https://www.npmjs.com/package/@balancy/bridge"
+   }
+  },
+  "score": {
+   "final": 228.82127,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 788,
+   "weekly": 576
+  },
+  "dependents": 0,
+  "updated": "2026-12-20T21:51:29.930Z",
+  "searchScore": 226.29893,
+  "package": {
+   "name": "@auroraview/sdk",
+   "keywords": [
+    "auroraview",
+    "webview",
+    "dcc",
+    "ipc",
+    "bridge",
+    "tauri-like"
+   ],
+   "version": "0.5.17",
+   "description": "Framework-agnostic SDK for AuroraView WebView bridge",
+   "sanitized_name": "@auroraview/sdk",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "b9136b4e-239f-456b-abf7-8570e21b4535",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "hoolongvfx@gmail.com",
+     "username": "hallong"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-20T21:50:58.818Z",
+   "links": {
+    "homepage": "https://github.com/try-auroraview/auroraview-web-sdk#readme",
+    "repository": "git+https://github.com/try-auroraview/auroraview-web-sdk.git",
+    "bugs": "https://github.com/try-auroraview/auroraview-web-sdk/issues",
+    "npm": "https://www.npmjs.com/package/@auroraview/sdk"
+   }
+  },
+  "score": {
+   "final": 226.29893,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 58,
+   "weekly": 15
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T23:46:25.482Z",
+  "searchScore": 224.14972,
+  "package": {
+   "name": "@jswork/webview-bridge",
+   "keywords": [
+    "android",
+    "bridge",
+    "h5",
+    "ios",
+    "webview"
+   ],
+   "version": "1.0.2",
+   "description": "Webview bridge.",
+   "sanitized_name": "@jswork/webview-bridge",
+   "publisher": {
+    "email": "1290657123@qq.com",
+    "username": "afeiship"
+   },
+   "maintainers": [
+    {
+     "email": "1290657123@qq.com",
+     "username": "afeiship"
+    },
+    {
+     "email": "865116109@qq.com",
+     "username": "yujiao.luo"
+    }
+   ],
+   "license": "MIT",
+   "date": "2025-02-25T04:57:55.172Z",
+   "links": {
+    "homepage": "https://js.work",
+    "npm": "https://www.npmjs.com/package/@jswork/webview-bridge"
+   }
+  },
+  "score": {
+   "final": 224.14972,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 32332,
+   "weekly": 8085
+  },
+  "dependents": 0,
+  "updated": "2026-12-18T11:32:34.728Z",
+  "searchScore": 224.0288,
+  "package": {
+   "name": "@webview-bridge/react",
+   "keywords": [],
+   "version": "1.9.0",
+   "description": "Fully Type-Safe Integration for React Native WebView and Web",
+   "sanitized_name": "@webview-bridge/react",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "2c9f7954-e137-4f71-b4ea-ee19097cdb80",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "gron1gh1@gmail.com",
+     "username": "gronxb"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-11-11T05:08:10.543Z",
+   "links": {
+    "homepage": "https://github.com/gronxb/webview-bridge#readme",
+    "repository": "git+https://github.com/gronxb/webview-bridge.git",
+    "bugs": "https://github.com/gronxb/webview-bridge/issues",
+    "npm": "https://www.npmjs.com/package/@webview-bridge/react"
+   }
+  },
+  "score": {
+   "final": 224.0288,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 537,
+   "weekly": 330
+  },
+  "dependents": 0,
+  "updated": "2026-12-17T05:41:09.512Z",
+  "searchScore": 221.91351,
+  "package": {
+   "name": "bridgerte",
+   "keywords": [
+    "rich-text-editor",
+    "lexical",
+    "webview",
+    "react-native",
+    "flutter",
+    "h5"
+   ],
+   "version": "0.9.45",
+   "description": "Cross-platform rich text editor with WebView bridge support.",
+   "sanitized_name": "bridgerte",
+   "publisher": {
+    "email": "haozhi_hao1999@163.com",
+    "username": "haozhihao"
+   },
+   "maintainers": [
+    {
+     "email": "haozhi_hao1999@163.com",
+     "username": "haozhihao"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-07-09T03:45:44.613Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/bridgerte"
+   }
+  },
+  "score": {
+   "final": 221.91351,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 53676,
+   "weekly": 14273
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T10:31:25.281Z",
+  "searchScore": 218.81131,
+  "package": {
+   "name": "@webview-bridge/react-native",
+   "keywords": [],
+   "version": "1.9.0",
+   "description": "Fully Type-Safe Integration for React Native WebView and Web",
+   "sanitized_name": "@webview-bridge/react-native",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "9b74f945-38f5-43cc-8d6d-11b2212c682f",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "gron1gh1@gmail.com",
+     "username": "gronxb"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-11-11T05:06:43.493Z",
+   "links": {
+    "homepage": "https://github.com/gronxb/webview-bridge#readme",
+    "repository": "git+https://github.com/gronxb/webview-bridge.git",
+    "bugs": "https://github.com/gronxb/webview-bridge/issues",
+    "npm": "https://www.npmjs.com/package/@webview-bridge/react-native"
+   }
+  },
+  "score": {
+   "final": 218.81131,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 147,
+   "weekly": 76
+  },
+  "dependents": 0,
+  "updated": "2026-12-17T01:21:12.060Z",
+  "searchScore": 215.75513,
+  "package": {
+   "name": "wrc-bridge",
+   "keywords": [],
+   "version": "1.1.9",
+   "description": "webview-bridge",
+   "sanitized_name": "wrc-bridge",
+   "publisher": {
+    "email": "sander@stagnationlab.com",
+    "username": "sanderpensa"
+   },
+   "maintainers": [
+    {
+     "email": "sander@stagnationlab.com",
+     "username": "sanderpensa"
+    }
+   ],
+   "date": "2021-11-12T10:21:27.296Z",
+   "links": {
+    "npm": "https://www.npmjs.com/package/wrc-bridge"
+   }
+  },
+  "score": {
+   "final": 215.75513,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 5284,
+   "weekly": 3152
+  },
+  "dependents": 0,
+  "updated": "2026-12-21T18:39:22.960Z",
+  "searchScore": 214.82784,
+  "package": {
+   "name": "@prose-reader/react-native",
+   "keywords": [
+    "prose-reader",
+    "react-native",
+    "expo",
+    "webview",
+    "epub",
+    "ebook",
+    "reader"
+   ],
+   "version": "53.0.0",
+   "description": "Run prose in a React Native WebView: bridge the reader to your app, drive it from native code, and serve books with Expo.",
+   "sanitized_name": "@prose-reader/react-native",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "actor": {
+     "name": "mbret",
+     "type": "user",
+     "email": "bret.maxime@gmail.com"
+    },
+    "trustedPublisher": {
+     "oidcConfigId": "8554cd55-cd80-4254-b151-60e2bb32e3b4",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "bret.maxime@gmail.com",
+     "username": "mbret"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-21T18:38:51.725Z",
+   "links": {
+    "homepage": "https://doc.prose-reader.com/react-native/prose-reader-react-native",
+    "repository": "git+https://github.com/mbret/prose-reader.git",
+    "bugs": "https://github.com/mbret/prose-reader/issues",
+    "npm": "https://www.npmjs.com/package/@prose-reader/react-native"
+   }
+  },
+  "score": {
+   "final": 214.82784,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 47300,
+   "weekly": 26469
+  },
+  "dependents": "3",
+  "updated": "2026-12-22T10:35:35.069Z",
+  "searchScore": 204.40208,
+  "package": {
+   "name": "@tef-novum/webview-bridge",
+   "keywords": [],
+   "version": "5.4.0",
+   "description": "JavaScript library to access to native functionality. Requires a webview with a postMessage bridge.",
+   "sanitized_name": "@tef-novum/webview-bridge",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "actor": {
+     "name": "atabel",
+     "type": "user",
+     "email": "atabel87@gmail.com"
+    },
+    "trustedPublisher": {
+     "oidcConfigId": "oidc:c9763f09-6591-4d43-ad1b-1d90fe397032",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "pedro.ladaria@gmail.com",
+     "username": "pladaria"
+    },
+    {
+     "email": "atabel87@gmail.com",
+     "username": "atabel"
+    },
+    {
+     "email": "marcosluisdelgado@gmail.com",
+     "username": "jokepk"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-06-29T10:13:20.637Z",
+   "links": {
+    "homepage": "https://github.com/Telefonica/webview-bridge#readme",
+    "repository": "git+https://github.com/Telefonica/webview-bridge.git",
+    "bugs": "https://github.com/Telefonica/webview-bridge/issues",
+    "npm": "https://www.npmjs.com/package/@tef-novum/webview-bridge"
+   }
+  },
+  "score": {
+   "final": 204.40208,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 663,
+   "weekly": 472
+  },
+  "dependents": 0,
+  "updated": "2026-12-17T04:16:14.265Z",
+  "searchScore": 195.24287,
+  "package": {
+   "name": "@easyhooon/react-native-dari",
+   "keywords": [
+    "react-native",
+    "webview",
+    "bridge",
+    "inspector",
+    "debug",
+    "react-native-webview"
+   ],
+   "version": "0.2.0",
+   "description": "Capture react-native-webview bridge messages into the Dari Android and iOS SDKs",
+   "sanitized_name": "@easyhooon/react-native-dari",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "d503439e-4382-4cf8-8409-f4b17567d38f",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "mraz3068@gmail.com",
+     "username": "easyhooon"
+    }
+   ],
+   "license": "Apache-2.0",
+   "date": "2026-12-10T04:12:27.394Z",
+   "links": {
+    "homepage": "https://github.com/easyhooon/dari",
+    "repository": "git+https://github.com/easyhooon/dari.git",
+    "bugs": "https://github.com/easyhooon/dari/issues",
+    "npm": "https://www.npmjs.com/package/@easyhooon/react-native-dari"
+   }
+  },
+  "score": {
+   "final": 195.24287,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 541,
+   "weekly": 236
+  },
+  "dependents": 0,
+  "updated": "2026-12-18T05:16:09.521Z",
+  "searchScore": 194.21132,
+  "package": {
+   "name": "vtunnel-sdk",
+   "keywords": [
+    "vtunnel",
+    "vtunnelsdk",
+    "dtunnel",
+    "sdk",
+    "webview",
+    "android",
+    "vpn",
+    "custom-dns",
+    "dns",
+    "typescript",
+    "react"
+   ],
+   "version": "2.12.0",
+   "description": "JavaScript/TypeScript SDK for the VTunnel Android WebView bridge.",
+   "sanitized_name": "vtunnel-sdk",
+   "publisher": {
+    "email": "talkera@protonmail.com",
+    "approver": {
+     "name": "telks",
+     "email": "talkera@protonmail.com"
+    },
+    "username": "telks"
+   },
+   "maintainers": [
+    {
+     "email": "talkera@protonmail.com",
+     "username": "telks"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-11-27T05:02:13.807Z",
+   "links": {
+    "homepage": "https://github.com/TelksBr/VTunnelSDK#readme",
+    "repository": "git+https://github.com/TelksBr/VTunnelSDK.git",
+    "bugs": "https://github.com/TelksBr/VTunnelSDK/issues",
+    "npm": "https://www.npmjs.com/package/vtunnel-sdk"
+   }
+  },
+  "score": {
+   "final": 194.21132,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 235,
+   "weekly": 129
+  },
+  "dependents": 0,
+  "updated": "2026-12-19T09:06:08.684Z",
+  "searchScore": 189.15659,
+  "package": {
+   "name": "@aptre/bldr-saucer",
+   "keywords": [
+    "webview",
+    "saucer",
+    "native",
+    "bldr"
+   ],
+   "version": "0.4.4",
+   "description": "Native webview bridge for Bldr using Saucer",
+   "sanitized_name": "@aptre/bldr-saucer",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "oidc:f8f8aa55-1c86-44d5-bf80-ea8c44c2b0c1",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "christian@paral.in",
+     "username": "paralin"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-03-21T05:53:48.351Z",
+   "links": {
+    "homepage": "https://github.com/aperturerobotics/bldr-saucer#readme",
+    "repository": "git+https://github.com/aperturerobotics/bldr-saucer.git",
+    "bugs": "https://github.com/aperturerobotics/bldr-saucer/issues",
+    "npm": "https://www.npmjs.com/package/@aptre/bldr-saucer"
+   }
+  },
+  "score": {
+   "final": 189.15659,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ }
+]

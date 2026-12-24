@@ -1,0 +1,5874 @@
+[
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "felixrieseberg"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Show HN: Clippy – 90s UI for <em>local</em> <em>LLMs</em>"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://felixrieseberg.github.io/clippy/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_felixrieseberg",
+   "story_43905942",
+   "show_hn"
+  ],
+  "author": "felixrieseberg",
+  "children": [
+   43906143,
+   43906153,
+   43906210,
+   43906263,
+   43906300,
+   43906312,
+   43906361,
+   43906373,
+   43906392,
+   43906416,
+   43906542,
+   43906550,
+   43906574,
+   43906683,
+   43906708,
+   43906718,
+   43906729,
+   43906855,
+   43906946,
+   43906953,
+   43906983,
+   43907000,
+   43907069,
+   43907123,
+   43907146,
+   43907170,
+   43907199,
+   43907323,
+   43907342,
+   43907424,
+   43907452,
+   43907458,
+   43907518,
+   43907528,
+   43907536,
+   43907560,
+   43907710,
+   43908026,
+   43908030,
+   43908102,
+   43908135,
+   43908155,
+   43908203,
+   43908343,
+   43908420,
+   43908507,
+   43908529,
+   43908541,
+   43908576,
+   43908722,
+   43908876,
+   43908977,
+   43908988,
+   43909042,
+   43909093,
+   43909141,
+   43909450,
+   43909655,
+   43909692,
+   43909862,
+   43910171,
+   43910176,
+   43910449,
+   43910455,
+   43910635,
+   43910650,
+   43910799,
+   43910806,
+   43911109,
+   43911122,
+   43911347,
+   43911385,
+   43911579,
+   43911782,
+   43911870,
+   43911889,
+   43912142,
+   43912451,
+   43912462,
+   43912495,
+   43912541,
+   43912562,
+   43912613,
+   43912661,
+   43912673,
+   43912739,
+   43912840,
+   43912932,
+   43913033,
+   43913393,
+   43913527,
+   43913562,
+   43913564,
+   43913892,
+   43913920,
+   43913964,
+   43913982,
+   43914250,
+   43914944,
+   43916591,
+   43927905,
+   43933750,
+   43934232,
+   43952943
+  ],
+  "created_at": "2025-05-06T15:02:22Z",
+  "created_at_i": 1746543742,
+  "num_comments": 275,
+  "objectID": "43905942",
+  "points": 1122,
+  "story_id": 43905942,
+  "title": "Show HN: Clippy – 90s UI for local LLMs",
+  "updated_at": "2026-10-31T16:00:38Z",
+  "url": "https://felixrieseberg.github.io/clippy/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "JohnTheNerd"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Building a fully <em>local</em> <em>LLM</em> voice assistant to control my smart home"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "https://johnthenerd.com/blog/<em>local</em>-<em>llm</em>-assistant/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_JohnTheNerd",
+   "story_38985152"
+  ],
+  "author": "JohnTheNerd",
+  "children": [
+   38985479,
+   38985571,
+   38985780,
+   38985942,
+   38985954,
+   38985981,
+   38986027,
+   38986035,
+   38986114,
+   38986115,
+   38986340,
+   38986383,
+   38986628,
+   38986684,
+   38986694,
+   38986722,
+   38986767,
+   38987401,
+   38987622,
+   38987732,
+   38987815,
+   38988148,
+   38988292,
+   38988350,
+   38988713,
+   38988985,
+   38989318,
+   38989431,
+   38989482,
+   38991525,
+   38991608,
+   38992746,
+   38999349,
+   39021093
+  ],
+  "created_at": "2024-01-13T22:12:10Z",
+  "created_at_i": 1705183930,
+  "num_comments": 186,
+  "objectID": "38985152",
+  "points": 699,
+  "story_id": 38985152,
+  "title": "Building a fully local LLM voice assistant to control my smart home",
+  "updated_at": "2026-05-24T15:16:47Z",
+  "url": "https://johnthenerd.com/blog/local-llm-assistant/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "Zetaphor"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "The <em>local</em> <em>LLM</em> ecosystem doesn’t need Ollama"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://sleepingrobots.com/dreams/stop-using-ollama/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_Zetaphor",
+   "story_47788385"
+  ],
+  "author": "Zetaphor",
+  "children": [
+   47788389,
+   47788835,
+   47789319,
+   47789322,
+   47789339,
+   47789350,
+   47789364,
+   47789393,
+   47789429,
+   47789458,
+   47789481,
+   47789485,
+   47789569,
+   47789605,
+   47789671,
+   47789772,
+   47789778,
+   47789803,
+   47789845,
+   47789850,
+   47789880,
+   47789888,
+   47789892,
+   47789906,
+   47789908,
+   47789933,
+   47789947,
+   47789952,
+   47789986,
+   47790024,
+   47790084,
+   47790122,
+   47790153,
+   47790159,
+   47790196,
+   47790220,
+   47790222,
+   47790246,
+   47790262,
+   47790296,
+   47790298,
+   47790313,
+   47790364,
+   47790388,
+   47790395,
+   47790404,
+   47790406,
+   47790407,
+   47790426,
+   47790442,
+   47790451,
+   47790475,
+   47790515,
+   47790549,
+   47790552,
+   47790617,
+   47791013,
+   47791961,
+   47792090,
+   47792317,
+   47793015,
+   47797173,
+   47797269,
+   47802664,
+   47802823,
+   47803398,
+   47924866,
+   47929600
+  ],
+  "created_at": "2026-04-16T03:35:11Z",
+  "created_at_i": 1776310511,
+  "num_comments": 207,
+  "objectID": "47788385",
+  "points": 648,
+  "story_id": 47788385,
+  "title": "The local LLM ecosystem doesn’t need Ollama",
+  "updated_at": "2026-12-13T16:12:52Z",
+  "url": "https://sleepingrobots.com/dreams/stop-using-ollama/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "AbuAssar"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Lemonade by AMD: a fast and open source <em>local</em> <em>LLM</em> server using GPU and NPU"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://lemonade-server.ai"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_AbuAssar",
+   "story_47612724"
+  ],
+  "author": "AbuAssar",
+  "children": [
+   47613572,
+   47613611,
+   47613616,
+   47613702,
+   47613741,
+   47613744,
+   47613747,
+   47613847,
+   47613875,
+   47613915,
+   47613943,
+   47613962,
+   47613997,
+   47614043,
+   47614131,
+   47614888,
+   47614904,
+   47615216,
+   47615249,
+   47615304,
+   47615506,
+   47615527,
+   47617223,
+   47617374,
+   47617455,
+   47617466,
+   47617657,
+   47617845,
+   47618463,
+   47618566,
+   47619871,
+   47619878,
+   47620612,
+   47620770,
+   47621874,
+   47621900,
+   47623645,
+   47624008,
+   47638027,
+   47762971
+  ],
+  "created_at": "2026-04-02T11:04:51Z",
+  "created_at_i": 1775127891,
+  "num_comments": 111,
+  "objectID": "47612724",
+  "points": 572,
+  "story_id": 47612724,
+  "title": "Lemonade by AMD: a fast and open source local LLM server using GPU and NPU",
+  "updated_at": "2026-09-27T09:54:46Z",
+  "url": "https://lemonade-server.ai"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "kgwgk"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Llama.vim – <em>Local</em> <em>LLM</em>-assisted text completion"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://github.com/ggml-org/llama.vim"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_kgwgk",
+   "story_42806328"
+  ],
+  "author": "kgwgk",
+  "children": [
+   42806483,
+   42806507,
+   42806527,
+   42806546,
+   42806594,
+   42806830,
+   42807114,
+   42807156,
+   42807189,
+   42807230,
+   42807538,
+   42807877,
+   42807946,
+   42808640,
+   42808657,
+   42808901,
+   42808918,
+   42809800,
+   42810023,
+   42810842,
+   42811289,
+   42811378,
+   42854319
+  ],
+  "created_at": "2025-01-23T18:06:42Z",
+  "created_at_i": 1737655602,
+  "num_comments": 108,
+  "objectID": "42806328",
+  "points": 530,
+  "story_id": 42806328,
+  "title": "Llama.vim – Local LLM-assisted text completion",
+  "updated_at": "2026-09-27T19:58:03Z",
+  "url": "https://github.com/ggml-org/llama.vim"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "mpweiher"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "<em>Local</em> <em>LLM</em> development is here?"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "https://blog.klabbet.com/2026/12/07/<em>local</em>-<em>llm</em>-development-is-here/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_mpweiher",
+   "story_50806994"
+  ],
+  "author": "mpweiher",
+  "children": [
+   50807240,
+   50807242,
+   50807249,
+   50807252,
+   50807258,
+   50807260,
+   50807266,
+   50807269,
+   50807275,
+   50807282,
+   50807287,
+   50807294,
+   50807306,
+   50807310,
+   50807372,
+   50807384,
+   50807386,
+   50807412,
+   50807417,
+   50807424,
+   50807446,
+   50807459,
+   50807472,
+   50807488,
+   50807533,
+   50807544,
+   50807554,
+   50807562,
+   50807564,
+   50807590,
+   50807611,
+   50807664,
+   50807699,
+   50807806,
+   50807881,
+   50808491,
+   50808576,
+   50809490,
+   50809685,
+   50810085,
+   50810460,
+   50812559,
+   50812855,
+   50812915,
+   50813148,
+   50813167,
+   50813315,
+   50813525,
+   50813907,
+   50814102,
+   50814374,
+   50814416,
+   50814510,
+   50814822,
+   50814856,
+   50815066,
+   50815343,
+   50815531,
+   50815574,
+   50815632,
+   50815649,
+   50815674,
+   50815898,
+   50816221,
+   50816270,
+   50816484,
+   50816560,
+   50816983,
+   50817147,
+   50817192,
+   50817296,
+   50817376,
+   50817378,
+   50817450,
+   50817599,
+   50818020,
+   50818292,
+   50818402,
+   50818406,
+   50818427,
+   50818620,
+   50818629,
+   50818645,
+   50818987,
+   50819222,
+   50819270,
+   50819683,
+   50820141,
+   50820183,
+   50820240,
+   50820542,
+   50820584,
+   50820905,
+   50821004,
+   50821091,
+   50821406,
+   50821496,
+   50821670,
+   50821982,
+   50822054,
+   50822181,
+   50822388,
+   50822411,
+   50822796,
+   50822876,
+   50823287,
+   50823385,
+   50823531,
+   50823696,
+   50825883,
+   50826128,
+   50827402,
+   50828272,
+   50832141,
+   50839012,
+   50839023,
+   50845654,
+   50865139,
+   50880774
+  ],
+  "created_at": "2026-12-08T11:43:29Z",
+  "created_at_i": 1796730209,
+  "num_comments": 431,
+  "objectID": "50806994",
+  "points": 516,
+  "story_id": 50806994,
+  "title": "Local LLM development is here?",
+  "updated_at": "2026-12-22T17:41:49Z",
+  "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "felineflock"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Why your <em>local</em> <em>LLM</em> feels dumber than it is"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "https://forum.level1techs.com/t/why-your-<em>local</em>-<em>llm</em>-feels-dumber-than-it-is/253917"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_felineflock",
+   "story_49402232"
+  ],
+  "author": "felineflock",
+  "children": [
+   49403412,
+   49403502,
+   49404004,
+   49404221,
+   49404557,
+   49404821,
+   49404934,
+   49405060,
+   49405215,
+   49405240,
+   49405326,
+   49405385,
+   49405481,
+   49405490,
+   49405590,
+   49405761,
+   49405853,
+   49405971,
+   49406087,
+   49406227,
+   49406396,
+   49406454,
+   49406476,
+   49406517,
+   49406612,
+   49406643,
+   49406678,
+   49406955,
+   49407454,
+   49407598,
+   49407638,
+   49407674,
+   49407801,
+   49407881,
+   49407892,
+   49407916,
+   49407986,
+   49408041,
+   49408205,
+   49408322,
+   49408373,
+   49408575,
+   49408994,
+   49410526,
+   49411222,
+   49414932,
+   49423863
+  ],
+  "created_at": "2026-08-22T18:14:16Z",
+  "created_at_i": 1787422456,
+  "num_comments": 207,
+  "objectID": "49402232",
+  "points": 511,
+  "story_id": 49402232,
+  "title": "Why your local LLM feels dumber than it is",
+  "updated_at": "2026-12-21T00:29:56Z",
+  "url": "https://forum.level1techs.com/t/why-your-local-llm-feels-dumber-than-it-is/253917"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "victormustar"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "LM Studio – Discover, download, and run <em>local</em> <em>LLMs</em>"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://lmstudio.ai/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_victormustar",
+   "story_38377072"
+  ],
+  "author": "victormustar",
+  "children": [
+   38377476,
+   38377579,
+   38377749,
+   38377827,
+   38377832,
+   38377951,
+   38377957,
+   38378126,
+   38378372,
+   38378404,
+   38378432,
+   38378497,
+   38378543,
+   38378648,
+   38378672,
+   38379118,
+   38380322,
+   38380517,
+   38380543,
+   38380862,
+   38381127,
+   38381668,
+   38381827,
+   38381997,
+   38382452,
+   38382896,
+   38384039,
+   38384905,
+   38385519,
+   38386054,
+   38386093,
+   38386937,
+   38397344,
+   38470333
+  ],
+  "created_at": "2023-11-22T09:38:46Z",
+  "created_at_i": 1700645926,
+  "num_comments": 148,
+  "objectID": "38377072",
+  "points": 461,
+  "story_id": 38377072,
+  "title": "LM Studio – Discover, download, and run local LLMs",
+  "updated_at": "2026-03-28T23:54:14Z",
+  "url": "https://lmstudio.ai/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "codelion"
+   },
+   "story_text": {
+    "fullyHighlighted": false,
+    "matchLevel": "partial",
+    "matchedWords": [
+     "local"
+    ],
+    "value": "I built AutoThink, a technique that makes <em>local</em> LLMs reason more efficiently by adaptively allocating computational resources based on query complexity.<p>The core idea: instead of giving every query the same &quot;thinking time,&quot; classify queries as HIGH or LOW complexity and allocate thinking tokens accordingly. Complex reasoning gets 70-90% of tokens, simple queries get 20-40%.<p>I also implemented steering vectors derived from Pivotal Token Search (originally from Microsoft's Phi-4 paper) that guide the model's reasoning patterns during generation. These vectors encourage behaviors like numerical accuracy, self-correction, and thorough exploration.<p>Results on DeepSeek-R1-Distill-Qwen-1.5B:<p>- GPQA-Diamond: 31.06% vs 21.72% baseline (+43% relative improvement)<p>- MMLU-Pro: 26.38% vs 25.58% baseline<p>- Uses fewer tokens than baseline approaches<p>Works with any <em>local</em> reasoning model - DeepSeek, Qwen, custom fine-tuned models. No API dependencies.<p>The technique builds on two things I developed: an adaptive classification framework that can learn new complexity categories without retraining, and an open source implementation of Pivotal Token Search.<p>Technical paper: <a href=\"https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5253327\" rel=\"nofollow\">https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5253327</a><p>Code and examples: <a href=\"https://github.com/codelion/optillm/tree/main/optillm/autothink\">https://github.com/codelion/optillm/tree/main/optillm/autoth...</a><p>PTS implementation: <a href=\"https://github.com/codelion/pts\">https://github.com/codelion/pts</a><p>I'm curious about your thoughts on adaptive resource allocation for AI reasoning. Have you tried similar approaches with your <em>local</em> models?"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Show HN: AutoThink – Boosts <em>local</em> <em>LLM</em> performance with adaptive reasoning"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_codelion",
+   "story_44112326",
+   "show_hn"
+  ],
+  "author": "codelion",
+  "children": [
+   44112333,
+   44112478,
+   44112490,
+   44112574,
+   44112652,
+   44112688,
+   44112728,
+   44112884,
+   44112897,
+   44113157,
+   44113283,
+   44113384,
+   44113551,
+   44114265,
+   44114284,
+   44114458,
+   44114719,
+   44115367,
+   44115504,
+   44117128,
+   44117358,
+   44120047,
+   44154695
+  ],
+  "created_at": "2025-05-28T02:39:11Z",
+  "created_at_i": 1748399951,
+  "num_comments": 68,
+  "objectID": "44112326",
+  "points": 397,
+  "story_id": 44112326,
+  "story_text": "I built AutoThink, a technique that makes local LLMs reason more efficiently by adaptively allocating computational resources based on query complexity.<p>The core idea: instead of giving every query the same &quot;thinking time,&quot; classify queries as HIGH or LOW complexity and allocate thinking tokens accordingly. Complex reasoning gets 70-90% of tokens, simple queries get 20-40%.<p>I also implemented steering vectors derived from Pivotal Token Search (originally from Microsoft&#x27;s Phi-4 paper) that guide the model&#x27;s reasoning patterns during generation. These vectors encourage behaviors like numerical accuracy, self-correction, and thorough exploration.<p>Results on DeepSeek-R1-Distill-Qwen-1.5B:<p>- GPQA-Diamond: 31.06% vs 21.72% baseline (+43% relative improvement)<p>- MMLU-Pro: 26.38% vs 25.58% baseline<p>- Uses fewer tokens than baseline approaches<p>Works with any local reasoning model - DeepSeek, Qwen, custom fine-tuned models. No API dependencies.<p>The technique builds on two things I developed: an adaptive classification framework that can learn new complexity categories without retraining, and an open source implementation of Pivotal Token Search.<p>Technical paper: <a href=\"https:&#x2F;&#x2F;papers.ssrn.com&#x2F;sol3&#x2F;papers.cfm?abstract_id=5253327\" rel=\"nofollow\">https:&#x2F;&#x2F;papers.ssrn.com&#x2F;sol3&#x2F;papers.cfm?abstract_id=5253327</a><p>Code and examples: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;codelion&#x2F;optillm&#x2F;tree&#x2F;main&#x2F;optillm&#x2F;autothink\">https:&#x2F;&#x2F;github.com&#x2F;codelion&#x2F;optillm&#x2F;tree&#x2F;main&#x2F;optillm&#x2F;autoth...</a><p>PTS implementation: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;codelion&#x2F;pts\">https:&#x2F;&#x2F;github.com&#x2F;codelion&#x2F;pts</a><p>I&#x27;m curious about your thoughts on adaptive resource allocation for AI reasoning. Have you tried similar approaches with your local models?",
+  "title": "Show HN: AutoThink – Boosts local LLM performance with adaptive reasoning",
+  "updated_at": "2026-03-11T21:11:51Z"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "frontsideair"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Experimenting with <em>Local</em> <em>LLMs</em> on macOS"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "https://blog.6nok.org/experimenting-with-<em>local</em>-<em>llms</em>-on-macos/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_frontsideair",
+   "story_45168953"
+  ],
+  "author": "frontsideair",
+  "children": [
+   45169054,
+   45169464,
+   45169529,
+   45169575,
+   45169698,
+   45169752,
+   45169834,
+   45170261,
+   45170627,
+   45170740,
+   45170870,
+   45171086,
+   45171091,
+   45171606,
+   45171721,
+   45171826,
+   45171881,
+   45172631,
+   45173288,
+   45173418,
+   45173555,
+   45173606,
+   45173769,
+   45173794,
+   45173974,
+   45173992,
+   45174005,
+   45174459,
+   45176175,
+   45177444,
+   45177645,
+   45179571,
+   45182474,
+   45184866
+  ],
+  "created_at": "2025-09-08T14:43:17Z",
+  "created_at_i": 1757342597,
+  "num_comments": 262,
+  "objectID": "45168953",
+  "points": 388,
+  "story_id": 45168953,
+  "title": "Experimenting with Local LLMs on macOS",
+  "updated_at": "2026-08-14T11:50:52Z",
+  "url": "https://blog.6nok.org/experimenting-with-local-llms-on-macos/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "matthiaswh"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Ensu – Ente’s <em>Local</em> <em>LLM</em> app"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://ente.com/blog/ensu/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_matthiaswh",
+   "story_47516650"
+  ],
+  "author": "matthiaswh",
+  "children": [
+   47517096,
+   47517103,
+   47517303,
+   47517416,
+   47517446,
+   47517482,
+   47517560,
+   47517589,
+   47517601,
+   47517646,
+   47517651,
+   47517680,
+   47517697,
+   47517708,
+   47517750,
+   47517761,
+   47517877,
+   47517981,
+   47517983,
+   47518058,
+   47518172,
+   47518198,
+   47518388,
+   47518443,
+   47518538,
+   47518914,
+   47518995,
+   47519133,
+   47519259,
+   47519325,
+   47519331,
+   47519348,
+   47519359,
+   47519535,
+   47519584,
+   47519685,
+   47519693,
+   47520004,
+   47520231,
+   47520238,
+   47520556,
+   47520600,
+   47520623,
+   47520680,
+   47520942,
+   47520989,
+   47522037,
+   47525821,
+   47525842,
+   47525982,
+   47526132,
+   47526496,
+   47526609,
+   47528261,
+   47550675
+  ],
+  "created_at": "2026-03-25T12:49:14Z",
+  "created_at_i": 1774442954,
+  "num_comments": 178,
+  "objectID": "47516650",
+  "points": 361,
+  "story_id": 47516650,
+  "title": "Ensu – Ente’s Local LLM app",
+  "updated_at": "2026-05-11T04:43:11Z",
+  "url": "https://ente.com/blog/ensu/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "albinstman"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Show HN: <em>Llm</em>speed – feel how fast a <em>local</em> <em>LLM</em> runs before you buy the hardware"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "partial",
+    "matchedWords": [
+     "llm"
+    ],
+    "value": "https://<em>llm</em>speed.dev/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_albinstman",
+   "story_50127979",
+   "show_hn"
+  ],
+  "author": "albinstman",
+  "children": [
+   50128364,
+   50128529,
+   50128532,
+   50128569,
+   50128655,
+   50128720,
+   50128804,
+   50128820,
+   50128915,
+   50128971,
+   50128999,
+   50129032,
+   50129157,
+   50129353,
+   50129556,
+   50129785,
+   50130270,
+   50130351,
+   50130708,
+   50130737,
+   50130918,
+   50130953,
+   50131127,
+   50131166,
+   50131201,
+   50131244,
+   50131514,
+   50131684,
+   50131687,
+   50131733,
+   50131938,
+   50131956,
+   50132180,
+   50132286,
+   50133214,
+   50134536,
+   50134555,
+   50134592,
+   50134730,
+   50134796,
+   50134963,
+   50134971,
+   50136047,
+   50136321,
+   50136381,
+   50136463,
+   50137941,
+   50138723,
+   50138724,
+   50138828,
+   50138890,
+   50140138,
+   50140351,
+   50140699,
+   50145455,
+   50152824,
+   50160441,
+   50181661
+  ],
+  "created_at": "2026-10-17T04:36:53Z",
+  "created_at_i": 1792211813,
+  "num_comments": 86,
+  "objectID": "50127979",
+  "points": 331,
+  "story_id": 50127979,
+  "title": "Show HN: Llmspeed – feel how fast a local LLM runs before you buy the hardware",
+  "updated_at": "2026-11-27T23:35:35Z",
+  "url": "https://llmspeed.dev/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "EvanHahn"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "<em>Local</em> <em>LLMs</em> versus offline Wikipedia"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "https://evanhahn.com/<em>local</em>-<em>llms</em>-versus-offline-wikipedia/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_EvanHahn",
+   "story_44617078"
+  ],
+  "author": "EvanHahn",
+  "children": [
+   44617178,
+   44619075,
+   44619172,
+   44619248,
+   44619317,
+   44619782,
+   44619874,
+   44619888,
+   44620113,
+   44620121,
+   44620470,
+   44620703,
+   44620888,
+   44620893,
+   44621067,
+   44621075,
+   44621271,
+   44621276,
+   44621628,
+   44622484,
+   44622534,
+   44622706,
+   44622921,
+   44623708,
+   44625986,
+   44626281,
+   44626327,
+   44627036,
+   44627474,
+   44628223,
+   44628358,
+   44633364
+  ],
+  "created_at": "2025-07-19T16:49:02Z",
+  "created_at_i": 1752943742,
+  "num_comments": 197,
+  "objectID": "44617078",
+  "points": 308,
+  "story_id": 44617078,
+  "title": "Local LLMs versus offline Wikipedia",
+  "updated_at": "2026-08-21T05:24:46Z",
+  "url": "https://evanhahn.com/local-llms-versus-offline-wikipedia/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "andyyyy64"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Show HN: Find the best <em>local</em> <em>LLM</em> for your hardware, ranked by benchmarks"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://github.com/Andyyyy64/whichllm"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_andyyyy64",
+   "story_48146369",
+   "show_hn"
+  ],
+  "author": "andyyyy64",
+  "children": [
+   48146857,
+   48146965,
+   48146997,
+   48147035,
+   48147040,
+   48147087,
+   48147095,
+   48147157,
+   48147170,
+   48147202,
+   48147380,
+   48147870,
+   48147879,
+   48147912,
+   48147931,
+   48147959,
+   48147962,
+   48147997,
+   48148048,
+   48148202,
+   48148276,
+   48148377,
+   48148510,
+   48148561,
+   48148570,
+   48148572,
+   48148730,
+   48149100,
+   48149173,
+   48149410,
+   48149431,
+   48149484,
+   48149668,
+   48150004,
+   48150060,
+   48150249,
+   48234083
+  ],
+  "created_at": "2026-05-15T09:19:24Z",
+  "created_at_i": 1778836764,
+  "num_comments": 68,
+  "objectID": "48146369",
+  "points": 283,
+  "story_id": 48146369,
+  "title": "Show HN: Find the best local LLM for your hardware, ranked by benchmarks",
+  "updated_at": "2026-11-18T03:50:49Z",
+  "url": "https://github.com/Andyyyy64/whichllm"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "ingve"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Raspberry Pi's New AI Hat Adds 8GB of RAM for <em>Local</em> <em>LLMs</em>"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://www.jeffgeerling.com/blog/2026/raspberry-pi-ai-hat-2/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_ingve",
+   "story_46629682"
+  ],
+  "author": "ingve",
+  "children": [
+   46629891,
+   46629905,
+   46629949,
+   46629968,
+   46629975,
+   46629987,
+   46630000,
+   46630034,
+   46630123,
+   46630207,
+   46630247,
+   46630326,
+   46630436,
+   46630450,
+   46630473,
+   46630562,
+   46630575,
+   46630699,
+   46630910,
+   46630937,
+   46631033,
+   46631068,
+   46631115,
+   46631136,
+   46631170,
+   46631230,
+   46631265,
+   46632338,
+   46632354,
+   46632717,
+   46632766,
+   46633016,
+   46633046,
+   46633106,
+   46633494,
+   46633644,
+   46635570,
+   46635638,
+   46636593,
+   46636595,
+   46637042,
+   46637103,
+   46637678,
+   46641924,
+   46659205
+  ],
+  "created_at": "2026-01-15T08:23:02Z",
+  "created_at_i": 1768465382,
+  "num_comments": 209,
+  "objectID": "46629682",
+  "points": 256,
+  "story_id": 46629682,
+  "title": "Raspberry Pi's New AI Hat Adds 8GB of RAM for Local LLMs",
+  "updated_at": "2026-03-26T18:56:21Z",
+  "url": "https://www.jeffgeerling.com/blog/2026/raspberry-pi-ai-hat-2/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "fdb"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "LM Studio 0.3 – Discover, download, and run <em>local</em> <em>LLMs</em>"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://lmstudio.ai/blog/lmstudio-v0.3.0"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_fdb",
+   "story_41323042"
+  ],
+  "author": "fdb",
+  "children": [
+   41325540,
+   41335876,
+   41336056,
+   41336185,
+   41336307,
+   41336413,
+   41336458,
+   41336575,
+   41336631,
+   41336699,
+   41336710,
+   41337438,
+   41337944,
+   41337976,
+   41337978,
+   41338076,
+   41338643,
+   41339408,
+   41339435,
+   41340640,
+   41341173,
+   41342694
+  ],
+  "created_at": "2024-08-22T18:22:14Z",
+  "created_at_i": 1724350934,
+  "num_comments": 66,
+  "objectID": "41323042",
+  "points": 241,
+  "story_id": 41323042,
+  "title": "LM Studio 0.3 – Discover, download, and run local LLMs",
+  "updated_at": "2025-06-25T15:57:55Z",
+  "url": "https://lmstudio.ai/blog/lmstudio-v0.3.0"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "yarapavan"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "The Coming of <em>Local</em> <em>LLMs</em>"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "https://nickarner.com/notes/the-coming-of-<em>local</em>-<em>llms</em>-march-23-2023/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_yarapavan",
+   "story_35526401"
+  ],
+  "author": "yarapavan",
+  "children": [
+   35526508,
+   35526787,
+   35526961,
+   35526980,
+   35527014,
+   35527068,
+   35527086,
+   35527111,
+   35527113,
+   35527179,
+   35527189,
+   35527346,
+   35527350,
+   35527398,
+   35527437,
+   35527439,
+   35527448,
+   35527512,
+   35527628,
+   35527675,
+   35527692,
+   35527804,
+   35528044,
+   35528316,
+   35528432,
+   35528495,
+   35528666,
+   35528704,
+   35529112,
+   35529719,
+   35542043
+  ],
+  "created_at": "2023-04-11T15:21:08Z",
+  "created_at_i": 1681226468,
+  "num_comments": 204,
+  "objectID": "35526401",
+  "points": 235,
+  "story_id": 35526401,
+  "title": "The Coming of Local LLMs",
+  "updated_at": "2024-10-22T17:14:03Z",
+  "url": "https://nickarner.com/notes/the-coming-of-local-llms-march-23-2023/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "nawazgafar"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Llama-Scan: Convert PDFs to Text W <em>Local</em> <em>LLMs</em>"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://github.com/ngafar/llama-scan"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_nawazgafar",
+   "story_44935169"
+  ],
+  "author": "nawazgafar",
+  "children": [
+   44935546,
+   44935656,
+   44935705,
+   44935758,
+   44935851,
+   44935870,
+   44935872,
+   44935914,
+   44935949,
+   44936013,
+   44936026,
+   44936066,
+   44936126,
+   44936141,
+   44936402,
+   44936754,
+   44936760,
+   44936851,
+   44936870,
+   44936918,
+   44937078,
+   44937771,
+   44937954,
+   44938027,
+   44938782,
+   44938990,
+   44939487,
+   44939858,
+   44944383
+  ],
+  "created_at": "2025-08-17T21:40:47Z",
+  "created_at_i": 1755466847,
+  "num_comments": 83,
+  "objectID": "44935169",
+  "points": 221,
+  "story_id": 44935169,
+  "title": "Llama-Scan: Convert PDFs to Text W Local LLMs",
+  "updated_at": "2026-03-05T22:30:19Z",
+  "url": "https://github.com/ngafar/llama-scan"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "dev-experiments"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Good results fine tuning a <em>local</em> <em>LLM</em> like Qwen 3:0.6B to categorize questions"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "https://www.teachmecoolstuff.com/viewarticle/fine-tuning-a-<em>local</em>-<em>llm</em>-to-categorize-questions"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_dev-experiments",
+   "story_48623434"
+  ],
+  "author": "dev-experiments",
+  "children": [
+   48624514,
+   48624699,
+   48625008,
+   48625118,
+   48625484,
+   48625512,
+   48625755,
+   48625906,
+   48625909,
+   48625976,
+   48626000,
+   48626081,
+   48626359,
+   48626683,
+   48626978,
+   48627250,
+   48627324,
+   48629747,
+   48630902,
+   48631740,
+   48641385
+  ],
+  "created_at": "2026-06-21T22:55:23Z",
+  "created_at_i": 1782082523,
+  "num_comments": 49,
+  "objectID": "48623434",
+  "points": 215,
+  "story_id": 48623434,
+  "title": "Good results fine tuning a local LLM like Qwen 3:0.6B to categorize questions",
+  "updated_at": "2026-07-27T18:03:18Z",
+  "url": "https://www.teachmecoolstuff.com/viewarticle/fine-tuning-a-local-llm-to-categorize-questions"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "irsagent"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Dot – A standalone open source app meant for easy use of <em>local</em> <em>LLMs</em> and RAG"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://github.com/alexpinel/Dot"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_irsagent",
+   "story_39957081"
+  ],
+  "author": "irsagent",
+  "children": [
+   39959279,
+   39959318,
+   39959426,
+   39960209,
+   39960219,
+   39960400,
+   39961231,
+   39961524,
+   39961908,
+   39962707,
+   39978282
+  ],
+  "created_at": "2024-04-07T00:41:13Z",
+  "created_at_i": 1712450473,
+  "num_comments": 42,
+  "objectID": "39957081",
+  "points": 185,
+  "story_id": 39957081,
+  "title": "Dot – A standalone open source app meant for easy use of local LLMs and RAG",
+  "updated_at": "2025-03-06T02:36:36Z",
+  "url": "https://github.com/alexpinel/Dot"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "jakozaur"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "The security paradox of <em>local</em> <em>LLMs</em>"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "https://quesma.com/blog/<em>local</em>-<em>llms</em>-security-paradox/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_jakozaur",
+   "story_45668264"
+  ],
+  "author": "jakozaur",
+  "children": [
+   45669850,
+   45669964,
+   45670263,
+   45670400,
+   45670559,
+   45670626,
+   45670650,
+   45670967,
+   45671047,
+   45671196,
+   45671355,
+   45671397,
+   45671417,
+   45671724,
+   45672214,
+   45672413,
+   45672450,
+   45673195,
+   45673322,
+   45673680,
+   45673783,
+   45673911,
+   45674000,
+   45674039,
+   45674182,
+   45674236,
+   45677941,
+   45680248,
+   45680999
+  ],
+  "created_at": "2025-10-22T12:48:01Z",
+  "created_at_i": 1761137281,
+  "num_comments": 87,
+  "objectID": "45668264",
+  "points": 160,
+  "story_id": 45668264,
+  "title": "The security paradox of local LLMs",
+  "updated_at": "2026-10-03T12:15:21Z",
+  "url": "https://quesma.com/blog/local-llms-security-paradox/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "rexec"
+   },
+   "story_text": {
+    "fullyHighlighted": false,
+    "matchLevel": "partial",
+    "matchedWords": [
+     "local"
+    ],
+    "value": "This lets you talk to <em>local</em> LLMs in Apple Notes. I saw Obsidian Ollama (<a href=\"https://github.com/hinterdupfinger/obsidian-ollama\">https://github.com/hinterdupfinger/obsidian-ollama</a>) and thought it was handy, but I'm too lazy to migrate away from the Apple ecosystem, so I quickly hacked this together. I tend to use Notes as a scratchpad for prompts, so it's nice to do some quick inference without leaving the app.<p>Notes doesn't really support plugins so I'm using the macOS accessibility API for reading selections and then stream responses using the clipboard (not ideal but it works)."
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Show HN: NotesOllama – I added <em>local</em> <em>LLM</em> support to Apple Notes (through Ollama)"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://smallest.app/notesollama/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_rexec",
+   "story_39456113",
+   "show_hn"
+  ],
+  "author": "rexec",
+  "children": [
+   39456483,
+   39456645,
+   39456735,
+   39457233,
+   39457250,
+   39457682,
+   39459342,
+   39459478,
+   39461087,
+   39461728,
+   39461970,
+   39462205,
+   39463147,
+   39463195,
+   39463875,
+   39465785,
+   39499086
+  ],
+  "created_at": "2024-02-21T16:46:19Z",
+  "created_at_i": 1708533979,
+  "num_comments": 31,
+  "objectID": "39456113",
+  "points": 156,
+  "story_id": 39456113,
+  "story_text": "This lets you talk to local LLMs in Apple Notes. I saw Obsidian Ollama (<a href=\"https:&#x2F;&#x2F;github.com&#x2F;hinterdupfinger&#x2F;obsidian-ollama\">https:&#x2F;&#x2F;github.com&#x2F;hinterdupfinger&#x2F;obsidian-ollama</a>) and thought it was handy, but I&#x27;m too lazy to migrate away from the Apple ecosystem, so I quickly hacked this together. I tend to use Notes as a scratchpad for prompts, so it&#x27;s nice to do some quick inference without leaving the app.<p>Notes doesn&#x27;t really support plugins so I&#x27;m using the macOS accessibility API for reading selections and then stream responses using the clipboard (not ideal but it works).",
+  "title": "Show HN: NotesOllama – I added local LLM support to Apple Notes (through Ollama)",
+  "updated_at": "2025-06-26T19:05:00Z",
+  "url": "https://smallest.app/notesollama/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "zdw"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Everything I've learned so far about running <em>local</em> <em>LLMs</em>"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://nullprogram.com/blog/2024/11/10/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_zdw",
+   "story_42100560"
+  ],
+  "author": "zdw",
+  "children": [
+   42100935,
+   42100962,
+   42101074,
+   42101077,
+   42101081,
+   42101108,
+   42101134,
+   42101148,
+   42101227,
+   42101389,
+   42101418,
+   42101466,
+   42101765,
+   42102941,
+   42123127
+  ],
+  "created_at": "2024-11-10T14:53:36Z",
+  "created_at_i": 1731250416,
+  "num_comments": 45,
+  "objectID": "42100560",
+  "points": 147,
+  "story_id": 42100560,
+  "title": "Everything I've learned so far about running local LLMs",
+  "updated_at": "2026-03-29T02:02:13Z",
+  "url": "https://nullprogram.com/blog/2024/11/10/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "andrewnguonly"
+   },
+   "story_text": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Lumos is an <em>LLM</em> co-pilot for browsing the web, powered by <em>local</em> LLMs (Ollama).<p>- Summarize long threads on issue tracking sites, forums, and social media sites<p>- Summarize news articles<p>- Ask questions about reviews on business and product pages<p>- Ask questions about long, technical documentation<p>- What else?"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Show HN: Lumos, a <em>local</em> <em>LLM</em> Chrome extension"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://github.com/andrewnguonly/Lumos"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_andrewnguonly",
+   "story_39132766",
+   "show_hn"
+  ],
+  "author": "andrewnguonly",
+  "children": [
+   39135002,
+   39135061,
+   39135711,
+   39135984,
+   39136277,
+   39136843,
+   39137109,
+   39137195,
+   39137400,
+   39141699,
+   39142219,
+   39170824
+  ],
+  "created_at": "2024-01-25T18:24:40Z",
+  "created_at_i": 1706207080,
+  "num_comments": 39,
+  "objectID": "39132766",
+  "points": 146,
+  "story_id": 39132766,
+  "story_text": "Lumos is an LLM co-pilot for browsing the web, powered by local LLMs (Ollama).<p>- Summarize long threads on issue tracking sites, forums, and social media sites<p>- Summarize news articles<p>- Ask questions about reviews on business and product pages<p>- Ask questions about long, technical documentation<p>- What else?",
+  "title": "Show HN: Lumos, a local LLM Chrome extension",
+  "updated_at": "2025-03-07T10:04:24Z",
+  "url": "https://github.com/andrewnguonly/Lumos"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "andreinwald"
+   },
+   "story_text": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Browser <em>LLM</em> demo working on JavaScript and WebGPU.\nWebGPU is already supported in Chrome, Safari, Firefox, iOS (v26) and Android.<p>Demo, similar to ChatGPT <a href=\"https://andreinwald.github.io/browser-llm/\" rel=\"nofollow\">https://andreinwald.github.io/browser-<em>llm</em>/</a><p>Code <a href=\"https://github.com/andreinwald/browser-llm\">https://github.com/andreinwald/browser-<em>llm</em></a><p>- No need to use your OPENAI_API_KEY - its <em>local</em> model that runs on your device<p>- No network requests to any API<p>- No need to install any program<p>- No need to download files on your device (model is cached in browser)<p>- Site will ask before downloading large files (<em>llm</em> model) to browser cache<p>- Hosted on Github Pages from this repo - secure, because you see what you are running"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Show HN: WebGPU enables <em>local</em> <em>LLM</em> in the browser – demo site with AI chat"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "partial",
+    "matchedWords": [
+     "llm"
+    ],
+    "value": "https://andreinwald.github.io/browser-<em>llm</em>/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_andreinwald",
+   "story_44767775",
+   "show_hn"
+  ],
+  "author": "andreinwald",
+  "children": [
+   44767776,
+   44767913,
+   44767991,
+   44768343,
+   44768551,
+   44768597,
+   44768683,
+   44768720,
+   44769113,
+   44769160,
+   44769190,
+   44769328,
+   44769817,
+   44770914,
+   44770929,
+   44770987,
+   44771968,
+   44773503,
+   44777982,
+   44782647,
+   44785499,
+   44795301
+  ],
+  "created_at": "2025-08-02T14:09:12Z",
+  "created_at_i": 1754143752,
+  "num_comments": 54,
+  "objectID": "44767775",
+  "points": 145,
+  "story_id": 44767775,
+  "story_text": "Browser LLM demo working on JavaScript and WebGPU.\nWebGPU is already supported in Chrome, Safari, Firefox, iOS (v26) and Android.<p>Demo, similar to ChatGPT <a href=\"https:&#x2F;&#x2F;andreinwald.github.io&#x2F;browser-llm&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;andreinwald.github.io&#x2F;browser-llm&#x2F;</a><p>Code <a href=\"https:&#x2F;&#x2F;github.com&#x2F;andreinwald&#x2F;browser-llm\">https:&#x2F;&#x2F;github.com&#x2F;andreinwald&#x2F;browser-llm</a><p>- No need to use your OPENAI_API_KEY - its local model that runs on your device<p>- No network requests to any API<p>- No need to install any program<p>- No need to download files on your device (model is cached in browser)<p>- Site will ask before downloading large files (llm model) to browser cache<p>- Hosted on Github Pages from this repo - secure, because you see what you are running",
+  "title": "Show HN: WebGPU enables local LLM in the browser – demo site with AI chat",
+  "updated_at": "2026-08-01T03:12:35Z",
+  "url": "https://andreinwald.github.io/browser-llm/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "celltalk"
+   },
+   "story_text": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "A simple R package which helps with annotation of single cell experiments such as single cell RNA-seq. With up and down regulated genes per cell cluster, the <em>local</em> <em>LLM</em> guesses the cell type annotation and creates an overall extensive report."
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Show HN: CeLLama – Single cell annotation with <em>local</em> <em>LLMs</em>"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://github.com/CelVoxes/ceLLama"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_celltalk",
+   "story_41092862",
+   "show_hn"
+  ],
+  "author": "celltalk",
+  "children": [
+   41094309,
+   41094406,
+   41094578,
+   41094613,
+   41095055,
+   41096481
+  ],
+  "created_at": "2024-07-28T12:56:55Z",
+  "created_at_i": 1722171415,
+  "num_comments": 22,
+  "objectID": "41092862",
+  "points": 132,
+  "story_id": 41092862,
+  "story_text": "A simple R package which helps with annotation of single cell experiments such as single cell RNA-seq. With up and down regulated genes per cell cluster, the local LLM guesses the cell type annotation and creates an overall extensive report.",
+  "title": "Show HN: CeLLama – Single cell annotation with local LLMs",
+  "updated_at": "2025-08-29T00:11:43Z",
+  "url": "https://github.com/CelVoxes/ceLLama"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "darccio"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Running <em>local</em> <em>LLMs</em> offline on a ten-hour flight"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "https://deploy.live/blog/running-<em>local</em>-<em>llms</em>-offline-on-a-ten-hour-flight/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_darccio",
+   "story_47921064"
+  ],
+  "author": "darccio",
+  "children": [
+   47922284,
+   47922370,
+   47922415,
+   47922648,
+   47922729,
+   47922761,
+   47922849,
+   47922917,
+   47922924,
+   47923179,
+   47923292,
+   47923580,
+   47924016,
+   47924638,
+   47926580,
+   47928124,
+   47930893,
+   47932541,
+   47934054,
+   47942567
+  ],
+  "created_at": "2026-04-27T13:05:59Z",
+  "created_at_i": 1777295159,
+  "num_comments": 105,
+  "objectID": "47921064",
+  "points": 129,
+  "story_id": 47921064,
+  "title": "Running local LLMs offline on a ten-hour flight",
+  "updated_at": "2026-06-10T18:32:42Z",
+  "url": "https://deploy.live/blog/running-local-llms-offline-on-a-ten-hour-flight/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "explosion-s"
+   },
+   "story_text": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "Not super knowledgeable about all the different specs of the different Orange PI and Rasberry PI models. I'm looking for something relatively cheap that can connect to WiFi and USB. I want to be able to run at least 13b models at a a decent tok / s.<p>Also open to other solutions. I have a Mac M1 (8gb RAM) and upgrading the computer itself would be cost prohibitive for me."
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Ask HN: Cheapest way to run <em>local</em> <em>LLMs</em>?"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_explosion-s",
+   "story_38425761",
+   "ask_hn"
+  ],
+  "author": "explosion-s",
+  "children": [
+   38426447,
+   38427317,
+   38427418,
+   38427454,
+   38428238,
+   38428327,
+   38428397,
+   38428532,
+   38429511,
+   38429775,
+   38430305,
+   38431341,
+   38434070,
+   38440638,
+   38451086,
+   38453714,
+   38460351,
+   38482208
+  ],
+  "created_at": "2023-11-26T22:36:53Z",
+  "created_at_i": 1701038213,
+  "num_comments": 40,
+  "objectID": "38425761",
+  "points": 124,
+  "story_id": 38425761,
+  "story_text": "Not super knowledgeable about all the different specs of the different Orange PI and Rasberry PI models. I&#x27;m looking for something relatively cheap that can connect to WiFi and USB. I want to be able to run at least 13b models at a a decent tok &#x2F; s.<p>Also open to other solutions. I have a Mac M1 (8gb RAM) and upgrading the computer itself would be cost prohibitive for me.",
+  "title": "Ask HN: Cheapest way to run local LLMs?",
+  "updated_at": "2024-09-20T15:46:28Z"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "sipjca"
+   },
+   "story_text": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Hey Folks!<p>I've been building an open source benchmark for measuring <em>local</em> <em>LLM</em> performance on your own hardware. The benchmarking tool is a CLI written on top of Llamafile to allow for portability across different hardware setups and operating systems. The website is a database of results from the benchmark, allowing you to explore the performance of different models and hardware configurations.<p>Please give it a try! Any feedback and contribution is much appreciated. I'd love for this to serve as a helpful resource for the <em>local</em> AI community.<p>For more check out:\n- Website: <a href=\"https://localscore.ai\" rel=\"nofollow\">https://localscore.ai</a>\n- Demo video: <a href=\"https://youtu.be/De6pA1bQsHU\" rel=\"nofollow\">https://youtu.be/De6pA1bQsHU</a>\n- Blog post: <a href=\"https://localscore.ai/blog\" rel=\"nofollow\">https://localscore.ai/blog</a>\n- CLI Github: <a href=\"https://github.com/Mozilla-Ocho/llamafile/tree/main/localscore\" rel=\"nofollow\">https://github.com/Mozilla-Ocho/llamafile/tree/main/localsco...</a>\n- Website Github: <a href=\"https://github.com/cjpais/localscore\" rel=\"nofollow\">https://github.com/cjpais/localscore</a>"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Show HN: LocalScore – <em>Local</em> <em>LLM</em> Benchmark"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://www.localscore.ai/download"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_sipjca",
+   "story_43572134",
+   "show_hn"
+  ],
+  "author": "sipjca",
+  "children": [
+   43572257,
+   43601094,
+   43601441,
+   43602250,
+   43603921,
+   43604137,
+   43605379,
+   43605539,
+   43606679,
+   43607117,
+   43607443,
+   43607993,
+   43611977,
+   43615623,
+   43615866,
+   43645126
+  ],
+  "created_at": "2025-04-03T16:32:32Z",
+  "created_at_i": 1743697952,
+  "num_comments": 24,
+  "objectID": "43572134",
+  "points": 124,
+  "story_id": 43572134,
+  "story_text": "Hey Folks!<p>I&#x27;ve been building an open source benchmark for measuring local LLM performance on your own hardware. The benchmarking tool is a CLI written on top of Llamafile to allow for portability across different hardware setups and operating systems. The website is a database of results from the benchmark, allowing you to explore the performance of different models and hardware configurations.<p>Please give it a try! Any feedback and contribution is much appreciated. I&#x27;d love for this to serve as a helpful resource for the local AI community.<p>For more check out:\n- Website: <a href=\"https:&#x2F;&#x2F;localscore.ai\" rel=\"nofollow\">https:&#x2F;&#x2F;localscore.ai</a>\n- Demo video: <a href=\"https:&#x2F;&#x2F;youtu.be&#x2F;De6pA1bQsHU\" rel=\"nofollow\">https:&#x2F;&#x2F;youtu.be&#x2F;De6pA1bQsHU</a>\n- Blog post: <a href=\"https:&#x2F;&#x2F;localscore.ai&#x2F;blog\" rel=\"nofollow\">https:&#x2F;&#x2F;localscore.ai&#x2F;blog</a>\n- CLI Github: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;Mozilla-Ocho&#x2F;llamafile&#x2F;tree&#x2F;main&#x2F;localscore\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;Mozilla-Ocho&#x2F;llamafile&#x2F;tree&#x2F;main&#x2F;localsco...</a>\n- Website Github: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;cjpais&#x2F;localscore\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;cjpais&#x2F;localscore</a>",
+  "title": "Show HN: LocalScore – Local LLM Benchmark",
+  "updated_at": "2026-05-09T19:28:22Z",
+  "url": "https://www.localscore.ai/download"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "JohnTheNerd"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Making my <em>local</em> <em>LLM</em> voice assistant faster and more scalable with RAG"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "https://johnthenerd.com/blog/faster-<em>local</em>-<em>llm</em>-assistant/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_JohnTheNerd",
+   "story_40686396"
+  ],
+  "author": "JohnTheNerd",
+  "children": [
+   40687073,
+   40687119,
+   40687317,
+   40687418,
+   40689633,
+   40691318
+  ],
+  "created_at": "2024-06-15T00:12:09Z",
+  "created_at_i": 1718410329,
+  "num_comments": 16,
+  "objectID": "40686396",
+  "points": 122,
+  "story_id": 40686396,
+  "title": "Making my local LLM voice assistant faster and more scalable with RAG",
+  "updated_at": "2024-09-20T17:18:56Z",
+  "url": "https://johnthenerd.com/blog/faster-local-llm-assistant/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "zeenolife"
+   },
+   "story_text": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Hi HN! I built AI Baby Monitor – a tiny stack (Redis + vLLM + Streamlit) that watches a video stream and a YAML list of safety rules.  \nIf the model spots a rule being broken it plays beep sound, so you can quickly glance over and check on your baby.<p>Why?<p>When we bought a crib for our daughter, the first thing she tried was climbing over the rail :/\nI got a bit paranoid about constantly watching her over, so I thought of a helper that can *actively* watch the baby, while parents could stay *semi-actively* alert.\nIt’s meant to be an additional set of eyes, and *not* a replacement for the adult. Thus, just a beep sound and not phone notifications.<p>How it works<p>* *stream_to_redis.py* captures video stream frames → Redis streams<p>* *run_watcher.py* pulls the latest N frames, injects them + the rules into a prompt and hits a <em>local</em> *vLLM* server running *Qwen 2.5 VL*<p>* Model returns structured JSON (`should_alert`, `reasoning`, `awareness_level`)<p>* If `should_alert=True` → `playsound` beep<p>* Streamlit page displays both camera and <em>LLM</em> logs"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Show HN: AI Baby Monitor – <em>local</em> Video-<em>LLM</em> that beeps when safety rules break"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://github.com/zeenolife/ai-baby-monitor"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_zeenolife",
+   "story_44051386",
+   "show_hn"
+  ],
+  "author": "zeenolife",
+  "children": [
+   44051500,
+   44051574,
+   44051731,
+   44051974,
+   44055928,
+   44087610,
+   44087654,
+   44087857,
+   44087873,
+   44088014,
+   44088029,
+   44088036,
+   44088314,
+   44088327,
+   44088429,
+   44088502,
+   44088654,
+   44092060,
+   44092275,
+   44092578,
+   44092779,
+   44093471,
+   44094026,
+   44094633,
+   44098410
+  ],
+  "created_at": "2025-05-21T13:43:48Z",
+  "created_at_i": 1747835028,
+  "num_comments": 83,
+  "objectID": "44051386",
+  "points": 94,
+  "story_id": 44051386,
+  "story_text": "Hi HN! I built AI Baby Monitor – a tiny stack (Redis + vLLM + Streamlit) that watches a video stream and a YAML list of safety rules.  \nIf the model spots a rule being broken it plays beep sound, so you can quickly glance over and check on your baby.<p>Why?<p>When we bought a crib for our daughter, the first thing she tried was climbing over the rail :&#x2F;\nI got a bit paranoid about constantly watching her over, so I thought of a helper that can *actively* watch the baby, while parents could stay *semi-actively* alert.\nIt’s meant to be an additional set of eyes, and *not* a replacement for the adult. Thus, just a beep sound and not phone notifications.<p>How it works<p>* *stream_to_redis.py* captures video stream frames → Redis streams<p>* *run_watcher.py* pulls the latest N frames, injects them + the rules into a prompt and hits a local *vLLM* server running *Qwen 2.5 VL*<p>* Model returns structured JSON (`should_alert`, `reasoning`, `awareness_level`)<p>* If `should_alert=True` → `playsound` beep<p>* Streamlit page displays both camera and LLM logs",
+  "title": "Show HN: AI Baby Monitor – local Video-LLM that beeps when safety rules break",
+  "updated_at": "2026-05-06T15:15:27Z",
+  "url": "https://github.com/zeenolife/ai-baby-monitor"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "Olshansky"
+   },
+   "story_text": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "What I’m asking HN:<p>What does your actually useful <em>local</em> <em>LLM</em> stack look like?<p>I’m looking for something that provides you with real value — not just a sexy demo.<p>---<p>After a recent internet outage, I realized I need a <em>local</em> <em>LLM</em> setup as a backup — not just for experimentation and fun.<p>My daily (remote) <em>LLM</em> stack:<p><pre><code>  - Claude Max ($100/mo): My go-to for pair programming. Heavy user of both the Claude web and desktop clients.\n\n  - Windsurf Pro ($15/mo): Love the multi-line autocomplete and how it uses clipboard/context awareness.\n\n  - ChatGPT Plus ($20/mo): My rubber duck, editor, and ideation partner. I use it for everything except code.\n</code></pre>\nHere’s what I’ve cobbled together for my <em>local</em> stack so far:<p>Tools<p><pre><code>  - Ollama: for running models locally\n\n  - Aider: Claude-code-style CLI interface\n\n  - VSCode w/ continue.dev extension: <em>local</em> chat &amp; autocomplete\n</code></pre>\nModels<p><pre><code>  - Chat: llama3.1:latest\n\n  - Autocomplete: Qwen2.5 Coder 1.5B\n\n  - Coding/Editing: deepseek-coder-v2:16b\n</code></pre>\nThings I’m not worried about:<p><pre><code>  - CPU/Memory (running on an M1 MacBook)\n\n  - Cost (within reason)\n\n  - Data privacy / being trained on (not trying to start a philosophical debate here)\n</code></pre>\nI am worried about:<p><pre><code>  - Actual usefulness (i.e. “vibes”)\n\n  - Ease of use (tools that fit with my muscle memory)\n\n  - Correctness (not benchmarks)\n\n  - Latency &amp; speed\n</code></pre>\nRight now: I’ve got it working. I could make a slick demo. But it’s not actually useful yet.<p>---<p>Who I am<p><pre><code>  - CTO of a small startup (5 amazing engineers)\n\n  - 20 years of coding (since I was 13)\n\n  - Ex-big tech</code></pre>"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Ask HN: What's Your Useful <em>Local</em> <em>LLM</em> Stack?"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_Olshansky",
+   "story_44572043",
+   "ask_hn"
+  ],
+  "author": "Olshansky",
+  "children": [
+   44572824,
+   44572836,
+   44573054,
+   44573138,
+   44573170,
+   44573186,
+   44573219,
+   44573258,
+   44573276,
+   44573286,
+   44573449,
+   44573477,
+   44573720,
+   44574834,
+   44576526,
+   44579663,
+   44586292,
+   44586330,
+   44597215,
+   44602470,
+   44645188,
+   44693836
+  ],
+  "created_at": "2025-07-15T15:17:16Z",
+  "created_at_i": 1752592636,
+  "num_comments": 54,
+  "objectID": "44572043",
+  "points": 91,
+  "story_id": 44572043,
+  "story_text": "What I’m asking HN:<p>What does your actually useful local LLM stack look like?<p>I’m looking for something that provides you with real value — not just a sexy demo.<p>---<p>After a recent internet outage, I realized I need a local LLM setup as a backup — not just for experimentation and fun.<p>My daily (remote) LLM stack:<p><pre><code>  - Claude Max ($100&#x2F;mo): My go-to for pair programming. Heavy user of both the Claude web and desktop clients.\n\n  - Windsurf Pro ($15&#x2F;mo): Love the multi-line autocomplete and how it uses clipboard&#x2F;context awareness.\n\n  - ChatGPT Plus ($20&#x2F;mo): My rubber duck, editor, and ideation partner. I use it for everything except code.\n</code></pre>\nHere’s what I’ve cobbled together for my local stack so far:<p>Tools<p><pre><code>  - Ollama: for running models locally\n\n  - Aider: Claude-code-style CLI interface\n\n  - VSCode w&#x2F; continue.dev extension: local chat &amp; autocomplete\n</code></pre>\nModels<p><pre><code>  - Chat: llama3.1:latest\n\n  - Autocomplete: Qwen2.5 Coder 1.5B\n\n  - Coding&#x2F;Editing: deepseek-coder-v2:16b\n</code></pre>\nThings I’m not worried about:<p><pre><code>  - CPU&#x2F;Memory (running on an M1 MacBook)\n\n  - Cost (within reason)\n\n  - Data privacy &#x2F; being trained on (not trying to start a philosophical debate here)\n</code></pre>\nI am worried about:<p><pre><code>  - Actual usefulness (i.e. “vibes”)\n\n  - Ease of use (tools that fit with my muscle memory)\n\n  - Correctness (not benchmarks)\n\n  - Latency &amp; speed\n</code></pre>\nRight now: I’ve got it working. I could make a slick demo. But it’s not actually useful yet.<p>---<p>Who I am<p><pre><code>  - CTO of a small startup (5 amazing engineers)\n\n  - 20 years of coding (since I was 13)\n\n  - Ex-big tech</code></pre>",
+  "title": "Ask HN: What's Your Useful Local LLM Stack?",
+  "updated_at": "2026-08-10T15:27:24Z"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "aazo11"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "<em>Local</em> <em>LLM</em> inference – impressive but too hard to work with"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "https://medium.com/@aazo11/<em>local</em>-<em>llm</em>-inference-897a06cc17a2"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_aazo11",
+   "story_43753890"
+  ],
+  "author": "aazo11",
+  "children": [
+   43753891,
+   43755057,
+   43755328,
+   43755434,
+   43755618,
+   43755735,
+   43755936,
+   43756000,
+   43756189,
+   43756511,
+   43758074,
+   43758116,
+   43758160,
+   43758639,
+   43758820,
+   43759025,
+   43759993,
+   43760956,
+   43765360
+  ],
+  "created_at": "2025-04-21T16:42:52Z",
+  "created_at_i": 1745253772,
+  "num_comments": 58,
+  "objectID": "43753890",
+  "points": 84,
+  "story_id": 43753890,
+  "title": "Local LLM inference – impressive but too hard to work with",
+  "updated_at": "2026-08-05T09:35:03Z",
+  "url": "https://medium.com/@aazo11/local-llm-inference-897a06cc17a2"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "thor-rodrigues"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Ollama now supports tool calling with popular models in <em>local</em> <em>LLM</em>"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://ollama.com/blog/tool-support"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_thor-rodrigues",
+   "story_41291425"
+  ],
+  "author": "thor-rodrigues",
+  "children": [
+   41291831,
+   41291861,
+   41291866,
+   41292029,
+   41292366,
+   41292694,
+   41292856
+  ],
+  "created_at": "2024-08-19T14:35:42Z",
+  "created_at_i": 1724078142,
+  "num_comments": 24,
+  "objectID": "41291425",
+  "points": 81,
+  "story_id": 41291425,
+  "title": "Ollama now supports tool calling with popular models in local LLM",
+  "updated_at": "2024-09-24T19:38:16Z",
+  "url": "https://ollama.com/blog/tool-support"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "ionychal"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Setting up <em>local</em> <em>LLMs</em> for R and Python"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "https://posit.co/blog/setting-up-<em>local</em>-<em>llms</em>-for-r-and-python/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_ionychal",
+   "story_45172376"
+  ],
+  "author": "ionychal",
+  "children": [
+   45173684
+  ],
+  "created_at": "2025-09-08T19:00:20Z",
+  "created_at_i": 1757358020,
+  "num_comments": 4,
+  "objectID": "45172376",
+  "points": 72,
+  "story_id": 45172376,
+  "title": "Setting up local LLMs for R and Python",
+  "updated_at": "2026-03-05T22:41:23Z",
+  "url": "https://posit.co/blog/setting-up-local-llms-for-r-and-python/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "davai-g"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Homebench – Benchmark <em>local</em> <em>LLMs</em> for speed, memory, and quality"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://github.com/david-g-3654/homebench"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_davai-g",
+   "story_49166308"
+  ],
+  "author": "davai-g",
+  "children": [
+   49166309,
+   49171691,
+   49172195,
+   49172225,
+   49175836,
+   49192737,
+   49247545
+  ],
+  "created_at": "2026-08-04T09:48:43Z",
+  "created_at_i": 1785836923,
+  "num_comments": 8,
+  "objectID": "49166308",
+  "points": 59,
+  "story_id": 49166308,
+  "title": "Homebench – Benchmark local LLMs for speed, memory, and quality",
+  "updated_at": "2026-08-17T03:42:30Z",
+  "url": "https://github.com/david-g-3654/homebench"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "UmYeahNo"
+   },
+   "story_text": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Curious to know your experience running <em>local</em> <em>LLM</em>'s with a well spec'ed out M3 Ultra or M4 Pro Mac Studio. I don't see a lot of discussion on the Mac Studio for <em>Local</em> LLMs but it seems like you could put big models in memory with the shared VRAM. I assume that the token generation would be slow, but you might get higher quality results because you can put larger models in memory."
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Ask HN: Anyone Using a Mac Studio for <em>Local</em> AI/<em>LLM</em>?"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_UmYeahNo",
+   "story_46907001",
+   "ask_hn"
+  ],
+  "author": "UmYeahNo",
+  "children": [
+   46907207,
+   46907246,
+   46907673,
+   46907700,
+   46910490,
+   46911171,
+   46911245,
+   46911297,
+   46912608,
+   46912617,
+   46914587,
+   46914767,
+   46914822,
+   46915397,
+   46916269,
+   46916834,
+   46919385,
+   46924554,
+   46930657,
+   46939174,
+   46942360,
+   47080797
+  ],
+  "created_at": "2026-02-05T23:34:41Z",
+  "created_at_i": 1770334481,
+  "num_comments": 35,
+  "objectID": "46907001",
+  "points": 57,
+  "story_id": 46907001,
+  "story_text": "Curious to know your experience running local LLM&#x27;s with a well spec&#x27;ed out M3 Ultra or M4 Pro Mac Studio. I don&#x27;t see a lot of discussion on the Mac Studio for Local LLMs but it seems like you could put big models in memory with the shared VRAM. I assume that the token generation would be slow, but you might get higher quality results because you can put larger models in memory.",
+  "title": "Ask HN: Anyone Using a Mac Studio for Local AI/LLM?",
+  "updated_at": "2026-05-28T22:49:48Z"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "zdw"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Things I Think I Think... Preferring <em>Local</em> OSS <em>LLMs</em>"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "partial",
+    "matchedWords": [
+     "local"
+    ],
+    "value": "https://blogs.newardassociates.com/blog/2026/titit-<em>local</em>-ai.html"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_zdw",
+   "story_47610245"
+  ],
+  "author": "zdw",
+  "children": [
+   47613147,
+   47613193,
+   47614881,
+   47615530,
+   47692002
+  ],
+  "created_at": "2026-04-02T05:16:49Z",
+  "created_at_i": 1775107009,
+  "num_comments": 9,
+  "objectID": "47610245",
+  "points": 54,
+  "story_id": 47610245,
+  "title": "Things I Think I Think... Preferring Local OSS LLMs",
+  "updated_at": "2026-04-13T04:58:16Z",
+  "url": "https://blogs.newardassociates.com/blog/2026/titit-local-ai.html"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "leafletsigh"
+   },
+   "story_text": {
+    "fullyHighlighted": false,
+    "matchLevel": "partial",
+    "matchedWords": [
+     "local"
+    ],
+    "value": "Figured I'd ask here because I have no doubt some of you are running some pretty cool, cost effective solutions for <em>local</em> models. Don't doubt some have mini data centers in their closets either haha, but just looking to get a view into what fellow HN'ers are using for their day to day work."
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Ask HN: What hardware are you using to run <em>local</em> <em>LLMs</em>?"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_leafletsigh",
+   "story_50337431",
+   "ask_hn"
+  ],
+  "author": "leafletsigh",
+  "children": [
+   50337609,
+   50337615,
+   50337643,
+   50337717,
+   50337989,
+   50340556,
+   50340801,
+   50340918,
+   50341008,
+   50341217,
+   50341396,
+   50341599,
+   50341727,
+   50341740,
+   50342050,
+   50342108,
+   50342116,
+   50342363,
+   50342475,
+   50342885,
+   50343289,
+   50344759,
+   50344887,
+   50345117,
+   50345562,
+   50345723,
+   50346996,
+   50347165,
+   50348341,
+   50348968,
+   50349231,
+   50350007,
+   50350020,
+   50353198,
+   50360622,
+   50361004,
+   50411859,
+   50421032,
+   50502573
+  ],
+  "created_at": "2026-11-02T14:38:18Z",
+  "created_at_i": 1793630298,
+  "num_comments": 46,
+  "objectID": "50337431",
+  "points": 52,
+  "story_id": 50337431,
+  "story_text": "Figured I&#x27;d ask here because I have no doubt some of you are running some pretty cool, cost effective solutions for local models. Don&#x27;t doubt some have mini data centers in their closets either haha, but just looking to get a view into what fellow HN&#x27;ers are using for their day to day work.",
+  "title": "Ask HN: What hardware are you using to run local LLMs?",
+  "updated_at": "2026-12-08T05:47:16Z"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "hsnewman"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "I'm not paying $20 for ChatGPT or Claude because a free <em>local</em> <em>LLM</em> does"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "https://www.xda-developers.com/im-not-paying-20-for-chatgpt-claude-or-gemini-because-a-free-<em>local</em>-<em>llm</em>-does-everything-i-need/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_hsnewman",
+   "story_49996713"
+  ],
+  "author": "hsnewman",
+  "children": [
+   49997235,
+   49997687,
+   49997717,
+   49997922,
+   49997985,
+   49998198,
+   49998229,
+   49998405,
+   49998635,
+   49999368,
+   50001535,
+   50001677,
+   50002601,
+   50003259,
+   50006176,
+   50007157
+  ],
+  "created_at": "2026-10-07T18:19:03Z",
+  "created_at_i": 1791397143,
+  "num_comments": 22,
+  "objectID": "49996713",
+  "points": 52,
+  "story_id": 49996713,
+  "title": "I'm not paying $20 for ChatGPT or Claude because a free local LLM does",
+  "updated_at": "2026-10-13T00:06:53Z",
+  "url": "https://www.xda-developers.com/im-not-paying-20-for-chatgpt-claude-or-gemini-because-a-free-local-llm-does-everything-i-need/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "j4ckie"
+   },
+   "story_text": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "I'm in search of a <em>local</em> <em>LLM</em> that can run completely offline for processing personal documents. Key requirements include privacy (no data leaves my machine) and performance (efficient with large datasets). Any recommendations for open-source / commercial solutions that fit the bill in 2024?\nAlso, what's the current state of <em>local</em> <em>LLMs</em>—are: Are they practical and useful, or still facing significant limitations?"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Ask HN: Recommendations for <em>Local</em> <em>LLMs</em> in 2024: Private and Offline?"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_j4ckie",
+   "story_39952114",
+   "ask_hn"
+  ],
+  "author": "j4ckie",
+  "children": [
+   39952418,
+   39953676,
+   39953951,
+   39954050,
+   39954469,
+   39956904,
+   39958834,
+   39966260,
+   39976761,
+   40060744
+  ],
+  "created_at": "2024-04-06T12:50:28Z",
+  "created_at_i": 1712407828,
+  "num_comments": 29,
+  "objectID": "39952114",
+  "points": 48,
+  "story_id": 39952114,
+  "story_text": "I&#x27;m in search of a local LLM that can run completely offline for processing personal documents. Key requirements include privacy (no data leaves my machine) and performance (efficient with large datasets). Any recommendations for open-source &#x2F; commercial solutions that fit the bill in 2024?\nAlso, what&#x27;s the current state of local LLMs—are: Are they practical and useful, or still facing significant limitations?",
+  "title": "Ask HN: Recommendations for Local LLMs in 2024: Private and Offline?",
+  "updated_at": "2024-09-22T09:58:50Z"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "rlindsey123"
+   },
+   "story_text": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "I kept hearing &quot;just buy a Mac and run models locally, it pays for itself&quot; and wanted to check. Sunk Cost takes a machine, a model and how many tokens you use a day, and works out how long the hardware takes to pay back against renting the same model by the token.<p>Obviously there are other reasons to buy your own hardware aside from just saving money on llms but this is just looking at it from a raw cost saving perspective.<p>If you have any ideas on how I can make this more helpful lmk!"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Show HN: Sunk Cost – How long until a <em>local</em> <em>LLM</em> rig pays for itself?"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://sunkcost.ai/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_rlindsey123",
+   "story_49706656",
+   "show_hn"
+  ],
+  "author": "rlindsey123",
+  "children": [
+   49706971,
+   49706973,
+   49706975,
+   49706996,
+   49706999,
+   49707004,
+   49707013,
+   49707043,
+   49707058,
+   49707059,
+   49707075,
+   49707081,
+   49707091,
+   49707097,
+   49707113,
+   49707116,
+   49707133,
+   49707141,
+   49707158,
+   49707164,
+   49707167,
+   49707186,
+   49707208,
+   49707230,
+   49707256,
+   49707291,
+   49707408,
+   49707479,
+   49710234,
+   49710542,
+   49721932,
+   49729450,
+   49734521,
+   49750323,
+   49756658
+  ],
+  "created_at": "2026-09-15T01:37:43Z",
+  "created_at_i": 1789436263,
+  "num_comments": 99,
+  "objectID": "49706656",
+  "points": 47,
+  "story_id": 49706656,
+  "story_text": "I kept hearing &quot;just buy a Mac and run models locally, it pays for itself&quot; and wanted to check. Sunk Cost takes a machine, a model and how many tokens you use a day, and works out how long the hardware takes to pay back against renting the same model by the token.<p>Obviously there are other reasons to buy your own hardware aside from just saving money on llms but this is just looking at it from a raw cost saving perspective.<p>If you have any ideas on how I can make this more helpful lmk!",
+  "title": "Show HN: Sunk Cost – How long until a local LLM rig pays for itself?",
+  "updated_at": "2026-11-15T21:03:41Z",
+  "url": "https://sunkcost.ai/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "mdp2021"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "128GB RAM Ryzen AI MAX+, $1699 – Bosman Undercuts All Other <em>Local</em> <em>LLM</em> Mini-PCs"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "https://www.hardware-corner.net/bosman-m5-<em>local</em>-<em>llm</em>-mini-pc-20250525/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_mdp2021",
+   "story_44088055"
+  ],
+  "author": "mdp2021",
+  "children": [
+   44088068,
+   44089091,
+   44090164,
+   44090338,
+   44094388
+  ],
+  "created_at": "2025-05-25T14:22:58Z",
+  "created_at_i": 1748182978,
+  "num_comments": 22,
+  "objectID": "44088055",
+  "points": 43,
+  "story_id": 44088055,
+  "title": "128GB RAM Ryzen AI MAX+, $1699 – Bosman Undercuts All Other Local LLM Mini-PCs",
+  "updated_at": "2026-08-12T01:41:28Z",
+  "url": "https://www.hardware-corner.net/bosman-m5-local-llm-mini-pc-20250525/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "philk10"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "A Practical Guide to Running <em>Local</em> <em>LLMs</em>"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "https://spin.atomicobject.com/running-<em>local</em>-<em>llms</em>/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_philk10",
+   "story_43332352"
+  ],
+  "author": "philk10",
+  "children": [
+   43333211,
+   43333449,
+   43334080,
+   43334110,
+   43334113,
+   43334333,
+   43334492,
+   43337202
+  ],
+  "created_at": "2025-03-11T13:41:31Z",
+  "created_at_i": 1741700491,
+  "num_comments": 18,
+  "objectID": "43332352",
+  "points": 40,
+  "story_id": 43332352,
+  "title": "A Practical Guide to Running Local LLMs",
+  "updated_at": "2026-01-27T20:32:32Z",
+  "url": "https://spin.atomicobject.com/running-local-llms/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "davidye324"
+   },
+   "story_text": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "What it is\nA single 45 MB Windows .exe that embeds llama.cpp and a minimal Tk UI.\nCopy it (plus any .gguf model) to a flash drive, double-click on any Windows PC, and you’re chatting with an <em>LLM</em>—no admin rights, Cloud, or network.<p>Why I built it\nExisting “<em>local</em> <em>LLM</em>” GUIs assume you can pip install, pass long CLI flags, or download GBs of extras.<p>I wanted something my less-technical colleagues could run during a client visit by literally plugging in a USB drive.<p>How it works\nPyInstaller one-file build → bundles Python runtime, llama_cpp_python, and the UI into a single PE.<p>On first launch, it memory-maps the .gguf; subsequent prompts stream at ~20 tok/s on an i7-10750H with gemma-3-1b-it-Q4_K_M.gguf (0.8 GB).<p>Tick-driven render loop keeps the UI responsive while llama.cpp crunches.<p>A parser bold-underlines every token that originated in the prompt; Ctrl+click pops a “source viewer” to trace facts. (Helps spot hallucinations fast.)"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Show HN: <em>Local</em> <em>LLM</em> Notepad – run a GPT-style model from a USB stick"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "https://github.com/runzhouye/<em>Local</em>_<em>LLM</em>_Notepad"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_davidye324",
+   "story_44429116",
+   "show_hn"
+  ],
+  "author": "davidye324",
+  "children": [
+   44430225,
+   44430501,
+   44431292,
+   44432321
+  ],
+  "created_at": "2025-06-30T23:43:37Z",
+  "created_at_i": 1751327017,
+  "num_comments": 9,
+  "objectID": "44429116",
+  "points": 40,
+  "story_id": 44429116,
+  "story_text": "What it is\nA single 45 MB Windows .exe that embeds llama.cpp and a minimal Tk UI.\nCopy it (plus any .gguf model) to a flash drive, double-click on any Windows PC, and you’re chatting with an LLM—no admin rights, Cloud, or network.<p>Why I built it\nExisting “local LLM” GUIs assume you can pip install, pass long CLI flags, or download GBs of extras.<p>I wanted something my less-technical colleagues could run during a client visit by literally plugging in a USB drive.<p>How it works\nPyInstaller one-file build → bundles Python runtime, llama_cpp_python, and the UI into a single PE.<p>On first launch, it memory-maps the .gguf; subsequent prompts stream at ~20 tok&#x2F;s on an i7-10750H with gemma-3-1b-it-Q4_K_M.gguf (0.8 GB).<p>Tick-driven render loop keeps the UI responsive while llama.cpp crunches.<p>A parser bold-underlines every token that originated in the prompt; Ctrl+click pops a “source viewer” to trace facts. (Helps spot hallucinations fast.)",
+  "title": "Show HN: Local LLM Notepad – run a GPT-style model from a USB stick",
+  "updated_at": "2025-07-12T02:37:28Z",
+  "url": "https://github.com/runzhouye/Local_LLM_Notepad"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "KingJoker"
+   },
+   "story_text": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "I wanted to run AI from inside the JVM. I started out with the standard REST sidecar, ripped that out to use Project Panama (Foreign Function &amp; Memory API) in the new JDK versions to interface directly with llama.cpp.  I still wasn't happy with how that functioned, so I built libargus.cc to get a clean ABI to expose a structured API up in the JVM landscape. It still uses Project Panama to interface directly with llama.cpp, whisper.cpp, and ggml compute graphs.<p>I have zero-allocation on the hot paths, memory segments for prompts and tokens are allocated once inside confined Arenas.  Raw pointers pass straight through down to the low C level. This avoids primitive array cloning and heap churn.<p>I mapped out the native structures from llama.cpp and whisper.cpp while matching the compiler's padding to maintain safe memory access.<p>I bundle pre-compiled native binaries in the jar for easy deployment.<p>This execution engine provides the foundation I need for work I'm doing on a spatio-temporal memory layer (L-TABB) to replace RAGs. I'd love to get technical feedback to polish any issues while I continue working on the next layer. \nDeep-dives from anyone hacking on Project Panama or low-latency systems in modern JDK would be very appreciated!<p>I'm much better with code than prose, so I'll let the code do most of the talking.<p>Happy Hacking!\n/David<p>Code: <a href=\"https://libargus.cc\" rel=\"nofollow\">https://libargus.cc</a>\nProject Landing Page: <a href=\"https://projectargus.cc\" rel=\"nofollow\">https://projectargus.cc</a>"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Show HN: Low-latency <em>local</em> <em>LLM</em> runner via OpenJDK Panama FFM (Java 22)"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://github.com/projectargus-cc/libargus.cc"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_KingJoker",
+   "story_48907681",
+   "show_hn"
+  ],
+  "author": "KingJoker",
+  "children": [
+   48908043,
+   48927804,
+   48928436,
+   48929426,
+   48931367
+  ],
+  "created_at": "2026-07-14T14:40:46Z",
+  "created_at_i": 1784040046,
+  "num_comments": 10,
+  "objectID": "48907681",
+  "points": 38,
+  "story_id": 48907681,
+  "story_text": "I wanted to run AI from inside the JVM. I started out with the standard REST sidecar, ripped that out to use Project Panama (Foreign Function &amp; Memory API) in the new JDK versions to interface directly with llama.cpp.  I still wasn&#x27;t happy with how that functioned, so I built libargus.cc to get a clean ABI to expose a structured API up in the JVM landscape. It still uses Project Panama to interface directly with llama.cpp, whisper.cpp, and ggml compute graphs.<p>I have zero-allocation on the hot paths, memory segments for prompts and tokens are allocated once inside confined Arenas.  Raw pointers pass straight through down to the low C level. This avoids primitive array cloning and heap churn.<p>I mapped out the native structures from llama.cpp and whisper.cpp while matching the compiler&#x27;s padding to maintain safe memory access.<p>I bundle pre-compiled native binaries in the jar for easy deployment.<p>This execution engine provides the foundation I need for work I&#x27;m doing on a spatio-temporal memory layer (L-TABB) to replace RAGs. I&#x27;d love to get technical feedback to polish any issues while I continue working on the next layer. \nDeep-dives from anyone hacking on Project Panama or low-latency systems in modern JDK would be very appreciated!<p>I&#x27;m much better with code than prose, so I&#x27;ll let the code do most of the talking.<p>Happy Hacking!\n&#x2F;David<p>Code: <a href=\"https:&#x2F;&#x2F;libargus.cc\" rel=\"nofollow\">https:&#x2F;&#x2F;libargus.cc</a>\nProject Landing Page: <a href=\"https:&#x2F;&#x2F;projectargus.cc\" rel=\"nofollow\">https:&#x2F;&#x2F;projectargus.cc</a>",
+  "title": "Show HN: Low-latency local LLM runner via OpenJDK Panama FFM (Java 22)",
+  "updated_at": "2026-07-17T18:37:30Z",
+  "url": "https://github.com/projectargus-cc/libargus.cc"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "mobilio"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Power of <em>local</em> <em>LLMs</em> especially with new Apple chips"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://twitter.com/Karmedge/status/1727326170817954060"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_mobilio",
+   "story_38382956"
+  ],
+  "author": "mobilio",
+  "children": [
+   38386463,
+   38387966
+  ],
+  "created_at": "2023-11-22T18:20:49Z",
+  "created_at_i": 1700677249,
+  "num_comments": 4,
+  "objectID": "38382956",
+  "points": 38,
+  "story_id": 38382956,
+  "title": "Power of local LLMs especially with new Apple chips",
+  "updated_at": "2024-09-20T15:44:14Z",
+  "url": "https://twitter.com/Karmedge/status/1727326170817954060"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "froh"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "<em>Local</em> <em>LLMs</em> perform better when you teach them to ask before they answer"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "https://www.xda-developers.com/<em>local</em>-<em>llm</em>-clarifying-questions-system-prompt/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_froh",
+   "story_48254993"
+  ],
+  "author": "froh",
+  "children": [
+   48254994,
+   48255116,
+   48255129,
+   48255836,
+   48256805,
+   48257330,
+   48257511,
+   48257796
+  ],
+  "created_at": "2026-05-24T06:40:34Z",
+  "created_at_i": 1779604834,
+  "num_comments": 12,
+  "objectID": "48254993",
+  "points": 33,
+  "story_id": 48254993,
+  "title": "Local LLMs perform better when you teach them to ask before they answer",
+  "updated_at": "2026-08-25T05:02:19Z",
+  "url": "https://www.xda-developers.com/local-llm-clarifying-questions-system-prompt/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "kstonekuan"
+   },
+   "story_text": {
+    "fullyHighlighted": false,
+    "matchLevel": "partial",
+    "matchedWords": [
+     "llm"
+    ],
+    "value": "Chrome now includes a native on-device <em>LLM</em> (Gemini Nano) starting in version 138. I've been building with it since it was in origin trials, it's powerful but the official Prompt API is still a bit awkward:<p>- Enforces sessions even for basic usage<p>- Requires user-triggered downloads<p>- Lacks type safety or structured error handling<p>So I open-sourced a small TypeScript wrapper I originally built for other projects to smooth over the rough edges:<p>github: <a href=\"https://github.com/kstonekuan/simple-chromium-ai\">https://github.com/kstonekuan/simple-chromium-ai</a><p>npm: <a href=\"https://www.npmjs.com/package/simple-chromium-ai\" rel=\"nofollow\">https://www.npmjs.com/package/simple-chromium-ai</a><p>- Stateless prompt() method inspired by Anthropic's SDK<p>- Built-in error handling and Result-based .Safe.* variants with neverthrow<p>- Token usage checks<p>- Simple initialization that provides a helper to trigger downloads (must be triggered by user action)<p>It’s intentionally minimal for hacking and prototyping. If you need fine-grained control (e.g. streaming, memory control), use the native API directly:<p><a href=\"https://developer.chrome.com/docs/ai/prompt-api\" rel=\"nofollow\">https://developer.chrome.com/docs/ai/prompt-api</a><p>Would love to hear what people build with it or any feedback!"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Show HN: Simple wrapper for Chrome's built-in <em>local</em> <em>LLM</em> (Gemini Nano)"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://github.com/kstonekuan/simple-chromium-ai"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_kstonekuan",
+   "story_44482710",
+   "show_hn"
+  ],
+  "author": "kstonekuan",
+  "children": [
+   44484200,
+   44486976
+  ],
+  "created_at": "2025-07-06T17:54:27Z",
+  "created_at_i": 1751824467,
+  "num_comments": 3,
+  "objectID": "44482710",
+  "points": 33,
+  "story_id": 44482710,
+  "story_text": "Chrome now includes a native on-device LLM (Gemini Nano) starting in version 138. I&#x27;ve been building with it since it was in origin trials, it&#x27;s powerful but the official Prompt API is still a bit awkward:<p>- Enforces sessions even for basic usage<p>- Requires user-triggered downloads<p>- Lacks type safety or structured error handling<p>So I open-sourced a small TypeScript wrapper I originally built for other projects to smooth over the rough edges:<p>github: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;kstonekuan&#x2F;simple-chromium-ai\">https:&#x2F;&#x2F;github.com&#x2F;kstonekuan&#x2F;simple-chromium-ai</a><p>npm: <a href=\"https:&#x2F;&#x2F;www.npmjs.com&#x2F;package&#x2F;simple-chromium-ai\" rel=\"nofollow\">https:&#x2F;&#x2F;www.npmjs.com&#x2F;package&#x2F;simple-chromium-ai</a><p>- Stateless prompt() method inspired by Anthropic&#x27;s SDK<p>- Built-in error handling and Result-based .Safe.* variants with neverthrow<p>- Token usage checks<p>- Simple initialization that provides a helper to trigger downloads (must be triggered by user action)<p>It’s intentionally minimal for hacking and prototyping. If you need fine-grained control (e.g. streaming, memory control), use the native API directly:<p><a href=\"https:&#x2F;&#x2F;developer.chrome.com&#x2F;docs&#x2F;ai&#x2F;prompt-api\" rel=\"nofollow\">https:&#x2F;&#x2F;developer.chrome.com&#x2F;docs&#x2F;ai&#x2F;prompt-api</a><p>Would love to hear what people build with it or any feedback!",
+  "title": "Show HN: Simple wrapper for Chrome's built-in local LLM (Gemini Nano)",
+  "updated_at": "2025-07-19T05:49:41Z",
+  "url": "https://github.com/kstonekuan/simple-chromium-ai"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "webbrain-one"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Show HN: WebBrain – Open-source browser agent for <em>local</em> <em>LLMs</em> (Ollama, llama.cpp)"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://github.com/webbrain-one/webbrain"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_webbrain-one",
+   "story_50684551",
+   "show_hn"
+  ],
+  "author": "webbrain-one",
+  "children": [
+   50684554,
+   50684581,
+   50684615,
+   50684714,
+   50684755,
+   50684784,
+   50684841,
+   50684860,
+   50684915,
+   50685127,
+   50685167,
+   50685341,
+   50686654,
+   50688022,
+   50690314,
+   50691731,
+   50744019,
+   50756711
+  ],
+  "created_at": "2026-11-29T02:52:45Z",
+  "created_at_i": 1795920765,
+  "num_comments": 13,
+  "objectID": "50684551",
+  "points": 32,
+  "story_id": 50684551,
+  "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
+  "updated_at": "2026-12-06T10:29:10Z",
+  "url": "https://github.com/webbrain-one/webbrain"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "charlieirish"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Mini PC for <em>local</em> <em>LLMs</em> in 2026"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "https://terminalbytes.com/best-mini-pc-for-<em>local</em>-<em>llm</em>-2026/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_charlieirish",
+   "story_47986578"
+  ],
+  "author": "charlieirish",
+  "children": [
+   47986668,
+   47986752,
+   47986773,
+   47986872,
+   47986881,
+   47986885,
+   47986896,
+   47986915,
+   47986946,
+   47986954,
+   47986963,
+   47986967,
+   47986978,
+   47996567
+  ],
+  "created_at": "2026-05-02T14:14:49Z",
+  "created_at_i": 1777731289,
+  "num_comments": 34,
+  "objectID": "47986578",
+  "points": 31,
+  "story_id": 47986578,
+  "title": "Mini PC for local LLMs in 2026",
+  "updated_at": "2026-05-10T21:35:26Z",
+  "url": "https://terminalbytes.com/best-mini-pc-for-local-llm-2026/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "soloyo"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Offline survival assistant – <em>local</em> <em>LLM</em> and Kiwix, runs from a USB stick"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://github.com/sdalberto/ia-da-sobrevivencia/blob/main/README.en.md"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_soloyo",
+   "story_50380273"
+  ],
+  "author": "soloyo",
+  "children": [
+   50381349,
+   50381354,
+   50381381,
+   50381563,
+   50381716,
+   50381852,
+   50389631,
+   50519704
+  ],
+  "created_at": "2026-11-05T15:25:36Z",
+  "created_at_i": 1793892336,
+  "num_comments": 16,
+  "objectID": "50380273",
+  "points": 29,
+  "story_id": 50380273,
+  "title": "Offline survival assistant – local LLM and Kiwix, runs from a USB stick",
+  "updated_at": "2026-11-17T10:37:33Z",
+  "url": "https://github.com/sdalberto/ia-da-sobrevivencia/blob/main/README.en.md"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "geoffbp"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Apple shows how much faster the M5 runs <em>local</em> <em>LLMs</em> compared to the M4"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "https://9to5mac.com/2025/11/20/apple-shows-how-much-faster-the-m5-runs-<em>local</em>-<em>llms</em>-compared-to-the-m4/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_geoffbp",
+   "story_46011931"
+  ],
+  "author": "geoffbp",
+  "children": [
+   46012291,
+   46012475
+  ],
+  "created_at": "2025-11-22T03:48:31Z",
+  "created_at_i": 1763783311,
+  "num_comments": 2,
+  "objectID": "46011931",
+  "points": 29,
+  "story_id": 46011931,
+  "title": "Apple shows how much faster the M5 runs local LLMs compared to the M4",
+  "updated_at": "2026-03-05T23:04:55Z",
+  "url": "https://9to5mac.com/2025/11/20/apple-shows-how-much-faster-the-m5-runs-local-llms-compared-to-the-m4/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "alex-moon"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "The smallest edge AI device for <em>local</em> <em>LLMs</em>"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://tiiny.ai/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_alex-moon",
+   "story_49603011"
+  ],
+  "author": "alex-moon",
+  "children": [
+   49603539,
+   49603634,
+   49603665,
+   49603680,
+   49603698,
+   49603721,
+   49603746,
+   49603753,
+   49603755,
+   49604039,
+   49604993,
+   49605854,
+   49612092
+  ],
+  "created_at": "2026-09-07T21:09:12Z",
+  "created_at_i": 1788815352,
+  "num_comments": 18,
+  "objectID": "49603011",
+  "points": 22,
+  "story_id": 49603011,
+  "title": "The smallest edge AI device for local LLMs",
+  "updated_at": "2026-09-11T12:02:42Z",
+  "url": "https://tiiny.ai/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "vegnus"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Show HN: <em>Local</em> <em>LLM</em> code-generation with Gemma 4 e2B via JSON AST to Clojure"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://github.com/quadracollision/llmisp"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_vegnus",
+   "story_48196707",
+   "show_hn"
+  ],
+  "author": "vegnus",
+  "created_at": "2026-05-19T17:53:20Z",
+  "created_at_i": 1779213200,
+  "num_comments": 0,
+  "objectID": "48196707",
+  "points": 22,
+  "story_id": 48196707,
+  "title": "Show HN: Local LLM code-generation with Gemma 4 e2B via JSON AST to Clojure",
+  "updated_at": "2026-09-02T12:44:59Z",
+  "url": "https://github.com/quadracollision/llmisp"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "oogwayy"
+   },
+   "story_text": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "It seems an obvious idea but we cannot find anyone offering b2b <em>local</em> <em>LLMs</em> setup to corporations that doesn't want to use external ones &amp; keep their data in-house.. ie airlines, governments, attorneys, accountants.."
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Why do we see no companies offering to deploy <em>local</em> <em>LLMs</em>?"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_oogwayy",
+   "story_42194889",
+   "ask_hn"
+  ],
+  "author": "oogwayy",
+  "children": [
+   42195361,
+   42195365,
+   42196325,
+   42196343,
+   42196453,
+   42203364,
+   42207252,
+   42208975,
+   42210786,
+   42212059,
+   42221741,
+   42242074
+  ],
+  "created_at": "2024-11-20T15:42:25Z",
+  "created_at_i": 1732117345,
+  "num_comments": 14,
+  "objectID": "42194889",
+  "points": 20,
+  "story_id": 42194889,
+  "story_text": "It seems an obvious idea but we cannot find anyone offering b2b local LLMs setup to corporations that doesn&#x27;t want to use external ones &amp; keep their data in-house.. ie airlines, governments, attorneys, accountants..",
+  "title": "Why do we see no companies offering to deploy local LLMs?",
+  "updated_at": "2024-12-01T12:17:20Z"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "konmam"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "I Benchmarked <em>Local</em> <em>LLMs</em> on the Laptop I Have"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "https://mamonas.dev/posts/<em>local</em>-<em>llms</em>-on-the-laptop-i-already-have/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_konmam",
+   "story_49242175"
+  ],
+  "author": "konmam",
+  "children": [
+   49248487,
+   49252382,
+   49255082
+  ],
+  "created_at": "2026-08-10T11:14:58Z",
+  "created_at_i": 1786360498,
+  "num_comments": 7,
+  "objectID": "49242175",
+  "points": 20,
+  "story_id": 49242175,
+  "title": "I Benchmarked Local LLMs on the Laptop I Have",
+  "updated_at": "2026-08-12T17:19:31Z",
+  "url": "https://mamonas.dev/posts/local-llms-on-the-laptop-i-already-have/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "epicbasquew"
+   },
+   "story_text": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Hello HN!<p>I wanted to share a side project of mine: a fully standalone app that uses a <em>local</em> <em>LLM</em> (specifically Mistral 7B) for document interaction using RAG. It supports a wide variety of document types and is designed to run right after installation. There are still quite a few bugs to iron out and many features I'm excited to add. Considering this is my first time working on such a project, I'm really happy with the progress and am learning a ton!<p>The project is open source, so I please feel free to check out my work and leave any feedback :)"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Show HN: app for interaction with documents using <em>local</em> <em>LLM</em> (mini Chat With RTX)"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://github.com/alexpinel/Dot"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_epicbasquew",
+   "story_39951988",
+   "show_hn"
+  ],
+  "author": "epicbasquew",
+  "children": [
+   39952152
+  ],
+  "created_at": "2024-04-06T12:25:57Z",
+  "created_at_i": 1712406357,
+  "num_comments": 2,
+  "objectID": "39951988",
+  "points": 19,
+  "story_id": 39951988,
+  "story_text": "Hello HN!<p>I wanted to share a side project of mine: a fully standalone app that uses a local LLM (specifically Mistral 7B) for document interaction using RAG. It supports a wide variety of document types and is designed to run right after installation. There are still quite a few bugs to iron out and many features I&#x27;m excited to add. Considering this is my first time working on such a project, I&#x27;m really happy with the progress and am learning a ton!<p>The project is open source, so I please feel free to check out my work and leave any feedback :)",
+  "title": "Show HN: app for interaction with documents using local LLM (mini Chat With RTX)",
+  "updated_at": "2024-09-20T16:50:26Z",
+  "url": "https://github.com/alexpinel/Dot"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "ericcurtin"
+   },
+   "story_text": {
+    "fullyHighlighted": false,
+    "matchLevel": "partial",
+    "matchedWords": [
+     "local"
+    ],
+    "value": "Hey Hacker News,<p>We're the maintainers of docker/model-runner and wanted to share some major updates we're excited about.<p>Link: <a href=\"https://github.com/docker/model-runner\" rel=\"nofollow\">https://github.com/docker/model-runner</a><p>We are rebooting the community:<p><a href=\"https://www.docker.com/blog/rebooting-model-runner-community/\" rel=\"nofollow\">https://www.docker.com/blog/rebooting-model-runner-community...</a><p>At its core, model-runner is a simple, backend-agnostic tool for downloading and running <em>local</em> large language models. Think of it as a consistent interface to interact with different model backends. One of our main backends is llama.cpp, and we make it a point to contribute any improvements we make back upstream to their project. It also allows people to transport models via OCI registries like Docker Hub. Docker Hub hosts our curated <em>local</em> AI model collection, packaged as OCI Artifacts and ready to run. You can easily download, share, and upload models on Docker Hub, making it a central hub for both containerized applications and the next wave of generative AI.<p>We've been working hard on a few things recently:<p>- Vulkan and AMD Support: We've just merged support for Vulkan, which opens up <em>local</em> inference to a much wider range of GPUs, especially from AMD.<p>- Contributor Experience: We refactored the project into a monorepo. The main goal was to make the architecture clearer and dramatically lower the barrier for new contributors to get involved and understand the codebase.<p>- It's Fully Open Source: We know that a project from Docker might raise questions about its openness. To be clear, this is a 100% open-source, Apache 2.0 licensed project. We want to build a community around it and welcome all contributions, from documentation fixes to new model backends.<p>- DGX Spark day-0 support, we've got it!<p>Our goal is to grow the community. We'll be here all day to answer any questions you have. We'd love for you to check it out, give us a star if you like it, and let us know what you think.<p>Thanks!"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Show HN: docker/model-runner – an open-source tool for <em>local</em> <em>LLMs</em>"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://github.com/docker/model-runner"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_ericcurtin",
+   "story_45579368",
+   "show_hn"
+  ],
+  "author": "ericcurtin",
+  "children": [
+   45579611,
+   45579658,
+   45579666,
+   45580116,
+   45580655,
+   45667142
+  ],
+  "created_at": "2025-10-14T12:44:55Z",
+  "created_at_i": 1760445895,
+  "num_comments": 10,
+  "objectID": "45579368",
+  "points": 18,
+  "story_id": 45579368,
+  "story_text": "Hey Hacker News,<p>We&#x27;re the maintainers of docker&#x2F;model-runner and wanted to share some major updates we&#x27;re excited about.<p>Link: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;docker&#x2F;model-runner\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;docker&#x2F;model-runner</a><p>We are rebooting the community:<p><a href=\"https:&#x2F;&#x2F;www.docker.com&#x2F;blog&#x2F;rebooting-model-runner-community&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.docker.com&#x2F;blog&#x2F;rebooting-model-runner-community...</a><p>At its core, model-runner is a simple, backend-agnostic tool for downloading and running local large language models. Think of it as a consistent interface to interact with different model backends. One of our main backends is llama.cpp, and we make it a point to contribute any improvements we make back upstream to their project. It also allows people to transport models via OCI registries like Docker Hub. Docker Hub hosts our curated local AI model collection, packaged as OCI Artifacts and ready to run. You can easily download, share, and upload models on Docker Hub, making it a central hub for both containerized applications and the next wave of generative AI.<p>We&#x27;ve been working hard on a few things recently:<p>- Vulkan and AMD Support: We&#x27;ve just merged support for Vulkan, which opens up local inference to a much wider range of GPUs, especially from AMD.<p>- Contributor Experience: We refactored the project into a monorepo. The main goal was to make the architecture clearer and dramatically lower the barrier for new contributors to get involved and understand the codebase.<p>- It&#x27;s Fully Open Source: We know that a project from Docker might raise questions about its openness. To be clear, this is a 100% open-source, Apache 2.0 licensed project. We want to build a community around it and welcome all contributions, from documentation fixes to new model backends.<p>- DGX Spark day-0 support, we&#x27;ve got it!<p>Our goal is to grow the community. We&#x27;ll be here all day to answer any questions you have. We&#x27;d love for you to check it out, give us a star if you like it, and let us know what you think.<p>Thanks!",
+  "title": "Show HN: docker/model-runner – an open-source tool for local LLMs",
+  "updated_at": "2026-03-05T22:52:19Z",
+  "url": "https://github.com/docker/model-runner"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "NiekvdMaas"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "WebGPU in Chrome Canary now supports float16 for faster <em>local</em> <em>LLM</em> inference"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://twitter.com/nisten/status/1698796718840598850"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_NiekvdMaas",
+   "story_37387873"
+  ],
+  "author": "NiekvdMaas",
+  "children": [
+   37387890,
+   37388695
+  ],
+  "created_at": "2023-09-05T04:29:10Z",
+  "created_at_i": 1693888150,
+  "num_comments": 5,
+  "objectID": "37387873",
+  "points": 18,
+  "story_id": 37387873,
+  "title": "WebGPU in Chrome Canary now supports float16 for faster local LLM inference",
+  "updated_at": "2024-09-20T15:05:39Z",
+  "url": "https://twitter.com/nisten/status/1698796718840598850"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "rkwz"
+   },
+   "story_text": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "There are quite a few <em>local</em> <em>LLMs</em> released in the past few months, do you run them? If so, what are your usecases?<p>Personally, I find them good, but very slow (RTX 3050, Mistral 7B) and hard to make them output in a consistent format (JSON, bullet points). GPT 3.5 makes it look like a pointless exercise from a speed and consistency perspective.<p>Any usecases for <em>Local</em> <em>LLMs</em> apart from them being <em>local</em> so we can feed sensitive documents?"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Ask HN: What do you do with <em>Local</em> <em>LLMs</em>?"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_rkwz",
+   "story_39986581",
+   "ask_hn"
+  ],
+  "author": "rkwz",
+  "children": [
+   39987220,
+   39988667,
+   40002528,
+   40006355,
+   40008192
+  ],
+  "created_at": "2024-04-10T03:07:01Z",
+  "created_at_i": 1712718421,
+  "num_comments": 19,
+  "objectID": "39986581",
+  "points": 17,
+  "story_id": 39986581,
+  "story_text": "There are quite a few local LLMs released in the past few months, do you run them? If so, what are your usecases?<p>Personally, I find them good, but very slow (RTX 3050, Mistral 7B) and hard to make them output in a consistent format (JSON, bullet points). GPT 3.5 makes it look like a pointless exercise from a speed and consistency perspective.<p>Any usecases for Local LLMs apart from them being local so we can feed sensitive documents?",
+  "title": "Ask HN: What do you do with Local LLMs?",
+  "updated_at": "2024-11-30T17:38:47Z"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "guerby"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "The New Linux Kernel AI Bot Uncovering Bugs Is a <em>Local</em> <em>LLM</em> on Framework Desktop"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://www.phoronix.com/news/Clanker-T1000-AMD-Ryzen-AI-Max"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_guerby",
+   "story_47914388"
+  ],
+  "author": "guerby",
+  "children": [
+   47915193
+  ],
+  "created_at": "2026-04-26T21:00:38Z",
+  "created_at_i": 1777237238,
+  "num_comments": 1,
+  "objectID": "47914388",
+  "points": 17,
+  "story_id": 47914388,
+  "title": "The New Linux Kernel AI Bot Uncovering Bugs Is a Local LLM on Framework Desktop",
+  "updated_at": "2026-05-08T04:27:17Z",
+  "url": "https://www.phoronix.com/news/Clanker-T1000-AMD-Ryzen-AI-Max"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "briansun"
+   },
+   "story_text": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "2025 feels like a breakout year for <em>local</em> models. Open‑weight releases are getting genuinely useful: from Google’s Gemma to recent *gpt‑oss* drops, the gap with frontier commercial models keeps narrowing for many day‑to‑day tasks.<p>Yet outside of this community, <em>local</em> <em>LLMs</em> still don’t seem mainstream. My hunch: *great UX and durable apps are still thin on the ground.*<p>If you are using <em>local</em> models, I’d love to learn from your setup and workflows. Please be specific so others can calibrate:<p>Model(s) &amp; size: exact name/version, and quantization (e.g., Q4_K_M).<p>Runtime/tooling: e.g., Ollama, LM studio, etc.<p>Hardware: CPU/GPU details (VRAM/RAM), OS. If laptop/edge/home servers, mention that.<p>Workflows where <em>local</em> wins: privacy/offline, data security, coding, huge amount extraction, RAG over your files, agents/tools, screen capture processing—what’s actually sticking for you?<p>Pain points: quality on complex reasoning, context management, tool reliability, long‑form coherence, energy/thermals, memory, Windows/Mac/Linux quirks.<p>Favorite app today: the one you actually open daily (and why).<p>Wishlist: the app you wish existed.<p>Gotchas/tips: config flags, quant choices, prompt patterns, or evaluation snippets that made a real difference.<p>If you’re not using <em>local</em> models yet, what’s the blocker—setup friction, quality, missing integrations, battery/thermals, or just “cloud is easier”? Links are welcome, but what helps most is concrete numbers and anecdotes from real use.<p>A simple reply template (optional):<p>```\nModel(s): \nRuntime/tooling: \nHardware: \nUse cases that stick: \nPain points: \nFavorite app: \nWishlist: \n```<p>Also curious how people think about privacy and security in practice. Thanks!"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Ask HN: Are you running <em>local</em> <em>LLMs</em>? What are your key use cases?"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_briansun",
+   "story_44837130",
+   "ask_hn"
+  ],
+  "author": "briansun",
+  "children": [
+   44837139,
+   44837169,
+   44838003,
+   44839307,
+   44839591,
+   44839609,
+   44839698,
+   44839910
+  ],
+  "created_at": "2025-08-08T14:07:05Z",
+  "created_at_i": 1754662025,
+  "num_comments": 15,
+  "objectID": "44837130",
+  "points": 16,
+  "story_id": 44837130,
+  "story_text": "2025 feels like a breakout year for local models. Open‑weight releases are getting genuinely useful: from Google’s Gemma to recent *gpt‑oss* drops, the gap with frontier commercial models keeps narrowing for many day‑to‑day tasks.<p>Yet outside of this community, local LLMs still don’t seem mainstream. My hunch: *great UX and durable apps are still thin on the ground.*<p>If you are using local models, I’d love to learn from your setup and workflows. Please be specific so others can calibrate:<p>Model(s) &amp; size: exact name&#x2F;version, and quantization (e.g., Q4_K_M).<p>Runtime&#x2F;tooling: e.g., Ollama, LM studio, etc.<p>Hardware: CPU&#x2F;GPU details (VRAM&#x2F;RAM), OS. If laptop&#x2F;edge&#x2F;home servers, mention that.<p>Workflows where local wins: privacy&#x2F;offline, data security, coding, huge amount extraction, RAG over your files, agents&#x2F;tools, screen capture processing—what’s actually sticking for you?<p>Pain points: quality on complex reasoning, context management, tool reliability, long‑form coherence, energy&#x2F;thermals, memory, Windows&#x2F;Mac&#x2F;Linux quirks.<p>Favorite app today: the one you actually open daily (and why).<p>Wishlist: the app you wish existed.<p>Gotchas&#x2F;tips: config flags, quant choices, prompt patterns, or evaluation snippets that made a real difference.<p>If you’re not using local models yet, what’s the blocker—setup friction, quality, missing integrations, battery&#x2F;thermals, or just “cloud is easier”? Links are welcome, but what helps most is concrete numbers and anecdotes from real use.<p>A simple reply template (optional):<p>```\nModel(s): \nRuntime&#x2F;tooling: \nHardware: \nUse cases that stick: \nPain points: \nFavorite app: \nWishlist: \n```<p>Also curious how people think about privacy and security in practice. Thanks!",
+  "title": "Ask HN: Are you running local LLMs? What are your key use cases?",
+  "updated_at": "2026-03-05T22:30:39Z"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "mdp2021"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Running <em>Local</em> <em>LLMs</em>? [Tenstorrent] 32GB Card Might Be Better Than Your RTX 5090"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://www.hardware-corner.net/tenstorrent-card-is-it-better-then-rtx/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_mdp2021",
+   "story_43618025"
+  ],
+  "author": "mdp2021",
+  "children": [
+   43618046,
+   43618638,
+   43618862
+  ],
+  "created_at": "2025-04-08T03:07:11Z",
+  "created_at_i": 1744081631,
+  "num_comments": 6,
+  "objectID": "43618025",
+  "points": 16,
+  "story_id": 43618025,
+  "title": "Running Local LLMs? [Tenstorrent] 32GB Card Might Be Better Than Your RTX 5090",
+  "updated_at": "2025-04-08T13:24:54Z",
+  "url": "https://www.hardware-corner.net/tenstorrent-card-is-it-better-then-rtx/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "Igor_Wiwi"
+   },
+   "story_text": {
+    "fullyHighlighted": false,
+    "matchLevel": "partial",
+    "matchedWords": [
+     "local"
+    ],
+    "value": "I built localLLLM: a small community project for running <em>local</em> models.<p>Live: <a href=\"https://locallllm.fly.dev\" rel=\"nofollow\">https://locallllm.fly.dev</a><p>The goal is simple: if someone has model + OS + GPU + RAM, they should get steps that actually work (ideally one liner)<p>I need help populating and validating guides.<p>If you run <em>local</em> models, please submit one working recipe (or report what failed).\nWould love to hear general feedback as well!"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Show HN: LocalLLM – Recipes for Running the <em>Local</em> <em>LLM</em> (Need Contributors)"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://locallllm.fly.dev"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_Igor_Wiwi",
+   "story_47876556",
+   "show_hn"
+  ],
+  "author": "Igor_Wiwi",
+  "children": [
+   47876752
+  ],
+  "created_at": "2026-04-23T15:01:24Z",
+  "created_at_i": 1776956484,
+  "num_comments": 2,
+  "objectID": "47876556",
+  "points": 16,
+  "story_id": 47876556,
+  "story_text": "I built localLLLM: a small community project for running local models.<p>Live: <a href=\"https:&#x2F;&#x2F;locallllm.fly.dev\" rel=\"nofollow\">https:&#x2F;&#x2F;locallllm.fly.dev</a><p>The goal is simple: if someone has model + OS + GPU + RAM, they should get steps that actually work (ideally one liner)<p>I need help populating and validating guides.<p>If you run local models, please submit one working recipe (or report what failed).\nWould love to hear general feedback as well!",
+  "title": "Show HN: LocalLLM – Recipes for Running the Local LLM (Need Contributors)",
+  "updated_at": "2026-05-05T20:44:11Z",
+  "url": "https://locallllm.fly.dev"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "sabrina_ramonov"
+   },
+   "story_text": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "Me: finetuning Llama3 for SAT test questions"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Ask HN: What do you use <em>local</em> <em>LLMs</em> for?"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_sabrina_ramonov",
+   "story_40287323",
+   "ask_hn"
+  ],
+  "author": "sabrina_ramonov",
+  "children": [
+   40287589,
+   40290380,
+   40292776,
+   40293713,
+   40293782,
+   40295198,
+   40301663
+  ],
+  "created_at": "2024-05-07T15:55:48Z",
+  "created_at_i": 1715097348,
+  "num_comments": 18,
+  "objectID": "40287323",
+  "points": 15,
+  "story_id": 40287323,
+  "story_text": "Me: finetuning Llama3 for SAT test questions",
+  "title": "Ask HN: What do you use local LLMs for?",
+  "updated_at": "2024-09-20T17:04:37Z"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "Ms-J"
+   },
+   "story_text": {
+    "fullyHighlighted": false,
+    "matchLevel": "partial",
+    "matchedWords": [
+     "llm"
+    ],
+    "value": "I've been wanting to run <em>LLM</em>'s locally and it looks like there is a huge amount of interest from others as well to finally run and create our own chat style models.<p>I came across https://github.com/jmorganca/ollama in a wonderful HN submission a few days ago. I do have a Macbook Pro M1 that was top of the line in 2022, the only problem is I have Debian on it as I use Linux.<p>Could someone point me in the right direction for a beginner like my self on how to run for example Wizard Vicuna Uncensored locally on Linux? I would very much appreciate it, thanks for reading."
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Ask HN: <em>Local</em> <em>LLM</em>'s"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_Ms-J",
+   "story_37069297",
+   "ask_hn"
+  ],
+  "author": "Ms-J",
+  "children": [
+   37069423,
+   37069652,
+   37071365,
+   37071377,
+   37071542,
+   37071642,
+   37083170,
+   37089597,
+   37157479
+  ],
+  "created_at": "2023-08-09T22:35:11Z",
+  "created_at_i": 1691620511,
+  "num_comments": 12,
+  "objectID": "37069297",
+  "points": 15,
+  "story_id": 37069297,
+  "story_text": "I&#x27;ve been wanting to run LLM&#x27;s locally and it looks like there is a huge amount of interest from others as well to finally run and create our own chat style models.<p>I came across https:&#x2F;&#x2F;github.com&#x2F;jmorganca&#x2F;ollama in a wonderful HN submission a few days ago. I do have a Macbook Pro M1 that was top of the line in 2022, the only problem is I have Debian on it as I use Linux.<p>Could someone point me in the right direction for a beginner like my self on how to run for example Wizard Vicuna Uncensored locally on Linux? I would very much appreciate it, thanks for reading.",
+  "title": "Ask HN: Local LLM's",
+  "updated_at": "2024-09-20T14:52:05Z"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "eiskalt"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Show HN: An educational <em>Local</em> Qwen3 <em>LLM</em> Inference project written in Rust"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://github.com/reinterpretcat/qwen3-rs"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_eiskalt",
+   "story_44544088",
+   "show_hn"
+  ],
+  "author": "eiskalt",
+  "children": [
+   44544089
+  ],
+  "created_at": "2025-07-12T18:44:52Z",
+  "created_at_i": 1752345892,
+  "num_comments": 1,
+  "objectID": "44544088",
+  "points": 15,
+  "story_id": 44544088,
+  "title": "Show HN: An educational Local Qwen3 LLM Inference project written in Rust",
+  "updated_at": "2025-07-17T14:17:50Z",
+  "url": "https://github.com/reinterpretcat/qwen3-rs"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "T-A"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Gaia: An Open-Source Project from AMD for Running <em>Local</em> <em>LLMs</em>"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "https://www.amd.com/en/developer/resources/technical-articles/gaia-an-open-source-project-from-amd-for-running-<em>local</em>-<em>llms</em>-on-ryzen-ai.html"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_T-A",
+   "story_43439862"
+  ],
+  "author": "T-A",
+  "children": [
+   43441464
+  ],
+  "created_at": "2025-03-21T19:17:57Z",
+  "created_at_i": 1742584677,
+  "num_comments": 1,
+  "objectID": "43439862",
+  "points": 15,
+  "story_id": 43439862,
+  "title": "Gaia: An Open-Source Project from AMD for Running Local LLMs",
+  "updated_at": "2025-03-22T11:11:46Z",
+  "url": "https://www.amd.com/en/developer/resources/technical-articles/gaia-an-open-source-project-from-amd-for-running-local-llms-on-ryzen-ai.html"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "stanyy"
+   },
+   "story_text": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "I built an open source web app that generates cover letters using <em>local</em> AI models (Ollama, LM Studio, vLLM, etc.) so your resume and job application data never leaves your machine.<p>No placeholders. No typing. Letters are ready to copy and paste.<p>The workflow is:\n1. Upload your resume (PDF) - it gets parsed and cached in your browser.\n2. Paste the job description\n3. Get a personalized cover letter in ~5 seconds<p>It connects to any OpenAI-compatible <em>local</em> <em>LLM</em> endpoint. I use it with Ollama + llama3.2, but it works with any <em>local</em> model server.<p>Key features:\n- 100% <em>local</em> and private depending on the <em>LLM</em> of your choice\n- Smart resume parsing with pdf-parse\n- Multi-language support (you can add more languages)\n- Editable output with one-click copy<p>I made this because I was tired of wasting time with writing letters while applying for jobs. All other tools I tried weren't as quick as I wanted because I still needed to modify the letters to replace placeholders.<p>I also didn't find any tool that let's me use my <em>local</em> <em>LLM</em> for free, and I didn't want to pay for ChatGPT/Claude API calls for every job application.<p>The output quality is good, and it can bypass some AI detectors.<p>It's open source too and free to use. You can self-host it or run it locally in development mode.<p>GitHub: <a href=\"https://github.com/stanleyume/coverlettermaker\" rel=\"nofollow\">https://github.com/stanleyume/coverlettermaker</a><p>Cheers :)"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Show HN: Cover letter generator with Ollama/<em>local</em> <em>LLMs</em> (Open source)"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://github.com/stanleyume/coverlettermaker"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_stanyy",
+   "story_46428699",
+   "show_hn"
+  ],
+  "author": "stanyy",
+  "children": [
+   46428998,
+   46429004,
+   46429033,
+   46429035,
+   46429049,
+   46429075,
+   46429095,
+   46429189,
+   46432754
+  ],
+  "created_at": "2025-12-30T02:11:03Z",
+  "created_at_i": 1767060663,
+  "num_comments": 17,
+  "objectID": "46428699",
+  "points": 14,
+  "story_id": 46428699,
+  "story_text": "I built an open source web app that generates cover letters using local AI models (Ollama, LM Studio, vLLM, etc.) so your resume and job application data never leaves your machine.<p>No placeholders. No typing. Letters are ready to copy and paste.<p>The workflow is:\n1. Upload your resume (PDF) - it gets parsed and cached in your browser.\n2. Paste the job description\n3. Get a personalized cover letter in ~5 seconds<p>It connects to any OpenAI-compatible local LLM endpoint. I use it with Ollama + llama3.2, but it works with any local model server.<p>Key features:\n- 100% local and private depending on the LLM of your choice\n- Smart resume parsing with pdf-parse\n- Multi-language support (you can add more languages)\n- Editable output with one-click copy<p>I made this because I was tired of wasting time with writing letters while applying for jobs. All other tools I tried weren&#x27;t as quick as I wanted because I still needed to modify the letters to replace placeholders.<p>I also didn&#x27;t find any tool that let&#x27;s me use my local LLM for free, and I didn&#x27;t want to pay for ChatGPT&#x2F;Claude API calls for every job application.<p>The output quality is good, and it can bypass some AI detectors.<p>It&#x27;s open source too and free to use. You can self-host it or run it locally in development mode.<p>GitHub: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;stanleyume&#x2F;coverlettermaker\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;stanleyume&#x2F;coverlettermaker</a><p>Cheers :)",
+  "title": "Show HN: Cover letter generator with Ollama/local LLMs (Open source)",
+  "updated_at": "2026-08-14T07:23:36Z",
+  "url": "https://github.com/stanleyume/coverlettermaker"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "throwawayyy9237"
+   },
+   "story_text": {
+    "fullyHighlighted": false,
+    "matchLevel": "partial",
+    "matchedWords": [
+     "llm"
+    ],
+    "value": "I'm fairly new to the <em>LLM</em> landscape, so I'm asking for help in finding a suitable solution for my requirements.<p>For my work (software engineer) I usually take a fairly big amount of markdown notes as a braindump (and not particularly well organised).<p>I wanted to ask what are my options for a <em>LLM</em> that could be trained with my personal notes and provide answers to prompts in order to organise the ideas and information. Some examples would be:<p>- What is the deadline for X\n- Give me all the tasks that mention Y and have a due date of Z\n- Create an agenda for a meeting on A<p>etc..<p>Powerful reasoning is not essential (if that's the correct terminology), the focus would be on correctly identifying topics (in the above example).<p>Some additionalt requirements are:<p>- This would run on a commodity Linux machine, but with relatively modern specs (64Gb RAM, i7 Raptor Lake, but fairly average/low-end GPU)\n- I would need this to run in &quot;air gapped&quot; way. i.e. no outside transfer of information, since I might use data I don't want to share (even unknowingly)<p>Thank you"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Ask HN: <em>Local</em> <em>LLM</em> Recommendation?"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_throwawayyy9237",
+   "story_38022917",
+   "ask_hn"
+  ],
+  "author": "throwawayyy9237",
+  "children": [
+   38023657,
+   38025210,
+   38025441,
+   38030417,
+   38051480
+  ],
+  "created_at": "2023-10-26T07:50:50Z",
+  "created_at_i": 1698306650,
+  "num_comments": 6,
+  "objectID": "38022917",
+  "points": 14,
+  "story_id": 38022917,
+  "story_text": "I&#x27;m fairly new to the LLM landscape, so I&#x27;m asking for help in finding a suitable solution for my requirements.<p>For my work (software engineer) I usually take a fairly big amount of markdown notes as a braindump (and not particularly well organised).<p>I wanted to ask what are my options for a LLM that could be trained with my personal notes and provide answers to prompts in order to organise the ideas and information. Some examples would be:<p>- What is the deadline for X\n- Give me all the tasks that mention Y and have a due date of Z\n- Create an agenda for a meeting on A<p>etc..<p>Powerful reasoning is not essential (if that&#x27;s the correct terminology), the focus would be on correctly identifying topics (in the above example).<p>Some additionalt requirements are:<p>- This would run on a commodity Linux machine, but with relatively modern specs (64Gb RAM, i7 Raptor Lake, but fairly average&#x2F;low-end GPU)\n- I would need this to run in &quot;air gapped&quot; way. i.e. no outside transfer of information, since I might use data I don&#x27;t want to share (even unknowingly)<p>Thank you",
+  "title": "Ask HN: Local LLM Recommendation?",
+  "updated_at": "2024-09-20T15:25:38Z"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "pietrushnic"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Dual RTX 5060 Ti 16GB vs. RTX 3090 for <em>Local</em> <em>LLMs</em>"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "partial",
+    "matchedWords": [
+     "llm"
+    ],
+    "value": "https://www.hardware-corner.net/guides/dual-rtx-5060-ti-16gb-vs-rtx-3090-<em>llm</em>/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_pietrushnic",
+   "story_44198805"
+  ],
+  "author": "pietrushnic",
+  "children": [
+   44200328,
+   44200470,
+   44201307,
+   44201765
+  ],
+  "created_at": "2025-06-06T08:18:21Z",
+  "created_at_i": 1749197901,
+  "num_comments": 5,
+  "objectID": "44198805",
+  "points": 14,
+  "story_id": 44198805,
+  "title": "Dual RTX 5060 Ti 16GB vs. RTX 3090 for Local LLMs",
+  "updated_at": "2025-06-08T23:14:51Z",
+  "url": "https://www.hardware-corner.net/guides/dual-rtx-5060-ti-16gb-vs-rtx-3090-llm/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "quantas"
+   },
+   "story_text": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Hey HN,\nI'm excited to share AnyLM, a desktop app I've been working on. I love tinkering with <em>local</em> <em>LLMs</em> (via Ollama and LMStudio) but often found myself wishing for a more polished, unified UI similar to what ChatGPT offers, where all my conversations are in one place.<p>Out of that frustration I've built AnyLM, which aims to solve that by providing a single, native application (currently for Windows, with macOS and more planned) to interact with your <em>local</em> models from LM Studio/Ollama but also models from api providers like OpenAI, Anthropic and Google.<p>This has been a fun (and challenging!) project. I'd be super grateful for any feedback, suggestions, or if you just want to try it out and let me know what you think!"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Show HN: AnyLM – ChatGPT-Like UI for <em>Local</em> <em>LLMs</em>"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://anylm.app"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_quantas",
+   "story_44106059",
+   "show_hn"
+  ],
+  "author": "quantas",
+  "children": [
+   44111539,
+   44113169
+  ],
+  "created_at": "2025-05-27T11:58:23Z",
+  "created_at_i": 1748347103,
+  "num_comments": 4,
+  "objectID": "44106059",
+  "points": 13,
+  "story_id": 44106059,
+  "story_text": "Hey HN,\nI&#x27;m excited to share AnyLM, a desktop app I&#x27;ve been working on. I love tinkering with local LLMs (via Ollama and LMStudio) but often found myself wishing for a more polished, unified UI similar to what ChatGPT offers, where all my conversations are in one place.<p>Out of that frustration I&#x27;ve built AnyLM, which aims to solve that by providing a single, native application (currently for Windows, with macOS and more planned) to interact with your local models from LM Studio&#x2F;Ollama but also models from api providers like OpenAI, Anthropic and Google.<p>This has been a fun (and challenging!) project. I&#x27;d be super grateful for any feedback, suggestions, or if you just want to try it out and let me know what you think!",
+  "title": "Show HN: AnyLM – ChatGPT-Like UI for Local LLMs",
+  "updated_at": "2025-06-06T07:46:11Z",
+  "url": "https://anylm.app"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "felarof"
+   },
+   "story_text": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Hi HN – we're the founders of BrowserOS.com (YC S24), and we're building an open-source agentic web browser. We're a fork of Chromium and our goal is to let non-developers create and run useful agents locally on their browser.<p>--- When we launched a month ago, we thought we had the right approach: a &quot;one-shot&quot; agent where you give it a high-level task like &quot;order toothpaste from Amazon,&quot; and it would figure out the plan and execute it.<p>But we quickly ran into a problem that we've been struggling with ever since: the user experience was completely hit-or-miss. Sometimes agent worked like magic, but other times the agent would get stuck, generate a wrong plan, or just wander off course. It wasn't reliable enough for anyone to trust it.<p>This forced us to go back to the drawing board and question the UX. We spent the last few weeks experimenting with three different ways a user could build an agent:<p>A) Drag-and-drop workflows: Similar to tools like n8n. This approach creates very reliable agents, but we found that the interface felt complex and intimidating for new users. One tester (my wife) said: &quot;This is more work than just doing the task myself.&quot; Building a simple workflow took 20+ minutes of configuration.<p>B) The &quot;one-shot&quot; agents: This was our starting point. You give the agent a high-level goal and it does the rest. It feels magical when it works, but it's brittle, and smaller <em>local</em> models really struggle to create good plans on their own.<p>C) Plan-follower agents: A middle ground where a human provides a simple, high-level plan in natural language, and the <em>LLM</em> executes each step. The <em>LLM</em> doesn't have to plan; it just has to follow instructions, like a junior employee.<p>--- After building and trying all three, we've landed on C) as the best trade-off between reliability and ease of use. Here's the demo <a href=\"https://youtu.be/ulTjRMCGJzQ\" rel=\"nofollow\">https://youtu.be/ulTjRMCGJzQ</a><p>For example, instead of just saying &quot;order toothpaste,&quot; the user provides a simple plan:<p>1. Navigate to Amazon<p>2. Search for Sensodyne toothpaste<p>3. Select 1 pack of Sensodyne toothpaste from the results<p>4. Add the selected toothpaste to the cart<p>5. Proceed to checkout<p>6. Verify that there is only one item in the cart. If there is more than one item, alert me<p>7. Finally place the order<p>With this guidance, our success rate jumped from 30% to ~80%, even with <em>local</em> models. The trade-off: users spend 30 seconds writing a plan instead of just stating a goal. But they get reliability in return. Note that our agent builder gives a good starting plan, and then the user has to just edit/customize it.<p>--- You can try out our agent builder and let us know what you think. We're big proponents of privacy, so we have first-class support for <em>local</em> <em>LLMs</em>. You can try GPT-OSS via Ollama or LMStudio and it works great!<p>I'll be hanging around here most of the day, happy to answer any questions!"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Show HN: BrowserOS -- browser agents with GPT-OSS, <em>local</em> <em>llms</em>"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://github.com/browseros-ai/BrowserOS"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_felarof",
+   "story_44987221",
+   "show_hn"
+  ],
+  "author": "felarof",
+  "children": [
+   44987568
+  ],
+  "created_at": "2025-08-22T17:27:00Z",
+  "created_at_i": 1755883620,
+  "num_comments": 2,
+  "objectID": "44987221",
+  "points": 12,
+  "story_id": 44987221,
+  "story_text": "Hi HN – we&#x27;re the founders of BrowserOS.com (YC S24), and we&#x27;re building an open-source agentic web browser. We&#x27;re a fork of Chromium and our goal is to let non-developers create and run useful agents locally on their browser.<p>--- When we launched a month ago, we thought we had the right approach: a &quot;one-shot&quot; agent where you give it a high-level task like &quot;order toothpaste from Amazon,&quot; and it would figure out the plan and execute it.<p>But we quickly ran into a problem that we&#x27;ve been struggling with ever since: the user experience was completely hit-or-miss. Sometimes agent worked like magic, but other times the agent would get stuck, generate a wrong plan, or just wander off course. It wasn&#x27;t reliable enough for anyone to trust it.<p>This forced us to go back to the drawing board and question the UX. We spent the last few weeks experimenting with three different ways a user could build an agent:<p>A) Drag-and-drop workflows: Similar to tools like n8n. This approach creates very reliable agents, but we found that the interface felt complex and intimidating for new users. One tester (my wife) said: &quot;This is more work than just doing the task myself.&quot; Building a simple workflow took 20+ minutes of configuration.<p>B) The &quot;one-shot&quot; agents: This was our starting point. You give the agent a high-level goal and it does the rest. It feels magical when it works, but it&#x27;s brittle, and smaller local models really struggle to create good plans on their own.<p>C) Plan-follower agents: A middle ground where a human provides a simple, high-level plan in natural language, and the LLM executes each step. The LLM doesn&#x27;t have to plan; it just has to follow instructions, like a junior employee.<p>--- After building and trying all three, we&#x27;ve landed on C) as the best trade-off between reliability and ease of use. Here&#x27;s the demo <a href=\"https:&#x2F;&#x2F;youtu.be&#x2F;ulTjRMCGJzQ\" rel=\"nofollow\">https:&#x2F;&#x2F;youtu.be&#x2F;ulTjRMCGJzQ</a><p>For example, instead of just saying &quot;order toothpaste,&quot; the user provides a simple plan:<p>1. Navigate to Amazon<p>2. Search for Sensodyne toothpaste<p>3. Select 1 pack of Sensodyne toothpaste from the results<p>4. Add the selected toothpaste to the cart<p>5. Proceed to checkout<p>6. Verify that there is only one item in the cart. If there is more than one item, alert me<p>7. Finally place the order<p>With this guidance, our success rate jumped from 30% to ~80%, even with local models. The trade-off: users spend 30 seconds writing a plan instead of just stating a goal. But they get reliability in return. Note that our agent builder gives a good starting plan, and then the user has to just edit&#x2F;customize it.<p>--- You can try out our agent builder and let us know what you think. We&#x27;re big proponents of privacy, so we have first-class support for local LLMs. You can try GPT-OSS via Ollama or LMStudio and it works great!<p>I&#x27;ll be hanging around here most of the day, happy to answer any questions!",
+  "title": "Show HN: BrowserOS -- browser agents with GPT-OSS, local llms",
+  "updated_at": "2026-05-21T03:12:04Z",
+  "url": "https://github.com/browseros-ai/BrowserOS"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "tpurves"
+   },
+   "story_text": {
+    "fullyHighlighted": false,
+    "matchLevel": "partial",
+    "matchedWords": [
+     "llm"
+    ],
+    "value": "To anyone upgrading their daily driver Mac this year, are you considering going to a Max + high memory config? eg. with the hope (now or in near future) of being able to do usefully run agents/<em>LLMs</em> locally on your main machine?<p>Or is the few extra thousand dollars difference between a base and max-spec MBP still just better spent on literally any other practical option (like different harware, remote hardware, cloud AI subscriptions or credits). Or wait to see if there will be an M5 Studio or what inferencing performance next year's M6 may bring?<p>I am tempted, but even with some new models getting skinnier and more efficient, I am not sure moore's law and the M5 generation is quite there yet to be worth the trouble?<p>What call's are ya'll making and why?"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Ask HN: M5 MacBook Pro buyers, worth spending the $$$ to maybe run <em>LLMs</em> <em>local</em>?"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_tpurves",
+   "story_47566687",
+   "ask_hn"
+  ],
+  "author": "tpurves",
+  "children": [
+   47567202,
+   47567627,
+   47568864,
+   47568986,
+   47570427,
+   47573404,
+   47576054,
+   47579141,
+   47581931,
+   47585198,
+   47596471,
+   47609876,
+   47692025
+  ],
+  "created_at": "2026-03-29T20:02:58Z",
+  "created_at_i": 1774814578,
+  "num_comments": 12,
+  "objectID": "47566687",
+  "points": 11,
+  "story_id": 47566687,
+  "story_text": "To anyone upgrading their daily driver Mac this year, are you considering going to a Max + high memory config? eg. with the hope (now or in near future) of being able to do usefully run agents&#x2F;LLMs locally on your main machine?<p>Or is the few extra thousand dollars difference between a base and max-spec MBP still just better spent on literally any other practical option (like different harware, remote hardware, cloud AI subscriptions or credits). Or wait to see if there will be an M5 Studio or what inferencing performance next year&#x27;s M6 may bring?<p>I am tempted, but even with some new models getting skinnier and more efficient, I am not sure moore&#x27;s law and the M5 generation is quite there yet to be worth the trouble?<p>What call&#x27;s are ya&#x27;ll making and why?",
+  "title": "Ask HN: M5 MacBook Pro buyers, worth spending the $$$ to maybe run LLMs local?",
+  "updated_at": "2026-09-19T00:02:35Z"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "alfiedotwtf"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Ask HN: Running <em>local</em> <em>LLMs</em>? What's your model and hardware"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_alfiedotwtf",
+   "story_48698057",
+   "ask_hn"
+  ],
+  "author": "alfiedotwtf",
+  "children": [
+   48698319,
+   48699452,
+   48700908,
+   48701441,
+   48703425,
+   48706847,
+   48708614,
+   48713411
+  ],
+  "created_at": "2026-06-27T13:20:11Z",
+  "created_at_i": 1782566411,
+  "num_comments": 9,
+  "objectID": "48698057",
+  "points": 11,
+  "story_id": 48698057,
+  "title": "Ask HN: Running local LLMs? What's your model and hardware",
+  "updated_at": "2026-07-29T03:54:53Z"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "manyoso"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "The Release of GPT4All 3.0: The Open-Source <em>Local</em> <em>LLM</em> Desktop App"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://blog.nomic.ai/posts/one-year-of-gpt4all"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_manyoso",
+   "story_40857974"
+  ],
+  "author": "manyoso",
+  "children": [
+   40857975
+  ],
+  "created_at": "2024-07-02T16:06:41Z",
+  "created_at_i": 1719936401,
+  "num_comments": 1,
+  "objectID": "40857974",
+  "points": 11,
+  "story_id": 40857974,
+  "title": "The Release of GPT4All 3.0: The Open-Source Local LLM Desktop App",
+  "updated_at": "2024-09-20T17:24:06Z",
+  "url": "https://blog.nomic.ai/posts/one-year-of-gpt4all"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "omertt27"
+   },
+   "story_text": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "As developers, We are using very powerful <em>llms</em>.But pricing are getting higher day by day.Many developers start to get mac mini for <em>local</em> <em>llms</em>.At the end of the day, are we gonna back to not very powerfull <em>llms</em> because of costs? What Do you think?"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Ask HN: Are we gonna back less powerful <em>local</em> <em>LLMs</em>"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_omertt27",
+   "story_48050350",
+   "ask_hn"
+  ],
+  "author": "omertt27",
+  "children": [
+   48050450,
+   48050506,
+   48050519,
+   48054350,
+   48060169,
+   48061849,
+   48067061,
+   48071261,
+   48077482,
+   48080805,
+   48082722
+  ],
+  "created_at": "2026-05-07T15:07:29Z",
+  "created_at_i": 1778166449,
+  "num_comments": 11,
+  "objectID": "48050350",
+  "points": 10,
+  "story_id": 48050350,
+  "story_text": "As developers, We are using very powerful llms.But pricing are getting higher day by day.Many developers start to get mac mini for local llms.At the end of the day, are we gonna back to not very powerfull llms because of costs? What Do you think?",
+  "title": "Ask HN: Are we gonna back less powerful local LLMs",
+  "updated_at": "2026-05-18T13:45:41Z"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "Haeuserschlucht"
+   },
+   "story_text": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "What applications(as in use cases, not in software names) have you found for <em>local</em> <em>LLMs</em> that you use yourself on a daily basis, and which <em>LLMs</em> do you use?"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Ask HN: How do you use <em>local</em> <em>LLMs</em>?"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_Haeuserschlucht",
+   "story_43125486",
+   "ask_hn"
+  ],
+  "author": "Haeuserschlucht",
+  "children": [
+   43125590,
+   43147760,
+   43173794
+  ],
+  "created_at": "2025-02-21T08:52:01Z",
+  "created_at_i": 1740127921,
+  "num_comments": 7,
+  "objectID": "43125486",
+  "points": 10,
+  "story_id": 43125486,
+  "story_text": "What applications(as in use cases, not in software names) have you found for local LLMs that you use yourself on a daily basis, and which LLMs do you use?",
+  "title": "Ask HN: How do you use local LLMs?",
+  "updated_at": "2025-02-26T18:52:08Z"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "anditherobot"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Ask HN: What is your <em>local</em> <em>LLM</em> setup?"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_anditherobot",
+   "story_41843632",
+   "ask_hn"
+  ],
+  "author": "anditherobot",
+  "children": [
+   41843646,
+   41843742,
+   41844235,
+   41844352,
+   41844383,
+   41845936
+  ],
+  "created_at": "2024-10-15T00:15:11Z",
+  "created_at_i": 1728951311,
+  "num_comments": 7,
+  "objectID": "41843632",
+  "points": 10,
+  "story_id": 41843632,
+  "title": "Ask HN: What is your local LLM setup?",
+  "updated_at": "2024-10-16T14:55:56Z"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "SvenBosau"
+   },
+   "story_text": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "I built an Excel add-in that connects to Ollama, so you can run <em>local</em> <em>LLMs</em> like Llama3 directly inside Excel. I call it XLlama.<p>You can use it like a regular formula:\n=XLlamaPrompt(&quot;Is Excel a database&quot;)\nor run it on an entire range.<p>No API calls. No cloud. No subscriptions. Everything runs locally.<p>It’s useful for quick tasks like extracting names, emails, or phone numbers from text, or for doing light data analysis without leaving Excel.<p>Would love feedback, especially from people who use Excel daily."
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Show HN: I integrated Ollama into Excel to run <em>local</em> <em>LLMs</em>"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://pythonandvba.com/xllama/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_SvenBosau",
+   "story_44860900",
+   "show_hn"
+  ],
+  "author": "SvenBosau",
+  "children": [
+   44860942,
+   44862487,
+   44863313,
+   44863992
+  ],
+  "created_at": "2025-08-11T05:11:54Z",
+  "created_at_i": 1754889114,
+  "num_comments": 5,
+  "objectID": "44860900",
+  "points": 10,
+  "story_id": 44860900,
+  "story_text": "I built an Excel add-in that connects to Ollama, so you can run local LLMs like Llama3 directly inside Excel. I call it XLlama.<p>You can use it like a regular formula:\n=XLlamaPrompt(&quot;Is Excel a database&quot;)\nor run it on an entire range.<p>No API calls. No cloud. No subscriptions. Everything runs locally.<p>It’s useful for quick tasks like extracting names, emails, or phone numbers from text, or for doing light data analysis without leaving Excel.<p>Would love feedback, especially from people who use Excel daily.",
+  "title": "Show HN: I integrated Ollama into Excel to run local LLMs",
+  "updated_at": "2026-03-05T22:32:41Z",
+  "url": "https://pythonandvba.com/xllama/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "mr_o47"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Show HN: Minute – An Offline Meeting Notetaker Using <em>Local</em> <em>LLMs</em>"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://minutenotes.app/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_mr_o47",
+   "story_50510760",
+   "show_hn"
+  ],
+  "author": "mr_o47",
+  "children": [
+   50513006,
+   50515742
+  ],
+  "created_at": "2026-11-15T21:06:26Z",
+  "created_at_i": 1794776786,
+  "num_comments": 2,
+  "objectID": "50510760",
+  "points": 10,
+  "story_id": 50510760,
+  "title": "Show HN: Minute – An Offline Meeting Notetaker Using Local LLMs",
+  "updated_at": "2026-11-16T21:01:37Z",
+  "url": "https://minutenotes.app/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "Xanpavle"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "ROCmFix and InferBench – AMD <em>Local</em>-<em>LLM</em> Setup and Vulkan vs. Hip Benchmarking"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://github.com/xanpavle/rocmfix"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_Xanpavle",
+   "story_49770070"
+  ],
+  "author": "Xanpavle",
+  "children": [
+   49770071,
+   49770353,
+   49775857
+  ],
+  "created_at": "2026-09-19T20:57:23Z",
+  "created_at_i": 1789851443,
+  "num_comments": 2,
+  "objectID": "49770070",
+  "points": 10,
+  "story_id": 49770070,
+  "title": "ROCmFix and InferBench – AMD Local-LLM Setup and Vulkan vs. Hip Benchmarking",
+  "updated_at": "2026-09-24T12:48:37Z",
+  "url": "https://github.com/xanpavle/rocmfix"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "twelvenmonkeys"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Podman Desktop launches GUI for running <em>local</em> <em>LLMs</em>"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://github.com/containers/podman-desktop-extension-ai-lab"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_twelvenmonkeys",
+   "story_40297592"
+  ],
+  "author": "twelvenmonkeys",
+  "children": [
+   40298523,
+   40298711
+  ],
+  "created_at": "2024-05-08T12:57:03Z",
+  "created_at_i": 1715173023,
+  "num_comments": 2,
+  "objectID": "40297592",
+  "points": 10,
+  "story_id": 40297592,
+  "title": "Podman Desktop launches GUI for running local LLMs",
+  "updated_at": "2024-09-20T17:05:40Z",
+  "url": "https://github.com/containers/podman-desktop-extension-ai-lab"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "jeremyfowers"
+   },
+   "story_text": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Hi HN! We're Jeremy, Victoria, Krishna, and Daniel from the <em>local</em> <em>LLM</em> (Lemonade SDK) team at AMD and we're building Infinity Arcade (<a href=\"https://infinity-arcade.app\" rel=\"nofollow\">https://infinity-arcade.app</a>). This project combines an open-source app and model to demonstrate what is possible for <em>local</em> <em>LLM</em> coding on the ~200 million everyday laptops out there with 16 GB of RAM. The progress has been surprisingly good, so I thought I'd show it here.<p>The problem: while <em>LLM</em> coding is amazing with large cloud-based models, the results you get with today's open-source 7B-8B parameter models (the maximum size for an average consumer laptop) are anything but inspiring. Even when we constrain ourselves to something &quot;easy&quot;, like vibe coding retro arcade games in Python, the best sub-8B-parameter models can barely produce working copies of Snake and Pong.<p>Our solution: first, we needed an app that would make it easy to drive <em>local</em> LLMs with exactly the right prompts and features for creating games. We built three minimal agents: Create, Remix, and Debug. This allows users to make new games, make changes to existing games, and allows the system to automatically fix its own bugs.<p>Second, we needed to build our own model because none of the open-source offerings were cutting it. We assembled a dataset with &gt;50k lines of high-quality Python game code, then used LORA SFT to create Playable1-GGUF (<a href=\"https://huggingface.co/playable/Playable1-GGUF\" rel=\"nofollow\">https://huggingface.co/playable/Playable1-GGUF</a>): by far the world's highest performing 7B model at this task. It can handle 3x more game types and many fun riffs, like &quot;space invaders with exploding bullets&quot; and &quot;breakout where the ball accelerates every time, I hit it.&quot;<p>There's a short GIF with a demo of the outputs here: <a href=\"https://github.com/lemonade-sdk/assets/blob/main/arcade/aracde-201-demo-shiny.gif\" rel=\"nofollow\">https://github.com/lemonade-sdk/assets/blob/main/arcade/arac...</a>\nAnd one showing the full UI here: <a href=\"https://github.com/lemonade-sdk/assets/blob/main/arcade/infinity-arcade-demo.gif\" rel=\"nofollow\">https://github.com/lemonade-sdk/assets/blob/main/arcade/infi...</a><p>Ultimately, the goal is to deliver a reference design that inspires startups to build with <em>local</em> LLMs. <em>Local</em> has no ongoing cloud costs and no privacy/security concern with sharing user's data over the internet. The main challenges are the capabilities of smaller <em>local</em> models, as well as the work to integrate a software stack that is relatively less mature than OpenAI/Open Router APIs. We believe Infinity Arcade shows that both challenges can be overcome and the benefits of <em>local</em> can be realized.<p>What you can do today: download the app from GitHub, install with 1 click, run Infinity Arcade and its <em>LLM</em> 100% free and <em>local</em>, check out the training data and process for the fine-tuned model, and build your own app using all of this as a reference.<p>Links:<p>GitHub: <a href=\"https://github.com/lemonade-sdk/infinity-arcade\" rel=\"nofollow\">https://github.com/lemonade-sdk/infinity-arcade</a><p>Model: <a href=\"https://huggingface.co/playable/Playable1-GGUF\" rel=\"nofollow\">https://huggingface.co/playable/Playable1-GGUF</a><p>We’d love to hear your feedback! Are you convinced that the benefits of <em>local</em> outweigh the challenges? Do you have all the resources you need to get started? Let us know in the comments!"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Show HN: Infinity Arcade–Open-source <em>local</em> <em>LLM</em> showcase for generating games"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://github.com/lemonade-sdk/infinity-arcade"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_jeremyfowers",
+   "story_45581582",
+   "show_hn"
+  ],
+  "author": "jeremyfowers",
+  "created_at": "2025-10-14T15:57:03Z",
+  "created_at_i": 1760457423,
+  "num_comments": 0,
+  "objectID": "45581582",
+  "points": 10,
+  "story_id": 45581582,
+  "story_text": "Hi HN! We&#x27;re Jeremy, Victoria, Krishna, and Daniel from the local LLM (Lemonade SDK) team at AMD and we&#x27;re building Infinity Arcade (<a href=\"https:&#x2F;&#x2F;infinity-arcade.app\" rel=\"nofollow\">https:&#x2F;&#x2F;infinity-arcade.app</a>). This project combines an open-source app and model to demonstrate what is possible for local LLM coding on the ~200 million everyday laptops out there with 16 GB of RAM. The progress has been surprisingly good, so I thought I&#x27;d show it here.<p>The problem: while LLM coding is amazing with large cloud-based models, the results you get with today&#x27;s open-source 7B-8B parameter models (the maximum size for an average consumer laptop) are anything but inspiring. Even when we constrain ourselves to something &quot;easy&quot;, like vibe coding retro arcade games in Python, the best sub-8B-parameter models can barely produce working copies of Snake and Pong.<p>Our solution: first, we needed an app that would make it easy to drive local LLMs with exactly the right prompts and features for creating games. We built three minimal agents: Create, Remix, and Debug. This allows users to make new games, make changes to existing games, and allows the system to automatically fix its own bugs.<p>Second, we needed to build our own model because none of the open-source offerings were cutting it. We assembled a dataset with &gt;50k lines of high-quality Python game code, then used LORA SFT to create Playable1-GGUF (<a href=\"https:&#x2F;&#x2F;huggingface.co&#x2F;playable&#x2F;Playable1-GGUF\" rel=\"nofollow\">https:&#x2F;&#x2F;huggingface.co&#x2F;playable&#x2F;Playable1-GGUF</a>): by far the world&#x27;s highest performing 7B model at this task. It can handle 3x more game types and many fun riffs, like &quot;space invaders with exploding bullets&quot; and &quot;breakout where the ball accelerates every time, I hit it.&quot;<p>There&#x27;s a short GIF with a demo of the outputs here: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;lemonade-sdk&#x2F;assets&#x2F;blob&#x2F;main&#x2F;arcade&#x2F;aracde-201-demo-shiny.gif\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;lemonade-sdk&#x2F;assets&#x2F;blob&#x2F;main&#x2F;arcade&#x2F;arac...</a>\nAnd one showing the full UI here: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;lemonade-sdk&#x2F;assets&#x2F;blob&#x2F;main&#x2F;arcade&#x2F;infinity-arcade-demo.gif\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;lemonade-sdk&#x2F;assets&#x2F;blob&#x2F;main&#x2F;arcade&#x2F;infi...</a><p>Ultimately, the goal is to deliver a reference design that inspires startups to build with local LLMs. Local has no ongoing cloud costs and no privacy&#x2F;security concern with sharing user&#x27;s data over the internet. The main challenges are the capabilities of smaller local models, as well as the work to integrate a software stack that is relatively less mature than OpenAI&#x2F;Open Router APIs. We believe Infinity Arcade shows that both challenges can be overcome and the benefits of local can be realized.<p>What you can do today: download the app from GitHub, install with 1 click, run Infinity Arcade and its LLM 100% free and local, check out the training data and process for the fine-tuned model, and build your own app using all of this as a reference.<p>Links:<p>GitHub: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;lemonade-sdk&#x2F;infinity-arcade\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;lemonade-sdk&#x2F;infinity-arcade</a><p>Model: <a href=\"https:&#x2F;&#x2F;huggingface.co&#x2F;playable&#x2F;Playable1-GGUF\" rel=\"nofollow\">https:&#x2F;&#x2F;huggingface.co&#x2F;playable&#x2F;Playable1-GGUF</a><p>We’d love to hear your feedback! Are you convinced that the benefits of local outweigh the challenges? Do you have all the resources you need to get started? Let us know in the comments!",
+  "title": "Show HN: Infinity Arcade–Open-source local LLM showcase for generating games",
+  "updated_at": "2026-03-05T22:52:26Z",
+  "url": "https://github.com/lemonade-sdk/infinity-arcade"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "fizzlk"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Alpha-One RISC-V (StarPro64 Based) for <em>Local</em> <em>LLM</em> Use Now in Stock"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "https://linuxgizmos.com/updated-alpha-one-leverages-risc-v-starpro64-for-compact-<em>local</em>-<em>llm</em>-deployment/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_fizzlk",
+   "story_44560921"
+  ],
+  "author": "fizzlk",
+  "created_at": "2025-07-14T14:48:27Z",
+  "created_at_i": 1752504507,
+  "num_comments": 0,
+  "objectID": "44560921",
+  "points": 10,
+  "story_id": 44560921,
+  "title": "Alpha-One RISC-V (StarPro64 Based) for Local LLM Use Now in Stock",
+  "updated_at": "2025-09-09T15:03:38Z",
+  "url": "https://linuxgizmos.com/updated-alpha-one-leverages-risc-v-starpro64-for-compact-local-llm-deployment/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "nvbkdw"
+   },
+   "title": {
+    "fullyHighlighted": true,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "<em>Local</em> <em>LLM</em>"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "partial",
+    "matchedWords": [
+     "llm"
+    ],
+    "value": "https://old.reddit.com/r/LocalLLaMA/comments/17vcr9d/<em>llm</em>_comparisontest_2x_34b_yi_dolphin_nous/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_nvbkdw",
+   "story_38272993"
+  ],
+  "author": "nvbkdw",
+  "created_at": "2023-11-15T03:33:47Z",
+  "created_at_i": 1700019227,
+  "num_comments": 0,
+  "objectID": "38272993",
+  "points": 10,
+  "story_id": 38272993,
+  "title": "Local LLM",
+  "updated_at": "2024-09-20T15:41:06Z",
+  "url": "https://old.reddit.com/r/LocalLLaMA/comments/17vcr9d/llm_comparisontest_2x_34b_yi_dolphin_nous/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "raullen"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Show HN: Rapid-MLX – Run <em>local</em> <em>LLMs</em> on Mac, 2-3x faster than alternatives"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://github.com/raullenchai/Rapid-MLX"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_raullen",
+   "story_47816238",
+   "show_hn"
+  ],
+  "author": "raullen",
+  "children": [
+   47816239,
+   47974394
+  ],
+  "created_at": "2026-04-18T14:33:55Z",
+  "created_at_i": 1776522835,
+  "num_comments": 4,
+  "objectID": "47816238",
+  "points": 9,
+  "story_id": 47816238,
+  "title": "Show HN: Rapid-MLX – Run local LLMs on Mac, 2-3x faster than alternatives",
+  "updated_at": "2026-11-07T13:59:16Z",
+  "url": "https://github.com/raullenchai/Rapid-MLX"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "benburtenshaw"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Hugging Face is doing a free and open course on fine tuning <em>local</em> <em>LLMs</em>"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://github.com/huggingface/smol-course"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_benburtenshaw",
+   "story_42307700"
+  ],
+  "author": "benburtenshaw",
+  "children": [
+   42307701,
+   42307769
+  ],
+  "created_at": "2024-12-03T16:09:24Z",
+  "created_at_i": 1733242164,
+  "num_comments": 4,
+  "objectID": "42307700",
+  "points": 9,
+  "story_id": 42307700,
+  "title": "Hugging Face is doing a free and open course on fine tuning local LLMs",
+  "updated_at": "2025-02-02T05:01:56Z",
+  "url": "https://github.com/huggingface/smol-course"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "_hhff"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Where the flower grows: <em>Local</em> <em>LLMs</em> and the case for private AI"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://garden3d.substack.com/p/where-the-flower-grows"
+   }
+  },
+  "_tags": [
+   "story",
+   "author__hhff",
+   "story_46062212"
+  ],
+  "author": "_hhff",
+  "children": [
+   46063179,
+   46065326
+  ],
+  "created_at": "2025-11-26T20:55:05Z",
+  "created_at_i": 1764190505,
+  "num_comments": 2,
+  "objectID": "46062212",
+  "points": 9,
+  "story_id": 46062212,
+  "title": "Where the flower grows: Local LLMs and the case for private AI",
+  "updated_at": "2026-03-05T23:08:28Z",
+  "url": "https://garden3d.substack.com/p/where-the-flower-grows"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "jborichevskiy"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "LocalScore: A <em>Local</em> <em>LLM</em> Benchmark"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://www.localscore.ai/blog"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_jborichevskiy",
+   "story_43585270"
+  ],
+  "author": "jborichevskiy",
+  "children": [
+   43585326,
+   43595750,
+   43597479
+  ],
+  "created_at": "2025-04-04T17:15:04Z",
+  "created_at_i": 1743786904,
+  "num_comments": 2,
+  "objectID": "43585270",
+  "points": 9,
+  "story_id": 43585270,
+  "title": "LocalScore: A Local LLM Benchmark",
+  "updated_at": "2025-04-06T01:26:57Z",
+  "url": "https://www.localscore.ai/blog"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "mooreds"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Run a <em>Local</em> <em>LLM</em>, and discover why LLMs are unpredictable"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "https://newsletter.bphogan.com/archive/issue-51-run-a-<em>local</em>-<em>llm</em>-and-discover-why-llms/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_mooreds",
+   "story_47622496"
+  ],
+  "author": "mooreds",
+  "created_at": "2026-04-03T02:06:48Z",
+  "created_at_i": 1775182008,
+  "num_comments": 0,
+  "objectID": "47622496",
+  "points": 9,
+  "story_id": 47622496,
+  "title": "Run a Local LLM, and discover why LLMs are unpredictable",
+  "updated_at": "2026-04-09T01:17:59Z",
+  "url": "https://newsletter.bphogan.com/archive/issue-51-run-a-local-llm-and-discover-why-llms/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "luthiraabeykoon"
+   },
+   "story_text": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "The biggest shift is that Julie now supports fully <em>local</em> <em>LLMs</em> and agentic workflows. It’s no longer limited to answering questions about what’s on screen. It can now run writing and coding agents, and optionally take concrete actions on your computer under supervision.<p>What’s new:<p>- <em>Local</em> <em>LLM</em> support. Julie can now run entirely on-device,<p>- Agentic computer use. I added a computer-use mode with demos showing multi-step actions like clicking, typing, and navigation.<p>- Writing and coding agents. Draft, refactor, and iterate in-place without moving into a separate workspace.<p>- Installers are now available, so setup is a lot simpler.<p>- Significant performance improvements across startup time, memory usage, and latency.<p>I also wrote a full walkthrough and demos covering how the agents work and where the boundaries are:\n<a href=\"https://tryjulie.vercel.app/\" rel=\"nofollow\">https://tryjulie.vercel.app/</a><p>Repo + installers:\n<a href=\"https://github.com/Luthiraa/julie\" rel=\"nofollow\">https://github.com/Luthiraa/julie</a><p>Thanks for all the support and feedback. From the bottom of my heart, I really appreciate it. I’ve loved building this, and it’s been one of the fastest things I’ve taken from idea to something real that people are actually using. I really love this community.<p>If you enjoyed checking it out, a star on the repo would mean a lot and helps more people find it."
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Show HN: Julie update – <em>local</em> <em>LLMs</em>, CUA, installers and perf gains"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://tryjulie.vercel.app/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_luthiraabeykoon",
+   "story_46520784",
+   "show_hn"
+  ],
+  "author": "luthiraabeykoon",
+  "children": [
+   46520810,
+   46521444,
+   46521730
+  ],
+  "created_at": "2026-01-07T00:10:08Z",
+  "created_at_i": 1767744608,
+  "num_comments": 5,
+  "objectID": "46520784",
+  "points": 8,
+  "story_id": 46520784,
+  "story_text": "The biggest shift is that Julie now supports fully local LLMs and agentic workflows. It’s no longer limited to answering questions about what’s on screen. It can now run writing and coding agents, and optionally take concrete actions on your computer under supervision.<p>What’s new:<p>- Local LLM support. Julie can now run entirely on-device,<p>- Agentic computer use. I added a computer-use mode with demos showing multi-step actions like clicking, typing, and navigation.<p>- Writing and coding agents. Draft, refactor, and iterate in-place without moving into a separate workspace.<p>- Installers are now available, so setup is a lot simpler.<p>- Significant performance improvements across startup time, memory usage, and latency.<p>I also wrote a full walkthrough and demos covering how the agents work and where the boundaries are:\n<a href=\"https:&#x2F;&#x2F;tryjulie.vercel.app&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;tryjulie.vercel.app&#x2F;</a><p>Repo + installers:\n<a href=\"https:&#x2F;&#x2F;github.com&#x2F;Luthiraa&#x2F;julie\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;Luthiraa&#x2F;julie</a><p>Thanks for all the support and feedback. From the bottom of my heart, I really appreciate it. I’ve loved building this, and it’s been one of the fastest things I’ve taken from idea to something real that people are actually using. I really love this community.<p>If you enjoyed checking it out, a star on the repo would mean a lot and helps more people find it.",
+  "title": "Show HN: Julie update – local LLMs, CUA, installers and perf gains",
+  "updated_at": "2026-03-05T23:17:50Z",
+  "url": "https://tryjulie.vercel.app/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "limondas"
+   },
+   "story_text": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Claude Code like agentic workflow ai too costly for me.Any <em>LLM</em> can I run with VSCode at the below setup?\n16ram\nIntel core i7 h processor 13gen\n512gb NVMe SSD\nI want to run the ai as <em>local</em> agentic workflow with Vscode.I want use LLAMA agent to build it.\nI have tried Gemma3 270M, Qwen3.5 4bit ,they are fast but less coding focused.\nI will be grateful for your response.\nThank you."
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Ask HN: Any <em>Local</em> <em>LLM</em> can I run without GPU for <em>Local</em> Agentic workflow AI?"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_limondas",
+   "story_48487147",
+   "ask_hn"
+  ],
+  "author": "limondas",
+  "children": [
+   48487256,
+   48496121,
+   48591865
+  ],
+  "created_at": "2026-06-11T06:54:57Z",
+  "created_at_i": 1781160897,
+  "num_comments": 4,
+  "objectID": "48487147",
+  "points": 8,
+  "story_id": 48487147,
+  "story_text": "Claude Code like agentic workflow ai too costly for me.Any LLM can I run with VSCode at the below setup?\n16ram\nIntel core i7 h processor 13gen\n512gb NVMe SSD\nI want to run the ai as local agentic workflow with Vscode.I want use LLAMA agent to build it.\nI have tried Gemma3 270M, Qwen3.5 4bit ,they are fast but less coding focused.\nI will be grateful for your response.\nThank you.",
+  "title": "Ask HN: Any Local LLM can I run without GPU for Local Agentic workflow AI?",
+  "updated_at": "2026-07-29T03:54:53Z"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "Haeuserschlucht"
+   },
+   "story_text": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "I'm asking because it seems that nobody really does that. Yes, there are some projects here and there, but ultimately everybody just jumps over to cloud <em>LLMs</em>. Everything is cloud. People pay for GPU usage somewhere in the middle of nowhere. But nobody really uses <em>local</em> <em>LLMs</em> long term. They say, &quot;Well, it's so great. <em>Local</em> <em>LLMs</em> work on small devices they even work on your mobile phone.&quot;<p>I have to say there's one exception for me and that's Whisper. I actually do use Whisper a lot. But I just don't use <em>local</em> <em>LLMs</em>. They're just really, really bad compared to cloud GPUs.<p>And I don't know why, because for me it seems that having a speech-to-text model is much more challenging to create than just a model that creates text.<p>But it seems that they really cannot remove the differences and have it run on consumer computers. And so I also go back to cloud <em>LLMs</em>, all privacy aside."
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Ask HN: Who is using <em>local</em> <em>LLMs</em> in a production environment here?"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_Haeuserschlucht",
+   "story_46463734",
+   "ask_hn"
+  ],
+  "author": "Haeuserschlucht",
+  "children": [
+   46465343,
+   46465672
+  ],
+  "created_at": "2026-01-02T11:26:18Z",
+  "created_at_i": 1767353178,
+  "num_comments": 3,
+  "objectID": "46463734",
+  "points": 8,
+  "story_id": 46463734,
+  "story_text": "I&#x27;m asking because it seems that nobody really does that. Yes, there are some projects here and there, but ultimately everybody just jumps over to cloud LLMs. Everything is cloud. People pay for GPU usage somewhere in the middle of nowhere. But nobody really uses local LLMs long term. They say, &quot;Well, it&#x27;s so great. Local LLMs work on small devices they even work on your mobile phone.&quot;<p>I have to say there&#x27;s one exception for me and that&#x27;s Whisper. I actually do use Whisper a lot. But I just don&#x27;t use local LLMs. They&#x27;re just really, really bad compared to cloud GPUs.<p>And I don&#x27;t know why, because for me it seems that having a speech-to-text model is much more challenging to create than just a model that creates text.<p>But it seems that they really cannot remove the differences and have it run on consumer computers. And so I also go back to cloud LLMs, all privacy aside.",
+  "title": "Ask HN: Who is using local LLMs in a production environment here?",
+  "updated_at": "2026-03-05T23:17:50Z"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "mdp2021"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Bring your own brain? Why <em>local</em> <em>LLMs</em> are taking off"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "https://www.theregister.com/2025/08/31/<em>local</em>_<em>llm</em>_opinion_column/"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_mdp2021",
+   "story_45081937"
+  ],
+  "author": "mdp2021",
+  "children": [
+   45082065
+  ],
+  "created_at": "2025-08-31T10:00:19Z",
+  "created_at_i": 1756634419,
+  "num_comments": 1,
+  "objectID": "45081937",
+  "points": 8,
+  "story_id": 45081937,
+  "title": "Bring your own brain? Why local LLMs are taking off",
+  "updated_at": "2026-03-05T22:35:13Z",
+  "url": "https://www.theregister.com/2025/08/31/local_llm_opinion_column/"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "grauk"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Relm – <em>local</em> <em>LLMs</em> as base-R objects, with interpretability"
+   },
+   "url": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "https://github.com/Vadale/R-ebirth"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_grauk",
+   "story_48843409"
+  ],
+  "author": "grauk",
+  "children": [
+   48843410
+  ],
+  "created_at": "2026-07-09T09:58:28Z",
+  "created_at_i": 1783591108,
+  "num_comments": 0,
+  "objectID": "48843409",
+  "points": 8,
+  "story_id": 48843409,
+  "title": "Relm – local LLMs as base-R objects, with interpretability",
+  "updated_at": "2026-07-15T00:37:03Z",
+  "url": "https://github.com/Vadale/R-ebirth"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "andreaborio"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Re-quantizing a <em>local</em> <em>LLM</em> 14x faster by skipping the tensors that didn't change"
+   },
+   "url": {
+    "fullyHighlighted": false,
+    "matchLevel": "partial",
+    "matchedWords": [
+     "local"
+    ],
+    "value": "https://andreaborio.substack.com/p/re-quantizing-a-<em>local</em>-model-14-faster"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_andreaborio",
+   "story_48475730"
+  ],
+  "author": "andreaborio",
+  "children": [
+   48475733
+  ],
+  "created_at": "2026-06-10T13:05:32Z",
+  "created_at_i": 1781096732,
+  "num_comments": 0,
+  "objectID": "48475730",
+  "points": 8,
+  "story_id": 48475730,
+  "title": "Re-quantizing a local LLM 14x faster by skipping the tensors that didn't change",
+  "updated_at": "2026-06-12T00:48:19Z",
+  "url": "https://andreaborio.substack.com/p/re-quantizing-a-local-model-14-faster"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "nancy_le"
+   },
+   "story_text": {
+    "fullyHighlighted": false,
+    "matchLevel": "partial",
+    "matchedWords": [
+     "local"
+    ],
+    "value": "I want to build a private AI setup for my company. Im thinking of hosting our model locally instead of in the cloud, using a server at the office that my team can access. Has anyone else done this and had success with it?<p>This setup will be used internally for uncensored chat, coding, image gen and analysis.<p>We're thinking of using a combo of hardware:<p>- RTX 4090 GPU (heard it's a beast)<p>- Threadripper Pro 5955WX (anyone used this one before?)<p>- SSD NVMe 1TB<p>What are your picks for a <em>local</em> AI setup? And what’s the minimum budget to achieve it?"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Ask HN: How much would you pay for <em>local</em> <em>LLMs</em>?"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_nancy_le",
+   "story_42307524",
+   "ask_hn"
+  ],
+  "author": "nancy_le",
+  "children": [
+   42307866,
+   42315051,
+   42321005,
+   42322772,
+   42323174,
+   42332366
+  ],
+  "created_at": "2024-12-03T15:55:37Z",
+  "created_at_i": 1733241337,
+  "num_comments": 11,
+  "objectID": "42307524",
+  "points": 7,
+  "story_id": 42307524,
+  "story_text": "I want to build a private AI setup for my company. Im thinking of hosting our model locally instead of in the cloud, using a server at the office that my team can access. Has anyone else done this and had success with it?<p>This setup will be used internally for uncensored chat, coding, image gen and analysis.<p>We&#x27;re thinking of using a combo of hardware:<p>- RTX 4090 GPU (heard it&#x27;s a beast)<p>- Threadripper Pro 5955WX (anyone used this one before?)<p>- SSD NVMe 1TB<p>What are your picks for a local AI setup? And what’s the minimum budget to achieve it?",
+  "title": "Ask HN: How much would you pay for local LLMs?",
+  "updated_at": "2024-12-09T16:19:09Z"
+ },
+ {
+  "_highlightResult": {
+   "author": {
+    "matchLevel": "none",
+    "matchedWords": [],
+    "value": "AbstractH24"
+   },
+   "story_text": {
+    "fullyHighlighted": false,
+    "matchLevel": "partial",
+    "matchedWords": [
+     "local"
+    ],
+    "value": "Feels to me like <em>local</em> models are an under-covered aspect of this whole AI boom.<p>If everything improves over time, at some point a good chunk of tasks won’t need to be done in data centers or be subject to the whims of a few frontier AI labs.<p>How close are we to that? Or is my thinking flawed?"
+   },
+   "title": {
+    "fullyHighlighted": false,
+    "matchLevel": "full",
+    "matchedWords": [
+     "local",
+     "llm"
+    ],
+    "value": "Ask HN: How close are we to <em>local</em> <em>LLMs</em> being useful? What's the impact?"
+   }
+  },
+  "_tags": [
+   "story",
+   "author_AbstractH24",
+   "story_48630423",
+   "ask_hn"
+  ],
+  "author": "AbstractH24",
+  "children": [
+   48630434,
+   48630601,
+   48630602,
+   48630706,
+   48633319,
+   48638399,
+   48662653,
+   48667875
+  ],
+  "created_at": "2026-06-22T14:13:47Z",
+  "created_at_i": 1782137627,
+  "num_comments": 7,
+  "objectID": "48630423",
+  "points": 7,
+  "story_id": 48630423,
+  "story_text": "Feels to me like local models are an under-covered aspect of this whole AI boom.<p>If everything improves over time, at some point a good chunk of tasks won’t need to be done in data centers or be subject to the whims of a few frontier AI labs.<p>How close are we to that? Or is my thinking flawed?",
+  "title": "Ask HN: How close are we to local LLMs being useful? What's the impact?",
+  "updated_at": "2026-11-03T14:20:01Z"
+ }
+]

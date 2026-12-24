@@ -14,8 +14,9 @@ def _source():
 
 
 class ServiceWorkerCacheTest(unittest.TestCase):
-    def test_cache_name_is_v8(self):
-        self.assertIn("agent-deck-v8", _source())
+    def test_cache_name_is_versioned(self):
+        # cache name is bumped on redesign/rebuild to force fresh shell
+        self.assertRegex(_source(), r"const CACHE = 'agent-deck-v\d+[^']*';")
 
     def test_shell_is_precached(self):
         src = _source()

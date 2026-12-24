@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T15:33:57",
+ "generated": "2026-12-21T18:34:31+08:00",
  "sources": {
   "github_gitlab_repos": {
    "file": "sweep_registry.json",
@@ -8560,7 +8560,514 @@
      }
     ]
    }
+  },
+  "play_batch3": {
+   "file": "play_batch3_20261220.json",
+   "entries": 83,
+   "data": {}
+  },
+  "play_batch4": {
+   "file": "play_batch4_20261220.json",
+   "entries": 140,
+   "data": {}
+  },
+  "editor_apis_20261220": {
+   "file": "editor_apis_20261220.json",
+   "entries": 7,
+   "data": {}
+  },
+  "termux_family_20261220": {
+   "file": "termux_family_20261220.json",
+   "entries": 5,
+   "data": {}
+  },
+  "roxum_github_20261220": {
+   "file": null,
+   "entries": 1,
+   "data": {
+    "package": "com.roxum",
+    "name": "Roxum IDE",
+    "license": "MIT",
+    "repo": "https://github.com/heckmon/roxum-ide",
+    "stars": 704,
+    "latest_release": "2.14.1",
+    "released": "2026-12-11T19:08:53Z",
+    "apk_asset": "roxum-full.apk (~936 MB)",
+    "aab_asset": "app-release.aab (~1.03 GB)",
+    "engine": "heckmon/code_forge (MIT, 177\u2605)",
+    "on_f_droid": false,
+    "on_izzy": "unreachable (DNS)",
+    "play_store_id": "com.roxum",
+    "note": "Verified via GitHub; absent from F-Droid main; Izzy DNS unreachable on device."
+   }
+  },
+  "instagram_rsCode_20261221": {
+   "file": null,
+   "entries": 1,
+   "data": {
+    "source": "Instagram Reel (sudipchaudharynp, ~2026-12-14)",
+    "url": "https://www.instagram.com/share/EFWK1mx37",
+    "caption": "RSCode brings VS Code to Rust with faster startup and lower memory usage. (#Rust #VSCode #Coding #DeveloperTools #OpenSource)",
+    "project": {
+     "repo": "rokartur/rscode",
+     "name": "RSCode - Visual Studio Code rebuilt in Rust",
+     "license": "Apache-2.0",
+     "stars": 14130,
+     "forks": 850,
+     "open_issues": 335,
+     "language": "Rust",
+     "homepage": "https://rscode.app",
+     "latest_release": "v1.151.0.4",
+     "released": "2026-12-18T08:44:59Z",
+     "platforms": [
+      "macOS",
+      "Linux",
+      "Windows"
+     ],
+     "android": false,
+     "coverage": "659/683 items done; 419/442 parts match upstream VS Code 1.151.0 1:1; 241 milestone tasks",
+     "related_repos": [
+      "wuwuzhazha/rscode-ai (Apache-2.0, RSCode 1.150.0 + Chinese workbench)",
+      "Aitherium/awcode (Apache-2.0, Aither Code built on RSCode 1.150.0)",
+      "c1ph3r-1337/rscode (0 stars, no licence, minimal 120fps Rust+GPUI remake)"
+     ],
+     "note": "Desktop IDE only; not on F-Droid/Izzy; relevant as an AI-assisted workbench reference."
+    }
+   }
+  },
+  "rsCode_android_ports_20261221": {
+   "file": null,
+   "entries": 5,
+   "data": {
+    "summary": "No published RSCode Android build; 4 experimental source-only ports; F-Droid 404 on 12 candidate package IDs.",
+    "f_droid": {
+     "candidate_packages_probed": 12,
+     "results": "all 404"
+    },
+    "ports": [
+     {
+      "repo": "ilham-daiee-muntahi/rscode-android",
+      "desc": "Native Android port of RSCode (VS Code in Rust/GPUI)",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "size_kb": 15833,
+      "pushed": "2026-12-15T11:39:59Z",
+      "android_module": true,
+      "releases": null,
+      "stars": 0
+     },
+     {
+      "repo": "nothing76766ii7-cpu/rscode-android",
+      "desc": "Experimental Android port of RSCode editor components \u2022 Rust + native Android",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "size_kb": 246,
+      "pushed": "2026-12-13T18:53:18Z",
+      "android_module": true,
+      "releases": null,
+      "stars": 0
+     },
+     {
+      "repo": "whaltermc/rscode-android",
+      "desc": "(no description) Gradle Kotlin app + Rust integration",
+      "lang": "Kotlin",
+      "license": "Apache-2.0",
+      "size_kb": 1386,
+      "pushed": "2026-12-19T18:10:01Z",
+      "android_module": true,
+      "releases": null,
+      "stars": 0
+     },
+     {
+      "repo": "MarsInsanity/rscode-android",
+      "desc": "(no description) port plan/docs + build scripts",
+      "lang": "Shell",
+      "license": null,
+      "size_kb": 386,
+      "pushed": "2026-12-15T23:41:54Z",
+      "android_module": true,
+      "releases": null,
+      "stars": 0
+     }
+    ],
+    "conclusion": "All ports are source-only experimental (0 stars, no releases/APKs, not on F-Droid/Izzy); canonical rokartur/rscode is desktop-only. No app entry invented."
+   }
+  },
+  "tiktok_sweep_20261221": {
+   "file": null,
+   "entries": 21,
+   "data": {
+    "summary": "21 TikTok vt.tiktok.com links read via agent-reach web/jina backend; captions cleaned of login/footer chrome.",
+    "themes": [
+     "offline/on-device AI",
+     "AI agents with own computer",
+     "dev/coding tools",
+     "repo roundups",
+     "OSINT",
+     "security",
+     "art/gallery"
+    ],
+    "notable": {
+     "PrivateLM": "mobile offline AI app",
+     "openset-llm": "CPU-only Qwen 3.8 engine, OpenAI-compatible",
+     "Cua": "AI agent own computer, 25k+ stars",
+     "RunAnywhere": "on-device LLM/speech/image SDK",
+     "Claude Code plugins / Ponytail / Claude Dive / Claude Unlimited": "Claude Code tooling",
+     "Zorela.io": "OSINT search"
+    },
+    "verdict": "Reference/signal items; no installable app; no new app entry invented."
+   }
+  },
+  "instagram_freetoken_20261221": {
+   "file": null,
+   "entries": 1,
+   "data": {
+    "source": "Instagram Reel (github_dev)",
+    "url": "https://www.instagram.com/share/FTm3Prv2u",
+    "repo": "https://github.com/flashml-org/freetoken",
+    "name": "FreeToken",
+    "owner": "flashml-org",
+    "stars": 18116,
+    "license": "Apache-2.0",
+    "pushed": "2026-12-18",
+    "homepage": "https://flashml.ai",
+    "language": "Python",
+    "description": "Local inference engine that runs frontier AI models on a gaming PC via smart GPU<->RAM memory swapping; private local assistant without cloud subscriptions.",
+    "note": "Reference/signal item only; no app entry invented. Relevant to local-first/keyless AI stack."
+   }
+  },
+  "instagram_free_for_dev_20261221": {
+   "file": null,
+   "entries": 1,
+   "data": {
+    "source": "Instagram post (sushilprompt)",
+    "url": "https://www.instagram.com/share/HYE4Chf3j",
+    "repo": "https://github.com/ripienaar/free-for-dev",
+    "name": "Free for Dev",
+    "owner": "ripienaar",
+    "stars": 146168,
+    "license": "None (no LICENSE file)",
+    "pushed": "2026-12-20",
+    "homepage": "https://free-for.dev/",
+    "language": "HTML",
+    "description": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev.",
+    "caption_claim_stars": "140K+",
+    "stars_claim_verified": true,
+    "note": "Real repo confirmed (not raj98chaudharii/free-for-developers 5\u2605 or other small forks). 140K+ claim accurate (~146K). Reference/signal item; no app entry invented."
+   }
+  },
+  "ai_api_surface_20261221": {
+   "file": "ai_api_surface_20261221.json",
+   "entries": 19,
+   "data": {
+    "note": "AI API surface sweep: fine-tuning, embeddings, image and video generation pricing/model surfaces (2026-12-21). Indicative blog/vendor comparison figures, not a price list.",
+    "sections": {
+     "fine_tuning": [
+      {
+       "name": "OpenAI tuned models",
+       "unit": "inference premium ~2x base + separate training job",
+       "confidence": "blog/vendor comparison"
+      },
+      {
+       "name": "Google Vertex / Gemini Enterprise Agent Platform",
+       "unit": "~$0.01 per 1,000 tokens SFT/RL",
+       "confidence": "blog figure"
+      },
+      {
+       "name": "Llama 3.1 8B fine-tuning",
+       "unit": "~$0.67 per 1M tokens",
+       "confidence": "blog figure"
+      },
+      {
+       "name": "Job cost sanity band",
+       "unit": "~$6-$450 for ~18M tokens",
+       "confidence": "blog figure"
+      }
+     ],
+     "embeddings": [
+      {
+       "name": "BGE-M3 style",
+       "unit": "~$0.008 per 1M tokens",
+       "confidence": "blog figure"
+      },
+      {
+       "name": "Voyage 3 Large style",
+       "unit": "~$0.18 per 1M tokens",
+       "confidence": "blog figure"
+      },
+      {
+       "name": "Voyage v5-omni",
+       "unit": "~$0.045 per 1M tokens multimodal (flat)",
+       "confidence": "blog figure"
+      },
+      {
+       "name": "OpenAI embeddings",
+       "unit": "dimensions parameter to shrink output vectors",
+       "confidence": "vendor API"
+      },
+      {
+       "name": "Cohere v4",
+       "unit": "256/512/1,024/1,536 dims at 128K context",
+       "confidence": "vendor API"
+      }
+     ],
+     "image": [
+      {
+       "name": "Indicative image band",
+       "unit": "~$0.04-$0.12 per image (1K class)",
+       "confidence": "blog/vendor comparison"
+      },
+      {
+       "name": "FLUX.2 pro",
+       "unit": "~$0.06 at 1K, ~$0.12 max quality",
+       "confidence": "blog figure"
+      },
+      {
+       "name": "Ideogram v3",
+       "unit": "~$0.07 per image",
+       "confidence": "blog figure"
+      },
+      {
+       "name": "Ideogram 4.6",
+       "unit": "~$0.008-$0.10 at 2K, ~$0.06-$0.20 at 4K",
+       "confidence": "blog figure"
+      }
+     ],
+     "video": [
+      {
+       "name": "Wan 3.0",
+       "unit": "~$0.0658 per 720p second",
+       "confidence": "blog figure"
+      },
+      {
+       "name": "Kling 3.0",
+       "unit": "~$0.0887 per 720p second",
+       "confidence": "blog figure"
+      },
+      {
+       "name": "Seedance 2.0 / 2.5",
+       "unit": "~$0.03-$0.216 per 720p second",
+       "confidence": "blog figure"
+      },
+      {
+       "name": "Veo 3.1",
+       "unit": "~$0.150 per 720p second",
+       "confidence": "blog figure"
+      },
+      {
+       "name": "Luma Ray3.2",
+       "unit": "~$0.06 per 720p second",
+       "confidence": "blog figure"
+      },
+      {
+       "name": "Pika 2.5",
+       "unit": "~$0.04 per 720p second",
+       "confidence": "blog figure"
+      },
+      {
+       "name": "Runway Gen-4.5",
+       "unit": "12 credits / ~$0.12 per 720p second",
+       "confidence": "blog figure"
+      },
+      {
+       "name": "Runway Gen-4 Turbo",
+       "unit": "5 credits / ~$0.05 per 720p second",
+       "confidence": "blog figure"
+      }
+     ]
+    },
+    "sum_check": 20,
+    "design_constraints": [
+     "Provider cards carry modality + unit price (per 1M tokens, per image, per second).",
+     "Cost-per-task estimator needs output shape (token count, image count/resolution, video duration).",
+     "Tag each figure with source confidence (vendor page vs blog comparison)."
+    ]
+   }
+  },
+  "compliance_benchmarks_20261221": {
+   "file": "compliance_benchmarks_20261221.json",
+   "entries": 10,
+   "data": {
+    "note": "Compliance/data-residency + model-selection research: EU AI Act GPAI enforcement from 2026-08-02 (fines up to EUR 15M or 3% worldwide turnover, Art. 101), high-risk obligations 2027-08-02; benchmark/harness variance; selection heuristics.",
+    "sections": {
+     "eu_ai_act": [
+      {
+       "name": "GPAI enforcement powers",
+       "unit": "from 2026-08-02; up to EUR 15M or 3% worldwide turnover (Art. 101)",
+       "confidence": "official EC pages + legal summaries"
+      },
+      {
+       "name": "GPAI base obligations",
+       "unit": "since 2025-08-02 (transparency, copyright, systemic risk for most impactful)",
+       "confidence": "official EC pages"
+      },
+      {
+       "name": "High-risk obligations",
+       "unit": "from 2027-08-02",
+       "confidence": "official EC pages"
+      }
+     ],
+     "data_residency": [
+      {
+       "name": "Region pinning vs retention",
+       "unit": "two separate toggles in provider cards",
+       "confidence": "design guidance"
+      }
+     ],
+     "benchmarks": [
+      {
+       "name": "Chatbot Arena",
+       "unit": "human preference, open chat; style bias",
+       "confidence": "field guide"
+      },
+      {
+       "name": "Artificial Analysis composite",
+       "unit": "benchmark mix + speed + price",
+       "confidence": "field guide"
+      },
+      {
+       "name": "Terminal-Bench",
+       "unit": "coding agents in terminal; harness-dependent",
+       "confidence": "field guide"
+      },
+      {
+       "name": "GPT-5 harness spread",
+       "unit": "~49.6% Codex CLI vs ~33.9% Mini-SWE-Agent (~15.7 pts)",
+       "confidence": "published comparison"
+      },
+      {
+       "name": "Gemini 2.5 Pro harness spread",
+       "unit": "~32.6% Terminus 2 vs ~15.7% OpenHands (~16.9 pts)",
+       "confidence": "published comparison"
+      }
+     ],
+     "selection_heuristic": [
+      {
+       "name": "Task class first",
+       "unit": "chat / coding agent / vision / embedding / fine-tune",
+       "confidence": "design guidance"
+      },
+      {
+       "name": "Cost per typical task",
+       "unit": "at user volume, not list price alone",
+       "confidence": "design guidance"
+      },
+      {
+       "name": "Latency/context vs workload",
+       "unit": "agent loops and long docs change the calculus",
+       "confidence": "design guidance"
+      },
+      {
+       "name": "Compliance before quality when regulated",
+       "unit": "residency + retention terms first",
+       "confidence": "design guidance"
+      }
+     ]
+    },
+    "design_constraints": [
+     "Provider cards expose compliance tier, residency region and retention window separately.",
+     "Orb recommendations cite harness/task class when quoting benchmark scores."
+    ]
+   }
+  },
+  "agent_infrastructure_20261221": {
+   "file": "agent_infrastructure_20261221.json",
+   "entries": 13,
+   "data": {
+    "note": "Agent protocols, vector stores, observability and self-hosted inference (2026-12-21).",
+    "protocols": [
+     {
+      "name": "MCP 2026-07-28 spec",
+      "unit": "extensions framework; Tasks, MCP Apps, EMA",
+      "confidence": "spec"
+     },
+     {
+      "name": "Enterprise-Managed Authorization",
+      "unit": "silent IdP sign-in; policy grants server access",
+      "confidence": "spec/docs"
+     },
+     {
+      "name": "MCP vs A2A",
+      "unit": "vertical single-agent tools vs horizontal agent links",
+      "confidence": "analysis"
+     }
+    ],
+    "a2a": [
+     {
+      "name": "Agent Cards",
+      "unit": "identity, endpoint, capabilities, security",
+      "confidence": "spec"
+     },
+     {
+      "name": "Messages/artifacts/JSON-RPC tasks",
+      "unit": "SSE streaming; context_id on server msgs, task_id only when created",
+      "confidence": "spec"
+     }
+    ],
+    "vector_stores": [
+     {
+      "name": "Pinecone Standard",
+      "unit": "~$0.33/GB-month; Serverless ~$70/mo at ~10M vectors",
+      "confidence": "vendor figures"
+     },
+     {
+      "name": "Weaviate Flex",
+      "unit": "from ~$45/mo",
+      "confidence": "vendor figures"
+     },
+     {
+      "name": "Qdrant Cloud",
+      "unit": "~$65/mo at ~10M vectors; self-host free",
+      "confidence": "vendor figures"
+     },
+     {
+      "name": "Managed Postgres (RDS)",
+      "unit": "$50-$180/mo; compute/backups dominate",
+      "confidence": "vendor ranges"
+     }
+    ],
+    "observability": [
+     {
+      "name": "Self-host free",
+      "unit": "Langfuse/Opik/Phoenix; ops cost moves in-house",
+      "confidence": "vendor docs"
+     },
+     {
+      "name": "Flat paid plans",
+      "unit": "Braintrust/Langfuse/Arize AX/Opik unlimited users; Langfuse Pro ~$199/mo 100K units + Teams, Core ~$29/mo 100K units/90d",
+      "confidence": "vendor pricing"
+     },
+     {
+      "name": "Span granularity",
+      "unit": "one agent turn can emit many spans; per-request plans poor fit",
+      "confidence": "design guidance"
+     }
+    ],
+    "self_hosted": [
+     {
+      "name": "OpenAI-compatible engines",
+      "unit": "vLLM/SGLang/llama.cpp/TensorRT-LLM/Ollama/MLX via /v1/chat/completions",
+      "confidence": "docs"
+     },
+     {
+      "name": "Atlas, llm-inference-starters, Tokenrace",
+      "unit": "starter stacks and local benchmarking",
+      "confidence": "repo docs"
+     }
+    ]
+   },
+   "design_constraints": [
+    "Provider cards show protocol capability (MCP/A2A/EMA/Tasks) separately from model capability.",
+    "Vector-store and observability costs are shown per task/trace, not per seat.",
+    "Self-hosted options label hardware prerequisites and benchmark source.",
+    "Orbs recommend a protocol+model+storage stack together."
+   ]
+  },
+  "play_families": {
+   "file": 18,
+   "entries": 280,
+   "data": 358
   }
  },
- "total_entries": 1323
+ "total_entries": 1910
 }

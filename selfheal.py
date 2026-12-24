@@ -22,10 +22,12 @@ import urllib.parse
 import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-VERSION = "0.4.0"
+VERSION = "0.4.212"
 OMNI = os.environ.get("OMNI_BASE", "http://127.0.0.1:20128")
 OLLAMA = os.environ.get("OLLAMA_BASE", "http://127.0.0.1:11434")
 DECK_DB = os.environ.get("DECK_DB", os.path.join(HERE, "data", "deck.db"))
+OMNI_DB = os.environ.get("OMNI_DB", os.path.expanduser("~/.omniroute/storage.sqlite"))
+DAILY_TOKEN_BUDGET = int(os.environ.get("DAILY_TOKEN_BUDGET", "60000000"))
 WORKSPACE = os.environ.get("WORKSPACE", os.path.join(HERE, "workspace"))
 STARTED = time.time()
 
@@ -136,10 +138,11 @@ def probe_mobile_resilience():
     """
     net = probe_network()
     omni_ok, omni_detail = _http_ok(OMNI + "/v1/models", timeout=3)
-    uplink = (net["wifi"] == "up") or ("eth0" in net["interfaces"])
-    ok = uplink and omni_ok
+    uplink_known_up = (net["wifi"] == "up") or ("eth0" in net["interfaces"])
+    uplink_unknown = (net["wifi"] == "unknown" and not net["interfaces"])
+    ok = bool(omni_ok) and (uplink_known_up or uplink_unknown)
     if ok:
-        detail = "gateway reachable on an active uplink"
+        detail = "gateway reachable" + (" on an active uplink" if uplink_known_up else " (uplink interface hidden by platform)")
     else:
         detail = f"online={omni_ok} wifi={net['wifi']} ifaces={net['interfaces'] or 'none'}"
         if omni_detail and omni_detail != detail:
@@ -147,6 +150,38 @@ def probe_mobile_resilience():
     return {"name": "mobile_resilience", "ok": ok, "detail": detail[:140],
             "critical": False,
             "remedy": "Show a reconnect banner; queued requests flush on reconnect."}
+
+
+def spend_snapshot(db_path=None, budget=None):
+    """Today's OmniRoute usage against the daily token budget (read-only)."""
+    db_path = db_path or OMNI_DB
+    budget = int(budget or DAILY_TOKEN_BUDGET)
+    try:
+        con = sqlite3.connect(f"file:{db_path}?mode=ro", uri=True, timeout=3)
+        calls, tin, tout, cost = con.execute(
+            "select count(*), coalesce(sum(tokens_input),0), coalesce(sum(tokens_output),0), "
+            "coalesce(sum(calculated_cost_usd),0) from usage_history "
+            "where timestamp >= date('now')").fetchone()
+        con.close()
+    except Exception as exc:  # noqa: BLE001
+        return {"ok": False, "error": str(exc)[:160], "budget": budget,
+                "tokens": 0, "calls": 0, "pct": 0.0, "status": "unknown"}
+    tokens = int(tin) + int(tout)
+    pct = round(100.0 * tokens / budget, 1) if budget else 0.0
+    status = "over" if tokens >= budget else ("warn" if tokens >= 0.8 * budget else "ok")
+    return {"ok": True, "date": time.strftime("%Y-%m-%d"), "calls": int(calls),
+            "tokens_in": int(tin), "tokens_out": int(tout), "tokens": tokens,
+            "cost_usd": round(float(cost or 0), 4), "budget": budget,
+            "pct": pct, "status": status}
+
+
+def probe_spend():
+    s = spend_snapshot()
+    ok = s.get("status") in ("ok", "warn")
+    detail = (f"{s['tokens']:,}/{s['budget']:,} tokens ({s['pct']}%), {s['calls']} calls"
+              if s.get("ok") else s.get("error", "unavailable"))
+    return {"name": "spend", "ok": ok, "detail": detail[:140], "critical": False,
+            "remedy": "Daily token budget reached: pause heavy sweeps or raise DAILY_TOKEN_BUDGET."}
 
 
 def probe_docs():
@@ -163,7 +198,7 @@ def probe_docs():
 
 
 PROBES = [probe_omniroute, probe_ollama, probe_database, probe_workspace, probe_disk,
-          probe_network, probe_mobile_resilience, probe_docs]
+          probe_network, probe_mobile_resilience, probe_spend, probe_docs]
 
 
 def check_all():

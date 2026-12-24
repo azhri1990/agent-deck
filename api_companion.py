@@ -56,6 +56,19 @@ def companion_routes(handler, path, payload=None, params=None):
             return companion.briefing() if companion else {"ok": False}
         if path == "/api/companion/plan":
             return srv.companion_plan()
+        if path == "/api/companion/blocks":
+            if not companion:
+                return {"ok": False, "error": "companion unavailable"}
+            label = params.get("label")
+            if label:
+                blk = companion.block_get(urllib.parse.unquote(label))
+                return {"ok": blk is not None, "block": blk} if blk else {"ok": False, "error": "no such block"}
+            return {"ok": True, "blocks": companion.block_list()}
+        if path == "/api/companion/memories":
+            if not companion:
+                return {"ok": False, "error": "companion unavailable"}
+            return {"ok": True, "memories": companion.memory_search(
+                urllib.parse.unquote(params.get("q", "")), int(params.get("limit", 20) or 20))}
         return None
 
     payload = payload or {}
@@ -73,6 +86,16 @@ def companion_routes(handler, path, payload=None, params=None):
                 if companion else {"ok": False, "error": "companion unavailable"})
     if path == "/api/companion/import":
         return companion.import_memory(payload) if companion else {"ok": False, "error": "companion unavailable"}
+    if path == "/api/companion/blocks":
+        return (companion.block_set(payload.get("label", ""), payload.get("value", ""))
+                if companion else {"ok": False, "error": "companion unavailable"})
+    if path == "/api/companion/blocks/delete":
+        return (companion.block_delete(payload.get("label", ""))
+                if companion else {"ok": False, "error": "companion unavailable"})
+    if path == "/api/companion/memories":
+        return (companion.memory_remember(payload.get("session_id", ""), payload.get("title", ""),
+                                          payload.get("detail", ""))
+                if companion else {"ok": False, "error": "companion unavailable"})
     if path == "/api/companion/forget-pref":
         return companion.forget_pref(payload.get("key", "")) if companion else {"ok": False, "error": "companion unavailable"}
     return None

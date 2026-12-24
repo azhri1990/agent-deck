@@ -1,0 +1,1673 @@
+[
+ {
+  "downloads": {
+   "monthly": 403503431,
+   "weekly": 101476781
+  },
+  "dependents": "93088",
+  "updated": "2026-12-22T10:26:03.892Z",
+  "searchScore": 818.03876,
+  "package": {
+   "name": "@modelcontextprotocol/sdk",
+   "keywords": [
+    "modelcontextprotocol",
+    "mcp"
+   ],
+   "version": "1.32.3",
+   "description": "Model Context Protocol implementation for TypeScript",
+   "sanitized_name": "@modelcontextprotocol/sdk",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "actor": {
+     "name": "jspahrsummers",
+     "type": "user",
+     "email": "justin@jspahrsummers.com"
+    },
+    "trustedPublisher": {
+     "oidcConfigId": "dbb65bf6-af49-4757-88a7-122fb1877ae5",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "justin@jspahrsummers.com",
+     "username": "jspahrsummers"
+    },
+    {
+     "email": "paul@modelcontextprotocol.io",
+     "username": "pcarleton"
+    },
+    {
+     "email": "fweinberger@anthropic.com",
+     "username": "fweinberger"
+    },
+    {
+     "email": "david@modelcontextprotocol.io",
+     "username": "thedsp"
+    },
+    {
+     "email": "ochafik@anthropic.com",
+     "username": "ochafik-ant"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-17T18:51:28.171Z",
+   "links": {
+    "homepage": "https://modelcontextprotocol.io",
+    "repository": "git+https://github.com/modelcontextprotocol/typescript-sdk.git",
+    "bugs": "https://github.com/modelcontextprotocol/typescript-sdk/issues",
+    "npm": "https://www.npmjs.com/package/@modelcontextprotocol/sdk"
+   }
+  },
+  "score": {
+   "final": 818.03876,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 164479749,
+   "weekly": 42786691
+  },
+  "dependents": "5421",
+  "updated": "2026-12-22T10:34:19.842Z",
+  "searchScore": 714.1523,
+  "package": {
+   "name": "@modelcontextprotocol/server",
+   "keywords": [
+    "modelcontextprotocol",
+    "mcp",
+    "server"
+   ],
+   "version": "2.6.0",
+   "description": "Model Context Protocol implementation for TypeScript - Server package",
+   "sanitized_name": "@modelcontextprotocol/server",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "66932263-1458-43ad-9662-741c1a99f475",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "justin@jspahrsummers.com",
+     "username": "jspahrsummers"
+    },
+    {
+     "email": "paul@modelcontextprotocol.io",
+     "username": "pcarleton"
+    },
+    {
+     "email": "fweinberger@anthropic.com",
+     "username": "fweinberger"
+    },
+    {
+     "email": "david@modelcontextprotocol.io",
+     "username": "thedsp"
+    },
+    {
+     "email": "ochafik@anthropic.com",
+     "username": "ochafik-ant"
+    },
+    {
+     "email": "cliff@futurescale.com",
+     "username": "cliffhall"
+    }
+   ],
+   "license": "Apache-2.0",
+   "date": "2026-12-17T18:55:56.646Z",
+   "links": {
+    "homepage": "https://modelcontextprotocol.io",
+    "repository": "git+https://github.com/modelcontextprotocol/typescript-sdk.git",
+    "bugs": "https://github.com/modelcontextprotocol/typescript-sdk/issues",
+    "npm": "https://www.npmjs.com/package/@modelcontextprotocol/server"
+   }
+  },
+  "score": {
+   "final": 714.1523,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 318,
+   "weekly": 55
+  },
+  "dependents": "1",
+  "updated": "2026-12-17T03:46:15.018Z",
+  "searchScore": 698.39716,
+  "package": {
+   "name": "model-context-protocol",
+   "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "server",
+    "authentication",
+    "sonarcloud"
+   ],
+   "version": "1.0.2",
+   "description": "The one and only MCP Server for dads jokes.",
+   "sanitized_name": "model-context-protocol",
+   "publisher": {
+    "email": "ekussberg@gmail.com",
+    "username": "kussberg"
+   },
+   "maintainers": [
+    {
+     "email": "ekussberg@gmail.com",
+     "username": "kussberg"
+    }
+   ],
+   "license": "MIT",
+   "date": "2025-03-11T10:03:12.512Z",
+   "links": {
+    "homepage": "https://github.com/mcp-agents/model-context-protocol#readme",
+    "repository": "git+https://github.com/mcp-agents/model-context-protocol.git",
+    "bugs": "https://github.com/mcp-agents/model-context-protocol/issues",
+    "npm": "https://www.npmjs.com/package/model-context-protocol"
+   }
+  },
+  "score": {
+   "final": 698.39716,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 102136065,
+   "weekly": 25952327
+  },
+  "dependents": "1343",
+  "updated": "2026-12-22T10:28:01.825Z",
+  "searchScore": 686.498,
+  "package": {
+   "name": "@modelcontextprotocol/client",
+   "keywords": [
+    "modelcontextprotocol",
+    "mcp",
+    "client"
+   ],
+   "version": "2.6.0",
+   "description": "Model Context Protocol implementation for TypeScript - Client package",
+   "sanitized_name": "@modelcontextprotocol/client",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "128b2bef-3e1d-43b5-a825-58db854927dd",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "justin@jspahrsummers.com",
+     "username": "jspahrsummers"
+    },
+    {
+     "email": "paul@modelcontextprotocol.io",
+     "username": "pcarleton"
+    },
+    {
+     "email": "fweinberger@anthropic.com",
+     "username": "fweinberger"
+    },
+    {
+     "email": "david@modelcontextprotocol.io",
+     "username": "thedsp"
+    },
+    {
+     "email": "ochafik@anthropic.com",
+     "username": "ochafik-ant"
+    }
+   ],
+   "license": "Apache-2.0",
+   "date": "2026-12-17T18:55:57.356Z",
+   "links": {
+    "homepage": "https://modelcontextprotocol.io",
+    "repository": "git+https://github.com/modelcontextprotocol/typescript-sdk.git",
+    "bugs": "https://github.com/modelcontextprotocol/typescript-sdk/issues",
+    "npm": "https://www.npmjs.com/package/@modelcontextprotocol/client"
+   }
+  },
+  "score": {
+   "final": 686.498,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 208382264,
+   "weekly": 54393532
+  },
+  "dependents": "360",
+  "updated": "2026-12-22T10:27:52.152Z",
+  "searchScore": 632.4212,
+  "package": {
+   "name": "@modelcontextprotocol/core",
+   "keywords": [
+    "modelcontextprotocol",
+    "mcp",
+    "schemas",
+    "zod"
+   ],
+   "version": "2.6.0",
+   "description": "Model Context Protocol for TypeScript — public Zod schemas (spec + OAuth/OpenID)",
+   "sanitized_name": "@modelcontextprotocol/core",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "7e59aa82-0594-4d71-9c49-58da458b63de",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "justin@jspahrsummers.com",
+     "username": "jspahrsummers"
+    },
+    {
+     "email": "paul@modelcontextprotocol.io",
+     "username": "pcarleton"
+    },
+    {
+     "email": "fweinberger@anthropic.com",
+     "username": "fweinberger"
+    },
+    {
+     "email": "david@modelcontextprotocol.io",
+     "username": "thedsp"
+    },
+    {
+     "email": "ochafik@anthropic.com",
+     "username": "ochafik-ant"
+    }
+   ],
+   "license": "Apache-2.0",
+   "date": "2026-12-17T18:52:54.216Z",
+   "links": {
+    "homepage": "https://modelcontextprotocol.io",
+    "repository": "git+https://github.com/modelcontextprotocol/typescript-sdk.git",
+    "bugs": "https://github.com/modelcontextprotocol/typescript-sdk/issues",
+    "npm": "https://www.npmjs.com/package/@modelcontextprotocol/core"
+   }
+  },
+  "score": {
+   "final": 632.4212,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 28733904,
+   "weekly": 7743147
+  },
+  "dependents": "194",
+  "updated": "2026-12-22T10:26:06.576Z",
+  "searchScore": 624.4967,
+  "package": {
+   "name": "@earendil-works/pi-mcp",
+   "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "client"
+   ],
+   "version": "1.11.0",
+   "description": "Standalone Model Context Protocol client for pi and other applications",
+   "sanitized_name": "@earendil-works/pi-mcp",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "f490702b-168a-43b8-abc9-8ab9adf49e0b",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "armin.ronacher@active-4.com",
+     "username": "mitsuhiko"
+    },
+    {
+     "email": "mario@badlogicgames.com",
+     "username": "badlogic"
+    },
+    {
+     "email": "r.wachtler@outlook.com",
+     "username": "rwachtler"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-21T22:18:03.337Z",
+   "links": {
+    "homepage": "https://github.com/earendil-works/pi#readme",
+    "repository": "git+https://github.com/earendil-works/pi.git",
+    "bugs": "https://github.com/earendil-works/pi/issues",
+    "npm": "https://www.npmjs.com/package/@earendil-works/pi-mcp"
+   }
+  },
+  "score": {
+   "final": 624.4967,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 8590403,
+   "weekly": 2077114
+  },
+  "dependents": "40",
+  "updated": "2026-12-22T10:34:21.685Z",
+  "searchScore": 619.988,
+  "package": {
+   "name": "@better-auth/mcp",
+   "keywords": [
+    "mcp",
+    "model context protocol",
+    "auth",
+    "oauth",
+    "oidc",
+    "rfc9728",
+    "rfc8707",
+    "typescript",
+    "better-auth"
+   ],
+   "version": "1.7.31",
+   "description": "Model Context Protocol (MCP) plugin for Better Auth",
+   "sanitized_name": "@better-auth/mcp",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "06dfd0c8-b9c7-4ffe-8fa9-203d897b461d",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "Bekacru@gmail.com",
+     "username": "bekacru"
+    },
+    {
+     "email": "gustavo@better-auth.com",
+     "username": "better-gustavo"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-18T19:08:41.562Z",
+   "links": {
+    "homepage": "https://www.better-auth.com/docs/plugins/mcp",
+    "repository": "git+https://github.com/better-auth/better-auth.git",
+    "bugs": "https://github.com/better-auth/better-auth/issues",
+    "npm": "https://www.npmjs.com/package/@better-auth/mcp"
+   }
+  },
+  "score": {
+   "final": 619.988,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 3029506,
+   "weekly": 735904
+  },
+  "dependents": "86",
+  "updated": "2026-12-22T10:25:45.143Z",
+  "searchScore": 602.13715,
+  "package": {
+   "name": "@modelcontextprotocol/inspector",
+   "keywords": [
+    "MCP",
+    "inspector"
+   ],
+   "version": "2.20.0",
+   "description": "The Model Context Protocol Inspector",
+   "sanitized_name": "@modelcontextprotocol/inspector",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "actor": {
+     "name": "jspahrsummers",
+     "type": "user",
+     "email": "justin@jspahrsummers.com"
+    },
+    "trustedPublisher": {
+     "oidcConfigId": "c8ea799b-200b-40c8-a9ba-d803518af9a1",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "justin@jspahrsummers.com",
+     "username": "jspahrsummers"
+    },
+    {
+     "email": "paul@modelcontextprotocol.io",
+     "username": "pcarleton"
+    },
+    {
+     "email": "fweinberger@anthropic.com",
+     "username": "fweinberger"
+    },
+    {
+     "email": "david@modelcontextprotocol.io",
+     "username": "thedsp"
+    },
+    {
+     "email": "ochafik@anthropic.com",
+     "username": "ochafik-ant"
+    },
+    {
+     "email": "cliff@futurescale.com",
+     "username": "cliffhall"
+    }
+   ],
+   "license": "SEE LICENSE IN LICENSE",
+   "date": "2026-12-18T08:04:10.794Z",
+   "links": {
+    "homepage": "https://github.com/modelcontextprotocol/inspector#readme",
+    "repository": "git+https://github.com/modelcontextprotocol/inspector.git",
+    "bugs": "https://github.com/modelcontextprotocol/inspector/issues",
+    "npm": "https://www.npmjs.com/package/@modelcontextprotocol/inspector"
+   }
+  },
+  "score": {
+   "final": 602.13715,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 42426650,
+   "weekly": 10566140
+  },
+  "dependents": "1065",
+  "updated": "2026-12-22T10:36:47.346Z",
+  "searchScore": 587.80334,
+  "package": {
+   "name": "@modelcontextprotocol/node",
+   "keywords": [
+    "modelcontextprotocol",
+    "mcp",
+    "node.js",
+    "middleware"
+   ],
+   "version": "2.1.3",
+   "description": "Model Context Protocol implementation for TypeScript - Node.js middleware",
+   "sanitized_name": "@modelcontextprotocol/node",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "3e367e75-887b-4ac8-9d9f-ced3925bfd11",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "justin@jspahrsummers.com",
+     "username": "jspahrsummers"
+    },
+    {
+     "email": "paul@modelcontextprotocol.io",
+     "username": "pcarleton"
+    },
+    {
+     "email": "fweinberger@anthropic.com",
+     "username": "fweinberger"
+    },
+    {
+     "email": "david@modelcontextprotocol.io",
+     "username": "thedsp"
+    },
+    {
+     "email": "ochafik@anthropic.com",
+     "username": "ochafik-ant"
+    }
+   ],
+   "license": "Apache-2.0",
+   "date": "2026-12-17T18:54:51.340Z",
+   "links": {
+    "homepage": "https://modelcontextprotocol.io",
+    "repository": "git+https://github.com/modelcontextprotocol/typescript-sdk.git",
+    "bugs": "https://github.com/modelcontextprotocol/typescript-sdk/issues",
+    "npm": "https://www.npmjs.com/package/@modelcontextprotocol/node"
+   }
+  },
+  "score": {
+   "final": 587.80334,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 2010058,
+   "weekly": 542769
+  },
+  "dependents": "125",
+  "updated": "2026-12-22T10:28:44.563Z",
+  "searchScore": 579.85736,
+  "package": {
+   "name": "@langchain/mcp-adapters",
+   "keywords": [
+    "langchain",
+    "mcp",
+    "model-context-protocol",
+    "ai",
+    "tools"
+   ],
+   "version": "2.0.3",
+   "description": "LangChain.js adapters for Model Context Protocol (MCP)",
+   "sanitized_name": "@langchain/mcp-adapters",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "actor": {
+     "name": "hntrl",
+     "type": "user",
+     "email": "hunter@hntrl.io"
+    },
+    "trustedPublisher": {
+     "oidcConfigId": "c7dd0e88-c2f7-4c58-8bb7-bc32f797557c",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "oss-admin@langchain.dev",
+     "username": "lc-oss-admin"
+    },
+    {
+     "email": "infra@langchain.dev",
+     "username": "langchain-security"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-11-11T22:03:17.438Z",
+   "links": {
+    "homepage": "https://github.com/langchain-ai/langchainjs/tree/main/libs/langchain-mcp-adapters/",
+    "repository": "git+ssh://git@github.com/langchain-ai/langchainjs.git",
+    "bugs": "https://github.com/langchain-ai/langchainjs/issues",
+    "npm": "https://www.npmjs.com/package/@langchain/mcp-adapters"
+   }
+  },
+  "score": {
+   "final": 579.85736,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 8339127,
+   "weekly": 2019162
+  },
+  "dependents": "85",
+  "updated": "2026-12-22T10:52:25.166Z",
+  "searchScore": 569.4326,
+  "package": {
+   "name": "mcp-handler",
+   "keywords": [
+    "mcp",
+    "vercel",
+    "next.js",
+    "ai"
+   ],
+   "version": "2.6.0",
+   "description": "Framework-agnostic HTTP adapter for Model Context Protocol servers",
+   "sanitized_name": "mcp-handler",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "d703811b-4a10-4ef3-bbff-2ca7c2cff2dd",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "matheus.frndes@gmail.com",
+     "username": "matheuss"
+    },
+    {
+     "email": "matt.j.straka@gmail.com",
+     "username": "matt.straka"
+    },
+    {
+     "email": "infra+release@vercel.com",
+     "username": "vercel-release-bot"
+    },
+    {
+     "email": "qual1337@gmail.com",
+     "username": "quuu"
+    },
+    {
+     "email": "team@zeit.co",
+     "username": "zeit-bot"
+    }
+   ],
+   "license": "Apache-2.0",
+   "date": "2026-12-16T18:28:54.345Z",
+   "links": {
+    "homepage": "https://github.com/vercel-labs/mcp-handler#readme",
+    "repository": "git+https://github.com/vercel-labs/mcp-handler.git",
+    "bugs": "https://github.com/vercel-labs/mcp-handler/issues",
+    "npm": "https://www.npmjs.com/package/mcp-handler"
+   }
+  },
+  "score": {
+   "final": 569.4326,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 1138336,
+   "weekly": 291853
+  },
+  "dependents": "3",
+  "updated": "2026-12-22T10:27:59.250Z",
+  "searchScore": 543.84503,
+  "package": {
+   "name": "@payloadcms/plugin-mcp",
+   "keywords": [
+    "plugin",
+    "mcp",
+    "model context protocol"
+   ],
+   "version": "3.97.0",
+   "description": "MCP (Model Context Protocol) capabilities with Payload",
+   "sanitized_name": "@payloadcms/plugin-mcp",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "f4c307c0-125b-49f8-a2c3-c807cc31543f",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "dev@payloadcms.com",
+     "username": "payloadjs"
+    },
+    {
+     "email": "german.jablo@gmail.com",
+     "username": "german.jablo"
+    },
+    {
+     "email": "elliot@payloadcms.com",
+     "username": "elliotpayload"
+    },
+    {
+     "email": "dan.ribbens@gmail.com",
+     "username": "danribbens"
+    },
+    {
+     "email": "sean@payloadcms.com",
+     "username": "seanpayload"
+    },
+    {
+     "email": "james@payloadcms.com",
+     "username": "jmikrut"
+    },
+    {
+     "email": "jacobsfletch@gmail.com",
+     "username": "jacobsfletch"
+    },
+    {
+     "email": "jessica@payloadcms.com",
+     "username": "jesschow"
+    },
+    {
+     "email": "npm@gravili.net",
+     "username": "alessiogr"
+    },
+    {
+     "email": "patrik@payloadcms.com",
+     "username": "patrikkozak"
+    },
+    {
+     "email": "agarbutt@figma.com",
+     "username": "agarbutt-figma"
+    },
+    {
+     "email": "nlentz@figma.com",
+     "username": "fignate"
+    },
+    {
+     "email": "jarrodmflesch@gmail.com",
+     "username": "jarrodmflesch"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-16T18:31:12.679Z",
+   "links": {
+    "homepage": "https://github.com/payloadcms/payload#readme",
+    "repository": "https://github.com/payloadcms/payload.git",
+    "bugs": "https://github.com/payloadcms/payload/issues",
+    "npm": "https://www.npmjs.com/package/@payloadcms/plugin-mcp"
+   }
+  },
+  "score": {
+   "final": 543.84503,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 1611001,
+   "weekly": 340203
+  },
+  "dependents": "26",
+  "updated": "2026-12-22T22:52:15.603Z",
+  "searchScore": 532.4239,
+  "package": {
+   "name": "@rekog/mcp-nest",
+   "keywords": [],
+   "version": "2.4.0",
+   "description": "NestJS module for creating Model Context Protocol (MCP) servers",
+   "sanitized_name": "@rekog/mcp-nest",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "actor": {
+     "name": "rinormaloku",
+     "type": "user",
+     "email": "rinormaloku37@gmail.com"
+    },
+    "trustedPublisher": {
+     "oidcConfigId": "47256d81-2bd7-47c3-83b5-ffbac87ef4ec",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "rinormaloku37@gmail.com",
+     "username": "rinormaloku"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-22T22:51:44.290Z",
+   "links": {
+    "homepage": "https://github.com/rekog-labs/MCP-Nest#readme",
+    "repository": "git+https://github.com/rekog-labs/MCP-Nest.git",
+    "bugs": "https://github.com/rekog-labs/MCP-Nest/issues",
+    "npm": "https://www.npmjs.com/package/@rekog/mcp-nest"
+   }
+  },
+  "score": {
+   "final": 532.4239,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 456189,
+   "weekly": 138111
+  },
+  "dependents": "0",
+  "updated": "2026-12-22T10:26:38.565Z",
+  "searchScore": 516.8,
+  "package": {
+   "name": "nx-mcp",
+   "keywords": [
+    "nx",
+    "monorepo",
+    "ai",
+    "mcp",
+    "model",
+    "context",
+    "protocol"
+   ],
+   "version": "0.25.5",
+   "description": "A Model Context Protocol server implementation for Nx",
+   "sanitized_name": "nx-mcp",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "actor": {
+     "name": "maxkless",
+     "type": "user",
+     "email": "maxkless.dev@gmail.com"
+    },
+    "trustedPublisher": {
+     "oidcConfigId": "a2c53481-9d03-4c49-9570-97f3c4455cce",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "victor@nrwl.io",
+     "username": "nrwlowner"
+    },
+    {
+     "email": "jason@nrwl.io",
+     "username": "nrwl-jason"
+    },
+    {
+     "email": "jack@nrwl.io",
+     "username": "jack-nrwl"
+    },
+    {
+     "email": "maxk@nrwl.io",
+     "username": "maxk-nrwl"
+    },
+    {
+     "email": "james@henry.sc",
+     "username": "jameshenry"
+    },
+    {
+     "email": "altan@nrwl.io",
+     "username": "altan-nrwl"
+    },
+    {
+     "email": "maxkless.dev@gmail.com",
+     "username": "maxkless"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-18T12:09:18.394Z",
+   "links": {
+    "homepage": "https://nx.dev",
+    "repository": "git+https://github.com/nrwl/nx-console.git",
+    "bugs": "https://github.com/nrwl/nx-console/issues",
+    "npm": "https://www.npmjs.com/package/nx-mcp"
+   }
+  },
+  "score": {
+   "final": 516.8,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 2759947,
+   "weekly": 979564
+  },
+  "dependents": "38",
+  "updated": "2026-12-22T10:31:01.047Z",
+  "searchScore": 503.35626,
+  "package": {
+   "name": "pi-mcp-adapter",
+   "keywords": [
+    "pi-package",
+    "pi",
+    "mcp",
+    "model-context-protocol",
+    "ai",
+    "coding-agent",
+    "extension",
+    "claude",
+    "llm"
+   ],
+   "version": "7.0.1",
+   "description": "MCP (Model Context Protocol) adapter extension for Pi coding agent",
+   "sanitized_name": "pi-mcp-adapter",
+   "publisher": {
+    "email": "nico.bailon@gmail.com",
+    "username": "nicopreme"
+   },
+   "maintainers": [
+    {
+     "email": "nico.bailon@gmail.com",
+     "username": "nicopreme"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-11-04T05:43:33.957Z",
+   "links": {
+    "homepage": "https://github.com/nicobailon/pi-mcp-adapter#readme",
+    "repository": "git+https://github.com/nicobailon/pi-mcp-adapter.git",
+    "bugs": "https://github.com/nicobailon/pi-mcp-adapter/issues",
+    "npm": "https://www.npmjs.com/package/pi-mcp-adapter"
+   }
+  },
+  "score": {
+   "final": 503.35626,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 384539,
+   "weekly": 90658
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T16:25:03.884Z",
+  "searchScore": 495.63553,
+  "package": {
+   "name": "@sap-ux/fiori-mcp-server",
+   "keywords": [
+    "SAP Fiori tools",
+    "SAP Fiori elements",
+    "SAP Fiori freestyle",
+    "MCP",
+    "AI"
+   ],
+   "version": "1.18.19",
+   "description": "SAP Fiori - Model Context Protocol (MCP) server",
+   "sanitized_name": "@sap-ux/fiori-mcp-server",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "6db9b740-3e97-462b-94d5-07d1037c8a0a",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "tobias.queck@sap.com",
+     "username": "tqueck"
+    },
+    {
+     "email": "kranthi.kumar.muppala@sap.com",
+     "username": "kranthie.sap"
+    },
+    {
+     "email": "mob.extrepo.stores@sap.com",
+     "username": "sap_extncrepos"
+    },
+    {
+     "email": "ospo@sap.com",
+     "username": "sap-ospo-admin"
+    },
+    {
+     "email": "austin.devine@sap.com",
+     "username": "devinea"
+    }
+   ],
+   "license": "Apache-2.0",
+   "date": "2026-12-22T16:24:32.077Z",
+   "links": {
+    "homepage": "https://github.com/SAP/open-ux-tools#readme",
+    "repository": "https://github.com/SAP/open-ux-tools.git",
+    "bugs": "https://github.com/SAP/open-ux-tools/issues?q=is%3Aopen+is%3Aissue+label%3Abug+label%3Afiori-mcp-server",
+    "npm": "https://www.npmjs.com/package/@sap-ux/fiori-mcp-server"
+   }
+  },
+  "score": {
+   "final": 495.63553,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 178474,
+   "weekly": 62191
+  },
+  "dependents": "0",
+  "updated": "2026-12-23T00:10:35.608Z",
+  "searchScore": 493.5517,
+  "package": {
+   "name": "@paperclipai/mcp-server",
+   "keywords": [],
+   "version": "2026.1221.0",
+   "description": "Model Context Protocol server for Paperclip.",
+   "sanitized_name": "@paperclipai/mcp-server",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "e41432b6-b6c4-439c-b352-9dd4eb3b4da0",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "bippadotta@protonmail.com",
+     "username": "dotta"
+    },
+    {
+     "email": "devin@devinfoley.com",
+     "username": "devinfoley"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-22T00:26:48.218Z",
+   "links": {
+    "homepage": "https://github.com/paperclipai/paperclip",
+    "repository": "git+https://github.com/paperclipai/paperclip.git",
+    "bugs": "https://github.com/paperclipai/paperclip/issues",
+    "npm": "https://www.npmjs.com/package/@paperclipai/mcp-server"
+   }
+  },
+  "score": {
+   "final": 493.5517,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 119139,
+   "weekly": 25540
+  },
+  "dependents": "3",
+  "updated": "2026-12-22T10:28:35.085Z",
+  "searchScore": 476.98602,
+  "package": {
+   "name": "@traceloop/instrumentation-mcp",
+   "keywords": [
+    "opentelemetry",
+    "nodejs",
+    "tracing",
+    "mcp",
+    "model-context-protocol"
+   ],
+   "version": "0.27.0",
+   "description": "MCP (Model Context Protocol) Instrumentation",
+   "sanitized_name": "@traceloop/instrumentation-mcp",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "oidc:b4595dfe-fa32-4fc3-9a49-949f84b95c6a",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "tomer@traceloop.com",
+     "username": "tomer-friedman"
+    },
+    {
+     "email": "nir@vecinity.io",
+     "username": "nirga"
+    },
+    {
+     "email": "gal@traceloop.dev",
+     "username": "galklm"
+    }
+   ],
+   "license": "Apache-2.0",
+   "date": "2026-06-01T15:31:42.475Z",
+   "links": {
+    "homepage": "https://github.com/traceloop/openllmetry-js/tree/main/packages/instrumentation-mcp",
+    "repository": "git+https://github.com/traceloop/openllmetry-js.git",
+    "bugs": "https://github.com/traceloop/openllmetry-js/issues",
+    "npm": "https://www.npmjs.com/package/@traceloop/instrumentation-mcp"
+   }
+  },
+  "score": {
+   "final": 476.98602,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 11640169,
+   "weekly": 2380574
+  },
+  "dependents": "160",
+  "updated": "2026-12-22T10:31:10.334Z",
+  "searchScore": 465.64352,
+  "package": {
+   "name": "@modelcontextprotocol/express",
+   "keywords": [
+    "modelcontextprotocol",
+    "mcp",
+    "express",
+    "middleware"
+   ],
+   "version": "2.0.3",
+   "description": "Express adapters for the Model Context Protocol TypeScript server SDK - Express middleware",
+   "sanitized_name": "@modelcontextprotocol/express",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "4b7b5844-8cf9-4cc0-bcbe-1fcdfce61053",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "justin@jspahrsummers.com",
+     "username": "jspahrsummers"
+    },
+    {
+     "email": "paul@modelcontextprotocol.io",
+     "username": "pcarleton"
+    },
+    {
+     "email": "fweinberger@anthropic.com",
+     "username": "fweinberger"
+    },
+    {
+     "email": "david@modelcontextprotocol.io",
+     "username": "thedsp"
+    },
+    {
+     "email": "ochafik@anthropic.com",
+     "username": "ochafik-ant"
+    }
+   ],
+   "license": "Apache-2.0",
+   "date": "2026-12-17T18:53:20.229Z",
+   "links": {
+    "homepage": "https://modelcontextprotocol.io",
+    "repository": "git+https://github.com/modelcontextprotocol/typescript-sdk.git",
+    "bugs": "https://github.com/modelcontextprotocol/typescript-sdk/issues",
+    "npm": "https://www.npmjs.com/package/@modelcontextprotocol/express"
+   }
+  },
+  "score": {
+   "final": 465.64352,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 60958,
+   "weekly": 13272
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T10:31:44.622Z",
+  "searchScore": 463.32086,
+  "package": {
+   "name": "@redocly/mcp-typescript-sdk",
+   "keywords": [
+    "modelcontextprotocol",
+    "mcp"
+   ],
+   "version": "1.18.1",
+   "description": "Model Context Protocol implementation for TypeScript",
+   "sanitized_name": "@redocly/mcp-typescript-sdk",
+   "publisher": {
+    "email": "yevhen@redocly.com",
+    "username": "smoliyy"
+   },
+   "maintainers": [
+    {
+     "email": "gotsijroman@gmail.com",
+     "username": "romanhotsiy"
+    },
+    {
+     "email": "olexandr.varchuk@gmail.com",
+     "username": "alawar"
+    },
+    {
+     "email": "adam@rebilly.com",
+     "username": "adamaltman"
+    },
+    {
+     "email": "marshevskyy@gmail.com",
+     "username": "marshevskyy"
+    },
+    {
+     "email": "andrew.tatomyr@gmail.com",
+     "username": "tatomyr"
+    },
+    {
+     "email": "rutskyi.v@gmail.com",
+     "username": "volodymyr-rutskyi"
+    }
+   ],
+   "license": "MIT",
+   "date": "2025-09-19T10:14:17.039Z",
+   "links": {
+    "homepage": "https://modelcontextprotocol.io",
+    "repository": "git+https://github.com/redocly-contrib/mcp-typescript-sdk.git",
+    "bugs": "https://github.com/redocly-contrib/mcp-typescript-sdk/issues",
+    "npm": "https://www.npmjs.com/package/@redocly/mcp-typescript-sdk"
+   }
+  },
+  "score": {
+   "final": 463.32086,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 922965,
+   "weekly": 185061
+  },
+  "dependents": "1",
+  "updated": "2026-12-22T10:28:24.475Z",
+  "searchScore": 454.7006,
+  "package": {
+   "name": "@azure/mcp",
+   "keywords": [
+    "azure",
+    "mcp",
+    "model-context-protocol"
+   ],
+   "version": "4.0.0-beta.14",
+   "description": "Azure MCP Server - Model Context Protocol implementation for Azure",
+   "sanitized_name": "@azure/mcp",
+   "publisher": {
+    "email": "npmjs@microsoft.com",
+    "actor": {
+     "name": "microsoft1es",
+     "type": "user",
+     "email": "npmjs@microsoft.com"
+    },
+    "username": "microsoft1es"
+   },
+   "maintainers": [
+    {
+     "email": "azure-sdk-npmjs@microsoft.com",
+     "username": "azure-sdk"
+    },
+    {
+     "email": "npmjs@microsoft.com",
+     "username": "microsoft1es"
+    },
+    {
+     "email": "microsoft-oss-publishing@microsoft.com",
+     "username": "microsoft-oss-releases"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-17T02:55:50.528Z",
+   "links": {
+    "homepage": "https://github.com/Microsoft/mcp/blob/main/servers/Azure.Mcp.Server#readme",
+    "repository": "git+https://github.com/microsoft/mcp.git",
+    "bugs": "https://github.com/microsoft/mcp/issues",
+    "npm": "https://www.npmjs.com/package/@azure/mcp"
+   }
+  },
+  "score": {
+   "final": 454.7006,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 242095,
+   "weekly": 59559
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T10:28:35.021Z",
+  "searchScore": 453.62897,
+  "package": {
+   "name": "kubernetes-mcp-server",
+   "keywords": [
+    "mcp",
+    "kubernetes",
+    "openshift",
+    "model context protocol",
+    "model",
+    "context",
+    "protocol"
+   ],
+   "version": "0.2.0",
+   "description": "Model Context Protocol (MCP) server for Kubernetes and OpenShift",
+   "sanitized_name": "kubernetes-mcp-server",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "actor": {
+     "name": "manusa",
+     "type": "user",
+     "email": "marc@marcnuri.com"
+    },
+    "trustedPublisher": {
+     "oidcConfigId": "e76ef68a-a3fb-49dc-ab3c-84fd476ce12a",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "marc@marcnuri.com",
+     "username": "manusa"
+    }
+   ],
+   "license": "Apache-2.0",
+   "date": "2026-12-07T16:12:34.945Z",
+   "links": {
+    "homepage": "https://github.com/containers/kubernetes-mcp-server#readme",
+    "repository": "git+https://github.com/containers/kubernetes-mcp-server.git",
+    "bugs": "https://github.com/containers/kubernetes-mcp-server/issues",
+    "npm": "https://www.npmjs.com/package/kubernetes-mcp-server"
+   }
+  },
+  "score": {
+   "final": 453.62897,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 1614395,
+   "weekly": 331510
+  },
+  "dependents": "23",
+  "updated": "2026-12-22T19:06:35.451Z",
+  "searchScore": 453.06146,
+  "package": {
+   "name": "mcporter",
+   "keywords": [
+    "cli",
+    "mcp",
+    "model-context-protocol"
+   ],
+   "version": "0.19.1",
+   "description": "TypeScript runtime and CLI for connecting to configured Model Context Protocol servers.",
+   "sanitized_name": "mcporter",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "2fd232ad-0f69-45d4-8e11-a237da11b10f",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "steipete@gmail.com",
+     "username": "steipete"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-22T19:05:55.958Z",
+   "links": {
+    "homepage": "https://github.com/openclaw/mcporter#readme",
+    "repository": "git+https://github.com/openclaw/mcporter.git",
+    "bugs": "https://github.com/openclaw/mcporter/issues",
+    "npm": "https://www.npmjs.com/package/mcporter"
+   }
+  },
+  "score": {
+   "final": 453.06146,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 74493,
+   "weekly": 15283
+  },
+  "dependents": "2",
+  "updated": "2026-12-22T10:28:43.888Z",
+  "searchScore": 431.26608,
+  "package": {
+   "name": "@typia/mcp",
+   "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "typia",
+    "llm",
+    "llm-function-calling",
+    "ai",
+    "claude",
+    "openai",
+    "chatgpt",
+    "gemini",
+    "validation",
+    "json-schema"
+   ],
+   "version": "15.7.0",
+   "description": "MCP (Model Context Protocol) integration for typia",
+   "sanitized_name": "@typia/mcp",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "0f5291f3-7c19-440a-9b7a-caf2f1098801",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "samchon.github@gmail.com",
+     "username": "samchon"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-19T23:01:26.075Z",
+   "links": {
+    "homepage": "https://typia.io",
+    "repository": "git+https://github.com/samchon/typia.git",
+    "bugs": "https://github.com/samchon/typia/issues",
+    "npm": "https://www.npmjs.com/package/@typia/mcp"
+   }
+  },
+  "score": {
+   "final": 431.26608,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ },
+ {
+  "downloads": {
+   "monthly": 49890,
+   "weekly": 12139
+  },
+  "dependents": 0,
+  "updated": "2026-12-22T10:36:21.126Z",
+  "searchScore": 429.87946,
+  "package": {
+   "name": "@rollbar/mcp-server",
+   "keywords": [
+    "rollbar",
+    "mcp",
+    "error-monitoring",
+    "rollbar-mcp-server"
+   ],
+   "version": "0.10.0",
+   "description": "Model Context Protocol server for Rollbar",
+   "sanitized_name": "@rollbar/mcp-server",
+   "publisher": {
+    "email": "npm-oidc-no-reply@github.com",
+    "trustedPublisher": {
+     "oidcConfigId": "322768b0-5b66-4dbc-bf67-bba02d150b55",
+     "id": "github"
+    },
+    "username": "GitHub Actions"
+   },
+   "maintainers": [
+    {
+     "email": "brianrue@gmail.com",
+     "username": "brianr"
+    },
+    {
+     "email": "walt@joeneng.com",
+     "username": "waltjones"
+    },
+    {
+     "email": "matias.pequeno@gmail.com",
+     "username": "matux"
+    },
+    {
+     "email": "darren.butts@rollbar.com",
+     "username": "darren.butts"
+    },
+    {
+     "email": "zack.davis@rollbar.com",
+     "username": "zdavis-rollbar"
+    }
+   ],
+   "license": "MIT",
+   "date": "2026-12-14T17:48:29.188Z",
+   "links": {
+    "homepage": "https://github.com/rollbar/rollbar-mcp-server#readme",
+    "repository": "git+https://github.com/rollbar/rollbar-mcp-server.git",
+    "bugs": "https://github.com/rollbar/rollbar-mcp-server/issues",
+    "npm": "https://www.npmjs.com/package/@rollbar/mcp-server"
+   }
+  },
+  "score": {
+   "final": 429.87946,
+   "detail": {
+    "popularity": 1,
+    "quality": 1,
+    "maintenance": 1
+   }
+  },
+  "flags": {
+   "insecure": 0
+  }
+ }
+]

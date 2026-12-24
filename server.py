@@ -118,6 +118,144 @@ def db():
     return con
 
 
+SYNC_SCHEMA = """
+create table if not exists sync_log (
+    id integer primary key autoincrement,
+    ts text default current_timestamp,
+    origin text,
+    kind text,
+    payload text
+);
+create table if not exists sync_state (
+    key text primary key,
+    value text,
+    clock integer default 0,
+    origin text,
+    deleted integer default 0,
+    updated text default current_timestamp
+);
+"""
+
+
+def sync_pull(since=0, limit=200):
+    """Pull logged changes after a cursor (append-only journal, yjs-style)."""
+    try:
+        since = max(int(since or 0), 0)
+        limit = max(1, min(int(limit or 200), 500))
+    except (TypeError, ValueError):
+        since, limit = 0, 200
+    try:
+        con = db()
+        con.executescript(SYNC_SCHEMA)
+        rows = con.execute(
+            "select id, ts, origin, kind, payload from sync_log where id > ? order by id limit ?",
+            (since, limit)).fetchall()
+        head = con.execute("select coalesce(max(id),0) from sync_log").fetchone()[0]
+        con.close()
+        return {"ok": True, "cursor": rows[-1][0] if rows else since, "head": head,
+                "changes": [{"id": r[0], "ts": r[1], "origin": r[2], "kind": r[3],
+                             "payload": json.loads(r[4]) if r[4] else None} for r in rows]}
+    except Exception as exc:  # noqa: BLE001
+        return {"ok": False, "error": str(exc)[:200], "changes": []}
+
+
+def sync_push(payload):
+    """Append local changes to the journal; returns the new head cursor."""
+    payload = payload or {}
+    origin = str(payload.get("origin") or "")[:80]
+    changes = payload.get("changes") or []
+    if not isinstance(changes, list):
+        return {"ok": False, "error": "changes must be a list"}
+    try:
+        con = db()
+        con.executescript(SYNC_SCHEMA)
+        pushed = 0
+        for c in changes[:100]:
+            if not isinstance(c, dict):
+                continue
+            kind = str(c.get("kind") or "")[:40]
+            con.execute("insert into sync_log(origin, kind, payload) values(?,?,?)",
+                        (origin, kind, json.dumps(c.get("payload"))[:8000]))
+            pushed += 1
+        con.commit()
+        head = con.execute("select coalesce(max(id),0) from sync_log").fetchone()[0]
+        con.close()
+        return {"ok": True, "pushed": pushed, "head": head}
+    except Exception as exc:  # noqa: BLE001
+        return {"ok": False, "error": str(exc)[:200]}
+
+
+def _sync_con():
+    """deck.db connection with the sync tables (migrates older sync_state)."""
+    con = db()
+    con.executescript(SYNC_SCHEMA)
+    try:
+        con.execute("alter table sync_state add column deleted integer default 0")
+    except sqlite3.OperationalError:
+        pass  # column already exists
+    return con
+
+
+def sync_merge(payload):
+    """CRDT-style LWW merge into sync_state (last writer wins by (clock, origin)).
+
+    Each change: {key, value, clock}. A change applies only when its
+    (clock, origin) sorts after the stored one, so concurrent writers from
+    different devices converge deterministically.
+    """
+    payload = payload or {}
+    origin = str(payload.get("origin") or "")[:80]
+    changes = payload.get("changes") or []
+    if not isinstance(changes, list):
+        return {"ok": False, "error": "changes must be a list"}
+    try:
+        con = _sync_con()
+        applied, rejected = [], []
+        for c in changes[:200]:
+            if not isinstance(c, dict):
+                continue
+            key = str(c.get("key") or "")[:200]
+            if not key:
+                continue
+            try:
+                clock = max(int(c.get("clock") or 0), 0)
+            except (TypeError, ValueError):
+                clock = 0
+            value = None if c.get("delete") else json.dumps(c.get("value"))[:8000]
+            deleted = 1 if c.get("delete") else 0
+            row = con.execute("select clock, origin from sync_state where key=?", (key,)).fetchone()
+            if row is not None and (clock, origin) <= (row[0], row[1] or ""):
+                rejected.append({"key": key, "clock": clock, "winner_clock": row[0],
+                                 "winner_origin": row[1]})
+                continue
+            con.execute(
+                "insert into sync_state(key, value, clock, origin, deleted, updated) values(?,?,?,?,?,current_timestamp) "
+                "on conflict(key) do update set value=excluded.value, clock=excluded.clock, "
+                "origin=excluded.origin, deleted=excluded.deleted, updated=current_timestamp",
+                (key, value, clock, origin, deleted))
+            con.execute("insert into sync_log(origin, kind, payload) values(?,?,?)",
+                        (origin, "merge", json.dumps({"key": key, "clock": clock, "deleted": bool(deleted)})[:8000]))
+            applied.append({"key": key, "clock": clock, "deleted": bool(deleted)})
+        con.commit()
+        con.close()
+        return {"ok": True, "applied": applied, "rejected": rejected}
+    except Exception as exc:  # noqa: BLE001
+        return {"ok": False, "error": str(exc)[:200]}
+
+
+def sync_state():
+    """The merged state: key -> {value, clock, origin, updated}."""
+    try:
+        con = _sync_con()
+        rows = con.execute("select key, value, clock, origin, updated from sync_state where deleted=0 order by key").fetchall()
+        con.close()
+        return {"ok": True, "state": {r[0]: {"value": json.loads(r[1]) if r[1] else None,
+                                            "clock": r[2], "origin": r[3], "updated": r[4]}
+                                      for r in rows}}
+    except Exception as exc:  # noqa: BLE001
+        return {"ok": False, "error": str(exc)[:200], "state": {}}
+
+
 def save_message(role, text, via="", model=""):
     try:
         con = db()
@@ -360,17 +498,33 @@ def fs_rename(src, dst, root=None):
     return {"ok": True, "from": os.path.relpath(a, root), "to": os.path.relpath(b, root)}
 
 
-DOCS_ALLOWED = {"README": "README.md", "CHANGELOG": "CHANGELOG.md"}
+DOCS_ALLOWED = {
+    "README": "README.md",
+    "CHANGELOG": "CHANGELOG.md",
+    "REBUILD-MAP": "REBUILD-MAP.md",
+    # Mining artifacts from this project's sweeps (see data/).
+    "MINING-INDEX": "data/mined-chat-consolidated-20261223.md",
+    "MINING-V3CODE": "data/mined-v3code-20261223.md",
+    "MINING-GATEWAYS": "data/mined-ai-gateways-20261223.md",
+    "MINING-EDITORS": "data/mined-editors-terminals-20261223.md",
+    "MINING-ASSISTANTS": "data/mined-ai-assistants-20261223.md",
+    "MINING-AGENTS": "data/mined-ai-agents-20261223.md",
+    "MINING-PROVIDERS": "data/mined-ai-providers-20261223.md",
+    "MINING-BROAD": "data/mined-broad-build-20261223.md",
+}
 
 
 def read_doc(name):
     """Serve the app's own documentation (allowlisted, never arbitrary files)."""
-    fn = DOCS_ALLOWED.get(str(name or "").upper())
+    key = str(name or "").upper()
+    if key in ("LIST", "__LIST__"):
+        return {"ok": True, "name": "LIST", "docs": sorted(DOCS_ALLOWED.keys())}
+    fn = DOCS_ALLOWED.get(key)
     if not fn:
         raise ValueError("unknown doc")
     p = os.path.join(HERE, fn)
     with open(p, encoding="utf-8", errors="replace") as fh:
-        return {"ok": True, "name": str(name).upper(), "content": fh.read(MAX_FILE)}
+        return {"ok": True, "name": key, "content": fh.read(MAX_FILE)}
 
 
 def read_skill(name):
@@ -383,6 +537,112 @@ def read_skill(name):
         raise FileNotFoundError("no SKILL.md for " + name)
     with open(f, encoding="utf-8", errors="replace") as fh:
         return {"ok": True, "name": name, "path": os.path.relpath(f, SKILLS_DIR), "content": fh.read(50000)}
+
+
+SWEEP_REGISTRY = os.path.join(HERE, "data", "related-sweep-20261221", "registry.json")
+CATALOG_FILE = os.path.join(HERE, "data", "provider-catalog.json")
+
+
+def _md_cells(line):
+    """Split a markdown table row into cleaned cells (HTML stripped, links kept)."""
+    cells = [c.strip() for c in line.strip().strip("|").split("|")]
+    return cells
+
+
+def _md_key_url(cell):
+    m = re.search(r'href="([^"]+)"', cell)
+    return m.group(1) if m else None
+
+
+def _md_text(cell):
+    return re.sub(r"<[^>]+>", "", cell).strip()
+
+
+def parse_provider_directory(md_text):
+    """Parse the awesome-freellm-apis Provider Directory tables into entries.
+
+    Section headings (e.g. "Permanent Free Tiers") become the tier; each table's
+    header row maps its columns, so differing table layouts still parse.
+    """
+    entries = []
+    tier = None
+    header = None
+    in_directory = False
+    for line in (md_text or "").splitlines():
+        s = line.strip()
+        if s.startswith("#"):
+            level = len(s) - len(s.lstrip("#"))
+            title = s.lstrip("#").strip()
+            if "provider directory" in title.lower():
+                in_directory = True
+            elif level <= 2:
+                in_directory = False
+            if in_directory:
+                tier = title or tier
+            header = None
+            continue
+        if not in_directory:
+            continue
+        if not s.startswith("|"):
+            header = None
+            continue
+        cells = _md_cells(s)
+        if all(set(c) <= set("-: ") for c in cells):
+            continue  # separator row
+        low = [c.lower() for c in cells]
+        if "provider" in low:
+            header = low
+            continue
+        if not header or len(cells) < 4:
+            continue
+        row = dict(zip(header, cells))
+        name = _md_text(row.get("provider", ""))
+        if not name:
+            continue
+        fm = _md_text(row.get("free models", ""))
+        try:
+            free_models = int(fm)
+        except ValueError:
+            free_models = None
+        entries.append({
+            "name": name,
+            "tier": tier,
+            "free_models": free_models,
+            "signup": _md_text(row.get("credit card?") or row.get("credit model") or "") or None,
+            "max_context": _md_text(row.get("max context", "")) or None,
+            "modalities": _md_text(row.get("modalities", "")) or None,
+            "key_url": _md_key_url(row.get("get api key", "")),
+        })
+    return entries
+
+
+def provider_catalog():
+    """The cached free-LLM provider catalog (built by scripts/build-provider-catalog.py)."""
+    try:
+        with open(CATALOG_FILE, encoding="utf-8", errors="replace") as fh:
+            return json.load(fh)
+    except Exception as exc:  # noqa: BLE001
+        return {"ok": False, "error": str(exc)[:160], "providers": []}
+
+
+def mining_payload():
+    """Mining artifacts: report list (served as docs) + sweep-registry summary."""
+    out = {"ok": True, "reports": sorted(k for k in DOCS_ALLOWED if k.startswith("MINING-"))}
+    try:
+        with open(SWEEP_REGISTRY, encoding="utf-8", errors="replace") as fh:
+            reg = json.load(fh)
+        channels = {}
+        for e in reg.get("repos", []):
+            for c in e.get("channels") or []:
+                channels[c] = channels.get(c, 0) + 1
+        out["registry"] = {
+            "generated": reg.get("generated"),
+            "counts": reg.get("counts"),
+            "repo_channels": dict(sorted(channels.items(), key=lambda kv: -kv[1])),
+        }
+    except Exception as exc:  # noqa: BLE001
+        out["registry"] = {"error": str(exc)[:160]}
+    return out
 
 
 def selfcheck(test_cmd=None):
@@ -619,6 +879,49 @@ def local_payload(force=False):
         return {"ok": False, "error": str(exc)[:200], "count": 0, "models": []}
 
 
+AGENT_CLIS = [
+    ("opencode", "opencode"),
+    ("hermes", "hermes"),
+    ("aider", "aider"),
+    ("codex", "codex"),
+    ("goose", "goose"),
+    ("cline", "cline"),
+    ("crush", "crush"),
+    ("pi", "pi"),
+    ("droid", "droid-proot"),
+    ("cursor-agent", "cursor-agent-proot"),
+    ("antigravity", "agy"),
+    ("claude", "claude"),
+    ("gemini", "gemini"),
+    ("qwen", "qwen"),
+]
+
+AGENTS_CACHE = {"at": 0, "payload": None}
+AGENTS_TTL = 60
+
+
+def agents_payload(force=False):
+    """Agent CLIs installed on this device and their first --version line (cached)."""
+    now = time.time()
+    if not force and AGENTS_CACHE["payload"] and now - AGENTS_CACHE["at"] < AGENTS_TTL:
+        return AGENTS_CACHE["payload"]
+    out = []
+    for name, cmd in AGENT_CLIS:
+        path = shutil.which(cmd)
+        item = {"name": name, "command": cmd, "installed": bool(path), "path": path, "version": None}
+        if path:
+            try:
+                r = subprocess.run([path, "--version"], capture_output=True, text=True, timeout=3)
+                lines = ((r.stdout or "") + (r.stderr or "")).strip().splitlines()
+                item["version"] = lines[0][:80] if lines else None
+            except Exception:  # noqa: BLE001 - a slow/broken CLI just reports no version
+                pass
+        out.append(item)
+    payload = {"ok": True, "agents": out, "installed": sum(1 for a in out if a["installed"])}
+    AGENTS_CACHE.update(at=now, payload=payload)
+    return payload
+
+
 def usage_daily(days=7):
     """Per-day message counts from local history (for the UI sparkline)."""
     try:
@@ -685,6 +988,417 @@ def usage_payload():
         return {"ok": False, "error": str(exc)[:200]}
 
 
+OC_DB = os.environ.get("OPENCODE_DB",
+                       os.path.expanduser("~/.local/share/opencode/opencode-stable.db"))
+
+
+def sessions_graph(limit=80):
+    """Recent OpenCode sessions as a parent/child graph (read-only, no content)."""
+    try:
+        limit = max(1, min(int(limit), 500))
+    except (TypeError, ValueError):
+        limit = 80
+    try:
+        con = sqlite3.connect(f"file:{OC_DB}?mode=ro", uri=True, timeout=3)
+        rows = con.execute(
+            "select id, parent_id, title, agent, model, cost, tokens_input, tokens_output, time_created "
+            "from session_v2 order by time_created desc limit ?", (limit,)).fetchall()
+        con.close()
+        ids = {r[0] for r in rows}
+        nodes = [{
+            "id": r[0],
+            "parent": r[1] or None,
+            "title": (r[2] or "")[:120],
+            "agent": r[3],
+            "model": r[4],
+            "cost": round(float(r[5] or 0), 4),
+            "tokens_in": int(r[6] or 0),
+            "tokens_out": int(r[7] or 0),
+            "created": r[8],
+            "orphan": bool(r[1] and r[1] not in ids),  # parent outside the window
+        } for r in rows]
+        edges = [{"from": n["parent"], "to": n["id"]} for n in nodes if n["parent"] and not n["orphan"]]
+        return {"ok": True, "count": len(nodes),
+                "roots": sum(1 for n in nodes if not n["parent"]),
+                "children": sum(1 for n in nodes if n["parent"]),
+                "nodes": nodes, "edges": edges}
+    except Exception as exc:  # noqa: BLE001
+        return {"ok": False, "error": str(exc)[:200], "nodes": [], "edges": []}
+
+
+def voice_turn(payload):
+    """Run one voice-companion turn (VAD->STT->LLM->TTS) using the deck chat as LLM.
+
+    Accepts text, a server-side wav path (audio), or recorded audio
+    (audio_b64 + format) which is converted to 16 kHz mono wav with ffmpeg.
+    """
+    import base64
+    import tempfile
+    import voice
+    payload = payload or {}
+    text = str(payload.get("text") or "")
+    audio = str(payload.get("audio") or "")
+    audio_b64 = str(payload.get("audio_b64") or "")
+    fmt = str(payload.get("format") or "audio/webm")[:40].lower()
+    model = str(payload.get("model") or "") or "auto/best-fast"
+    tts_mode = str(payload.get("tts_mode") or "synth")
+    if tts_mode not in ("speak", "synth", "none"):
+        tts_mode = "synth"
+
+    tmp_files = []
+    if audio_b64 and not audio:
+        try:
+            raw_bytes = base64.b64decode(audio_b64[:14_000_000])
+            ext = ".webm" if "webm" in fmt else ".m4a" if "mp4" in fmt else ".ogg" if "ogg" in fmt else ".bin"
+            fd, raw = tempfile.mkstemp(prefix="deck-mic-", suffix=ext)
+            with os.fdopen(fd, "wb") as fh:
+                fh.write(raw_bytes)
+            tmp_files.append(raw)
+            wav = raw + ".wav"
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", raw,
+                            "-ar", "16000", "-ac", "1", wav],
+                           capture_output=True, timeout=60, check=True)
+            tmp_files.append(wav)
+            audio = wav
+        except Exception as exc:  # noqa: BLE001
+            for p in tmp_files:
+                try:
+                    os.unlink(p)
+                except OSError:
+                    pass
+            return {"ok": False, "error": f"could not decode recorded audio: {str(exc)[:140]}"}
+
+    def _llm(t):
+        r = chat({"messages": [{"role": "user", "content": t}], "model": model, "max_tokens": 400})
+        return r.get("text", "") if r.get("ok") else ""
+
+    try:
+        out = voice.run_turn({"audio": audio} if audio else text, llm=_llm, tts_mode=tts_mode)
+    finally:
+        for p in tmp_files:
+            try:
+                os.unlink(p)
+            except OSError:
+                pass
+    out["model"] = model
+    return out
+
+
+def voice_status():
+    """Voice pipeline stage backends."""
+    import voice
+    return voice.status()
+
+
+def voice_wake(payload):
+    """Wake-word detection over a transcript (command after the wake phrase)."""
+    import voice
+    return voice.wake_word((payload or {}).get("text", ""))
+
+
+_WAKE_WATCH = None
+
+
+def _wake_watch_effects():
+    """Wire watcher triggers onto the companion (event log + orb mood)."""
+
+    def on_wake(ctx):
+        if companion:
+            try:
+                companion.learn_event("voice:wake", str(ctx.get("phrase") or "")[:80])
+            except Exception:  # noqa: BLE001
+                pass
+        orb = {}
+        if companion:
+            try:
+                orb = companion.orb_state() or {}
+            except Exception:  # noqa: BLE001
+                orb = {}
+        return {"mood": orb.get("mood"), "pulse": orb.get("pulse"),
+                "command": ctx.get("command")}
+
+    def on_command(ctx):
+        if companion:
+            try:
+                companion.learn_event("voice:command", str(ctx.get("command") or "")[:80])
+            except Exception:  # noqa: BLE001
+                pass
+        return {"command": ctx.get("command"), "captured": True}
+
+    return {"on_wake": on_wake, "on_command": on_command}
+
+
+def wake_watch():
+    """Singleton continuous wake-word watcher (accumulated sim time via tick)."""
+    global _WAKE_WATCH
+    if _WAKE_WATCH is None:
+        import wake_watch as ww
+        _WAKE_WATCH = ww.WakeWatcher(effects=_wake_watch_effects())
+    return _WAKE_WATCH
+
+
+def wake_watch_status():
+    return wake_watch().status()
+
+
+def wake_watch_action(payload):
+    payload = payload or {}
+    watcher = wake_watch()
+    action = str(payload.get("action") or "status").lower()
+    if action == "feed":
+        return watcher.feed(payload.get("transcript", ""), dt=payload.get("dt"))
+    if action == "start":
+        watcher.start()
+    elif action == "stop":
+        watcher.stop()
+    elif action == "reset":
+        watcher.reset()
+    elif action == "tick":
+        watcher.tick(payload.get("dt", 0))
+    elif action == "status":
+        pass
+    else:
+        return {"ok": False, "error": "unknown-action",
+                "actions": ["start", "stop", "reset", "feed", "tick", "status"]}
+    return {"ok": True, "action": action, "status": watcher.status()}
+
+
+def companion_state():
+    """Expose companion orb state, prefs, recent events and top topics.
+
+    Defensive: never raises; each sub-slice is reported independently so one
+    failing slice never hides the others. Drives the /companion.html orb panel.
+    """
+    if companion is None:
+        return {"ok": False, "error": "companion unavailable"}
+    out = {"ok": True}
+    try:
+        out["orb"] = companion.orb_state()
+    except Exception:  # noqa: BLE001
+        out["orb"] = {"ok": False, "error": "orb unavailable"}
+    try:
+        out["prefs"] = companion.prefs()
+    except Exception:  # noqa: BLE001
+        out["prefs"] = []
+    try:
+        out["events"] = companion.recent_events(limit=20)
+    except Exception:  # noqa: BLE001
+        out["events"] = []
+    try:
+        out["topics"] = companion.top_topics(n=5)
+    except Exception:  # noqa: BLE001
+        out["topics"] = []
+    return out
+
+
+def companion_ask_api(payload):
+    """Answer a user question via the companion (model-grounded, brief)."""
+    payload = payload or {}
+    question = str(payload.get("question") or "")
+    model = str(payload.get("model") or "") or "auto/best-fast"
+    return companion_ask(question, model)
+
+
+def _voice_transcript(payload):
+    """Transcript only (VAD + STT, no LLM/TTS) from text, a wav path, or audio_b64.
+
+    This is the feed source for a background mic service: any frontend can
+    stream recorded chunks here and the wake watcher decides what is a wake.
+    """
+    import base64
+    import tempfile
+    import voice
+    payload = payload or {}
+    text = str(payload.get("text") or "")
+    if text:
+        return {"ok": True, "transcript": text, "engine": "text"}
+    audio = str(payload.get("audio") or "")
+    audio_b64 = str(payload.get("audio_b64") or "")
+    fmt = str(payload.get("format") or "audio/webm")[:40].lower()
+    tmp_files = []
+    if audio_b64 and not audio:
+        try:
+            raw_bytes = base64.b64decode(audio_b64[:14_000_000], validate=True)
+            ext = ".webm" if "webm" in fmt else ".m4a" if "mp4" in fmt else ".ogg" if "ogg" in fmt else ".bin"
+            fd, raw = tempfile.mkstemp(prefix="deck-watch-", suffix=ext)
+            with os.fdopen(fd, "wb") as fh:
+                fh.write(raw_bytes)
+            tmp_files.append(raw)
+            wav = raw + ".wav"
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", raw,
+                            "-ar", "16000", "-ac", "1", wav],
+                           capture_output=True, timeout=60, check=True)
+            tmp_files.append(wav)
+            audio = wav
+        except Exception as exc:  # noqa: BLE001
+            for p in tmp_files:
+                try:
+                    os.unlink(p)
+                except OSError:
+                    pass
+            return {"ok": False, "error": "could not decode recorded audio: %s" % str(exc)[:140]}
+    try:
+        if not audio:
+            return {"ok": False, "error": "no audio or text supplied"}
+        v = voice.vad({"audio": audio})
+        if not v["speech"]:
+            return {"ok": False, "error": "no speech detected", "bytes": v.get("bytes")}
+        s = voice.stt({"audio": audio})
+        if s.get("error"):
+            return {"ok": False, "error": s["error"], "engine": s.get("engine")}
+        return {"ok": bool((s["text"] or "").strip()), "transcript": s["text"],
+                "engine": s.get("engine")}
+    finally:
+        for p in tmp_files:
+            try:
+                os.unlink(p)
+            except OSError:
+                pass
+
+
+def wake_watch_feed_audio(payload):
+    """Transcribe one audio chunk (or text) and feed it to the wake watcher."""
+    payload = payload or {}
+    tr = _voice_transcript(payload)
+    watcher = wake_watch()
+    if not tr.get("ok"):
+        return {"ok": False, "error": tr.get("error") or "empty transcript",
+                "transcript": tr.get("transcript", ""), "engine": tr.get("engine"),
+                "status": watcher.status()}
+    out = watcher.feed(tr["transcript"], dt=payload.get("dt"))
+    out["engine"] = tr.get("engine")
+    out["source"] = "audio" if (payload.get("audio") or payload.get("audio_b64")) else "text"
+    return out
+
+
+_MOBILE_BAR = None
+
+
+def _mobile_bar_effects():
+    """Wire the 8 mined actions onto existing, read-only-ish deck capabilities."""
+    import mobile_bar
+
+    def event(kind, detail=""):
+        if companion:
+            try:
+                companion.learn_event(kind, detail[:80])
+            except Exception:  # noqa: BLE001
+                pass
+
+    def hack(ctx):
+        out = selfheal.check_all() if selfheal else {"ok": False, "error": "selfheal unavailable"}
+        event("mobile:hack", "score=%s" % out.get("score"))
+        return {"score": out.get("score"), "checks": len(out.get("checks") or []),
+                "ok": out.get("ok")}
+
+    def interrogate(ctx):
+        q = str(ctx.get("q") or "which model should I use")
+        ans = companion.answer(q) if companion else {"ok": False, "error": "companion unavailable"}
+        event("mobile:interrogate", q)
+        return {"tone": ans.get("tone"), "advice": (ans.get("advice") or "")[:220]}
+
+    def salvage(ctx):
+        cell = str(ctx.get("cell") or "")
+        points = mobile_bar.salvage_value(*(int(v) for v in cell.split(":")[:2]),
+                                          already_collected=ctx.get("collected") or set()) if ":" in cell else 0
+        mf = mining_payload()
+        docs = mf.get("reports") or mf.get("docs") or []
+        item = docs[(int(ctx.get("x") or 0) + int(ctx.get("z") or 0)) % len(docs)] if docs else None
+        event("mobile:salvage", cell)
+        return {"points": points, "cell": cell, "item": item}
+
+    def bank_drift(ctx):
+        head = sync_pull(limit=1)
+        cursor = head.get("cursor") if isinstance(head, dict) else 0
+        event("mobile:bank", "cursor=%s" % cursor)
+        return {"cursor": cursor, "points": 30 + min(120, int(cursor or 0))}
+
+    def bullet_time(ctx):
+        event("mobile:focus", str(ctx.get("bullet_time")))
+        return {"focus_mode": bool(ctx.get("bullet_time"))}
+
+    return {
+        "takedown": lambda ctx: (event("mobile:takedown", "quiet"), {"quiet": not int(ctx.get("witnesses") or 0)})[1],
+        "hack": hack,
+        "interrogate": interrogate,
+        "strike": lambda ctx: (event("mobile:strike", "combo=%s" % ctx.get("combo")), {"combo": ctx.get("combo")})[1],
+        "salvage": salvage,
+        "bankDrift": bank_drift,
+        "bulletTime": bullet_time,
+        "recover": lambda ctx: (event("mobile:recover", "reset"), {"restored": True})[1],
+    }
+
+
+def mobile_bar():
+    """Singleton 8-action mobile command bar (accumulated sim time via tick)."""
+    global _MOBILE_BAR
+    if _MOBILE_BAR is None:
+        import mobile_bar as mb
+        _MOBILE_BAR = mb.MobileBar(effects=_mobile_bar_effects())
+    return _MOBILE_BAR
+
+
+def mobile_bar_status():
+    return mobile_bar().status()
+
+
+def mobile_bar_perform(payload):
+    payload = payload or {}
+    bar = mobile_bar()
+    dt = payload.get("dt")
+    if dt is not None:
+        bar.tick(dt)
+    ctx = dict(payload.get("ctx") or {})
+    # Pass state the effects need without letting the caller forge collected cells.
+    if str(payload.get("action") or "") == "salvage":
+        ctx["collected"] = set(bar.collected)
+        cell = str(ctx.get("cell") or "")
+        if ":" in cell:
+            x, z = (int(v) for v in cell.split(":")[:2])
+            ctx["x"], ctx["z"] = x, z
+    out = bar.perform(payload.get("action"), ctx)
+    if out.get("ok"):
+        out["status"] = bar.status()
+    return out
+
+
+def spend_payload():
+    """Today's token usage vs the daily budget (OmniRoute usage aggregates)."""
+    try:
+        return selfheal.spend_snapshot()
+    except Exception as exc:  # noqa: BLE001
+        return {"ok": False, "error": str(exc)[:200]}
+
+
+def traces_payload(limit=20):
+    """Recent OmniRoute call logs (read-only): the trace view for agent requests."""
+    try:
+        limit = max(1, min(int(limit), 200))
+    except (TypeError, ValueError):
+        limit = 20
+    try:
+        con = sqlite3.connect(f"file:{DB}?mode=ro", uri=True)
+        rows = con.execute(
+            "select timestamp, method, path, status, model, provider, duration, "
+            "tokens_in, tokens_out, tokens_cache_read from call_logs "
+            "order by id desc limit ?", (limit,)).fetchall()
+        agg = con.execute(
+            "select count(*), coalesce(sum(case when status >= 400 then 1 else 0 end), 0), "
+            "coalesce(avg(duration), 0) from (select status, duration from call_logs order by id desc limit ?)",
+            (limit,)).fetchone()
+        top = con.execute(
+            "select model, count(*) from (select model from call_logs order by id desc limit ?) "
+            "where model is not null and model != '' group by model order by 2 desc limit 5", (limit,)).fetchall()
+        con.close()
+        cols = ("timestamp", "method", "path", "status", "model", "provider", "duration",
+                "tokens_in", "tokens_out", "tokens_cache_read")
+        return {"ok": True, "count": len(rows), "traces": [dict(zip(cols, r)) for r in rows],
+                "stats": {"calls": agg[0], "errors": agg[1], "avg_ms": round(float(agg[2] or 0), 1),
+                          "top_models": [{"model": m, "calls": n} for m, n in top]}}
+    except Exception as exc:  # noqa: BLE001
+        return {"ok": False, "error": str(exc)[:200], "traces": []}
+
+
 def providers_payload(probe=True):
     """All chat providers this server can pass through to."""
     out = {"omniroute": {"base": OMNI, "env": None, "configured": True, "prefix": "omniroute/"}}
@@ -697,6 +1411,10 @@ def providers_payload(probe=True):
                 e["public_models"] = len(d.get("data", []))
             except Exception:  # noqa: BLE001, S110 - a probe failure is just missing info
                 pass
+    cat = provider_catalog()
+    out["catalog"] = {"source": cat.get("source"), "generated": cat.get("generated"),
+                      "count": len(cat.get("providers") or []),
+                      "providers": cat.get("providers") or []}
     return {"ok": True, "providers": out}
 
 
@@ -1457,7 +2175,7 @@ def maybe_gzip(raw, ctype, accept=""):
 
 
 class Handler(BaseHTTPRequestHandler):
-    server_version = "AgentDeck/0.3"
+    server_version = "AgentDeck/0.4.212"
     protocol_version = "HTTP/1.1"   # keep-alive: reuse the connection on mobile
     timeout = 60                   # idle keep-alive connections close after 60 s
 
@@ -1820,6 +2538,37 @@ class Handler(BaseHTTPRequestHandler):
             self._sse({"done": True, "error": err + " | ollama: " + str(exc)[:180], "queued": True})
 
 
+ENDPOINTS_FILE = os.path.join(HERE, "data", "endpoints.json")
+
+
+def register_endpoint(port, host="127.0.0.1", path=None):
+    """Record this server's live endpoint so stdio MCP bridges can resolve it.
+
+    The bridge re-reads the registry on every request (the port is
+    per-process), so one entry per URL is kept, updated in place.
+    """
+    path = path or ENDPOINTS_FILE
+    host = "127.0.0.1" if host in ("0.0.0.0", "", "::") else host
+    url = f"http://{host}:{port}"
+    entry = {"url": url, "pid": os.getpid(), "workspace": HERE,
+             "updated_at": time.strftime("%Y-%m-%d %H:%M:%S")}
+    try:
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        try:
+            with open(path, encoding="utf-8") as fh:
+                entries = [e for e in json.load(fh) if isinstance(e, dict)]
+        except Exception:  # noqa: BLE001 - missing/corrupt registry starts fresh
+            entries = []
+        entries = [e for e in entries if e.get("url") != url]
+        entries.append(entry)
+        tmp = path + ".tmp"
+        with open(tmp, "w", encoding="utf-8") as fh:
+            json.dump(entries, fh, indent=1)
+        os.replace(tmp, path)
+    except Exception:  # noqa: BLE001 - registration must never block startup
+        pass
+
+
 def main():
     ap = argparse.ArgumentParser(description="Agent Deck local server")
     ap.add_argument("--port", type=int, default=8099)
@@ -1833,6 +2582,7 @@ def main():
     if args.host not in ("127.0.0.1", "localhost", "::1"):
         print(f"WARNING: bound to {args.host} with no authentication - anyone on the network can use this API.")
     srv = ThreadingHTTPServer((args.host, args.port), Handler)
+    register_endpoint(srv.server_address[1], args.host)
     stop = threading.Event()
     threading.Thread(target=auto_heal_loop, args=(stop,), daemon=True).start()
     threading.Thread(target=pty_reaper_loop, args=(stop,), daemon=True).start()
@@ -1857,3 +2607,119 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+# --- CRDT beyond LWW/tombstones (MVReg / OR-Set), persisted to sync_state ---
+_CRDT_STATE = {}
+_CRDT_LOADED = False
+
+
+def _crdt_load():
+    """Hydrate _CRDT_STATE from sync_state rows keyed ``crdt:<mode>:<key>``.
+
+    Runs once per process (lazy, on first CRDT access) so merges survive
+    restarts. DB failures never break the in-memory merge path.
+    """
+    global _CRDT_LOADED
+    if _CRDT_LOADED:
+        return
+    _CRDT_LOADED = True
+    try:
+        con = _sync_con()
+        rows = con.execute(
+            "select key, value from sync_state where key like 'crdt:%' and deleted=0").fetchall()
+        con.close()
+    except Exception:  # noqa: BLE001
+        return
+    for skey, raw in rows:
+        parts = str(skey).split(":", 2)
+        if len(parts) != 3:
+            continue
+        try:
+            val = json.loads(raw) if raw else None
+        except ValueError:
+            continue
+        if isinstance(val, dict):
+            _CRDT_STATE[parts[2]] = val
+
+
+def _crdt_persist(mode, key, state, origin):
+    """Upsert one CRDT entry into sync_state (+ a sync_log audit row).
+
+    Returns True on success; a persistence failure must never fail a merge
+    that already applied in memory, so callers only report the flag.
+    """
+    try:
+        import crdt
+        con = _sync_con()
+        clock = crdt.state_clock(mode, state)
+        con.execute(
+            "insert into sync_state(key, value, clock, origin, deleted, updated) "
+            "values(?,?,?,?,0,current_timestamp) "
+            "on conflict(key) do update set value=excluded.value, clock=excluded.clock, "
+            "origin=excluded.origin, deleted=0, updated=current_timestamp",
+            (crdt.state_key(mode, key), json.dumps(state), clock, origin))
+        con.execute("insert into sync_log(origin, kind, payload) values(?,?,?)",
+                    (origin, "crdt:%s" % mode,
+                     json.dumps({"key": key, "clock": clock})[:8000]))
+        con.commit()
+        con.close()
+        return True
+    except Exception:  # noqa: BLE001
+        return False
+
+
+def crdt_merge(payload):
+    """Merge CRDT values (MVReg or OR-Set) beyond LWW/tombstones.
+
+    payload: {mode: "mvreg"|"orset", origin, changes: [{key, value, vc?, tag?, delete?}]}
+    Every applied change is persisted to sync_state (see _crdt_persist) and
+    reported with ``persisted: true/false``; hydrated back on first access
+    after a restart via _crdt_load.
+    """
+    import crdt
+    payload = payload or {}
+    mode = str(payload.get("mode") or "mvreg").lower()
+    origin = str(payload.get("origin") or "")[:80]
+    changes = payload.get("changes") or []
+    if not isinstance(changes, list):
+        return {"ok": False, "error": "changes must be a list"}
+    _crdt_load()
+    applied, rejected = [], []
+    for c in changes[:200]:
+        if not isinstance(c, dict):
+            continue
+        key = str(c.get("key") or "")[:200]
+        if not key:
+            continue
+        try:
+            if mode == "orset":
+                s = _CRDT_STATE.get(key, {"elements": [], "tombstones": []})
+                if c.get("delete"):
+                    s = crdt.orset_remove(s, c.get("value"))
+                else:
+                    tag = str(c.get("tag") or "%s:%s" % (origin, int(c.get("clock") or 0)))
+                    s = crdt.orset_add(s, c.get("value"), tag)
+                _CRDT_STATE[key] = s
+                applied.append({"key": key, "members": crdt.orset_members(s),
+                                "persisted": _crdt_persist(mode, key, s, origin)})
+            else:
+                reg = _CRDT_STATE.get(key, {"values": [], "vc": {}})
+                incoming = {"values": [c.get("value")], "vc": c.get("vc") or {}}
+                # auto-bump vector clock for this origin when none supplied
+                if not incoming["vc"]:
+                    incoming["vc"] = crdt.vc_inc({}, origin)
+                merged = crdt.mvreg_merge(reg, incoming)
+                _CRDT_STATE[key] = merged
+                applied.append({"key": key, "values": merged["values"], "vc": merged["vc"],
+                                "persisted": _crdt_persist(mode, key, merged, origin)})
+        except Exception as exc:  # noqa: BLE001
+            rejected.append({"key": key, "error": str(exc)[:120]})
+    return {"ok": True, "mode": mode, "origin": origin, "applied": applied, "rejected": rejected}
+
+
+def crdt_state(key=None):
+    _crdt_load()
+    if key is None:
+        return {"ok": True, "state": _CRDT_STATE, "keys": len(_CRDT_STATE)}
+    return {"ok": True, "key": key, "value": _CRDT_STATE.get(str(key))}
