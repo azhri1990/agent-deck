@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server email gmail imap smtp",
+  "count": 8,
+  "items": [
+    {
+      "repo": "Wh1isper/mcp-email-server",
+      "stars": 464,
+      "desc": "Local multi-account email MCP server (IMAP/SMTP) for Claude Desktop, Claude Code, Codex, Cursor & OpenClaw — connect Gmail, iCloud, Fastmail, Proton Mail Bridge",
+      "url": "https://github.com/Wh1isper/mcp-email-server",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "tecnologicachile/mail-mcp",
+      "stars": 136,
+      "desc": "Secure IMAP/SMTP/EWS/Graph API MCP server in Rust — Microsoft 365, Hotmail, Gmail, Zoho, OAuth2, multi-account",
+      "url": "https://github.com/tecnologicachile/mail-mcp",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "Albretsen/MCPEmails",
+      "stars": 15,
+      "desc": "Hosted email MCP server for AI agents. Connect Gmail, Outlook, Fastmail, iCloud or any IMAP inbox to Claude, ChatGPT, Cursor and any MCP client.",
+      "url": "https://github.com/Albretsen/MCPEmails",
+      "updated": "2026-12-12"
+    },
+    {
+      "repo": "airpost-mail/airpost",
+      "stars": 14,
+      "desc": "Desktop email client for macOS and Linux with a Rust sync engine, a CLI, and an MCP server for AI agents",
+      "url": "https://github.com/airpost-mail/airpost",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "henry200803/mailbridge",
+      "stars": 12,
+      "desc": "Email MCP server for AI agents - full mailbox access for Claude, Codex, Cursor or any MCP client: search, read, send, attachments, folders across Gmail, Outlook",
+      "url": "https://github.com/henry200803/mailbridge",
+      "updated": "2026-12-01"
+    },
+    {
+      "repo": "Kadri-cloud/email-engine",
+      "stars": 9,
+      "desc": "Free, open-source, self-hosted email engine and MCP server for AI agents. Works with any mailbox (IMAP, JMAP, Gmail, Microsoft 365) behind scoped tokens, an app",
+      "url": "https://github.com/Kadri-cloud/email-engine",
+      "updated": "2026-12-12"
+    },
+    {
+      "repo": "indianic/mailman",
+      "stars": 7,
+      "desc": "MailMan — an MCP server to send and read Gmail (SMTP/IMAP App Password or OAuth2) in plain English from any AI CLI. Attachments, draft/confirm review, scheduled",
+      "url": "https://github.com/indianic/mailman",
+      "updated": "2026-10-24"
+    },
+    {
+      "repo": "1018053166/sse-email-mcp-server",
+      "stars": 6,
+      "desc": "基于 MCP 协议的邮件服务器，支持 SMTP/IMAP/POP3 协议，可发送和接收邮件。支持 Gmail、Outlook、QQ、163、126、Sina 等主流邮箱服务商，支持附件、HTML/文本格式，动态认证。完美集成 Cursor、Claude Desktop 等 AI 助手，实现邮件自动化处理。",
+      "url": "https://github.com/1018053166/sse-email-mcp-server",
+      "updated": "2026-11-17"
+    }
+  ]
+}

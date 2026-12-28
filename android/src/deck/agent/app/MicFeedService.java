@@ -88,8 +88,13 @@ public class MicFeedService extends Service {
         postJson("/api/voice/wake-watch", "{\"action\":\"start\"}");
         loop = new Thread(this::feedLoop, "deck-mic-feed");
         loop.start();
-        startForeground(NOTIF_ID, buildNotification("Mic feed running",
-                "Recording chunks to /api/voice/wake-watch/feed-audio"));
+        Notification notif = buildNotification("Mic feed running",
+                "Recording chunks to /api/voice/wake-watch/feed-audio");
+        if (Build.VERSION.SDK_INT >= 29) {
+            startForeground(NOTIF_ID, notif, android.content.pm.ServiceInfo.FOREGROUND_SERVICE_TYPE_MICROPHONE);
+        } else {
+            startForeground(NOTIF_ID, notif);
+        }
     }
 
     private void stopLoop() {
@@ -172,35 +177,38 @@ public class MicFeedService extends Service {
         }
     }
 
-    private void postJson(String path, String json) {
+    private boolean postJson(String path, String json) {
         try {
             SharedPreferences p = getSharedPreferences(PREFS, Context.MODE_PRIVATE);
             String base = p.getString(KEY_URL, DEFAULT_URL);
-            if (base == null) base = DEFAULT_URL;
+            if (base == null || base.trim().isEmpty()) base = DEFAULT_URL;
             String target = base.endsWith("/") ? base + path.substring(1) : base + path;
             URL url = new URL(target);
             HttpURLConnection conn = (HttpURLConnection) url.openConnection();
             conn.setRequestMethod("POST");
             conn.setRequestProperty("Content-Type", "application/json");
-            conn.setConnectTimeout(5000);
+            conn.setConnectTimeout(8000);
             conn.setReadTimeout(10000);
             conn.setDoOutput(true);
             OutputStream os = conn.getOutputStream();
             os.write(json.getBytes("UTF-8"));
             os.flush();
             os.close();
-            conn.getResponseCode();
-            try {
-                conn.getInputStream();
-            } catch (Exception ignored) {
-            }
-            try {
-                conn.getErrorStream();
-            } catch (Exception ignored) {
-            }
+            int code = conn.getResponseCode();
+            try { if (conn.getInputStream() != null) conn.getInputStream().close(); } catch (Exception ignored) {}
+            try { if (conn.getErrorStream() != null) conn.getErrorStream().close(); } catch (Exception ignored) {}
             conn.disconnect();
-        } catch (Exception ignored) {
-            // Feed failures must never kill the watcher loop.
+            p.edit().putLong("mic_feed_last_ok_ms", System.currentTimeMillis())
+                    .putInt("mic_feed_last_code", code)
+                    .remove("mic_feed_last_error").apply();
+            return code >= 200 && code < 300;
+        } catch (Exception e) {
+            try {
+                SharedPreferences p = getSharedPreferences(PREFS, Context.MODE_PRIVATE);
+                p.edit().putLong("mic_feed_last_error_ms", System.currentTimeMillis())
+                        .putString("mic_feed_last_error", String.valueOf(e)).apply();
+            } catch (Exception ignored) {}
+            return false;
         }
     }
 

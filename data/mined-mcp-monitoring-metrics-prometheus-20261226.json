@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server monitoring metrics prometheus",
+  "count": 8,
+  "items": [
+    {
+      "repo": "ccfos/nightingale",
+      "stars": 13611,
+      "desc": "Open-source, self-hosted alerting for metrics, logs, and databases. Includes a built-in AI agent and MCP server.",
+      "url": "https://github.com/ccfos/nightingale",
+      "updated": "2026-12-26"
+    },
+    {
+      "repo": "idanfishman/prometheus-mcp",
+      "stars": 27,
+      "desc": "A Model Context Protocol (MCP) server implementation that provides AI agents with programmatic access to Prometheus metrics via a unified interface.",
+      "url": "https://github.com/idanfishman/prometheus-mcp",
+      "updated": "2026-11-13"
+    },
+    {
+      "repo": "soyrageagency/docker-mcp-server",
+      "stars": 3,
+      "desc": "Chat with your Docker host. An MCP server + interactive panel + terminal UI to manage Docker & Compose, with Prometheus metrics. By SoyRage Agency.",
+      "url": "https://github.com/soyrageagency/docker-mcp-server",
+      "updated": "2026-09-08"
+    },
+    {
+      "repo": "welldon3/monitoring-mcp",
+      "stars": 2,
+      "desc": "MCP server that connects Claude to Prometheus, Loki, and Tempo — query metrics, logs, and traces in one conversation",
+      "url": "https://github.com/welldon3/monitoring-mcp",
+      "updated": "2026-06-09"
+    },
+    {
+      "repo": "GeiserX/duplicacy-mcp",
+      "stars": 2,
+      "desc": "MCP Server for Duplicacy — monitor backup status, progress, and health from Prometheus exporter via MCP",
+      "url": "https://github.com/GeiserX/duplicacy-mcp",
+      "updated": "2026-11-26"
+    },
+    {
+      "repo": "FilipooSVK/Stratus-MCP",
+      "stars": 1,
+      "desc": "Kyronix Stratus NTP MCP is a read-only Model Context Protocol server for diagnosing and monitoring a Stratus NTP node backed by Prometheus metrics.",
+      "url": "https://github.com/FilipooSVK/Stratus-MCP",
+      "updated": "2026-09-21"
+    },
+    {
+      "repo": "devalade/uptime-monitor",
+      "stars": 1,
+      "desc": "Edge-native uptime monitor built with Remix 3 on Cloudflare Workers. Multi-region checks, status page, Prometheus metrics, MCP server.",
+      "url": "https://github.com/devalade/uptime-monitor",
+      "updated": "2026-11-05"
+    },
+    {
+      "repo": "alan66603/talyx-mcp",
+      "stars": 1,
+      "desc": "Zero-code Prometheus exporter and alerting proxy for MCP servers. Stateless, no database. Catches silent Multi Round-Trip failures.",
+      "url": "https://github.com/alan66603/talyx-mcp",
+      "updated": "2026-11-11"
+    }
+  ]
+}

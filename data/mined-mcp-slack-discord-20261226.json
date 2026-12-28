@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "slack discord mcp server",
+  "count": 8,
+  "items": [
+    {
+      "repo": "zhixuli0406/DuDuClaw",
+      "stars": 52,
+      "desc": "Turn AI coding CLIs (Claude Code, Codex, Antigravity) into AI employees on LINE, Telegram, Discord, Slack and 7 more chat apps. A judge reviews each result, eve",
+      "url": "https://github.com/zhixuli0406/DuDuClaw",
+      "updated": "2026-12-18"
+    },
+    {
+      "repo": "nirholas/mcp-notify",
+      "stars": 32,
+      "desc": "Monitor the official MCP Registry for new, updated and removed MCP servers, with alerts to Discord, Slack, email, Telegram, Teams, webhooks and RSS. Go CLI, MCP",
+      "url": "https://github.com/nirholas/mcp-notify",
+      "updated": "2026-12-10"
+    },
+    {
+      "repo": "KevinChu1110/driftnet",
+      "stars": 27,
+      "desc": "Bookmark manager for the links your chats share: save from LINE, Slack, Discord, Telegram or Chrome, get them summarised, sorted and searchable on your own comp",
+      "url": "https://github.com/KevinChu1110/driftnet",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "ginkida/rustyhand",
+      "stars": 21,
+      "desc": "Agent OS in Rust — one binary, 37 agents, 26 LLM providers, 37 channels (Telegram/Discord/Slack...), MCP server, A2A protocol, 120+ API endpoints, web dashboard",
+      "url": "https://github.com/ginkida/rustyhand",
+      "updated": "2026-12-12"
+    },
+    {
+      "repo": "ryanthedev/penman",
+      "stars": 11,
+      "desc": "Convert markdown to rich text styled for any platform — Slack, Teams, Discord, Word, Notion, Outlook, Gmail — and drop it on the clipboard ready to paste. Claud",
+      "url": "https://github.com/ryanthedev/penman",
+      "updated": "2026-07-02"
+    },
+    {
+      "repo": "qw1056511292-del/sms-hub",
+      "stars": 8,
+      "desc": "Self-hosted zero-dependency multi-channel SMS & Team 2FA Hub with RBAC, Slack/Discord/Telegram/Feishu bots, Web UI, n8n template & stdio MCP Server for AI Agent",
+      "url": "https://github.com/qw1056511292-del/sms-hub",
+      "updated": "2026-12-26"
+    },
+    {
+      "repo": "santoshakil/nexus",
+      "stars": 7,
+      "desc": "MCP server that gives AI agents access to Telegram, Gmail, WhatsApp, Slack, and Discord. Pure Rust, 48 tools, single binary.",
+      "url": "https://github.com/santoshakil/nexus",
+      "updated": "2026-04-08"
+    },
+    {
+      "repo": "Paul-Taiwo/openlisten",
+      "stars": 6,
+      "desc": "Open-source, self-hosted social listening. Watches X, Hacker News, GitHub, Bluesky, Reddit, RSS and Lobsters, labels posts with your own AI, and sends alerts an",
+      "url": "https://github.com/Paul-Taiwo/openlisten",
+      "updated": "2026-12-25"
+    }
+  ]
+}

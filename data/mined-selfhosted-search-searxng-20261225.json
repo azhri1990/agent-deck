@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "self hosted search engine searxng",
+  "count": 8,
+  "items": [
+    {
+      "repo": "vakovalskii/searcharvester",
+      "stars": 289,
+      "desc": "Self-hosted search + markdown harvester for AI agents. SearXNG (100+ engines) + FastAPI + trafilatura. Tavily-compatible /search plus /extract with size presets",
+      "url": "https://github.com/vakovalskii/searcharvester",
+      "updated": "2026-12-21"
+    },
+    {
+      "repo": "Aetherinox/cfworker-searxico",
+      "stars": 19,
+      "desc": "A self-hosted favicon resolver / grabber (works with SearXNG search engine) which can be hosted via a Cloudflare worker.",
+      "url": "https://github.com/Aetherinox/cfworker-searxico",
+      "updated": "2026-11-25"
+    },
+    {
+      "repo": "hezhijie0327/chat-plugin-searxng-search",
+      "stars": 14,
+      "desc": "SearXNG metasearch plugin for LobeChat — aggregates multiple search engines via a self-hosted SearXNG instance (function-calling tool).",
+      "url": "https://github.com/hezhijie0327/chat-plugin-searxng-search",
+      "updated": "2026-11-15"
+    },
+    {
+      "repo": "hec-ovi/websearch-skill",
+      "stars": 14,
+      "desc": "Keyless, uv-native web search + read for AI agents: ddgs multi-engine search with de-correlated rank fusion, Trafilatura extraction to paginated Markdown, keyle",
+      "url": "https://github.com/hec-ovi/websearch-skill",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "acdcgz/dsh-web-search-searxng",
+      "stars": 6,
+      "desc": "SearXNG-backed WebSearchProvider for DeepSeek Harness (ctx.web) — self-hosted, zero per-search model cost, multi-engine aggregation",
+      "url": "https://github.com/acdcgz/dsh-web-search-searxng",
+      "updated": "2026-12-01"
+    },
+    {
+      "repo": "Nashu07/privacy-search-engine",
+      "stars": 2,
+      "desc": "A self-hosted, privacy-focused search engine built with SearXNG, Docker, Valkey, and Caddy.",
+      "url": "https://github.com/Nashu07/privacy-search-engine",
+      "updated": "2026-11-25"
+    },
+    {
+      "repo": "Nimra3261/private-search-engine-notes",
+      "stars": 2,
+      "desc": "Windows/WSL2 setup and troubleshooting notes for self-hosting a private AI search engine (SearXNG + Vane + Ollama): Docker Desktop crash fixes, disk space gotch",
+      "url": "https://github.com/Nimra3261/private-search-engine-notes",
+      "updated": "2026-11-28"
+    },
+    {
+      "repo": "intergalacticuser/search-angel",
+      "stars": 2,
+      "desc": "Search Angel - Privacy-First Search Engine. Hybrid search (BM25 + vector + web), evidence-based ranking, zero tracking. Google/Bing disabled. Self-hosted SearXN",
+      "url": "https://github.com/intergalacticuser/search-angel",
+      "updated": "2026-09-16"
+    }
+  ]
+}

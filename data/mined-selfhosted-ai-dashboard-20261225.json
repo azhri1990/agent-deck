@@ -1,0 +1,49 @@
+{
+  "generated": "2026-12-25",
+  "query": "self hosted ai provider dashboard open source",
+  "count": 6,
+  "items": [
+    {
+      "repo": "baiibayu/srouter",
+      "stars": 68,
+      "desc": "Never hit rate limits again. One OpenAI-compatible endpoint for 60+ providers & 1,200+ models — smart auto-fallback, prompt compression, 60-",
+      "url": "https://github.com/baiibayu/srouter",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "Nextbasedev/Super-Proxy",
+      "stars": 8,
+      "desc": "Super Proxy — open-source multi-provider AI gateway with OpenAI & Anthropic-compatible APIs, usage controls, and a self-host dashboard",
+      "url": "https://github.com/Nextbasedev/Super-Proxy",
+      "updated": "2026-09-01"
+    },
+    {
+      "repo": "evausesgit/ai-status",
+      "stars": 0,
+      "desc": "Open-source AI provider status monitoring — dashboard, uptime history, incidents. Self-hostable via Docker.",
+      "url": "https://github.com/evausesgit/ai-status",
+      "updated": "2026-10-24"
+    },
+    {
+      "repo": "smruthi33/agent-usage-dashboard",
+      "stars": 0,
+      "desc": "An open-source, self-hosted dashboard for monitoring AI spending across multiple providers. Pulls usage data from the Anthropic and OpenAI A",
+      "url": "https://github.com/smruthi33/agent-usage-dashboard",
+      "updated": "2026-06-13"
+    },
+    {
+      "repo": "phanisaripalli/ai-gateway",
+      "stars": 0,
+      "desc": "A self-hosted, open-source AI gateway that unifies OpenAI, Anthropic and Gemini behind a single API. Features real-time cost tracking, provi",
+      "url": "https://github.com/phanisaripalli/ai-gateway",
+      "updated": "2026-02-09"
+    },
+    {
+      "repo": "thegrownd/Neurote",
+      "stars": 0,
+      "desc": "NEUROUTE is an open-source, self-hosted AI infrastructure platform designed to unify and optimize how applications interact with multiple ar",
+      "url": "https://github.com/thegrownd/Neurote",
+      "updated": "2026-12-20"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server text to speech tts",
+  "count": 8,
+  "items": [
+    {
+      "repo": "mirli-ai/soundbox",
+      "stars": 595,
+      "desc": "Free, open-source alternative to ElevenLabs and Suno: AI sound effects, music with lyrics, text-to-speech and voice cloning from open-weight models. Desktop app",
+      "url": "https://github.com/mirli-ai/soundbox",
+      "updated": "2026-12-26"
+    },
+    {
+      "repo": "mberg/kokoro-tts-mcp",
+      "stars": 83,
+      "desc": "Kokoro Text to Speech (TTS) MCP Server",
+      "url": "https://github.com/mberg/kokoro-tts-mcp",
+      "updated": "2026-10-21"
+    },
+    {
+      "repo": "blacktop/mcp-tts",
+      "stars": 76,
+      "desc": "MCP Server for Text to Speech",
+      "url": "https://github.com/blacktop/mcp-tts",
+      "updated": "2026-12-13"
+    },
+    {
+      "repo": "allvoicelab/AllVoiceLab-MCP",
+      "stars": 66,
+      "desc": "Official AllVoiceLab Model Context Protocol (MCP) server, supporting interaction with powerful text-to-speech and video translation APIs. ",
+      "url": "https://github.com/allvoicelab/AllVoiceLab-MCP",
+      "updated": "2026-12-07"
+    },
+    {
+      "repo": "giannisanni/kokoro-tts-mcp",
+      "stars": 11,
+      "desc": "MCP server for Kokoro text-to-speech, with adjustable voices/speed and an optional OpenAI-compatible (kokoro-fastapi) backend.",
+      "url": "https://github.com/giannisanni/kokoro-tts-mcp",
+      "updated": "2026-12-07"
+    },
+    {
+      "repo": "alexsobolev/kokoro-tts-kotlin",
+      "stars": 10,
+      "desc": "Production ready text to speech service built with Kotlin, Kokoro (82M parameters), ONNX Runtime, and Clean Architecture. REST API + MCP server for AI assistant",
+      "url": "https://github.com/alexsobolev/kokoro-tts-kotlin",
+      "updated": "2026-06-11"
+    },
+    {
+      "repo": "yuiseki/edge_tts_mcp_server",
+      "stars": 8,
+      "desc": "Model Context Protocol for Text-to-Speech",
+      "url": "https://github.com/yuiseki/edge_tts_mcp_server",
+      "updated": "2026-08-11"
+    },
+    {
+      "repo": "tomekkorbak/voice-status-report-mcp-server",
+      "stars": 8,
+      "desc": "A Model Context Protocol (MCP) server that provides voice status updates using OpenAI's text-to-speech API.",
+      "url": "https://github.com/tomekkorbak/voice-status-report-mcp-server",
+      "updated": "2026-05-28"
+    }
+  ]
+}

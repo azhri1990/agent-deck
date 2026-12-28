@@ -1,0 +1,121 @@
+{
+  "mined_at": "2026-12-27",
+  "source": "github-search",
+  "query": "linkedin mcp server",
+  "items": [
+    {
+      "name": "stickerdaniel/linkedin-mcp-server",
+      "url": "https://github.com/stickerdaniel/linkedin-mcp-server",
+      "stars": 4614,
+      "description": "Open-source MCP server for LinkedIn. Give any MCP-compatible AI agent access to profiles, companies, jobs, and messages.",
+      "topics": [
+        "ai-agents",
+        "anthropic",
+        "chatgpt",
+        "chatgpt-desktop",
+        "claude",
+        "claude-ai",
+        "claude-code",
+        "claude-desktop"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "eliasbiondo/linkedin-mcp-server",
+      "url": "https://github.com/eliasbiondo/linkedin-mcp-server",
+      "stars": 231,
+      "description": "🔗 A Model Context Protocol (MCP) server for LinkedIn — search people, companies, and jobs, scrape profiles, and get structured data via any MCP-compatible AI client.",
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "name": "ArsenOria/tau-linkedin-job-research-mcp",
+      "url": "https://github.com/ArsenOria/tau-linkedin-job-research-mcp",
+      "stars": 119,
+      "description": "LinkedIn job search MCP server for AI chat. Local stdio, your own Apify token, evidence-based fit review and no LinkedIn login.",
+      "topics": [
+        "ai-chat",
+        "apify",
+        "job-matching",
+        "job-research",
+        "job-search-mcp",
+        "linkedin-job-search",
+        "linkedin-jobs",
+        "local-first"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "amekala/ads-mcp",
+      "url": "https://github.com/amekala/ads-mcp",
+      "stars": 114,
+      "description": "MCP server for managing ad campaigns across Google Ads, Meta Ads, LinkedIn Ads, and TikTok Ads. 100+ tools for campaign creation, performance analysis, keyword research, and budget optimization. Works",
+      "topics": [
+        "advertising",
+        "ai-agent",
+        "chatgpt",
+        "claude",
+        "cline",
+        "codex",
+        "cursor",
+        "gemini-cli-extension"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "felipfr/linkedin-mcpserver",
+      "url": "https://github.com/felipfr/linkedin-mcpserver",
+      "stars": 109,
+      "description": "A powerful Model Context Protocol server for LinkedIn API integration",
+      "topics": [
+        "linkedin",
+        "mcp-server",
+        "model-context-protocol",
+        "typescript"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "Sharan-Kumar-R/Custom-MCP-Server",
+      "url": "https://github.com/Sharan-Kumar-R/Custom-MCP-Server",
+      "stars": 99,
+      "description": "MCP server for scraping LinkedIn, Facebook, Instagram profiles and Google search.",
+      "topics": [
+        "ai-agent",
+        "facebook-scraper",
+        "instagram-scraper",
+        "linkedin-scraper",
+        "mcp-server",
+        "microservices",
+        "rapidapi",
+        "social-media-scraper"
+      ],
+      "license": null
+    },
+    {
+      "name": "publora/skills",
+      "url": "https://github.com/publora/skills",
+      "stars": 80,
+      "description": "Official Publora skills for AI agents: post and schedule to LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon and Telegram from Claude Code, Codex, Cursor or OpenClaw throu",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "bluesky",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "content-scheduling",
+        "instagram-automation"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "bcharleson/linkedincli",
+      "url": "https://github.com/bcharleson/linkedincli",
+      "stars": 78,
+      "description": "CLI and MCP server for LinkedIn — 43 commands for profiles, posts, messaging, connections, search, feed, and more. Cookie session auth, AI agent native.",
+      "topics": [],
+      "license": "MIT"
+    }
+  ]
+}

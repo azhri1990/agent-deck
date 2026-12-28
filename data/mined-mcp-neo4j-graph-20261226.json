@@ -1,0 +1,77 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server neo4j graph database",
+  "count": 10,
+  "items": [
+    {
+      "repo": "orneryd/NornicDB",
+      "stars": 949,
+      "desc": "Nornicdb is a distributed low-latency, Graph+Vector, Temporal MVCC with all sub-ms HNSW search, graph traversal, and writes. Uses Neo4j Bolt/Cypher and qdrant's",
+      "url": "https://github.com/orneryd/NornicDB",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "neo4j-field/data-modeling-assistant-demo",
+      "stars": 8,
+      "desc": "This project demonstrates how to use the Neo4j Data Modeling MCP server to assist in modeling relational data as a graph and ingesting into a Neo4j database.",
+      "url": "https://github.com/neo4j-field/data-modeling-assistant-demo",
+      "updated": "2026-07-28"
+    },
+    {
+      "repo": "sbl-sdsc/mcp-genelab",
+      "stars": 6,
+      "desc": "A Model Context Protocol (MCP) server for querying Neo4j Graph Databases with customized tools to query the NASA GeneLab Knowledge Graph",
+      "url": "https://github.com/sbl-sdsc/mcp-genelab",
+      "updated": "2026-11-13"
+    },
+    {
+      "repo": "Tobarrientos2/neo4j-mcpserver",
+      "stars": 4,
+      "desc": "A Neo4j MCP server implementation for managing graph database operations through the Model Context Protocol",
+      "url": "https://github.com/Tobarrientos2/neo4j-mcpserver",
+      "updated": "2025-05-21"
+    },
+    {
+      "repo": "techsavvyash/codegraph",
+      "stars": 3,
+      "desc": "LLM-powered code intelligence platform with SCIP indexing, Neo4j graph database, and MCP server integration",
+      "url": "https://github.com/techsavvyash/codegraph",
+      "updated": "2026-11-02"
+    },
+    {
+      "repo": "neo4j-field/mcp-neo4j-vectordb",
+      "stars": 2,
+      "desc": "MCP server that mimics a pure vector database using Neo4j - vector search, fulltext search, NO graph traversal. Designed to compare Vector RAG vs GraphRAG effec",
+      "url": "https://github.com/neo4j-field/mcp-neo4j-vectordb",
+      "updated": "2026-03-25"
+    },
+    {
+      "repo": "VarunKesarwani/VarunKesarwani",
+      "stars": 2,
+      "desc": "run Gupta  Senior Technical Lead · Enterprise Solution Architect  C# / .NET · Distributed Systems · Azure · Edge & Cloud Platforms · AI Systems  📍 Chennai, Indi",
+      "url": "https://github.com/VarunKesarwani/VarunKesarwani",
+      "updated": "2026-11-23"
+    },
+    {
+      "repo": "abergkvist/mcp-graph-explorer",
+      "stars": 1,
+      "desc": "MCP server that lets Claude query graph databases such as ArcadeDB, Memgraph and Neo4j with Cypher over Bolt, and shows the answer as an interactive graph using",
+      "url": "https://github.com/abergkvist/mcp-graph-explorer",
+      "updated": "2026-12-01"
+    },
+    {
+      "repo": "swapnilk2/neo4j_mcp",
+      "stars": 0,
+      "desc": "MCP server to connect Neo4j graph database",
+      "url": "https://github.com/swapnilk2/neo4j_mcp",
+      "updated": "2025-09-19"
+    },
+    {
+      "repo": "freebase-cloud/neo4j-mcp-server-free",
+      "stars": 0,
+      "desc": "Neo4j MCP server — free cloud Neo4j graph database with Cypher for Claude, ChatGPT and AI agents",
+      "url": "https://github.com/freebase-cloud/neo4j-mcp-server-free",
+      "updated": "2026-08-18"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "generated": "2026-12-25",
+  "count": 8,
+  "items": [
+    {
+      "repo": "bytedance/deer-flow",
+      "stars": 86773,
+      "desc": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, suba",
+      "url": "https://github.com/bytedance/deer-flow",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "QuantumNous/new-api",
+      "stars": 54190,
+      "desc": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage track",
+      "url": "https://github.com/QuantumNous/new-api",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "langfuse/langfuse",
+      "stars": 39037,
+      "desc": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open",
+      "url": "https://github.com/langfuse/langfuse",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "casdoor/casdoor",
+      "stars": 15167,
+      "desc": "An open-source Agent-first Identity and Access Management (IAM) /LLM MCP & agent gateway and auth server with web UI supporting OpenClaw, MC",
+      "url": "https://github.com/casdoor/casdoor",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "tensorzero/tensorzero",
+      "stars": 11704,
+      "desc": "TensorZero is an open-source LLMOps platform that unifies an LLM gateway, observability, evaluation, optimization, and experimentation.",
+      "url": "https://github.com/tensorzero/tensorzero",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "TykTechnologies/tyk",
+      "stars": 10916,
+      "desc": "Open Source API and AI Gateway supporting REST, GraphQL, TCP, gRPC and MCP (Model Context Protocol)",
+      "url": "https://github.com/TykTechnologies/tyk",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "maximhq/bifrost",
+      "stars": 10664,
+      "desc": "Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compatible API for 10,000",
+      "url": "https://github.com/maximhq/bifrost",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "mnfst/llm-gateway",
+      "stars": 7724,
+      "desc": "Open Source LLM Gateway 🦚",
+      "url": "https://github.com/mnfst/llm-gateway",
+      "updated": "2026-12-24"
+    }
+  ]
+}

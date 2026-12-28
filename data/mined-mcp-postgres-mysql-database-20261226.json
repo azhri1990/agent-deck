@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server postgres mysql database",
+  "count": 8,
+  "items": [
+    {
+      "repo": "bytebase/dbhub",
+      "stars": 4195,
+      "desc": "Token conscious database MCP server for Postgres, MySQL, SQL Server, Oracle, MariaDB, SQLite, ClickHouse, DuckDB, MongoDB",
+      "url": "https://github.com/bytebase/dbhub",
+      "updated": "2026-12-26"
+    },
+    {
+      "repo": "dbcodeio/public",
+      "stars": 392,
+      "desc": "The database IDE for VS Code, Cursor, and Windsurf. 80+ databases: Postgres, MySQL, SQL Server, MongoDB, Snowflake, and more. AI queries, ER diagrams, SQL noteb",
+      "url": "https://github.com/dbcodeio/public",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "ashishsinha1602/schemagate",
+      "stars": 130,
+      "desc": "Text-to-SQL access control: schema selection that gives the LLM only the tables the caller is allowed to read. Row-level-security-aware table pruning for LangCh",
+      "url": "https://github.com/ashishsinha1602/schemagate",
+      "updated": "2026-12-18"
+    },
+    {
+      "repo": "hyperterse/hyperterse",
+      "stars": 84,
+      "desc": "The agentic server framework.",
+      "url": "https://github.com/hyperterse/hyperterse",
+      "updated": "2026-10-02"
+    },
+    {
+      "repo": "Nonanti/narwhal",
+      "stars": 45,
+      "desc": "Multi-driver TUI database client with a built-in MCP server. Six databases (postgres, mysql, sqlite, duckdb, clickhouse, mssql), vim editing, Lua + WASM plugins",
+      "url": "https://github.com/Nonanti/narwhal",
+      "updated": "2026-12-19"
+    },
+    {
+      "repo": "yiminspace/quarry",
+      "stars": 8,
+      "desc": "A native database workbench for people and agents, with a CLI, browser UI, and MCP server.",
+      "url": "https://github.com/yiminspace/quarry",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "2090-labs/Chronos-DB",
+      "stars": 7,
+      "desc": "Let AI agents write to the database you already run (Postgres, MySQL, MariaDB, MongoDB): each run works on its own branch, your rules decide what merges, every ",
+      "url": "https://github.com/2090-labs/Chronos-DB",
+      "updated": "2026-12-16"
+    },
+    {
+      "repo": "arifulislamat/database-mcp",
+      "stars": 5,
+      "desc": "MCP servers for SQL databases. One package per engine (SQLite, libSQL, MySQL, MariaDB, Postgres), two tools, read-only by default, secrets never in logs.",
+      "url": "https://github.com/arifulislamat/database-mcp",
+      "updated": "2026-10-17"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "system monitoring mcp server",
+  "count": 8,
+  "items": [
+    {
+      "repo": "dinglebear-ai/unraid",
+      "stars": 158,
+      "desc": "Query, monitor, and manage Unraid servers via GraphQL API through MCP tools. Supports system info, Docker, VMs, array/parity, notifications, plugins, rclone, an",
+      "url": "https://github.com/dinglebear-ai/unraid",
+      "updated": "2026-12-20"
+    },
+    {
+      "repo": "sarva-20/heimdall-mcp",
+      "stars": 50,
+      "desc": "\"The all-seeing MCP Server for macOS system monitoring and control.\"",
+      "url": "https://github.com/sarva-20/heimdall-mcp",
+      "updated": "2026-12-21"
+    },
+    {
+      "repo": "AppControlLabs/appcontrol-mcp-go",
+      "stars": 46,
+      "desc": "AppControl MCP is a local server connecting AI agents and IDEs like Claude, Cursor, and Windsurf to system history provided by the AppControl desktop app. Ask w",
+      "url": "https://github.com/AppControlLabs/appcontrol-mcp-go",
+      "updated": "2026-11-26"
+    },
+    {
+      "repo": "rzeldent/esp32-cam-ai",
+      "stars": 36,
+      "desc": "A Model Context Protocol (MCP) server implementation for ESP32-CAM that enables integration with a Large Language Model (LLM). The LLM connects using this libra",
+      "url": "https://github.com/rzeldent/esp32-cam-ai",
+      "updated": "2026-12-18"
+    },
+    {
+      "repo": "tornikegomareli/macos-tools-mcp-server",
+      "stars": 27,
+      "desc": "A Model Context Protocol server that brings macOS system tools directly inside your LLM client. Monitor system performance in  real-time, analyze resource usage",
+      "url": "https://github.com/tornikegomareli/macos-tools-mcp-server",
+      "updated": "2026-12-07"
+    },
+    {
+      "repo": "alpadalar/netops-mcp",
+      "stars": 16,
+      "desc": "MCP server with 30 network diagnostic tools: ping, traceroute, mtr, nmap, DNS, TLS, HTTP and system monitoring.",
+      "url": "https://github.com/alpadalar/netops-mcp",
+      "updated": "2026-12-18"
+    },
+    {
+      "repo": "ClementRingot/ADAM",
+      "stars": 9,
+      "desc": "ADAM (ABAP Debugger And Monitor) - MCP server that lets an AI agent debug ABAP code on a connected SAP system: set breakpoints, run the code, read the call stac",
+      "url": "https://github.com/ClementRingot/ADAM",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "Cashcoin123/Cashcoin123",
+      "stars": 8,
+      "desc": "# Application card: GitHub Copilot Chat  Learn how to use GitHub Copilot Chat responsibly by understanding its purposes, capabilities, and limitations.  ## What",
+      "url": "https://github.com/Cashcoin123/Cashcoin123",
+      "updated": "2026-12-23"
+    }
+  ]
+}

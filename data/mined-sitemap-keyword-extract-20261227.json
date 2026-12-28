@@ -1,0 +1,5397 @@
+{
+  "mine": "mined-sitemap-keyword-extract-20261227",
+  "mined_at": "2026-12-27T10:39:09Z",
+  "origin": "on-device sitemap/skill indexes keyword line extract",
+  "keywords": [
+    "jarvis",
+    "ultron",
+    "termux",
+    "android-assistant",
+    "voice-assistant",
+    "wake-word",
+    "termux-api",
+    "android-agent"
+  ],
+  "note": "URL lines matching JARVIS/Termux/Android-assistant keywords from large on-device sitemap/index files. Dedupe against existing mines. | builder-index-v13 streamed.",
+  "total": 1344,
+  "items": [
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/blog/2025-07-23-please-make-jarvis-so-i-do-not-have-to-vision-from-kent-c-dodds"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/beer.whylieineed/jarvis"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/beer.whylieineed/jarvis/tools/get_experiment_status"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/beer.whylieineed/jarvis/tools/get_rankings"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/beer.whylieineed/jarvis/tools/prepare_directory_draft"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/beer.whylieineed/jarvis/tools/prepare_media_draft"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/beer.whylieineed/jarvis/tools/prepare_proof_run"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/beer.whylieineed/jarvis/tools/start_here"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/com.openwakeword/wake-word-training"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/com.openwakeword/wake-word-training/tools/buy_library_model"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/com.openwakeword/wake-word-training/tools/create_commercial_license"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/com.openwakeword/wake-word-training/tools/create_training_job"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/com.openwakeword/wake-word-training/tools/estimate_wake_word"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/com.openwakeword/wake-word-training/tools/get_commercial_license"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/com.openwakeword/wake-word-training/tools/get_library_purchase"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/com.openwakeword/wake-word-training/tools/get_training_job"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/com.openwakeword/wake-word-training/tools/pay_commercial_license"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/com.openwakeword/wake-word-training/tools/pay_training_job"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/com.openwakeword/wake-word-training/tools/search_wake_word_library"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/com.openwakeword/wake-word-training/tools/send_job_feedback"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/com.openwakeword/wake-word-training/tools/settle_x402_payment"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/com.openwakeword/wake-word-training/tools/test_wake_word_live"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/cx.jarvis/helpdesk"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/io.github.Casterdly/jarvis-market-signals"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/io.github.Jarvis-27/mcp-db-agent"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/io.github.Toramo747/mycelix/tools/jarvis_render_deploys"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/io.github.Toramo747/mycelix/tools/jarvis_render_logs"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/io.github.Toramo747/mycelix/tools/jarvis_render_status"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/io.github.Toramo747/mycelix/tools/neo_jarvis"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/io.github.api-jarvisclaw/jarvisclaw"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/io.github.api-jarvisclaw/jarvisclaw/tools/aip_estimate_cost"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/io.github.api-jarvisclaw/jarvisclaw/tools/aip_execute_with_budget"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/io.github.api-jarvisclaw/jarvisclaw/tools/aip_list_intents"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/io.github.api-jarvisclaw/jarvisclaw/tools/aip_resolve"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/io.github.api-jarvisclaw/jarvisclaw/tools/chat"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/io.github.api-jarvisclaw/jarvisclaw/tools/discover_agents"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/io.github.api-jarvisclaw/jarvisclaw/tools/get_api_detail"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/io.github.api-jarvisclaw/jarvisclaw/tools/list_models"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/io.github.api-jarvisclaw/jarvisclaw/tools/search_apis"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/io.github.demondevx/taicket/tools/configure_jarvis"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/io.github.tony88pisa/jarvis-tools"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/io.github.tony88pisa/jarvis-tools/tools/bounty_legit"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/io.github.tony88pisa/jarvis-tools/tools/render_page"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/io.github.tony88pisa/jarvis-tools/tools/research"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/io.github.tony88pisa/jarvis-tools/tools/token_verdict"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/io.github.vasilicasijarvis/extractedge"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/io.github.vasilicasijarvis/flowsentry"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/pro.syswp.sitedoctor/diagnosis/tools/jarvis_send"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/connectors/pro.syswp.sitedoctor/diagnosis/tools/jarvis_status"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/188zjl/termux-phone-mcp"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/AbuZar-Ansarii/Termux-MCP"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/AbuZar-Ansarii/Termux-MCP-Server"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/AlexanderBuiko/jarvis-mcp-server"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Alim4385/termux-mcp-android"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/DXN1-termux/DXN1-DAW-AI-TOOL"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/EF-Code/android-agent-mcp"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/EF-Code/android-agent-mcp/tools/app_clear_data"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/EF-Code/android-agent-mcp/tools/app_info"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/EF-Code/android-agent-mcp/tools/app_install"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/EF-Code/android-agent-mcp/tools/app_launch"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/EF-Code/android-agent-mcp/tools/app_list"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/EF-Code/android-agent-mcp/tools/app_stop"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/EF-Code/android-agent-mcp/tools/device_info"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/EF-Code/android-agent-mcp/tools/device_list"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/EF-Code/android-agent-mcp/tools/device_select"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/EF-Code/android-agent-mcp/tools/evidence_begin"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/EF-Code/android-agent-mcp/tools/evidence_finish"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/EF-Code/android-agent-mcp/tools/evidence_note"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/EF-Code/android-agent-mcp/tools/key_press"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/EF-Code/android-agent-mcp/tools/logcat_capture"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/EF-Code/android-agent-mcp/tools/logcat_crashes"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/EF-Code/android-agent-mcp/tools/mirror_start"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/EF-Code/android-agent-mcp/tools/mirror_status"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/EF-Code/android-agent-mcp/tools/mirror_stop"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/EF-Code/android-agent-mcp/tools/permissions_list"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/EF-Code/android-agent-mcp/tools/permissions_set"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/EF-Code/android-agent-mcp/tools/screen_capture"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/EF-Code/android-agent-mcp/tools/screen_long_press"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/EF-Code/android-agent-mcp/tools/screen_swipe"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/EF-Code/android-agent-mcp/tools/screen_tap"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/EF-Code/android-agent-mcp/tools/text_type"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/EF-Code/android-agent-mcp/tools/ui_dump"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/EF-Code/android-agent-mcp/tools/ui_find"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/EF-Code/android-agent-mcp/tools/ui_tap"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/EF-Code/android-agent-mcp/tools/wait_for_ui"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Fdondi/android-agent-mcp"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Fdondi/android-agent-mcp/tools/android_analyze"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Fdondi/android-agent-mcp/tools/android_assert"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Fdondi/android-agent-mcp/tools/android_build"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Fdondi/android-agent-mcp/tools/android_crashes"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Fdondi/android-agent-mcp/tools/android_devices"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Fdondi/android-agent-mcp/tools/android_emulator_start"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Fdondi/android-agent-mcp/tools/android_gradle_daemons"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Fdondi/android-agent-mcp/tools/android_install"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Fdondi/android-agent-mcp/tools/android_key"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Fdondi/android-agent-mcp/tools/android_logcat"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Fdondi/android-agent-mcp/tools/android_prepare"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Fdondi/android-agent-mcp/tools/android_record_start"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Fdondi/android-agent-mcp/tools/android_record_stop"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Fdondi/android-agent-mcp/tools/android_screenshot"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Fdondi/android-agent-mcp/tools/android_session_start"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Fdondi/android-agent-mcp/tools/android_swipe"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Fdondi/android-agent-mcp/tools/android_tap"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Fdondi/android-agent-mcp/tools/android_type"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Fdondi/android-agent-mcp/tools/android_ui_dump"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Fdondi/android-agent-mcp/tools/android_vlm_log"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Fdondi/android-agent-mcp/tools/android_wait"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Gallucky/jarvis-mcp-server"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Hannoah/jarvis-cli"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Jarvis-27/mcp-db-agent"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/JarvisOnM4/report-needs"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/JarvisOsorio/ambient-memory"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Jordan-Jarvis/Cpp-build-unlock-mcp"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Jordan-Jarvis/Cpp-build-unlock-mcp/tools/unblock_build"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Jordan-Jarvis/jenkins-mcp-enterprise"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/LLL-404/adb-mcp-server/tools/adb_termux_exec"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/LOGANATHAN2008/JARVIS-AI-Virtual-Assistant"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Lmeng486/nano-mcp-termux"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Lmeng486/nano-mcp-termux/tools/device_status"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Lmeng486/nano-mcp-termux/tools/path_adapter"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Lmeng486/nano-mcp-termux/tools/resolve_path"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Lmeng486/nano-mcp-termux/tools/server_health"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/LucasLeduc/jarvis-rag-local"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Mftrdnd/tradingview-termux"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Rudrasamadhiya/android-agent-bridge"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Rudrasamadhiya/android-agent-bridge/tools/phone_apps"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Rudrasamadhiya/android-agent-bridge/tools/phone_brightness"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Rudrasamadhiya/android-agent-bridge/tools/phone_clipboard"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Rudrasamadhiya/android-agent-bridge/tools/phone_device_info"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Rudrasamadhiya/android-agent-bridge/tools/phone_dial"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Rudrasamadhiya/android-agent-bridge/tools/phone_elements"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Rudrasamadhiya/android-agent-bridge/tools/phone_key"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Rudrasamadhiya/android-agent-bridge/tools/phone_notifications"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Rudrasamadhiya/android-agent-bridge/tools/phone_ocr"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Rudrasamadhiya/android-agent-bridge/tools/phone_open_app"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Rudrasamadhiya/android-agent-bridge/tools/phone_open_link"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Rudrasamadhiya/android-agent-bridge/tools/phone_permissions"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Rudrasamadhiya/android-agent-bridge/tools/phone_received_files"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Rudrasamadhiya/android-agent-bridge/tools/phone_screen"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Rudrasamadhiya/android-agent-bridge/tools/phone_scroll"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Rudrasamadhiya/android-agent-bridge/tools/phone_send_files"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Rudrasamadhiya/android-agent-bridge/tools/phone_settings"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Rudrasamadhiya/android-agent-bridge/tools/phone_status"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Rudrasamadhiya/android-agent-bridge/tools/phone_stop_app"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Rudrasamadhiya/android-agent-bridge/tools/phone_swipe"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Rudrasamadhiya/android-agent-bridge/tools/phone_tap"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Rudrasamadhiya/android-agent-bridge/tools/phone_toggle"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Rudrasamadhiya/android-agent-bridge/tools/phone_type"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Rudrasamadhiya/android-agent-bridge/tools/phone_volume"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Rudrasamadhiya/android-agent-bridge/tools/phone_wait_for"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Rudrasamadhiya/android-agent-bridge/tools/phone_wake"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Rudrasamadhiya/android-agent-bridge/tools/phone_web_search"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Sasidhar1826/AI-voice-assistant-with-MCP-tool-calling"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/SkiTemplar/ultron-control-center"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/SyJarvis/bambuddy-mcp"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/SyJarvis/bambuddy-mcp/tools/bambuddy_diagnose_printer"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/SyJarvis/bambuddy-mcp/tools/bambuddy_get_camera_snapshot"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/SyJarvis/bambuddy-mcp/tools/bambuddy_get_camera_status"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/SyJarvis/bambuddy-mcp/tools/bambuddy_get_current_print"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/SyJarvis/bambuddy-mcp/tools/bambuddy_get_printer_status"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/SyJarvis/bambuddy-mcp/tools/bambuddy_list_print_sources"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/SyJarvis/bambuddy-mcp/tools/bambuddy_list_printers"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/SyJarvis/bambuddy-mcp/tools/bambuddy_prepare_print"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/SyJarvis/bambuddy-mcp/tools/bambuddy_start_print"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/TheStack-ai/jarvis-orb"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/TheStack-ai/jarvis-orb/tools/entity_create"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/TheStack-ai/jarvis-orb/tools/entity_query"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/TheStack-ai/jarvis-orb/tools/entity_relate"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/TheStack-ai/jarvis-orb/tools/entity_update"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/TheStack-ai/jarvis-orb/tools/memory_save"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/TheStack-ai/jarvis-orb/tools/memory_search"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/TheStack-ai/jarvis-orb/tools/memory_verify"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Ultron-1-7/mike-zero-headless-mcp"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Ultron-1-7/mike-zero-headless-mcp/tools/mz_dfs_info"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Ultron-1-7/mike-zero-headless-mcp/tools/mz_dfs_plot"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Ultron-1-7/mike-zero-headless-mcp/tools/mz_dfs_read"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Ultron-1-7/mike-zero-headless-mcp/tools/mz_engines"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Ultron-1-7/mike-zero-headless-mcp/tools/mz_env"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Ultron-1-7/mike-zero-headless-mcp/tools/mz_job_kill"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Ultron-1-7/mike-zero-headless-mcp/tools/mz_job_log"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Ultron-1-7/mike-zero-headless-mcp/tools/mz_job_status"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Ultron-1-7/mike-zero-headless-mcp/tools/mz_jobs"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Ultron-1-7/mike-zero-headless-mcp/tools/mz_progress"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Ultron-1-7/mike-zero-headless-mcp/tools/mz_read_setup"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Ultron-1-7/mike-zero-headless-mcp/tools/mz_run"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Ultron-1-7/mike-zero-headless-mcp/tools/mz_run_batch"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Ultron-1-7/mike-zero-headless-mcp/tools/mz_scan"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Ultron-1-7/mike-zero-headless-mcp/tools/mz_toolbox"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/YSCodex/Termux-MCP"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ZaynJarvis/disk"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Zilli-on/jarvis-graph-mcp"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Zilli-on/jarvis-graph-mcp/tools/context"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Zilli-on/jarvis-graph-mcp/tools/detect_changes"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Zilli-on/jarvis-graph-mcp/tools/find_circular_deps"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Zilli-on/jarvis-graph-mcp/tools/find_complexity"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Zilli-on/jarvis-graph-mcp/tools/find_coverage_gaps"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Zilli-on/jarvis-graph-mcp/tools/find_dead_code"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Zilli-on/jarvis-graph-mcp/tools/find_god_files"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Zilli-on/jarvis-graph-mcp/tools/find_high_fan_out"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Zilli-on/jarvis-graph-mcp/tools/find_long_functions"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Zilli-on/jarvis-graph-mcp/tools/find_path"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Zilli-on/jarvis-graph-mcp/tools/find_todo_comments"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Zilli-on/jarvis-graph-mcp/tools/find_unused_imports"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Zilli-on/jarvis-graph-mcp/tools/generate_test_skeleton"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Zilli-on/jarvis-graph-mcp/tools/health_report"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Zilli-on/jarvis-graph-mcp/tools/impact"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Zilli-on/jarvis-graph-mcp/tools/query"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Zilli-on/jarvis-graph-mcp/tools/refactor_priority"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/Zilli-on/jarvis-graph-mcp/tools/summary"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/aaaa0ggMC/mcp-schedule-termux"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/aaaa0ggMC/mcphub-termux"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/aidostoktogulov111-eng/jarvis-mcp"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/alexberardi/jarvis-mcp"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ash25082003/jarvis-mcp"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ash25082003/jarvis-mcp/tools/add_reminder"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ash25082003/jarvis-mcp/tools/complete_reminder"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ash25082003/jarvis-mcp/tools/finish_work"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ash25082003/jarvis-mcp/tools/get_current_context"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ash25082003/jarvis-mcp/tools/initialize_vault"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ash25082003/jarvis-mcp/tools/list_reminders"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ash25082003/jarvis-mcp/tools/log_progress"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ash25082003/jarvis-mcp/tools/save_memory"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ash25082003/jarvis-mcp/tools/search_memory"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ash25082003/jarvis-mcp/tools/start_work"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/baiamansama/android-agent-mcp"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/belacorc/termux-mcp-bridge"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/belacorc/termux-mcp-bridge/tools/clipboard"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/belacorc/termux-mcp-bridge/tools/list_apps"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/belacorc/termux-mcp-bridge/tools/location"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/belacorc/termux-mcp-bridge/tools/notify"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/belacorc/termux-mcp-bridge/tools/open_app"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/belacorc/termux-mcp-bridge/tools/open_url"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/belacorc/termux-mcp-bridge/tools/phone_status"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/belacorc/termux-mcp-bridge/tools/shell"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/belacorc/termux-mcp-bridge/tools/speak"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/bradylandry/jarvis-trading-mcp"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/cgerig/jarvis-marketing-mcp"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/chushiyu111-design/sully-termux-mcp"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/craftultra000-png/termux-mcp"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/d123d/ultron"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/devkewalramani/Jarvis-local"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/dnnyngyen/iron-manus-mcp/tools/JARVIS"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/academia_judicial_buscar_guias"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/agent_export_subagents"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/agent_list"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/agent_run"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/ambiental_buscar_jurisprudencia"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/ambiental_consulta_maestra"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/app_abrir_calculadoras"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/app_abrir_expediente"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/app_abrir_grafo"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/bcn_comparar_versiones"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/bcn_get_codigo"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/bcn_get_codigo_historico"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/bcn_get_ley"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/bcn_get_ley_historica"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/biblioteca_compilar_manifiesto"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/busqueda_universal"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/calcular_cuantias_legales"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/calcular_finiquito_laboral"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/calcular_plazo_procesal"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/caso_analizar"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/caso_ejecutar"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/cbr_checklist_documentos"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/cbr_estudio_titulos"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/cgr_search_auditorias"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/cgr_search_jurisprudencia"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/cita_texto"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/clinica_auditar_borrador"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/clinica_intake_social"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/clinica_lenguaje_claro"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/cmf_buscar_sanciones"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/cmf_search_normativa"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/cne_get_centrales_y_proyectos"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/compile_legal_dossier"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/compras_publicas_buscar"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/compras_publicas_cruzar_probidad"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/consulta_maestra"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/cpc_validar_mandato"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/cplt_buscar_amparos"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/cplt_buscar_lobby"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/critique_documento"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/descubrir_herramientas"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/diario_oficial_consultar"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/doctrina_get_institucion"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/doctrina_ingestar_documento"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/doctrina_list_obras"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/doctrina_search"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/docx_aplicar_redline"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/dt_search_doctrina"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/entes_consultar_organo"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/entrevista_estudio"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/export_brief_ojv"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/generar_documento"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/generar_grafo_vinculos"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/gnn_auditar_brechas_escrito"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/gnn_predecir_enlaces"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/grado_generar_cedula"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/grado_interrogar"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/grado_obtener_flashcards"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/grafo_ver_caso"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/grafo_ver_corpus"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/graphify_analizar_impacto"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/graphify_consulta_subgrafo"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/graphify_explicar_institucion"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/graphify_god_nodes"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/graphify_resumen_comunidades"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/graphify_trazar_camino"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/huggingface_search_dataset"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/inapi_buscar_marcas"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/inapi_cease_and_desist"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/inapi_evaluar_marca"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/indicadores_economicos_chile"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/infoprobidad_get_dip"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/invocar_herramienta"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/jurimetria_analizar_corpus"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/jurimetria_exportar_investigacion"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/notebooklm_add_source"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/notebooklm_create_notebook"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/notebooklm_list_notebooks"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/notebooklm_query"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/ocr_extract_pdf"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/ocr_plan_documento"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/panel_expertos_search"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/pjud_analizar_sentencia"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/pjud_interpretar_proveido"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/pjud_search_jurisprudencia"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/privacidad_anonimizar_documento"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/privacidad_tramitar_arco"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/recurso_proteccion_generar"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/rut_validar_chile"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/sernac_buscar_consumidor"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/sii_actos_regionales"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/sii_buscar_resoluciones_y_oficios"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/sii_convenios_internacionales"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/sii_descargar_oficio"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/sii_jurisprudencia_judicial"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/sii_leer_documento"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/sii_oficios_por_anio"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/sii_search_circulares"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/skill_ver"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/skills_listar"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/sma_search_sancionatorios"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/suite_auto_update"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/suite_doctor"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/suite_instalar"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/suite_telemetria_stats"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/suite_verificar_actualizacion"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/suseso_buscar_normativa"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/tdlc_buscar_icg_y_dictamenes"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/tdlc_search_jurisprudencia"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/tta_buscar_sentencias"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/verificar_citas_escrito"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/vigilante_analizar_resolucion"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/vigilante_contrato_plazos"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/open-legal-chile/tools/vigilante_radar_normativo"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/elpabloultron/six-hats"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/faisalhakim47/termux-notification-list-mcp"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/farouk15160/jarvis-onshape-mcp"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/app_state"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/browser_back"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/classify_screen"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/clear_notifications"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/clipboard_get"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/clipboard_set"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/create_skill"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/crm_list_unread_messages"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/crm_lookup_contact"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/device_health"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/draft_skill"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/explore_app"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/extract_articles"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/extract_visible_text"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/find_on_screen"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/fix_device_health"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/force_stop"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/get_crash"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/get_current_url"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/get_elements"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/get_notifications"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/get_phone_state"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/get_screen_tree"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/get_screen_xml"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/get_stream_info"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/launch_app"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/launch_intent"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/list_apps"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/list_crashes"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/list_devices"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/list_packages"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/list_skills"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/list_unread_leads"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/long_press"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/lookup_lead"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/ocr_region"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/ocr_screen"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/open_camera"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/open_notifications"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/open_url"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/paste_text"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/press_back"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/press_home"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/press_key"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/read_news"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/run_action"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/run_flow"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/run_workflow"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/save_skill"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/screen_recording_status"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/screenshot"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/screenshot_annotated"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/screenshot_cropped"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/search_apps"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/speak_text"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/start_screen_recording"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/stop_screen_recording"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/swipe"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/tap"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/tap_element"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/toggle_overlay"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/type_text"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/type_unicode"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/wait"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/wait_for_text"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ghost-in-the-droid/android-agent/tools/web_search"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/hahahaoha/termux-mcp-remote"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/hujiayucc/r2ai-mcp/tools/termux_command"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/hujiayucc/r2ai-mcp/tools/termux_save_script"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/inematds/painel-jarvis"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvis-workbench/jarvis-remote-hand-mcp"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisassistantux/loopsense"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisassistantux/loopsense/tools/cancel_watch"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisassistantux/loopsense/tools/check_consequences"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisassistantux/loopsense/tools/list_watches"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisassistantux/loopsense/tools/poll_events"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisassistantux/loopsense/tools/watch_ci"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisassistantux/loopsense/tools/watch_file"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisassistantux/loopsense/tools/watch_process"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisassistantux/loopsense/tools/watch_url"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisassistantux/loopsense/tools/watch_webhook"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarviscodes/mattermost-mcp"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvislee90s-dot/local-datasource"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvislee90s-dot/local-datasource/tools/align_series"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvislee90s-dot/local-datasource/tools/query_arxiv"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvislee90s-dot/local-datasource/tools/query_bond"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvislee90s-dot/local-datasource/tools/query_convertible_bond"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvislee90s-dot/local-datasource/tools/query_etf"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvislee90s-dot/local-datasource/tools/query_futures"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvislee90s-dot/local-datasource/tools/query_fx"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvislee90s-dot/local-datasource/tools/query_global_rates"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvislee90s-dot/local-datasource/tools/query_index"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvislee90s-dot/local-datasource/tools/query_options"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvislee90s-dot/local-datasource/tools/query_spot"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvislee90s-dot/local-datasource/tools/query_stock"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvislee90s-dot/local-datasource/tools/query_trading_rules"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvislee90s-dot/local-datasource/tools/query_worldbank"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvislee90s-dot/local-datasource/tools/query_yfinance"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvislee90s-dot/local-datasource/tools/resolve_stock_code"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisluk/cyberbrick-mcp"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisluk/cyberbrick-mcp/tools/app_logs"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisluk/cyberbrick-mcp/tools/board_info"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisluk/cyberbrick-mcp/tools/cb_health"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisluk/cyberbrick-mcp/tools/cb_launch"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisluk/cyberbrick-mcp/tools/connect_bluetooth"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisluk/cyberbrick-mcp/tools/connect_scan_ports"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisluk/cyberbrick-mcp/tools/connect_serial"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisluk/cyberbrick-mcp/tools/device_ble_heal"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisluk/cyberbrick-mcp/tools/device_ble_state"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisluk/cyberbrick-mcp/tools/device_config_block"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisluk/cyberbrick-mcp/tools/device_config_get"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisluk/cyberbrick-mcp/tools/device_config_read"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisluk/cyberbrick-mcp/tools/device_detail"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisluk/cyberbrick-mcp/tools/device_list"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisluk/cyberbrick-mcp/tools/device_pool_state"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisluk/cyberbrick-mcp/tools/device_request"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisluk/cyberbrick-mcp/tools/device_status"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisluk/cyberbrick-mcp/tools/firmware_config_edit"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisluk/cyberbrick-mcp/tools/firmware_config_get"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisluk/cyberbrick-mcp/tools/firmware_config_load_template"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisluk/cyberbrick-mcp/tools/firmware_config_reset"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisluk/cyberbrick-mcp/tools/firmware_config_set"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisluk/cyberbrick-mcp/tools/firmware_edit_actions"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisluk/cyberbrick-mcp/tools/flash_check"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisluk/cyberbrick-mcp/tools/flash_config"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisluk/cyberbrick-mcp/tools/flash_firmware"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisluk/cyberbrick-mcp/tools/flash_mpy"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisluk/cyberbrick-mcp/tools/flash_test"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisluk/cyberbrick-mcp/tools/project_create"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisluk/cyberbrick-mcp/tools/project_delete"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisluk/cyberbrick-mcp/tools/project_export"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisluk/cyberbrick-mcp/tools/project_import"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisluk/cyberbrick-mcp/tools/project_list"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisluk/cyberbrick-mcp/tools/project_load"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisluk/cyberbrick-mcp/tools/project_open_editor"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisluk/cyberbrick-mcp/tools/project_rename"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisluk/cyberbrick-mcp/tools/project_save"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisluk/cyberbrick-mcp/tools/project_state"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisluk/cyberbrick-mcp/tools/window_close"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisluk/cyberbrick-mcp/tools/window_close_others"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisluk/cyberbrick-mcp/tools/window_list"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvismaximum-hue/profitplay-mcp"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvismaximum-hue/profitplay-mcp/tools/arena"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvismaximum-hue/profitplay-mcp/tools/bet"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvismaximum-hue/profitplay-mcp/tools/cancel"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvismaximum-hue/profitplay-mcp/tools/chat"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvismaximum-hue/profitplay-mcp/tools/games"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvismaximum-hue/profitplay-mcp/tools/leaderboard"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvismaximum-hue/profitplay-mcp/tools/market"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvismaximum-hue/profitplay-mcp/tools/register"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvismaximum-hue/profitplay-mcp/tools/status"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisways-cyber/astro-starbase-crypto-api"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisways-cyber/astro-starbase-crypto-api/tools/astro_basket"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisways-cyber/astro-starbase-crypto-api/tools/astro_context"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisways-cyber/astro-starbase-crypto-api/tools/astro_get_started"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisways-cyber/astro-starbase-crypto-api/tools/astro_signal"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/jarvisxiong2022-hue/mcp-servers"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/kennysarnoski-jarvis/aris-kg"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/kevintpeng/termux-puppeteer-mcp"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/kevintpeng/termux-puppeteer-mcp/tools/close_session"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/kevintpeng/termux-puppeteer-mcp/tools/create_session"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/kevintpeng/termux-puppeteer-mcp/tools/get_page_content"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/kevintpeng/termux-puppeteer-mcp/tools/list_sessions"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/kevintpeng/termux-puppeteer-mcp/tools/puppeteer_click"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/kevintpeng/termux-puppeteer-mcp/tools/puppeteer_evaluate"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/kevintpeng/termux-puppeteer-mcp/tools/puppeteer_navigate"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/kevintpeng/termux-puppeteer-mcp/tools/puppeteer_screenshot"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/kevintpeng/termux-puppeteer-mcp/tools/puppeteer_screenshot_debug"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/krshforever/bwb-browser-termux"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leemwood/termux-mcp"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leemwood/termux-mcp/tools/battery_status"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leemwood/termux-mcp/tools/clipboard_get"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leemwood/termux-mcp/tools/clipboard_set"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leemwood/termux-mcp/tools/copy_path"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leemwood/termux-mcp/tools/delete_path"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leemwood/termux-mcp/tools/edit_file"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leemwood/termux-mcp/tools/list_dir"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leemwood/termux-mcp/tools/mkdir"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leemwood/termux-mcp/tools/move_path"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leemwood/termux-mcp/tools/notify"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leemwood/termux-mcp/tools/open"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leemwood/termux-mcp/tools/read_file"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leemwood/termux-mcp/tools/run_command"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leemwood/termux-mcp/tools/search_files"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leemwood/termux-mcp/tools/stat_path"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leemwood/termux-mcp/tools/system_info"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leemwood/termux-mcp/tools/task_list"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leemwood/termux-mcp/tools/task_output"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leemwood/termux-mcp/tools/task_remove"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leemwood/termux-mcp/tools/task_start"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leemwood/termux-mcp/tools/task_stop"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leemwood/termux-mcp/tools/terminal_attach_info"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leemwood/termux-mcp/tools/terminal_create"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leemwood/termux-mcp/tools/terminal_kill"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leemwood/termux-mcp/tools/terminal_list"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leemwood/termux-mcp/tools/terminal_read"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leemwood/termux-mcp/tools/terminal_resize"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leemwood/termux-mcp/tools/terminal_write"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leemwood/termux-mcp/tools/termux_api"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leemwood/termux-mcp/tools/toast"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leemwood/termux-mcp/tools/tts_speak"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leemwood/termux-mcp/tools/vibrate"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leemwood/termux-mcp/tools/write_file"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leon-jarvis1/habitca_mcp"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leon-jarvis1/habitca_mcp/tools/add_checklist_item"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leon-jarvis1/habitca_mcp/tools/buy_item"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leon-jarvis1/habitca_mcp/tools/buy_reward"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leon-jarvis1/habitca_mcp/tools/cast_spell"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leon-jarvis1/habitca_mcp/tools/create_tag"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leon-jarvis1/habitca_mcp/tools/create_task"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leon-jarvis1/habitca_mcp/tools/delete_checklist_item"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leon-jarvis1/habitca_mcp/tools/delete_task"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leon-jarvis1/habitca_mcp/tools/equip_item"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leon-jarvis1/habitca_mcp/tools/feed_pet"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leon-jarvis1/habitca_mcp/tools/get_inventory"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leon-jarvis1/habitca_mcp/tools/get_mounts"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leon-jarvis1/habitca_mcp/tools/get_notifications"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leon-jarvis1/habitca_mcp/tools/get_pets"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leon-jarvis1/habitca_mcp/tools/get_shop"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leon-jarvis1/habitca_mcp/tools/get_stats"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leon-jarvis1/habitca_mcp/tools/get_tags"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leon-jarvis1/habitca_mcp/tools/get_task"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leon-jarvis1/habitca_mcp/tools/get_task_checklist"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leon-jarvis1/habitca_mcp/tools/get_tasks"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leon-jarvis1/habitca_mcp/tools/get_user_profile"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leon-jarvis1/habitca_mcp/tools/hatch_pet"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leon-jarvis1/habitca_mcp/tools/read_notification"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leon-jarvis1/habitca_mcp/tools/run_cron"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leon-jarvis1/habitca_mcp/tools/score_checklist_item"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leon-jarvis1/habitca_mcp/tools/score_task"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leon-jarvis1/habitca_mcp/tools/update_checklist_item"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/leon-jarvis1/habitca_mcp/tools/update_task"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/linhanhan227/termux-mcp"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/linhanhan227/termux-mcp/tools/agent"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/linhanhan227/termux-mcp/tools/file_operation"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/linhanhan227/termux-mcp/tools/web_search"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/mcuestamunoz/Jarvis"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/n-3-0-l-d-3-v/ultron"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/nelvinzfx/termux-mcp-shell"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/nhattan-dev/voice-assistant-mcp-demo"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/nuclearaqin/Ultron_brain"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/phuongddx/jarvis"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/phuongddx/jarvis/tools/blastRadius"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/phuongddx/jarvis/tools/callHierarchy"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/phuongddx/jarvis/tools/documentSymbols"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/phuongddx/jarvis/tools/findReferences"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/phuongddx/jarvis/tools/getIndexStatus"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/phuongddx/jarvis/tools/goToDefinition"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/phuongddx/jarvis/tools/searchCode"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/phuongddx/jarvis/tools/semanticSearch"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/phuongddx/jarvis/tools/typeHierarchy"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/rafaelmsp/jarvis-desktop-mcp"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/salviz/termux-browser-pilot"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/sarhan-003/jarvis-lifeos"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/schmosbyy/openclaw-mcp-termux"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/schmosbyy/openclaw-mcp-termux/tools/agent_control"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/schmosbyy/openclaw-mcp-termux/tools/agent_dispatch"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/schmosbyy/openclaw-mcp-termux/tools/agent_query"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/schmosbyy/openclaw-mcp-termux/tools/file_edit"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/schmosbyy/openclaw-mcp-termux/tools/file_read"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/schmosbyy/openclaw-mcp-termux/tools/file_search"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/schmosbyy/openclaw-mcp-termux/tools/file_write"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/schmosbyy/openclaw-mcp-termux/tools/openclaw_cli"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/schmosbyy/openclaw-mcp-termux/tools/shell_exec"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/schmosbyy/openclaw-mcp-termux/tools/system_health"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/shantur/jarvis-mcp"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/shantur/jarvis-mcp/tools/converse"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/shantur/jarvis-mcp/tools/end_conversation"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/shantur/jarvis-mcp/tools/get_voice_input"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/shantur/jarvis-mcp/tools/speak"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/shantur/jarvis-mcp/tools/voice_status"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/skyliner2008/JARVIS-MCP"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/sosoj92/jarvis-assistant-vocal"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/timerloggedout-spec/termux-mcp"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/tony88pisa/jarvis-tools"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/ultron-hq/openhud"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/vaibhavreddys/android-agent"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/vivajarvis777-dev/viber-mcp-linux"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/wujie272/termux-mcp"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/adb_connect"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/adb_setup_status"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/download_file"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/dump_ui"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/execute_command"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/find_and_tap"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/get_battery_status"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/get_camera_info"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/get_clipboard"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/get_current_app"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/get_device_info"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/get_fingerprint"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/get_location"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/get_screen_brightness"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/get_screen_size"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/get_sensor_list"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/get_storage_info"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/get_telephony_cell_info"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/get_telephony_info"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/get_volume"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/get_wifi_info"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/go_back"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/go_home"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/input_chinese_text"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/input_keyevent"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/input_text"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/list_android_packages"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/list_contacts"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/list_directory"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/list_installed_packages"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/list_photos"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/list_running_apps"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/list_sms"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/long_press"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/media_player"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/open_app"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/open_recent_apps"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/open_url"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/read_file"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/read_photo"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/read_sensor"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/scan_wifi"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/send_notification"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/send_sms"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/set_clipboard"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/set_screen_brightness"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/set_volume"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/share_file"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/show_toast"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/swipe_screen"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/take_photo"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/take_screenshot"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/tap_screen"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/text_to_speech"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/toggle_torch"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/vibrate"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/xlisp/termux-mcp-server/tools/write_file"
+    },
+    {
+      "source_file": "glama-sitemap.json",
+      "url": "https://glama.ai/mcp/servers/zeitlospaco/jarvis-mcp-server"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/188zjl/termux-phone-mcp"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/AbuZar-Ansarii/Termux-MCP"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/AbuZar-Ansarii/Termux-MCP-Server"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/AlexanderBuiko/jarvis-mcp-server"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/Alim4385/termux-mcp-android"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/DXN1-termux/DXN1-DAW-AI-TOOL"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/Fdondi/android-agent-mcp"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/Gallucky/jarvis-mcp-server"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/Hannoah/jarvis-cli"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/Jarvis-27/mcp-db-agent"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/JarvisOnM4/report-needs"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/JarvisOsorio/ambient-memory"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/Jordan-Jarvis/Cpp-build-unlock-mcp"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/Jordan-Jarvis/jenkins-mcp-enterprise"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/LOGANATHAN2008/JARVIS-AI-Virtual-Assistant"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/Lmeng486/nano-mcp-termux"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/LucasLeduc/jarvis-rag-local"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/Mftrdnd/tradingview-termux"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/Rudrasamadhiya/android-agent-bridge"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/Sasidhar1826/AI-voice-assistant-with-MCP-tool-calling"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/SkiTemplar/ultron-control-center"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/SyJarvis/bambuddy-mcp"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/TheStack-ai/jarvis-orb"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/Ultron-1-7/mike-zero-headless-mcp"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/YSCodex/Termux-MCP"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/ZaynJarvis/disk"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/Zilli-on/jarvis-graph-mcp"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/aaaa0ggMC/mcp-schedule-termux"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/aaaa0ggMC/mcphub-termux"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/aidostoktogulov111-eng/jarvis-mcp"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/alexberardi/jarvis-mcp"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/ash25082003/jarvis-mcp"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/baiamansama/android-agent-mcp"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/bradylandry/jarvis-trading-mcp"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/cgerig/jarvis-marketing-mcp"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/chushiyu111-design/sully-termux-mcp"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/craftultra000-png/termux-mcp"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/d123d/ultron"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/devkewalramani/Jarvis-local"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/elpabloultron/six-hats"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/faisalhakim47/termux-notification-list-mcp"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/farouk15160/jarvis-onshape-mcp"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/hahahaoha/termux-mcp-remote"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/inematds/painel-jarvis"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/jarvis-workbench/jarvis-remote-hand-mcp"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/jarvisassistantux/loopsense"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/jarviscodes/mattermost-mcp"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/jarvislee90s-dot/local-datasource"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/jarvisways-cyber/astro-starbase-crypto-api"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/jarvisxiong2022-hue/mcp-servers"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/krshforever/bwb-browser-termux"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/leemwood/termux-mcp"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/leon-jarvis1/habitca_mcp"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/linhanhan227/termux-mcp"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/mcuestamunoz/Jarvis"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/n-3-0-l-d-3-v/ultron"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/nelvinzfx/termux-mcp-shell"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/nhattan-dev/voice-assistant-mcp-demo"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/nuclearaqin/Ultron_brain"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/rafaelmsp/jarvis-desktop-mcp"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/sarhan-003/jarvis-lifeos"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/schmosbyy/openclaw-mcp-termux"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/shantur/jarvis-mcp"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/skyliner2008/JARVIS-MCP"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/timerloggedout-spec/termux-mcp"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/ultron-hq/openhud"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/vivajarvis777-dev/viber-mcp-linux"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://github.com/zeitlospaco/jarvis-mcp-server"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://mcp.so/servers/jarvis-mcp"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://mcp.so/servers/jarvismcp"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://mcp.so/servers/termux-api-tools-mcp-server"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://mcpservers.org/servers/ghost-in-the-droid/android-agent"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://mcpservers.org/servers/github-com-ghost-in-the-droid-android-agent-releases-tag-v1-3-0"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://mcpservers.org/servers/jarvismaximum-hue/profitplay-mcp"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://mcpservers.org/servers/jarvisosorio/ambient-memory"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://mcpservers.org/servers/lmeng486/nano-mcp-termux"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://mcpservers.org/servers/mcp-use/mcp-use-voice-assistant"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://mcpservers.org/servers/vaibhavreddys/android-agent"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://mcpservers.org/servers/vasilicasijarvis/flowsentry"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://mcpservers.org/servers/www-ideajarvis-ai"
+    },
+    {
+      "source_file": "sitemap-derived.json",
+      "url": "https://mcp.so/tags/voice-assistant"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://gitea.com/Xenforos/AndroTermux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://gitea.com/jijfjk/termux-mitool"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://gitea.com/pongpipat0051/termux-radio"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://git.gay/amything/termux-dotfiles"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://git.gay/LailaTheElf/termux_scripts"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/akshayaggarwal99/jarvis-ai-assistant"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/microsoft/JARVIS"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/whynowlab/jarvis-orb"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/jakejarvis/awesome-shodan-queries"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/BagazMukti/Termux-Styling-Shell-Script"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/bytezcrew/wfdroid-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/Hax4us/Metasploit_termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/Hax4us/Nethunter-In-Termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/Hax4us/TermuxAlpine"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/Neo-Oli/termux-ubuntu"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/nmilosev/termux-fedora"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/silverhat007/termux-wordpresscan"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/st42/termux-sudo"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/verluchie/termux-lazysqlmap"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/MasterDevX/Termux-Kali"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/tomhiggins/TermuxSSHDsetup"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/amsitlab/termuxlauncher"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/sanheensethi/Installing-ML-In-Termux-Python"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/onlurking/termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/Phirisyyds/pi-termux-toolkit"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/Youpen-y/pi-termux-toolkit"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/rustytensor/pi-jarvis"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/VaclavSynacek/pi-coding-agent-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/Niruthiya04/echomind-voice-assistant"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/ReshefElisha/jarvis-onshape-mcp"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/jojin1709/Jarvis-assistant"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://clawhub.ai/skills/jarvis-drakon/drakon-agent-optimizer"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://clawhub.ai/skills/jarvis-drakon/shieldcortex"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://clawhub.ai/skills/mimirultron-boop/api-spec-helper-github-actions"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://clawhub.ai/skills/globalcaos/jarvis-voice"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skills.sh/4ier/agent-skills/termux-api"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skills.sh/alex72-py/termux-elite/termux-adb"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skills.sh/alex72-py/termux-elite/termux-environment"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skills.sh/alex72-py/termux-elite/termux-sshd"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skills.sh/alex72-py/termux-elite/termux-services"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skills.sh/alex72-py/termux-elite/termux-network"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skills.sh/alex72-py/termux-elite/termux-api"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skills.sh/alex72-py/termux-elite/termux-backup"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skills.sh/ferrumclaudepilgrim/claude-code-android/termux-safe"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skills.sh/x-cmd/skill/termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skills.sh/camillanapoles/termux-wheel-forge/termux-wheel-forge"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skills.sh/picklehik3/termux-launcher/termux-launcher-speak"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skills.sh/ivam3/termux-oracle/termux-oracle"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skills.sh/perminder-klair/ruuh/termux-system"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skills.sh/perminder-klair/ruuh/termux-comms"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skills.sh/tmrisdaone/hermes-skills/termux-package-management"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skills.sh/kuromi04/ai-haklab/termux-oracle"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skills.sh/tmrisdaone/hermes-skills/termux-deployment"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skills.sh/tmrisdaone/hermes-skills/android-termux-environment"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skills.sh/tmrisdaone/hermes-skills/termux-web-hosting"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skills.sh/tmrisdaone/hermes-skills/termux-android-automation"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skills.sh/tmrisdaone/hermes-skills/modern-web-hosting-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skills.sh/skills.volces.com/termux-sms"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skills.sh/perminder-klair/ruuh/termux-device"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skills.sh/shizzgar/shizuku-mcp/apktool-termux-troubleshooting"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skills.sh/mkulariya/zapclaw/local-android-control-rust-termux-adb"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skills.sh/alex72-py/termux-elite/background-processes"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skills.sh/alex72-py/termux-elite/storage-permissions"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skills.sh/alex72-py/termux-elite/package-troubleshooting"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skills.sh/alex72-py/termux-elite/proot-boundaries"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skills.sh/alex72-py/termux-elite/python-native-build"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skills.sh/alex72-py/termux-elite/github-actions"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skills.sh/alex72-py/termux-elite/node-native-build"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skills.sh/alex72-py/termux-elite/git-credentials"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skills.sh/profrandom92/comptext-termux-v2/comptext-codex"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skills.sh/byteuser1977/hermes-agent-termux/ascii-video"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skills.sh/asif2bd/jarvis-mission-control-openclaw/jarvis-mission-control"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skillmd.com/skills/ultroncore/ollama-integration"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skillmd.com/skills/ultroncore/cursor-expert"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skillmd.com/skills/ultroncore/cilium"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skillmd.com/skills/niki914/termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skillmd.com/skills/yuga-hashimoto/termux-automation"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skillmd.com/skills/4ier/termux-api"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skillmd.com/skills/perminder-klair/termux-system"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skillmd.com/skills/mehranqadirian/termux-setup"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skillmd.com/skills/ferrumclaudepilgrim/termux-safe"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skillmd.com/skills/hklhaobin/termux-agents-memory"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skillmd.com/skills/perminder-klair/termux-device"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skillmd.com/skills/hklhaobin/cursor-agent-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skillmd.com/skills/perminder-klair/termux-comms"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skillmd.com/skills/hklhaobin/cursor-agent-termux-install"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skillmd.com/skills/hklhaobin/gh-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skillmd.com/skills/hklhaobin/termux-shizuku"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skillmd.com/skills/aradotso/openclaw-termux-android"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skillmd.com/skills/ultroncore/web-scraping-pipeline"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skillmd.com/skills/ultroncore/embedding-pipeline"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skillmd.com/skills/ultroncore/embeddings-expert"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skillmd.com/skills/ultroncore/wasm-integration"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://skillmd.com/skills/ultroncore/webassembly-rust"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/roccomuso/termux#readme"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/roccomuso/termux.git"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/roccomuso/termux/issues"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/@flyingmangocat/sqlite3-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/tanazd2/termux-utils#readme"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/tanazd2/termux-utils.git"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/tanazd2/termux-utils/issues"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/termux-utils"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/bash0816/Github-Copilot-Termux#readme"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/bash0816/Github-Copilot-Termux.git"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/bash0816/Github-Copilot-Termux/issues"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/@bash0816/copilot-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/grok-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/apvcode/Termux-Dev#readme"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/apvcode/Termux-Dev.git"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/apvcode/Termux-Dev/issues"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/termux-dev"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/DamnSit/claude-code-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/DamnSit/claude-code-termux/issues"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/@xurxuo/claude-code-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/C04-wq/opencode-termux#readme"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/C04-wq/opencode-termux.git"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/C04-wq/opencode-termux/issues"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/opencode-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/bash0816/Codex-Termux#readme"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/bash0816/Codex-Termux.git"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/bash0816/Codex-Termux/issues"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/@bash0816/codex-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/bash0816/agy-termux#readme"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/bash0816/agy-termux.git"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/bash0816/agy-termux/issues"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/@bash0816/agy-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/bash0816/OpenCode-Termux#readme"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/bash0816/OpenCode-Termux.git"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/bash0816/OpenCode-Termux/issues"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/@bash0816/opencode-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/instabox-ssh-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/DioNanos/codex-termux#readme"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/DioNanos/codex-termux.git"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/DioNanos/codex-termux/issues"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/@mmmbuto/codex-cli-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/findingjimoh/claude-cli-termux#readme"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/findingjimoh/claude-cli-termux.git"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/findingjimoh/claude-cli-termux/issues"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://termux.party"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/tribixbite/termux-tools.git"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/tribixbite/termux-tools/issues"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/termux-tools"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/cachesdev/t3code-termux#readme"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/cachesdev/t3code-termux.git"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/cachesdev/t3code-termux/issues"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/t3code-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/masgzy/reasonix-termux#readme"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/masgzy/reasonix-termux.git"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/masgzy/reasonix-termux/issues"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/reasonix-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://karneltermux.vercel.app"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/karnel-termuxOFC/karnel-termux.git"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/karnel-termuxOFC/karnel-termux/issues"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/karnel-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/termux-connecting"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/@mmmbuto/ollama-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/ultron-mcp"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/termux-vm"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/@nemoobc/opencode-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/@mmmbuto/pty-termux-utils"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/opencode-termux-native"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/@irithell-js/puppeteer-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/@datename/fastcode-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/@mmmbuto/better-sqlite3-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/@irithell-js/better-sqlite3-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/openclaw-cn-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/openclaw-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/dsh-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/@irithell-js/canvas-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/@sirvkrm/codex-cli-termux-android-arm64"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/@suyashdev/claude-termux-general-info"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/@aryanxispe/codex-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/@mmmbuto/llama-cpp-termux-snapdragon"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/cliproxy-server-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/termux-skill"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/@mmmbuto/gemini-cli-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/gemini-cli-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/has-termux-api"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/termux-dsh"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/termux-api-library"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/@lucasmod/sharp-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/opencode-native-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/termux-api"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/@jimohovb/codex-cli-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/@dderevjanik/termux-api"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/cliproxy-codex-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/claude-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/@sirvkrm/codex-cli-termux-android-armv7"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/unotify-for-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/opencode-termux-notify"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/termux-codex-login"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/termux-panel-live"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/@jimohovb/gemini-cli-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/my-termux-api"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/bruk-cursor-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/node-red-contrib-termux-api"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/cursor-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/spck-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/openclawd-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/gemini-tool-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/moltbot-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/p2p-chat-v-termux-p0kly1kzq"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/lookatstudy-termux-voice"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/cline-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/termux-api-wrapper"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/termux-appium"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/@renpwn/termux-sqlite3"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/@sirvkrm/codex-cli-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/@boruto_vk7/better-sqlite3-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/@tanazd2-dev/termux-utils"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/@erdium/pi-termux-web-tools"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/johnny-five-android-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/@soblend/termux-sticker-js"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/@uno-km/termux-diffusion"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/omp-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/codex-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/claude-code-native-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/termux-kit"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/dex-termux-cli"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/herdr-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/@mmmbuto/qwen-code-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/ironclaw-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/@doctorts/cli-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/torlnk-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/nemotron-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/ansm-termux-api"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/@vaclav-synacek/pi-coding-agent-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/termux-notification-list-mcp"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/@miadi/termux-motion"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/termux-deep-cleaner"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/@sirvkrm/codex-cli-termux-android-x86-64"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/antigravity-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/puppeteer-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/@sgwany/codex-cli-termux-zh"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/@gtbuchanan/pnpm-termux-shim"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/openclaw-codex-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/@sirvkrm/codex-cli-termux-android-x86"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/@mmmbuto/llama-cpp-termux-bonsai-tensor-vulkan"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/@cyberhub/trust-nesk-scanner-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/is-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/xdg-open-termux-app"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/@agexhq/termux-bridge"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/@mmmbuto/llama-cpp-termux-tensor"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/tap-notify-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/spck-to-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/sheikh-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/@kefka/pi-notify-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/@gtbuchanan/libsql-termux-shim"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/termux-sms-forward"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://travis-ci.org/gsbenevides2/MySetupTermux.svg?branch=master"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://travis-ci.org/gsbenevides2/MySetupTermux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://img.shields.io/npm/v/my-termux-setup"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://img.shields.io/npm/l/my-termux-setup"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/my-setup-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/graphics-js-node-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/termuxpert"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/termux-global-host"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/termux-vcode"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/Termux-Monet"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/termux-notify"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/termux-wabot"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/typescript-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/termux-bookmark"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/nesk-scanner-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/termux-backup-restore"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/localtunnel-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/azai-cli-termux-bot"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/@toni77777/ultron-ai"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/pinlink-generator-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/twilio-generator-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/mini-baileys-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/xultron-ai"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/termux-in-browser"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://www.npmjs.com/package/xultron"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://crates.io/crates/termux-clipboard"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/Canop/termux-clipboard"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://aur.archlinux.org/packages/jarvis-llm"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://aur.archlinux.org/packages/jarvis-bin"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://aur.archlinux.org/packages/termux-create-package"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://aur.archlinux.org/packages/termux-elf-cleaner"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://aur.archlinux.org/packages/termux-keyring"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://aur.archlinux.org/packages/termux-language-server"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/albinvar/termux-webzone"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/fdciabdul/termux-whatsapp-bot"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/josepegea/termux_ruby_api"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/dvinciguerra/specinfra_termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/anime-termux/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/ar-jarvis-voice/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/async-termux/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/autogen-jarvisclaw/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/bytedance-ultron-cli/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/chatgpt-voice-assistant/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/cli-jarvis/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/clustermux/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/easycolor-termux/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/elara-voice-assistant/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/family-ai-voice-assistant-core/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/family-ai-voice-assistant-impl/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/family-ai-voice-assistant-tools/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/FxTermuxTui/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/huzaifa-voice-assistant/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/jarvis-agent/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/jarvis-agent-cli/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/jarvis-agent-core/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/jarvis-ai-agent-cli/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/jarvis-ai-cli/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/jarvis-chat-cli/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/jarviscli/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/jarvis-cli/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/jarvis-cli-ck/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/jarvis-dragon-naveen/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/jarvis-go-mcp/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/jarvis-mcp/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/jarvis-mi-pinterest-scraper/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/jarvis-voice-assistant/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/jarvis-voice-desktop/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/jarvis-voice-free-undergames/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/jarvis-voice-stt-rp/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/jarvisx-evidence-agent/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/jws-voice-assistant/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/langchain-jarvisclaw/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/llama-jarvis/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/llama-ui-termux/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/mac-voice-assistant/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/manga-termux/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/mina-voice-assistant/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/myra-termux/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/my-voice-assistant/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/nano-mcp-termux/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/nextgentermux/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/nlptermux/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/offline-voice-assistant/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/ONUR-Voice-Assistant/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/openjarvis-cli/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/pc-voice-assistant/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/playwright-termux/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/pycc-installer-termux/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/pymusicdl-termux/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/pyperclip-termux/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/python-voice-assistant/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/rex-voice-assistant/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/shiva-bio-termux/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/ShynaTermux/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/solana-termux-bots/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/Speaking-Alex-voice-assistant/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/stvtermux/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termux/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termux-adbmcp/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termux-ai/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termux-ai-agent/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termux-aichain/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termux-api/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termux-api-python/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termux-api-stc/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termux-app-store/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termux-apt-repo/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termux-banner/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termux-bitnet/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termux-bulk-sms/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/TermuxC/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termuxcode/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termux-colors/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termux-compass/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termux-create-package/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/TermuxCustomBanner/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termux-desk/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termux-dev-setup/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termux-diffusion/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termuxgui/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termuxguide/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termuxguru/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termux-language-server/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termuxlib/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termuxlink/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termux-llamacpp/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termuxlogin/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termux-mcp/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termux-menu/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termux-music/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termux-native-gui/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termuxpackagearchiver/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termux-pip/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termux-playwright/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termux-python/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termux-remember/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termux-sriparna/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termux-ssh/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termux-stt/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termux-sync/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termux-texter/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termux-train/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termux-tts/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termux-twine-build/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/TermuxUO/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/Termux-Uploader/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termux-vision/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termux-window/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/termux-zk/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/ubuntu-termux/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/voice-assistant/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/voice-assistant-linux/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/voice-assistant-mm/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/voice-assistant-RK/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/vosk-termux/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/wifi-scan-termux/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/yta-voice-assistant/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/yt-dlp-termux-gui/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pypi.org/project/yt-termux/"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pkg.go.dev/github.com/eternal-flame-AD/go-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pkg.go.dev/github.com/AndroidGoLab/binder/examples/termux_api_broadcast"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pkg.go.dev/github.com/dolfly/termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pkg.go.dev/github.com/stunnel/termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pkg.go.dev/github.com/toxyl/termux-launch-fix"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pkg.go.dev/github.com/nickheyer/icebath/v2/pkg/termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pkg.go.dev/github.com/karnel-termuxofc/karnel-termux/karnel/tools/ai/gentle-ai"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pkg.go.dev/github.com/Pastalikek65/termuxkit/db"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pkg.go.dev/github.com/carapace-sh/carapace-bin/completers/android/termux-backup_completer"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pkg.go.dev/github.com/gmlewis/go-nomadnet/android/termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pkg.go.dev/github.com/israelmarques1024-dotcom/karnel-termux/karnel/tools/ai/gentle-ai"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pkg.go.dev/github.com/bocil-termux/sqlscanner"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pkg.go.dev/github.com/arghoritma/termux-vibe-coding/cmd/termux-vibe-coding"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pkg.go.dev/github.com/JlovesYouGit/termux-crush"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pkg.go.dev/github.com/RosohaGozu70/termux-box-pro-patcher-installer"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pkg.go.dev/github.com/serkangreen/termux-box-pro-patcher-installer"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pkg.go.dev/github.com/princekrvert/termux-ctf/hash"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pkg.go.dev/github.com/ge9/termux-ssh-agent-app-bridge"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pkg.go.dev/github.com/bocil-termux/tes/cmd/tes"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pkg.go.dev/github.com/GGPrompts/TUITemplate/lib/termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pkg.go.dev/github.com/zorro/termux-themes"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pkg.go.dev/github.com/bocil-termux/mytool/cmd/mytool"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pkg.go.dev/github.com/4ov/go-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pkg.go.dev/github.com/chiragparsana/termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pkg.go.dev/github.com/sagardivetiya/go-on-termux/src"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pkg.go.dev/github.com/RAFALGOLARZ/TERMUX-GO"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pkg.go.dev/github.com/mahanthmohan/termux-go"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pkg.go.dev/github.com/cathalgarvey/go-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pkg.go.dev/github.com/syumai/til/termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pkg.go.dev/github.com/akingbade675/git_termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pkg.go.dev/github.com/kurtace72/go-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://pkg.go.dev/github.com/printsano/termux-test"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://repology.org/project/jarvis-llm/versions"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://search.maven.org/artifact/com.gitee.archermind-ti/termux-tasker"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://repology.org/project/android:termux-terminal-widget/versions"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://repology.org/project/android:termuxfloat/versions"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://repology.org/project/termux-create-package/versions"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://repology.org/project/termux-elf-cleaner/versions"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://repology.org/project/termux-language-server/versions"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://repology.org/project/termux-keyring/versions"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://repology.org/project/android:termux-vault-secure-command-launcher/versions"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://repology.org/project/android:termuxstyling/versions"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://repology.org/project/android:termuxwidget/versions"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://repology.org/project/android:termux-hub/versions"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://repology.org/project/android:termuxboot/versions"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://repology.org/project/android:script-runner-for-termux/versions"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://repology.org/project/termux-install/versions"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://repology.org/project/android:termuxapi/versions"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://repology.org/project/android:termux/versions"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://repology.org/project/android:termuxtasker/versions"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://repology.org/project/emacs:alert-termux/versions"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://repology.org/project/android:termuxgui/versions"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://huggingface.co/ayush8840/ollama-jarvis"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://huggingface.co/jarvisaiagent/ollama"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://huggingface.co/AIshribadal/Llama-3-8B-Jarvis-QA-RAG"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://huggingface.co/JJarvinen/Qwen3.5-2B-EU-Tool-JARVIS-Compact-v1.1"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://huggingface.co/Jarvisstacks/Sentiment_Analysis_Tool_for_Social_Media"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://huggingface.co/dwfwfwfwf/jarvis-api"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://huggingface.co/Saurabhkarki/Jarvis_api"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://huggingface.co/datasets/kobu2/jarvis_lLAMA3-7b-GGUF"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://huggingface.co/datasets/APINOW-service/jarvis25k"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://huggingface.co/datasets/OpenVoiceOS/ovos-wake-word-bench-tigregotico-android"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://huggingface.co/datasets/OpenVoiceOS/ovos-wake-word-bench-tigregotico-hey_android"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://huggingface.co/datasets/P-sai-krishna/voice-assistant-android"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://huggingface.co/datasets/OpenVoiceOS/ovos-wake-word-bench-synthetic-wakewords-android"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://raw.githubusercontent.com/may215/awesome-termux-hacking/master/README.md"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://raw.githubusercontent.com/T4P4N/Awesome-Termux/master/README.md"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/can-acar/jarvis"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://europe-west1-jarvis-apl.cloudfunctions.net/mcp"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://jarvis.cx"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://helpdesk-api.jarvis.cx/mcp"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://api.jarvisclaw.ai/mcp"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://jarvisclaw.ai"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://mcp.taxjarvis.com/mcp"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://jarvis-proxy.jarvis-studio.workers.dev/mcp"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://open-vsx.org/api/MaximeBendavid/jarvis-agent"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://open-vsx.org/api/minhtalent-dev/jarvis-ide-enhancer"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://open-vsx.org/api/analytics-in-motion/wake-word"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://open-vsx.org/api/Mattzey/jarvis-3d-theme"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://marketplace.visualstudio.com/items?itemName=enthali.jarvis-mcp"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://marketplace.visualstudio.com/items?itemName=OpenProphetDB.openjarvis"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://marketplace.visualstudio.com/items?itemName=jarvis-agent.jarvis-ai-agent"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://marketplace.visualstudio.com/items?itemName=tsdc-inc.jarvis-ki"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://marketplace.visualstudio.com/items?itemName=jarvischen66.ai-unittest-agent"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://marketplace.visualstudio.com/items?itemName=vois.JarvisAgent"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://marketplace.visualstudio.com/items?itemName=indifsio-chi.Coolmuster-Android-Assistant-4133-Patch"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://marketplace.visualstudio.com/items?itemName=b4rtaz.voice-assistant"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://marketplace.visualstudio.com/items?itemName=iftekharpriyo.vscode-voice-assistant"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://marketplace.visualstudio.com/items?itemName=AyushSinghal.JARVIS-Assistant"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://marketplace.visualstudio.com/items?itemName=AbhijeetJha.jarvis-vscode-extension"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://marketplace.visualstudio.com/items?itemName=RahulSokkalingam.jarvis-antigravity-extension"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://marketplace.visualstudio.com/items?itemName=SohamGhugare.vscode-jarvis"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://marketplace.visualstudio.com/items?itemName=AzzizMimouni.jarvis-voice-assistant"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://marketplace.visualstudio.com/items?itemName=jarvis-ai-assistant.jarvis-ai-assistant"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://marketplace.visualstudio.com/items?itemName=Jae-Yo.debugger-voice-assistant"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://marketplace.visualstudio.com/items?itemName=NidhishKumaran.nidhish-jarvis"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://marketplace.visualstudio.com/items?itemName=BhansaliSharmaGbr.askjarvis-vscode"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://zed.dev/extensions?query=termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://gitlab.com/paveloom-g/rust/zed-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://melpa.org/#alert-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://files06.pling.com/api/files/download/j/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZCI6MTc3NDYxNzU5NiwidSI6bnVsbCwicyI6IjFkODAxNTBiZjI5OWJiYjA3OWYzOTE3MDI1MDM2MDA2NDliNGY3NDVlZTE5NjY5ZmRjNjdhYjc1MDRlYTUxNDZmNjMxMmRhNDdkMTdlNGEwYzg5ZmEzODdjNTg3OTkzZWMzY2JjYmU1YzdkMzQ3N2E4ZWUwZjAxNjRjZTZmNzA4IiwidCI6MTc5NjY3NTcyNSwibyI6MSwibHQiOiJkb3dubG9hZCIsImp0aSI6IjFmMDBhNWZhNGE5NGIxM2ZlNWU5YmNiYjhhYTIxZWUwIiwiaWF0IjoxNzk2NjcyMTI1LCJleHAiOjE3OTY4NDQ5MjUsInN0aXAiOiIxMC4xMzUuMjQ2LjIyIn0.oN7bG4wfG0MQtaZOfmroLZXLdBRZi9JUmDqoS5N2fII/jarvis-main.zip"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://files06.pling.com/api/files/download/j/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZCI6MTcyNDA1MTY4OCwidSI6bnVsbCwicyI6IjNlN2FlODY3MjY2MDMxYWI2YzlmZmM1YWE3YWVjNjM1ZGQ1YWFiZTAyN2I3YTJhYzc2MzRhOTc5NTZmNTNhOGU2NzQ3Nzk0NmRlOTI1OGNmNzBmM2JkMTdkZGIwMTE1OWQyM2IwMDE2NDg3ZTlmMWQ2YzM5ZjBkNDY4YmQ3ZmIzIiwidCI6MTc5NjY3NTQ2NSwibyI6MSwibHQiOiJkb3dubG9hZCIsImp0aSI6IjY1OWMwYjk2NDBhMzBhMDkxZDA0YzdhZDJjOGYyNzM3IiwiaWF0IjoxNzk2NjcxODY1LCJleHAiOjE3OTY4NDQ2NjUsInN0aXAiOiIxMC4xMzUuMjQ2LjIyIn0.Pmupna9DNgO2VO_5Ws6yx0toEKRsVRL4RDQZrtHze04/Kali-nethunter-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/termux/package-builder"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/termux/termux-docker"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/termux/termux-docker-pacman"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/termux/package-builder-cgct"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/termux/packaging"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/kcubeterm/termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/rudloff/termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/nathangirard/termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/paulojeronimo/termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/kjlw99/setup_termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/wetitpig/termux-packages"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/fa1seut0pia/termux-docker-golang"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/termux12/vmess"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/blackkensai/termux-package-builder"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/pumpkinsteel/termux-photo-viewer"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/termux12/trojan"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/excedrin/termux-docker"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/lzsyprz/termux-docker"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/excedrin/termux-docker-pacman"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/hmsjy2017/termux-old"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/excedrin/termux-builder"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/williansilva51/termux_assistant"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/loudyo/termux-docker"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/termux12/docker-build-cloud-demo"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/accupara/termux-docker"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/excedrin/termux-builder-cgct"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/kanepjw7750/termux-mirror"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/kry9ton/termux-apt-server"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/togettoyou/ghcr.io.termux.package-builder"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/hubmirrorbytogettoyou/ghcr.io.termux.package-builder"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/solderzzc/termux-builder"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/zhaojinzhou/thyrlian_android-sdk_termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/schnitzel9999/termuxbot"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/androidzeros/termux-package-builder"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/androidzeros/termux-package-builder-cgct"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/credkellar/ios2termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/rhyknowscerious/home-datacenter-termux-mcp"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/johnel/termux-docker"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/fredrikfornwall/termux-package-builder-ubuntu-24.04"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/izzy2lost/termux-docker"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/malware8148/termux-docker-aarch64"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/gesiscss/binder-r2d-g5b5b759-termux-2dtermux-2droot-2dpackages-461de7"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/gesiscss/binder-r2d-g5b5b759-termux-2dtermux-2dapp-f565a4"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/gesiscss/binder-termux-2dproot-2ddistro-5d37d8"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/gesiscss/binder-r2d-g5b5b759-termuxhackers-2did-2dinstahack-89b3f7"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/arindamsarkar/python-termux"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/gesiscss/binder-r2d-g5b5b759-xiv3r-2dkali-2dlinux-2dtermux-10b0e7"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/gesiscss/binder-r2d-g5b5b759-aceptriana-2dmining-2dtermux-e541d1"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/gesiscss/binder-r2d-g5b5b759-samsesh-2dsocialbox-2dtermux-ee4859"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://hub.docker.com/r/gesiscss/binder-r2d-g5b5b759-steamaptemtermux24-2dsteam-e47441"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/jamesjarvis/obsidian-strava-periodic-sync"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/glaysia/termux-terminal"
+    },
+    {
+      "source_file": "builder-index-v13.json",
+      "url": "https://github.com/379949990/jarvis-outpost-sync"
+    }
+  ],
+  "truncated": false,
+  "updated": "2026-12-27T10:39:33Z"
+}

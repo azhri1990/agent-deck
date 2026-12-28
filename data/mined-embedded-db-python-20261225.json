@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "embedded document database python",
+  "count": 8,
+  "items": [
+    {
+      "repo": "unum-cloud/UStore",
+      "stars": 655,
+      "desc": "Embedded transactional database for blobs, documents & graphs, with kernel-bypass NVMe through io_uring & SPDK, GPU compaction, and one C AB",
+      "url": "https://github.com/unum-cloud/UStore",
+      "updated": "2026-12-03"
+    },
+    {
+      "repo": "syalia-srl/beaver",
+      "stars": 38,
+      "desc": "All-in-one, pure-python, embedded database for relational data, documents, vectors, graphs, and events based on SQlite.",
+      "url": "https://github.com/syalia-srl/beaver",
+      "updated": "2026-12-04"
+    },
+    {
+      "repo": "NadeeshaMedagama/arch-doc-embedder",
+      "stars": 5,
+      "desc": "A Python application using LangGraph framework to scan architectural documents, generate summaries, create architecture diagrams, and store ",
+      "url": "https://github.com/NadeeshaMedagama/arch-doc-embedder",
+      "updated": "2026-02-07"
+    },
+    {
+      "repo": "praveenax/zylondb",
+      "stars": 4,
+      "desc": "Rust-powered embedded JSON document database for Node.js, Python, Go and Rust. No database server required. Includes indexed queries, MCP se",
+      "url": "https://github.com/praveenax/zylondb",
+      "updated": "2026-12-17"
+    },
+    {
+      "repo": "H0NEYP0T-466/RAGbot",
+      "stars": 3,
+      "desc": "🤖 RAGbot – a RAG chatbot ✨ featuring a React frontend with 📝 Markdown rendering & ➗ LaTeX support, 🐍 Python FastAPI backend, 🔍 FAISS vector ",
+      "url": "https://github.com/H0NEYP0T-466/RAGbot",
+      "updated": "2026-04-24"
+    },
+    {
+      "repo": "kalaivn/langchain_Blog_Basics",
+      "stars": 2,
+      "desc": "A hands-on learning repository covering LangChain fundamentals, Retrieval-Augmented Generation (RAG), document ingestion, text splitting, em",
+      "url": "https://github.com/kalaivn/langchain_Blog_Basics",
+      "updated": "2026-12-08"
+    },
+    {
+      "repo": "arshad234567/learn-ai-by-building",
+      "stars": 2,
+      "desc": "Documenting my journey of understanding modern AI concepts—from Transformers and LLMs to RAG, Agents, Embeddings, Vector Databases, and vLLM",
+      "url": "https://github.com/arshad234567/learn-ai-by-building",
+      "updated": "2026-09-17"
+    },
+    {
+      "repo": "sjapanjots/Document_based_RAG-",
+      "stars": 2,
+      "desc": "Document Based RAG System is an enterprise-ready Retrieval-Augmented Generation (RAG) application designed to transform unstructured PDF doc",
+      "url": "https://github.com/sjapanjots/Document_based_RAG-",
+      "updated": "2026-08-14"
+    }
+  ]
+}

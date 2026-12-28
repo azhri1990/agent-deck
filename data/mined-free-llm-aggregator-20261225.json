@@ -1,0 +1,77 @@
+{
+  "generated": "2026-12-25",
+  "query": "free llm api aggregator",
+  "count": 10,
+  "items": [
+    {
+      "repo": "MrFadiAi/free-llm-gateway",
+      "stars": 215,
+      "desc": "Unified OpenAI-compatible API gateway aggregating 14+ free LLM providers with automatic fallback routing, rate limit tracking, and web dashb",
+      "url": "https://github.com/MrFadiAi/free-llm-gateway",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "Rescenix/Yosuri",
+      "stars": 89,
+      "desc": "Yosuri — LESS CHAT, MORE AUTOMATIC. A 24H self-evolving AI agent that aggregates free models into one OpenAI & Anthropic-compatible API, pic",
+      "url": "https://github.com/Rescenix/Yosuri",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "apimartin42neu/api-aggregator-free-tier",
+      "stars": 58,
+      "desc": "AI API gateway / relay: 307 models behind one OpenAI-compatible key. image2.5 $0.0085/image, Seedance 2.0 Mini $0.01056/sec, LLM from $0.022",
+      "url": "https://github.com/apimartin42neu/api-aggregator-free-tier",
+      "updated": "2026-11-12"
+    },
+    {
+      "repo": "alienz-dev/llm-router",
+      "stars": 11,
+      "desc": "Free-tier LLM gateway — aggregates 11 providers behind a single OpenAI-compatible API with availability-aware smart routing, quota managemen",
+      "url": "https://github.com/alienz-dev/llm-router",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "Cashcoin123/Cashcoin123",
+      "stars": 8,
+      "desc": "# Application card: GitHub Copilot Chat  Learn how to use GitHub Copilot Chat responsibly by understanding its purposes, capabilities, and l",
+      "url": "https://github.com/Cashcoin123/Cashcoin123",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "CP102-BOT/freellmapi",
+      "stars": 7,
+      "desc": "Free LLM API proxy - OpenAI-compatible endpoint aggregating 16+ free LLM providers",
+      "url": "https://github.com/CP102-BOT/freellmapi",
+      "updated": "2026-12-13"
+    },
+    {
+      "repo": "mjzd7/FreeLLM-Api-with-Proxy",
+      "stars": 6,
+      "desc": "FreeLLMAPI self-hosted on Google Cloud e2-micro (Always Free) behind a Caddy reverse proxy with a DuckDNS domain. One OpenAI-compatible endp",
+      "url": "https://github.com/mjzd7/FreeLLM-Api-with-Proxy",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "georgevpopa/Chatty-FreeLLM-AllHandsOnDeck",
+      "stars": 4,
+      "desc": "Free LLM aggregator - access multiple AI models from one interface. No API costs.",
+      "url": "https://github.com/georgevpopa/Chatty-FreeLLM-AllHandsOnDeck",
+      "updated": "2026-09-18"
+    },
+    {
+      "repo": "320exh/freeai.today",
+      "stars": 4,
+      "desc": "Track which AI models are free right now — across provider APIs, aggregators, cloud credits, local/OSS, and coding harnesses. Verified, fres",
+      "url": "https://github.com/320exh/freeai.today",
+      "updated": "2026-10-09"
+    },
+    {
+      "repo": "SuperWang-AI/woolgate",
+      "stars": 4,
+      "desc": "Self-hosted AI gateway: aggregate free LLM APIs (国内免费大模型) behind one OpenAI-compatible endpoint, smart cost-saving routing. 自托管 AI 聚合网关：一个 K",
+      "url": "https://github.com/SuperWang-AI/woolgate",
+      "updated": "2026-10-05"
+    }
+  ]
+}

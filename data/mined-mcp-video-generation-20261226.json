@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server video generation",
+  "count": 8,
+  "items": [
+    {
+      "repo": "MiniMax-AI/MiniMax-MCP",
+      "stars": 1622,
+      "desc": "Official MiniMax Model Context Protocol (MCP) server that enables interaction with powerful Text to Speech, image generation and video generation APIs.",
+      "url": "https://github.com/MiniMax-AI/MiniMax-MCP",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "guaardvark/guaardvark",
+      "stars": 430,
+      "desc": "Self-hosted AI studio on your own GPU: chat with your files (RAG), screen and browser agents, coding swarms, LoRA training, an MCP server for Claude Code and Cu",
+      "url": "https://github.com/guaardvark/guaardvark",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "DojoCodingLabs/remotion-superpowers",
+      "stars": 229,
+      "desc": "🎬 Full video production studio for Remotion — for Claude Code, Codex, Gemini CLI & any Agent Skills agent. AI voiceovers, music, stock footage, image/video gene",
+      "url": "https://github.com/DojoCodingLabs/remotion-superpowers",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "Doriandarko/sora-mcp",
+      "stars": 208,
+      "desc": "An MCP server to use Sora video generation APIs",
+      "url": "https://github.com/Doriandarko/sora-mcp",
+      "updated": "2026-11-30"
+    },
+    {
+      "repo": "BarneyD66/clipmivo-tools",
+      "stars": 134,
+      "desc": "ClipmivoAI video generation tools: REST API, CLI, local MCP server and Agent Skill.",
+      "url": "https://github.com/BarneyD66/clipmivo-tools",
+      "updated": "2026-11-24"
+    },
+    {
+      "repo": "merterbak/Grok-MCP",
+      "stars": 57,
+      "desc": "    MCP server for xAI’s Grok API with Web/X search, vision, image/video generation and file support",
+      "url": "https://github.com/merterbak/Grok-MCP",
+      "updated": "2026-11-22"
+    },
+    {
+      "repo": "199-mcp/mcp-kling",
+      "stars": 49,
+      "desc": "🎬 The FIRST MCP server for Kling AI video generation! Generate stunning AI videos directly from Claude.",
+      "url": "https://github.com/199-mcp/mcp-kling",
+      "updated": "2026-12-16"
+    },
+    {
+      "repo": "umairalipathan1980/Claude-Skill-for-Multimodal-Report-Generation",
+      "stars": 42,
+      "desc": "A Claude Skill that converts mixed-format files (documents, images, audio/video) into structured, template-based reports using a custom MCP server.",
+      "url": "https://github.com/umairalipathan1980/Claude-Skill-for-Multimodal-Report-Generation",
+      "updated": "2026-11-05"
+    }
+  ]
+}

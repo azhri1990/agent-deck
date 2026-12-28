@@ -1,0 +1,77 @@
+{
+  "generated": "2026-12-25",
+  "query": "api proxy openai compatible self hosted",
+  "count": 10,
+  "items": [
+    {
+      "repo": "klhq/oai-plan-proxy",
+      "stars": 0,
+      "desc": "Self-hosted proxy that serves an OpenAI-compatible API from a ChatGPT plan",
+      "url": "https://github.com/klhq/oai-plan-proxy",
+      "updated": "2026-11-22"
+    },
+    {
+      "repo": "tanu360/kiro-reverse-api",
+      "stars": 61,
+      "desc": "Self-hosted Kiro API proxy with OpenAI/Anthropic-compatible endpoints and a web admin dashboard.",
+      "url": "https://github.com/tanu360/kiro-reverse-api",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "limccn/TokiAPI",
+      "stars": 2,
+      "desc": "OpenAI-compatible AI API gateway — one entry point proxying multiple model vendors, Self-hosted, 100% on Cloudflare, Free-tier friendly, no ",
+      "url": "https://github.com/limccn/TokiAPI",
+      "updated": "2026-11-09"
+    },
+    {
+      "repo": "apimartsf99/llm-api-proxy-self-hosted",
+      "stars": 63,
+      "desc": "AI API gateway / relay: 307 models behind one OpenAI-compatible key. image2.5 $0.0085/image, Seedance 2.0 Mini $0.01056/sec, LLM from $0.022",
+      "url": "https://github.com/apimartsf99/llm-api-proxy-self-hosted",
+      "updated": "2026-11-12"
+    },
+    {
+      "repo": "HatriGt/ccproxy",
+      "stars": 2,
+      "desc": "Keep Cursor & Codex harness/UX — run Claude Pro/Max behind them. Self-hosted OpenAI-compatible proxy (CLIProxyAPI): one HTTPS URL, Claude OA",
+      "url": "https://github.com/HatriGt/ccproxy",
+      "updated": "2026-11-13"
+    },
+    {
+      "repo": "sixgod-Code/prism-ai-gateway",
+      "stars": 0,
+      "desc": "Clean, self-hosted OpenAI-compatible AI API Relay Gateway with automatic 429/502 failover, model alias routing, plain USD budget caps, and d",
+      "url": "https://github.com/sixgod-Code/prism-ai-gateway",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "thibautrey/multivibe",
+      "stars": 61,
+      "desc": "Self-hosted AI gateway: one OpenAI-compatible endpoint for the subscriptions and APIs you already pay for. Per-user keys, quota-aware failov",
+      "url": "https://github.com/thibautrey/multivibe",
+      "updated": "2026-12-09"
+    },
+    {
+      "repo": "dwgx/WindsurfAPI",
+      "stars": 3160,
+      "desc": "Turn Windsurf / Devin Desktop's 100+ AI models (Claude, GPT, Gemini, DeepSeek, Kimi, GLM, SWE) into OpenAI-, Anthropic- & Gemini-compatible ",
+      "url": "https://github.com/dwgx/WindsurfAPI",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "xyztony999/nim-proxy",
+      "stars": 0,
+      "desc": "NVIDIA NIM OpenAI-compatible API relay with admin console; dual-target (self-hosted server + Cloudflare Workers), one Python codebase.",
+      "url": "https://github.com/xyztony999/nim-proxy",
+      "updated": "2026-11-23"
+    },
+    {
+      "repo": "ALikesToCode/MultiLLM-Proxy",
+      "stars": 0,
+      "desc": "Self-hostable LLM gateway: one OpenAI- and Anthropic-compatible API in front of 20+ providers, with scoped API keys, rate limiting, retries,",
+      "url": "https://github.com/ALikesToCode/MultiLLM-Proxy",
+      "updated": "2026-11-08"
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "mined_at": "2026-12-26",
+  "source": "github-search",
+  "query": "crypto blockchain mcp server",
+  "items": [
+    {
+      "name": "BlockRunAI/awesome-finance-mcp",
+      "url": "https://github.com/BlockRunAI/awesome-finance-mcp",
+      "stars": 278,
+      "description": "A curated list of MCP servers for AI finance agents",
+      "topics": [
+        "ai-agents",
+        "awesome",
+        "awesome-list",
+        "blockchain",
+        "claude",
+        "crypto",
+        "defi",
+        "finance"
+      ],
+      "license": null
+    },
+    {
+      "name": "armorwallet/armor-crypto-mcp",
+      "url": "https://github.com/armorwallet/armor-crypto-mcp",
+      "stars": 178,
+      "description": "The MCP server for interacting with Blockchain, Swaps, Strategic Planning and more.",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "cryptocurrency",
+        "mcp",
+        "tradingbot",
+        "wallet"
+      ],
+      "license": "GPL-3.0"
+    },
+    {
+      "name": "edkdev/defi-trading-mcp",
+      "url": "https://github.com/edkdev/defi-trading-mcp",
+      "stars": 60,
+      "description": "DeFi Trading Agent MCP Server - Transform your AI into an autonomous crypto trading agent",
+      "topics": [
+        "ai-agent",
+        "base",
+        "blockchain",
+        "crypto",
+        "crypto-trading-agent",
+        "defi",
+        "ethereum",
+        "gasless"
+      ],
+      "license": null
+    },
+    {
+      "name": "nirholas/universal-crypto-mcp",
+      "url": "https://github.com/nirholas/universal-crypto-mcp",
+      "stars": 44,
+      "description": "MCP server with 720 tools for EVM blockchains: swaps, bridges, lending, staking, security checks, market data and x402 payments, for Claude, ChatGPT and Cursor. Install with npx -y @nirholas/universal",
+      "topics": [
+        "ai-agents",
+        "blockchain-tools",
+        "claude-code-plugin",
+        "crypto",
+        "crypto-wallet",
+        "defi",
+        "ethereum",
+        "evm"
+      ],
+      "license": "NOASSERTION"
+    },
+    {
+      "name": "royyannick/awesome-blockchain-mcps",
+      "url": "https://github.com/royyannick/awesome-blockchain-mcps",
+      "stars": 39,
+      "description": "🔗 A curated list of Blockchain & Crypto Model Context Protocol (MCP) servers. Enabling AI Agents to interact with the Blockchain, Web3, DeFi, on-chain data, on-chain actions, etc.  🚀",
+      "topics": [],
+      "license": null
+    },
+    {
+      "name": "caiovicentino/hyperliquid-mcp-server",
+      "url": "https://github.com/caiovicentino/hyperliquid-mcp-server",
+      "stars": 39,
+      "description": "🚀 MCP Server para Hyperliquid DEX - Trade com Claude usando linguagem natural. Desenvolvido por Caio Vicentino para as comunidades Yield Hacker, Renda Cripto e Cultura Builder",
+      "topics": [
+        "ai",
+        "automation",
+        "blockchain",
+        "claude",
+        "crypto",
+        "defi",
+        "hyperliquid",
+        "mcp"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "nirholas/bnbchain-mcp",
+      "url": "https://github.com/nirholas/bnbchain-mcp",
+      "stars": 35,
+      "description": "MCP server giving AI agents BNB Chain, opBNB and Greenfield tools for chain data, token safety, swaps and storage.",
+      "topics": [
+        "ai-agents",
+        "blockchain",
+        "bnb-chain",
+        "bnb-smart-chain",
+        "bsc",
+        "claude-code-plugin",
+        "crypto",
+        "defi"
+      ],
+      "license": "NOASSERTION"
+    },
+    {
+      "name": "devonmojito/ton-blockchain-mcp",
+      "url": "https://github.com/devonmojito/ton-blockchain-mcp",
+      "stars": 27,
+      "description": "A Model Context Protocol (MCP) server written in Python for natural language interaction with the TON blockchain 💎",
+      "topics": [
+        "ai",
+        "analytics",
+        "blockchain",
+        "blockchain0data",
+        "claude-desktop",
+        "crypto",
+        "mcp",
+        "mcp-server"
+      ],
+      "license": "MIT"
+    }
+  ]
+}

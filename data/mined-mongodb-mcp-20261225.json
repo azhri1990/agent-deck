@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "mongodb mcp server",
+  "count": 8,
+  "items": [
+    {
+      "repo": "t8y2/dbx",
+      "stars": 34574,
+      "desc": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and ",
+      "url": "https://github.com/t8y2/dbx",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "googleapis/mcp-toolbox",
+      "stars": 17361,
+      "desc": "MCP Toolbox for Databases is an open source MCP server for databases.",
+      "url": "https://github.com/googleapis/mcp-toolbox",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "bytebase/dbhub",
+      "stars": 4191,
+      "desc": "Token conscious database MCP server for Postgres, MySQL, SQL Server, Oracle, MariaDB, SQLite, ClickHouse, DuckDB, MongoDB",
+      "url": "https://github.com/bytebase/dbhub",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "mongodb-js/mongodb-mcp-server",
+      "stars": 1176,
+      "desc": "A Model Context Protocol server to connect to MongoDB databases and MongoDB Atlas Clusters.",
+      "url": "https://github.com/mongodb-js/mongodb-mcp-server",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "agentic-community/mcp-gateway-registry",
+      "stars": 1105,
+      "desc": "Enterprise-ready MCP Gateway & Registry that centralizes AI development tools with secure OAuth authentication, dynamic tool discovery, and ",
+      "url": "https://github.com/agentic-community/mcp-gateway-registry",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "Env-Kit/envkit-releases",
+      "stars": 768,
+      "desc": "EnvKit 1.0: free local development environment for Windows, macOS and Linux. nginx/Apache/Caddy, multiple PHP versions, MySQL/MariaDB, Postg",
+      "url": "https://github.com/Env-Kit/envkit-releases",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "labsai/EDDI",
+      "stars": 427,
+      "desc": "Open-source AI agent management: run agents on your own servers, limit what they may do, require human approval, audit every step. Works wit",
+      "url": "https://github.com/labsai/EDDI",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "dbcodeio/public",
+      "stars": 392,
+      "desc": "The database IDE for VS Code, Cursor, and Windsurf. 80+ databases: Postgres, MySQL, SQL Server, MongoDB, Snowflake, and more. AI queries, ER",
+      "url": "https://github.com/dbcodeio/public",
+      "updated": "2026-12-23"
+    }
+  ]
+}

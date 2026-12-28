@@ -1,0 +1,62 @@
+{
+  "generated": "2026-12-25",
+  "count": 8,
+  "items": [
+    {
+      "repo": "saadnvd1/agent-os",
+      "stars": 21,
+      "desc": "Mobile-first web UI for managing AI coding sessions (Claude Code, Codex, Aider, Gemini CLI, Amp, Pi). Self-hosted with multi-pane terminals,",
+      "url": "https://github.com/saadnvd1/agent-os",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "mirkomaselli/remotty",
+      "stars": 16,
+      "desc": "Code from your phone — self-hosted mobile web UI for terminal coding agents (OpenCode chat + real terminal)",
+      "url": "https://github.com/mirkomaselli/remotty",
+      "updated": "2026-12-06"
+    },
+    {
+      "repo": "zhuwenzhuang/farming",
+      "stars": 9,
+      "desc": "Farming is an open-source, self-hosted web UI & mobile workspace for Codex, Claude Code, OpenCode, Antigravity, Qwen Code, Qoder, and Pi (AC",
+      "url": "https://github.com/zhuwenzhuang/farming",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "Lewin671/remote-agent",
+      "stars": 2,
+      "desc": "Control Claude Code, Codex, and Antigravity from your phone. Mobile & web UI for the real CLI on your Mac or Linux — approvals, live termina",
+      "url": "https://github.com/Lewin671/remote-agent",
+      "updated": "2026-12-12"
+    },
+    {
+      "repo": "VarunKesarwani/VarunKesarwani",
+      "stars": 2,
+      "desc": "run Gupta  Senior Technical Lead · Enterprise Solution Architect  C# / .NET · Distributed Systems · Azure · Edge & Cloud Platforms · AI Syst",
+      "url": "https://github.com/VarunKesarwani/VarunKesarwani",
+      "updated": "2026-11-23"
+    },
+    {
+      "repo": "SongJunguo/faryo-codex-web-ui",
+      "stars": 1,
+      "desc": "Self-hosted Codex CLI Web UI and mobile agent harness for live tmux sessions, with structured history, Markdown/KaTeX, reliable delivery, PW",
+      "url": "https://github.com/SongJunguo/faryo-codex-web-ui",
+      "updated": "2026-08-24"
+    },
+    {
+      "repo": "tienshiao/agent-os",
+      "stars": 0,
+      "desc": "Mobile-first web UI for managing AI coding sessions (Claude Code, Codex, Aider, Gemini CLI). Self-hosted with multi-pane terminals, git inte",
+      "url": "https://github.com/tienshiao/agent-os",
+      "updated": "2026-01-17"
+    },
+    {
+      "repo": "kennediberutu-ui/BINANCE-QUANT-PRO-Futures-Spot-Terminalq",
+      "stars": 0,
+      "desc": "Self-hosted 12-Agent Autonomous Binance Futures & Spot Scalping Terminal in Python with Mobile Web UI & Paper Simulator",
+      "url": "https://github.com/kennediberutu-ui/BINANCE-QUANT-PRO-Futures-Spot-Terminalq",
+      "updated": "2026-11-21"
+    }
+  ]
+}

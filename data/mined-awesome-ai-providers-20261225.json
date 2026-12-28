@@ -1,0 +1,56 @@
+{
+  "generated": "2026-12-25",
+  "query": "awesome ai api providers free",
+  "count": 7,
+  "items": [
+    {
+      "repo": "RitOnchain/awesome-free-ai-apis",
+      "stars": 3396,
+      "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "velo4705/awesome-free-byok-models",
+      "stars": 111,
+      "desc": "A curated list of AI Models with their API Providers that you never ever require a Credit Card for.",
+      "url": "https://github.com/velo4705/awesome-free-byok-models",
+      "updated": "2026-12-19"
+    },
+    {
+      "repo": "ai-gateways/awesome-free-ai-providers",
+      "stars": 20,
+      "desc": "Free tiers, free models, and signup credits from hosted AI model APIs, with limits, requirements, and data-use terms sourced from each provi",
+      "url": "https://github.com/ai-gateways/awesome-free-ai-providers",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "bradAGI/awesome-free-inference",
+      "stars": 20,
+      "desc": "The complete guide to free AI/LLM inference APIs — 20+ providers, 81+ verified $0 models, rate limits, context windows, and code examples",
+      "url": "https://github.com/bradAGI/awesome-free-inference",
+      "updated": "2026-12-13"
+    },
+    {
+      "repo": "4pixeltechBR/awesome-ai-free-tiers",
+      "stars": 9,
+      "desc": "The definitive, 100% verified directory of AI Free Tiers, rate limits, and budget APIs. Zero hallucinated quotas, step-by-step API key guide",
+      "url": "https://github.com/4pixeltechBR/awesome-ai-free-tiers",
+      "updated": "2026-12-03"
+    },
+    {
+      "repo": "MrChrismast88/awesome-free-ai-apis",
+      "stars": 0,
+      "desc": "89 free AI API providers, 458 free model routes, 82 no credit card — screened & live-tested, failover router included. Shared by @mrchrismas",
+      "url": "https://github.com/MrChrismast88/awesome-free-ai-apis",
+      "updated": "2026-12-18"
+    },
+    {
+      "repo": "ricotriwahyu/Awesome-Free-AI",
+      "stars": 0,
+      "desc": "Free AI tools and LLM APIs for 9Router. Compare 12 providers, copy model routes, and filter by free tier, credits, tool calling or vision.",
+      "url": "https://github.com/ricotriwahyu/Awesome-Free-AI",
+      "updated": "2026-12-21"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "gemini openai compatible proxy free",
+  "count": 8,
+  "items": [
+    {
+      "repo": "justlovemaki/AIClient2API",
+      "stars": 9060,
+      "desc": "Self-hosted multi-protocol AI API proxy for Antigravity, Codex, Grok, Kiro, OpenAI, Claude, and custom providers. Supports OpenAI-compatible",
+      "url": "https://github.com/justlovemaki/AIClient2API",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "nettee/gemini-cli-proxy",
+      "stars": 150,
+      "desc": "Wrap Gemini CLI as an OpenAI-compatible API service, allowing you to enjoy the free Gemini Pro model through API!",
+      "url": "https://github.com/nettee/gemini-cli-proxy",
+      "updated": "2026-12-14"
+    },
+    {
+      "repo": "zxcloli666/AI-Worker-Proxy",
+      "stars": 114,
+      "desc": "OpenAI-compatible AI proxy: Anthropic Claude, Google Gemini, GPT-6, Cloudflare AI. Free hosting, automatic failover, token rotation. Deploy ",
+      "url": "https://github.com/zxcloli666/AI-Worker-Proxy",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "exelite-dev/Free-Gemini-pro-API",
+      "stars": 72,
+      "desc": "Free, unlimited Google Gemini Pro API proxy completely compatible with OpenAI and Anthropic standards. Features auto cookie refresh, account",
+      "url": "https://github.com/exelite-dev/Free-Gemini-pro-API",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "Parithosh-Varma/puter-pool",
+      "stars": 51,
+      "desc": "Free AI API proxy: pool Puter.com accounts for unlimited credits across 400+ models (Claude, GPT, Gemini, DeepSeek). Auto-failover, OpenAI-c",
+      "url": "https://github.com/Parithosh-Varma/puter-pool",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "kaiser-data/free-llm-proxy-router",
+      "stars": 49,
+      "desc": "One small Go binary that turns every free LLM tier (Groq, Gemini, OpenRouter, Cerebras, NVIDIA…) into a single OpenAI-compatible endpoint wi",
+      "url": "https://github.com/kaiser-data/free-llm-proxy-router",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "chainreactors/EvilProxy",
+      "stars": 48,
+      "desc": "Wrap Gemini CLI, Antigravity, ChatGPT Codex, Claude Code, Qwen Code, iFlow as an OpenAI/Gemini/Claude/Codex compatible API service, allowing",
+      "url": "https://github.com/chainreactors/EvilProxy",
+      "updated": "2026-12-16"
+    },
+    {
+      "repo": "zemenbeg/gemini-web-proxy",
+      "stars": 42,
+      "desc": "Free Gemini web interface proxy for OpenCode - Use your free Gemini subscription as an OpenAI-compatible API with full tool calling support",
+      "url": "https://github.com/zemenbeg/gemini-web-proxy",
+      "updated": "2026-12-21"
+    }
+  ]
+}

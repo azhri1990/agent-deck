@@ -1,0 +1,116 @@
+{
+  "mined_at": "2026-12-26",
+  "source": "github-search",
+  "query": "jira mcp server",
+  "items": [
+    {
+      "name": "sooperset/mcp-atlassian",
+      "url": "https://github.com/sooperset/mcp-atlassian",
+      "stars": 6248,
+      "description": "MCP server for Atlassian tools (Confluence, Jira)",
+      "topics": [
+        "atlassian",
+        "confluence",
+        "jira",
+        "mcp"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "atlassian/atlassian-mcp-server",
+      "url": "https://github.com/atlassian/atlassian-mcp-server",
+      "stars": 1227,
+      "description": "Official remote MCP server for Atlassian. Securely connect Jira, Confluence, Jira Service Management, Bitbucket, and Compass to Claude, ChatGPT, Cursor, VS Code, and other AI tools using OAuth 2.1 or ",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "atlassian",
+        "bitbucket",
+        "chatgpt",
+        "claude",
+        "compass",
+        "confluence"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "bureaucatorg/bureaucat",
+      "url": "https://github.com/bureaucatorg/bureaucat",
+      "stars": 116,
+      "description": "🔥️📝️⏰ Open-source Jira, Linear, Monday, ClickUp, Plane alternative. BureauCat is a modern AI native project management platform that ships as a single binary. Run it on a laptop, a server or a fully a",
+      "topics": [
+        "approval-workflow",
+        "boards",
+        "bug-tracker",
+        "golang",
+        "jira",
+        "kanban",
+        "postgresql",
+        "project-management"
+      ],
+      "license": "AGPL-3.0"
+    },
+    {
+      "name": "b1ff/atlassian-dc-mcp",
+      "url": "https://github.com/b1ff/atlassian-dc-mcp",
+      "stars": 114,
+      "description": "MCP servers for the Atlassian products (Bitbucket, Confluence, JIRA) of the Data Center version",
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "name": "nguyenvanduocit/all-in-one-model-context-protocol",
+      "url": "https://github.com/nguyenvanduocit/all-in-one-model-context-protocol",
+      "stars": 105,
+      "description": "🚀 All-in-one MCP server with AI search, RAG, and multi-service integrations (GitLab/Jira/Confluence/YouTube) for AI-enhanced development workflows",
+      "topics": [
+        "deepseek",
+        "mcp",
+        "model-context-protocol"
+      ],
+      "license": null
+    },
+    {
+      "name": "lufox-digital/jira-skill",
+      "url": "https://github.com/lufox-digital/jira-skill",
+      "stars": 94,
+      "description": "AI agent plugin for Jira — CLI tools for issues, worklogs, sprints, and more | Server/DC & Cloud",
+      "topics": [
+        "agent-skills",
+        "ai-agent",
+        "atlassian",
+        "claude-code-skill",
+        "jira",
+        "mcp",
+        "open-standard",
+        "project-management"
+      ],
+      "license": "NOASSERTION"
+    },
+    {
+      "name": "aashari/mcp-server-atlassian-jira",
+      "url": "https://github.com/aashari/mcp-server-atlassian-jira",
+      "stars": 79,
+      "description": "Node.js/TypeScript MCP server for Atlassian Jira. Equips AI systems (LLMs) with tools to list/get projects, search/get issues (using JQL/ID), and view dev info (commits, PRs). Connects AI capabilities",
+      "topics": [
+        "ai",
+        "ai-connector",
+        "ai-integration",
+        "anthropic",
+        "atlassian",
+        "claude",
+        "cli",
+        "external-tools"
+      ],
+      "license": null
+    },
+    {
+      "name": "George5562/Jira-MCP-Server",
+      "url": "https://github.com/George5562/Jira-MCP-Server",
+      "stars": 63,
+      "description": "MCP server that allows interaction with Jira using natural language",
+      "topics": [],
+      "license": null
+    }
+  ]
+}

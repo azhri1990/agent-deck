@@ -1,0 +1,67 @@
+{
+  "generated": "2026-12-25",
+  "query": "open source llm provider",
+  "count": 10,
+  "items": [
+    {
+      "name": "@deepseek-ai/dsh-llm-retry",
+      "version": "0.0.1-rc.1",
+      "desc": "Provider-routed LLM request retry policy for the DeepSeek Harness",
+      "url": "https://www.npmjs.com/package/@deepseek-ai/dsh-llm-retry"
+    },
+    {
+      "name": "@deepseek-ai/dsh-llm",
+      "version": "0.0.1-rc.1",
+      "desc": "Provider-neutral LLM service interface for the DeepSeek Harness",
+      "url": "https://www.npmjs.com/package/@deepseek-ai/dsh-llm"
+    },
+    {
+      "name": "@deepseek-ai/dsh-llm-pi-ai",
+      "version": "0.0.1-rc.1",
+      "desc": "pi-ai-backed DeepSeek adapter for the DeepSeek Harness LLM seam (design-verification twin of dsh-llm-deepseek)",
+      "url": "https://www.npmjs.com/package/@deepseek-ai/dsh-llm-pi-ai"
+    },
+    {
+      "name": "@deepseek-ai/dsh-deepseek-llm-api-extensions",
+      "version": "0.1.2-alpha.2",
+      "desc": "Additive request-field registry for the official DeepSeek LLM API adapter",
+      "url": "https://www.npmjs.com/package/@deepseek-ai/dsh-deepseek-llm-api-extensions"
+    },
+    {
+      "name": "@earendil-works/pi-ai",
+      "version": "1.11.0",
+      "desc": "Unified LLM API with automatic model discovery and provider configuration",
+      "url": "https://www.npmjs.com/package/@earendil-works/pi-ai"
+    },
+    {
+      "name": "@open-mercato/ai-assistant",
+      "version": "0.11.0",
+      "desc": "AI-powered chat and tool execution for Open Mercato, using MCP (Model Context Protocol) for tool discovery and execution.",
+      "url": "https://www.npmjs.com/package/@open-mercato/ai-assistant"
+    },
+    {
+      "name": "@deepseek-ai/dsh-llm-deepseek",
+      "version": "0.0.1-rc.1",
+      "desc": "DeepSeek chat-completions adapter for the DeepSeek Harness LLM seam",
+      "url": "https://www.npmjs.com/package/@deepseek-ai/dsh-llm-deepseek"
+    },
+    {
+      "name": "@deepseek-ai/dsh-session-title-llm",
+      "version": "0.0.1-rc.1",
+      "desc": "Shared LLM generation policy for DeepSeek Harness session-title providers",
+      "url": "https://www.npmjs.com/package/@deepseek-ai/dsh-session-title-llm"
+    },
+    {
+      "name": "@tanstack/ai",
+      "version": "1.16.0",
+      "desc": "Type-safe TypeScript AI SDK for streaming chat, tool calling, agents, structured outputs, and multimodal generation.",
+      "url": "https://www.npmjs.com/package/@tanstack/ai"
+    },
+    {
+      "name": "@deepseek-ai/dsh-session-title-first-prompt-llm",
+      "version": "0.0.1-rc.3",
+      "desc": "First-message LLM provider plugin for DeepSeek Harness session titles",
+      "url": "https://www.npmjs.com/package/@deepseek-ai/dsh-session-title-first-prompt-llm"
+    }
+  ]
+}

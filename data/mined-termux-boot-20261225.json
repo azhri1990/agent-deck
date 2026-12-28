@@ -1,0 +1,27 @@
+{
+  "generated": "2026-12-25",
+  "count": 3,
+  "items": [
+    {
+      "repo": "itsmuaaz/termux-bootstrap",
+      "stars": 23,
+      "desc": "Modular, safe, and mobile-optimized Termux bootstrap. Features Fish, Gemini AI, Micro editor, and modern CLI tools with portrait mode suppor",
+      "url": "https://github.com/itsmuaaz/termux-bootstrap",
+      "updated": "2026-11-25"
+    },
+    {
+      "repo": "r00t0ps/termux-bootstrap",
+      "stars": 0,
+      "desc": "Professional Termux environment for Cybersecurity, Threat Hunting, OSINT, Pentesting, Automation and Mobile Development.",
+      "url": "https://github.com/r00t0ps/termux-bootstrap",
+      "updated": "2026-07-07"
+    },
+    {
+      "repo": "UnB21/termux-bootstrap",
+      "stars": 0,
+      "desc": "A lightweight bootstrap toolkit for rebuilding and configuring Termux environments.",
+      "url": "https://github.com/UnB21/termux-bootstrap",
+      "updated": "2026-07-29"
+    }
+  ]
+}

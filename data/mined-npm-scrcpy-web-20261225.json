@@ -1,0 +1,77 @@
+{
+  "generated": "2026-12-25",
+  "query": "scrcpy web android",
+  "count": 10,
+  "items": [
+    {
+      "name": "@yume-chan/adb-scrcpy",
+      "version": "2.3.2",
+      "desc": "Use `@yume-chan/adb` to bootstrap `@yume-chan/scrcpy`.",
+      "date": "2025-12-17",
+      "links": "https://www.npmjs.com/package/@yume-chan/adb-scrcpy"
+    },
+    {
+      "name": "@yume-chan/scrcpy",
+      "version": "2.3.0",
+      "desc": "TypeScript implementation of Scrcpy client.",
+      "date": "2025-10-11",
+      "links": "https://www.npmjs.com/package/@yume-chan/scrcpy"
+    },
+    {
+      "name": "@yume-chan/scrcpy-decoder-webcodecs",
+      "version": "2.5.3",
+      "desc": "Raw H.264 stream decoder and renderer using WebCodecs API (requires modern browser).",
+      "date": "2026-03-25",
+      "links": "https://www.npmjs.com/package/@yume-chan/scrcpy-decoder-webcodecs"
+    },
+    {
+      "name": "@yume-chan/scrcpy-decoder-tinyh264",
+      "version": "2.1.0",
+      "desc": "Raw H.264 stream decoder and renderer wrapping TinyH264 and YUVCanvas packages (software decoding).",
+      "date": "2025-06-17",
+      "links": "https://www.npmjs.com/package/@yume-chan/scrcpy-decoder-tinyh264"
+    },
+    {
+      "name": "@yume-chan/fetch-scrcpy-server",
+      "version": "1.0.0",
+      "desc": "A script to download Scrcpy server binary.",
+      "date": "2024-12-02",
+      "links": "https://www.npmjs.com/package/@yume-chan/fetch-scrcpy-server"
+    },
+    {
+      "name": "scrcpy-mcp",
+      "version": "0.8.0",
+      "desc": "MCP server for Android device control via ADB and scrcpy — gives AI agents vision and control over Android devices",
+      "date": "2026-12-13",
+      "links": "https://www.npmjs.com/package/scrcpy-mcp"
+    },
+    {
+      "name": "expo-web-browser",
+      "version": "58.1.0",
+      "desc": "Provides access to the system's web browser and supports handling redirects. On iOS, it uses SFSafariViewController or ASWebAuthenticationSe",
+      "date": "2026-11-17",
+      "links": "https://www.npmjs.com/package/expo-web-browser"
+    },
+    {
+      "name": "react-native-safe-area-context",
+      "version": "5.11.1",
+      "desc": "A flexible way to handle safe area, also works on Android and web.",
+      "date": "2026-11-03",
+      "links": "https://www.npmjs.com/package/react-native-safe-area-context"
+    },
+    {
+      "name": "@react-native-google-signin/google-signin",
+      "version": "17.0.0",
+      "desc": "Google sign in for your react native applications",
+      "date": "2026-10-29",
+      "links": "https://www.npmjs.com/package/@react-native-google-signin/google-signin"
+    },
+    {
+      "name": "lottie-web",
+      "version": "5.13.0",
+      "desc": "After Effects plugin for exporting animations to SVG + JavaScript or canvas + JavaScript",
+      "date": "2025-05-21",
+      "links": "https://www.npmjs.com/package/lottie-web"
+    }
+  ]
+}

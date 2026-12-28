@@ -1,0 +1,77 @@
+{
+  "generated": "2026-12-25",
+  "query": "ai coding cli open source free",
+  "count": 10,
+  "items": [
+    {
+      "repo": "genspark-ai/genoffice",
+      "stars": 15901,
+      "desc": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and",
+      "url": "https://github.com/genspark-ai/genoffice",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "leepokai/Codync",
+      "stars": 2802,
+      "desc": "Open source Grok Bot alternative, Bring your own agent and subscription: message Claude Code, Codex, Gemini CLI, Cursor, Copilot and 40+ AI ",
+      "url": "https://github.com/leepokai/Codync",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "jiweiyeah/Skills-Manager",
+      "stars": 1080,
+      "desc": "Free, open-source desktop manager for AI Agent Skills. Write a skill once, sync it to 32 AI coding tools (Claude Code, Codex, Cursor, Gemini",
+      "url": "https://github.com/jiweiyeah/Skills-Manager",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "openflowkit/openflowkit",
+      "stars": 1071,
+      "desc": "Free, open-source diagram canvas. Draw it, write it as code (Mermaid, D2, Structurizr in), ask any AI model or a local one, let Claude Code ",
+      "url": "https://github.com/openflowkit/openflowkit",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "duriantaco/skylos",
+      "stars": 968,
+      "desc": "Free, open-source (Apache-2.0) CLI and PR gate that checks what AI coding agents changed before merge: deleted or skipped tests, packages th",
+      "url": "https://github.com/duriantaco/skylos",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "elara-labs/code-context-engine",
+      "stars": 476,
+      "desc": "Save 94% on AI coding tokens. Index your codebase, agents search instead of reading files. Works with Claude Code, Codex, Copilot, Cursor, G",
+      "url": "https://github.com/elara-labs/code-context-engine",
+      "updated": "2026-12-15"
+    },
+    {
+      "repo": "Staks-sor/ai-free",
+      "stars": 233,
+      "desc": "Open-source local AI client and coding agent for DeepSeek, Qwen, ChatGPT and EconomyOS with memory, voice, browser tools, OpenAI/Anthropic-c",
+      "url": "https://github.com/Staks-sor/ai-free",
+      "updated": "2026-12-17"
+    },
+    {
+      "repo": "DojoCodingLabs/remotion-superpowers",
+      "stars": 229,
+      "desc": "🎬 Full video production studio for Remotion — for Claude Code, Codex, Gemini CLI & any Agent Skills agent. AI voiceovers, music, stock foota",
+      "url": "https://github.com/DojoCodingLabs/remotion-superpowers",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "iPythoning/b2b-sdr-agent-template",
+      "stars": 202,
+      "desc": "Open-source AI sales agent team for B2B outreach & pipeline. Runs on OpenClaw, Claude Code, Codex, Cursor, Gemini CLI — WhatsApp, Email, Tel",
+      "url": "https://github.com/iPythoning/b2b-sdr-agent-template",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "dennisonbertram/free-pi-cli",
+      "stars": 176,
+      "desc": "Open-source terminal client for free-pi, a free AI coding agent. Sign in with GitHub and run npx free-pi-cli.",
+      "url": "https://github.com/dennisonbertram/free-pi-cli",
+      "updated": "2026-12-25"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "ai agent sandbox code execution self hosted",
+  "count": 8,
+  "items": [
+    {
+      "repo": "vstorm-co/pydantic-deepagents",
+      "stars": 1144,
+      "desc": "Open-source, self-hosted Claude Code - a terminal AI assistant and the Python framework behind it. Tool-calling, sandboxed execution, multi-agent teams, skills,",
+      "url": "https://github.com/vstorm-co/pydantic-deepagents",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "abshkbh/arrakis",
+      "stars": 905,
+      "desc": "A fully customizable and self-hosted sandboxing solution for AI agent code execution and computer use. It features out-of-the-box support for backtracking, a si",
+      "url": "https://github.com/abshkbh/arrakis",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "Sompote/Tigrimos",
+      "stars": 112,
+      "desc": "A self-hosted AI workspace with chat, code execution, parallel multi-agent orchestration, and a skill marketplace. Runs on macOS and Windows. Everything execute",
+      "url": "https://github.com/Sompote/Tigrimos",
+      "updated": "2026-10-26"
+    },
+    {
+      "repo": "Corevelos/Corevelos",
+      "stars": 52,
+      "desc": "Unified sandbox platform for agents and apps & self-hosted PaaS for AI agents, code execution, evals, MCP, and app hosting — E2B, Fly alternative",
+      "url": "https://github.com/Corevelos/Corevelos",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "caicaicai/AgentPod",
+      "stars": 27,
+      "desc": "Self-hostable, multi-tenant AI agent service with sandboxed code execution（可自托管的多租户 AI Agent 服务，支持沙盒隔离执行）",
+      "url": "https://github.com/caicaicai/AgentPod",
+      "updated": "2026-12-01"
+    },
+    {
+      "repo": "aws-samples/sample-ai-assistant-on-agentcore",
+      "stars": 22,
+      "desc": "A full-stack AI assistant built on Amazon Bedrock AgentCore. This sample demonstrates how to build a feature-rich, self-hosted AI assistant that leverages Agent",
+      "url": "https://github.com/aws-samples/sample-ai-assistant-on-agentcore",
+      "updated": "2026-11-11"
+    },
+    {
+      "repo": "zhangkaixuan01/crewscope",
+      "stars": 9,
+      "desc": "可自部署的团队协作式 AI 工作执行平台，基于 AgentScope Java：从对话目标到任务规划、Coding、Review、Human Gate 与 GitHub 交付，全程可观测、可恢复、可审计。Self-hosted team-execution platform for agentic coding: co",
+      "url": "https://github.com/zhangkaixuan01/crewscope",
+      "updated": "2026-12-19"
+    },
+    {
+      "repo": "boblabs-eu/boblabs",
+      "stars": 8,
+      "desc": "Self-hosted multi-agent AI platform. Persistent labs, 40 sandboxed tools (code, web, RAG, GPU dispatcher, web3), private Qdrant + LightRAG, sandboxed code execu",
+      "url": "https://github.com/boblabs-eu/boblabs",
+      "updated": "2026-09-11"
+    }
+  ]
+}

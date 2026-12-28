@@ -1,0 +1,41 @@
+{
+  "generated": "2026-12-25",
+  "count": 5,
+  "items": [
+    {
+      "repo": "itsmuaaz/termux-whisper",
+      "stars": 17,
+      "desc": "A lightweight, privacy-focused wrapper for Whisper.cpp on Android (via Termux). Features offline speech-to-text transcription with support f",
+      "url": "https://github.com/itsmuaaz/termux-whisper",
+      "updated": "2026-11-30"
+    },
+    {
+      "repo": "uno-km/amv-stt",
+      "stars": 2,
+      "desc": "🎙️ Production-grade On-Device Speech-to-Text & 128d X-Vector Speaker Diarization for Android Termux. whisper.cpp, Vosk, Sherpa-ONNX, and 0 P",
+      "url": "https://github.com/uno-km/amv-stt",
+      "updated": "2026-12-15"
+    },
+    {
+      "repo": "iosifidis/offline-ba-recorder",
+      "stars": 1,
+      "desc": "Offline Business Analyst interview recorder, Greek speech-to-text (whisper.cpp), and Map-Reduce LLM analyzer (llama.cpp) on Android/Termux.",
+      "url": "https://github.com/iosifidis/offline-ba-recorder",
+      "updated": "2026-11-22"
+    },
+    {
+      "repo": "DevanMetz/dean-android-agent",
+      "stars": 0,
+      "desc": "Always-on voice assistant agent for an unrooted Android tablet: on-device wake word + speech-to-text, LLM tool loop via OpenRouter, with cam",
+      "url": "https://github.com/DevanMetz/dean-android-agent",
+      "updated": "2026-10-02"
+    },
+    {
+      "repo": "lucky342789/pocket-oracle",
+      "stars": 0,
+      "desc": "offline-assistant — An offline-first voice assistant that turns an old Android phone into a private AI companion. No cloud APIs, no subscrip",
+      "url": "https://github.com/lucky342789/pocket-oracle",
+      "updated": "2026-08-04"
+    }
+  ]
+}

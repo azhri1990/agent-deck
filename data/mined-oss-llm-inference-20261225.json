@@ -1,0 +1,14 @@
+{
+  "generated": "2026-12-25",
+  "query": "open source llm inference provider server",
+  "count": 1,
+  "items": [
+    {
+      "repo": "teemoonai/audits",
+      "stars": 0,
+      "desc": "Exfiltration reviews of the teemoon stack: can the teemoon app on your device leak your provider keys or your plaintext, and can near.ai's c",
+      "url": "https://github.com/teemoonai/audits",
+      "updated": "2026-11-11"
+    }
+  ]
+}

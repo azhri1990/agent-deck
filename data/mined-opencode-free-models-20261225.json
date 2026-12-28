@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "opencode free models plugin",
+  "count": 8,
+  "items": [
+    {
+      "repo": "liustack/modsearch",
+      "stars": 1121,
+      "desc": "🥇 The strongest free web search plugin for DeepSeek Harness, and the search bridge for every model without native web access. Free, no signu",
+      "url": "https://github.com/liustack/modsearch",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "FishBottle7/opencode2dsh",
+      "stars": 425,
+      "desc": "DSH plugin — free OpenCode Zen models for DeepSeek Harness (DSH). Free LLM API, no API key needed. 在 DSH 中使用 OpenCode Zen 免费模型，无需 API key",
+      "url": "https://github.com/FishBottle7/opencode2dsh",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "JungHoonGhae/opencode-kilo-auth",
+      "stars": 44,
+      "desc": "OpenCode plugin for Kilo Gateway — access 342+ AI models including 29 free tier models like GLM 5.",
+      "url": "https://github.com/JungHoonGhae/opencode-kilo-auth",
+      "updated": "2026-12-19"
+    },
+    {
+      "repo": "fkom13/opencode-pollinations-plugin",
+      "stars": 32,
+      "desc": "Pollinations.ai Native Plugin for OpenCode. Access Free and Enterprise AI models directly in your editor.",
+      "url": "https://github.com/fkom13/opencode-pollinations-plugin",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "RunMintOn/OpenCode-Qwen-Proxy",
+      "stars": 28,
+      "desc": "OAuth authentication plugin for OpenCode CLI – Use Qwen3.5Plus-Coder models with your qwen.ai account (2,000 requests/day free)",
+      "url": "https://github.com/RunMintOn/OpenCode-Qwen-Proxy",
+      "updated": "2026-10-10"
+    },
+    {
+      "repo": "tsaQB/cpa-freetier-plugin",
+      "stars": 25,
+      "desc": "CLIProxyAPI native plugin for OpenCode Zen, MiMo, and Kilo free models",
+      "url": "https://github.com/tsaQB/cpa-freetier-plugin",
+      "updated": "2026-12-06"
+    },
+    {
+      "repo": "MYCF711/magpie-alysis-auth",
+      "stars": 24,
+      "desc": "magpie / OpenCode provider plugin for Alysis Code free-tier models (DeepSeek V4.1 Flash, GLM 5.3 Flash, GPT-6 Luna, Claude Haiku) through th",
+      "url": "https://github.com/MYCF711/magpie-alysis-auth",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "AnganSamadder/openkilo",
+      "stars": 21,
+      "desc": "Access 40+ free AI models through Kilo Gateway. Zero-config OpenCode plugin.",
+      "url": "https://github.com/AnganSamadder/openkilo",
+      "updated": "2026-12-21"
+    }
+  ]
+}

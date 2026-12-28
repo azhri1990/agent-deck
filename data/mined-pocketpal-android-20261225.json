@@ -1,0 +1,62 @@
+{
+  "generated": "2026-12-25",
+  "count": 8,
+  "items": [
+    {
+      "repo": "a-ghorbani/pocketpal-ai",
+      "stars": 10703,
+      "desc": "An app that brings language models directly to your phone.",
+      "url": "https://github.com/a-ghorbani/pocketpal-ai",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "Hmission/pocketpal-ai-fork",
+      "stars": 20,
+      "desc": "Pocket Chick 小黄鸡 — on-device open-source AI pal: chat · image gen · play · picture books · TRPG (fork of PocketPal AI, MIT)",
+      "url": "https://github.com/Hmission/pocketpal-ai-fork",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "brentonbluehouse/pocketpal-ai",
+      "stars": 9,
+      "desc": "An app that brings language models directly to your phone.",
+      "url": "https://github.com/brentonbluehouse/pocketpal-ai",
+      "updated": "2026-12-09"
+    },
+    {
+      "repo": "a-ghorbani/pocketpal-dev-team",
+      "stars": 7,
+      "desc": "Starter agents pipeline for PocketPal AI development",
+      "url": "https://github.com/a-ghorbani/pocketpal-dev-team",
+      "updated": "2026-12-07"
+    },
+    {
+      "repo": "Cloak121210/Leafy",
+      "stars": 7,
+      "desc": "Leafy 🌿 — A PocketPal-style, 100% offline local AI inference app for Android. Features llama.cpp, Bitnet.cpp (1.58-bit), T-MAC (LUT), and Ex",
+      "url": "https://github.com/Cloak121210/Leafy",
+      "updated": "2026-11-05"
+    },
+    {
+      "repo": "hparupudi/PocketPalate",
+      "stars": 5,
+      "desc": "Personalized AI recipe generator ",
+      "url": "https://github.com/hparupudi/PocketPalate",
+      "updated": "2026-11-03"
+    },
+    {
+      "repo": "ehsanbash/PocketPalAI",
+      "stars": 4,
+      "desc": "ربات تلگرام مدیریت حساب",
+      "url": "https://github.com/ehsanbash/PocketPalAI",
+      "updated": "2026-12-09"
+    },
+    {
+      "repo": "luqni/akal-starter",
+      "stars": 4,
+      "desc": "Paket starter paling mudah untuk menjalankan ekosistem AI lokal Akal (Akal-1B, Akal-Nano-270M, Akal-Embed, Akal-Islamic) secara 100% offline",
+      "url": "https://github.com/luqni/akal-starter",
+      "updated": "2026-12-25"
+    }
+  ]
+}

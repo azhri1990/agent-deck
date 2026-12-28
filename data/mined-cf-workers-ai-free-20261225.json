@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "cloudflare workers ai openai compatible free",
+  "count": 8,
+  "items": [
+    {
+      "repo": "Devansh-365/freellm",
+      "stars": 99,
+      "desc": "Self-hosted, OpenAI-compatible gateway for 10 free LLM providers: Groq, Gemini, NVIDIA NIM, Cloudflare Workers AI, Amazon Nova, OpenRouter, ",
+      "url": "https://github.com/Devansh-365/freellm",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "Shaivpidadi/FreeRideV3",
+      "stars": 62,
+      "desc": "One free AI endpoint, every free tier behind it. Local OpenAI-compatible gateway routing across OpenRouter, Groq, NVIDIA NIM, Cloudflare Wor",
+      "url": "https://github.com/Shaivpidadi/FreeRideV3",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "lingo34/sambanova-ai-proxy",
+      "stars": 39,
+      "desc": "[Not working now] A free llama3.1 405B API server that routes any OpenAI compatible chat API request to Sambanova AI. Deploy with Cloudflare",
+      "url": "https://github.com/lingo34/sambanova-ai-proxy",
+      "updated": "2026-01-30"
+    },
+    {
+      "repo": "aptdnfapt/qwen-worker-proxy",
+      "stars": 18,
+      "desc": " Cloudflare Worker that acts as an OpenAI-compatible proxy for Qwen's AI models  from free qwen code cli ",
+      "url": "https://github.com/aptdnfapt/qwen-worker-proxy",
+      "updated": "2026-11-13"
+    },
+    {
+      "repo": "pingmike2/freepi2api",
+      "stars": 9,
+      "desc": "freepi.ai → OpenAI-compatible API proxy (Cloudflare Worker)",
+      "url": "https://github.com/pingmike2/freepi2api",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "leeguooooo/cloudflare-llm-gateway",
+      "stars": 8,
+      "desc": "A serverless, OpenAI-compatible LLM API gateway for Cloudflare Workers — a new-api / one-api alternative that runs on the free tier (Workers",
+      "url": "https://github.com/leeguooooo/cloudflare-llm-gateway",
+      "updated": "2026-12-03"
+    },
+    {
+      "repo": "vdeng-ai/ModelPing",
+      "stars": 5,
+      "desc": "Lightweight web tool to test LLM API connectivity, latency & token usage — OpenAI, Gemini, Anthropic & compatible.   Deploy free on Cloudfla",
+      "url": "https://github.com/vdeng-ai/ModelPing",
+      "updated": "2026-11-29"
+    },
+    {
+      "repo": "sass-maker/free-ai",
+      "stars": 3,
+      "desc": "OpenAI-compatible gateway across free-tier model providers with health-aware routing on Cloudflare Workers.",
+      "url": "https://github.com/sass-maker/free-ai",
+      "updated": "2026-12-20"
+    }
+  ]
+}

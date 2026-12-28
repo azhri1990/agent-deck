@@ -1,0 +1,77 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server linear",
+  "count": 10,
+  "items": [
+    {
+      "repo": "jerhadf/linear-mcp-server",
+      "stars": 347,
+      "desc": "A server that integrates Linear's project management system with the Model Context Protocol (MCP) to allow LLMs to interact with Linear.",
+      "url": "https://github.com/jerhadf/linear-mcp-server",
+      "updated": "2026-12-15"
+    },
+    {
+      "repo": "tacticlaunch/mcp-linear",
+      "stars": 152,
+      "desc": "MCP server that enables AI assistants to interact with Linear project management system through natural language, allowing users to retrieve, create, and update",
+      "url": "https://github.com/tacticlaunch/mcp-linear",
+      "updated": "2026-12-26"
+    },
+    {
+      "repo": "cline/linear-mcp",
+      "stars": 135,
+      "desc": "a private MCP server for accessing Linear",
+      "url": "https://github.com/cline/linear-mcp",
+      "updated": "2026-12-04"
+    },
+    {
+      "repo": "bureaucatorg/bureaucat",
+      "stars": 116,
+      "desc": "🔥️📝️⏰ Open-source Jira, Linear, Monday, ClickUp, Plane alternative. BureauCat is a modern AI native project management platform that ships as a single binary. R",
+      "url": "https://github.com/bureaucatorg/bureaucat",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "prime-radiant-inc/streamlinear",
+      "stars": 90,
+      "desc": "A lightweight Linear MCP server for Claude Code that exposes one tool with action dispatch (search, get, update, comment, create, graphql, help) using ~500 toke",
+      "url": "https://github.com/prime-radiant-inc/streamlinear",
+      "updated": "2026-10-30"
+    },
+    {
+      "repo": "iceener/linear-streamable-mcp-server",
+      "stars": 69,
+      "desc": "MCP Server for interacting with Linear API. Written in TypeScript, Node and Hono.dev",
+      "url": "https://github.com/iceener/linear-streamable-mcp-server",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "aligndottech/align-cli",
+      "stars": 39,
+      "desc": "Your AI agents know the code. They don't know the company. Free, local CLI and MCP server that imports your team's decisions from Jira, Confluence, Linear, Noti",
+      "url": "https://github.com/aligndottech/align-cli",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "timescale/tiger-linear-mcp-server",
+      "stars": 33,
+      "desc": "A wrapper around the Linear API for internal LLMs",
+      "url": "https://github.com/timescale/tiger-linear-mcp-server",
+      "updated": "2026-10-01"
+    },
+    {
+      "repo": "antonber/freero",
+      "stars": 33,
+      "desc": "Free, open-source (MIT) whiteboard for teams of people and AI agents. Real-time boards, kanban, mind maps, diagrams, retros and planning poker; an MCP server fo",
+      "url": "https://github.com/antonber/freero",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "cosmix/linear-mcp",
+      "stars": 31,
+      "desc": "A Model Context Protocol server for Linear.",
+      "url": "https://github.com/cosmix/linear-mcp",
+      "updated": "2026-11-13"
+    }
+  ]
+}

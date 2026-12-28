@@ -1,0 +1,14 @@
+{
+  "generated": "20261228",
+  "query": "omniroute",
+  "count": 1,
+  "items": [
+    {
+      "repo": "azhri1990/OmniRoute",
+      "stars": 0,
+      "desc": "Never stop coding. Free MIT AI gateway: one endpoint, 340 providers (90+ free), 1200+ models \u2014 Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Cursor, OpenCode, Cline & Copilot. Quota-aware auto-fallback, RTK+Caveman compression saves 15-95% tokens, MCP/A2A, Desktop/PWA. Built by 450+ contributors",
+      "url": "https://github.com/azhri1990/OmniRoute",
+      "updated": "2026-10-21T18:28:54Z"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "github copilot proxy openai compatible",
+  "count": 8,
+  "items": [
+    {
+      "repo": "suhaibbinyounis/github-copilot-api-vscode",
+      "stars": 136,
+      "desc": "Unlock GitHub Copilot as a local API Gateway. Use Copilot with Cursor, LangChain, and any OpenAI-compatible tool.",
+      "url": "https://github.com/suhaibbinyounis/github-copilot-api-vscode",
+      "updated": "2026-12-18"
+    },
+    {
+      "repo": "coxy-proxy/coxy",
+      "stars": 60,
+      "desc": "GitHub Copilot as OpenAI-compatible APIs",
+      "url": "https://github.com/coxy-proxy/coxy",
+      "updated": "2026-11-12"
+    },
+    {
+      "repo": "yuchannslv5/copilot-openai-api",
+      "stars": 60,
+      "desc": "A FastAPI proxy server that seamlessly turns GitHub Copilot's chat completion/embeddings capabilities into OpenAI compatible API service.",
+      "url": "https://github.com/yuchannslv5/copilot-openai-api",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "hankchiutw/copilot-proxy",
+      "stars": 57,
+      "desc": "A simple HTTP proxy that exposes your GitHub Copilot free quota as an OpenAI-compatible API",
+      "url": "https://github.com/hankchiutw/copilot-proxy",
+      "updated": "2026-11-25"
+    },
+    {
+      "repo": "ryonakae/vscode-lm-proxy",
+      "stars": 54,
+      "desc": "VSCode extension that exposes GitHub Copilot through OpenAI and Anthropic compatible REST APIs, enabling external apps to use Copilot outsid",
+      "url": "https://github.com/ryonakae/vscode-lm-proxy",
+      "updated": "2026-10-15"
+    },
+    {
+      "repo": "Jer-y/copilot-proxy",
+      "stars": 49,
+      "desc": "Turn GitHub Copilot into an OpenAI/Anthropic-compatible server with Claude Code and Codex support.",
+      "url": "https://github.com/Jer-y/copilot-proxy",
+      "updated": "2026-12-16"
+    },
+    {
+      "repo": "BjornMelin/github-copilot-proxy",
+      "stars": 49,
+      "desc": "An OpenAI-compatible proxy server that lets Cursor IDE connect directly to GitHub Copilot's LLM services. Bypass Cursor's 500 premium reques",
+      "url": "https://github.com/BjornMelin/github-copilot-proxy",
+      "updated": "2026-11-13"
+    },
+    {
+      "repo": "whtsky/copilot2api",
+      "stars": 41,
+      "desc": "Lightweight Go proxy that exposes GitHub Copilot as OpenAI and Anthropic compatible API endpoints",
+      "url": "https://github.com/whtsky/copilot2api",
+      "updated": "2026-12-21"
+    }
+  ]
+}

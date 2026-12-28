@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "shizuku automation android",
+  "count": 8,
+  "items": [
+    {
+      "repo": "niki914/zafiro",
+      "stars": 445,
+      "desc": "BYOK AI Agent on Android - Phone/Browser-Use · JIT Xposed Patching · Shell · SSH · Python · Web Search. Supports Skills & MCP, built with M3E, runs via Shizuku.",
+      "url": "https://github.com/niki914/zafiro",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "cr1437/Shizako",
+      "stars": 364,
+      "desc": "猫耳看板娘的系统权限助手：不 Root 也能用特权 API，兼容 Shizuku-API 生态（官方 SDK 应用零改动直连）| A catgirl-mascot privileged-API assistant for Android. Shizuku-API compatible — apps built on t",
+      "url": "https://github.com/cr1437/Shizako",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "xLexip/Adaptive-Theme",
+      "stars": 349,
+      "desc": "💡 Auto dark mode based on ambient light sensor for Android.",
+      "url": "https://github.com/xLexip/Adaptive-Theme",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "mekhontsev/magicdesk",
+      "stars": 304,
+      "desc": "Android workstation with native multi-window desktops, X11/Wayland, Termux and MCP automation. Run Linux with Shroot without root or Shizuku, including systemd,",
+      "url": "https://github.com/mekhontsev/magicdesk",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "ELowry/DNSToggle",
+      "stars": 194,
+      "desc": "A small Android app to easily toggle Private DNS through Quick Settings",
+      "url": "https://github.com/ELowry/DNSToggle",
+      "updated": "2026-12-20"
+    },
+    {
+      "repo": "Xposed-Modules-Repo/com.niki914.zafiro",
+      "stars": 175,
+      "desc": "Zafiro AI Agent | 换源小布 · Phone/Browser-Use · Xposed Patching · Shell · SSH · Python · Web Search. Supports Skills & MCP, built with M3E, runs via Shizuku.",
+      "url": "https://github.com/Xposed-Modules-Repo/com.niki914.zafiro",
+      "updated": "2026-12-19"
+    },
+    {
+      "repo": "Arora-Sir/DarQ-Reborn",
+      "stars": 159,
+      "desc": "Selectable per-app Force Dark theme enabler for Android 10+ using Shizuku or Root. Features an LSPosed/Xposed module to bypass app-level dark mode blocks, autom",
+      "url": "https://github.com/Arora-Sir/DarQ-Reborn",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "chongyangzhang92-hub/codex-go",
+      "stars": 157,
+      "desc": "Built for everyone: Skydive-grade real-time voice, Android virtual screens & Voice-to-Codex handoff with NO ChatGPT login needed (even DeepSeek V4.1 Flash runs ",
+      "url": "https://github.com/chongyangzhang92-hub/codex-go",
+      "updated": "2026-12-25"
+    }
+  ]
+}

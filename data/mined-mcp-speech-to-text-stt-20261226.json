@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server speech to text stt",
+  "count": 8,
+  "items": [
+    {
+      "repo": "sm18lr88/STT-MCP",
+      "stars": 24,
+      "desc": "Fast, local speech-to-text MCP server",
+      "url": "https://github.com/sm18lr88/STT-MCP",
+      "updated": "2026-11-19"
+    },
+    {
+      "repo": "marcindulak/stt-mcp-server-linux",
+      "stars": 23,
+      "desc": "Local speech-to-text MCP server for Tmux on Linux (for use not only with Claude Code)",
+      "url": "https://github.com/marcindulak/stt-mcp-server-linux",
+      "updated": "2026-11-21"
+    },
+    {
+      "repo": "SmartLittleApps/local-stt-mcp",
+      "stars": 19,
+      "desc": "A high-performance Model Context Protocol (MCP) server providing local speech-to-text transcription using whisper.cpp, optimized for Apple Silicon.",
+      "url": "https://github.com/SmartLittleApps/local-stt-mcp",
+      "updated": "2026-12-08"
+    },
+    {
+      "repo": "gladiaio/gladia-mcp",
+      "stars": 3,
+      "desc": "Speech-to-text for AI assistants. Gladia mcp is an open-source MCP server that connects hosts like Cursor, Claude, and Codex to your Gladia account.",
+      "url": "https://github.com/gladiaio/gladia-mcp",
+      "updated": "2026-11-09"
+    },
+    {
+      "repo": "michaelyuwh/mcp-speech-to-text",
+      "stars": 2,
+      "desc": "🎙️ MCP Speech-to-Text Server with Enhanced Cantonese Support | Offline Vosk + Online Google Cloud | Auto-detection for zh-HK | n8n workflows | Hong Kong optimiz",
+      "url": "https://github.com/michaelyuwh/mcp-speech-to-text",
+      "updated": "2026-04-04"
+    },
+    {
+      "repo": "dTelecom/stt-mcp",
+      "stars": 1,
+      "desc": "MCP server for dTelecom real-time speech-to-text with x402 micropayments",
+      "url": "https://github.com/dTelecom/stt-mcp",
+      "updated": "2026-11-25"
+    },
+    {
+      "repo": "muddyholdings/sttai-mcp",
+      "stars": 0,
+      "desc": "MCP server for STT.ai speech-to-text",
+      "url": "https://github.com/muddyholdings/sttai-mcp",
+      "updated": "2026-11-17"
+    },
+    {
+      "repo": "shatilov/stt-mcp",
+      "stars": 0,
+      "desc": "Local MCP server for speech-to-text transcription with faster-whisper.",
+      "url": "https://github.com/shatilov/stt-mcp",
+      "updated": "2026-04-21"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "generated": "2026-12-25",
+  "count": 8,
+  "items": [
+    {
+      "repo": "vohidjon123/google",
+      "stars": 49,
+      "desc": "(function(sttc){/*     Copyright The Closure Library Authors.   SPDX-License-Identifier: Apache-2.0  */  var n;function aa(a){var b=0;return",
+      "url": "https://github.com/vohidjon123/google",
+      "updated": "2026-12-15"
+    },
+    {
+      "repo": "heyhank-app/heyhank",
+      "stars": 34,
+      "desc": "Self-hosted web UI for running Claude Code agents (with optional Codex support). Multi-session chat, voice, skills, social media, telephony.",
+      "url": "https://github.com/heyhank-app/heyhank",
+      "updated": "2026-08-23"
+    },
+    {
+      "repo": "adziendziolD/cocoon",
+      "stars": 31,
+      "desc": "Self-hosted platform for running AI coding agents (Claude Code, Codex, …) in isolated sandboxes – web UI, CLI, API and MCP",
+      "url": "https://github.com/adziendziolD/cocoon",
+      "updated": "2026-12-01"
+    },
+    {
+      "repo": "saadnvd1/agent-os",
+      "stars": 21,
+      "desc": "Mobile-first web UI for managing AI coding sessions (Claude Code, Codex, Aider, Gemini CLI, Amp, Pi). Self-hosted with multi-pane terminals,",
+      "url": "https://github.com/saadnvd1/agent-os",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "MikeK184/Recollect",
+      "stars": 20,
+      "desc": "Self-hosted AI memory and MCP coordination for coding agents. Persistent context across repositories and sessions, with knowledge graphs, hy",
+      "url": "https://github.com/MikeK184/Recollect",
+      "updated": "2026-11-04"
+    },
+    {
+      "repo": "RexVane/PiWeb",
+      "stars": 11,
+      "desc": "Self-hosted desktop & mobile web UI for Pi Coding Agent — AI coding chat, file diffs, Git growth tree, MCP, session import (Claude Code, Cod",
+      "url": "https://github.com/RexVane/PiWeb",
+      "updated": "2026-12-20"
+    },
+    {
+      "repo": "zhuwenzhuang/farming",
+      "stars": 9,
+      "desc": "Farming is an open-source, self-hosted web UI & mobile workspace for Codex, Claude Code, OpenCode, Antigravity, Qwen Code, Qoder, and Pi (AC",
+      "url": "https://github.com/zhuwenzhuang/farming",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "ythx-101/pocket-term",
+      "stars": 8,
+      "desc": "Self-hosted mobile chat UI for your herdr AI coding-agent fleet (Claude Code & other CLI agents): see sessions as chat bubbles, reply safely",
+      "url": "https://github.com/ythx-101/pocket-term",
+      "updated": "2026-12-06"
+    }
+  ]
+}

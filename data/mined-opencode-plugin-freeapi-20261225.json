@@ -1,0 +1,77 @@
+{
+  "generated": "2026-12-25",
+  "query": "opencode plugin free api",
+  "count": 10,
+  "items": [
+    {
+      "repo": "CyrusAurora/dsh-subscriptions-lite",
+      "stars": 0,
+      "desc": "Grok, Cursor and OpenCode subscriptions plus free API models as providers, in a plugin for DeepSeek Harness",
+      "url": "https://github.com/CyrusAurora/dsh-subscriptions-lite",
+      "updated": "2026-12-16"
+    },
+    {
+      "repo": "liustack/modsearch",
+      "stars": 1122,
+      "desc": "🥇 The strongest free web search plugin for DeepSeek Harness, and the search bridge for every model without native web access. Free, no signu",
+      "url": "https://github.com/liustack/modsearch",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "champeil/hollow",
+      "stars": 4,
+      "desc": "Hollow API provider plugin for Magpie: $500 daily free allowance plus extra balance, remote usage, multi-account rotation",
+      "url": "https://github.com/champeil/hollow",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "x5427876/dsh-opencode-free",
+      "stars": 14,
+      "desc": "Use OpenCode Zen free models in DeepSeek Harness with anonymous access or an optional API key",
+      "url": "https://github.com/x5427876/dsh-opencode-free",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "ikashana/magpie-dtmaas-auth",
+      "stars": 1,
+      "desc": "Magpie provider plugin for Ant Digital DTMaaS (maas.antdigital.com): API key chat, filtered model catalog with free tags, Ling SSE [DONE] fi",
+      "url": "https://github.com/ikashana/magpie-dtmaas-auth",
+      "updated": "2026-12-20"
+    },
+    {
+      "repo": "ordinarykai/magpie-edge-tts",
+      "stars": 0,
+      "desc": "Microsoft Edge's free TTS as a native provider plugin for Magpie / OpenCode. No API key, no Python, no proxy.",
+      "url": "https://github.com/ordinarykai/magpie-edge-tts",
+      "updated": "2026-12-14"
+    },
+    {
+      "repo": "terry2010/opencode-free-search",
+      "stars": 2,
+      "desc": "Keyless multi-engine web search plugin for OpenCode — 25 free engines, no API keys, failure-aware fallback chain, consensus fan-out",
+      "url": "https://github.com/terry2010/opencode-free-search",
+      "updated": "2026-12-16"
+    },
+    {
+      "repo": "king-andthe-nice/dsh-plugin-opencode2api",
+      "stars": 0,
+      "desc": "Unofficial one-click installer and auto-runner for opencode2api (GPL-3.0-or-later) — a local free OpenAI-compatible API gateway — inside DSH",
+      "url": "https://github.com/king-andthe-nice/dsh-plugin-opencode2api",
+      "updated": "2026-11-22"
+    },
+    {
+      "repo": "dumbzombies/freepi-plugin",
+      "stars": 0,
+      "desc": "free-pi as a native provider for pi, omp, and opencode: GitHub device login, quota, ads, and a self-contained OpenAI-compatible API. Zero de",
+      "url": "https://github.com/dumbzombies/freepi-plugin",
+      "updated": "2026-11-24"
+    },
+    {
+      "repo": "aqiu817/magpie-freepi-inference",
+      "stars": 0,
+      "desc": "FreePi Inference API (inference.freepi.ai) provider plugin for magpie | FreePi 官方 Inference API 接入 magpie(免费 OpenAI 兼容,dashboard 领 key)",
+      "url": "https://github.com/aqiu817/magpie-freepi-inference",
+      "updated": "2026-12-09"
+    }
+  ]
+}

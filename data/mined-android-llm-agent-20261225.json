@@ -1,0 +1,77 @@
+{
+  "generated": "2026-12-25",
+  "query": "android llm agent termux open source",
+  "count": 10,
+  "items": [
+    {
+      "repo": "thekaifansari01/Jarvis-OS-Agent",
+      "stars": 20,
+      "desc": "Open-source autonomous AI OS agent for Windows. Voice-native, MCP-ready, 5-tier local memory + hybrid RAG, live mid-run correction & Android",
+      "url": "https://github.com/thekaifansari01/Jarvis-OS-Agent",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "Past-da-king/agent",
+      "stars": 70,
+      "desc": "An autonomous, always-on agent on your Android phone. It has its own browser, keeps a wiki memory of you, and hands the heavy jobs to your o",
+      "url": "https://github.com/Past-da-king/agent",
+      "updated": "2026-12-16"
+    },
+    {
+      "repo": "aether-aiagent/aether",
+      "stars": 67,
+      "desc": "Aether — open-source AI agent for Android (Kotlin, Jetpack Compose). Local LLM chat app with bash, file and MCP tools, subagents, offline Al",
+      "url": "https://github.com/aether-aiagent/aether",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "shivaww/Nexon",
+      "stars": 4,
+      "desc": "Nexon by NexonAI — open-source AI agentic IDE & deep research assistant for Android. Claude-first, BYOK.",
+      "url": "https://github.com/shivaww/Nexon",
+      "updated": "2026-11-20"
+    },
+    {
+      "repo": "mjmichaelware/ATROPOS",
+      "stars": 3,
+      "desc": "Long-running autonomous hierarchical multi-agent software development engine for terminal, web, and Android. Local-first, multi-provider, op",
+      "url": "https://github.com/mjmichaelware/ATROPOS",
+      "updated": "2026-12-09"
+    },
+    {
+      "repo": "GuruProduction/GURUbyUnusLumen",
+      "stars": 27,
+      "desc": "GURU is an open-source Android AI agent framework that gives artificial intelligence the ability to interact with the physical and digital w",
+      "url": "https://github.com/GuruProduction/GURUbyUnusLumen",
+      "updated": "2026-12-11"
+    },
+    {
+      "repo": "vvirei333/AgentDroid",
+      "stars": 0,
+      "desc": "Open-source agentic platform for Android — BYOK, Rust agent runtime, scoped permissions, Trust Screen, SAF/Termux tools, audit log.",
+      "url": "https://github.com/vvirei333/AgentDroid",
+      "updated": "2026-11-29"
+    },
+    {
+      "repo": "aether-aiagent/aether-docs",
+      "stars": 0,
+      "desc": "Documentation for Aether — open-source AI agent for Android: install, models, tools, MCP, Termux, troubleshooting. Документация ИИ-агента Ae",
+      "url": "https://github.com/aether-aiagent/aether-docs",
+      "updated": "2026-11-20"
+    },
+    {
+      "repo": "winnifredbalistreri60-prog/murf",
+      "stars": 2,
+      "desc": "MURF — open-source Android app for your own AI agent (Hermes Agent by Nous Research): chat, live agent desktop with control (noVNC), Termux ",
+      "url": "https://github.com/winnifredbalistreri60-prog/murf",
+      "updated": "2026-11-04"
+    },
+    {
+      "repo": "SHalimoosavi/SYJ-AI",
+      "stars": 3,
+      "desc": "Open-source, local-first autonomous AI software engineering agent — runs offline via Ollama, mobile-ready, from Android to Linux/Windows/mac",
+      "url": "https://github.com/SHalimoosavi/SYJ-AI",
+      "updated": "2026-12-12"
+    }
+  ]
+}

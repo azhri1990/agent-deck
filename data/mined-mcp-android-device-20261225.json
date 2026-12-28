@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "mcp server android mobile device",
+  "count": 8,
+  "items": [
+    {
+      "repo": "mobile-next/mobile-mcp",
+      "stars": 11578,
+      "desc": "Mobile MCP: let AI agents drive your iOS and Android apps. MCP server for simulators, emulators and real devices. Works with Claude Code, Co",
+      "url": "https://github.com/mobile-next/mobile-mcp",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "AlexGladkov/claude-in-mobile",
+      "stars": 389,
+      "desc": "MCP server for mobile and desktop automation — Android (via ADB), iOS Simulator (via simctl), and Desktop (Compose Multiplatform). Like Clau",
+      "url": "https://github.com/AlexGladkov/claude-in-mobile",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "abdulmominsakib/localmind",
+      "stars": 380,
+      "desc": "A mobile application designed to provide a beautiful, fast, and privacy-respecting interface for on device LLM and local LLM servers and clo",
+      "url": "https://github.com/abdulmominsakib/localmind",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "AbuZar-Ansarii/PocketStrike",
+      "stars": 196,
+      "desc": " PocketStrike is a privacy-first mobile AI workstation. It combines zero-cloud native on-device GGUF inference (ARM NEON accelerated)   │ wi",
+      "url": "https://github.com/AbuZar-Ansarii/PocketStrike",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "srmorete/mobile-device-mcp",
+      "stars": 60,
+      "desc": "An MCP server to use with iOS and Android. Seamlessly maps Native screens and WebViews. Multiple parallel devices supported.",
+      "url": "https://github.com/srmorete/mobile-device-mcp",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "ldakhoa/tether",
+      "stars": 48,
+      "desc": "The all-in-one device app for mobile developers and their coding agents: iOS simulators, iPhones, Android and Apple Watch, with an MCP serve",
+      "url": "https://github.com/ldakhoa/tether",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "gesposito/mobile-agent",
+      "stars": 11,
+      "desc": "Experimental, pre-release. Drives Android devices and emulators, iOS Simulators and iPhones for AI agents: a daemon with a live mirror of ev",
+      "url": "https://github.com/gesposito/mobile-agent",
+      "updated": "2026-12-20"
+    },
+    {
+      "repo": "MetaMask/device-mcp",
+      "stars": 6,
+      "desc": "MCP server for mobile device interaction — iOS, Android, and BrowserStack. Inspect UI, tap elements, capture screenshots, and control apps f",
+      "url": "https://github.com/MetaMask/device-mcp",
+      "updated": "2026-11-27"
+    }
+  ]
+}

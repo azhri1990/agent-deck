@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "llama.cpp termux android server",
+  "count": 8,
+  "items": [
+    {
+      "repo": "Ishabdullah/Aigentik-CLI",
+      "stars": 17,
+      "desc": "On-device AI assistant for Termux/Android that watches Gmail over IMAP, drafts and sends replies with a local llama.cpp model, and is contro",
+      "url": "https://github.com/Ishabdullah/Aigentik-CLI",
+      "updated": "2026-12-17"
+    },
+    {
+      "repo": "wjgong001/termux-ai-bootstrap",
+      "stars": 3,
+      "desc": "One-shot AI setup for Termux on Android — install llama.cpp, download a GGUF model, start inference server",
+      "url": "https://github.com/wjgong001/termux-ai-bootstrap",
+      "updated": "2026-08-30"
+    },
+    {
+      "repo": "clixgvvv/AndroidLLMServerScript",
+      "stars": 3,
+      "desc": "📲 Create a local LLM server on Android using Python and llama.cpp for easy access to language models.",
+      "url": "https://github.com/clixgvvv/AndroidLLMServerScript",
+      "updated": "2026-10-13"
+    },
+    {
+      "repo": "LuisMiSanVe/AndroidLLMServerScript",
+      "stars": 2,
+      "desc": "Python script that rises a Localhost LLM server using llama.cpp on Android and a HTML ChatGPT-like client",
+      "url": "https://github.com/LuisMiSanVe/AndroidLLMServerScript",
+      "updated": "2026-06-24"
+    },
+    {
+      "repo": "RazMagal/kollama",
+      "stars": 2,
+      "desc": "Termux-free offline LLM server app for KOReader on Android e-ink (Onyx Boox): bundles llama.cpp, serves an OpenAI-compatible endpoint on loc",
+      "url": "https://github.com/RazMagal/kollama",
+      "updated": "2026-11-28"
+    },
+    {
+      "repo": "Huangqia123/termux-ai-harness",
+      "stars": 2,
+      "desc": "Fully offline local-LLM shell agent for Termux, Linux, macOS and Windows. Chat client plus human-in-the-loop command execution on a local ll",
+      "url": "https://github.com/Huangqia123/termux-ai-harness",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "ToolMaster3000/GreyFox-beta",
+      "stars": 2,
+      "desc": "GreyFox-CLI  Your own agentic AI, running entirely on your phone.  A local, on-device chat CLI for Android/Termux that connects to a llama.c",
+      "url": "https://github.com/ToolMaster3000/GreyFox-beta",
+      "updated": "2026-10-10"
+    },
+    {
+      "repo": "ankamteja/android-llm-server",
+      "stars": 1,
+      "desc": "Run an offline LLM as an always-on API server on an unrooted Android phone. llama.cpp + Qwen3-4B, no root, no cloud.",
+      "url": "https://github.com/ankamteja/android-llm-server",
+      "updated": "2026-11-05"
+    }
+  ]
+}

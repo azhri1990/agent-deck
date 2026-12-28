@@ -1,0 +1,55 @@
+{
+  "generated": "2026-12-25",
+  "query": "mongodb mcp server",
+  "count": 8,
+  "items": [
+    {
+      "name": "mongodb-mcp-server",
+      "version": "3.6.0",
+      "desc": "Official MongoDB MCP server: let AI agents search and manage databases and the Atlas data platform",
+      "url": "https://www.npmjs.com/package/mongodb-mcp-server"
+    },
+    {
+      "name": "@mongodb-js/mcp-tools-mongodb",
+      "version": "3.6.0",
+      "desc": "MongoDB tools for MongoDB MCP server",
+      "url": "https://www.npmjs.com/package/@mongodb-js/mcp-tools-mongodb"
+    },
+    {
+      "name": "@mongodb-js/mcp-tools-atlas",
+      "version": "3.6.0",
+      "desc": "Atlas tools for MongoDB MCP server",
+      "url": "https://www.npmjs.com/package/@mongodb-js/mcp-tools-atlas"
+    },
+    {
+      "name": "@mongodb-js/mcp-tools-assistant",
+      "version": "3.6.0",
+      "desc": "Assistant tools for the MongoDB MCP server",
+      "url": "https://www.npmjs.com/package/@mongodb-js/mcp-tools-assistant"
+    },
+    {
+      "name": "@mongodb-js/mcp-ui",
+      "version": "3.6.0",
+      "desc": "UI components and registry for MongoDB MCP server",
+      "url": "https://www.npmjs.com/package/@mongodb-js/mcp-ui"
+    },
+    {
+      "name": "@mongodb-js/mcp-atlas-telemetry",
+      "version": "3.6.0",
+      "desc": "Atlas telemetry pipeline for MongoDB MCP server packages",
+      "url": "https://www.npmjs.com/package/@mongodb-js/mcp-atlas-telemetry"
+    },
+    {
+      "name": "@mongodb-js/mcp-atlas-api-client",
+      "version": "3.6.0",
+      "desc": "Atlas API client for MongoDB MCP server packages",
+      "url": "https://www.npmjs.com/package/@mongodb-js/mcp-atlas-api-client"
+    },
+    {
+      "name": "@mongodb-js/mcp-setup",
+      "version": "3.6.0",
+      "desc": "Setup wizard and configuration for MongoDB MCP server",
+      "url": "https://www.npmjs.com/package/@mongodb-js/mcp-setup"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "mined_at": "2026-12-26",
+  "source": "github-search",
+  "query": "qdrant mcp",
+  "items": [
+    {
+      "name": "giancarloerra/SocratiCode",
+      "url": "https://github.com/giancarloerra/SocratiCode",
+      "stars": 3403,
+      "description": "Enterprise-grade (40m+ LOC) codebase intelligence, zero-setup, local & private Plugin/Skill/Extension or MCP: hybrid semantic search, polyglot dependency graphs, symbol-level impact analysis & call-fl",
+      "topics": [
+        "ai",
+        "ai-assistant",
+        "ast",
+        "claude",
+        "claude-code",
+        "code-graph",
+        "codebase-intelligence",
+        "context-engine"
+      ],
+      "license": "AGPL-3.0"
+    },
+    {
+      "name": "qdrant/mcp-server-qdrant",
+      "url": "https://github.com/qdrant/mcp-server-qdrant",
+      "stars": 1591,
+      "description": "An official Qdrant Model Context Protocol (MCP) server implementation",
+      "topics": [
+        "claude",
+        "cursor",
+        "llm",
+        "mcp",
+        "mcp-server",
+        "semantic-search",
+        "windsurf"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "Minima-AI-Inc/minima",
+      "url": "https://github.com/Minima-AI-Inc/minima",
+      "stars": 1056,
+      "description": "On-premises conversational RAG with configurable containers",
+      "topics": [
+        "ai",
+        "claude",
+        "custom-gpts",
+        "docker",
+        "docker-compose",
+        "huggingface",
+        "langchain",
+        "mcp"
+      ],
+      "license": "MPL-2.0"
+    },
+    {
+      "name": "kossakovsky/selfhost-ai",
+      "url": "https://github.com/kossakovsky/selfhost-ai",
+      "stars": 980,
+      "description": "One-command installer for a self-hosted AI stack on your own server: n8n, Ollama, Open WebUI, OpenClaw, Dify, Flowise, Supabase, ComfyUI, Qdrant & 30+ tools. Docker Compose, automatic HTTPS via Caddy,",
+      "topics": [
+        "ai-agents",
+        "ai-automation",
+        "comfyui",
+        "dify",
+        "docker-compose",
+        "flowise",
+        "homelab",
+        "llm"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "orneryd/NornicDB",
+      "url": "https://github.com/orneryd/NornicDB",
+      "stars": 949,
+      "description": "Nornicdb is a distributed low-latency, Graph+Vector, Temporal MVCC with all sub-ms HNSW search, graph traversal, and writes. Uses Neo4j Bolt/Cypher and qdrant's gRPC while adding intelligent features ",
+      "topics": [
+        "bolt",
+        "cypher",
+        "database",
+        "enterprise-solutions",
+        "golang",
+        "graph-rag",
+        "graphql",
+        "hnsw"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "junkai-li/NetCoreKevin",
+      "url": "https://github.com/junkai-li/NetCoreKevin",
+      "stars": 572,
+      "description": "🤖基于.NET搭建的企业级中台AI知识库智能体开源架构：Skill、MCP、Qdrant、知识库、Agent、多智能体协同、聊天记录压缩策略、AI联网搜索、智能体权限管控、AgentFramework、RAG检索增强、知识库重排模型、本地Ollama AI模型、智能体群聊协作、智能体技能可控加载、智能体记忆、多租户、SignalR、AI语音电话模式、Hangfire、RabbitMQ、前端（Vue",
+      "topics": [],
+      "license": "MulanPSL-2.0"
+    },
+    {
+      "name": "Context-Engine-AI/Context-Engine",
+      "url": "https://github.com/Context-Engine-AI/Context-Engine",
+      "stars": 400,
+      "description": "Context-Engine MCP - Agentic Context Compression Suite",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "codex",
+        "compression",
+        "context",
+        "context-engine",
+        "cursor",
+        "decoder"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "veyliss/ai-localbase",
+      "url": "https://github.com/veyliss/ai-localbase",
+      "stars": 398,
+      "description": "一个本地优先的AI知识库系统（RAG），用于把本地文档接入辅导搜索与大模型对话流程。目前支持md、txt、pdf（文本）、xlsx、cvs类型。支持mcp服务",
+      "topics": [
+        "ai",
+        "go",
+        "knowledge-base",
+        "mcp",
+        "ollama",
+        "qdrant",
+        "rag",
+        "react"
+      ],
+      "license": "MIT"
+    }
+  ]
+}

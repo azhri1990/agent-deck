@@ -1,0 +1,35 @@
+{
+  "generated": "2026-12-25",
+  "query": "termux tasker plugin",
+  "count": 4,
+  "items": [
+    {
+      "repo": "rishabhops/CipherElite",
+      "stars": 329,
+      "desc": "CipherElite: A new era Telegram Userbot featuring advanced AI plugins. Built with Python & Telethon to automate tasks, manage groups, and ge",
+      "url": "https://github.com/rishabhops/CipherElite",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "CNTRUN/Termux-command",
+      "stars": 119,
+      "desc": "char const* const commands[] = { \"aapt\", \" aapt\", \" zipalign\", \"abduco\", \" abduco\", \"abook\", \" abook\", \"alpine\", \" alpine\", \" pico\", \" pilot",
+      "url": "https://github.com/CNTRUN/Termux-command",
+      "updated": "2026-12-17"
+    },
+    {
+      "repo": "brunodavi/termux-alert",
+      "stars": 0,
+      "desc": "OpenCode plugin to alert block interactions termux and tasks",
+      "url": "https://github.com/brunodavi/termux-alert",
+      "updated": "2026-08-31"
+    },
+    {
+      "repo": "qioceky/termux-legacy-android-5-6",
+      "stars": 0,
+      "desc": "Termux + all plugins patched for Android 5.0-6.0 arm64 (minSdk 21): API, Boot, Widget, Float, Styling, Tasker",
+      "url": "https://github.com/qioceky/termux-legacy-android-5-6",
+      "updated": "2026-12-17"
+    }
+  ]
+}

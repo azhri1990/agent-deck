@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "tailscale termux android",
+  "count": 8,
+  "items": [
+    {
+      "repo": "Willie169/Android-Non-Root",
+      "stars": 199,
+      "desc": "Open-source tools for non-root Android functionality, security, privacy, and customization, such as Termux, F-Droid, Shizuku, Tor, TrackerCo",
+      "url": "https://github.com/Willie169/Android-Non-Root",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "bropines/tailscale-termux-cli",
+      "stars": 115,
+      "desc": "A \"working\" implementation of the tailscaled daemon under termux",
+      "url": "https://github.com/bropines/tailscale-termux-cli",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "ythx-101/old-phone-tailnet",
+      "stars": 52,
+      "desc": "把没有 root 的旧安卓手机接进 Tailscale 私网：Termux + 用户态 Tailscale + 只认公钥的 SSH + 本机无线 ADB + Chrome 调试口（CDP），附提示词和 Claude Code skill。Turn a spare non-root",
+      "url": "https://github.com/ythx-101/old-phone-tailnet",
+      "updated": "2026-12-06"
+    },
+    {
+      "repo": "Ozymandes/TENDRIL",
+      "stars": 38,
+      "desc": "A mobile control plane for persistent AI agents over Tailscale, Mosh, Herdr and ntfy.",
+      "url": "https://github.com/Ozymandes/TENDRIL",
+      "updated": "2026-12-06"
+    },
+    {
+      "repo": "mrp-yt/termux_ssh",
+      "stars": 18,
+      "desc": "Short guide on how to connect to Termux SSH from anywhere while using TailScale as connection link. ",
+      "url": "https://github.com/mrp-yt/termux_ssh",
+      "updated": "2026-12-06"
+    },
+    {
+      "repo": "AryaBandhu/Aru-phone-panel",
+      "stars": 10,
+      "desc": "Turn your Android phone into a web server - hosting panel for Termux (no root): websites, GitHub deploy, domains + HTTPS, databases, monitor",
+      "url": "https://github.com/AryaBandhu/Aru-phone-panel",
+      "updated": "2026-12-19"
+    },
+    {
+      "repo": "JathinYanna04/Resurrect",
+      "stars": 5,
+      "desc": "Raise your dead phone as a homelab. Self-host Vaultwarden, AdGuard Home, ntfy and more on any Android device via Termux.",
+      "url": "https://github.com/JathinYanna04/Resurrect",
+      "updated": "2026-12-06"
+    },
+    {
+      "repo": "pueblokc/android-remote-adb-tailscale",
+      "stars": 3,
+      "desc": "Reach your Android phone over ADB from anywhere on your tailnet, after every reboot: Tasker + Termux:Boot + Tailscale. Companion to an Error",
+      "url": "https://github.com/pueblokc/android-remote-adb-tailscale",
+      "updated": "2026-11-10"
+    }
+  ]
+}

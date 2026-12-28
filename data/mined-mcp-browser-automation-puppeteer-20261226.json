@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server browser automation puppeteer",
+  "count": 8,
+  "items": [
+    {
+      "repo": "merajmehrabi/puppeteer-mcp-server",
+      "stars": 491,
+      "desc": "This MCP server provides browser automation capabilities through Puppeteer, allowing interaction with both new browser instances and existing Chrome windows.",
+      "url": "https://github.com/merajmehrabi/puppeteer-mcp-server",
+      "updated": "2026-12-16"
+    },
+    {
+      "repo": "nhrbuilds/flashbrowse",
+      "stars": 128,
+      "desc": "Token-compressed, AXTree-native headless browser controller and MCP server for AI agents. Sub-100ms CDP automation in pure Rust. Zero Python.",
+      "url": "https://github.com/nhrbuilds/flashbrowse",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "jaenster/puppeteer-mcp-claude",
+      "stars": 49,
+      "desc": "Browser automation MCP server for Claude, powered by Puppeteer.",
+      "url": "https://github.com/jaenster/puppeteer-mcp-claude",
+      "updated": "2026-12-12"
+    },
+    {
+      "repo": "mehmetnadir/cdpilot",
+      "stars": 34,
+      "desc": "Browser automation CLI on raw CDP — no Puppeteer, Playwright or Selenium, 0 npm dependencies. 70+ commands, test assertions, click/fill by visible text without ",
+      "url": "https://github.com/mehmetnadir/cdpilot",
+      "updated": "2026-11-20"
+    },
+    {
+      "repo": "withLinda/puppeteer-real-browser-mcp-server",
+      "stars": 27,
+      "desc": "Provides AI assistants with powerful, detection-resistant browser automation capabilities built on ZFC Digital's puppeteer-real-browser package.",
+      "url": "https://github.com/withLinda/puppeteer-real-browser-mcp-server",
+      "updated": "2026-12-06"
+    },
+    {
+      "repo": "kitewright/kitewright",
+      "stars": 25,
+      "desc": "Fly the web on a string — a lightweight (~7MB) Rust browser-automation MCP server for AI agents. Streamable HTTP, 21 tools, HTML→PDF, plus a Puppeteer-compatibl",
+      "url": "https://github.com/kitewright/kitewright",
+      "updated": "2026-11-22"
+    },
+    {
+      "repo": "sultannaufal/puppeteer-mcp-server",
+      "stars": 22,
+      "desc": "Self-hosted Puppeteer MCP server with remote SSE access, API key authentication, and Docker deployment. Complete tool suite for browser automation via Model Con",
+      "url": "https://github.com/sultannaufal/puppeteer-mcp-server",
+      "updated": "2026-12-16"
+    },
+    {
+      "repo": "twolven/mcp-server-puppeteer-py",
+      "stars": 19,
+      "desc": "MCP server providing browser automation via Playwright (Python), enabling LLMs to interact with web pages, take screenshots, and execute JavaScript in a real br",
+      "url": "https://github.com/twolven/mcp-server-puppeteer-py",
+      "updated": "2026-10-06"
+    }
+  ]
+}

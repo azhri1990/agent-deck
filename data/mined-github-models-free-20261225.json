@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "github models free api openai compatible",
+  "count": 8,
+  "items": [
+    {
+      "repo": "Visterainer/aidea-zotero",
+      "stars": 178,
+      "desc": "AI research assistant for Zotero 7–10. Chat with PDFs and EPUBs, jump to cited passages, save answers as notes, and batch-translate bilingua",
+      "url": "https://github.com/Visterainer/aidea-zotero",
+      "updated": "2026-12-21"
+    },
+    {
+      "repo": "V-Groups-Foundations/freetoken",
+      "stars": 22,
+      "desc": "🆓 Free AI tokens by V Groups — pool every free LLM API (Gemini, Groq, OpenRouter, NVIDIA, Cohere, GitHub Models) into one chat, one OpenAI-c",
+      "url": "https://github.com/V-Groups-Foundations/freetoken",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "malda231125/free-llm-gateway",
+      "stars": 21,
+      "desc": "AI-routed gateway for free LLM APIs — reads your prompt and routes it to the best free model (Gemini, Groq, Cerebras, NVIDIA NIM, Mistral, O",
+      "url": "https://github.com/malda231125/free-llm-gateway",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "Open-Copilot-Proxy/Copilot_Proxy",
+      "stars": 14,
+      "desc": "A self-hosted proxy that converts the GitHub Copilot API into an OpenAI-compatible endpoint. Features automatic OAuth authentication, token ",
+      "url": "https://github.com/Open-Copilot-Proxy/Copilot_Proxy",
+      "updated": "2026-11-04"
+    },
+    {
+      "repo": "Cashcoin123/Cashcoin123",
+      "stars": 8,
+      "desc": "# Application card: GitHub Copilot Chat  Learn how to use GitHub Copilot Chat responsibly by understanding its purposes, capabilities, and l",
+      "url": "https://github.com/Cashcoin123/Cashcoin123",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "abtravels/free-model-tracker",
+      "stars": 2,
+      "desc": "Tracks free / uncensored AI models across OpenAI-compatible providers and alerts Discord. Discovers new free-API sources on GitHub.",
+      "url": "https://github.com/abtravels/free-model-tracker",
+      "updated": "2026-12-16"
+    },
+    {
+      "repo": "PrakharDoneria/GF-Model",
+      "stars": 1,
+      "desc": "A simple Python client for the GitHub Models API. This package provides an easy-to-use interface to interact with GitHub's free, OpenAI-comp",
+      "url": "https://github.com/PrakharDoneria/GF-Model",
+      "updated": "2025-08-09"
+    },
+    {
+      "repo": "charles-dlm/use-copilot-with-open-llms",
+      "stars": 1,
+      "desc": "Connect GitHub Copilot Chat in VS Code to free NVIDIA-hosted open-source LLMs using OpenAI-compatible endpoints. This project shows how to c",
+      "url": "https://github.com/charles-dlm/use-copilot-with-open-llms",
+      "updated": "2026-07-02"
+    }
+  ]
+}

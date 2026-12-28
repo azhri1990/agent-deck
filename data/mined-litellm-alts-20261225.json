@@ -1,0 +1,28 @@
+{
+  "generated": "2026-12-25",
+  "query": "litellm alternative open source gateway",
+  "count": 3,
+  "items": [
+    {
+      "repo": "thusinh1969/BrighTO_Router",
+      "stars": 23,
+      "desc": "BrighTO LLM Router: free open-source, ultra-fast Rust LLM gateway/router and LiteLLM/Bifrost alternative with OpenAI + Anthropic APIs, Claud",
+      "url": "https://github.com/thusinh1969/BrighTO_Router",
+      "updated": "2026-11-09"
+    },
+    {
+      "repo": "goodput-dev/ultrallm",
+      "stars": 0,
+      "desc": "The LLM gateway your security and compliance teams sign off on: an open-source, OpenAI-compatible LiteLLM alternative in Rust.",
+      "url": "https://github.com/goodput-dev/ultrallm",
+      "updated": "2026-12-20"
+    },
+    {
+      "repo": "amdmsz/amdmsz.github.io",
+      "stars": 0,
+      "desc": "Open-Source LLM API Engineering Hub: 55-Model TTFT p50/p95 Benchmarks (CC BY 4.0), 5-Probe Gateway Verification, Strict JSON Schema Fixer, G",
+      "url": "https://github.com/amdmsz/amdmsz.github.io",
+      "updated": "2026-12-11"
+    }
+  ]
+}

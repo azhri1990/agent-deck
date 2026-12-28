@@ -1,0 +1,77 @@
+{
+  "generated": "2026-12-25",
+  "query": "openai compatible proxy server",
+  "count": 10,
+  "items": [
+    {
+      "name": "@abenvenuto/codex-openai-proxy",
+      "version": "2.0.0",
+      "desc": "Use local Codex auth.json to expose an OpenAI-compatible proxy server",
+      "date": "2026-10-23",
+      "links": "https://www.npmjs.com/package/@abenvenuto/codex-openai-proxy"
+    },
+    {
+      "name": "@thkdog/codex-openai-proxy",
+      "version": "1.0.1",
+      "desc": "Use local Codex auth.json to expose an OpenAI-compatible proxy server",
+      "date": "2026-03-14",
+      "links": "https://www.npmjs.com/package/@thkdog/codex-openai-proxy"
+    },
+    {
+      "name": "@ai-sdk-tool/proxy",
+      "version": "0.1.0",
+      "desc": "OpenAI-compatible proxy server for AI SDK tool middleware",
+      "date": "2026-01-05",
+      "links": "https://www.npmjs.com/package/@ai-sdk-tool/proxy"
+    },
+    {
+      "name": "pcc-proxy",
+      "version": "1.0.7",
+      "desc": "OpenAI-compatible proxy server for macOS Apple PCC Shortcut",
+      "date": "2026-07-24",
+      "links": "https://www.npmjs.com/package/pcc-proxy"
+    },
+    {
+      "name": "@hyorman/copilot-proxy-cli",
+      "version": "1.0.5",
+      "desc": "OpenAI-compatible proxy server for GitHub Copilot, powered by the Copilot SDK",
+      "date": "2026-09-14",
+      "links": "https://www.npmjs.com/package/@hyorman/copilot-proxy-cli"
+    },
+    {
+      "name": "@plingjs/server",
+      "version": "0.1.0-alpha.11",
+      "desc": "Thin Node layer for Pling: OpenAI-compatible proxy, server-side keys, auth hooks, and audit.",
+      "date": "2026-11-22",
+      "links": "https://www.npmjs.com/package/@plingjs/server"
+    },
+    {
+      "name": "yet-another-opencode-cursor-auth",
+      "version": "0.1.1",
+      "desc": "OpenAI-compatible proxy server for Cursor's AI backend with full tool calling support",
+      "date": "2026-01-05",
+      "links": "https://www.npmjs.com/package/yet-another-opencode-cursor-auth"
+    },
+    {
+      "name": "@neurameter/proxy",
+      "version": "0.1.1",
+      "desc": "OpenAI-compatible proxy server for zero-code NeuraMeter cost tracking",
+      "date": "2026-04-10",
+      "links": "https://www.npmjs.com/package/@neurameter/proxy"
+    },
+    {
+      "name": "@ai-sdk/openai-compatible",
+      "version": "3.0.112",
+      "desc": "OpenAI-compatible provider for the AI SDK — connect Ollama, vLLM, LM Studio, and any OpenAI-compatible API to AI SDK's TypeScript primitives",
+      "date": "2026-12-23",
+      "links": "https://www.npmjs.com/package/@ai-sdk/openai-compatible"
+    },
+    {
+      "name": "http-proxy-agent",
+      "version": "9.1.0",
+      "desc": "An HTTP(s) proxy `http.Agent` implementation for HTTP",
+      "date": "2026-06-08",
+      "links": "https://www.npmjs.com/package/http-proxy-agent"
+    }
+  ]
+}

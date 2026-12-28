@@ -1,0 +1,42 @@
+{
+  "generated": "2026-12-25",
+  "query": "copilot openai compatible proxy free",
+  "count": 5,
+  "items": [
+    {
+      "repo": "hankchiutw/copilot-proxy",
+      "stars": 57,
+      "desc": "A simple HTTP proxy that exposes your GitHub Copilot free quota as an OpenAI-compatible API",
+      "url": "https://github.com/hankchiutw/copilot-proxy",
+      "updated": "2026-11-25"
+    },
+    {
+      "repo": "Open-Copilot-Proxy/Copilot_Proxy",
+      "stars": 14,
+      "desc": "A self-hosted proxy that converts the GitHub Copilot API into an OpenAI-compatible endpoint. Features automatic OAuth authentication, token ",
+      "url": "https://github.com/Open-Copilot-Proxy/Copilot_Proxy",
+      "updated": "2026-11-04"
+    },
+    {
+      "repo": "zhangjianqiang123/hy3-proxy",
+      "stars": 6,
+      "desc": "Reverse proxy for WorkBuddy free hy3 (Tencent Hunyuan 3) via copilot.tencent.com - OpenAI-compatible chat/completions & responses API",
+      "url": "https://github.com/zhangjianqiang123/hy3-proxy",
+      "updated": "2026-09-03"
+    },
+    {
+      "repo": "heyogeshcode/free-claude-code",
+      "stars": 2,
+      "desc": "Local proxy connecting coding agents to OpenAI-compatible AI providers and OAuth services (including Google Antigravity, ChatGPT, Copilot)",
+      "url": "https://github.com/heyogeshcode/free-claude-code",
+      "updated": "2026-10-27"
+    },
+    {
+      "repo": "redskyby/ai-proxy-cloudflare",
+      "stars": 1,
+      "desc": "Free AI proxy on Cloudflare Workers — supports Google Gemini and GitHub Copilot with OpenAI-compatible interface for OpenCode and other AI c",
+      "url": "https://github.com/redskyby/ai-proxy-cloudflare",
+      "updated": "2026-07-30"
+    }
+  ]
+}

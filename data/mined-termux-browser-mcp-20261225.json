@@ -1,0 +1,48 @@
+{
+  "generated": "2026-12-25",
+  "count": 6,
+  "items": [
+    {
+      "repo": "salviz/termux-browser-pilot",
+      "stars": 26,
+      "desc": "Termux Browser Pilot — Firefox/Chromium automation for Android/Termux with CDP, MCP server, and accessibility-first design.",
+      "url": "https://github.com/salviz/termux-browser-pilot",
+      "updated": "2026-12-21"
+    },
+    {
+      "repo": "krshforever/bwb-browser",
+      "stars": 20,
+      "desc": "Browser Without Bloat — 30KB MCP browser automation server. Raw CDP, zero bloat, works on any platform (Termux, Linux, macOS, Windows). The ",
+      "url": "https://github.com/krshforever/bwb-browser",
+      "updated": "2026-12-09"
+    },
+    {
+      "repo": "lordmacu/nexo-rs",
+      "stars": 8,
+      "desc": "Rust multi-agent LLM framework — OpenClaw alternative. WhatsApp + Telegram + Gmail + browser agents on a single binary. NATS broker, MCP cli",
+      "url": "https://github.com/lordmacu/nexo-rs",
+      "updated": "2026-12-04"
+    },
+    {
+      "repo": "perchancestuff/Perchmcp",
+      "stars": 3,
+      "desc": "The better MCP server for Perchance.org generators. 106 tools: pull source without a browser, edit the lists DSL on disk, push live, save ve",
+      "url": "https://github.com/perchancestuff/Perchmcp",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "yashas-13/termux-browser-mcp",
+      "stars": 1,
+      "desc": "MCP server for Android browser control via Termux",
+      "url": "https://github.com/yashas-13/termux-browser-mcp",
+      "updated": "2026-08-29"
+    },
+    {
+      "repo": "kevintpeng/termux-puppeteer-mcp",
+      "stars": 1,
+      "desc": "vibe code from your mobile phone: build web apps using browser automation with web testing and debugging - Puppeteer MCP server enables Clau",
+      "url": "https://github.com/kevintpeng/termux-puppeteer-mcp",
+      "updated": "2026-07-28"
+    }
+  ]
+}

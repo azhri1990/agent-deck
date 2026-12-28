@@ -1,0 +1,62 @@
+{
+  "generated": "2026-12-25",
+  "count": 8,
+  "items": [
+    {
+      "repo": "radres/call-me",
+      "stars": 59,
+      "desc": "/call-me (CallMeMCP): let your AI agent ring your phone (iPhone, Android) and hear your spoken answer. MCP server, Claude Code plugin and ag",
+      "url": "https://github.com/radres/call-me",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "1fancy/sms8-sms-gateway",
+      "stars": 23,
+      "desc": "MCP server for AI coding tools and developers to integrate SMS messaging, notifications, OTPs, alerts, reminders, and automations into apps ",
+      "url": "https://github.com/1fancy/sms8-sms-gateway",
+      "updated": "2026-12-21"
+    },
+    {
+      "repo": "sweetheart-dev/secondphone",
+      "stars": 22,
+      "desc": "Let AI agents (Claude Code, Codex, ChatGPT and other MCP clients) see and control a real Android phone: open apps, read the screen, tap, typ",
+      "url": "https://github.com/sweetheart-dev/secondphone",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "vpv-group/dream-starter-kit",
+      "stars": 12,
+      "desc": "[BETA] Open-source starter kit: a Next.js web app and an Expo mobile app on one Supabase backend. Auth, team workspaces, Payload CMS, Stripe",
+      "url": "https://github.com/vpv-group/dream-starter-kit",
+      "updated": "2026-12-10"
+    },
+    {
+      "repo": "Magi-Labs/mobilemcp",
+      "stars": 11,
+      "desc": "Let AI agents use your real Android phone through its accessibility service: screen tree with stable refs, taps, typing, gestures, notificat",
+      "url": "https://github.com/Magi-Labs/mobilemcp",
+      "updated": "2026-12-15"
+    },
+    {
+      "repo": "awesomemotive/pushengage-skills",
+      "stars": 3,
+      "desc": "AI agent skills for integrating and debugging the PushEngage push notification SDK on iOS, Android, Flutter & React Native. Claude Code plug",
+      "url": "https://github.com/awesomemotive/pushengage-skills",
+      "updated": "2026-09-30"
+    },
+    {
+      "repo": "Shunamxiao/xiaomi-band8",
+      "stars": 2,
+      "desc": "Open-source BLE client for Xiaomi Smart Band 8: PC/Android clients, local binding, notifications, FastAPI server and MCP tools",
+      "url": "https://github.com/Shunamxiao/xiaomi-band8",
+      "updated": "2026-12-16"
+    },
+    {
+      "repo": "JaytheEternal/tether-public",
+      "stars": 1,
+      "desc": "Connect Claude to your Android phone: notifications, replies, alarms, weather, media, missed calls and more, through a self-hosted MCP serve",
+      "url": "https://github.com/JaytheEternal/tether-public",
+      "updated": "2026-12-17"
+    }
+  ]
+}

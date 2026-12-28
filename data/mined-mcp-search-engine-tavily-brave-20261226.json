@@ -1,0 +1,21 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server search engine tavily brave",
+  "count": 2,
+  "items": [
+    {
+      "repo": "spences10/mcp-omnisearch",
+      "stars": 362,
+      "desc": "🔍 A Model Context Protocol (MCP) server providing unified access to multiple search engines (Tavily, Brave, Kagi, Exa), AI tools (Kagi FastGPT, Exa, Linkup), an",
+      "url": "https://github.com/spences10/mcp-omnisearch",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "SK-DEV-AI/websearch",
+      "stars": 1,
+      "desc": "Multi-engine web search + fetch MCP server (DDG, Brave, Tavily, Google AI Mode) with consensus-merge dedup, local cross-encoder reranking, and Groq synthesis",
+      "url": "https://github.com/SK-DEV-AI/websearch",
+      "updated": "2026-10-31"
+    }
+  ]
+}

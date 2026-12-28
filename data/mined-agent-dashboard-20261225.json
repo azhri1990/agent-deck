@@ -1,0 +1,55 @@
+{
+  "generated": "2026-12-25",
+  "count": 7,
+  "items": [
+    {
+      "repo": "JPeetz/Hermes-Studio",
+      "stars": 437,
+      "desc": "Web UI & dashboard for Hermes Agent — chat, memory, skills, terminal, approvals, multi-agent orchestration. Self-hosted.",
+      "url": "https://github.com/JPeetz/Hermes-Studio",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "epinethrone/apricity",
+      "stars": 23,
+      "desc": "Apricity — a fast, local-first web UI for MemPalace: browse, search, edit & curate your AI agent's memory, knowledge graph & vector store. Z",
+      "url": "https://github.com/epinethrone/apricity",
+      "updated": "2026-12-15"
+    },
+    {
+      "repo": "Bake-Ware/rook",
+      "stars": 5,
+      "desc": "Run things on all your machines from one place: a web dashboard, a terminal UI, or any AI agent that speaks MCP. Self-hosted, end-to-end enc",
+      "url": "https://github.com/Bake-Ware/rook",
+      "updated": "2026-12-07"
+    },
+    {
+      "repo": "mertozbas/aethon",
+      "stars": 3,
+      "desc": "Self-hosted, provider-agnostic personal AI assistant — Web UI, CLI & messaging bots with memory, multi-agent specialists, SOPs, scheduler & ",
+      "url": "https://github.com/mertozbas/aethon",
+      "updated": "2026-09-10"
+    },
+    {
+      "repo": "cyber-tech-kev/agentic-ai-soc-lab",
+      "stars": 1,
+      "desc": "This is an AI powered SOC environment I made. It has a self hosted WEB UI agent dashboard and a self hosted databse to log what the agents t",
+      "url": "https://github.com/cyber-tech-kev/agentic-ai-soc-lab",
+      "updated": "2026-11-05"
+    },
+    {
+      "repo": "MindStone-Agent/cortex",
+      "stars": 1,
+      "desc": "Cortex — the MindStone Agent command center: a self-hostable web UI for your local AI stack (dashboard, GPU/system telemetry, models view, s",
+      "url": "https://github.com/MindStone-Agent/cortex",
+      "updated": "2026-11-02"
+    },
+    {
+      "repo": "binaryrebel/Mindstone-Cortex",
+      "stars": 0,
+      "desc": "Cortex — the MindStone Agent command center: a self-hostable web UI for your local AI stack (dashboard, GPU/system telemetry, models view, s",
+      "url": "https://github.com/binaryrebel/Mindstone-Cortex",
+      "updated": "2026-09-22"
+    }
+  ]
+}

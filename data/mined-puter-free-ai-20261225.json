@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "puter free ai api",
+  "count": 8,
+  "items": [
+    {
+      "repo": "Parithosh-Varma/puter-pool",
+      "stars": 51,
+      "desc": "Free AI API proxy: pool Puter.com accounts for unlimited credits across 400+ models (Claude, GPT, Gemini, DeepSeek). Auto-failover, OpenAI-c",
+      "url": "https://github.com/Parithosh-Varma/puter-pool",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "usualdork/AI-Chat-Assistant",
+      "stars": 24,
+      "desc": "A modern, React-based AI chat interface that leverages the power of Puter.js API for free, unlimited AI interactions.",
+      "url": "https://github.com/usualdork/AI-Chat-Assistant",
+      "updated": "2026-11-16"
+    },
+    {
+      "repo": "Mr-DS-ML-85/PuterAI-Gateway",
+      "stars": 16,
+      "desc": "Free, unlimited access to GPT-5.5 Pro, Claude Opus 4.7, Gemini 3.1 Pro/Flash, and DeepSeek V4 — no API keys needed.",
+      "url": "https://github.com/Mr-DS-ML-85/PuterAI-Gateway",
+      "updated": "2026-12-14"
+    },
+    {
+      "repo": "devopsexpertlearning/free-ai-chatbot",
+      "stars": 9,
+      "desc": "Free Unlimited AI Chatbot is a web-based chatbot application that uses the js.puter.com/v2 API to serve AI-powered responses. Users can inte",
+      "url": "https://github.com/devopsexpertlearning/free-ai-chatbot",
+      "updated": "2026-12-20"
+    },
+    {
+      "repo": "MishraShardendu22/puter-ai-cli",
+      "stars": 6,
+      "desc": "Free CLI AI assistant powered by Puter.js — stream GPT-4o, GPT-5.4, Claude & more directly from your terminal with zero OpenAI API keys, tok",
+      "url": "https://github.com/MishraShardendu22/puter-ai-cli",
+      "updated": "2026-09-26"
+    },
+    {
+      "repo": "dhannu535/puter-api-proxy",
+      "stars": 5,
+      "desc": "⚡ OpenAI-compatible proxy with smart routing across 146 free AI models. Zero failures, auto-fallback, admin dashboard, Docker ready. Powered",
+      "url": "https://github.com/dhannu535/puter-api-proxy",
+      "updated": "2026-12-16"
+    },
+    {
+      "repo": "TaoMachina/dango",
+      "stars": 4,
+      "desc": "Your AI agents, working as one team. Put Claude Code, Codex and others in one group chat: they hand off work, check each other's code, and y",
+      "url": "https://github.com/TaoMachina/dango",
+      "updated": "2026-11-29"
+    },
+    {
+      "repo": "JaveedIshaq/puter-ai-proxy",
+      "stars": 3,
+      "desc": "An Anthropic-compatible proxy server that routes API requests through Puter.js to    the GLM-5.1 model, enabling Claude Code and other Anthr",
+      "url": "https://github.com/JaveedIshaq/puter-ai-proxy",
+      "updated": "2026-08-13"
+    }
+  ]
+}

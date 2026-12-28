@@ -1,0 +1,14 @@
+{
+  "generated": "2026-12-25",
+  "query": "termux file manager web ui",
+  "count": 1,
+  "items": [
+    {
+      "repo": "padz24/nusaserver",
+      "stars": 0,
+      "desc": "Panel Web Self-Hosted Mini-VPS & Process Manager lintas platform (Android Termux + proot-distro Debian, Linux, Windows 10/11) berbasis Node.",
+      "url": "https://github.com/padz24/nusaserver",
+      "updated": "2026-12-04"
+    }
+  ]
+}

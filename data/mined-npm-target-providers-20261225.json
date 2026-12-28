@@ -1,0 +1,132 @@
+{
+  "generated": "2026-12-25",
+  "count": 18,
+  "items": [
+    {
+      "query": "omniroute",
+      "name": "omniroute",
+      "version": "3.8.56",
+      "desc": "OmniRoute by Cheaper Inference. Created by Diego Souza. Unified AI router, MIT, self-hosted, free.",
+      "url": "https://www.npmjs.com/package/omniroute"
+    },
+    {
+      "query": "omniroute",
+      "name": "@riskihajar/opencode-omniroute-auth",
+      "version": "1.3.29",
+      "desc": "OpenCode authentication plugin for OmniRoute API with /connect command and dynamic model fetching",
+      "url": "https://www.npmjs.com/package/@riskihajar/opencode-omniroute-auth"
+    },
+    {
+      "query": "omniroute",
+      "name": "opencode-omniroute-auth",
+      "version": "1.2.2",
+      "desc": "OpenCode authentication plugin for OmniRoute API with /connect command and dynamic model fetching",
+      "url": "https://www.npmjs.com/package/opencode-omniroute-auth"
+    },
+    {
+      "query": "omniroute",
+      "name": "@omniroute/opencode-plugin",
+      "version": "0.2.3",
+      "desc": "OpenCode plugin for the OmniRoute AI Gateway. Drives dynamic model discovery, /connect auth flow, and multi-instance OmniRoute providers via",
+      "url": "https://www.npmjs.com/package/@omniroute/opencode-plugin"
+    },
+    {
+      "query": "omniroute",
+      "name": "@omniroute/opencode-plugin-v2",
+      "version": "0.1.3",
+      "desc": "OmniRoute OpenCode plugin (v2 Promise API): catalog transform with models, combos, enrichment, and naming.",
+      "url": "https://www.npmjs.com/package/@omniroute/opencode-plugin-v2"
+    },
+    {
+      "query": "requesty ai",
+      "name": "@requesty/ai-sdk",
+      "version": "3.6.7",
+      "desc": "![NPM Version](https://img.shields.io/npm/v/%40requesty%2Fai-sdk) ![NPM Downloads](https://img.shields.io/npm/dm/%40requesty%2Fai-sdk)",
+      "url": "https://www.npmjs.com/package/@requesty/ai-sdk"
+    },
+    {
+      "query": "requesty ai",
+      "name": "requesty-cli",
+      "version": "1.0.1",
+      "desc": "A secure CLI tool to test multiple AI models via Requesty API with enhanced PDF chat capabilities",
+      "url": "https://www.npmjs.com/package/requesty-cli"
+    },
+    {
+      "query": "requesty ai",
+      "name": "@ai-sdk/provider",
+      "version": "4.0.43",
+      "desc": "Provider specification and TypeScript interfaces for the AI SDK.",
+      "url": "https://www.npmjs.com/package/@ai-sdk/provider"
+    },
+    {
+      "query": "requesty ai",
+      "name": "@christiangalsterer/opencode-requesty-plugin",
+      "version": "2.0.0",
+      "desc": "opencode TUI plugin: shows Requesty.ai monthly budget, current spend, and per-model cost distribution in the session sidebar, in the session",
+      "url": "https://www.npmjs.com/package/@christiangalsterer/opencode-requesty-plugin"
+    },
+    {
+      "query": "requesty ai",
+      "name": "pi-requesty-discover",
+      "version": "3.2.3",
+      "desc": "Discover available Requesty models for the Pi Coding Agent",
+      "url": "https://www.npmjs.com/package/pi-requesty-discover"
+    },
+    {
+      "query": "deepai sdk",
+      "name": "magpie-deepaicode",
+      "version": "0.2.9",
+      "desc": "OpenCode provider plugin: DeepAI Code models, direct to the upstream",
+      "url": "https://www.npmjs.com/package/magpie-deepaicode"
+    },
+    {
+      "query": "deepai sdk",
+      "name": "deepai",
+      "version": "1.0.23",
+      "desc": "[![npm version](https://img.shields.io/npm/v/deepai.svg?style=flat-square)](https://www.npmjs.org/package/deepai) [![CodeQL](https://github.",
+      "url": "https://www.npmjs.com/package/deepai"
+    },
+    {
+      "query": "deepai sdk",
+      "name": "dsh-deepai-connector",
+      "version": "0.2.2",
+      "desc": "DeepAI Code 模型接入 DeepSeek Harness：浏览器 OAuth 登录直连上游，不需要安装 DeepAI Code 桌面客户端，也不需要额外的网关进程。",
+      "url": "https://www.npmjs.com/package/dsh-deepai-connector"
+    },
+    {
+      "query": "deepai sdk",
+      "name": "ai",
+      "version": "7.1.20",
+      "desc": "The TypeScript AI library by Vercel. Type-safe text, streaming, structured outputs, tool calling, agents, embeddings, images, audio, and vid",
+      "url": "https://www.npmjs.com/package/ai"
+    },
+    {
+      "query": "deepai sdk",
+      "name": "@ai-sdk/gateway",
+      "version": "4.0.180",
+      "desc": "Vercel AI Gateway provider for the AI SDK — call 100+ models from OpenAI, Anthropic, Google, and more with one API key, fallbacks, and obser",
+      "url": "https://www.npmjs.com/package/@ai-sdk/gateway"
+    },
+    {
+      "query": "apinex",
+      "name": "apinex-cli",
+      "version": "1.0.10",
+      "desc": "AI coding agent for your terminal: inspect code, edit files, and run tests through APInex, with browser sign-in, an interactive TUI, and Uni",
+      "url": "https://www.npmjs.com/package/apinex-cli"
+    },
+    {
+      "query": "apinex",
+      "name": "pi-apinex-provider",
+      "version": "0.2.0",
+      "desc": "APInex provider for oh-my-pi: all 42 catalog models (free and paid) with the native /login API-key flow.",
+      "url": "https://www.npmjs.com/package/pi-apinex-provider"
+    },
+    {
+      "query": "apinex",
+      "name": "savant-code",
+      "version": "0.0.36",
+      "desc": "Multi-Agent AI Coding Assistant with ECHO Protocol",
+      "url": "https://www.npmjs.com/package/savant-code"
+    }
+  ]
+}

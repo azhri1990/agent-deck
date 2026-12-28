@@ -1,0 +1,68 @@
+{
+  "generated": "2026-12-25",
+  "source": "F-Droid search API",
+  "query": "AI assistant",
+  "count": 10,
+  "items": [
+    {
+      "name": "Lumo",
+      "package": "me.proton.android.lumo",
+      "summary": "A private AI assistant by Proton",
+      "url": "https://f-droid.org/packages/me.proton.android.lumo"
+    },
+    {
+      "name": "Relagent",
+      "package": "org.venkado.relagent",
+      "summary": "Trustworthy AI assistant that runs 100% on your hardware",
+      "url": "https://f-droid.org/packages/org.venkado.relagent"
+    },
+    {
+      "name": "Infomaniak Euria",
+      "package": "com.infomaniak.euria",
+      "summary": "Euria, your sovereign AI assistant that respects your privacy and the planet",
+      "url": "https://f-droid.org/packages/com.infomaniak.euria"
+    },
+    {
+      "name": "TeXslate",
+      "package": "de.bgg_home.texslate",
+      "summary": "On-device LaTeX/XeTeX editor: compile & PDF preview offline, no cloud",
+      "url": "https://f-droid.org/packages/de.bgg_home.texslate"
+    },
+    {
+      "name": "Moodiary",
+      "package": "cn.yooss.moodiary",
+      "summary": "Open source mood diary",
+      "url": "https://f-droid.org/packages/cn.yooss.moodiary"
+    },
+    {
+      "name": "Huda",
+      "package": "com.aw.huda",
+      "summary": "Prayer times, Quran, Qibla, Tasbih, Adhkar and more — your Islamic companion",
+      "url": "https://f-droid.org/packages/com.aw.huda"
+    },
+    {
+      "name": "T2DECODE",
+      "package": "org.t2decode.app",
+      "summary": "Offline interactive learning platform for IT, Cybersecurity, and Networking.",
+      "url": "https://f-droid.org/packages/org.t2decode.app"
+    },
+    {
+      "name": "OssWallet",
+      "package": "com.osscabinet.ossWallet",
+      "summary": "Privacy-first, encrypted personal finance manager",
+      "url": "https://f-droid.org/packages/com.osscabinet.ossWallet"
+    },
+    {
+      "name": "PennyWise: SMS Expense Tracker",
+      "package": "com.pennywiseai.tracker",
+      "summary": "Auto-track UPI & bank SMS. Private expense tracker and budget app, no sign-up.",
+      "url": "https://f-droid.org/packages/com.pennywiseai.tracker"
+    },
+    {
+      "name": "Leftovers",
+      "package": "com.leftovers.app",
+      "summary": "Know what's safe to spend today. A private, fast expense tracker with no ads.",
+      "url": "https://f-droid.org/packages/com.leftovers.app"
+    }
+  ]
+}

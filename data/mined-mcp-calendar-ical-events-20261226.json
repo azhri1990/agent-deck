@@ -1,0 +1,21 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server calendar ical events",
+  "count": 2,
+  "items": [
+    {
+      "repo": "PsychQuant/che-ical-mcp",
+      "stars": 48,
+      "desc": "macOS Calendar & Reminders MCP server (29 tools) — native Swift EventKit for Claude Desktop & Code. Events + reminders CRUD, recurring, batch ops, conflict & du",
+      "url": "https://github.com/PsychQuant/che-ical-mcp",
+      "updated": "2026-12-05"
+    },
+    {
+      "repo": "afwlehmann/mcp-khal",
+      "stars": 0,
+      "desc": "MCP server for reading and creating events in khal calendars",
+      "url": "https://github.com/afwlehmann/mcp-khal",
+      "updated": "2026-11-07"
+    }
+  ]
+}

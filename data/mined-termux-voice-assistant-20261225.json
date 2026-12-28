@@ -1,0 +1,62 @@
+{
+  "generated": "2026-12-25",
+  "count": 8,
+  "items": [
+    {
+      "repo": "sparesparrow/android-assistant",
+      "stars": 1,
+      "desc": "Natural-language control of a rooted Android phone from Claude Code in Termux/PRoot: MCP server, AI-app agents, Tasker tooling, voice pipeli",
+      "url": "https://github.com/sparesparrow/android-assistant",
+      "updated": "2026-12-17"
+    },
+    {
+      "repo": "rajkotpodman/ai-voice-assistant",
+      "stars": 0,
+      "desc": "Windows 10/11 x64 AI Voice Assistant & PC Robot (Tauri 2 + Rust pc_robot + Pipecat + Offline Fallback + Termux Android Bridge)",
+      "url": "https://github.com/rajkotpodman/ai-voice-assistant",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "AnkitSETH9830/JARVIS_AI_WHATSAPP",
+      "stars": 0,
+      "desc": "Always-on Go WhatsApp AI assistant & media automation bot (Android/Termux): 60-command HDFC-style dropdown, hidden anti-delete & view-once c",
+      "url": "https://github.com/AnkitSETH9830/JARVIS_AI_WHATSAPP",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "ItzPhantomm/FluentFlow",
+      "stars": 7,
+      "desc": "Open-source Android AI voice dictation (Wispr Flow alternative) & Flow assistant: live voice-reactive pill, Termux Voice Keyboard, Accessibi",
+      "url": "https://github.com/ItzPhantomm/FluentFlow",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "Anon4You/AndroMate",
+      "stars": 36,
+      "desc": "A voice-controlled AI assistant for Termux on Android, with support for Ollama, OpenAI, OpenRouter and OpenGateway.",
+      "url": "https://github.com/Anon4You/AndroMate",
+      "updated": "2026-12-05"
+    },
+    {
+      "repo": "Alexey96may/mobile-ai-studio",
+      "stars": 0,
+      "desc": "Offline Local Voice & Text AI Assistant for Android (Termux). Want to contribute? Just send pull requests or issues.",
+      "url": "https://github.com/Alexey96may/mobile-ai-studio",
+      "updated": "2026-12-17"
+    },
+    {
+      "repo": "rykeyjohnson-creator/Aisha",
+      "stars": 0,
+      "desc": "Aisha — Android AI coding environment: code editor, AI chat with Claude Code, Antigravity, OpenCode, Codex and DeepSeek, Git, Linux terminal",
+      "url": "https://github.com/rykeyjohnson-creator/Aisha",
+      "updated": "2026-12-20"
+    },
+    {
+      "repo": "ankitkumarmishra006-hue/local-ai-personal-assistant",
+      "stars": 0,
+      "desc": "Local AI personal assistant for Android Termux and desktop: Ollama chat, Whisper voice, WhatsApp Cloud API, device tools, and web UI.",
+      "url": "https://github.com/ankitkumarmishra006-hue/local-ai-personal-assistant",
+      "updated": "2026-12-09"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "llm proxy server open source",
+  "count": 8,
+  "items": [
+    {
+      "repo": "buildwithabid/mcpgate",
+      "stars": 2,
+      "desc": "Open-source MCP gateway — reverse proxy for Model Context Protocol servers with auth, rate limiting, access control, and observability",
+      "url": "https://github.com/buildwithabid/mcpgate",
+      "updated": "2026-12-05"
+    },
+    {
+      "repo": "local-llm-net/awesome-local-llm-servers",
+      "stars": 0,
+      "desc": "Curated list of open source local LLM servers, desktop apps and proxies with OpenAI-, Anthropic- and Ollama-compatible APIs.",
+      "url": "https://github.com/local-llm-net/awesome-local-llm-servers",
+      "updated": "2026-12-21"
+    },
+    {
+      "repo": "NadeemAhmad3/unified-llm-proxy-server",
+      "stars": 0,
+      "desc": "Universal Open Source AI Gateway & Unified LLM Proxy Server for 100+ Model Providers.",
+      "url": "https://github.com/NadeemAhmad3/unified-llm-proxy-server",
+      "updated": "2026-08-26"
+    },
+    {
+      "repo": "alphasecio/agentgateway",
+      "stars": 0,
+      "desc": "One-click Railway template for agentgateway, the open-source proxy for AI agents and MCP servers.",
+      "url": "https://github.com/alphasecio/agentgateway",
+      "updated": "2026-12-20"
+    },
+    {
+      "repo": "proxyma-ai/proxyma-community",
+      "stars": 0,
+      "desc": "Free, open-source AI assistant for your own documents. Hybrid search and an agent over your folders, wikis, tickets, repositories and mail, ",
+      "url": "https://github.com/proxyma-ai/proxyma-community",
+      "updated": "2026-11-12"
+    },
+    {
+      "repo": "api-evangelist/litellm",
+      "stars": 0,
+      "desc": "LiteLLM — independent third-party profile of a public API surface, by API Evangelist. LiteLLM is an open-source Python SDK and proxy server ",
+      "url": "https://github.com/api-evangelist/litellm",
+      "updated": "2026-10-30"
+    },
+    {
+      "repo": "api-evangelist/agentgateway",
+      "stars": 0,
+      "desc": "AgentGateway — independent third-party profile of a public API surface, by API Evangelist. AgentGateway is an open-source, AI-native proxy a",
+      "url": "https://github.com/api-evangelist/agentgateway",
+      "updated": "2026-11-02"
+    },
+    {
+      "repo": "aws-samples/sample-tokenlens",
+      "stars": 0,
+      "desc": "TokenLens is an open-source, local tool that shrinks large context such as logs, JSON, code, diffs and tool outputs before it reaches an LLM",
+      "url": "https://github.com/aws-samples/sample-tokenlens",
+      "updated": "2026-10-27"
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "generated": "20261228",
+  "query": "github-backup",
+  "count": 29,
+  "items": [
+    {
+      "repo": "azhri1990/Acode",
+      "stars": 0,
+      "desc": "Acode - powerful text/code editor for android",
+      "url": "https://github.com/azhri1990/Acode",
+      "updated": "2026-10-22T02:44:05Z"
+    },
+    {
+      "repo": "azhri1990/acode-ai-agent",
+      "stars": 0,
+      "desc": "Ai agent plugin based on pi for Acode",
+      "url": "https://github.com/azhri1990/acode-ai-agent",
+      "updated": "2026-10-22T09:31:12Z"
+    },
+    {
+      "repo": "azhri1990/acode-opencode",
+      "stars": 0,
+      "desc": "",
+      "url": "https://github.com/azhri1990/acode-opencode",
+      "updated": "2026-10-22T07:24:56Z"
+    },
+    {
+      "repo": "azhri1990/ACODE_ROUTE",
+      "stars": 0,
+      "desc": "",
+      "url": "https://github.com/azhri1990/ACODE_ROUTE",
+      "updated": "2026-10-22T06:47:42Z"
+    },
+    {
+      "repo": "azhri1990/anything-llm",
+      "stars": 0,
+      "desc": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience ",
+      "url": "https://github.com/azhri1990/anything-llm",
+      "updated": "2026-10-15T04:07:46Z"
+    },
+    {
+      "repo": "azhri1990/jarvis-app-flutter",
+      "stars": 0,
+      "desc": "Jarvis Mobile is an AI-powered assistant that helps you manage tasks, automate routines, and stay productive on the go. With voice commands, smart reminders, and real-time data access, it streamlines your daily life. Control smart devices, set reminders, send messages, and get AI-driven insights\u2014all in one intelligent app.",
+      "url": "https://github.com/azhri1990/jarvis-app-flutter",
+      "updated": "2026-09-28T22:24:06Z"
+    },
+    {
+      "repo": "azhri1990/jarvis-boot",
+      "stars": 0,
+      "desc": "",
+      "url": "https://github.com/azhri1990/jarvis-boot",
+      "updated": "2026-09-28T22:21:47Z"
+    },
+    {
+      "repo": "azhri1990/JARVIS-gateway",
+      "stars": 0,
+      "desc": "",
+      "url": "https://github.com/azhri1990/JARVIS-gateway",
+      "updated": "2026-09-27T12:11:10Z"
+    },
+    {
+      "repo": "azhri1990/jarvis-gateway-node",
+      "stars": 0,
+      "desc": "",
+      "url": "https://github.com/azhri1990/jarvis-gateway-node",
+      "updated": "2026-09-28T22:24:01Z"
+    },
+    {
+      "repo": "azhri1990/jarvis-mega-repo",
+      "stars": 0,
+      "desc": "",
+      "url": "https://github.com/azhri1990/jarvis-mega-repo",
+      "updated": "2026-10-10T00:04:43Z"
+    },
+    {
+      "repo": "azhri1990/jarvis-monorepo",
+      "stars": 0,
+      "desc": "Unified JARVIS AI assistant - combining mobile app, gateway, orchestrator, and skill system",
+      "url": "https://github.com/azhri1990/jarvis-monorepo",
+      "updated": "2026-10-17T05:15:53Z"
+    },
+    {
+      "repo": "azhri1990/jarvis-plugins",
+      "stars": 0,
+      "desc": "",
+      "url": "https://github.com/azhri1990/jarvis-plugins",
+      "updated": "2026-09-28T22:21:44Z"
+    },
+    {
+      "repo": "azhri1990/jarvis-roadmap",
+      "stars": 0,
+      "desc": "",
+      "url": "https://github.com/azhri1990/jarvis-roadmap",
+      "updated": "2026-09-28T22:21:46Z"
+    },
+    {
+      "repo": "azhri1990/jarvis-scripts",
+      "stars": 0,
+      "desc": "",
+      "url": "https://github.com/azhri1990/jarvis-scripts",
+      "updated": "2026-09-27T12:56:38Z"
+    },
+    {
+      "repo": "azhri1990/jarvis-unified",
+      "stars": 0,
+      "desc": "",
+      "url": "https://github.com/azhri1990/jarvis-unified",
+      "updated": "2026-09-27T12:56:34Z"
+    },
+    {
+      "repo": "azhri1990/llama-cpp-config",
+      "stars": 0,
+      "desc": "",
+      "url": "https://github.com/azhri1990/llama-cpp-config",
+      "updated": "2026-09-27T12:56:57Z"
+    },
+    {
+      "repo": "azhri1990/my-automator",
+      "stars": 0,
+      "desc": "",
+      "url": "https://github.com/azhri1990/my-automator",
+      "updated": "2026-09-27T12:56:40Z"
+    },
+    {
+      "repo": "azhri1990/NAS-EXTRA",
+      "stars": 0,
+      "desc": "",
+      "url": "https://github.com/azhri1990/NAS-EXTRA",
+      "updated": "2026-09-28T22:21:48Z"
+    },
+    {
+      "repo": "azhri1990/NAS-GET",
+      "stars": 0,
+      "desc": "",
+      "url": "https://github.com/azhri1990/NAS-GET",
+      "updated": "2026-08-26T05:51:48Z"
+    },
+    {
+      "repo": "azhri1990/NAS-HARNESS",
+      "stars": 0,
+      "desc": "",
+      "url": "https://github.com/azhri1990/NAS-HARNESS",
+      "updated": "2026-09-27T11:34:59Z"
+    },
+    {
+      "repo": "azhri1990/NAS-LAPIS",
+      "stars": 0,
+      "desc": "",
+      "url": "https://github.com/azhri1990/NAS-LAPIS",
+      "updated": "2026-09-27T12:57:16Z"
+    },
+    {
+      "repo": "azhri1990/NAS-ROUTE",
+      "stars": 0,
+      "desc": "",
+      "url": "https://github.com/azhri1990/NAS-ROUTE",
+      "updated": "2026-09-28T22:24:01Z"
+    },
+    {
+      "repo": "azhri1990/NAS-SCRAPLING",
+      "stars": 0,
+      "desc": "",
+      "url": "https://github.com/azhri1990/NAS-SCRAPLING",
+      "updated": "2026-09-27T12:57:22Z"
+    },
+    {
+      "repo": "azhri1990/NAS-SKILLZ",
+      "stars": 0,
+      "desc": "",
+      "url": "https://github.com/azhri1990/NAS-SKILLZ",
+      "updated": "2026-09-27T12:57:19Z"
+    },
+    {
+      "repo": "azhri1990/OmniRoute",
+      "stars": 0,
+      "desc": "Never stop coding. Free MIT AI gateway: one endpoint, 340 providers (90+ free), 1200+ models \u2014 Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Cursor, OpenCode, Cline & Copilot. Quota-aware auto-fallback, RTK+Caveman compression saves 15-95% tokens, MCP/A2A, Desktop/PWA. Built by 450+ contributors",
+      "url": "https://github.com/azhri1990/OmniRoute",
+      "updated": "2026-10-21T18:28:54Z"
+    },
+    {
+      "repo": "azhri1990/omniroute-config",
+      "stars": 0,
+      "desc": "",
+      "url": "https://github.com/azhri1990/omniroute-config",
+      "updated": "2026-09-27T12:56:59Z"
+    },
+    {
+      "repo": "azhri1990/PocketStrike-AI",
+      "stars": 1,
+      "desc": "",
+      "url": "https://github.com/azhri1990/PocketStrike-AI",
+      "updated": "2026-11-17T18:04:12Z"
+    },
+    {
+      "repo": "azhri1990/project-genesis",
+      "stars": 0,
+      "desc": "",
+      "url": "https://github.com/azhri1990/project-genesis",
+      "updated": "2026-09-27T12:56:32Z"
+    },
+    {
+      "repo": "azhri1990/PROJECT-NAS",
+      "stars": 0,
+      "desc": "Operating system for life and work",
+      "url": "https://github.com/azhri1990/PROJECT-NAS",
+      "updated": "2026-10-15T17:37:10Z"
+    }
+  ]
+}

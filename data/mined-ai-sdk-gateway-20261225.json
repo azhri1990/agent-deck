@@ -1,0 +1,21 @@
+{
+  "generated": "2026-12-25",
+  "query": "ai sdk provider gateway open source",
+  "count": 2,
+  "items": [
+    {
+      "repo": "oomol-lab/open-connector",
+      "stars": 6454,
+      "desc": "Open-source auth gateway connecting 1700+ SaaS providers to AI agents through SDK, CLI, MCP, HTTP, and OpenAPI.",
+      "url": "https://github.com/oomol-lab/open-connector",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "vexus-debug/open-connector",
+      "stars": 0,
+      "desc": "Open-source auth gateway connecting 1700+ SaaS providers to AI agents through SDK, CLI, MCP, HTTP, and OpenAPI.",
+      "url": "https://github.com/vexus-debug/open-connector",
+      "updated": "2026-12-21"
+    }
+  ]
+}

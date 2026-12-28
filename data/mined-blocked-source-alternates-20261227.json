@@ -1,0 +1,696 @@
+{
+  "mine": "mined-blocked-source-alternates-20261227",
+  "mined_at": "2026-12-27T11:16:06Z",
+  "origin": "alternate-source lookup (websearch/webfetch/curl/wayback/cdx) for blocked chat links",
+  "note": "Attempts to resolve blocked/dead chat links via alternate sources. No secrets.",
+  "items": [
+    {
+      "original_url": "https://neo4j.com/blog/developer/jarvis-agent-neo4j-auradb-vertex-ai/",
+      "status": "dead_404",
+      "checks": [
+        {
+          "method": "webfetch",
+          "result": "404"
+        },
+        {
+          "method": "wayback_cdx",
+          "result": "no captures"
+        },
+        {
+          "method": "google_webcache",
+          "result": "not real cache (Google Search page)"
+        },
+        {
+          "method": "neo4j_blog_archive_path",
+          "result": "HTTP 000/unsupported host"
+        },
+        {
+          "method": "archive.ph",
+          "result": "200 but interstitial page only (no article content)"
+        },
+        {
+          "method": "neo4j post-sitemap.xml grep jarvis",
+          "result": "no jarvis slug found"
+        },
+        {
+          "method": "commoncrawl index",
+          "result": "504 gateway timeout"
+        },
+        {
+          "method": "archive.today",
+          "result": "301 redirect to archive.ph (interstitial only)"
+        }
+      ],
+      "alternates": [
+        {
+          "url": "https://neo4j.com/blog/developer/build-ai-agents-that-make-better-decisions-on-gcp-with-neo4j",
+          "note": "related Neo4j+GCP agent post (web search)"
+        },
+        {
+          "url": "https://neo4j.com/blog/developer/ai-agents-gen-ai-toolbox",
+          "note": "Neo4j MCP toolbox/agents post"
+        },
+        {
+          "url": "https://neo4j.com/blog/developer/genkitx-neo4j-the-neo4j-plugin-for-google-genkit",
+          "note": "Neo4j Genkit plugin post (current developer blog listing)"
+        }
+      ],
+      "web_git_findings": [
+        {
+          "source": "https://github.com/neo4j-product-examples/knowledge-graph-agent",
+          "finding": "Neo4j agent examples exist (contract-review, Aura Agents)."
+        },
+        {
+          "source": "https://github.com/jwalsh/neo4j-google-ai-workshop-2026",
+          "finding": "Neo4j+Google AI workshop has Aura/Vertex agent labs (alternate relevant material)."
+        }
+      ],
+      "solution": "Original post unrecoverable (404/no archive). Use related Neo4j Aura/Vertex agent posts and workshop repos as substitute evidence."
+    },
+    {
+      "original_url": "https://openalternative.co/alternatives/jarvis",
+      "status": "blocked_403",
+      "checks": [
+        {
+          "method": "webfetch",
+          "result": "403"
+        },
+        {
+          "method": "curl_browser_ua",
+          "result": "403"
+        },
+        {
+          "method": "wayback_cdx",
+          "result": "no captures"
+        },
+        {
+          "method": "websearch",
+          "result": "page exists; metadata extracted from search snippets"
+        },
+        {
+          "method": "github_search+api",
+          "result": "resolved to akshayaggarwal99/jarvis-ai-assistant (693 stars, MIT)"
+        },
+        {
+          "method": "r.jina.ai mirror",
+          "result": "200 - full page content recovered (8 alternatives listed)"
+        }
+      ],
+      "extracted": {
+        "name": "Jarvis (openalternative listing)",
+        "description": "Free, open-source macOS voice assistant that transcribes speech, applies AI transformations, and controls apps hands-free. No subscription, no training required.",
+        "stars_reported": "687",
+        "category": "Voice Dictation / AI assistant",
+        "source": "openalternative.co web search snippets"
+      },
+      "alternates": [
+        {
+          "url": "https://openalternative.co/jarvis",
+          "note": "product page (also 403 direct fetch likely)"
+        },
+        {
+          "url": "https://openalternative.co/compare/jarvis/vs/voiceink",
+          "note": "comparison page"
+        },
+        {
+          "url": "https://openalternative.co/compare/jarvis/vs/openwispr",
+          "note": "comparison page"
+        }
+      ],
+      "resolved_repo": {
+        "full_name": "akshayaggarwal99/jarvis-ai-assistant",
+        "html_url": "https://github.com/akshayaggarwal99/jarvis-ai-assistant",
+        "description": "Jarvis AI Assistant - Voice-powered AI assistant for Mac",
+        "stargazers_count": 693,
+        "forks_count": 122,
+        "language": "TypeScript",
+        "topics": [
+          "ai",
+          "assistant",
+          "dictation",
+          "ironman",
+          "ironman-mode",
+          "jarvis",
+          "jarvis-ai",
+          "jarvisai",
+          "mac",
+          "voice"
+        ],
+        "homepage": "https://jarvis.ceo",
+        "license": "MIT",
+        "updated_at": "2026-12-26T16:26:35Z"
+      },
+      "resolution": "Resolved via r.jina.ai mirror + GitHub API (repo identified).",
+      "mirror_mined": "data/mined-openalternative-jarvis-alternatives-20261227.json"
+    },
+    {
+      "issue": "facebook_41_share_urls",
+      "status": "login_gated",
+      "checks": [
+        {
+          "method": "curl www/m.facebook.com/mbasic.facebook.com",
+          "result": "200 but \"Content not found / Log in or sign up to view\" (no public content)"
+        },
+        {
+          "method": "r.jina.ai mirror on sampled share URLs",
+          "result": "4 resolved titles out of 54 attempted; rest login-gated/captcha/generic Facebook. All remaining share URLs sampled."
+        }
+      ],
+      "note": "No public mirror/oembed content without login/cookies. Needs user-provided logged-in export.",
+      "jina_sample_results": [
+        {
+          "input_url": "https://www.facebook.com/share/14o31TNXFcb/",
+          "title": "CPGuard:-- Open-source,... - National Cyber Security Services",
+          "final_url": "https://www.facebook.com/100064363464944/posts/1500675462087888/?rdid=h9S0ooIiHqezwREW&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F14o31TNXFcb%2F#",
+          "warning": "This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.",
+          "ok": true
+        },
+        {
+          "input_url": "https://www.facebook.com/share/14QCnB3jMte/",
+          "title": "Log in or sign up to view",
+          "final_url": "",
+          "warning": "",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/r/1PoCmMoGqf/",
+          "title": "Log in or sign up to view",
+          "final_url": "",
+          "warning": "",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/v/16Q47GDhnV/",
+          "title": "Log in or sign up to view",
+          "final_url": "",
+          "warning": "",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/r/1D2htawS43/",
+          "title": "Log in or sign up to view",
+          "final_url": "",
+          "warning": "",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/1EzJw5Vb2B/",
+          "title": "Log in or sign up to view",
+          "final_url": "",
+          "warning": "",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/1C2N4dswZo/",
+          "title": "Log in or sign up to view",
+          "final_url": "",
+          "warning": "",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/17rpM6s1K2/",
+          "title": "Log in or sign up to view",
+          "final_url": "",
+          "warning": "",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/1KtVLtC1Du/",
+          "title": "Log in or sign up to view",
+          "final_url": "",
+          "warning": "",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/16j7QxbgoT/",
+          "title": "Log in or sign up to view",
+          "final_url": "",
+          "warning": "",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/1BseYKTefM/",
+          "title": "Log in or sign up to view",
+          "final_url": "",
+          "warning": "",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/p/18AXgu88jb/",
+          "title": "Log in or sign up to view",
+          "final_url": "",
+          "warning": "",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/p/17PaaTW5eE/",
+          "title": "Log in or sign up to view",
+          "final_url": "",
+          "warning": "",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/p/1CC3pFMHXW/",
+          "title": "Log in or sign up to view",
+          "final_url": "",
+          "warning": "",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/v/1AnVKH2JEd/",
+          "title": "Log in or sign up to view",
+          "final_url": "",
+          "warning": "",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/1BsqBGYfTT/",
+          "title": "🚨 How does a SOC Analyst... - Axximum Infosolutions PVT LTD",
+          "final_url": "https://www.facebook.com/100064180533201/posts/1492690106213660/?rdid=wBn2d2M3KVQZP1WW&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1BsqBGYfTT%2F#",
+          "warning": "This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.",
+          "ok": true
+        },
+        {
+          "input_url": "https://www.facebook.com/share/1F9uBnfcCp/",
+          "title": "☁️ AWS Master Notes 💻🚀 Master **Amazon... - IT- HUB-Official",
+          "final_url": "https://www.facebook.com/61580204671845/posts/122169195429006822/?rdid=U503QSZYAK2UmDvC&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1F9uBnfcCp%2F#",
+          "warning": "This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.",
+          "ok": true
+        },
+        {
+          "input_url": "https://www.facebook.com/share/1cESX2muWU/",
+          "title": "🔎 AMASS vs SUBFINDER —... - Axximum Infosolutions PVT LTD",
+          "final_url": "https://www.facebook.com/100064180533201/posts/1490955399720464/?rdid=SBeiJKw3WRpIv7nu&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1cESX2muWU%2F#",
+          "warning": "This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.",
+          "ok": true
+        },
+        {
+          "input_url": "https://www.facebook.com/share/p/19K8GYdrjK/",
+          "title": "Log into Facebook",
+          "final_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fstory.php%3Fstory_fbid%3D10239461492862744%26id%3D1450784508%26post_id%3D1450784508_10239461492862744%26rdid%3D1eejgYxO0mvVip1r%26share_url%3Dhttps%253A%252F%252Fwww.facebook.com%252Fshare%252Fp%252F19K8GYdrjK%252F&rdid=1eejgYxO0m",
+          "warning": "",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/p/19c967cusj/",
+          "title": "Log into Facebook",
+          "final_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fstory.php%3Fstory_fbid%3D10239466537508857%26id%3D1450784508%26post_id%3D1450784508_10239466537508857%26rdid%3DCIyE6zIIvqJIIJ3m%26share_url%3Dhttps%253A%252F%252Fwww.facebook.com%252Fshare%252Fp%252F19c967cusj%252F&rdid=CIyE6zIIvq",
+          "warning": "",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/p/1BsaaWF4kq/",
+          "title": "Log into Facebook",
+          "final_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fstory.php%3Fstory_fbid%3D1690132899784004%26id%3D100063619296440%26post_id%3D100063619296440_1690132899784004%26rdid%3DMgxMF3xcsauxoiR2%26share_url%3Dhttps%253A%252F%252Fwww.facebook.com%252Fshare%252Fp%252F1BsaaWF4kq%252F&rdid=Mg",
+          "warning": "",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/p/1CPW8r7ba5/",
+          "title": "Log into Facebook",
+          "final_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fstory.php%3Fstory_fbid%3D122319728804195962%26id%3D61555878878203%26post_id%3D61555878878203_122319728804195962%26rdid%3Dza0VVaBjCmAtq1Yf%26share_url%3Dhttps%253A%252F%252Fwww.facebook.com%252Fshare%252Fp%252F1CPW8r7ba5%252F&rdid=",
+          "warning": "",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/p/1CSDCEyrKM/",
+          "title": "Log into Facebook",
+          "final_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fstory.php%3Fstory_fbid%3D10239440128408646%26id%3D1450784508%26post_id%3D1450784508_10239440128408646%26rdid%3DxnrVEC03aa2WFFaI%26share_url%3Dhttps%253A%252F%252Fwww.facebook.com%252Fshare%252Fp%252F1CSDCEyrKM%252F&rdid=xnrVEC03aa",
+          "warning": "",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/1AnVKH2JEd/",
+          "title": "Log in or sign up to view",
+          "final_url": "",
+          "warning": "",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/p/1D4rKPSD4t/",
+          "title": "Log into Facebook",
+          "final_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fstory.php%3Fstory_fbid%3D10239467697497856%26id%3D1450784508%26post_id%3D1450784508_10239467697497856%26rdid%3Ds6pBkw3dG6ej4tXd%26share_url%3Dhttps%253A%252F%252Fwww.facebook.com%252Fshare%252Fp%252F1D4rKPSD4t%252F&rdid=s6pBkw3dG6",
+          "warning": "",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/p/1Df84D9hD8/",
+          "title": "Log into Facebook",
+          "final_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fstory.php%3Fstory_fbid%3D28995352033382956%26id%3D100000046321252%26post_id%3D100000046321252_28995352033382956%26rdid%3DcyTMLDSpwbstRqRL%26share_url%3Dhttps%253A%252F%252Fwww.facebook.com%252Fshare%252Fp%252F1Df84D9hD8%252F&rdid=",
+          "warning": "",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/p/1ES6Xw4G7H/",
+          "title": "Log into Facebook",
+          "final_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fstory.php%3Fstory_fbid%3D10164566445195053%26id%3D843370052%26post_id%3D843370052_10164566445195053%26rdid%3DCwAdB6fphb83pF9q%26share_url%3Dhttps%253A%252F%252Fwww.facebook.com%252Fshare%252Fp%252F1ES6Xw4G7H%252F&rdid=CwAdB6fphb83",
+          "warning": "",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/p/1Q7mqQAkY7/",
+          "title": "Log into Facebook",
+          "final_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fstory.php%3Fstory_fbid%3D2105114810064250%26id%3D100016972548063%26rdid%3DrTeVkPOJvfo1zgCl%26share_url%3Dhttps%253A%252F%252Fwww.facebook.com%252Fshare%252Fp%252F1Q7mqQAkY7%252F&rdid=rTeVkPOJvfo1zgCl",
+          "warning": "",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/r/18Q6hu3g2q/",
+          "title": "Facebook",
+          "final_url": "https://www.facebook.com/reel/2331697167572088/?rdid=s7lX8fkY3IIHxaEK&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fr%2F18Q6hu3g2q%2F#",
+          "warning": "This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/r/19U7fvyZJc/",
+          "title": "Facebook",
+          "final_url": "https://www.facebook.com/reel/915587268289330?s=yWDuG2&fs=e&rdid=hJMf0cSz2hrfLU9n&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fr%2F19U7fvyZJc%2F#",
+          "warning": "This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/r/1BXMnLcWPy/",
+          "title": "Facebook",
+          "final_url": "https://www.facebook.com/reel/2153358498897411/?rdid=JzlAVEIIy8jk4ctJ&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fr%2F1BXMnLcWPy%2F#",
+          "warning": "This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/r/1Bp6ARkf27/",
+          "title": "Facebook",
+          "final_url": "https://www.facebook.com/reel/2370056373526234/?rdid=HTSYjSmmTkxEVys2&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fr%2F1Bp6ARkf27%2F#",
+          "warning": "This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/r/1BqSfSvd7d/",
+          "title": "Facebook",
+          "final_url": "https://www.facebook.com/reel/4668705066707479?s=yWDuG2&fs=e&rdid=E7Cg71VgiDMB1bvQ&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fr%2F1BqSfSvd7d%2F#",
+          "warning": "This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/r/1C8wdGHygb/",
+          "title": "Facebook",
+          "final_url": "https://www.facebook.com/reel/2038044283769424?s=yWDuG2&fs=e&rdid=gttTWqyNWeeW6kky&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fr%2F1C8wdGHygb%2F#",
+          "warning": "This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/r/1CAp6Jtddv/",
+          "title": "Facebook",
+          "final_url": "https://www.facebook.com/reel/1789025172094325?s=yWDuG2&fs=e&rdid=voLWV2vFrOd666pz&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fr%2F1CAp6Jtddv%2F#",
+          "warning": "This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/r/1CGh5p7XHk/",
+          "title": "Facebook",
+          "final_url": "https://www.facebook.com/reel/1689068409042654/?rdid=FnHxhRwDWrXpnkQr&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fr%2F1CGh5p7XHk%2F#",
+          "warning": "This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/r/1D8zAAoTw4/",
+          "title": "Facebook",
+          "final_url": "https://www.facebook.com/reel/922950883772835/?rdid=vb0050tcyx0Yt4dI&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fr%2F1D8zAAoTw4%2F#",
+          "warning": "This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/r/1DUmsFJwDh/",
+          "title": "Facebook",
+          "final_url": "https://www.facebook.com/reel/1615449426753130/?rdid=8P5tnIrZmw9RM63m&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fr%2F1DUmsFJwDh%2F#",
+          "warning": "This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/r/1ETu9Cezr2/",
+          "title": "Facebook",
+          "final_url": "https://www.facebook.com/reel/1652152833225057?s=yWDuG2&fs=e&rdid=hapfig43oBWoudkP&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fr%2F1ETu9Cezr2%2F#",
+          "warning": "This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/r/1F3erVWe1E/",
+          "title": "Facebook",
+          "final_url": "https://www.facebook.com/reel/1391826886452559/?rdid=DPTlnRGUPeV3f2gu&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fr%2F1F3erVWe1E%2F#",
+          "warning": "This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/r/1F6a56uEg1/",
+          "title": "Facebook",
+          "final_url": "https://www.facebook.com/reel/1408710314733638?s=yWDuG2&fs=e&rdid=Ww1MJvhuZnH7A7kI&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fr%2F1F6a56uEg1%2F#",
+          "warning": "This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/r/1GKt2sk6D4/",
+          "title": "Facebook",
+          "final_url": "https://www.facebook.com/reel/1388149913432443/?rdid=yD3k0Fnq1n734bjD&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fr%2F1GKt2sk6D4%2F#",
+          "warning": "This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/r/1GVzAauUbE/",
+          "title": "Facebook",
+          "final_url": "https://www.facebook.com/reel/2129085031368757?s=yWDuG2&fs=e&rdid=H8viAzdN6SCF8HgL&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fr%2F1GVzAauUbE%2F#",
+          "warning": "This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/r/1HmcyR1gkc/",
+          "title": "Facebook",
+          "final_url": "https://www.facebook.com/reel/3986100931692512?s=yWDuG2&fs=e&rdid=8ZXKryM1UzJlngAd&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fr%2F1HmcyR1gkc%2F#",
+          "warning": "This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/r/1KnVGmisWz/",
+          "title": "Facebook",
+          "final_url": "https://www.facebook.com/reel/2830354864013994/?rdid=Nir6I78RaIqCKo7F&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fr%2F1KnVGmisWz%2F#",
+          "warning": "This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/r/1LejuWRkC2/",
+          "title": "Facebook",
+          "final_url": "https://www.facebook.com/reel/943503995483108?s=yWDuG2&fs=e&rdid=gsDLz4vstNwXR6K3&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fr%2F1LejuWRkC2%2F#",
+          "warning": "This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/r/1cujEympne/",
+          "title": "Facebook",
+          "final_url": "https://www.facebook.com/reel/1486283642769571/?rdid=EWmzLFJZZCz9hed1&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fr%2F1cujEympne%2F#",
+          "warning": "This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/r/1dJLmhkYRE/",
+          "title": "Facebook",
+          "final_url": "https://www.facebook.com/reel/908844438276676?s=yWDuG2&fs=e&rdid=eQULA5EKraikH9gy&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fr%2F1dJLmhkYRE%2F#",
+          "warning": "This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/v/19Hog7d4ih/",
+          "title": "Facebook",
+          "final_url": "https://www.facebook.com/reel/1747545463247525/?rdid=D30Pn9xEdcCr8gU8&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fv%2F19Hog7d4ih%2F#",
+          "warning": "This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/v/19V6e7uFuw/",
+          "title": "Facebook",
+          "final_url": "https://www.facebook.com/reel/1793865165302896/?rdid=tGzwrKiyFGD33ea7&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fv%2F19V6e7uFuw%2F#",
+          "warning": "This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/v/1CABwPuZcx/",
+          "title": "Facebook",
+          "final_url": "https://www.facebook.com/reel/1737442740902015/?rdid=aBwesMOahlLwLcxW&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fv%2F1CABwPuZcx%2F#",
+          "warning": "This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/v/1ELtb27Jjq/",
+          "title": "Facebook",
+          "final_url": "https://www.facebook.com/reel/4300842246892766/?rdid=njDJtUQXzDTad2yz&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fv%2F1ELtb27Jjq%2F#",
+          "warning": "This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/v/1EtTeKJRPr/",
+          "title": "Facebook",
+          "final_url": "https://www.facebook.com/reel/1764268031389316/?rdid=Hh6T5rZdZKRSfxVv&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fv%2F1EtTeKJRPr%2F#",
+          "warning": "This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.",
+          "ok": false
+        },
+        {
+          "input_url": "https://www.facebook.com/share/v/1GSMwdTg2v/",
+          "title": "Facebook",
+          "final_url": "https://www.facebook.com/reel/1637386477983150/?rdid=hJdoic151DUW7yhd&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fv%2F1GSMwdTg2v%2F#",
+          "warning": "This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.",
+          "ok": false
+        }
+      ],
+      "partial_recovery": [
+        {
+          "input_url": "https://www.facebook.com/share/14o31TNXFcb/",
+          "title": "CPGuard:-- Open-source,... - National Cyber Security Services",
+          "final_url": "https://www.facebook.com/100064363464944/posts/1500675462087888/?rdid=h9S0ooIiHqezwREW&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F14o31TNXFcb%2F#",
+          "warning": "This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.",
+          "ok": true
+        },
+        {
+          "input_url": "https://www.facebook.com/share/1BsqBGYfTT/",
+          "title": "🚨 How does a SOC Analyst... - Axximum Infosolutions PVT LTD",
+          "final_url": "https://www.facebook.com/100064180533201/posts/1492690106213660/?rdid=wBn2d2M3KVQZP1WW&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1BsqBGYfTT%2F#",
+          "warning": "This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.",
+          "ok": true
+        },
+        {
+          "input_url": "https://www.facebook.com/share/1F9uBnfcCp/",
+          "title": "☁️ AWS Master Notes 💻🚀 Master **Amazon... - IT- HUB-Official",
+          "final_url": "https://www.facebook.com/61580204671845/posts/122169195429006822/?rdid=U503QSZYAK2UmDvC&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1F9uBnfcCp%2F#",
+          "warning": "This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.",
+          "ok": true
+        },
+        {
+          "input_url": "https://www.facebook.com/share/1cESX2muWU/",
+          "title": "🔎 AMASS vs SUBFINDER —... - Axximum Infosolutions PVT LTD",
+          "final_url": "https://www.facebook.com/100064180533201/posts/1490955399720464/?rdid=SBeiJKw3WRpIv7nu&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1cESX2muWU%2F#",
+          "warning": "This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.",
+          "ok": true
+        }
+      ],
+      "web_git_findings": [
+        {
+          "source": "https://r.jina.ai mirror",
+          "finding": "some titles recoverable; most redirect to login/captcha."
+        },
+        {
+          "source": "https://fbsave.io/blog/download-facebook-videos-without-signup",
+          "finding": "public video links may be downloadable without login; share links often need canonical URL resolution."
+        },
+        {
+          "source": "https://shareglint.com/en/tools/facebook-sharing-debugger",
+          "finding": "public OG metadata may be fetchable for public pages only."
+        }
+      ],
+      "solution": "For login-gated shares, need user browser-exported HTML/cookies or manual copy. Public resolver can only recover some titles/OG."
+    },
+    {
+      "issue": "deepseek_8_shares",
+      "status": "expired",
+      "checks": [
+        {
+          "method": "chat.deepseek.com/api/v0/share/content",
+          "result": "biz_code 3 \"original session deleted\" (confirmed earlier)"
+        },
+        {
+          "method": "websearch by share id",
+          "result": "not attempted as IDs are opaque; no public mirror expected"
+        }
+      ],
+      "note": "Expired on provider side; needs user reshared links/export.",
+      "web_git_findings": [
+        {
+          "source": "https://github.com/HeDaas-Code/fille_repository/blob/main/DeepSeek_Share_API.md",
+          "finding": "biz_code 3 = ORIGINAL_SESSION_DELETED; original session deleted, not recoverable via share API."
+        },
+        {
+          "source": "https://github.com/Sillykjs/dsh-share-import",
+          "finding": "DSH import tool can import public share links only; deleted/expired/private shares fail (SHARE_NOT_FOUND)."
+        },
+        {
+          "source": "https://github.com/Coprexist/dsh-session-recovery",
+          "finding": "Recovery is for local DSH session logs, not public expired share links."
+        }
+      ],
+      "solution": "Only original owner can reshare/export. No public recovery path for expired deleted-session shares."
+    },
+    {
+      "issue": "ig_12_no_video_items",
+      "status": "partially_recovered_metadata_only",
+      "checks": [
+        {
+          "method": "yt-dlp",
+          "result": "12 failed (no video formats / empty media response)"
+        },
+        {
+          "method": "curl og metadata",
+          "result": "pages return generic JS-rendered Instagram title; no useful OG text without login/JS"
+        },
+        {
+          "method": "share-link resolve",
+          "result": "EO06GFjLU resolved to profile https://www.instagram.com/tech_new_trends/; others unresolved"
+        }
+      ],
+      "resolved_profiles": [
+        "https://www.instagram.com/tech_new_trends/"
+      ],
+      "meta_fetch": [
+        {
+          "url": "https://www.instagram.com/frontend_champs/p/DhZqNiqiBRU/",
+          "ok": true,
+          "final_url": "https://www.instagram.com/frontend_champs/p/DhZqNiqiBRU/",
+          "title": "Instagram"
+        },
+        {
+          "url": "https://www.instagram.com/codingwithmee_18/p/DhN8NdiJD5j/",
+          "ok": true,
+          "final_url": "https://www.instagram.com/codingwithmee_18/p/DhN8NdiJD5j/",
+          "title": "Instagram"
+        },
+        {
+          "url": "https://www.instagram.com/freakynikki79/p/DhGD5BjTtQH/",
+          "ok": true,
+          "final_url": "https://www.instagram.com/freakynikki79/p/DhGD5BjTtQH/",
+          "title": "Instagram"
+        },
+        {
+          "url": "https://www.instagram.com/kalypsodesigns/p/DhAYWI0kkhF/",
+          "ok": true,
+          "final_url": "https://www.instagram.com/kalypsodesigns/p/DhAYWI0kkhF/",
+          "title": "Instagram"
+        },
+        {
+          "url": "https://www.instagram.com/ai.manishsingh/p/DhMzT0Hk5wf/",
+          "ok": true,
+          "final_url": "https://www.instagram.com/ai.manishsingh/p/DhMzT0Hk5wf/",
+          "title": "Instagram"
+        },
+        {
+          "url": "https://www.instagram.com/techorginals/p/Dg-ZI0fE_gW/",
+          "ok": true,
+          "final_url": "https://www.instagram.com/techorginals/p/Dg-ZI0fE_gW/",
+          "title": "Instagram"
+        },
+        {
+          "url": "https://www.instagram.com/web_development_legend/p/DhEowzPIdQ2/",
+          "ok": true,
+          "final_url": "https://www.instagram.com/web_development_legend/p/DhEowzPIdQ2/",
+          "title": "Instagram"
+        },
+        {
+          "url": "https://www.instagram.com/p/DgApqyYGeFq/",
+          "ok": true,
+          "final_url": "https://www.instagram.com/p/DgApqyYGeFq/",
+          "title": "Instagram"
+        },
+        {
+          "url": "https://www.instagram.com/tech_new_trends/",
+          "ok": true,
+          "final_url": "https://www.instagram.com/tech_new_trends/",
+          "title": "Instagram"
+        }
+      ],
+      "note": "Video/media unrecoverable without login; share redirect gave one profile."
+    }
+  ],
+  "updated": "2026-12-27T15:20:56Z"
+}

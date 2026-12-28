@@ -1,0 +1,14 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server search brave tavily exa serper",
+  "count": 1,
+  "items": [
+    {
+      "repo": "lleans/websearch-mcp",
+      "stars": 0,
+      "desc": "Tiny stdio MCP server: web search with provider fallback (Brave, Tavily, Exa, Serper, Ollama) and URL fetch",
+      "url": "https://github.com/lleans/websearch-mcp",
+      "updated": "2026-12-21"
+    }
+  ]
+}

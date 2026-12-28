@@ -1,0 +1,28 @@
+{
+  "generated": "2026-12-25",
+  "query": "freeapi llm provider",
+  "count": 3,
+  "items": [
+    {
+      "repo": "modesthub/dsh-sensenova-freeapi",
+      "stars": 4,
+      "desc": "Sensenova控制台，Sensenova连接器，非官方的 DeepSeek Harness（DSH）LLM 提供商插件。Sensenova console, Sensenova connector, unofficial DeepSeek Harness (DSH) LLM ",
+      "url": "https://github.com/modesthub/dsh-sensenova-freeapi",
+      "updated": "2026-11-20"
+    },
+    {
+      "repo": "meta4m/freeapi",
+      "stars": 0,
+      "desc": "Free LLM API Providers 2026",
+      "url": "https://github.com/meta4m/freeapi",
+      "updated": "2026-04-29"
+    },
+    {
+      "repo": "qianai05233/dsh-freeapi-panel",
+      "stars": 0,
+      "desc": "Free-API aggregator panel for DSH: 29 legit free LLM providers with automatic failover",
+      "url": "https://github.com/qianai05233/dsh-freeapi-panel",
+      "updated": "2026-10-03"
+    }
+  ]
+}

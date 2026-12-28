@@ -1,0 +1,77 @@
+{
+  "generated": "2026-12-25",
+  "query": "termux android ai dashboard",
+  "count": 10,
+  "items": [
+    {
+      "repo": "mithun50/openclaw-termux",
+      "stars": 1770,
+      "desc": "Run OpenClaw AI Gateway on Android — standalone Flutter app with built-in terminal, web dashboard, and one-tap setup. Also available as a Te",
+      "url": "https://github.com/mithun50/openclaw-termux",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "AbuZar-Ansarii/Clawbot",
+      "stars": 301,
+      "desc": "OpenClaw Android Setup Guide Transform any old Android device into a 24/7 AI agent running locally. This guide provides step-by-step instruc",
+      "url": "https://github.com/AbuZar-Ansarii/Clawbot",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "Mcsd7/AITRACE",
+      "stars": 5,
+      "desc": "AIRTRACE 2.1 is a lightweight Wi-Fi monitoring and network diagnostics tool for Android and Termux. Features a neon terminal dashboard with ",
+      "url": "https://github.com/Mcsd7/AITRACE",
+      "updated": "2026-12-17"
+    },
+    {
+      "repo": "nastechai/app",
+      "stars": 3,
+      "desc": "Run OpenClaw AI Gateway on Android — standalone Flutter app with built-in terminal, web dashboard, and one-tap setup. Also available as a Te",
+      "url": "https://github.com/nastechai/app",
+      "updated": "2026-11-09"
+    },
+    {
+      "repo": "zesxdev/ZES-Dashboard--multi-Orchestration-System-Dashboard",
+      "stars": 2,
+      "desc": "Unified AI Orchestration Stack for Termux/Android — Codex + Hermes + OpenClaude + 9Router",
+      "url": "https://github.com/zesxdev/ZES-Dashboard--multi-Orchestration-System-Dashboard",
+      "updated": "2026-08-23"
+    },
+    {
+      "repo": "Ishabdullah/v3am-fob-termux",
+      "stars": 2,
+      "desc": "V3AM FOB - Termux/Android port. Multi-agent AI platform running from Termux with llama.cpp, browser-based dashboard, and full fleet manageme",
+      "url": "https://github.com/Ishabdullah/v3am-fob-termux",
+      "updated": "2026-03-30"
+    },
+    {
+      "repo": "w8bdcr-official/W8BDCR-OmniRoute-Own",
+      "stars": 2,
+      "desc": "W8BDCR OmniRoute — Termux installer for the OmniRoute AI gateway: 352 providers, free-tier routing, local-first, with W8BDCR dashboard and s",
+      "url": "https://github.com/w8bdcr-official/W8BDCR-OmniRoute-Own",
+      "updated": "2026-12-08"
+    },
+    {
+      "repo": "vascoray/PocketSOC",
+      "stars": 2,
+      "desc": "pocketsoc v3.2 - 100% OFFLINE MODE Built in Ghana GH - Accra - King Vasco github.com/vascoray/pocketsoc 100% Offline Defensive | Partial Onl",
+      "url": "https://github.com/vascoray/PocketSOC",
+      "updated": "2026-12-20"
+    },
+    {
+      "repo": "jonnysteedman683-wq/Bastion",
+      "stars": 1,
+      "desc": "Local AI agent mesh and control dashboard — Windows workstation + Android Termux node",
+      "url": "https://github.com/jonnysteedman683-wq/Bastion",
+      "updated": "2026-11-27"
+    },
+    {
+      "repo": "SaiSugeet/axon-iiot",
+      "stars": 1,
+      "desc": "AXON — Adaptive eXtended-bridge Operational Network. A three-layer Edge-AI IIoT framework for real-time infrastructure anomaly detection. Pi",
+      "url": "https://github.com/SaiSugeet/axon-iiot",
+      "updated": "2026-09-17"
+    }
+  ]
+}

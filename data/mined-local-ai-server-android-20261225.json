@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "local ai server android openai compatible",
+  "count": 8,
+  "items": [
+    {
+      "repo": "deshmukhsheng74/koboldcpp",
+      "stars": 263,
+      "desc": "Koboldcpp; single-file GGUF LLM inference engine for Windows and Linux; quantized model loading, CPU and GPU offload, OpenAI-compatible API ",
+      "url": "https://github.com/deshmukhsheng74/koboldcpp",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "CubicLM/CubicLM",
+      "stars": 23,
+      "desc": "CubicLM is a unified cross-platform AI workspace with local GPU acceleration (GGUF, LiteRT-LM). Supports on-device image generation, 23+ clo",
+      "url": "https://github.com/CubicLM/CubicLM",
+      "updated": "2026-12-20"
+    },
+    {
+      "repo": "TawhidUmar9/Jobify",
+      "stars": 3,
+      "desc": "Local-first Android job-search copilot. Browse job boards, check eligibility, red flags and fit with your own AI key (Gemini, OpenAI-compati",
+      "url": "https://github.com/TawhidUmar9/Jobify",
+      "updated": "2026-10-27"
+    },
+    {
+      "repo": "ice-wocker/iceLLM",
+      "stars": 2,
+      "desc": "Turn your Android phone into an OpenAI-compatible local AI server — one command. | 一行命令把安卓手机变成 OpenAI 兼容的本地 AI 服务器",
+      "url": "https://github.com/ice-wocker/iceLLM",
+      "updated": "2026-10-04"
+    },
+    {
+      "repo": "asp4d/InferDroid",
+      "stars": 1,
+      "desc": "A local AI inference server for Android, exposing on-device models through OpenAI-compatible APIs.",
+      "url": "https://github.com/asp4d/InferDroid",
+      "updated": "2026-10-17"
+    },
+    {
+      "repo": "Architect-Brad/Haven-LLM-Studio",
+      "stars": 1,
+      "desc": "The local AI infrastructure platform. Run, monitor,     and scale LLM inference across servers, desktops,     and phones. OpenAI-compatible ",
+      "url": "https://github.com/Architect-Brad/Haven-LLM-Studio",
+      "updated": "2026-11-24"
+    },
+    {
+      "repo": "LeonidYasin/edgebridge-ai",
+      "stars": 0,
+      "desc": "Local OpenAI-compatible on-device LLM inference server for Android (LiteRT-LM & llama.cpp)",
+      "url": "https://github.com/LeonidYasin/edgebridge-ai",
+      "updated": "2026-12-05"
+    },
+    {
+      "repo": "MindSparQ-EcoSystem/MindSparQ-Universal-AI-Workstation",
+      "stars": 0,
+      "desc": "MindSparQ Universal AI workstation with local GGUF model manager, hardware profiler, Gemini high-thinking and cloud providers, agent workflo",
+      "url": "https://github.com/MindSparQ-EcoSystem/MindSparQ-Universal-AI-Workstation",
+      "updated": "2026-12-24"
+    }
+  ]
+}

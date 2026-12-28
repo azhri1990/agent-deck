@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server aws azure cloud",
+  "count": 8,
+  "items": [
+    {
+      "repo": "budtmo/docker-android",
+      "stars": 16347,
+      "desc": "Android in docker solution with noVNC supported, video recording, mcp server and AI-agent",
+      "url": "https://github.com/budtmo/docker-android",
+      "updated": "2026-12-26"
+    },
+    {
+      "repo": "patrickchugh/terravision",
+      "stars": 1720,
+      "desc": "Cloud architecture diagrams in both directions: AI prompt or JSON to diagram, diagram to Terraform via MCP server, and Terraform to diagram via CLI or CI/CD. Us",
+      "url": "https://github.com/patrickchugh/terravision",
+      "updated": "2026-12-26"
+    },
+    {
+      "repo": "floci-io/floci-ui",
+      "stars": 571,
+      "desc": "Any Cloud. Locally. Web console and MCP server for the Floci emulators: AWS, Azure, GCP and OCI.",
+      "url": "https://github.com/floci-io/floci-ui",
+      "updated": "2026-12-21"
+    },
+    {
+      "repo": "andrewmoshu/diagram-mcp-server",
+      "stars": 151,
+      "desc": "An MCP server that seamlessly creates infrastructure diagrams for AWS, Azure, GCP, Kubernetes and more",
+      "url": "https://github.com/andrewmoshu/diagram-mcp-server",
+      "updated": "2026-12-17"
+    },
+    {
+      "repo": "WagnerAgent/awesome-mcp-servers-devops",
+      "stars": 102,
+      "desc": "A curated, DevOps-focused list of Model Context Protocol (MCP) servers—covering source control, IaC, Kubernetes, CI/CD, cloud, observability, security, and coll",
+      "url": "https://github.com/WagnerAgent/awesome-mcp-servers-devops",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "OptimNow/cloud-finops-skills",
+      "stars": 80,
+      "desc": "Cloud FinOps Skill & MCP by OptimNow. FinOps Foundation aligned knowledge for AI agents: cloud cost (AWS/Azure/GCP/OCI), AI inference economics, Kubernetes, dat",
+      "url": "https://github.com/OptimNow/cloud-finops-skills",
+      "updated": "2026-12-14"
+    },
+    {
+      "repo": "rbidou/pyrasp",
+      "stars": 40,
+      "desc": "PyRASP is a Runtime Application Self Protection package for Python-based Web Servers (Flask, FastAPI and Django), Serverless Functions (AWS Lambda, Azure and Go",
+      "url": "https://github.com/rbidou/pyrasp",
+      "updated": "2026-11-24"
+    },
+    {
+      "repo": "gregoire-costory/awesome-agentic-finops",
+      "stars": 31,
+      "desc": "A curated list of open-source and AI-native (MCP servers, assistant skills, AI cost agents) tooling for cloud cost management and FinOps.",
+      "url": "https://github.com/gregoire-costory/awesome-agentic-finops",
+      "updated": "2026-11-25"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "generated": "2026-12-25",
+  "count": 8,
+  "items": [
+    {
+      "repo": "jyjyxt/awesome-agent-extensions",
+      "stars": 21,
+      "desc": "Curated cross-platform directory of Claude Code plugins, Agent Skills, MCP servers, subagents, and extension tools for AI coding workflows.",
+      "url": "https://github.com/jyjyxt/awesome-agent-extensions",
+      "updated": "2026-12-16"
+    },
+    {
+      "repo": "awesome-market/awesome-opencode-market",
+      "stars": 3,
+      "desc": "Auditable OpenCode plugin & skill catalog — generated index with scan/verify/AI-review pipeline",
+      "url": "https://github.com/awesome-market/awesome-opencode-market",
+      "updated": "2026-11-28"
+    },
+    {
+      "repo": "assawalhy/awesome-agent",
+      "stars": 3,
+      "desc": "Drop-in plugin that brings plan-first, human-supervisable, traceable, and parallel agentic coding to many AI harnesses.",
+      "url": "https://github.com/assawalhy/awesome-agent",
+      "updated": "2026-11-25"
+    },
+    {
+      "repo": "youxufkhan/awesome-ai-coding",
+      "stars": 2,
+      "desc": "Curated AI coding tools, plugins, and skills to accelerate software development.",
+      "url": "https://github.com/youxufkhan/awesome-ai-coding",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "ThomasSanna/opencode-mercato",
+      "stars": 1,
+      "desc": "Mercato is an OpenCode V2 plugin that turns your TUI into a marketplace: browse a catalog aggregated from opencode.cafe, awesome-opencode, a",
+      "url": "https://github.com/ThomasSanna/opencode-mercato",
+      "updated": "2026-08-17"
+    },
+    {
+      "repo": "LMPrado-DZ23/awesome-agent-plugins",
+      "stars": 0,
+      "desc": "Cross-harness catalog of MCP servers, Agent Skills and plugins for AI coding agents — exact install commands for Claude Code, Codex, Gemini ",
+      "url": "https://github.com/LMPrado-DZ23/awesome-agent-plugins",
+      "updated": "2026-11-09"
+    },
+    {
+      "repo": "ATOM00blue/awesome-agent-skills",
+      "stars": 0,
+      "desc": "An opinionated, hand-curated index of production-tested skills, plugins, and CLAUDE.md packs for AI coding agents (Claude Code, Codex, Curso",
+      "url": "https://github.com/ATOM00blue/awesome-agent-skills",
+      "updated": "2026-09-25"
+    },
+    {
+      "repo": "awesome-market/awesome-opencode-plugins",
+      "stars": 0,
+      "desc": "OpenCode plugins & skills catalog radar — searchable index with install checks, trends and bilingual UI",
+      "url": "https://github.com/awesome-market/awesome-opencode-plugins",
+      "updated": "2026-11-12"
+    }
+  ]
+}

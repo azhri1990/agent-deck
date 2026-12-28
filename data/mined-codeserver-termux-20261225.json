@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "code-server termux android",
+  "count": 8,
+  "items": [
+    {
+      "repo": "Skynetfc/VS-CODE-IN-TERMUX",
+      "stars": 126,
+      "desc": "Complete guide to installing VS Code in Termux on Android. No PC required! Includes setup for Python, Node.js, C++, Java, and web developmen",
+      "url": "https://github.com/Skynetfc/VS-CODE-IN-TERMUX",
+      "updated": "2026-12-21"
+    },
+    {
+      "repo": "Mesteery/AndroidVSCode",
+      "stars": 37,
+      "desc": "Visual Studio Code on Android with code-server on Termux.",
+      "url": "https://github.com/Mesteery/AndroidVSCode",
+      "updated": "2026-12-05"
+    },
+    {
+      "repo": "sky130/CodeServer",
+      "stars": 8,
+      "desc": "An application in Android is developed for visiting code-server that is running in Termux. It uses GeckoView to replace Chromium or Webview ",
+      "url": "https://github.com/sky130/CodeServer",
+      "updated": "2026-01-28"
+    },
+    {
+      "repo": "throwarray/VSCodeTermux",
+      "stars": 8,
+      "desc": "A development environment for coding and building apps on android, built with a termux terminal view and code-server, running in a secure we",
+      "url": "https://github.com/throwarray/VSCodeTermux",
+      "updated": "2026-11-27"
+    },
+    {
+      "repo": "vee63b/RDeX",
+      "stars": 6,
+      "desc": "RDeX is a lightweight XFCE desktop environment for Termux with a one-step bootstrap installer. It configures development tools, SSH, Samba, ",
+      "url": "https://github.com/vee63b/RDeX",
+      "updated": "2026-10-19"
+    },
+    {
+      "repo": "gauss77/Installing-Visual-Studio-Code-code-server-on-Android-Devices-Termux-",
+      "stars": 3,
+      "desc": "",
+      "url": "https://github.com/gauss77/Installing-Visual-Studio-Code-code-server-on-Android-Devices-Termux-",
+      "updated": "2025-05-21"
+    },
+    {
+      "repo": "Astrotheque/termux-vscode-scripts",
+      "stars": 3,
+      "desc": "🧰 Termux VS Code Server Control Toolkit",
+      "url": "https://github.com/Astrotheque/termux-vscode-scripts",
+      "updated": "2026-08-24"
+    },
+    {
+      "repo": "adityamarabhavi/claude-code-android",
+      "stars": 3,
+      "desc": "Complete guide: Claude Code + JupyterLab + VS Code (code-server) on Samsung Galaxy Tab (Android/Termux)",
+      "url": "https://github.com/adityamarabhavi/claude-code-android",
+      "updated": "2026-12-11"
+    }
+  ]
+}

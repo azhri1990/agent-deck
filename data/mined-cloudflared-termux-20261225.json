@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "cloudflared termux android",
+  "count": 8,
+  "items": [
+    {
+      "repo": "landy22granatt/Kumpulan-Script-Termux",
+      "stars": 779,
+      "desc": "Ok, Langsung Saja Ke Materi. Sesuai Judul, Disini Saya Akan Memberikan Kumpulan Script Termux Yang Masih Work. Karena, Jarang Sekali Saat In",
+      "url": "https://github.com/landy22granatt/Kumpulan-Script-Termux",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "MGz-Staze/tools-Termux",
+      "stars": 151,
+      "desc": "Cara Update dan Upgrade Termux  pkg update && pkg upgrade  Tools Pendukung untuk Termux  Tools pendukung yang di perlukan agar tools yang la",
+      "url": "https://github.com/MGz-Staze/tools-Termux",
+      "updated": "2026-11-21"
+    },
+    {
+      "repo": "PrivyXe/PocketHost",
+      "stars": 81,
+      "desc": "Turn your Android phone into a real static web server. Go engine, Termux, Reverse Proxy,one-tap ZIP import, LAN + Cloudflare Tunnel, live me",
+      "url": "https://github.com/PrivyXe/PocketHost",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "Mohamadmourad/turn-phone-into-server",
+      "stars": 77,
+      "desc": "Step-by-step guide to transform your Android phone into a server using Termux, Debian, and Cloudflare Tunnel for public access",
+      "url": "https://github.com/Mohamadmourad/turn-phone-into-server",
+      "updated": "2026-12-20"
+    },
+    {
+      "repo": "roufsweb/cloudflared-android",
+      "stars": 21,
+      "desc": "Native Cloudflare Zero Trust Tunnel client for Android (Non-Root). Expose Termux local web servers, APIs, and home networks securely without",
+      "url": "https://github.com/roufsweb/cloudflared-android",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "leangtg123-art/opencode-termux-unlimited",
+      "stars": 20,
+      "desc": "Run OpenCode CLI on Android Termux without Docker. Native ARM64 gateway with automated Cloudflare WARP egress pool rotation for unlimited fr",
+      "url": "https://github.com/leangtg123-art/opencode-termux-unlimited",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "gurudin/anycoding",
+      "stars": 20,
+      "desc": "Remote-control Claude Code, Codex, and other AI coding agents from your phone. Stream your terminal AI session to a native Android app —   n",
+      "url": "https://github.com/gurudin/anycoding",
+      "updated": "2026-12-09"
+    },
+    {
+      "repo": "gnarzilla/blog.deadlight",
+      "stars": 16,
+      "desc": "Cloudflare Workers blog platform optimized for terrible connectivity. <10 KB pages, works in lynx, post via email.",
+      "url": "https://github.com/gnarzilla/blog.deadlight",
+      "updated": "2026-12-12"
+    }
+  ]
+}

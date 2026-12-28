@@ -1,0 +1,99 @@
+{
+  "mined_at": "2026-12-26",
+  "source": "github-search",
+  "query": "android webview automation MCP server",
+  "items": [
+    {
+      "name": "srmorete/mobile-device-mcp",
+      "url": "https://github.com/srmorete/mobile-device-mcp",
+      "stars": 60,
+      "description": "An MCP server to use with iOS and Android. Seamlessly maps Native screens and WebViews. Multiple parallel devices supported.",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "android",
+        "automation",
+        "ios",
+        "mcp",
+        "qa",
+        "qa-agent"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "mobiumdev/mobium",
+      "url": "https://github.com/mobiumdev/mobium",
+      "stars": 5,
+      "description": "Mobile app automation for AI agents and people: Android emulators and phones, iOS simulators and iPhones, TVs, Wear OS and Meta Quest panels, driven from one Go binary through a CLI, an MCP server and",
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "android",
+        "android-emulator",
+        "cli",
+        "e2e-testing",
+        "golang",
+        "ios"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "Tthanh2k6/turbo-android",
+      "url": "https://github.com/Tthanh2k6/turbo-android",
+      "stars": 1,
+      "description": "ADB-first MCP server for Android automation without root: UI tree deltas, selector tap/type, bank/password deny zones, and Chrome/WebView CDP bridge.",
+      "topics": [
+        "adb",
+        "ai-agent",
+        "android",
+        "mcp",
+        "mobile-automation",
+        "nodejs",
+        "playwright"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "yyoooon/webview-test-mcp",
+      "url": "https://github.com/yyoooon/webview-test-mcp",
+      "stars": 0,
+      "description": "Android WebView automation MCP server (ADB + CDP)",
+      "topics": [],
+      "license": null
+    },
+    {
+      "name": "fitz3897-dotcom/maestro-mcp-server",
+      "url": "https://github.com/fitz3897-dotcom/maestro-mcp-server",
+      "stars": 0,
+      "description": "MCP server for controlling Android/iOS devices and apps via Maestro",
+      "topics": [
+        "ai-tools",
+        "android",
+        "automation",
+        "ios",
+        "maestro",
+        "mcp",
+        "mcp-server",
+        "mobile-testing"
+      ],
+      "license": null
+    },
+    {
+      "name": "xyh930312/termux-mcp",
+      "url": "https://github.com/xyh930312/termux-mcp",
+      "stars": 0,
+      "description": "Termux MCP server: 106 tools over HTTP/JSON-RPC (BLE/Bluetooth/WebView/ADB/USB/FS/shell) for Android AI agents, with multi-ABI release APK CI",
+      "topics": [
+        "adb",
+        "ai-agent",
+        "android",
+        "automation",
+        "ble",
+        "json-rpc",
+        "mcp",
+        "model-context-protocol"
+      ],
+      "license": "NOASSERTION"
+    }
+  ]
+}

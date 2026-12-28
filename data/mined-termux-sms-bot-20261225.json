@@ -1,0 +1,42 @@
+{
+  "generated": "2026-12-25",
+  "query": "termux sms api bot android",
+  "count": 5,
+  "items": [
+    {
+      "repo": "landy22granatt/Kumpulan-Script-Termux",
+      "stars": 779,
+      "desc": "Ok, Langsung Saja Ke Materi. Sesuai Judul, Disini Saya Akan Memberikan Kumpulan Script Termux Yang Masih Work. Karena, Jarang Sekali Saat In",
+      "url": "https://github.com/landy22granatt/Kumpulan-Script-Termux",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "Taoviqinvicible/Tools-termux",
+      "stars": 615,
+      "desc": "1.[Script Termux] -Cmatrix *apt-get update *apt-get upgrade *apt-get install nmap *apt-get install python *apt-get install list *apt-get ins",
+      "url": "https://github.com/Taoviqinvicible/Tools-termux",
+      "updated": "2026-12-19"
+    },
+    {
+      "repo": "MGz-Staze/tools-Termux",
+      "stars": 151,
+      "desc": "Cara Update dan Upgrade Termux  pkg update && pkg upgrade  Tools Pendukung untuk Termux  Tools pendukung yang di perlukan agar tools yang la",
+      "url": "https://github.com/MGz-Staze/tools-Termux",
+      "updated": "2026-11-21"
+    },
+    {
+      "repo": "Basio96547/basil-bot-whatsabb",
+      "stars": 1,
+      "desc": "WhatsApp/SMS notification API with OTP and password-reset, deployed on Android via Termux",
+      "url": "https://github.com/Basio96547/basil-bot-whatsabb",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "macblack1205/smstotelegram",
+      "stars": 0,
+      "desc": "Send incoming sms and missed calls to selected telegram ids via telegram bot. Works on Android, uses Termux, Termux Boot and Termux API (all",
+      "url": "https://github.com/macblack1205/smstotelegram",
+      "updated": "2026-07-19"
+    }
+  ]
+}

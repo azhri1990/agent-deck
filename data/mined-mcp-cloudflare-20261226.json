@@ -1,0 +1,120 @@
+{
+  "mined_at": "2026-12-26",
+  "source": "github-search",
+  "query": "cloudflare mcp server",
+  "items": [
+    {
+      "name": "cloudflare/mcp-server-cloudflare",
+      "url": "https://github.com/cloudflare/mcp-server-cloudflare",
+      "stars": 4557,
+      "description": "Product specific Cloudflare MCP servers",
+      "topics": [],
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "cloudflare/mcp",
+      "url": "https://github.com/cloudflare/mcp",
+      "stars": 1315,
+      "description": "MCP server for the Cloudflare API",
+      "topics": [
+        "cloudflare",
+        "cloudflare-workers",
+        "mcp",
+        "mcp-server"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "iannuttall/mcp-boilerplate",
+      "url": "https://github.com/iannuttall/mcp-boilerplate",
+      "stars": 1016,
+      "description": "A remote Cloudflare MCP server boilerplate with user authentication and Stripe for paid tools.",
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "name": "danielealbano/android-remote-control-mcp",
+      "url": "https://github.com/danielealbano/android-remote-control-mcp",
+      "stars": 986,
+      "description": "An MCP Server for Android running on the phone, optmized for token usage, supports also files downloads, camera, a privacy mode (to anonymize/pseudononymize your PII) and support various tunnelling (i",
+      "topics": [
+        "android",
+        "android-phone",
+        "mcp",
+        "mcp-server",
+        "mobile",
+        "mobile-control",
+        "mobile-mcp",
+        "mobile-remote"
+      ],
+      "license": "NOASSERTION"
+    },
+    {
+      "name": "ankurmans/caldrin-search-oss",
+      "url": "https://github.com/ankurmans/caldrin-search-oss",
+      "stars": 940,
+      "description": "SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with your own provider keys.",
+      "topics": [
+        "aeo",
+        "ai-visibility",
+        "cloudflare-workers",
+        "mcp",
+        "rank-tracking",
+        "self-hosted",
+        "seo"
+      ],
+      "license": "AGPL-3.0"
+    },
+    {
+      "name": "dondai1234/master-fetch",
+      "url": "https://github.com/dondai1234/master-fetch",
+      "stars": 912,
+      "description": "MCP server for web fetching with Cloudflare bypass, Trafilatura extraction, and smart routing. Free, self-hosted, no API keys.",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "fetch",
+        "hound",
+        "mcp",
+        "web",
+        "webfetch",
+        "websearch-agent"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "avansaber/seo-monster",
+      "url": "https://github.com/avansaber/seo-monster",
+      "stars": 487,
+      "description": "SEOMonster: a local, user-credential-driven MCP server for SEO workflows over Google Search Console, GA4, PageSpeed Insights, and Cloudflare. Read-first, open source.",
+      "topics": [
+        "ai",
+        "anthropic",
+        "claude",
+        "cloudflare",
+        "core-web-vitals",
+        "crux",
+        "ga4",
+        "indexnow"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "mrmps/classifier-dev",
+      "url": "https://github.com/mrmps/classifier-dev",
+      "stars": 445,
+      "description": "Zero-shot text classification over plain HTTP — no API key, no account. One Cloudflare Worker, a CLI, and an MCP server. https://classifier.dev",
+      "topics": [
+        "api",
+        "classification",
+        "cli",
+        "cloudflare-workers",
+        "llm",
+        "mcp",
+        "text-classification",
+        "zero-shot"
+      ],
+      "license": "MIT"
+    }
+  ]
+}

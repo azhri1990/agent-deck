@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server pdf document converter",
+  "count": 8,
+  "items": [
+    {
+      "repo": "MaitreyaM/FILE-CONVERTER-MCP",
+      "stars": 7,
+      "desc": "A Python-based MCP (Model Context Protocol) server powered by FastMCP that leverages Pandoc for flexible document conversion between various formats (Markdown, ",
+      "url": "https://github.com/MaitreyaM/FILE-CONVERTER-MCP",
+      "updated": "2026-04-08"
+    },
+    {
+      "repo": "JSiapoDEV/md2pdf",
+      "stars": 6,
+      "desc": "Free, open-source Markdown to PDF, HTML and image converter that runs in your browser: 11 styles, Mermaid, table of contents, templates. Share documents as end-",
+      "url": "https://github.com/JSiapoDEV/md2pdf",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "Nidhishpajni/file-converter-mcp",
+      "stars": 2,
+      "desc": "83-tool file conversion MCP server for AI agents — ilovepdf-style. PDF, images, documents, data, archives, OCR and more. Works with Claude, Cursor, Windsurf and",
+      "url": "https://github.com/Nidhishpajni/file-converter-mcp",
+      "updated": "2026-12-01"
+    },
+    {
+      "repo": "Aspose/aspose-words-document-to-pdf-converter-net-mcp",
+      "stars": 0,
+      "desc": "Aspose.NET plugin MCP server (C#), generated and released by aspose-net-mcp-dotnet-agent",
+      "url": "https://github.com/Aspose/aspose-words-document-to-pdf-converter-net-mcp",
+      "updated": "2026-12-09"
+    },
+    {
+      "repo": "Team-Sequence-Thaumaturge/-document-IR",
+      "stars": 0,
+      "desc": "SADT (sadt-mcp): Zero-dependency Python MCP server & document converter for Korean HWP, HWPX (한글), DOCX, XLSX, PDF, HTML & Markdown with 3-way Equation AST.",
+      "url": "https://github.com/Team-Sequence-Thaumaturge/-document-IR",
+      "updated": "2026-11-16"
+    },
+    {
+      "repo": "tomrobin33/FILE-CONVERTER-MCP-CLOUD",
+      "stars": 0,
+      "desc": "A Python-based MCP (Model Context Protocol) server powered by FastMCP that leverages Pandoc for flexible document conversion between various formats (Markdown, ",
+      "url": "https://github.com/tomrobin33/FILE-CONVERTER-MCP-CLOUD",
+      "updated": "2025-07-14"
+    },
+    {
+      "repo": "sw-83/haparchida-pdf-markdown",
+      "stars": 0,
+      "desc": "Local PDF-to-Markdown converter that picks the right method for each page type (text, tables, slides, scans, broken fonts). Writes Markdown notes plus a JSON re",
+      "url": "https://github.com/sw-83/haparchida-pdf-markdown",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "Tomici1977/markitdown-desktop-studio",
+      "stars": 0,
+      "desc": "Desktop GUI for microsoft/markitdown — converts PDF, Word, Excel and PowerPoint to clean Markdown for LLMs. Includes OCR for scanned PDFs, local MCP server for ",
+      "url": "https://github.com/Tomici1977/markitdown-desktop-studio",
+      "updated": "2026-06-28"
+    }
+  ]
+}

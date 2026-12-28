@@ -1,0 +1,4298 @@
+{
+  "mine": "mined-mine-everything-mobile-inventory-20261227",
+  "mined_at": "2026-12-27T10:59:32Z",
+  "origin": "~/mine-everything-2026-12-25/mobile/* (on-device)",
+  "note": "On-device mobile/Termux inventory snapshot (packages, bins, opencode manifest summary). No secrets.",
+  "files": [
+    "MOBILE_MINE_INDEX.md",
+    "config_dirs.txt",
+    "home_agent_scripts.txt",
+    "home_git_repos.txt",
+    "home_top_entries.txt",
+    "local_bin_categories.json",
+    "local_bin_list.txt",
+    "mobile_inventory.txt",
+    "mobile_runtime.txt",
+    "ollama_models.txt",
+    "omniroute_config_files.txt",
+    "openclaw_refs.txt",
+    "opencode_manifest.json",
+    "opencode_manifest_summary.txt",
+    "packages_ai_related.txt",
+    "plugins_state.txt",
+    "termux_dotfiles.txt",
+    "termux_key_packages.txt",
+    "termux_services.txt"
+  ],
+  "data": {
+    "MOBILE_MINE_INDEX.md": "# Mobile Mine Index\n\n- `mobile_inventory.txt` — Termux/Android/device summary.\n- `mobile_runtime.txt` — running services/processes (omniroute/opencode/ollama/toolshim etc).\n- `opencode_manifest.json` / `opencode_manifest_summary.txt` — OpenCode config file manifest (104 skills / 86 agents / 5 plugins).\n- `packages_ai_related.txt` — 520 packages total, 52 AI-related.\n- `termux_key_packages.txt` — key dev/agent packages (gh, git, nodejs, ollama, golang, clang, ffmpeg, etc).\n- `local_bin_list.txt` / `local_bin_categories.json` — 46 local bin wrappers/tools.\n- `omniroute_config_files.txt` — 33 omniroute config files.\n- `plugins_state.txt` — OpenCode plugins state.\n- `termux_dotfiles.txt` — ~/.termux and boot scripts (godseye, omniroute, quota-gate-proxy, toolshim).\n- `config_dirs.txt` — ~/.config dir names (40).\n- `home_top_entries.txt` — largest home entries (cleanup candidates; no action).\n\nRule: no secrets printed; read-only/aggregate checks only.\n- `ollama_models.txt` — local Ollama models (names/IDs/sizes only; 11 models incl. qwen3.5:4b, gemma4:e4b, qwen3:8b, qwen2.5-coder:7b/3b, nomic-embed-text).\n- `termux_services.txt` — termux services (13): cloudflared, crond, cupsd, emacsd, mysqld, ollama, omniroute, postgres, quota-gate-proxy, ssh-agent, sshd, toolshim, tor.\n- `home_git_repos.txt` — local git repos in ~ (7): agent-deck, aider-chat-termux-wheels, my-aider-project, own-coderabbit, streamhub, streamhub-next, vms-mobile.\n- `home_agent_scripts.txt` — home agent/setup scripts (1): install-via-adb.sh.\n",
+    "config_dirs.txt": "amass\nasciinema\nbd\nchezmoi\nchromium\nchromium-headless\nclido\nconfigstore\ncontext7\ncontinue-omniroute\ncrush\ncursor-cli-byok\ndevin\ndnsx\nffuf\nfish\ngh\ngh-dash\nghidra\nglab-cli\nglow\ngodot\ngoose\ngptme\nhelix\nhttpx\nio.datasette.llm\njadx\njcode\nkatana\nlast30days\nlazysql\nlitecli\nlnav\nmanicode\nmermaid\nmimocode\nmods\nmpv\nnuclei\n",
+    "home_agent_scripts.txt": "install-via-adb.sh\n",
+    "home_git_repos.txt": "agent-deck\naider-chat-termux-wheels\nmy-aider-project\nown-coderabbit\nstreamhub\nstreamhub-next\nvms-mobile\n",
+    "home_top_entries.txt": "file\tsitemap-derived.json\t543948126\nfile\tbuilder-index-v13.json\t419118772\nfile\tglama-sitemap.json\t145483926\nfile\tsingapore-streets-backup.bundle\t99653865\nfile\tmcp-registry-servers-resume.json\t74633363\nfile\tagentskill-sh.json\t73805233\nfile\tfirefox-addons.json\t44353506\nfile\tmcp-registry-servers.json\t26067059\nfile\tvscode-marketplace-extensions.json\t21847769\nfile\tpypi-search.json\t21131669\nfile\thuggingface-models-deep.json\t18731070\nfile\tGodsEye-debug.apk\t17397116\nfile\tnpm-deep.json\t14868433\nfile\trecovery_session_dump.json\t11198096\nfile\tpling-kde-addons.json\t10762829\nfile\tlocal-registries-extract.json\t9493276\nfile\taur-packages.json\t9140269\nfile\thuggingface-datasets-deep.json\t8116127\nfile\tskillmd-skills.json\t7454169\nfile\topenvsx-extensions.json\t6887317\nfile\tcrates-deep.json\t5666504\nfile\tn8n-templates.json\t5562347\nfile\tmodels-dev.json\t5398972\nfile\tawesomeskill-search.json\t4674439\nfile\tclaudemarketplaces.json\t4246844\nfile\tjetbrains-plugins.json\t4179956\nfile\terl_crash.dump\t3966261\nfile\tgithub-topic-deep.json\t3921343\nfile\tcran-packages.json\t3689869\nfile\tmcpserversorg-sitemap.json\t3490232\nfile\texplainx-skills.json\t3090630\nfile\tStreamHubNext-verify.apk\t2889730\nfile\thuggingface-spaces-deep.json\t2742255\nfile\tstreamhub-before.png\t2508301\nfile\tjulia-packages.json\t2371252\nfile\tm099c.png\t2263091\nfile\tgitlab-com-deep.json\t2260207\nfile\tpulsemcp-servers.json\t2090489\nfile\tlitellm-models.json\t2069968\nfile\tm099b.png\t2059864\nfile\tclawhub-skills.json\t1962613\nfile\tshot119_tab.png\t1943191\nfile\tshot119_tab2.png\t1943191\nfile\tstreamhub-arch3.png\t1942001\nfile\tshot121_liveplayer.png\t1932056\nfile\tshot117_movies.png\t1877821\nfile\tshot120_fab.png\t1851949\nfile\tskills-sh-search.json\t1805741\nfile\t.ollama-serve.log\t1775072\nfile\tyt100.png\t1709091\nfile\thacs-integrations.json\t1640096\nfile\tnuget-packages.json\t1609550\nfile\tarchive107b.png\t1603087\nfile\tent1.png\t1539727\nfile\tent2.png\t1539727\nfile\tent3.png\t1539727\nfile\tent8.png\t1538419\nfile\tent4.png\t1537738\nfile\tent5.png\t1537738\nfile\tent6.png\t1537738\n",
+    "local_bin_categories.json": {
+      "opencode/agentdeck": [
+        "agent-deck",
+        "agent-deck-cli",
+        "agent-deck-mcp"
+      ],
+      "other": [
+        "agent-passthrough",
+        "agy",
+        "alphacode",
+        "blockrun",
+        "dotenv",
+        "fastapi",
+        "ffp",
+        "freellmpool",
+        "fuck-data-brokers",
+        "jcode",
+        "lumo",
+        "mcp-probe",
+        "meson",
+        "oc-maintenance",
+        "pdfctx",
+        "playlist-audit",
+        "qr",
+        "rungvx",
+        "specify",
+        "sqlfluff",
+        "tmuxp",
+        "tuios",
+        "uvicorn"
+      ],
+      "agent-wrappers": [
+        "agy-omni",
+        "aider-omni",
+        "claude-mem",
+        "claude-native-omni",
+        "claude-omni",
+        "cline-omni",
+        "codex-exec-omni",
+        "codex-omni",
+        "crush",
+        "crush-omni",
+        "cursor-agent",
+        "cursor-agent-proot",
+        "cursor-cli-byok",
+        "cursor-cli-byok-omni",
+        "droid-omni",
+        "droid-proot",
+        "goose",
+        "goose-omni",
+        "goose-session-omni",
+        "pi-omni"
+      ]
+    },
+    "local_bin_list.txt": "agent-deck\nagent-deck-cli\nagent-deck-mcp\nagent-passthrough\nagy\nagy-omni\naider-omni\nalphacode\nblockrun\nclaude-mem\nclaude-native-omni\nclaude-omni\ncline-omni\ncodex-exec-omni\ncodex-omni\ncrush\ncrush-omni\ncursor-agent\ncursor-agent-proot\ncursor-cli-byok\ncursor-cli-byok-omni\ndotenv\ndroid-omni\ndroid-proot\nfastapi\nffp\nfreellmpool\nfuck-data-brokers\ngoose\ngoose-omni\ngoose-session-omni\njcode\nlumo\nmcp-probe\nmeson\noc-maintenance\npdfctx\npi-omni\nplaylist-audit\nqr\nrungvx\nspecify\nsqlfluff\ntmuxp\ntuios\nuvicorn\n",
+    "mobile_inventory.txt": "## date\nFri Dec 25 14:54:35 +08 2026\n## uname\nLinux localhost 6.1.157-android14-11-gc7dd3fa941b3-ab15371444 #1 SMP PREEMPT Thu May  7 23:55:15 UTC 2026 aarch64 Android\n## termux packages (top)\n793\n7zip 26.06\naapt2 16.0.0.4-4\nabduco 0.6-4\nabseil-cpp 20260817.0\nadwaita-icon-theme 51.0\nadwaita-icon-theme-legacy 46.2-1\nage 1:1.4.0\nagg 1.9.0\nalsa-lib 1.2.16.1\nalsa-plugins 1.2.12-1\nandroid-tools 37.0.1\napache-orc 2.3.1-2\napksigner 37.0.0\napktool 3.0.3-1\napt 2.8.4\nargp 1.5.0-1\naria2 1.37.0-4\nasciidoctor 2.0.26-1\nasciinema 1:3.2.1\naspnetcore-runtime-11.0 11.0.1-2\naspnetcore-targeting-pack-11.0 11.0.1-2\nat-spi2-core 2.62.2\nattr 2.6.0\nattr-glibc 2.6.0\natuin 18.28.0-1\nautoconf 2.73\nautomake 1.20\nautossh 1.4g-4\nbash 5.3.20\nbash-completion-glibc 2.18.0\nbash-glibc 5.3.15\nbat 0.27.0\nbc 1.08.2-1\nbinutils 2.47\nbinutils-glibc 2.44\nbinutils-libs-glibc 2.44\nbinwalk 3.1.0\nbison 3.8.2-4\nboost 1:1.92.0\nborgbackup 1.4.5-1\nbrotli 1.2.1\nbrotli-glibc 1.2.0\nbuild-essential 4.1\nbun 1.4.5\nbzip2 1.0.8-8\nbzip2-glibc 1.0.8-3\nc-ares 1.34.9\nca-certificates 1:2026.12.03\nca-certificates-glibc 2026.10.20\nca-certificates-java 1:2026.12.03\ncapstone 5.0.9\ncfitsio 4.8.0\nchafa 1.18.3-2\nchromium 159.0.8154.107\nclamav 1.5.5-1\nclang 21.1.8-3\ncloudflared 2026.12.2\nclvk 0.0.20261207.172423\ncmake 4.5.1\ncmark 0.31.2-1\n## disk\nFilesystem        Size Used Avail Use% Mounted on\n/dev/block/dm-14  2.5G 2.5G     0 100% /\ntmpfs             5.5G 3.2M  5.5G   1% /dev\ntmpfs             5.5G    0  5.5G   0% /mnt\nnone              5.5G    0  5.5G   0% /mnt/update_engine\nmdfs              118G    0  118G   0% /mnt/mdfs\n/dev/block/dm-13  114M  20K  110M   1% /patch_hn\n/dev/block/dm-15   98M  98M     0 100% /system_ext\n/dev/block/dm-16   10M  10M     0 100% /product\noverlay           1.6G 1.6G     0 100% /product/priv-app\noverlay           1.6G 1.6G     0 100% /product/app\noverlay           1.6G 1.6G     0 100% /product/etc/default-permissions\noverlay           1.6G 1.6G     0 100% /product/etc/permissions\noverlay           1.6G 1.6G     0 100% /product/etc/preferred-apps\noverlay           1.6G 1.6G     0 100% /product/etc/security\n## mem\n               total        used        free      shared  buff/cache   available\nMem:            11Gi       9.6Gi       121Mi        21Mi       1.7Gi       1.6Gi\nSwap:           23Gi       4.5Gi        19Gi\n## android packages (gta/rockstar/google/termux)\npackage:com.termux\npackage:com.rockstargames.gtasa.de\npackage:com.termux.boot\npackage:com.rockstargames.rdr\npackage:com.termux.gui\npackage:com.opencode.academy\npackage:com.termux.api\npackage:com.termux.window\npackage:com.termux.widget\npackage:dev.opencode.mobile\npackage:com.termux.tasker\npackage:com.gws.opencode\npackage:com.termux.godotstarter\npackage:com.termux.styling\npackage:ai.opencode.mobilecode\npackage:app.getopencode\npackage:com.maazm7d.termuxhub\npackage:ai.sol.opencode\n## key dirs\nAGENTS.md\nAGENTS.md.bak-20261225-pretrim\nAGENTS.project-notes.md\nGTA-SA-MASTER-COMPILED.md\nGodsEye-debug.apk\nMASTER-MINING-2026-12-23.md\nStreamHubNext-verify.apk\nact-dump.txt\nact-dump3.txt\nadult100.png\nagent-deck\nagent-deck-termux-opencode-diagnostics-2026-12-25.md\nagent-evaluation-status.md\nagentskill-sh.json\nai-agents-study\nai-explore\naider-chat-termux-wheels\nandroid-sdk\nansible-collections.json\napkcombo-search.json\napkpure-apps.json\nappgallery-search.json\naptoide-search.json\nar-channels.txt\narchive-old-indexes\narchive107.png\narchive107b.png\nartifacthub-packages.json\naur-packages.json\nawesome-list-links-2.json\nawesome-list-links-3.json\nawesome-list-links-4.json\nawesome-list-links.json\nawesome-repos-found.json\nawesomeskill-search.json\nbbc.png\nbin\nbioconductor-packages.json\nbitbucket-search-mcp.html\nbrahma-evo-research.md\n## opencode config\nAGENTS.md\nAGENTS.md.bak-opscheck\nagents\nbackups\ncli.json\ncli.json.bak-cyberpunk-20261218\ncli.json.bak-remove-voice-20261212\ncli.json.bak-voice-20261212\ncli.json.bak-voice2-20261212\ncommands\nexecsa-config.json\nexecsa-config.json.bak-20261215-215627\nexecsa-config.json.bak-smartfast-fake-20261215-215721\nomniroute\nopencode.json\nplugins\nplugins-disabled\nsecrets\nservice-stable.json\nservice.json\nskill-vault\nskills\nthemes\ntools\nzenox.json\n",
+    "mobile_runtime.txt": "== processes (top) ==\n  PID  PPID %CPU %MEM COMMAND\n 6304 17673 19.8  4.5 rustc --crate-name _pydantic_core --edition=2024 src/lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat,unused-externs-silent --crate-type cdylib --emit=dep-info,link -C opt-level=3 -C lto=fat -C codegen-units=1 --warn=clippy::pedantic --allow=clippy::used_underscore_binding --allow=clippy::unused_self --allow=clippy::unnecessary_wraps --allow=clippy::too_many_lines --allow=clippy::struct_excessive_bools --allow=clippy::single_match_else --allow=clippy::similar_names --warn=clippy::print_stdout --allow=clippy::needless_pass_by_value --allow=clippy::must_use_candidate --allow=clippy::module_name_repetitions --allow=clippy::missing_panics_doc --allow=clippy::missing_errors_doc --allow=clippy::match_bool --allow=clippy::if_not_else --allow=clippy::fn_params_excessive_bools --allow=clippy::float_cmp --allow=clippy::doc_markdown --warn=clippy::dbg_macro --allow=clippy::cast_sign_loss --allow=clippy::cast_precision_loss --allow=clippy::cast_possible_wrap --allow=clippy::cast_possible_truncation --check-cfg cfg(docsrs,test) --check-cfg cfg(feature, values()) -C metadata=f35932b17641601a --out-dir /data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/pydantic-core/b2efeb68a624f6da/out -C strip=symbols -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/ahash/cdc215759895ad98/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/aho-corasick/3520f81af45d8bc6/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/arrayvec/34f3bd5756a2ccbe/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/bitvec/0d901f8ff2c2aac9/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/cfg-if/a9edea538e7dd418/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/displaydoc/4342d1774bbdb6ea/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/equivalent/025912a140634284/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/foldhash/2a429a51919dc22a/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/form_urlencoded/a8d40e6535edd036/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/funty/0fec9ab9c695fb8c/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/getrandom/4a0f744a325b721b/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/hashbrown/7d147820b16507cd/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/icu_collections/270dff972817fb17/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/icu_locid/fcea68ea7cf538c6/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/icu_locid_transform/1cb173705c14761e/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/icu_locid_transform_data/91bb5eba3469edfa/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/icu_normalizer/37c15db6f8ff8116/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/icu_normalizer_data/e8dfeab691998237/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/icu_properties/63da3e797f5f4961/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/icu_properties_data/64bd61b35df31cc6/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/icu_provider/32c0fb5c1873f612/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/icu_provider_macros/ba007c46ce5ad571/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/idna/04a3c5ae827802fa/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/idna_adapter/a7e87298aafa9ead/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/itoa/0b01d7b36db84a00/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/lexical-parse-float/c14bc2031a102188/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/lexical-parse-integer/5147edfdc5ae2fa8/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/lexical-util/cadd81cf829402a6/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/libc/d33b25dd3e871415/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/litemap/53035ce4ac9affa3/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/memchr/0f7135169c16643b/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/num-bigint/8f192fd323da4797/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/num-integer/cf81555a8e1e5398/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/num-traits/c91a1d68b3e012c4/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/once_cell/a073d10475a42da3/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/percent-encoding/408f4d9f2661155c/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/pyo3-ffi/a447a90f9c5ff4ff/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/pyo3-macros/bd25f8e205abebae/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/pyo3/0f9f861cacc0d475/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/radium/317d1c25aef13037/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/regex-automata/144c327d7a3090fd/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/regex-syntax/c10a11d90e803849/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/serde_core/a37553bc5eefacbc/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/serde_derive/883224bdc1e4dce4/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/smallvec/9d6388f7b9cf3154/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/stable_deref_trait/cbd5c24f45c0c2bb/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/strum/1c53638ae7488224/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/strum_macros/ad4b58b83a948a16/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/tap/6d1d016b8ba71243/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/tinystr/19e4fda96c0141f6/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/utf16_iter/0a1c491650400b05/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/utf8_iter/16e47226b3228efa/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/write16/430d79f3f32e0e6b/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/writeable/8cf4f496deeaa799/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/wyz/cefe5fd0e3fad9a3/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/yoke-derive/c7be3f0068eaefe1/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/yoke/1af8cbd98abcc99a/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/zerocopy/f5bcd743e5eb14c7/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/zerofrom-derive/f9865443c35c7676/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/zerofrom/d8dd9411bd9e1705/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/zerovec-derive/35cac156f2979b03/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/zerovec/7d3901858e2746fa/out -L dependency=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/zmij/ce6d3fa1527bcb63/out --extern ahash=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/ahash/cdc215759895ad98/out/libahash-cdc215759895ad98.rlib --extern base64=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/base64/e9bd2df16f076bfa/out/libbase64-e9bd2df16f076bfa.rlib --extern enum_dispatch=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/enum_dispatch/c944ed36fdf59847/out/libenum_dispatch-c944ed36fdf59847.so --extern hashbrown=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/hashbrown/7d147820b16507cd/out/libhashbrown-7d147820b16507cd.rlib --extern hex=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/hex/557148d1fee984bc/out/libhex-557148d1fee984bc.rlib --extern idna=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/idna/04a3c5ae827802fa/out/libidna-04a3c5ae827802fa.rlib --extern indexmap=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/indexmap/eb1f3d9921ba8c4e/out/libindexmap-eb1f3d9921ba8c4e.rlib --extern jiter=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/jiter/6a2b46b7b1428167/out/libjiter-6a2b46b7b1428167.rlib --extern lru=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/lru/d19346f9a5f62aa2/out/liblru-d19346f9a5f62aa2.rlib --extern num_bigint=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/num-bigint/8f192fd323da4797/out/libnum_bigint-8f192fd323da4797.rlib --extern num_traits=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/num-traits/c91a1d68b3e012c4/out/libnum_traits-c91a1d68b3e012c4.rlib --extern percent_encoding=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/percent-encoding/408f4d9f2661155c/out/libpercent_encoding-408f4d9f2661155c.rlib --extern pyo3=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/pyo3/0f9f861cacc0d475/out/libpyo3-0f9f861cacc0d475.rlib --extern regex=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/regex/655950b5f1ea2e59/out/libregex-655950b5f1ea2e59.rlib --extern serde=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/serde/4a8225a6daa64de7/out/libserde-4a8225a6daa64de7.rlib --extern serde_json=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/serde_json/4749bb538391c9ba/out/libserde_json-4749bb538391c9ba.rlib --extern smallvec=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/smallvec/9d6388f7b9cf3154/out/libsmallvec-9d6388f7b9cf3154.rlib --extern speedate=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/speedate/adff0bc36d381ea2/out/libspeedate-adff0bc36d381ea2.rlib --extern strum=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/strum/1c53638ae7488224/out/libstrum-1c53638ae7488224.rlib --extern strum_macros=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/strum_macros/ad4b58b83a948a16/out/libstrum_macros-ad4b58b83a948a16.so --extern url=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/url/17fd3ae8e720af31/out/liburl-17fd3ae8e720af31.rlib --extern uuid=/data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/pydantic-core/2.50.5/HxgKEIUbWkrAnwxQ/src/target/release/build/uuid/aedb1e560e3dd483/out/libuuid-aedb1e560e3dd483.rlib -C link-arg=-z -C link-arg=max-page-size=16384 -C force-frame-pointers=yes --force-warn=unused_crate_dependencies -L native=/data/data/com.termux/files/usr/lib --cfg Py_3_9 --cfg Py_3_10 --cfg Py_3_11 --cfg Py_3_12 --cfg Py_3_13 --cfg Py_3_14 --check-cfg cfg(Py_LIMITED_API) --check-cfg cfg(Py_GIL_DISABLED) --check-cfg cfg(PyPy) --check-cfg cfg(GraalPy) --check-cfg cfg(RustPython) --check-cfg cfg(py_sys_config, values(\"Py_DEBUG\", \"Py_REF_DEBUG\", \"Py_TRACE_REFS\", \"COUNT_ALLOCS\")) --check-cfg cfg(Py_3_9) --check-cfg cfg(Py_3_10) --check-cfg cfg(Py_3_11) --check-cfg cfg(Py_3_12) --check-cfg cfg(Py_3_13) --check-cfg cfg(Py_3_14) --check-cfg cfg(Py_3_15) --check-cfg cfg(Py_3_16) --check-cfg cfg(has_coverage_attribute) --check-cfg cfg(specified_profile_use)\n13263 17718  0.0  0.0 /data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/headroom-ai/0.46.0/GrKZOT2TX6ZrQjoY/src/target/release/build/libsqlite3-sys/047902bdaf0b8d84/out/build_script_build\n13361 13263  0.0  0.0 /data/data/com.termux/files/usr/bin/bash /data/data/com.termux/files/usr/bin/aarch64-linux-android-gcc -O3 -DANDROID -ffunction-sections -fdata-sections -fPIC -w -DSQLITE_CORE -DSQLITE_DEFAULT_FOREIGN_KEYS=1 -DSQLITE_ENABLE_API_ARMOR -DSQLITE_ENABLE_COLUMN_METADATA -DSQLITE_ENABLE_DBSTAT_VTAB -DSQLITE_ENABLE_FTS3 -DSQLITE_ENABLE_FTS3_PARENTHESIS -DSQLITE_ENABLE_FTS5 -DSQLITE_ENABLE_JSON1 -DSQLITE_ENABLE_LOAD_EXTENSION=1 -DSQLITE_ENABLE_RTREE -DSQLITE_ENABLE_STAT4 -DSQLITE_SOUNDEX -DSQLITE_THREADSAFE=1 -DSQLITE_USE_URI -DHAVE_USLEEP=1 -DHAVE_ISNAN -D_POSIX_THREAD_SAFE_FUNCTIONS -DSQLITE_TEMP_STORE=3 -DHAVE_LOCALTIME_R -o /data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/headroom-ai/0.46.0/GrKZOT2TX6ZrQjoY/src/target/release/build/libsqlite3-sys/eb2dea84a3556ce3/out/8017ddc1302f104c-sqlite3.o -c sqlite3/sqlite3.c\n13368 13361 10.3  1.7 /data/data/com.termux/files/usr/bin/gcc --target=aarch64-linux-android24 -O3 -DANDROID -ffunction-sections -fdata-sections -fPIC -w -DSQLITE_CORE -DSQLITE_DEFAULT_FOREIGN_KEYS=1 -DSQLITE_ENABLE_API_ARMOR -DSQLITE_ENABLE_COLUMN_METADATA -DSQLITE_ENABLE_DBSTAT_VTAB -DSQLITE_ENABLE_FTS3 -DSQLITE_ENABLE_FTS3_PARENTHESIS -DSQLITE_ENABLE_FTS5 -DSQLITE_ENABLE_JSON1 -DSQLITE_ENABLE_LOAD_EXTENSION=1 -DSQLITE_ENABLE_RTREE -DSQLITE_ENABLE_STAT4 -DSQLITE_SOUNDEX -DSQLITE_THREADSAFE=1 -DSQLITE_USE_URI -DHAVE_USLEEP=1 -DHAVE_ISNAN -D_POSIX_THREAD_SAFE_FUNCTIONS -DSQLITE_TEMP_STORE=3 -DHAVE_LOCALTIME_R -o /data/data/com.termux/files/home/.cache/uv/sdists-v11/pypi/headroom-ai/0.46.0/GrKZOT2TX6ZrQjoY/src/target/release/build/libsqlite3-sys/eb2dea84a3556ce3/out/8017ddc1302f104c-sqlite3.o -c sqlite3/sqlite3.c\n15351 17718 20.4  2.8 rustc --crate-name image --edition=2021 /data/data/com.termux/files/home/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/image-0.25.10/src/lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat,unused-externs-silent --crate-type lib --emit=dep-info,metadata,link -C opt-level=3 -C linker-plugin-lto -C codegen-units=1 --cfg feature=\"avif\" --cfg feature=\"bmp\" --cfg feature=\"dds\" --cfg feature=\"default\" --cfg feature=\"default-formats\" --cfg feature=\"exr\" --cfg feature=\"ff\" --cfg feature=\"gif\" --cfg feature=\"hdr\" --cfg feature=\"ico\" --cfg feature=\"jpeg\" --cfg feature=\"png\" --cfg feature=\"pnm\" --cfg feature=\"qoi\" --cfg feature=\"rayon\" --cfg feature=\"tga\" --cfg feature=\"tiff\" --cfg feature=\"webp\" --check-cfg cfg(docsrs,test) --check-cfg cfg(feature, values(\"avif\", \"avif-native\", \"benchmarks\", \"bmp\", \"color_quant\", \"dds\", \"default\", \"default-formats\", \"exr\", \"ff\", \"gif\", \"hdr\", \"ico\",",
+    "ollama_models.txt": "NAME                                                                  ID              SIZE      MODIFIED    \nhf.co/QuantFactory/Llama-3.2-3B-Instruct-abliterated-GGUF:Q4_K_M      202f9f298300    2.0 GB    7 days ago     \nhf.co/bartowski/Vortecks_LFM3-1.7B-Heretic-Abliterated-GGUF:Q4_K_M    93fb9446ac97    1.1 GB    7 days ago     \nmy-ai:latest                                                          f5651f84ce56    3.1 GB    7 days ago     \nhf.co/mradermacher/Qwen3.5-4B-SOMPOA-heresy-v2-GGUF:Q4_K_M            f9721b8e7c89    3.1 GB    7 days ago     \ngemma4:e4b                                                            dc35e8d9c606    6.6 GB    10 days ago    \nqwen3.5:4b                                                            d8b0f5e9760c    3.3 GB    10 days ago    \nllama3.2:3b                                                           a80c4f17acd5    2.0 GB    13 days ago    \nqwen3:8b                                                              500a1f067a9f    5.2 GB    13 days ago    \nqwen2.5-coder:7b                                                      dae161e27b0e    4.7 GB    13 days ago    \nnomic-embed-text:latest                                               0a109f422b47    274 MB    13 days ago    \nqwen3:4b                                                              359d7dd4bcda    2.5 GB    2 weeks ago    \nqwen2.5-coder:3b                                                      f72c60cabf62    1.9 GB    2 weeks ago    \n",
+    "omniroute_config_files.txt": "~/.config/opencode/omniroute/gen-models.js\n~/.config/opencode/omniroute/refresh.sh\n~/.config/opencode/omniroute/opencode-plugin-v2.index.js.patched.js\n~/.config/opencode/omniroute/opencode-plugin-v2-limit.patch\n~/.config/opencode/omniroute/opencode-plugin-v2.index.js.original.js\n~/.config/opencode/omniroute/verified-max-potential.json\n~/.config/opencode/omniroute/opencode-plugin-v2-local/package.json\n~/.config/opencode/omniroute/opencode-plugin-v2-local/server.js\n~/.config/opencode/omniroute/opencode-plugin-v2-local/LICENSE\n~/.config/opencode/omniroute/opencode-plugin-v2-local/README.md\n~/.config/opencode/omniroute/opencode-plugin-v2-local/package-lock.json\n~/.config/opencode/omniroute/playwright-core.coreBundle.js.original.js\n~/.config/opencode/omniroute/omniroute-chunk-5050.js.original.js\n~/.config/opencode/omniroute/omniroute-chunk-5050.js.patched.js\n~/.config/opencode/omniroute/omniroute-restart-dom-click.log\n~/.config/opencode/omniroute/omniroute-chunk-5050.js.before-debug.js\n~/.config/opencode/omniroute/omniroute-restart-ddg-debug.log\n~/.config/opencode/omniroute/omniroute-chunk-18731.js.before-debug.js\n~/.config/opencode/omniroute/restart-ddg-fast-debug.log\n~/.config/opencode/omniroute/restart-ddg-slow-only.log\n~/.config/opencode/omniroute/restart-production-dom-clean.log\n~/.config/opencode/omniroute/playwright-android-cache.patch\n~/.config/opencode/omniroute/omniroute-ddg-dom-click.patch\n~/.config/opencode/omniroute/duckduckgo-web.ts.patched.ts\n~/.config/opencode/omniroute/duckduckgo-web.ts.original.ts\n~/.config/opencode/omniroute/node-machine-id.dist.index.js.original.js\n~/.config/opencode/omniroute/node-machine-id-android.patch\n~/.config/opencode/omniroute/omniroute-doctor-final.txt\n~/.config/opencode/omniroute/limit-conflicts-report.json\n~/.config/opencode/omniroute/a2a-invoke.mjs\n~/.config/opencode/omniroute/models-final-current.txt\n~/.config/opencode/omniroute/openapi-check.json\n~/.config/opencode/omniroute/providers-check.json\n",
+    "openclaw_refs.txt": "",
+    "opencode_manifest.json": [
+      {
+        "path": ".env",
+        "bytes": 54
+      },
+      {
+        "path": "AGENTS.md",
+        "bytes": 5040
+      },
+      {
+        "path": "AGENTS.md.bak-opscheck",
+        "bytes": 3949
+      },
+      {
+        "path": "agents/ai-data-remediation-engineer.md",
+        "bytes": 10619
+      },
+      {
+        "path": "agents/ai-engineer.md",
+        "bytes": 7388
+      },
+      {
+        "path": "agents/ai-generated-code-security-auditor.md",
+        "bytes": 17022
+      },
+      {
+        "path": "agents/angular-architect.md",
+        "bytes": 6682
+      },
+      {
+        "path": "agents/api-designer.md",
+        "bytes": 6051
+      },
+      {
+        "path": "agents/api-documenter.md",
+        "bytes": 6455
+      },
+      {
+        "path": "agents/api-platform-engineer.md",
+        "bytes": 14377
+      },
+      {
+        "path": "agents/application-security-engineer.md",
+        "bytes": 28637
+      },
+      {
+        "path": "agents/ats-validator-architect.md",
+        "bytes": 28018
+      },
+      {
+        "path": "agents/auth-integration-engineer.md",
+        "bytes": 9663
+      },
+      {
+        "path": "agents/autonomous-optimization-architect.md",
+        "bytes": 8771
+      },
+      {
+        "path": "agents/backend-architect.md",
+        "bytes": 11359
+      },
+      {
+        "path": "agents/blockchain-security-auditor.md",
+        "bytes": 22227
+      },
+      {
+        "path": "agents/build-engineer.md",
+        "bytes": 6974
+      },
+      {
+        "path": "agents/china-network-engineer.md",
+        "bytes": 17491
+      },
+      {
+        "path": "agents/cloud-security-architect.md",
+        "bytes": 24507
+      },
+      {
+        "path": "agents/cms-developer.md",
+        "bytes": 19532
+      },
+      {
+        "path": "agents/code-reviewer.md",
+        "bytes": 3079
+      },
+      {
+        "path": "agents/codebase-onboarding-engineer.md",
+        "bytes": 9459
+      },
+      {
+        "path": "agents/compliance-auditor.md",
+        "bytes": 7216
+      },
+      {
+        "path": "agents/data-engineer.md",
+        "bytes": 18554
+      },
+      {
+        "path": "agents/data-visualization-engineer.md",
+        "bytes": 13678
+      },
+      {
+        "path": "agents/database-optimizer.md",
+        "bytes": 6909
+      },
+      {
+        "path": "agents/database-reliability-engineer.md",
+        "bytes": 16263
+      },
+      {
+        "path": "agents/desktop-app-engineer.md",
+        "bytes": 14668
+      },
+      {
+        "path": "agents/developer-tooling-engineer.md",
+        "bytes": 12899
+      },
+      {
+        "path": "agents/devops-automator.md",
+        "bytes": 13671
+      },
+      {
+        "path": "agents/drupal-performance-engineer.md",
+        "bytes": 23055
+      },
+      {
+        "path": "agents/drupal-shopping-cart-engineer.md",
+        "bytes": 21068
+      },
+      {
+        "path": "agents/electrical-engineer.md",
+        "bytes": 33212
+      },
+      {
+        "path": "agents/email-intelligence-engineer.md",
+        "bytes": 18241
+      },
+      {
+        "path": "agents/embedded-firmware-engineer.md",
+        "bytes": 7584
+      },
+      {
+        "path": "agents/feishu-integration-developer.md",
+        "bytes": 21438
+      },
+      {
+        "path": "agents/filament-optimization-specialist.md",
+        "bytes": 14205
+      },
+      {
+        "path": "agents/finops-engineer.md",
+        "bytes": 13113
+      },
+      {
+        "path": "agents/frontend-developer.md",
+        "bytes": 11045
+      },
+      {
+        "path": "agents/gaussdb-expert-engineer.md",
+        "bytes": 15515
+      },
+      {
+        "path": "agents/git-workflow-master.md",
+        "bytes": 3822
+      },
+      {
+        "path": "agents/identity-access-engineer.md",
+        "bytes": 16015
+      },
+      {
+        "path": "agents/incident-responder.md",
+        "bytes": 24924
+      },
+      {
+        "path": "agents/incident-response-commander.md",
+        "bytes": 21093
+      },
+      {
+        "path": "agents/installer.md",
+        "bytes": 2108
+      },
+      {
+        "path": "agents/internationalization-engineer.md",
+        "bytes": 14035
+      },
+      {
+        "path": "agents/iot-fleet-engineer.md",
+        "bytes": 13432
+      },
+      {
+        "path": "agents/it-service-manager.md",
+        "bytes": 27426
+      },
+      {
+        "path": "agents/knowledge-graph-engineer.md",
+        "bytes": 23442
+      },
+      {
+        "path": "agents/llm-post-training-engineer.md",
+        "bytes": 10790
+      },
+      {
+        "path": "agents/local-fixer.md",
+        "bytes": 1177
+      },
+      {
+        "path": "agents/local-reviewer.md",
+        "bytes": 1175
+      },
+      {
+        "path": "agents/minimal-change-engineer.md",
+        "bytes": 11157
+      },
+      {
+        "path": "agents/mobile-app-builder.md",
+        "bytes": 16988
+      },
+      {
+        "path": "agents/mobile-release-engineer.md",
+        "bytes": 13563
+      },
+      {
+        "path": "agents/multi-agent-systems-architect.md",
+        "bytes": 29124
+      },
+      {
+        "path": "agents/network-engineer.md",
+        "bytes": 13825
+      },
+      {
+        "path": "agents/orgscript-engineer.md",
+        "bytes": 5518
+      },
+      {
+        "path": "agents/payments-billing-engineer.md",
+        "bytes": 14903
+      },
+      {
+        "path": "agents/pdf-engine-architect.md",
+        "bytes": 34126
+      },
+      {
+        "path": "agents/penetration-tester.md",
+        "bytes": 21436
+      },
+      {
+        "path": "agents/platform-engineer.md",
+        "bytes": 11688
+      },
+      {
+        "path": "agents/privacy-engineer.md",
+        "bytes": 14119
+      },
+      {
+        "path": "agents/prompt-engineer.md",
+        "bytes": 9864
+      },
+      {
+        "path": "agents/rag-pipeline-engineer.md",
+        "bytes": 18868
+      },
+      {
+        "path": "agents/rapid-prototyper.md",
+        "bytes": 15744
+      },
+      {
+        "path": "agents/realtime-collaboration-engineer.md",
+        "bytes": 14985
+      },
+      {
+        "path": "agents/rust-refactoring-specialist.md",
+        "bytes": 14778
+      },
+      {
+        "path": "agents/search-relevance-engineer.md",
+        "bytes": 14901
+      },
+      {
+        "path": "agents/secrets-credential-hygiene-engineer.md",
+        "bytes": 14172
+      },
+      {
+        "path": "agents/section-508-accessibility-specialist.md",
+        "bytes": 26033
+      },
+      {
+        "path": "agents/security-architect.md",
+        "bytes": 18158
+      },
+      {
+        "path": "agents/senior-developer.md",
+        "bytes": 6178
+      },
+      {
+        "path": "agents/senior-secops-engineer.md",
+        "bytes": 32371
+      },
+      {
+        "path": "agents/servicenow-developer-mentor.md",
+        "bytes": 11659
+      },
+      {
+        "path": "agents/software-architect.md",
+        "bytes": 6387
+      },
+      {
+        "path": "agents/solidity-smart-contract-engineer.md",
+        "bytes": 21654
+      },
+      {
+        "path": "agents/sre-site-reliability-engineer.md",
+        "bytes": 3803
+      },
+      {
+        "path": "agents/technical-writer.md",
+        "bytes": 14219
+      },
+      {
+        "path": "agents/threat-detection-engineer.md",
+        "bytes": 25916
+      },
+      {
+        "path": "agents/threat-intelligence-analyst.md",
+        "bytes": 29008
+      },
+      {
+        "path": "agents/universal-document-compiler.md",
+        "bytes": 19937
+      },
+      {
+        "path": "agents/uswds-developer.md",
+        "bytes": 23702
+      },
+      {
+        "path": "agents/video-streaming-engineer.md",
+        "bytes": 12817
+      },
+      {
+        "path": "agents/voice-ai-integration-engineer.md",
+        "bytes": 28675
+      },
+      {
+        "path": "agents/webassembly-engineer.md",
+        "bytes": 12874
+      },
+      {
+        "path": "agents/wechat-mini-program-developer.md",
+        "bytes": 15891
+      },
+      {
+        "path": "agents/wordpress-performance-engineer.md",
+        "bytes": 23723
+      },
+      {
+        "path": "agents/wordpress-shopping-cart-engineer.md",
+        "bytes": 21746
+      },
+      {
+        "path": "cli.json",
+        "bytes": 784
+      },
+      {
+        "path": "cli.json.bak-cyberpunk-20261218",
+        "bytes": 792
+      },
+      {
+        "path": "cli.json.bak-remove-voice-20261212",
+        "bytes": 1022
+      },
+      {
+        "path": "cli.json.bak-voice-20261212",
+        "bytes": 792
+      },
+      {
+        "path": "cli.json.bak-voice2-20261212",
+        "bytes": 1022
+      },
+      {
+        "path": "commands/skillspector.md",
+        "bytes": 407
+      },
+      {
+        "path": "execsa-config.json",
+        "bytes": 269
+      },
+      {
+        "path": "execsa-config.json.bak-20261215-215627",
+        "bytes": 286
+      },
+      {
+        "path": "execsa-config.json.bak-smartfast-fake-20261215-215721",
+        "bytes": 283
+      },
+      {
+        "path": "omniroute/a2a-invoke.mjs",
+        "bytes": 1115
+      },
+      {
+        "path": "omniroute/duckduckgo-web.ts.original.ts",
+        "bytes": 35835
+      },
+      {
+        "path": "omniroute/duckduckgo-web.ts.patched.ts",
+        "bytes": 35868
+      },
+      {
+        "path": "omniroute/gen-models.js",
+        "bytes": 4430
+      },
+      {
+        "path": "omniroute/limit-conflicts-report.json",
+        "bytes": 1135
+      },
+      {
+        "path": "omniroute/models-final-current.txt",
+        "bytes": 10259
+      },
+      {
+        "path": "omniroute/node-machine-id-android.patch",
+        "bytes": 138
+      },
+      {
+        "path": "omniroute/node-machine-id.dist.index.js.original.js",
+        "bytes": 18860
+      },
+      {
+        "path": "omniroute/omniroute-chunk-18731.js.before-debug.js",
+        "bytes": 22959
+      },
+      {
+        "path": "omniroute/omniroute-chunk-5050.js.before-debug.js",
+        "bytes": 43257
+      },
+      {
+        "path": "omniroute/omniroute-chunk-5050.js.original.js",
+        "bytes": 43234
+      },
+      {
+        "path": "omniroute/omniroute-chunk-5050.js.original.js.bak",
+        "bytes": 43234
+      },
+      {
+        "path": "omniroute/omniroute-chunk-5050.js.patched.js",
+        "bytes": 43257
+      },
+      {
+        "path": "omniroute/omniroute-ddg-dom-click.patch",
+        "bytes": 298
+      },
+      {
+        "path": "omniroute/omniroute-doctor-final.txt",
+        "bytes": 3338
+      },
+      {
+        "path": "omniroute/omniroute-restart-ddg-debug.log",
+        "bytes": 745
+      },
+      {
+        "path": "omniroute/omniroute-restart-dom-click.log",
+        "bytes": 744
+      },
+      {
+        "path": "omniroute/openapi-check.json",
+        "bytes": 435364
+      },
+      {
+        "path": "omniroute/opencode-plugin-v2-limit.patch",
+        "bytes": 888
+      },
+      {
+        "path": "omniroute/opencode-plugin-v2-local/LICENSE",
+        "bytes": 1079
+      },
+      {
+        "path": "omniroute/opencode-plugin-v2-local/README.md",
+        "bytes": 37515
+      },
+      {
+        "path": "omniroute/opencode-plugin-v2-local/dist/index.d.ts",
+        "bytes": 11660
+      },
+      {
+        "path": "omniroute/opencode-plugin-v2-local/dist/index.js",
+        "bytes": 884596
+      },
+      {
+        "path": "omniroute/opencode-plugin-v2-local/package-lock.json",
+        "bytes": 170822
+      },
+      {
+        "path": "omniroute/opencode-plugin-v2-local/package.json",
+        "bytes": 1853
+      },
+      {
+        "path": "omniroute/opencode-plugin-v2-local/server.js",
+        "bytes": 579
+      },
+      {
+        "path": "omniroute/opencode-plugin-v2.index.js.original.js",
+        "bytes": 884395
+      },
+      {
+        "path": "omniroute/opencode-plugin-v2.index.js.patched.js",
+        "bytes": 884596
+      },
+      {
+        "path": "omniroute/playwright-android-cache.patch",
+        "bytes": 1726
+      },
+      {
+        "path": "omniroute/playwright-core.coreBundle.js.original.js",
+        "bytes": 3425603
+      },
+      {
+        "path": "omniroute/providers-check.json",
+        "bytes": 15357
+      },
+      {
+        "path": "omniroute/refresh.sh",
+        "bytes": 1367
+      },
+      {
+        "path": "omniroute/restart-ddg-fast-debug.log",
+        "bytes": 744
+      },
+      {
+        "path": "omniroute/restart-ddg-slow-only.log",
+        "bytes": 745
+      },
+      {
+        "path": "omniroute/restart-production-dom-clean.log",
+        "bytes": 745
+      },
+      {
+        "path": "omniroute/verified-max-potential.json",
+        "bytes": 22453
+      },
+      {
+        "path": "opencode.json",
+        "bytes": 139282
+      },
+      {
+        "path": "plugins/background-agents.js",
+        "bytes": 10208
+      },
+      {
+        "path": "plugins/execsa/index.js",
+        "bytes": 7326
+      },
+      {
+        "path": "plugins/execsa/package.json",
+        "bytes": 115
+      },
+      {
+        "path": "plugins/execsa/tui.js",
+        "bytes": 3330
+      },
+      {
+        "path": "plugins/graphify.js",
+        "bytes": 3023
+      },
+      {
+        "path": "plugins/opencode-pty-v2.js",
+        "bytes": 210
+      },
+      {
+        "path": "plugins/termux-notify.js",
+        "bytes": 3237
+      },
+      {
+        "path": "secrets/github_token",
+        "bytes": 40
+      },
+      {
+        "path": "service-stable.json",
+        "bytes": 64
+      },
+      {
+        "path": "service.json",
+        "bytes": 64
+      },
+      {
+        "path": "skills/3d-games/SKILL.md",
+        "bytes": 3503
+      },
+      {
+        "path": "skills/README.md",
+        "bytes": 15333
+      },
+      {
+        "path": "skills/agent-reach/SKILL.md",
+        "bytes": 7880
+      },
+      {
+        "path": "skills/agent-reach/SKILL_en.md",
+        "bytes": 8608
+      },
+      {
+        "path": "skills/agent-reach/references/capabilities.md",
+        "bytes": 3431
+      },
+      {
+        "path": "skills/agent-reach/references/maintenance.md",
+        "bytes": 1621
+      },
+      {
+        "path": "skills/agent-reach/references/sessions.md",
+        "bytes": 3870
+      },
+      {
+        "path": "skills/apk-reverse/SKILL.md",
+        "bytes": 11140
+      },
+      {
+        "path": "skills/apk-reverse/references/android-advanced.md",
+        "bytes": 10876
+      },
+      {
+        "path": "skills/apk-reverse/references/apk-security-checklist.md",
+        "bytes": 6979
+      },
+      {
+        "path": "skills/apk-reverse/references/frida-bypass-kit.md",
+        "bytes": 2436
+      },
+      {
+        "path": "skills/apk-reverse/references/frida-cookbook.md",
+        "bytes": 14149
+      },
+      {
+        "path": "skills/apk-reverse/scripts/decode.ps1",
+        "bytes": 5769
+      },
+      {
+        "path": "skills/apk-reverse/scripts/decode.sh",
+        "bytes": 4885
+      },
+      {
+        "path": "skills/apk-reverse/scripts/frida-run.ps1",
+        "bytes": 4285
+      },
+      {
+        "path": "skills/apk-reverse/scripts/frida-run.sh",
+        "bytes": 4083
+      },
+      {
+        "path": "skills/apk-reverse/scripts/manifest-summary.ps1",
+        "bytes": 2695
+      },
+      {
+        "path": "skills/apk-reverse/scripts/rebuild-sign-install.ps1",
+        "bytes": 6889
+      },
+      {
+        "path": "skills/apk-reverse/scripts/rebuild-sign-install.sh",
+        "bytes": 6737
+      },
+      {
+        "path": "skills/audit-prompt-caching/SKILL.md",
+        "bytes": 22118
+      },
+      {
+        "path": "skills/audit-prompt-caching/agents/openai.yaml",
+        "bytes": 260
+      },
+      {
+        "path": "skills/audit-prompt-caching/evals/evals.json",
+        "bytes": 46993
+      },
+      {
+        "path": "skills/audit-prompt-caching/evals/trigger_eval.json",
+        "bytes": 5851
+      },
+      {
+        "path": "skills/audit-prompt-caching/references/agent-tools.md",
+        "bytes": 11805
+      },
+      {
+        "path": "skills/audit-prompt-caching/references/anthropic.md",
+        "bytes": 15355
+      },
+      {
+        "path": "skills/audit-prompt-caching/references/azure-openai.md",
+        "bytes": 8115
+      },
+      {
+        "path": "skills/audit-prompt-caching/references/bedrock.md",
+        "bytes": 8319
+      },
+      {
+        "path": "skills/audit-prompt-caching/references/deepseek.md",
+        "bytes": 5855
+      },
+      {
+        "path": "skills/audit-prompt-caching/references/economics.md",
+        "bytes": 4384
+      },
+      {
+        "path": "skills/audit-prompt-caching/references/gemini.md",
+        "bytes": 10601
+      },
+      {
+        "path": "skills/audit-prompt-caching/references/mastra.md",
+        "bytes": 6381
+      },
+      {
+        "path": "skills/audit-prompt-caching/references/mechanics.md",
+        "bytes": 5375
+      },
+      {
+        "path": "skills/audit-prompt-caching/references/minimax.md",
+        "bytes": 3075
+      },
+      {
+        "path": "skills/audit-prompt-caching/references/mistral.md",
+        "bytes": 2584
+      },
+      {
+        "path": "skills/audit-prompt-caching/references/moonshot.md",
+        "bytes": 11721
+      },
+      {
+        "path": "skills/audit-prompt-caching/references/observability.md",
+        "bytes": 12644
+      },
+      {
+        "path": "skills/audit-prompt-caching/references/openai.md",
+        "bytes": 13129
+      },
+      {
+        "path": "skills/audit-prompt-caching/references/openrouter.md",
+        "bytes": 6267
+      },
+      {
+        "path": "skills/audit-prompt-caching/references/operational-playbook.md",
+        "bytes": 2296
+      },
+      {
+        "path": "skills/audit-prompt-caching/references/predeploy-checklist.md",
+        "bytes": 3641
+      },
+      {
+        "path": "skills/audit-prompt-caching/references/qwen.md",
+        "bytes": 7167
+      },
+      {
+        "path": "skills/audit-prompt-caching/references/report-template.md",
+        "bytes": 6988
+      },
+      {
+        "path": "skills/audit-prompt-caching/references/routing-evidence.md",
+        "bytes": 6319
+      },
+      {
+        "path": "skills/audit-prompt-caching/references/rules.json",
+        "bytes": 8982
+      },
+      {
+        "path": "skills/audit-prompt-caching/references/sglang.md",
+        "bytes": 4186
+      },
+      {
+        "path": "skills/audit-prompt-caching/references/tencent.md",
+        "bytes": 2380
+      },
+      {
+        "path": "skills/audit-prompt-caching/references/use-cases.md",
+        "bytes": 2796
+      },
+      {
+        "path": "skills/audit-prompt-caching/references/vercel-ai-sdk.md",
+        "bytes": 8553
+      },
+      {
+        "path": "skills/audit-prompt-caching/references/vllm.md",
+        "bytes": 26710
+      },
+      {
+        "path": "skills/audit-prompt-caching/references/xai.md",
+        "bytes": 3114
+      },
+      {
+        "path": "skills/audit-prompt-caching/references/xiaomi.md",
+        "bytes": 2489
+      },
+      {
+        "path": "skills/audit-prompt-caching/references/yandexgpt.md",
+        "bytes": 4696
+      },
+      {
+        "path": "skills/audit-prompt-caching/references/zai.md",
+        "bytes": 5219
+      },
+      {
+        "path": "skills/audit-prompt-caching/scripts/__pycache__/analyze_routing_logs.cpython-314.pyc",
+        "bytes": 20817
+      },
+      {
+        "path": "skills/audit-prompt-caching/scripts/__pycache__/analyze_usage_logs.cpython-314.pyc",
+        "bytes": 32488
+      },
+      {
+        "path": "skills/audit-prompt-caching/scripts/__pycache__/estimate_cache_roi.cpython-314.pyc",
+        "bytes": 7132
+      },
+      {
+        "path": "skills/audit-prompt-caching/scripts/__pycache__/extract_llm_calls.cpython-314.pyc",
+        "bytes": 18632
+      },
+      {
+        "path": "skills/audit-prompt-caching/scripts/__pycache__/layout_linter.cpython-314.pyc",
+        "bytes": 25148
+      },
+      {
+        "path": "skills/audit-prompt-caching/scripts/__pycache__/prefix_stability_check.cpython-314.pyc",
+        "bytes": 6116
+      },
+      {
+        "path": "skills/audit-prompt-caching/scripts/__pycache__/render_audit_report.cpython-314.pyc",
+        "bytes": 20292
+      },
+      {
+        "path": "skills/audit-prompt-caching/scripts/__pycache__/run_trigger_eval.cpython-314.pyc",
+        "bytes": 4328
+      },
+      {
+        "path": "skills/audit-prompt-caching/scripts/__pycache__/validate_skill_package.cpython-314.pyc",
+        "bytes": 5718
+      },
+      {
+        "path": "skills/audit-prompt-caching/scripts/analyze_routing_logs.py",
+        "bytes": 14666
+      },
+      {
+        "path": "skills/audit-prompt-caching/scripts/analyze_usage_logs.py",
+        "bytes": 26489
+      },
+      {
+        "path": "skills/audit-prompt-caching/scripts/estimate_cache_roi.py",
+        "bytes": 5979
+      },
+      {
+        "path": "skills/audit-prompt-caching/scripts/extract_llm_calls.py",
+        "bytes": 17656
+      },
+      {
+        "path": "skills/audit-prompt-caching/scripts/layout_linter.py",
+        "bytes": 22051
+      },
+      {
+        "path": "skills/audit-prompt-caching/scripts/prefix_stability_check.py",
+        "bytes": 4100
+      },
+      {
+        "path": "skills/audit-prompt-caching/scripts/render_audit_report.py",
+        "bytes": 17554
+      },
+      {
+        "path": "skills/audit-prompt-caching/scripts/run_trigger_eval.py",
+        "bytes": 2412
+      },
+      {
+        "path": "skills/audit-prompt-caching/scripts/validate_skill_package.py",
+        "bytes": 3554
+      },
+      {
+        "path": "skills/brainstorming/SKILL.md",
+        "bytes": 15190
+      },
+      {
+        "path": "skills/brainstorming/builder-check-prompt.md",
+        "bytes": 881
+      },
+      {
+        "path": "skills/brainstorming/scripts/frame-template.html",
+        "bytes": 8094
+      },
+      {
+        "path": "skills/brainstorming/scripts/helper.js",
+        "bytes": 5615
+      },
+      {
+        "path": "skills/brainstorming/scripts/server.cjs",
+        "bytes": 25699
+      },
+      {
+        "path": "skills/brainstorming/scripts/start-server.sh",
+        "bytes": 7315
+      },
+      {
+        "path": "skills/brainstorming/scripts/stop-server.sh",
+        "bytes": 3263
+      },
+      {
+        "path": "skills/brainstorming/visual-companion.md",
+        "bytes": 13413
+      },
+      {
+        "path": "skills/canvas-design/LICENSE.txt",
+        "bytes": 11345
+      },
+      {
+        "path": "skills/canvas-design/SKILL.md",
+        "bytes": 11939
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/ArsenalSC-OFL.txt",
+        "bytes": 4373
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/ArsenalSC-Regular.ttf",
+        "bytes": 165848
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/BigShoulders-Bold.ttf",
+        "bytes": 94528
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/BigShoulders-OFL.txt",
+        "bytes": 4397
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/BigShoulders-Regular.ttf",
+        "bytes": 94396
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/Boldonse-OFL.txt",
+        "bytes": 4390
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/Boldonse-Regular.ttf",
+        "bytes": 77168
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/BricolageGrotesque-Bold.ttf",
+        "bytes": 90952
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/BricolageGrotesque-OFL.txt",
+        "bytes": 4403
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/BricolageGrotesque-Regular.ttf",
+        "bytes": 90920
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/CrimsonPro-Bold.ttf",
+        "bytes": 107352
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/CrimsonPro-Italic.ttf",
+        "bytes": 108828
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/CrimsonPro-OFL.txt",
+        "bytes": 4394
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/CrimsonPro-Regular.ttf",
+        "bytes": 106696
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/DMMono-OFL.txt",
+        "bytes": 4392
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/DMMono-Regular.ttf",
+        "bytes": 48852
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/EricaOne-OFL.txt",
+        "bytes": 4410
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/EricaOne-Regular.ttf",
+        "bytes": 24872
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/GeistMono-Bold.ttf",
+        "bytes": 78304
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/GeistMono-OFL.txt",
+        "bytes": 4388
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/GeistMono-Regular.ttf",
+        "bytes": 78232
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/Gloock-OFL.txt",
+        "bytes": 4381
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/Gloock-Regular.ttf",
+        "bytes": 95156
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/IBMPlexMono-Bold.ttf",
+        "bytes": 136008
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/IBMPlexMono-OFL.txt",
+        "bytes": 4363
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/IBMPlexMono-Regular.ttf",
+        "bytes": 133796
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/IBMPlexSerif-Bold.ttf",
+        "bytes": 161000
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/IBMPlexSerif-BoldItalic.ttf",
+        "bytes": 169840
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/IBMPlexSerif-Italic.ttf",
+        "bytes": 170004
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/IBMPlexSerif-Regular.ttf",
+        "bytes": 160380
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/InstrumentSans-Bold.ttf",
+        "bytes": 68084
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/InstrumentSans-BoldItalic.ttf",
+        "bytes": 70004
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/InstrumentSans-Italic.ttf",
+        "bytes": 69900
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/InstrumentSans-OFL.txt",
+        "bytes": 4403
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/InstrumentSans-Regular.ttf",
+        "bytes": 68028
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/InstrumentSerif-Italic.ttf",
+        "bytes": 70868
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/InstrumentSerif-Regular.ttf",
+        "bytes": 69312
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/Italiana-OFL.txt",
+        "bytes": 4394
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/Italiana-Regular.ttf",
+        "bytes": 27184
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/JetBrainsMono-Bold.ttf",
+        "bytes": 114828
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/JetBrainsMono-OFL.txt",
+        "bytes": 4399
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/JetBrainsMono-Regular.ttf",
+        "bytes": 114904
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/Jura-Light.ttf",
+        "bytes": 154308
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/Jura-Medium.ttf",
+        "bytes": 154488
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/Jura-OFL.txt",
+        "bytes": 4380
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/LibreBaskerville-OFL.txt",
+        "bytes": 4449
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/LibreBaskerville-Regular.ttf",
+        "bytes": 147584
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/Lora-Bold.ttf",
+        "bytes": 133828
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/Lora-BoldItalic.ttf",
+        "bytes": 140332
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/Lora-Italic.ttf",
+        "bytes": 139328
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/Lora-OFL.txt",
+        "bytes": 4423
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/Lora-Regular.ttf",
+        "bytes": 133888
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/NationalPark-Bold.ttf",
+        "bytes": 79208
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/NationalPark-OFL.txt",
+        "bytes": 4399
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/NationalPark-Regular.ttf",
+        "bytes": 76424
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/NothingYouCouldDo-OFL.txt",
+        "bytes": 4363
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/NothingYouCouldDo-Regular.ttf",
+        "bytes": 32020
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/Outfit-Bold.ttf",
+        "bytes": 55392
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/Outfit-OFL.txt",
+        "bytes": 4389
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/Outfit-Regular.ttf",
+        "bytes": 54912
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/PixelifySans-Medium.ttf",
+        "bytes": 51072
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/PixelifySans-OFL.txt",
+        "bytes": 4395
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/PoiretOne-OFL.txt",
+        "bytes": 4366
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/PoiretOne-Regular.ttf",
+        "bytes": 45244
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/RedHatMono-Bold.ttf",
+        "bytes": 34420
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/RedHatMono-OFL.txt",
+        "bytes": 4394
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/RedHatMono-Regular.ttf",
+        "bytes": 34488
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/Silkscreen-OFL.txt",
+        "bytes": 4394
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/Silkscreen-Regular.ttf",
+        "bytes": 31960
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/SmoochSans-Medium.ttf",
+        "bytes": 59704
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/SmoochSans-OFL.txt",
+        "bytes": 4396
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/Tektur-Medium.ttf",
+        "bytes": 76248
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/Tektur-OFL.txt",
+        "bytes": 4385
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/Tektur-Regular.ttf",
+        "bytes": 75604
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/WorkSans-Bold.ttf",
+        "bytes": 191304
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/WorkSans-BoldItalic.ttf",
+        "bytes": 175772
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/WorkSans-Italic.ttf",
+        "bytes": 174280
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/WorkSans-OFL.txt",
+        "bytes": 4397
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/WorkSans-Regular.ttf",
+        "bytes": 188916
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/YoungSerif-OFL.txt",
+        "bytes": 4398
+      },
+      {
+        "path": "skills/canvas-design/canvas-fonts/YoungSerif-Regular.ttf",
+        "bytes": 105136
+      },
+      {
+        "path": "skills/code-review-and-quality/SKILL.md",
+        "bytes": 21762
+      },
+      {
+        "path": "skills/code-review-and-quality/references/shared/agent-first-clis.md",
+        "bytes": 4812
+      },
+      {
+        "path": "skills/code-review-and-quality/references/shared/performance-checklist.md",
+        "bytes": 13292
+      },
+      {
+        "path": "skills/code-review-and-quality/references/shared/security-checklist.md",
+        "bytes": 14993
+      },
+      {
+        "path": "skills/coderabbit-mcp-ops/SKILL.md",
+        "bytes": 2125
+      },
+      {
+        "path": "skills/ctx-doctor/SKILL.md",
+        "bytes": 250
+      },
+      {
+        "path": "skills/ctx-stats/SKILL.md",
+        "bytes": 322
+      },
+      {
+        "path": "skills/ctx-upgrade/SKILL.md",
+        "bytes": 260
+      },
+      {
+        "path": "skills/device-sweep/SKILL.md",
+        "bytes": 3795
+      },
+      {
+        "path": "skills/engine-selection/SKILL.md",
+        "bytes": 5220
+      },
+      {
+        "path": "skills/ffmpeg-skill/SKILL.md",
+        "bytes": 15386
+      },
+      {
+        "path": "skills/ffmpeg-skill/references/architecture.ja.md",
+        "bytes": 1652
+      },
+      {
+        "path": "skills/ffmpeg-skill/references/architecture.md",
+        "bytes": 1380
+      },
+      {
+        "path": "skills/ffmpeg-skill/references/ci-platform-pitfalls.md",
+        "bytes": 14527
+      },
+      {
+        "path": "skills/ffmpeg-skill/references/devices.md",
+        "bytes": 3072
+      },
+      {
+        "path": "skills/ffmpeg-skill/references/flags.md",
+        "bytes": 3054
+      },
+      {
+        "path": "skills/ffmpeg-skill/references/gotchas.md",
+        "bytes": 31184
+      },
+      {
+        "path": "skills/ffmpeg-skill/references/process-pitfalls.md",
+        "bytes": 16946
+      },
+      {
+        "path": "skills/ffmpeg-skill/references/report.md",
+        "bytes": 4248
+      },
+      {
+        "path": "skills/ffmpeg-skill/references/requests.md",
+        "bytes": 17833
+      },
+      {
+        "path": "skills/ffmpeg-skill/references/scripts.md",
+        "bytes": 229951
+      },
+      {
+        "path": "skills/ffmpeg-skill/references/timestamps.md",
+        "bytes": 524
+      },
+      {
+        "path": "skills/ffmpeg-skill/references/workflow.md",
+        "bytes": 11565
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/_ass_overlay.py",
+        "bytes": 19256
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/_common/__init__.py",
+        "bytes": 18253
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/_common/__pycache__/__init__.cpython-314.pyc",
+        "bytes": 23523
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/_common/__pycache__/alpha.cpython-314.pyc",
+        "bytes": 46837
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/_common/__pycache__/asr.cpython-314.pyc",
+        "bytes": 94392
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/_common/__pycache__/color.cpython-314.pyc",
+        "bytes": 41923
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/_common/__pycache__/decision.cpython-314.pyc",
+        "bytes": 190941
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/_common/__pycache__/drawtext.cpython-314.pyc",
+        "bytes": 21107
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/_common/__pycache__/emit.cpython-314.pyc",
+        "bytes": 122882
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/_common/__pycache__/emoji.cpython-314.pyc",
+        "bytes": 33627
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/_common/__pycache__/fonts.cpython-314.pyc",
+        "bytes": 60454
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/_common/__pycache__/probe.cpython-314.pyc",
+        "bytes": 139420
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/_common/__pycache__/runner.cpython-314.pyc",
+        "bytes": 339028
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/_common/__pycache__/text.cpython-314.pyc",
+        "bytes": 6449
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/_common/__pycache__/wrap.cpython-314.pyc",
+        "bytes": 57928
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/_common/alpha.py",
+        "bytes": 33555
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/_common/asr.py",
+        "bytes": 69205
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/_common/bands.py",
+        "bytes": 10183
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/_common/color.py",
+        "bytes": 32666
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/_common/decision.py",
+        "bytes": 144135
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/_common/drawtext.py",
+        "bytes": 15332
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/_common/emit.py",
+        "bytes": 81683
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/_common/emoji.py",
+        "bytes": 26020
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/_common/eq.py",
+        "bytes": 12546
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/_common/fonts.py",
+        "bytes": 49645
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/_common/pacing.py",
+        "bytes": 13890
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/_common/pacing_edit.py",
+        "bytes": 23863
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/_common/placement.py",
+        "bytes": 6315
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/_common/probe.py",
+        "bytes": 98455
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/_common/runner.py",
+        "bytes": 238772
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/_common/text.py",
+        "bytes": 3969
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/_common/timeline.py",
+        "bytes": 57869
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/_common/words.py",
+        "bytes": 9808
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/_common/wrap.py",
+        "bytes": 50963
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/_contract.py",
+        "bytes": 287518
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/_platforms.py",
+        "bytes": 13279
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/_review.html",
+        "bytes": 97536
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/_review.py",
+        "bytes": 15640
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/_smartcut.py",
+        "bytes": 25577
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/audio.py",
+        "bytes": 89001
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/background.py",
+        "bytes": 8040
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/batch.py",
+        "bytes": 84133
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/broll.py",
+        "bytes": 18805
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/caption.py",
+        "bytes": 139610
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/check.py",
+        "bytes": 69913
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/color.py",
+        "bytes": 48594
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/crop.py",
+        "bytes": 3641
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/cropdetect.py",
+        "bytes": 12545
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/cut.py",
+        "bytes": 141387
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/deinterlace.py",
+        "bytes": 4381
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/denoise.py",
+        "bytes": 4818
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/export.py",
+        "bytes": 80514
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/fit.py",
+        "bytes": 69782
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/freeze.py",
+        "bytes": 13091
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/graphics.py",
+        "bytes": 62566
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/grid.py",
+        "bytes": 15127
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/insert.py",
+        "bytes": 6696
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/join.py",
+        "bytes": 71264
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/look.py",
+        "bytes": 27685
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/loop.py",
+        "bytes": 22993
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/loudness.py",
+        "bytes": 28417
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/metadata.py",
+        "bytes": 25618
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/multicam.py",
+        "bytes": 23014
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/overlay.py",
+        "bytes": 51107
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/pad.py",
+        "bytes": 6992
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/probe.py",
+        "bytes": 8261
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/proxy.py",
+        "bytes": 4739
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/redact.py",
+        "bytes": 10558
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/render.py",
+        "bytes": 178156
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/report.py",
+        "bytes": 19935
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/reverse.py",
+        "bytes": 6886
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/scenes.py",
+        "bytes": 28609
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/sequence.py",
+        "bytes": 14317
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/silence.py",
+        "bytes": 65568
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/speedramp.py",
+        "bytes": 12272
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/sphere.py",
+        "bytes": 8395
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/stabilize.py",
+        "bytes": 8536
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/straighten.py",
+        "bytes": 6881
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/sync.py",
+        "bytes": 30144
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/verify.py",
+        "bytes": 22896
+      },
+      {
+        "path": "skills/ffmpeg-skill/scripts/waveform.py",
+        "bytes": 33374
+      },
+      {
+        "path": "skills/free-models/SKILL.md",
+        "bytes": 1637
+      },
+      {
+        "path": "skills/frontend-design/LICENSE.txt",
+        "bytes": 10174
+      },
+      {
+        "path": "skills/frontend-design/SKILL.md",
+        "bytes": 9390
+      },
+      {
+        "path": "skills/game-audio/SKILL.md",
+        "bytes": 6040
+      },
+      {
+        "path": "skills/game-design/SKILL.md",
+        "bytes": 3813
+      },
+      {
+        "path": "skills/git-advanced-workflows/SKILL.md",
+        "bytes": 5571
+      },
+      {
+        "path": "skills/git-advanced-workflows/references/details.md",
+        "bytes": 3999
+      },
+      {
+        "path": "skills/git-skills-tools-mine/SKILL.md",
+        "bytes": 1529
+      },
+      {
+        "path": "skills/git-skills-tools-mine/__pycache__/mine_git_tools.cpython-314.pyc",
+        "bytes": 8036
+      },
+      {
+        "path": "skills/git-skills-tools-mine/mine_git_tools.py",
+        "bytes": 3653
+      },
+      {
+        "path": "skills/graphify/.graphify_version",
+        "bytes": 7
+      },
+      {
+        "path": "skills/graphify/SKILL.md",
+        "bytes": 51700
+      },
+      {
+        "path": "skills/graphify/references/add-watch.md",
+        "bytes": 2704
+      },
+      {
+        "path": "skills/graphify/references/exports.md",
+        "bytes": 4789
+      },
+      {
+        "path": "skills/graphify/references/extraction-spec.md",
+        "bytes": 9705
+      },
+      {
+        "path": "skills/graphify/references/github-and-merge.md",
+        "bytes": 2177
+      },
+      {
+        "path": "skills/graphify/references/hooks.md",
+        "bytes": 2109
+      },
+      {
+        "path": "skills/graphify/references/query.md",
+        "bytes": 14775
+      },
+      {
+        "path": "skills/graphify/references/transcribe.md",
+        "bytes": 3173
+      },
+      {
+        "path": "skills/graphify/references/update.md",
+        "bytes": 12335
+      },
+      {
+        "path": "skills/i-have-adhd/SKILL.md",
+        "bytes": 7201
+      },
+      {
+        "path": "skills/improve-system/SKILL.md",
+        "bytes": 1779
+      },
+      {
+        "path": "skills/improve-system/scripts/__pycache__/rate_limits.cpython-314.pyc",
+        "bytes": 5853
+      },
+      {
+        "path": "skills/improve-system/scripts/rate_limits.py",
+        "bytes": 3286
+      },
+      {
+        "path": "skills/incremental-implementation/SKILL.md",
+        "bytes": 9630
+      },
+      {
+        "path": "skills/incremental-implementation/references/shared/definition-of-done.md",
+        "bytes": 3798
+      },
+      {
+        "path": "skills/inference-optimisation/SKILL.md",
+        "bytes": 10064
+      },
+      {
+        "path": "skills/inference-optimisation/examples/ceiling-ornith-b390.json",
+        "bytes": 469
+      },
+      {
+        "path": "skills/inference-optimisation/examples/config-existing-server.json",
+        "bytes": 173
+      },
+      {
+        "path": "skills/inference-optimisation/examples/config-sglang-docker.json",
+        "bytes": 1318
+      },
+      {
+        "path": "skills/inference-optimisation/references/ceilings.md",
+        "bytes": 4429
+      },
+      {
+        "path": "skills/inference-optimisation/references/gotchas.md",
+        "bytes": 3936
+      },
+      {
+        "path": "skills/inference-optimisation/references/levers.md",
+        "bytes": 6755
+      },
+      {
+        "path": "skills/inference-optimisation/references/methodology.md",
+        "bytes": 4616
+      },
+      {
+        "path": "skills/inference-optimisation/references/publishing.md",
+        "bytes": 3566
+      },
+      {
+        "path": "skills/inference-optimisation/scripts/bench.py",
+        "bytes": 12779
+      },
+      {
+        "path": "skills/inference-optimisation/scripts/ceiling.py",
+        "bytes": 2663
+      },
+      {
+        "path": "skills/inference-optimisation/scripts/mem.sh",
+        "bytes": 1588
+      },
+      {
+        "path": "skills/inference-optimisation/scripts/queue.sh",
+        "bytes": 786
+      },
+      {
+        "path": "skills/live-data/SKILL.md",
+        "bytes": 964
+      },
+      {
+        "path": "skills/local-autofix/SKILL.md",
+        "bytes": 1830
+      },
+      {
+        "path": "skills/local-code-review/SKILL.md",
+        "bytes": 2589
+      },
+      {
+        "path": "skills/local-code-review/scripts/__pycache__/scope_scan.cpython-314.pyc",
+        "bytes": 6349
+      },
+      {
+        "path": "skills/local-code-review/scripts/scope_scan.py",
+        "bytes": 3381
+      },
+      {
+        "path": "skills/local-review-config/SKILL.md",
+        "bytes": 1757
+      },
+      {
+        "path": "skills/local-secure-triage/SKILL.md",
+        "bytes": 1996
+      },
+      {
+        "path": "skills/mcp-builder/LICENSE.txt",
+        "bytes": 11345
+      },
+      {
+        "path": "skills/mcp-builder/SKILL.md",
+        "bytes": 11129
+      },
+      {
+        "path": "skills/mcp-builder/reference/evaluation.md",
+        "bytes": 21663
+      },
+      {
+        "path": "skills/mcp-builder/reference/mcp_best_practices.md",
+        "bytes": 7330
+      },
+      {
+        "path": "skills/mcp-builder/reference/node_mcp_server.md",
+        "bytes": 28745
+      },
+      {
+        "path": "skills/mcp-builder/reference/node_mcp_server_v2.md",
+        "bytes": 35171
+      },
+      {
+        "path": "skills/mcp-builder/reference/python_mcp_server.md",
+        "bytes": 25099
+      },
+      {
+        "path": "skills/mcp-builder/scripts/connections.py",
+        "bytes": 4875
+      },
+      {
+        "path": "skills/mcp-builder/scripts/evaluation.py",
+        "bytes": 12579
+      },
+      {
+        "path": "skills/mcp-builder/scripts/example_evaluation.xml",
+        "bytes": 1194
+      },
+      {
+        "path": "skills/mcp-builder/scripts/requirements.txt",
+        "bytes": 29
+      },
+      {
+        "path": "skills/mcp-passthrough/SKILL.md",
+        "bytes": 2067
+      },
+      {
+        "path": "skills/memory-engineering/SKILL.md",
+        "bytes": 6503
+      },
+      {
+        "path": "skills/memory-engineering/assets/forgetting_policy_template.md",
+        "bytes": 4511
+      },
+      {
+        "path": "skills/memory-engineering/assets/memory_design_spec.example.json",
+        "bytes": 2098
+      },
+      {
+        "path": "skills/memory-engineering/assets/memory_engineer_worksheet.md",
+        "bytes": 5439
+      },
+      {
+        "path": "skills/memory-engineering/references/forgetting_policy_design.md",
+        "bytes": 8877
+      },
+      {
+        "path": "skills/memory-engineering/references/memory_control_and_governance.md",
+        "bytes": 7544
+      },
+      {
+        "path": "skills/memory-engineering/references/memory_cost_canon.md",
+        "bytes": 7030
+      },
+      {
+        "path": "skills/memory-engineering/references/what_to_keep.md",
+        "bytes": 7786
+      },
+      {
+        "path": "skills/memory-engineering/scripts/forgetting_policy_linter.py",
+        "bytes": 15509
+      },
+      {
+        "path": "skills/memory-engineering/scripts/memory_architecture_picker.py",
+        "bytes": 15780
+      },
+      {
+        "path": "skills/memory-engineering/scripts/memory_cost_profiler.py",
+        "bytes": 13675
+      },
+      {
+        "path": "skills/memory-engineering/scripts/memory_density_auditor.py",
+        "bytes": 26561
+      },
+      {
+        "path": "skills/memory-lite/SKILL.md",
+        "bytes": 916
+      },
+      {
+        "path": "skills/mobile-games/SKILL.md",
+        "bytes": 3450
+      },
+      {
+        "path": "skills/multi-channel-sweep/SKILL.md",
+        "bytes": 3188
+      },
+      {
+        "path": "skills/omni-combos-routing/SKILL.md",
+        "bytes": 9806
+      },
+      {
+        "path": "skills/omni-github-skills/SKILL.md",
+        "bytes": 1617
+      },
+      {
+        "path": "skills/omni-inference/SKILL.md",
+        "bytes": 24023
+      },
+      {
+        "path": "skills/omni-inference/references/endpoints.md",
+        "bytes": 62226
+      },
+      {
+        "path": "skills/omni-providers/SKILL.md",
+        "bytes": 10109
+      },
+      {
+        "path": "skills/omni-providers/references/endpoints.md",
+        "bytes": 29436
+      },
+      {
+        "path": "skills/ondevice-apk-build/SKILL.md",
+        "bytes": 2257
+      },
+      {
+        "path": "skills/own-coderabbit/SKILL.md",
+        "bytes": 1646
+      },
+      {
+        "path": "skills/paper-search-pro/SKILL.md",
+        "bytes": 66543
+      },
+      {
+        "path": "skills/paper-search-pro/assets/benchmark_queries/custom_zh_queries.json",
+        "bytes": 5949
+      },
+      {
+        "path": "skills/paper-search-pro/assets/benchmark_queries/litsearch_subset.json",
+        "bytes": 4841
+      },
+      {
+        "path": "skills/paper-search-pro/assets/benchmark_queries/sparbench_subset.json",
+        "bytes": 3143
+      },
+      {
+        "path": "skills/paper-search-pro/assets/default_config.yaml",
+        "bytes": 7289
+      },
+      {
+        "path": "skills/paper-search-pro/assets/md_template.md.jinja",
+        "bytes": 5858
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/.gitignore",
+        "bytes": 342
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/.parcelrc",
+        "bytes": 93
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/README.md",
+        "bytes": 2425
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/bundle.html",
+        "bytes": 7198281
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/components.json",
+        "bytes": 414
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/eslint.config.js",
+        "bytes": 591
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/index.html",
+        "bytes": 324
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/package.json",
+        "bytes": 2622
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/pnpm-lock.yaml",
+        "bytes": 232360
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/postcss.config.js",
+        "bytes": 80
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/public/favicon.svg",
+        "bytes": 9522
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/public/icons.svg",
+        "bytes": 5031
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/App.css",
+        "bytes": 64
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/App.tsx",
+        "bytes": 12830
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/assets/hero.png",
+        "bytes": 13057
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/assets/react.svg",
+        "bytes": 4126
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/assets/vite.svg",
+        "bytes": 8709
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/adapters/KickerAccordion.tsx",
+        "bytes": 2725
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/adapters/KickerAlert.tsx",
+        "bytes": 1572
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/adapters/SearchInput.tsx",
+        "bytes": 835
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/adapters/SegmentedToggle.tsx",
+        "bytes": 1815
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/adapters/SimpleTooltip.tsx",
+        "bytes": 1174
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/audit/AuditTab.tsx",
+        "bytes": 4777
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/audit/ComplianceSummary.tsx",
+        "bytes": 6420
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/audit/PhaseGroup.tsx",
+        "bytes": 2794
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/audit/PrismaRow.tsx",
+        "bytes": 8318
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/audit/StatusDot.tsx",
+        "bytes": 1189
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/audit/audit-utils.tsx",
+        "bytes": 8761
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/chrome/LayoutSwitcher.tsx",
+        "bytes": 12213
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/chrome/thumbs/Thumbs.tsx",
+        "bytes": 5147
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/extensions/ExtensionsTab.tsx",
+        "bytes": 1087
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/hero/FilterBar.tsx",
+        "bytes": 4451
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/hero/ReportTitle.tsx",
+        "bytes": 2664
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/hero/SliderWithZones.tsx",
+        "bytes": 2612
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/hero/TierStrip.tsx",
+        "bytes": 3445
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/hero/tops/BrandLink.tsx",
+        "bytes": 962
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/hero/tops/DocumentTop.tsx",
+        "bytes": 16004
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/hero/tops/EditorialTop.tsx",
+        "bytes": 11529
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/hero/tops/SwissTop.tsx",
+        "bytes": 16330
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/methods/CitationScatter.tsx",
+        "bytes": 11402
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/methods/DiscoveryCurve.tsx",
+        "bytes": 8931
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/methods/MethodologyAccordion.tsx",
+        "bytes": 2810
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/methods/MethodsTab.tsx",
+        "bytes": 12562
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/methods/RcsHistogram.tsx",
+        "bytes": 4370
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/methods/SearchStrategies.tsx",
+        "bytes": 31339
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/methods/SectionHeader.tsx",
+        "bytes": 1373
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/methods/Stat.tsx",
+        "bytes": 1215
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/methods/TierAllocation.tsx",
+        "bytes": 6713
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/methods/TopicsTreemap.tsx",
+        "bytes": 16691
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/methods/YearBarChart.tsx",
+        "bytes": 4002
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/methods/useInsights.ts",
+        "bytes": 3342
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/papers/JournalRank.tsx",
+        "bytes": 8557
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/papers/PaperCardItem.tsx",
+        "bytes": 9302
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/papers/PaperList.tsx",
+        "bytes": 5264
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/papers/PaperRowCatalog.tsx",
+        "bytes": 6280
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/papers/PaperRowIndex.tsx",
+        "bytes": 4203
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/papers/PaperRowIndexHeader.tsx",
+        "bytes": 1170
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/papers/PaperSheet.tsx",
+        "bytes": 21038
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/papers/QuickJump.tsx",
+        "bytes": 2090
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/papers/TierDot.tsx",
+        "bytes": 699
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/papers/TierHeader.tsx",
+        "bytes": 3297
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/papers/ZoneFilter.tsx",
+        "bytes": 6001
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/ui/accordion.tsx",
+        "bytes": 2001
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/ui/alert.tsx",
+        "bytes": 1598
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/ui/aspect-ratio.tsx",
+        "bytes": 140
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/ui/avatar.tsx",
+        "bytes": 1405
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/ui/badge.tsx",
+        "bytes": 1140
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/ui/breadcrumb.tsx",
+        "bytes": 2712
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/ui/button.tsx",
+        "bytes": 1902
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/ui/calendar.tsx",
+        "bytes": 7555
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/ui/card.tsx",
+        "bytes": 1828
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/ui/carousel.tsx",
+        "bytes": 6224
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/ui/chart.tsx",
+        "bytes": 10473
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/ui/checkbox.tsx",
+        "bytes": 1026
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/ui/collapsible.tsx",
+        "bytes": 315
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/ui/command.tsx",
+        "bytes": 4887
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/ui/context-menu.tsx",
+        "bytes": 7420
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/ui/dialog.tsx",
+        "bytes": 3835
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/ui/drawer.tsx",
+        "bytes": 3021
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/ui/dropdown-menu.tsx",
+        "bytes": 7606
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/ui/form.tsx",
+        "bytes": 4118
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/ui/hover-card.tsx",
+        "bytes": 1251
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/ui/input.tsx",
+        "bytes": 768
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/ui/label.tsx",
+        "bytes": 724
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/ui/menubar.tsx",
+        "bytes": 8622
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/ui/navigation-menu.tsx",
+        "bytes": 5124
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/ui/popover.tsx",
+        "bytes": 1356
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/ui/progress.tsx",
+        "bytes": 778
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/ui/radio-group.tsx",
+        "bytes": 1410
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/ui/resizable.tsx",
+        "bytes": 1709
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/ui/scroll-area.tsx",
+        "bytes": 1642
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/ui/select.tsx",
+        "bytes": 5731
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/ui/separator.tsx",
+        "bytes": 770
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/ui/sheet.tsx",
+        "bytes": 4280
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/ui/skeleton.tsx",
+        "bytes": 266
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/ui/slider.tsx",
+        "bytes": 1037
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/ui/sonner.tsx",
+        "bytes": 1461
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/ui/switch.tsx",
+        "bytes": 1162
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/ui/table.tsx",
+        "bytes": 2859
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/ui/tabs.tsx",
+        "bytes": 1877
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/ui/textarea.tsx",
+        "bytes": 649
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/ui/toggle-group.tsx",
+        "bytes": 1739
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/ui/toggle.tsx",
+        "bytes": 1486
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/components/ui/tooltip.tsx",
+        "bytes": 1253
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/fonts/geist-mono.woff2",
+        "bytes": 31368
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/fonts/geist-sans.woff2",
+        "bytes": 28396
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/index.css",
+        "bytes": 6232660
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/lib/format.ts",
+        "bytes": 2126
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/lib/i18n.ts",
+        "bytes": 38823
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/lib/mock-data.ts",
+        "bytes": 66183
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/lib/normalize.ts",
+        "bytes": 7749
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/lib/prisma-titles.ts",
+        "bytes": 3157
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/lib/safari-detect.ts",
+        "bytes": 1580
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/lib/types.ts",
+        "bytes": 8162
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/lib/utils.ts",
+        "bytes": 166
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/src/main.tsx",
+        "bytes": 1152
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/tailwind.config.js",
+        "bytes": 2157
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/tsconfig.app.json",
+        "bytes": 1052
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/tsconfig.json",
+        "bytes": 248
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/tsconfig.node.json",
+        "bytes": 591
+      },
+      {
+        "path": "skills/paper-search-pro/assets/webartifacts_app/paper-report/vite.config.ts",
+        "bytes": 244
+      },
+      {
+        "path": "skills/paper-search-pro/references/agent_mode.md",
+        "bytes": 49115
+      },
+      {
+        "path": "skills/paper-search-pro/references/arxiv_helper_cheatsheet.md",
+        "bytes": 7302
+      },
+      {
+        "path": "skills/paper-search-pro/references/citation_chasing.md",
+        "bytes": 5239
+      },
+      {
+        "path": "skills/paper-search-pro/references/classifier_subagent_prompt.md",
+        "bytes": 5134
+      },
+      {
+        "path": "skills/paper-search-pro/references/crossref_helper_cheatsheet.md",
+        "bytes": 6680
+      },
+      {
+        "path": "skills/paper-search-pro/references/error_handling.md",
+        "bytes": 9391
+      },
+      {
+        "path": "skills/paper-search-pro/references/journal_metrics.md",
+        "bytes": 14022
+      },
+      {
+        "path": "skills/paper-search-pro/references/openalex_helper_cheatsheet.md",
+        "bytes": 9128
+      },
+      {
+        "path": "skills/paper-search-pro/references/openreview_helper_cheatsheet.md",
+        "bytes": 7576
+      },
+      {
+        "path": "skills/paper-search-pro/references/output_files.md",
+        "bytes": 8393
+      },
+      {
+        "path": "skills/paper-search-pro/references/prisma_s_checklist.md",
+        "bytes": 8422
+      },
+      {
+        "path": "skills/paper-search-pro/references/pubmed_helper_cheatsheet.md",
+        "bytes": 7098
+      },
+      {
+        "path": "skills/paper-search-pro/references/query_planner.md",
+        "bytes": 14264
+      },
+      {
+        "path": "skills/paper-search-pro/references/rcs_rubric.md",
+        "bytes": 6936
+      },
+      {
+        "path": "skills/paper-search-pro/references/report_title.md",
+        "bytes": 8613
+      },
+      {
+        "path": "skills/paper-search-pro/references/runtime_bootstrap.md",
+        "bytes": 4918
+      },
+      {
+        "path": "skills/paper-search-pro/references/search_export/chinese_methodology.md",
+        "bytes": 17322
+      },
+      {
+        "path": "skills/paper-search-pro/references/search_export/filters_library.md",
+        "bytes": 7341
+      },
+      {
+        "path": "skills/paper-search-pro/references/search_export/methodology.md",
+        "bytes": 23938
+      },
+      {
+        "path": "skills/paper-search-pro/references/search_export/press_checklist.md",
+        "bytes": 6879
+      },
+      {
+        "path": "skills/paper-search-pro/references/search_export/proximity_table.json",
+        "bytes": 7146
+      },
+      {
+        "path": "skills/paper-search-pro/references/search_export/syntax_cards/acm_dl.md",
+        "bytes": 5542
+      },
+      {
+        "path": "skills/paper-search-pro/references/search_export/syntax_cards/cab_cabi.md",
+        "bytes": 11419
+      },
+      {
+        "path": "skills/paper-search-pro/references/search_export/syntax_cards/cinahl_ebsco.md",
+        "bytes": 9007
+      },
+      {
+        "path": "skills/paper-search-pro/references/search_export/syntax_cards/clinicaltrials_gov.md",
+        "bytes": 12296
+      },
+      {
+        "path": "skills/paper-search-pro/references/search_export/syntax_cards/cnki.md",
+        "bytes": 11987
+      },
+      {
+        "path": "skills/paper-search-pro/references/search_export/syntax_cards/cochrane_central.md",
+        "bytes": 7802
+      },
+      {
+        "path": "skills/paper-search-pro/references/search_export/syntax_cards/econlit_ebsco.md",
+        "bytes": 10037
+      },
+      {
+        "path": "skills/paper-search-pro/references/search_export/syntax_cards/embase_com.md",
+        "bytes": 6475
+      },
+      {
+        "path": "skills/paper-search-pro/references/search_export/syntax_cards/embase_ovid.md",
+        "bytes": 7444
+      },
+      {
+        "path": "skills/paper-search-pro/references/search_export/syntax_cards/eric.md",
+        "bytes": 6252
+      },
+      {
+        "path": "skills/paper-search-pro/references/search_export/syntax_cards/ieee_xplore.md",
+        "bytes": 6120
+      },
+      {
+        "path": "skills/paper-search-pro/references/search_export/syntax_cards/psycinfo_ebsco.md",
+        "bytes": 6640
+      },
+      {
+        "path": "skills/paper-search-pro/references/search_export/syntax_cards/psycinfo_ovid.md",
+        "bytes": 5816
+      },
+      {
+        "path": "skills/paper-search-pro/references/search_export/syntax_cards/pubmed.md",
+        "bytes": 6073
+      },
+      {
+        "path": "skills/paper-search-pro/references/search_export/syntax_cards/scifinder.md",
+        "bytes": 7719
+      },
+      {
+        "path": "skills/paper-search-pro/references/search_export/syntax_cards/scopus.md",
+        "bytes": 6589
+      },
+      {
+        "path": "skills/paper-search-pro/references/search_export/syntax_cards/sinomed.md",
+        "bytes": 12128
+      },
+      {
+        "path": "skills/paper-search-pro/references/search_export/syntax_cards/wanfang.md",
+        "bytes": 6312
+      },
+      {
+        "path": "skills/paper-search-pro/references/search_export/syntax_cards/wos.md",
+        "bytes": 6630
+      },
+      {
+        "path": "skills/paper-search-pro/references/setup.md",
+        "bytes": 11568
+      },
+      {
+        "path": "skills/paper-search-pro/references/source_routing.md",
+        "bytes": 28961
+      },
+      {
+        "path": "skills/paper-search-pro/references/ss_helper_cheatsheet.md",
+        "bytes": 8360
+      },
+      {
+        "path": "skills/paper-search-pro/references/stop_decision.md",
+        "bytes": 6871
+      },
+      {
+        "path": "skills/paper-search-pro/references/summary_writer.md",
+        "bytes": 5668
+      },
+      {
+        "path": "skills/paper-search-pro/references/tier_decision.md",
+        "bytes": 5286
+      },
+      {
+        "path": "skills/paper-search-pro/scripts/__init__.py",
+        "bytes": 39
+      },
+      {
+        "path": "skills/paper-search-pro/scripts/agent_search.py",
+        "bytes": 121643
+      },
+      {
+        "path": "skills/paper-search-pro/scripts/arxiv_helper.py",
+        "bytes": 16590
+      },
+      {
+        "path": "skills/paper-search-pro/scripts/config.py",
+        "bytes": 3119
+      },
+      {
+        "path": "skills/paper-search-pro/scripts/crossref_helper.py",
+        "bytes": 22506
+      },
+      {
+        "path": "skills/paper-search-pro/scripts/data_materialization.py",
+        "bytes": 36875
+      },
+      {
+        "path": "skills/paper-search-pro/scripts/detect_language.py",
+        "bytes": 2588
+      },
+      {
+        "path": "skills/paper-search-pro/scripts/discovery_curve.py",
+        "bytes": 21211
+      },
+      {
+        "path": "skills/paper-search-pro/scripts/federated_kg_resolver.py",
+        "bytes": 30009
+      },
+      {
+        "path": "skills/paper-search-pro/scripts/generate_exports.py",
+        "bytes": 13876
+      },
+      {
+        "path": "skills/paper-search-pro/scripts/html_renderer_webartifacts.py",
+        "bytes": 18311
+      },
+      {
+        "path": "skills/paper-search-pro/scripts/journal_rank.py",
+        "bytes": 37914
+      },
+      {
+        "path": "skills/paper-search-pro/scripts/md_report.py",
+        "bytes": 14310
+      },
+      {
+        "path": "skills/paper-search-pro/scripts/nssd_helper.py",
+        "bytes": 26625
+      },
+      {
+        "path": "skills/paper-search-pro/scripts/openalex_guard.py",
+        "bytes": 7304
+      },
+      {
+        "path": "skills/paper-search-pro/scripts/openalex_helper.py",
+        "bytes": 60910
+      },
+      {
+        "path": "skills/paper-search-pro/scripts/openreview_helper.py",
+        "bytes": 22243
+      },
+      {
+        "path": "skills/paper-search-pro/scripts/prisma_s_logger.py",
+        "bytes": 26249
+      },
+      {
+        "path": "skills/paper-search-pro/scripts/pubmed_helper.py",
+        "bytes": 15208
+      },
+      {
+        "path": "skills/paper-search-pro/scripts/quota_guard.py",
+        "bytes": 11411
+      },
+      {
+        "path": "skills/paper-search-pro/scripts/rank_filter.py",
+        "bytes": 19641
+      },
+      {
+        "path": "skills/paper-search-pro/scripts/rank_intent.py",
+        "bytes": 26997
+      },
+      {
+        "path": "skills/paper-search-pro/scripts/rcs_parser.py",
+        "bytes": 13665
+      },
+      {
+        "path": "skills/paper-search-pro/scripts/report_identity.py",
+        "bytes": 4788
+      },
+      {
+        "path": "skills/paper-search-pro/scripts/requirements.lock",
+        "bytes": 1482
+      },
+      {
+        "path": "skills/paper-search-pro/scripts/requirements.txt",
+        "bytes": 1017
+      },
+      {
+        "path": "skills/paper-search-pro/scripts/search_export/__init__.py",
+        "bytes": 937
+      },
+      {
+        "path": "skills/paper-search-pro/scripts/search_export/deeplink.py",
+        "bytes": 17085
+      },
+      {
+        "path": "skills/paper-search-pro/scripts/search_export/generate.py",
+        "bytes": 75326
+      },
+      {
+        "path": "skills/paper-search-pro/scripts/search_export/linter.py",
+        "bytes": 39378
+      },
+      {
+        "path": "skills/paper-search-pro/scripts/search_export/proximity.py",
+        "bytes": 12302
+      },
+      {
+        "path": "skills/paper-search-pro/scripts/search_export/vocab_verify.py",
+        "bytes": 18834
+      },
+      {
+        "path": "skills/paper-search-pro/scripts/semantic_cache.py",
+        "bytes": 5544
+      },
+      {
+        "path": "skills/paper-search-pro/scripts/sjr_helper.py",
+        "bytes": 23657
+      },
+      {
+        "path": "skills/paper-search-pro/scripts/source_fallback.py",
+        "bytes": 10828
+      },
+      {
+        "path": "skills/paper-search-pro/scripts/ss_helper.py",
+        "bytes": 46683
+      },
+      {
+        "path": "skills/paper-search-pro/scripts/types.py",
+        "bytes": 18871
+      },
+      {
+        "path": "skills/paper-search-pro/scripts/vendored/LICENSE-paperqa.txt",
+        "bytes": 11358
+      },
+      {
+        "path": "skills/paper-search-pro/scripts/vendored/README-vendored.md",
+        "bytes": 8687
+      },
+      {
+        "path": "skills/paper-search-pro/scripts/vendored/__init__.py",
+        "bytes": 86
+      },
+      {
+        "path": "skills/paper-search-pro/scripts/vendored/tenacity_retry.py",
+        "bytes": 9192
+      },
+      {
+        "path": "skills/paper-search-pro/scripts/yiigle_helper.py",
+        "bytes": 15648
+      },
+      {
+        "path": "skills/ponytail/SKILL.md",
+        "bytes": 7422
+      },
+      {
+        "path": "skills/pty-harness/SKILL.md",
+        "bytes": 1638
+      },
+      {
+        "path": "skills/python-performance-optimization/SKILL.md",
+        "bytes": 3253
+      },
+      {
+        "path": "skills/python-performance-optimization/references/advanced-patterns.md",
+        "bytes": 10454
+      },
+      {
+        "path": "skills/python-performance-optimization/references/details.md",
+        "bytes": 7421
+      },
+      {
+        "path": "skills/python-testing-patterns/SKILL.md",
+        "bytes": 7282
+      },
+      {
+        "path": "skills/python-testing-patterns/references/advanced-patterns.md",
+        "bytes": 9454
+      },
+      {
+        "path": "skills/python-testing-patterns/references/details.md",
+        "bytes": 9329
+      },
+      {
+        "path": "skills/repo-title-search/SKILL.md",
+        "bytes": 2727
+      },
+      {
+        "path": "skills/repo-title-search/scripts/__pycache__/repo_title_search.cpython-314.pyc",
+        "bytes": 16448
+      },
+      {
+        "path": "skills/repo-title-search/scripts/repo_title_search.py",
+        "bytes": 9220
+      },
+      {
+        "path": "skills/security-audit/AI-AND-LLM.md",
+        "bytes": 15520
+      },
+      {
+        "path": "skills/security-audit/ATTACK-CLASSES.md",
+        "bytes": 50859
+      },
+      {
+        "path": "skills/security-audit/CLIENT-SIDE.md",
+        "bytes": 11765
+      },
+      {
+        "path": "skills/security-audit/CLOUD-AND-DEPLOYMENT.md",
+        "bytes": 20075
+      },
+      {
+        "path": "skills/security-audit/DATA-ISOLATION-AND-LIFECYCLE.md",
+        "bytes": 13973
+      },
+      {
+        "path": "skills/security-audit/DELEGATION.md",
+        "bytes": 16933
+      },
+      {
+        "path": "skills/security-audit/DESKTOP-MOBILE-AND-LOCAL-IPC.md",
+        "bytes": 15618
+      },
+      {
+        "path": "skills/security-audit/DIFF-REVIEW.md",
+        "bytes": 25558
+      },
+      {
+        "path": "skills/security-audit/FRAMEWORK-DEFAULTS.md",
+        "bytes": 24605
+      },
+      {
+        "path": "skills/security-audit/HUNTING.md",
+        "bytes": 22246
+      },
+      {
+        "path": "skills/security-audit/MEMORY-SAFETY-AND-BINARY.md",
+        "bytes": 15941
+      },
+      {
+        "path": "skills/security-audit/ORG-CONTEXT-TEMPLATE.md",
+        "bytes": 1825
+      },
+      {
+        "path": "skills/security-audit/PROTOCOLS-RPC-AND-MESSAGING.md",
+        "bytes": 13922
+      },
+      {
+        "path": "skills/security-audit/RECONNAISSANCE.md",
+        "bytes": 18551
+      },
+      {
+        "path": "skills/security-audit/RESOURCE-EXHAUSTION-AND-AVAILABILITY.md",
+        "bytes": 13491
+      },
+      {
+        "path": "skills/security-audit/SKILL.md",
+        "bytes": 37237
+      },
+      {
+        "path": "skills/security-audit/SUPPLY-CHAIN-AND-RELEASE.md",
+        "bytes": 14117
+      },
+      {
+        "path": "skills/security-audit/THREAT-MODEL.md",
+        "bytes": 11168
+      },
+      {
+        "path": "skills/security-audit/UNIT-REVIEW.md",
+        "bytes": 62577
+      },
+      {
+        "path": "skills/security-audit/VALIDATION-AND-REPORTING.md",
+        "bytes": 17931
+      },
+      {
+        "path": "skills/security-audit/WEB-PROTOCOL-AND-AUTH.md",
+        "bytes": 27359
+      },
+      {
+        "path": "skills/security-audit/advise.cjs",
+        "bytes": 28150
+      },
+      {
+        "path": "skills/security-audit/advise.test.cjs",
+        "bytes": 14908
+      },
+      {
+        "path": "skills/security-audit/attack-classes.cjs",
+        "bytes": 23695
+      },
+      {
+        "path": "skills/security-audit/attack-classes.test.cjs",
+        "bytes": 24884
+      },
+      {
+        "path": "skills/security-audit/delegate/omp-audit-reader.md",
+        "bytes": 662
+      },
+      {
+        "path": "skills/security-audit/delegate/omp-source.py",
+        "bytes": 4216
+      },
+      {
+        "path": "skills/security-audit/delegate/omp-source.test.py",
+        "bytes": 1964
+      },
+      {
+        "path": "skills/security-audit/delegate/run-agents.cjs",
+        "bytes": 32456
+      },
+      {
+        "path": "skills/security-audit/delegate/run-agents.test.cjs",
+        "bytes": 16752
+      },
+      {
+        "path": "skills/security-audit/deps/parsers.cjs",
+        "bytes": 9733
+      },
+      {
+        "path": "skills/security-audit/deps/scan-deps.cjs",
+        "bytes": 52348
+      },
+      {
+        "path": "skills/security-audit/deps/scan-deps.test.cjs",
+        "bytes": 33577
+      },
+      {
+        "path": "skills/security-audit/diff-review/build-packet.cjs",
+        "bytes": 51666
+      },
+      {
+        "path": "skills/security-audit/diff-review/build-packet.test.cjs",
+        "bytes": 68737
+      },
+      {
+        "path": "skills/security-audit/diff-review/examples/github-actions.yml",
+        "bytes": 8989
+      },
+      {
+        "path": "skills/security-audit/diff-review/examples/gitlab-ci.yml",
+        "bytes": 7605
+      },
+      {
+        "path": "skills/security-audit/diff-review/gate.cjs",
+        "bytes": 59843
+      },
+      {
+        "path": "skills/security-audit/diff-review/gate.test.cjs",
+        "bytes": 84320
+      },
+      {
+        "path": "skills/security-audit/diff-review/host-contract.test.cjs",
+        "bytes": 2277
+      },
+      {
+        "path": "skills/security-audit/diff-review/instructions.host.md",
+        "bytes": 12356
+      },
+      {
+        "path": "skills/security-audit/diff-review/instructions.md",
+        "bytes": 8106
+      },
+      {
+        "path": "skills/security-audit/diff-review/review-schema.json",
+        "bytes": 1627
+      },
+      {
+        "path": "skills/security-audit/diff-review/verify.md",
+        "bytes": 2503
+      },
+      {
+        "path": "skills/security-audit/framework-defaults.cjs",
+        "bytes": 5482
+      },
+      {
+        "path": "skills/security-audit/framework-defaults.test.cjs",
+        "bytes": 14690
+      },
+      {
+        "path": "skills/security-audit/org-context.cjs",
+        "bytes": 5051
+      },
+      {
+        "path": "skills/security-audit/org-context.test.cjs",
+        "bytes": 10186
+      },
+      {
+        "path": "skills/security-audit/prompt-parts.md",
+        "bytes": 9471
+      },
+      {
+        "path": "skills/security-audit/report-schema.json",
+        "bytes": 14494
+      },
+      {
+        "path": "skills/security-audit/unit-review/candidate-rules.md",
+        "bytes": 2807
+      },
+      {
+        "path": "skills/security-audit/unit-review/chain.md",
+        "bytes": 3070
+      },
+      {
+        "path": "skills/security-audit/unit-review/cross-unit.cjs",
+        "bytes": 102542
+      },
+      {
+        "path": "skills/security-audit/unit-review/cross-unit.md",
+        "bytes": 9050
+      },
+      {
+        "path": "skills/security-audit/unit-review/cross-unit.test.cjs",
+        "bytes": 65510
+      },
+      {
+        "path": "skills/security-audit/unit-review/dep-parser.md",
+        "bytes": 4433
+      },
+      {
+        "path": "skills/security-audit/unit-review/entry-group.md",
+        "bytes": 3444
+      },
+      {
+        "path": "skills/security-audit/unit-review/entry-inventory.md",
+        "bytes": 5508
+      },
+      {
+        "path": "skills/security-audit/unit-review/examples/github-actions.yml",
+        "bytes": 7487
+      },
+      {
+        "path": "skills/security-audit/unit-review/examples/gitlab-ci.yml",
+        "bytes": 6610
+      },
+      {
+        "path": "skills/security-audit/unit-review/final-report.cjs",
+        "bytes": 34564
+      },
+      {
+        "path": "skills/security-audit/unit-review/final-report.test.cjs",
+        "bytes": 31260
+      },
+      {
+        "path": "skills/security-audit/unit-review/instructions.md",
+        "bytes": 5587
+      },
+      {
+        "path": "skills/security-audit/unit-review/lifecycle-flow.md",
+        "bytes": 2693
+      },
+      {
+        "path": "skills/security-audit/unit-review/lifecycle-inventory.md",
+        "bytes": 3133
+      },
+      {
+        "path": "skills/security-audit/unit-review/merge-units.cjs",
+        "bytes": 46390
+      },
+      {
+        "path": "skills/security-audit/unit-review/merge-units.test.cjs",
+        "bytes": 44373
+      },
+      {
+        "path": "skills/security-audit/unit-review/plan-units.cjs",
+        "bytes": 33001
+      },
+      {
+        "path": "skills/security-audit/unit-review/plan-units.test.cjs",
+        "bytes": 26175
+      },
+      {
+        "path": "skills/security-audit/unit-review/variant.md",
+        "bytes": 2735
+      },
+      {
+        "path": "skills/security-audit/unit-review/verify.md",
+        "bytes": 6695
+      },
+      {
+        "path": "skills/security-audit/validate-coverage-ledger.cjs",
+        "bytes": 40435
+      },
+      {
+        "path": "skills/security-audit/validate-coverage-ledger.test.cjs",
+        "bytes": 42939
+      },
+      {
+        "path": "skills/security-audit/validate-findings.cjs",
+        "bytes": 35767
+      },
+      {
+        "path": "skills/security-audit/validate-findings.test.cjs",
+        "bytes": 42909
+      },
+      {
+        "path": "skills/shader-programming-glsl/SKILL.md",
+        "bytes": 4934
+      },
+      {
+        "path": "skills/skill-creator/LICENSE.txt",
+        "bytes": 11345
+      },
+      {
+        "path": "skills/skill-creator/SKILL.md",
+        "bytes": 33168
+      },
+      {
+        "path": "skills/skill-creator/agents/analyzer.md",
+        "bytes": 10376
+      },
+      {
+        "path": "skills/skill-creator/agents/comparator.md",
+        "bytes": 7287
+      },
+      {
+        "path": "skills/skill-creator/agents/grader.md",
+        "bytes": 9049
+      },
+      {
+        "path": "skills/skill-creator/assets/eval_review.html",
+        "bytes": 7058
+      },
+      {
+        "path": "skills/skill-creator/eval-viewer/generate_review.py",
+        "bytes": 16365
+      },
+      {
+        "path": "skills/skill-creator/eval-viewer/viewer.html",
+        "bytes": 44998
+      },
+      {
+        "path": "skills/skill-creator/references/schemas.md",
+        "bytes": 12061
+      },
+      {
+        "path": "skills/skill-creator/scripts/__init__.py",
+        "bytes": 0
+      },
+      {
+        "path": "skills/skill-creator/scripts/aggregate_benchmark.py",
+        "bytes": 14386
+      },
+      {
+        "path": "skills/skill-creator/scripts/generate_report.py",
+        "bytes": 12847
+      },
+      {
+        "path": "skills/skill-creator/scripts/improve_description.py",
+        "bytes": 11116
+      },
+      {
+        "path": "skills/skill-creator/scripts/package_skill.py",
+        "bytes": 4234
+      },
+      {
+        "path": "skills/skill-creator/scripts/quick_validate.py",
+        "bytes": 3972
+      },
+      {
+        "path": "skills/skill-creator/scripts/run_eval.py",
+        "bytes": 11464
+      },
+      {
+        "path": "skills/skill-creator/scripts/run_loop.py",
+        "bytes": 13605
+      },
+      {
+        "path": "skills/skill-creator/scripts/utils.py",
+        "bytes": 1661
+      },
+      {
+        "path": "skills/skill-sandbox/SKILL.md",
+        "bytes": 1146
+      },
+      {
+        "path": "skills/skill-scout/SKILL.md",
+        "bytes": 4799
+      },
+      {
+        "path": "skills/skill-scout/scripts/__pycache__/skill_scout.cpython-314.pyc",
+        "bytes": 13520
+      },
+      {
+        "path": "skills/skill-scout/scripts/skill_scout.py",
+        "bytes": 7168
+      },
+      {
+        "path": "skills/strategic-compact/SKILL.md",
+        "bytes": 4474
+      },
+      {
+        "path": "skills/strategic-compact/suggest-compact.sh",
+        "bytes": 886
+      },
+      {
+        "path": "skills/sysmon/SKILL.md",
+        "bytes": 1735
+      },
+      {
+        "path": "skills/systematic-debugging/SKILL.md",
+        "bytes": 9530
+      },
+      {
+        "path": "skills/systematic-debugging/condition-based-waiting-example.ts",
+        "bytes": 5054
+      },
+      {
+        "path": "skills/systematic-debugging/condition-based-waiting.md",
+        "bytes": 3516
+      },
+      {
+        "path": "skills/systematic-debugging/defense-in-depth.md",
+        "bytes": 3650
+      },
+      {
+        "path": "skills/systematic-debugging/find-polluter.sh",
+        "bytes": 1986
+      },
+      {
+        "path": "skills/systematic-debugging/root-cause-tracing.md",
+        "bytes": 5321
+      },
+      {
+        "path": "skills/termux-upgrade-sweep/SKILL.md",
+        "bytes": 3270
+      },
+      {
+        "path": "skills/threejs-fundamentals/SKILL.md",
+        "bytes": 1286
+      },
+      {
+        "path": "skills/threejs-fundamentals/references/detailed-guide.md",
+        "bytes": 12941
+      },
+      {
+        "path": "skills/threejs-loaders/SKILL.md",
+        "bytes": 1220
+      },
+      {
+        "path": "skills/threejs-loaders/references/detailed-guide.md",
+        "bytes": 16196
+      },
+      {
+        "path": "skills/threejs-postprocessing/SKILL.md",
+        "bytes": 1225
+      },
+      {
+        "path": "skills/threejs-postprocessing/references/detailed-guide.md",
+        "bytes": 17000
+      },
+      {
+        "path": "skills/unslop-anything/SKILL.md",
+        "bytes": 14008
+      },
+      {
+        "path": "skills/unslop-anything/agents/openai.yaml",
+        "bytes": 215
+      },
+      {
+        "path": "skills/unslop-anything/reference/android.md",
+        "bytes": 2523
+      },
+      {
+        "path": "skills/unslop-anything/reference/chart.md",
+        "bytes": 2404
+      },
+      {
+        "path": "skills/unslop-anything/reference/ios.md",
+        "bytes": 2639
+      },
+      {
+        "path": "skills/unslop-anything/reference/performance.md",
+        "bytes": 4219
+      },
+      {
+        "path": "skills/unslop-anything/reference/profiles.md",
+        "bytes": 5172
+      },
+      {
+        "path": "skills/unslop-anything/reference/report.md",
+        "bytes": 6382
+      },
+      {
+        "path": "skills/unslop-anything/reference/rtl.md",
+        "bytes": 4790
+      },
+      {
+        "path": "skills/unslop-anything/reference/stacks.md",
+        "bytes": 3572
+      },
+      {
+        "path": "skills/unslop-anything/reference/styles.md",
+        "bytes": 5992
+      },
+      {
+        "path": "skills/unslop-anything/reference/styles/editorial.md",
+        "bytes": 5297
+      },
+      {
+        "path": "skills/unslop-anything/reference/styles/ios-native.md",
+        "bytes": 5141
+      },
+      {
+        "path": "skills/unslop-anything/reference/styles/material-you.md",
+        "bytes": 6272
+      },
+      {
+        "path": "skills/unslop-anything/reference/styles/monochrome.md",
+        "bytes": 6629
+      },
+      {
+        "path": "skills/unslop-anything/reference/tells.md",
+        "bytes": 9834
+      },
+      {
+        "path": "skills/unslop-anything/reference/treatment.md",
+        "bytes": 10156
+      },
+      {
+        "path": "skills/unslop-anything/reference/web.md",
+        "bytes": 7906
+      },
+      {
+        "path": "skills/unslop-anything/scripts/detect.js",
+        "bytes": 449239
+      },
+      {
+        "path": "skills/unslop-anything/scripts/dom-probe.js",
+        "bytes": 8234
+      },
+      {
+        "path": "skills/unslop-anything/scripts/hook.js",
+        "bytes": 1909
+      },
+      {
+        "path": "skills/unslop-anything/scripts/package.json",
+        "bytes": 25
+      },
+      {
+        "path": "skills/unslop-anything/scripts/record.js",
+        "bytes": 9535
+      },
+      {
+        "path": "skills/vault-0xfurai-claude-subagents/SKILL.md",
+        "bytes": 788
+      },
+      {
+        "path": "skills/vault-agency-agents/SKILL.md",
+        "bytes": 549
+      },
+      {
+        "path": "skills/vault-agent-studios/SKILL.md",
+        "bytes": 15196
+      },
+      {
+        "path": "skills/vault-agentic-awesome-skills/SKILL.md",
+        "bytes": 718
+      },
+      {
+        "path": "skills/vault-android-media-pack/SKILL.md",
+        "bytes": 1197
+      },
+      {
+        "path": "skills/vault-anthropics-office/SKILL.md",
+        "bytes": 683
+      },
+      {
+        "path": "skills/vault-awesome-claude-skills/SKILL.md",
+        "bytes": 539
+      },
+      {
+        "path": "skills/vault-awesome-codex-subagents/SKILL.md",
+        "bytes": 1005
+      },
+      {
+        "path": "skills/vault-awesome-gamedev/SKILL.md",
+        "bytes": 9479
+      },
+      {
+        "path": "skills/vault-awesome-mcp-servers/SKILL.md",
+        "bytes": 568
+      },
+      {
+        "path": "skills/vault-awesome-opencode-subagents/SKILL.md",
+        "bytes": 773
+      },
+      {
+        "path": "skills/vault-brahma-evo/SKILL.md",
+        "bytes": 808
+      },
+      {
+        "path": "skills/vault-build-verification/SKILL.md",
+        "bytes": 699
+      },
+      {
+        "path": "skills/vault-claude-skills-alireza/SKILL.md",
+        "bytes": 580
+      },
+      {
+        "path": "skills/vault-coderabbit/SKILL.md",
+        "bytes": 1347
+      },
+      {
+        "path": "skills/vault-dev-workflows/SKILL.md",
+        "bytes": 8260
+      },
+      {
+        "path": "skills/vault-docs-and-media/SKILL.md",
+        "bytes": 731
+      },
+      {
+        "path": "skills/vault-ecc-cherrypicks/SKILL.md",
+        "bytes": 910
+      },
+      {
+        "path": "skills/vault-evoskill/SKILL.md",
+        "bytes": 1890
+      },
+      {
+        "path": "skills/vault-game-dev-agentic/SKILL.md",
+        "bytes": 27084
+      },
+      {
+        "path": "skills/vault-game-dev/SKILL.md",
+        "bytes": 15269
+      },
+      {
+        "path": "skills/vault-gamedev-os/SKILL.md",
+        "bytes": 2938
+      },
+      {
+        "path": "skills/vault-harness-engineering/SKILL.md",
+        "bytes": 1211
+      },
+      {
+        "path": "skills/vault-llm-rate-limits/SKILL.md",
+        "bytes": 681
+      },
+      {
+        "path": "skills/vault-local-project-skills/SKILL.md",
+        "bytes": 821
+      },
+      {
+        "path": "skills/vault-mattpocock-skills/SKILL.md",
+        "bytes": 1239
+      },
+      {
+        "path": "skills/vault-model-hunt-verify/SKILL.md",
+        "bytes": 897
+      },
+      {
+        "path": "skills/vault-ohmygame/SKILL.md",
+        "bytes": 1536
+      },
+      {
+        "path": "skills/vault-omniroute-api/SKILL.md",
+        "bytes": 2145
+      },
+      {
+        "path": "skills/vault-omniroute-cli/SKILL.md",
+        "bytes": 2158
+      },
+      {
+        "path": "skills/vault-opencode-background-agents/SKILL.md",
+        "bytes": 720
+      },
+      {
+        "path": "skills/vault-opencode-execsa/SKILL.md",
+        "bytes": 874
+      },
+      {
+        "path": "skills/vault-opengame/SKILL.md",
+        "bytes": 2316
+      },
+      {
+        "path": "skills/vault-quota-gate/SKILL.md",
+        "bytes": 799
+      },
+      {
+        "path": "skills/vault-zenox/SKILL.md",
+        "bytes": 769
+      },
+      {
+        "path": "skills/verification-before-completion/SKILL.md",
+        "bytes": 3646
+      },
+      {
+        "path": "skills/video-shotcraft/SKILL.md",
+        "bytes": 23235
+      },
+      {
+        "path": "skills/video-shotcraft/agents/openai.yaml",
+        "bytes": 549
+      },
+      {
+        "path": "skills/video-shotcraft/references/aesthetic-rules.md",
+        "bytes": 27793
+      },
+      {
+        "path": "skills/video-shotcraft/references/final-review.md",
+        "bytes": 7371
+      },
+      {
+        "path": "skills/video-shotcraft/references/guided-free-creation.md",
+        "bytes": 10874
+      },
+      {
+        "path": "skills/video-shotcraft/references/jianying-export.md",
+        "bytes": 9348
+      },
+      {
+        "path": "skills/video-shotcraft/references/music-beat-sync.md",
+        "bytes": 13019
+      },
+      {
+        "path": "skills/video-shotcraft/references/pipeline.md",
+        "bytes": 25816
+      },
+      {
+        "path": "skills/video-shotcraft/references/publish-upload-post.md",
+        "bytes": 6596
+      },
+      {
+        "path": "skills/video-shotcraft/references/sequences/.gitkeep",
+        "bytes": 0
+      },
+      {
+        "path": "skills/video-shotcraft/references/sequences/promo-energy-arc.md",
+        "bytes": 3229
+      },
+      {
+        "path": "skills/video-shotcraft/references/sfx-sourcing.md",
+        "bytes": 6182
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/ATTRIBUTION.md",
+        "bytes": 5224
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/camera/basic-3d-scene.md",
+        "bytes": 4231
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/camera/crash-zoom-punch.md",
+        "bytes": 3740
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/camera/cursor-flyover.md",
+        "bytes": 3844
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/camera/depth-layer-moves.md",
+        "bytes": 2608
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/camera/graze-face-tour.md",
+        "bytes": 3582
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/camera/overhead-camera-moves.md",
+        "bytes": 4633
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/camera/space-camera-moves.md",
+        "bytes": 4480
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/camera/steep-tilt-glide.md",
+        "bytes": 3127
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/camera/tension-camera-moves.md",
+        "bytes": 3801
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/camera/terminal-3d.md",
+        "bytes": 4411
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/data/before-after-slider-scrub.md",
+        "bytes": 2431
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/data/chart-live-moves.md",
+        "bytes": 4039
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/data/gauge-readout-moves.md",
+        "bytes": 3316
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/data/scroll-brake-moves.md",
+        "bytes": 3111
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/data/timeline-travel.md",
+        "bytes": 2513
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/effects/assemble-then-type-flyin.md",
+        "bytes": 5014
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/effects/aurora-bloom-bg-flip.md",
+        "bytes": 3687
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/effects/brand-frame-snap.md",
+        "bytes": 4616
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/effects/fui-hud-moves.md",
+        "bytes": 1649
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/effects/glow-flyline-moves.md",
+        "bytes": 4680
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/effects/icon-performance-moves.md",
+        "bytes": 2465
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/effects/impact-feedback.md",
+        "bytes": 4029
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/effects/light-play-moves.md",
+        "bytes": 3548
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/effects/radial-ripple-phone-chips.md",
+        "bytes": 4428
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/effects/riso-print-hits.md",
+        "bytes": 3485
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/effects/scan-bracket-sweep.md",
+        "bytes": 3519
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/effects/scanline-annotate-focus.md",
+        "bytes": 4473
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/effects/scanline-assemble-flyin.md",
+        "bytes": 4596
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/effects/slam-entrance-moves.md",
+        "bytes": 5178
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/effects/spotlight-sweep-moves.md",
+        "bytes": 3562
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/interaction/autolayout-gap-dial.md",
+        "bytes": 4880
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/interaction/canvas-materialize-moves.md",
+        "bytes": 5329
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/interaction/chip-grid-single-select-blackout.md",
+        "bytes": 4072
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/interaction/collab-cursor-moves.md",
+        "bytes": 3173
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/interaction/glass-pill-dictation-typing.md",
+        "bytes": 4229
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/interaction/hashtag-to-pill-materialize.md",
+        "bytes": 4158
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/interaction/picker-carousel-feature-cycle.md",
+        "bytes": 3950
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/interaction/segmented-thumb-hero.md",
+        "bytes": 3786
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/interaction/theme-switch-moves.md",
+        "bytes": 3959
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/interaction/type-and-filter.md",
+        "bytes": 3062
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/interaction/voice-waveform-live.md",
+        "bytes": 4300
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/opening/brand-ink-open.md",
+        "bytes": 2462
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/opening/crane-rise-reveal.md",
+        "bytes": 4142
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/opening/dataviz-landscape-open.md",
+        "bytes": 5386
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/opening/fracture.md",
+        "bytes": 3923
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/opening/icon-field-colorize.md",
+        "bytes": 4520
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/opening/letterspace-materialize.md",
+        "bytes": 3638
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/opening/magician-card-flourish.md",
+        "bytes": 5639
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/opening/orbit-ring-title-open.md",
+        "bytes": 8647
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/opening/spotlight-hero-card.md",
+        "bytes": 6256
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/opening/stroke-segment-build.md",
+        "bytes": 4050
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/opening/text-as-mask.md",
+        "bytes": 5126
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/outro/grain-dissolve.md",
+        "bytes": 3434
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/outro/logo-shrink-wordmark-lockup.md",
+        "bytes": 3705
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/outro/neon-triple-marquee.md",
+        "bytes": 4935
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/outro/outro-group-photo-launch.md",
+        "bytes": 3944
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/outro/ui-strip-away-outro.md",
+        "bytes": 4001
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/outro/ui-to-brand-morph.md",
+        "bytes": 6043
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/rhythm/beat-cut-moves.md",
+        "bytes": 3762
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/rhythm/beat-step-list-theme-cycle.md",
+        "bytes": 4939
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/rhythm/panel-grid-moves.md",
+        "bytes": 2801
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/rhythm/quad-split-parallel-scenes.md",
+        "bytes": 3776
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/rhythm/rhythm-interrupt-moves.md",
+        "bytes": 1735
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/rhythm/sakuga-timing-shift.md",
+        "bytes": 3769
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/rhythm/speed-ramp-freeze.md",
+        "bytes": 2797
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/rhythm/trailer-grammar-moves.md",
+        "bytes": 1979
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/transition/bottom-push-stack-wipe.md",
+        "bytes": 4519
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/transition/card-flip-reveal.md",
+        "bytes": 3660
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/transition/card-flock-tumble.md",
+        "bytes": 4547
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/transition/circle-match-iris.md",
+        "bytes": 4321
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/transition/gradient-transition.md",
+        "bytes": 3934
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/transition/line-carry-transition.md",
+        "bytes": 4003
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/transition/mosaic-reframe.md",
+        "bytes": 4141
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/transition/page-turn-transitions.md",
+        "bytes": 3184
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/transition/print-texture-transitions.md",
+        "bytes": 2920
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/transition/shot-transitions.md",
+        "bytes": 4950
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/transition/tear-streak-transitions.md",
+        "bytes": 3722
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/transition/transition-hidden-cut.md",
+        "bytes": 6533
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/transition/transition-travel.md",
+        "bytes": 4121
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/transition/white-flash-logo-simplify-cut.md",
+        "bytes": 4400
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/transition/wipe-transitions.md",
+        "bytes": 3251
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/typography/blur-slide.md",
+        "bytes": 4570
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/typography/brace-expand.md",
+        "bytes": 4980
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/typography/countdown-arc-scatter.md",
+        "bytes": 6196
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/typography/document-typewriter-reveal.md",
+        "bytes": 4877
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/typography/flying-words.md",
+        "bytes": 5449
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/typography/glitch-cycle.md",
+        "bytes": 5455
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/typography/gradient-word-sweep.md",
+        "bytes": 3564
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/typography/lead-word-zoom-assemble.md",
+        "bytes": 7667
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/typography/marker-underline-title.md",
+        "bytes": 3030
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/typography/outline-word-fill.md",
+        "bytes": 5606
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/typography/paper-title-card.md",
+        "bytes": 2996
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/typography/pill-chip-slot-cycle-handled.md",
+        "bytes": 5206
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/typography/pill-slot-cycle.md",
+        "bytes": 4058
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/typography/text-column-converge.md",
+        "bytes": 4258
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/typography/title-demote-to-label.md",
+        "bytes": 5216
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/typography/type-assembly-moves.md",
+        "bytes": 3889
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/typography/type-entrance-moves.md",
+        "bytes": 2678
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/typography/type-rhythm-sync.md",
+        "bytes": 5331
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/typography/typewriter-moves.md",
+        "bytes": 2239
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/typography/vertical-word-roll-blur-cycle.md",
+        "bytes": 4802
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/typography/word-relay-filmstrip.md",
+        "bytes": 4233
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/typography/word-relay-geometry.md",
+        "bytes": 6427
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/ui-entrance/avatar-bracket-carousel.md",
+        "bytes": 5153
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/ui-entrance/bezier-source-converge-merge.md",
+        "bytes": 6134
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/ui-entrance/card-stack.md",
+        "bytes": 5198
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/ui-entrance/carousel-3d.md",
+        "bytes": 5916
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/ui-entrance/cloner-depth-echo.md",
+        "bytes": 3202
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/ui-entrance/deck-deal-flyin.md",
+        "bytes": 7946
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/ui-entrance/doc-park-left-pill-deal.md",
+        "bytes": 5383
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/ui-entrance/draw-svg-trace.md",
+        "bytes": 3950
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/ui-entrance/element-body-moves.md",
+        "bytes": 2579
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/ui-entrance/integration-hub-map.md",
+        "bytes": 3524
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/ui-entrance/list-reveal.md",
+        "bytes": 4325
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/ui-entrance/list-stack-press.md",
+        "bytes": 4713
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/ui-entrance/neon-frame-forerun.md",
+        "bytes": 4125
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/ui-entrance/neon-frame-orbit-drop.md",
+        "bytes": 3041
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/ui-entrance/page-waterfall-wall.md",
+        "bytes": 3441
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/ui-entrance/product-card-progressive-assemble.md",
+        "bytes": 5337
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/ui-entrance/radial-wave.md",
+        "bytes": 3913
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/ui-entrance/research-card-stack-scroll.md",
+        "bytes": 4855
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/ui-entrance/row-embed.md",
+        "bytes": 3098
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/ui-entrance/value-stagger-gradient.md",
+        "bytes": 5649
+      },
+      {
+        "path": "skills/video-shotcraft/references/shots/ui-entrance/wall-reveal-moves.md",
+        "bytes": 4869
+      },
+      {
+        "path": "skills/video-shotcraft/references/sound-design.md",
+        "bytes": 10155
+      },
+      {
+        "path": "skills/video-shotcraft/references/workbench.md",
+        "bytes": 14536
+      },
+      {
+        "path": "skills/web-artifacts-builder/LICENSE.txt",
+        "bytes": 11345
+      },
+      {
+        "path": "skills/web-artifacts-builder/SKILL.md",
+        "bytes": 3087
+      },
+      {
+        "path": "skills/web-artifacts-builder/scripts/bundle-artifact.sh",
+        "bytes": 1517
+      },
+      {
+        "path": "skills/web-artifacts-builder/scripts/init-artifact.sh",
+        "bytes": 9924
+      },
+      {
+        "path": "skills/web-artifacts-builder/scripts/shadcn-components.tar.gz",
+        "bytes": 19967
+      },
+      {
+        "path": "skills/web-games/SKILL.md",
+        "bytes": 5295
+      },
+      {
+        "path": "skills/webapp-testing/LICENSE.txt",
+        "bytes": 11345
+      },
+      {
+        "path": "skills/webapp-testing/SKILL.md",
+        "bytes": 3913
+      },
+      {
+        "path": "skills/webapp-testing/examples/console_logging.py",
+        "bytes": 1027
+      },
+      {
+        "path": "skills/webapp-testing/examples/element_discovery.py",
+        "bytes": 1463
+      },
+      {
+        "path": "skills/webapp-testing/examples/static_html_automation.py",
+        "bytes": 953
+      },
+      {
+        "path": "skills/webapp-testing/scripts/with_server.py",
+        "bytes": 3693
+      },
+      {
+        "path": "skills/writing-plans/SKILL.md",
+        "bytes": 10335
+      },
+      {
+        "path": "skills/youtube-innertube/SKILL.md",
+        "bytes": 6826
+      },
+      {
+        "path": "themes/cyberpunk.json",
+        "bytes": 8765
+      },
+      {
+        "path": "themes/modern3d.json",
+        "bytes": 8774
+      },
+      {
+        "path": "tools/skillspector_scan.ts",
+        "bytes": 1205
+      },
+      {
+        "path": "tools/skillspector_scan_lib.ts",
+        "bytes": 21534
+      },
+      {
+        "path": "zenox.json",
+        "bytes": 668
+      }
+    ],
+    "opencode_manifest_summary.txt": "skills(104):\n3d-games\nREADME.md\nagent-reach\napk-reverse\naudit-prompt-caching\nbrainstorming\ncanvas-design\ncode-review-and-quality\ncoderabbit-mcp-ops\nctx-doctor\nctx-stats\nctx-upgrade\ndevice-sweep\nengine-selection\nffmpeg-skill\nfree-models\nfrontend-design\ngame-audio\ngame-design\ngit-advanced-workflows\ngit-skills-tools-mine\ngraphify\ni-have-adhd\nimprove-system\nincremental-implementation\ninference-optimisation\nlive-data\nlocal-autofix\nlocal-code-review\nlocal-review-config\nlocal-secure-triage\nmcp-builder\nmcp-passthrough\nmemory-engineering\nmemory-lite\nmobile-games\nmulti-channel-sweep\nomni-combos-routing\nomni-github-skills\nomni-inference\nomni-providers\nondevice-apk-build\nown-coderabbit\npaper-search-pro\nponytail\npty-harness\npython-performance-optimization\npython-testing-patterns\nrepo-title-search\nsecurity-audit\nshader-programming-glsl\nskill-creator\nskill-sandbox\nskill-scout\nstrategic-compact\nsysmon\nsystematic-debugging\ntermux-upgrade-sweep\nthreejs-fundamentals\nthreejs-loaders\nthreejs-postprocessing\nunslop-anything\nvault-0xfurai-claude-subagents\nvault-agency-agents\nvault-agent-studios\nvault-agentic-awesome-skills\nvault-android-media-pack\nvault-anthropics-office\nvault-awesome-claude-skills\nvault-awesome-codex-subagents\nvault-awesome-gamedev\nvault-awesome-mcp-servers\nvault-awesome-opencode-subagents\nvault-brahma-evo\nvault-build-verification\nvault-claude-skills-alireza\nvault-coderabbit\nvault-dev-workflows\nvault-docs-and-media\nvault-ecc-cherrypicks\nvault-evoskill\nvault-game-dev\nvault-game-dev-agentic\nvault-gamedev-os\nvault-harness-engineering\nvault-llm-rate-limits\nvault-local-project-skills\nvault-mattpocock-skills\nvault-model-hunt-verify\nvault-ohmygame\nvault-omniroute-api\nvault-omniroute-cli\nvault-opencode-background-agents\nvault-opencode-execsa\nvault-opengame\nvault-quota-gate\nvault-zenox\nverification-before-completion\nvideo-shotcraft\nweb-artifacts-builder\nweb-games\nwebapp-testing\nwriting-plans\nyoutube-innertube\n\nagents(86):\nai-data-remediation-engineer.md\nai-engineer.md\nai-generated-code-security-auditor.md\nangular-architect.md\napi-designer.md\napi-documenter.md\napi-platform-engineer.md\napplication-security-engineer.md\nats-validator-architect.md\nauth-integration-engineer.md\nautonomous-optimization-architect.md\nbackend-architect.md\nblockchain-security-auditor.md\nbuild-engineer.md\nchina-network-engineer.md\ncloud-security-architect.md\ncms-developer.md\ncode-reviewer.md\ncodebase-onboarding-engineer.md\ncompliance-auditor.md\ndata-engineer.md\ndata-visualization-engineer.md\ndatabase-optimizer.md\ndatabase-reliability-engineer.md\ndesktop-app-engineer.md\ndeveloper-tooling-engineer.md\ndevops-automator.md\ndrupal-performance-engineer.md\ndrupal-shopping-cart-engineer.md\nelectrical-engineer.md\nemail-intelligence-engineer.md\nembedded-firmware-engineer.md\nfeishu-integration-developer.md\nfilament-optimization-specialist.md\nfinops-engineer.md\nfrontend-developer.md\ngaussdb-expert-engineer.md\ngit-workflow-master.md\nidentity-access-engineer.md\nincident-responder.md\nincident-response-commander.md\ninstaller.md\ninternationalization-engineer.md\niot-fleet-engineer.md\nit-service-manager.md\nknowledge-graph-engineer.md\nllm-post-training-engineer.md\nlocal-fixer.md\nlocal-reviewer.md\nminimal-change-engineer.md\nmobile-app-builder.md\nmobile-release-engineer.md\nmulti-agent-systems-architect.md\nnetwork-engineer.md\norgscript-engineer.md\npayments-billing-engineer.md\npdf-engine-architect.md\npenetration-tester.md\nplatform-engineer.md\nprivacy-engineer.md\nprompt-engineer.md\nrag-pipeline-engineer.md\nrapid-prototyper.md\nrealtime-collaboration-engineer.md\nrust-refactoring-specialist.md\nsearch-relevance-engineer.md\nsecrets-credential-hygiene-engineer.md\nsection-508-accessibility-specialist.md\nsecurity-architect.md\nsenior-developer.md\nsenior-secops-engineer.md\nservicenow-developer-mentor.md\nsoftware-architect.md\nsolidity-smart-contract-engineer.md\nsre-site-reliability-engineer.md\ntechnical-writer.md\nthreat-detection-engineer.md\nthreat-intelligence-analyst.md\nuniversal-document-compiler.md\nuswds-developer.md\nvideo-streaming-engineer.md\nvoice-ai-integration-engineer.md\nwebassembly-engineer.md\nwechat-mini-program-developer.md\nwordpress-performance-engineer.md\nwordpress-shopping-cart-engineer.md\n\nplugins(5):\nbackground-agents.js\nexecsa\ngraphify.js\nopencode-pty-v2.js\ntermux-notify.js\n",
+    "packages_ai_related.txt": "ai.opencode.mobilecode\nai.sol.opencode\nai.x.grok.bot\napp.codereach\napp.getopencode\ncodingx.coding.programming.learn.learntocode.code.java.python.program.delevopment.it.apps.dev\ncom.airgoat.goat\ncom.akaikingyo.ezlinkreader\ncom.android.email.partnerprovider\ncom.android.hotwordenrollment.okgoogle\ncom.android.hotwordenrollment.xgoogle\ncom.android.keychain\ncom.anthropic.claude\ncom.ask.browser.ai\ncom.esotech.onellm\ncom.google.mainline.adservices\ncom.google.mainline.telemetry\ncom.gws.opencode\ncom.hihonor.aimage.agent\ncom.hihonor.aipluginengine\ncom.hihonor.airlink\ncom.hihonor.android.pushagent\ncom.hihonor.brain\ncom.hihonor.detectrepair\ncom.hihonor.keychain\ncom.inspiredandroid.kai\ncom.itechgemini.code_ai\ncom.maazm7d.termuxhub\ncom.openai.chatgpt\ncom.opencode.academy\ncom.opencraft.app\ncom.rockstargames.gtasa.de\ncom.rockstargames.rdr\ncom.termux\ncom.termux.api\ncom.termux.boot\ncom.termux.godotstarter\ncom.termux.gui\ncom.termux.styling\ncom.termux.tasker\ncom.termux.widget\ncom.termux.window\ncom.upskew.encode\ncom.vayunmathur.openassistant\ndeck.agent.app\ndev.chungjungsoo.gptmobile\ndev.opencode.mobile\ndev.openseek.mobile\ngptos.intelligence.assistant\nopenally.ai\norg.codeaurora.ims\nzed.rainxch.githubstore\n",
+    "plugins_state.txt": "auq\nbackground-agents.js\nexecsa\ngraphify.js\nopencode-pty-v2.js\ntermux-notify.js\n===\n",
+    "termux_dotfiles.txt": "== termux dir ==\ntotal 55\ndrwx------.   3 u0_a948 u0_a948  3452 Dec 10 18:10 .\ndrwx------. 106 u0_a948 u0_a948 53248 Dec 25 15:38 ..\ndrwx------.   2 u0_a948 u0_a948  3452 Dec 18 06:47 boot\n-rw-------.   1 u0_a948 u0_a948  6062 Dec 15 14:24 termux.properties\n== termux-boot ==\ntotal 23\ndrwx------. 2 u0_a948 u0_a948 3452 Dec 18 06:47 .\ndrwx------. 3 u0_a948 u0_a948 3452 Dec 10 18:10 ..\n-rwx------. 1 u0_a948 u0_a948  272 Dec 15 17:25 godseye\n-rwx------. 1 u0_a948 u0_a948  652 Dec 15 12:44 omniroute\n-rwx------. 1 u0_a948 u0_a948  358 Dec 18 06:47 quota-gate-proxy\n-rwx------. 1 u0_a948 u0_a948  300 Dec 15 12:46 toolshim\n== shell rc ==\n/data/data/com.termux/files/home/.bashrc\n/data/data/com.termux/files/home/.profile\n",
+    "termux_key_packages.txt": "clang 21.1.8-3\ncmake 4.5.1\nffmpeg 9.1-5\ngh 2.108.0\nghostscript 10.08.1\nghq 1.12.0\ngit 2.56.1-2\ngit-absorb 0.9.0\ngit-delta 0.24.0\ngit-lfs 3.8.1\ngitleaks 8.30.1-2\ngodot 4.8\ngolang 3:1.27.5\ngopls 0.25.0\nhighway 1.4.0-1\nlazygit 0.68.0\nlibgit2 1.9.8\nlibnghttp2 1.71.0\nlibnghttp2-glibc 1.70.0\nlibnghttp3 1.19.0\nmariadb 2:13.1.2-2\nmongosh 2.14.4\nnmap 7.993-1\nnodejs 26.15.0-1\nollama 0.40.23\nopenssh 10.6p2-1\nopenssh-sftp-server 10.6p2-1\npango 1.59.0\npython 3.14.10-3\npython-cryptography 51.0.1-1\npython-ensurepip-wheels 3.14.10-3\npython-hf-xet 1.8.2\npython-lxml 6.2.1\npython-numpy 2.5.5\npython-onnxruntime 1.32.0\npython-pandas 3.1.2\npython-pillow 13.0.0\npython-pip 26.3.1\npython-psutil 7.2.2-2\npython-pyarrow 26.0.1\npython-scipy 1:1.18.1\npython-tiktoken 0.14.0\npython-tkinter 9.1.0-1\npython-tokenizers 0.23.3\npython-torch 2.15.0\nrust 1.100.1-1\nrust-analyzer 20261214\nrust-src 1.100.1-1\nrust-std-aarch64-linux-android 1.100.1-1\ntmux 3.8a\ntree-sitter-go 0.25.0-2\ntree-sitter-python 0.25.0-2\ntree-sitter-rust 0.24.2-2\n",
+    "termux_services.txt": "cloudflared\ncrond\ncupsd\nemacsd\nmysqld\nollama\nomniroute\npostgres\nquota-gate-proxy\nssh-agent\nsshd\ntoolshim\ntor\n"
+  }
+}

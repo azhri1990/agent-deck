@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "knowledge graph memory ai agent open source",
+  "count": 8,
+  "items": [
+    {
+      "repo": "doobidoo/mcp-memory-service",
+      "stars": 2238,
+      "desc": "Open-source persistent memory for AI agent pipelines (LangGraph, CrewAI, AutoGen) and Claude. REST API + knowledge graph + autonomous consolidation.",
+      "url": "https://github.com/doobidoo/mcp-memory-service",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "swarmclawai/swarmvault",
+      "stars": 750,
+      "desc": "The local-first LLM Wiki: open-source knowledge graph builder, RAG knowledge base, and agent memory store. Built on Andrej Karpathy's pattern. An Obsidian alter",
+      "url": "https://github.com/swarmclawai/swarmvault",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "OriginTrail/dkg",
+      "stars": 141,
+      "desc": "OriginTrail Decentralized Knowledge Graph (DKG) — Shared memory for AI agents. Give Hermes, OpenClaw, Claude Code, Codex, and Cursor a local knowledge-graph mem",
+      "url": "https://github.com/OriginTrail/dkg",
+      "updated": "2026-12-16"
+    },
+    {
+      "repo": "memgraph/ai-toolkit",
+      "stars": 121,
+      "desc": "Open-source tools for AI on Memgraph: persistent agent memory, knowledge graphs, GraphRAG, and integrations for LangChain, LightRAG, and MCP.",
+      "url": "https://github.com/memgraph/ai-toolkit",
+      "updated": "2026-12-01"
+    },
+    {
+      "repo": "Fractera/web4-node-starter-kit",
+      "stars": 70,
+      "desc": "AI agentic workspace you host yourself: an open source AI agent architecture with an orchestrator, microservices with their own Claude Code agents, deep memory,",
+      "url": "https://github.com/Fractera/web4-node-starter-kit",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "inite-ai/inite-brain-service",
+      "stars": 45,
+      "desc": "Open-source bitemporal knowledge graph — long-term memory for AI agents. Hybrid retrieval, conflict-aware ingest, GDPR forget. REST + native MCP.",
+      "url": "https://github.com/inite-ai/inite-brain-service",
+      "updated": "2026-12-04"
+    },
+    {
+      "repo": "Haiwen-Yin/AI-Agent-Infra-with-DB-Community-Edition",
+      "stars": 37,
+      "desc": "Chuanxu is an open-source AI agent management and collaboration platform with a choice of Oracle, PostgreSQL or YashanDB. It manages agents, tasks, collaboratio",
+      "url": "https://github.com/Haiwen-Yin/AI-Agent-Infra-with-DB-Community-Edition",
+      "updated": "2026-12-16"
+    },
+    {
+      "repo": "OpenTenBase/OpenTenBase-AgentX",
+      "stars": 15,
+      "desc": "OpenTenBase AgentX is an open-source AI agent management and collaboration platform with PostgreSQL / OpenTenBase. It manages agents, tasks, collaboration gates",
+      "url": "https://github.com/OpenTenBase/OpenTenBase-AgentX",
+      "updated": "2026-12-16"
+    }
+  ]
+}

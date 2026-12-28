@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "mcp server agent tools (tasker/mcp query)",
+  "count": 8,
+  "items": [
+    {
+      "repo": "HarmonicSecurity/claudit-sec",
+      "stars": 305,
+      "desc": "Security audit tool for Claude Desktop and Claude Code on macOS — single-command visibility into MCP servers, extensions, plugins, connector",
+      "url": "https://github.com/HarmonicSecurity/claudit-sec",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "taskade/mcp",
+      "stars": 176,
+      "desc": "Official Taskade MCP server and agent plugin for task management and project management. Hosted remote MCP server, OAuth sign-in, every plan",
+      "url": "https://github.com/taskade/mcp",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "LittleChenLiya/teamlead",
+      "stars": 74,
+      "desc": "Team lead for Claude Code, Codex and OpenCode: one goal becomes parallel task lines, verified artifacts, resumable runs and one merged repor",
+      "url": "https://github.com/LittleChenLiya/teamlead",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "KarmaloopAI/Jiva",
+      "stars": 43,
+      "desc": "Jiva is a CLI-first, open source autonomous AI agent and open alternative to Claude. Written in TypeScript with native support for Sarvam-10",
+      "url": "https://github.com/KarmaloopAI/Jiva",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "Seann0824/deepseek-harness-for-codex",
+      "stars": 16,
+      "desc": "A Codex plugin and MCP server that runs DeepSeek Harness locally, delegates tasks through visible web sessions, and lets Codex independently",
+      "url": "https://github.com/Seann0824/deepseek-harness-for-codex",
+      "updated": "2026-12-07"
+    },
+    {
+      "repo": "aashahin/claude-opencode-delegate",
+      "stars": 12,
+      "desc": "Let Claude (Code & Desktop) delegate tasks to any OpenCode model — Grok, Kimi, GLM, Qwen, DeepSeek… — while staying the orchestrator. MCP se",
+      "url": "https://github.com/aashahin/claude-opencode-delegate",
+      "updated": "2026-12-11"
+    },
+    {
+      "repo": "juvnox/codex-worker-mcp",
+      "stars": 11,
+      "desc": "Antigravity plugin & zero-dependency stdio MCP server for dispatching local Codex CLI tasks concurrently.",
+      "url": "https://github.com/juvnox/codex-worker-mcp",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "aleksakarac/obsidian-mcp",
+      "stars": 8,
+      "desc": "Enhanced Obsidian MCP server with hybrid plugin control - filesystem-native and API-based tools for Tasks, Dataview, Kanban, Canvas, and mor",
+      "url": "https://github.com/aleksakarac/obsidian-mcp",
+      "updated": "2026-08-15"
+    }
+  ]
+}

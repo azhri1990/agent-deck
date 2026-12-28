@@ -1,0 +1,11 @@
+{
+  "generated": "2026-12-25",
+  "test": "local omniroute chat completion",
+  "endpoint": "http://127.0.0.1:20128/v1/chat/completions",
+  "model_requested": "auto/best-fast",
+  "model_used": "koboldcpp/Llama-3.2-3B-Instruct-Q4_K_M",
+  "prompt": "reply with OK only",
+  "result": "OK",
+  "ok": true,
+  "note": "Verified working free/no-key path via local OmniRoute (routed to AI Horde). No paid credentials used."
+}

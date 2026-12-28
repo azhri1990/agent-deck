@@ -1,0 +1,48 @@
+{
+  "generated": "2026-12-25",
+  "count": 6,
+  "items": [
+    {
+      "repo": "judejulius/jarvis",
+      "stars": 74,
+      "desc": "Jarvis is an open-source Android AI voice assistant that controls your apps hands-free using natural language, offline speech recognition, a",
+      "url": "https://github.com/judejulius/jarvis",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "ishangautam7/Talvio",
+      "stars": 66,
+      "desc": "Talk to your computer: dictation into any app, a voice assistant that answers out loud and gets things done, meeting notes, and a phone app ",
+      "url": "https://github.com/ishangautam7/Talvio",
+      "updated": "2026-12-15"
+    },
+    {
+      "repo": "Anarki-LNX/nuorb",
+      "stars": 5,
+      "desc": "Personal open-source AI assistant you host yourself: local models, voice, tasks, an isolated coding sandbox and the Living Intelligence Orb.",
+      "url": "https://github.com/Anarki-LNX/nuorb",
+      "updated": "2026-12-17"
+    },
+    {
+      "repo": "Allasoneteam/Ttranslator",
+      "stars": 3,
+      "desc": "Free, open-source offline translator and language assistant for Windows, Linux, macOS and Android. A local LLM (e.g. Gemma 4 via llama.cpp) ",
+      "url": "https://github.com/Allasoneteam/Ttranslator",
+      "updated": "2026-12-17"
+    },
+    {
+      "repo": "ReisJuliano/assistent",
+      "stars": 2,
+      "desc": "Open-source Android robot assistant: animated neon face, voice, LLM tools, face/voice recognition, local API",
+      "url": "https://github.com/ReisJuliano/assistent",
+      "updated": "2026-12-08"
+    },
+    {
+      "repo": "TanvirTurja/openagent-android",
+      "stars": 0,
+      "desc": "A production-grade, fully open-source Android AI assistant app. No login, no cloud account, no developer backend. All data stays local on de",
+      "url": "https://github.com/TanvirTurja/openagent-android",
+      "updated": "2026-07-19"
+    }
+  ]
+}

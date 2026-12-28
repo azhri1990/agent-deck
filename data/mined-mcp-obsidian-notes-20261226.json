@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server obsidian notes",
+  "count": 8,
+  "items": [
+    {
+      "repo": "zhitongblog/solomd",
+      "stars": 2030,
+      "desc": "Free open-source Typora & Obsidian alternative (~15 MB, Tauri/Rust). Pure WYSIWYG, whole-note mindmap, tldraw/Excalidraw whiteboards, 5-platform E2EE sync, 9-fo",
+      "url": "https://github.com/zhitongblog/solomd",
+      "updated": "2026-12-26"
+    },
+    {
+      "repo": "cyanheads/obsidian-mcp-server",
+      "stars": 734,
+      "desc": "Read, write, search, and surgically edit Obsidian vault notes, tags, and frontmatter via MCP. STDIO or Streamable HTTP.",
+      "url": "https://github.com/cyanheads/obsidian-mcp-server",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "docsagent/docsagent",
+      "stars": 562,
+      "desc": "⚡ DocsAgent — chat with your Zotero library from your phone. Native iPhone app + free Mac companion. MCP server for Claude, Cursor & Cline: instant, private sea",
+      "url": "https://github.com/docsagent/docsagent",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "jimprosser/obsidian-web-mcp",
+      "stars": 198,
+      "desc": "Secure remote MCP server for Obsidian vaults -- access your notes from Claude, your phone, or any MCP client, anywhere. OAuth 2.0 auth, Cloudflare Tunnel, atomi",
+      "url": "https://github.com/jimprosser/obsidian-web-mcp",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "entanglr/zettelkasten-mcp",
+      "stars": 168,
+      "desc": "A Model Context Protocol (MCP) server that implements the Zettelkasten knowledge management methodology, allowing you to create, link, explore and synthesize at",
+      "url": "https://github.com/entanglr/zettelkasten-mcp",
+      "updated": "2026-10-31"
+    },
+    {
+      "repo": "moonlin1213/cove-book-forge-mcp",
+      "stars": 66,
+      "desc": "Turn PDF and EPUB books into cached AI analysis, Obsidian notes, and installable Codex/Claude Agent Skills through an open MCP server.",
+      "url": "https://github.com/moonlin1213/cove-book-forge-mcp",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "shaqmughal/seekstone",
+      "stars": 42,
+      "desc": "The Obsidian MCP server that needs no plugin, no running Obsidian app — and doesn't blow your context window. Filesystem-direct: single-digit-ms keyword search,",
+      "url": "https://github.com/shaqmughal/seekstone",
+      "updated": "2026-12-18"
+    },
+    {
+      "repo": "mi4uu/brain.md",
+      "stars": 41,
+      "desc": "Local-first markdown notes with a first-class MCP server. 16 tools + 2 resources for Claude Code, Claude Desktop, Cursor and any MCP agent. Per-folder permissio",
+      "url": "https://github.com/mi4uu/brain.md",
+      "updated": "2026-12-23"
+    }
+  ]
+}

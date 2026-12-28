@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#0b0f14">
+<meta name="theme-color" content="#020814">
 <meta name="color-scheme" content="dark light">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-z9mmgz9U+5jPVgRr2pZLoDPOeT6Qb+XZqzIAZVd3KGk=' 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -11,13 +11,13 @@
 <link rel="apple-touch-icon" href="/icon-192.png">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icon.svg" type="image/svg+xml">
-<title>Agent Deck</title>
+<title>JARVIS</title>
 <style>
-:root{--bg:#060a0f;--bg2:#0a121c;--panel:#101a26;--panel2:#16222f;--glass:rgba(16,26,38,.72);--glass2:rgba(22,34,47,.6);--line:rgba(139,171,207,.16);--line2:rgba(139,171,207,.32);--text:#e9eff6;--dim:#93a3b4;--accent:#7ee787;--accent2:#58a6ff;--accent3:#d2a8ff;--warn:#f2cc60;--bad:#ff7b72;--glow:rgba(126,231,135,.28);--r:16px;--r-sm:11px;--s1:4px;--s2:8px;--s3:12px;--s4:16px;--nav-h:68px}
+:root{--bg:#020814;--bg2:#07131f;--panel:#0a1624;--panel2:#0f2033;--glass:rgba(8,20,36,.72);--glass2:rgba(12,28,48,.6);--line:rgba(0,229,255,.14);--line2:rgba(0,229,255,.32);--text:#e8f7ff;--dim:#7fa6bf;--accent:#00e5ff;--accent2:#4dd0ff;--accent3:#ffcc66;--warn:#ffcc66;--bad:#ff6b6b;--glow:rgba(0,229,255,.28);--r:16px;--r-sm:11px;--s1:4px;--s2:8px;--s3:12px;--s4:16px;--nav-h:68px}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;height:100%;overflow-x:clip}
 body{background:var(--bg);color:var(--text);font:15px/1.52 ui-sans-system,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overscroll-behavior-y:none;display:flex;flex-direction:column;height:100dvh;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
-body::before{content:"";position:fixed;inset:-22% -18% auto -18%;height:64%;z-index:0;pointer-events:none;background:radial-gradient(520px 320px at 18% 8%,rgba(88,166,255,.20),transparent 68%),radial-gradient(560px 340px at 82% 0%,rgba(126,231,135,.15),transparent 68%),radial-gradient(460px 300px at 55% 28%,rgba(210,168,255,.12),transparent 70%);filter:blur(6px);animation:auroraDrift 16s ease-in-out infinite alternate}
+body::before{content:"";position:fixed;inset:-22% -18% auto -18%;height:64%;z-index:0;pointer-events:none;background:radial-gradient(520px 320px at 18% 8%,rgba(0,229,255,.18),transparent 68%),radial-gradient(560px 340px at 82% 0%,rgba(77,208,255,.12),transparent 68%),radial-gradient(460px 300px at 55% 28%,rgba(255,204,102,.08),transparent 70%);filter:blur(6px);animation:auroraDrift 16s ease-in-out infinite alternate}
 @keyframes auroraDrift{from{transform:translate3d(-2%,0,0) scale(1)}to{transform:translate3d(2.5%,1.5%,0) scale(1.06)}}
 header,main{position:relative;z-index:1}
 ::selection{background:rgba(88,166,255,.35)}
@@ -67,6 +67,9 @@ main{flex:1;display:flex;flex-direction:column;min-height:0;width:100%;max-width
 .think i{width:5px;height:5px;border-radius:50%;background:var(--accent2);animation:thinkDot 1s ease-in-out infinite}
 .think i:nth-child(3){animation-delay:.15s}.think i:nth-child(4){animation-delay:.3s}
 @keyframes thinkDot{0%,100%{transform:translateY(0);opacity:.45}50%{transform:translateY(-4px);opacity:1}}
+@keyframes orbBreathe{0%,100%{transform:scale(1);box-shadow:0 0 14px rgba(0,229,255,.55),0 0 30px rgba(0,229,255,.18)}50%{transform:scale(1.12);box-shadow:0 0 24px rgba(0,229,255,.85),0 0 50px rgba(0,229,255,.28)}}
+@keyframes orbSpin{to{transform:rotate(360deg)}}
+@keyframes orbRev{to{transform:rotate(-360deg)}}
 .composer{position:sticky;bottom:0;padding:10px 12px calc(10px + env(safe-area-inset-bottom));border-top:1px solid var(--line);background:rgba(7,11,16,.86);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);box-shadow:0 -12px 32px rgba(0,0,0,.20)}
 .bar{display:flex;gap:8px;margin-bottom:8px;align-items:center}
 select,input,textarea,button{font:inherit;color:var(--text);background:rgba(17,26,36,.82);border:1px solid var(--line);border-radius:var(--r-sm);padding:9px 11px;transition:border-color .2s,box-shadow .2s;min-width:0;max-width:100%}
@@ -122,12 +125,13 @@ button.ghost:hover{border-color:var(--line2);filter:none;background:rgba(35,50,7
 textarea.editor{min-height:184px;font-family:ui-monospace,"SF Mono",Menlo,monospace;font-size:13px}
 pre.out{background:var(--glass);border:1px solid var(--line);border-radius:var(--r-sm);padding:12px;white-space:pre-wrap;word-break:break-word;min-height:60px;margin:0;font-size:12px;font-family:ui-monospace,"SF Mono",Menlo,monospace}
 .status{font-size:12px;color:var(--dim)}.status b{color:var(--text)}
-.orb{width:29px;height:29px;margin:0 7px 0 2px;border-radius:50%;flex:none;position:relative;background:radial-gradient(circle at 32% 30%,#e2ffe8 0%,var(--accent) 24%,#1c8a4b 56%,#0b3a22 82%);box-shadow:0 0 18px rgba(126,231,135,.38),inset 0 0 11px rgba(255,255,255,.28);transition:box-shadow .4s,filter .4s}
-.orb::before{content:"";position:absolute;inset:-4px;border-radius:50%;border-top:1.5px solid rgba(210,168,255,.55);border-right:1.5px solid transparent;animation:orbRev 5s linear infinite}
-.orb::after{content:"";position:absolute;inset:-8px;border-radius:50%;border:1px dashed rgba(126,231,135,.38);animation:orbSpin 9s linear infinite}
-.orb.thinking{background:radial-gradient(circle at 32% 30%,#d9f0ff 0%,var(--accent2) 26%,#1550a0 60%,#08203f 86%);box-shadow:0 0 26px rgba(88,166,255,.55),inset 0 0 11px rgba(255,255,255,.32);animation:orbBreathe 1.05s ease-in-out infinite}
-.orb.thinking::before{animation-duration:1.1s;border-top-color:rgba(126,231,135,.7)}
-.orb.thinking::after{border-color:rgba(88,166,255,.55);animation-duration:1.4s}
+.orb{width:29px;height:29px;margin:0 7px 0 2px;border-radius:50%;flex:none;position:relative;cursor:pointer;background:radial-gradient(circle at 32% 30%,#e8fbff 0%,#00e5ff 24%,#0088aa 56%,#042733 82%);box-shadow:0 0 18px rgba(0,229,255,.45),0 0 36px rgba(0,229,255,.18),inset 0 0 11px rgba(255,255,255,.28);transition:box-shadow .4s,filter .4s,transform .2s}
+.orb:hover{transform:scale(1.08)}
+.orb::before{content:"";position:absolute;inset:-4px;border-radius:50%;border-top:1.5px solid rgba(255,204,102,.65);border-right:1.5px solid transparent;animation:orbRev 5s linear infinite}
+.orb::after{content:"";position:absolute;inset:-8px;border-radius:50%;border:1px dashed rgba(0,229,255,.45);animation:orbSpin 9s linear infinite}
+.orb.thinking{background:radial-gradient(circle at 32% 30%,#f4feff 0%,#4dd0ff 26%,#0077aa 60%,#031e2f 86%);box-shadow:0 0 26px rgba(0,229,255,.7),0 0 60px rgba(0,229,255,.25),inset 0 0 11px rgba(255,255,255,.32);animation:orbBreathe 1.05s ease-in-out infinite}
+.orb.thinking::before{animation-duration:1.1s;border-top-color:rgba(255,204,102,.85)}
+.orb.thinking::after{border-color:rgba(0,229,255,.65);animation-duration:1.4s}
 .orb.alert{background:radial-gradient(circle at 32% 30%,#ffe0dc 0%,var(--bad) 26%,#a02020 60%,#3f0808 86%);box-shadow:0 0 24px rgba(255,123,114,.55);animation:orbBreathe .75s ease-in-out infinite}
 .orb.alert::after{border-color:rgba(255,123,114,.55)}
 .orb.big{width:66px;height:66px}
@@ -249,7 +253,7 @@ body.light .toast{background:rgba(255,255,255,.96)}
 <body>
 <header>
   <div class="row">
-    <h1>Agent <span>Deck</span></h1>
+    <h1>J.A.R.V.I.S <span>Control</span></h1>
     <div class="orb" id="orb" title="companion"><span class="orb-pulse" id="orb-pulse"></span></div>
     <span id="pOmni" class="pill">omniroute ?</span>
     <span id="pLocal" class="pill">local ?</span>
@@ -427,7 +431,7 @@ body.light .toast{background:rgba(255,255,255,.96)}
       <input id="agSearch" placeholder="search OpenCode agents (via /api/oc passthrough)...">
       <div class="status" id="agStatus"></div>
       <div class="listing" id="agList"></div>
-      <div class="status">sessions started from Agent Deck</div>
+      <div class="status">sessions started from JARVIS</div>
       <div class="listing" id="agSessions"></div>
       <div class="status">OpenCode sessions on this server (read-only) <button class="ghost" id="ocRefresh" style="font-size:11px;padding:1px 8px">↻</button></div>
       <div class="listing" id="ocSessions"></div>
@@ -601,7 +605,7 @@ const deckFetch = async (u, o = {}) => {
   const res = await nativeFetch(u, Object.assign({}, o, {headers: h}));
   if (res.status === 401 && !o._retried && !tokenPrompted) {
     tokenPrompted = true;
-    const tok = prompt('Agent Deck token:');
+    const tok = prompt('JARVIS token:');
     if (tok) { localStorage.setItem('deckToken', tok); return deckFetch(u, Object.assign({}, o, {_retried: true})); }
   }
   return res;
@@ -2710,7 +2714,7 @@ async function copyDiagnostics() {
       $('#diagStatus').textContent = 'copied (' + text.length + ' chars)';
       toast('diagnostics copied');
     } else {
-      saveText('agent-deck-diagnostics.json', text);
+      saveText('jarvis-diagnostics.json', text);
       $('#diagStatus').textContent = 'saved file';
     }
   } catch (err) { $('#diagStatus').textContent = 'failed: ' + err; }
@@ -2748,7 +2752,7 @@ $('#updateApply').addEventListener('click', async () => {
   learn('selfupdate', r.ok ? 'applied' : 'failed');
 });
 $('#updateRestart').addEventListener('click', async () => {
-  if (!confirm('Restart the Agent Deck server now?')) return;
+  if (!confirm('Restart the JARVIS server now?')) return;
   $('#updateApplyStatus').textContent = 'restarting...';
   try {
     const r = await (await deckFetch('/api/selfupdate/restart', {method: 'POST', headers: {'Content-Type': 'application/json'},
@@ -2801,5 +2805,6 @@ window.__deck = { switchView: switchView, renderOrb: renderOrb, renderCounsel: r
 
 boot();
 </script>
+<script src="/jarvis-orb.js"></script>
 </body>
 </html>

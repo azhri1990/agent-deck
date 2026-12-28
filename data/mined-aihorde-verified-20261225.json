@@ -1,0 +1,36 @@
+{
+  "generated": "2026-12-25",
+  "provider": "AI Horde",
+  "docs": "https://aihorde.net/api",
+  "heartbeat": "https://aihorde.net/api/v2/status/heartbeat",
+  "auth": "anonymous allowed (optional API key for higher priority); no key required for basic use",
+  "verified": {
+    "heartbeat": {
+      "message": "OK",
+      "version": "6.0.3",
+      "queue": 0,
+      "threads": 25,
+      "active_count": 0,
+      "db_connection": true
+    },
+    "text_models_count": 36,
+    "sample_models": [
+      {
+        "name": "koboldcpp/Qwen4-35B-A3B",
+        "workers": 1,
+        "queued": 3414.0
+      },
+      {
+        "name": "koboldcpp/Qwen3.5-4B",
+        "workers": 1,
+        "queued": 0.0
+      },
+      {
+        "name": "koboldcpp/Llama-3.2-3B-Instruct",
+        "workers": 5,
+        "queued": 3600.0
+      }
+    ]
+  },
+  "note": "Free distributed inference; queue/latency varies; not OpenAI-compatible by default but usable via API. Good as fallback/no-cost provider."
+}

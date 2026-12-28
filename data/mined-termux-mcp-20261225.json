@@ -1,0 +1,112 @@
+{
+  "generated": "2026-12-25",
+  "query": "termux mcp server android",
+  "count": 15,
+  "items": [
+    {
+      "repo": "blorpleapp/blorple",
+      "stars": 61,
+      "desc": "Blorple (formerly PocketLLM Lite): private, offline AI chat for Android. On-device GGUF models, Ollama/OpenAI servers, no account. MIT.",
+      "url": "https://github.com/blorpleapp/blorple",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "termuxgpt/termux-mcp",
+      "stars": 54,
+      "desc": "Powerful MCP server for Termux — let AI agents run shell commands on your Android device in real time.",
+      "url": "https://github.com/termuxgpt/termux-mcp",
+      "updated": "2026-12-13"
+    },
+    {
+      "repo": "salviz/termux-browser-pilot",
+      "stars": 26,
+      "desc": "Termux Browser Pilot — Firefox/Chromium automation for Android/Termux with CDP, MCP server, and accessibility-first design.",
+      "url": "https://github.com/salviz/termux-browser-pilot",
+      "updated": "2026-12-21"
+    },
+    {
+      "repo": "fullread/DeepADB",
+      "stars": 26,
+      "desc": "Full-featured Android Debug Bridge MCP server — 209 tools across 49 modules, 5 resources, and 4 prompts, from UI to baseband.",
+      "url": "https://github.com/fullread/DeepADB",
+      "updated": "2026-12-16"
+    },
+    {
+      "repo": "htekdev/phone-mcp-server",
+      "stars": 23,
+      "desc": "Turn your Android phone into an MCP server for AI assistants — control SMS, contacts, flashlight, clipboard, and more via Termux",
+      "url": "https://github.com/htekdev/phone-mcp-server",
+      "updated": "2026-12-11"
+    },
+    {
+      "repo": "romanyukzhenya82-sketch/kai9000-orchestrator",
+      "stars": 13,
+      "desc": "KAI-9000 Multi-Agent Orchestrator — Android + Termux + OpenHuman v0.63.9. 20 skills, 8 MCP servers, 3 workflows.",
+      "url": "https://github.com/romanyukzhenya82-sketch/kai9000-orchestrator",
+      "updated": "2026-12-16"
+    },
+    {
+      "repo": "hyhAsma/termux-api-tools-mcp-server",
+      "stars": 12,
+      "desc": "基于Termux-API的部分指令，用于MCP客户端操控Android设备的服务端",
+      "url": "https://github.com/hyhAsma/termux-api-tools-mcp-server",
+      "updated": "2026-08-12"
+    },
+    {
+      "repo": "kahz12/DroidMCP",
+      "stars": 11,
+      "desc": "Native MCP servers that give LLM clients access to Android/Termux tools. Dependency-free ARM64 binaries written in Go.",
+      "url": "https://github.com/kahz12/DroidMCP",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "nebigoktug/android-agent",
+      "stars": 10,
+      "desc": "Let an AI agent use your Android phone and its apps - ~10x cheaper than screenshot-based tools. CLI + MCP server, works from a PC or on the phone itself (Termux",
+      "url": "https://github.com/nebigoktug/android-agent",
+      "updated": "2026-12-12"
+    },
+    {
+      "repo": "chenshi723/codnexture",
+      "stars": 9,
+      "desc": "GNU AGPL-3.0 open-source native Android 8.0+ arm64 non-root local AI coding workstation powered by official Codex (codex-app-server) & Termux toolchain. Source ",
+      "url": "https://github.com/chenshi723/codnexture",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "famclaw/famclaw",
+      "stars": 8,
+      "desc": "Self-hosted family AI gateway with parental controls. Runs on Linux, macOS, and Android (Termux) — Raspberry Pi, mini PC, old laptop, homelab server, even a pho",
+      "url": "https://github.com/famclaw/famclaw",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "bd-loser/colab-mcp-termux",
+      "stars": 7,
+      "desc": "Run the Google Colab GPU MCP server on Termux/Android: source-built pydantic-core + maturin, DNS-over-HTTPS fix, one-command installer. Call Colab T4/L4 from op",
+      "url": "https://github.com/bd-loser/colab-mcp-termux",
+      "updated": "2026-11-22"
+    },
+    {
+      "repo": "wujie272/termux-mcp",
+      "stars": 4,
+      "desc": "Android MCP Server — control your Android phone from AI via Model Context Protocol",
+      "url": "https://github.com/wujie272/termux-mcp",
+      "updated": "2026-10-19"
+    },
+    {
+      "repo": "HamzaShaikhAI/android-ai-optimizer",
+      "stars": 4,
+      "desc": "Zero-dependency Python 3.10+ MCP server & 5-stage ADB/Shizuku optimizer for Google Antigravity. Safely audit, debloat (UAD-NG), and speed up non-rooted Android ",
+      "url": "https://github.com/HamzaShaikhAI/android-ai-optimizer",
+      "updated": "2026-12-04"
+    },
+    {
+      "repo": "belacorc/termux-mcp-bridge",
+      "stars": 3,
+      "desc": "Give your AI assistant hands on your Android phone: a zero-dependency MCP server for Termux with auto-tunnel, watchdog and ntfy link discovery.",
+      "url": "https://github.com/belacorc/termux-mcp-bridge",
+      "updated": "2026-12-11"
+    }
+  ]
+}

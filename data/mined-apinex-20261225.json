@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "apinex ai api",
+  "count": 8,
+  "items": [
+    {
+      "repo": "Apinex-AI/APInexGate",
+      "stars": 60,
+      "desc": "Self-hosted AI API storefront with customer wallets, subscriptions, vouchers, and an admin panel — powered by APInex.",
+      "url": "https://github.com/Apinex-AI/APInexGate",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "Apinex-AI/APInex-CLI",
+      "stars": 48,
+      "desc": "AI coding agent for your terminal — inspect code, edit files, and run tests through APInex. Browser sign-in, interactive TUI, and Unix pipes",
+      "url": "https://github.com/Apinex-AI/APInex-CLI",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "whr884657/apinexus",
+      "stars": 4,
+      "desc": "ApiNexus - 多功能API聚合管理平台，支持多通道轮询、负载均衡、Redis缓存、AI文档生成等特性",
+      "url": "https://github.com/whr884657/apinexus",
+      "updated": "2026-11-24"
+    },
+    {
+      "repo": "carlopubg5-sudo/Apinex.ai",
+      "stars": 1,
+      "desc": "",
+      "url": "https://github.com/carlopubg5-sudo/Apinex.ai",
+      "updated": "2026-10-11"
+    },
+    {
+      "repo": "asoc04093-sketch/apinex-ai-mockup",
+      "stars": 0,
+      "desc": "apinex-ai-mockup",
+      "url": "https://github.com/asoc04093-sketch/apinex-ai-mockup",
+      "updated": "2026-03-27"
+    },
+    {
+      "repo": "mansurarman82-commits/APINEX-AI",
+      "stars": 0,
+      "desc": "An intelligent personal AI assistant with multi-model orchestration, deep research, coding and desktop automation.",
+      "url": "https://github.com/mansurarman82-commits/APINEX-AI",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "Ranbabu/APInex-AI-Studio",
+      "stars": 0,
+      "desc": "",
+      "url": "https://github.com/Ranbabu/APInex-AI-Studio",
+      "updated": "2026-09-23"
+    },
+    {
+      "repo": "korzandr2001-svg/apinex-telegram-bot",
+      "stars": 0,
+      "desc": "Personal AI Telegram Bot powered by APInex",
+      "url": "https://github.com/korzandr2001-svg/apinex-telegram-bot",
+      "updated": "2026-11-24"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "generated": "2026-12-25",
+  "query": "kilo code cli open source ai provider",
+  "count": 2,
+  "items": [
+    {
+      "repo": "skyhighbg22-jpg/fusioncode",
+      "stars": 3,
+      "desc": "The peak open-source AI coding agent CLI — combining OpenClaude multi-provider routing, MiMo persistent memory, Aider git ergonomics, Kilo a",
+      "url": "https://github.com/skyhighbg22-jpg/fusioncode",
+      "updated": "2026-07-22"
+    },
+    {
+      "repo": "git-evandro/fusion-cli",
+      "stars": 0,
+      "desc": "Run the Kilo Code CLI on Android: one-tap installer, an AI coding agent with 8 file/shell tools, 19 providers, workspace at /sdcard. Kotlin ",
+      "url": "https://github.com/git-evandro/fusion-cli",
+      "updated": "2026-09-22"
+    }
+  ]
+}

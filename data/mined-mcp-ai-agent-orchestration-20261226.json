@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server ai agent orchestration",
+  "count": 8,
+  "items": [
+    {
+      "repo": "uvwt/agentdock",
+      "stars": 1316,
+      "desc": "Secure MCP runtime for AI agents to operate local machines, servers, and containers with multi-device orchestration.",
+      "url": "https://github.com/uvwt/agentdock",
+      "updated": "2026-12-26"
+    },
+    {
+      "repo": "Lexus2016/claude-code-studio",
+      "stars": 148,
+      "desc": "A fully functional web workspace for Claude Code CLI—chat, Kanban task board, task scheduling, multi-agent orchestration, MCP servers, skills, remote access (We",
+      "url": "https://github.com/Lexus2016/claude-code-studio",
+      "updated": "2026-12-21"
+    },
+    {
+      "repo": "systempromptio/systemprompt-code-orchestrator",
+      "stars": 141,
+      "desc": "[DEPRECATED] Superseded by systempromptio/systemprompt-template and systempromptio/systemprompt-core. MCP server for orchestrating AI coding agents (Claude Code",
+      "url": "https://github.com/systempromptio/systemprompt-code-orchestrator",
+      "updated": "2026-12-15"
+    },
+    {
+      "repo": "hekaixin66-sketch/muse-studio",
+      "stars": 108,
+      "desc": "Local lightweight control plane, 60fps monochrome ACG office dashboard, AI orchestrator & MCP server for managing 50+ Meta Muse (muse.ai) personal AI agents.",
+      "url": "https://github.com/hekaixin66-sketch/muse-studio",
+      "updated": "2026-12-26"
+    },
+    {
+      "repo": "kunwarVivek/mcp-github-project-manager",
+      "stars": 107,
+      "desc": "MCP server for AI-powered GitHub project management — 20 tools, 169 actions, agent swarm orchestration, GitHub Actions/Releases/Branches, MCP Resources & Prompt",
+      "url": "https://github.com/kunwarVivek/mcp-github-project-manager",
+      "updated": "2026-12-03"
+    },
+    {
+      "repo": "IBM/aspera-cli",
+      "stars": 105,
+      "desc": "IBM Aspera CLI (ascli): the automation interface for IBM Aspera, from command line to AI agents. Transfers, packages, files and administration of Aspera on Clou",
+      "url": "https://github.com/IBM/aspera-cli",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "theCosmicCrafter/artcraft-mcp",
+      "stars": 67,
+      "desc": "Standalone MCP server + CLI tooling for the ArtCraft generative AI pipeline — 61-tool community edition, Rust core server, JSON schemas, and agent skills for im",
+      "url": "https://github.com/theCosmicCrafter/artcraft-mcp",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "Sompote/tiger_cowork",
+      "stars": 66,
+      "desc": "A self-hosted AI workspace unifying chat, code execution, parallel multi-agent orchestration, and project management. Each agent runs on a distinct provider — O",
+      "url": "https://github.com/Sompote/tiger_cowork",
+      "updated": "2026-11-04"
+    }
+  ]
+}

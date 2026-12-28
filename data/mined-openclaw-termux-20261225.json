@@ -1,0 +1,62 @@
+{
+  "generated": "2026-12-25",
+  "count": 8,
+  "items": [
+    {
+      "repo": "AbuZar-Ansarii/Hermes-Agent-On-Android",
+      "stars": 320,
+      "desc": "Run Hermes Agent - a self-evolving AI assistant - on any Android device using Termux. One-line installation.",
+      "url": "https://github.com/AbuZar-Ansarii/Hermes-Agent-On-Android",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "AbuZar-Ansarii/Clawbot",
+      "stars": 301,
+      "desc": "OpenClaw Android Setup Guide Transform any old Android device into a 24/7 AI agent running locally. This guide provides step-by-step instruc",
+      "url": "https://github.com/AbuZar-Ansarii/Clawbot",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "iyeoh88-svg/openclaw-android",
+      "stars": 129,
+      "desc": "🦞 Automated installer for OpenClaw AI agent system on Android via Termux",
+      "url": "https://github.com/iyeoh88-svg/openclaw-android",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "AbuZar-Ansarii/OpenClaw-Ollama",
+      "stars": 69,
+      "desc": "OpenClaw with Ollama is a lightweight, high-performance integration designed to run sophisticated AI agents locally on Android devices. By l",
+      "url": "https://github.com/AbuZar-Ansarii/OpenClaw-Ollama",
+      "updated": "2026-12-14"
+    },
+    {
+      "repo": "pocketclaw/pocketclaw",
+      "stars": 31,
+      "desc": "AI agent on a $0 phone from 2015. 1GB RAM. 57 hacks. It works.",
+      "url": "https://github.com/pocketclaw/pocketclaw",
+      "updated": "2026-11-14"
+    },
+    {
+      "repo": "Mohd-Mursaleen/android-automation-agent",
+      "stars": 28,
+      "desc": "Termux friendly Android Automation skill for you Openclaw ",
+      "url": "https://github.com/Mohd-Mursaleen/android-automation-agent",
+      "updated": "2026-12-19"
+    },
+    {
+      "repo": "appautomaton/openclaw-monorepo",
+      "stars": 27,
+      "desc": "Repo-local OpenClaw workspace with modular JSON5 config, plugins, and Docker sandboxes — runs coding-agent CLIs on desktop or Android Termux",
+      "url": "https://github.com/appautomaton/openclaw-monorepo",
+      "updated": "2026-12-21"
+    },
+    {
+      "repo": "niyazmft/droid-ai-toolkit",
+      "stars": 27,
+      "desc": "High-performance toolkit for running AI tools (OpenClaw, Pi Agent, n8n, Ollama, Hermes) natively on Android via Termux.",
+      "url": "https://github.com/niyazmft/droid-ai-toolkit",
+      "updated": "2026-12-10"
+    }
+  ]
+}

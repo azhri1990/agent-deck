@@ -1,0 +1,28 @@
+{
+  "generated": "2026-12-25",
+  "query": "llm gateway dashboard open source self hosted",
+  "count": 3,
+  "items": [
+    {
+      "repo": "FernandoBolzan/ProRouter",
+      "stars": 3,
+      "desc": "Universal LLM Gateway — Open-source, high-performance self-hosted alternative to OpenRouter. Unified OpenAI-compatible API for routing to Op",
+      "url": "https://github.com/FernandoBolzan/ProRouter",
+      "updated": "2026-07-22"
+    },
+    {
+      "repo": "dhanushkumar-amk/GuardLayer",
+      "stars": 2,
+      "desc": "Open source self-hostable LLM Security Gateway — prompt injection defense, jailbreak detection, PII scrubbing and real-time threat dashboard",
+      "url": "https://github.com/dhanushkumar-amk/GuardLayer",
+      "updated": "2026-08-02"
+    },
+    {
+      "repo": "liuton23/conduit",
+      "stars": 0,
+      "desc": "Open-source AI gateway and observability platform. Self-hosted proxy for Anthropic, OpenAI, Mistral and DeepSeek with cost tracking, rate li",
+      "url": "https://github.com/liuton23/conduit",
+      "updated": "2026-03-25"
+    }
+  ]
+}

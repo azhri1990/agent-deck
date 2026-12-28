@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "android phone mcp server control",
+  "count": 8,
+  "items": [
+    {
+      "repo": "danielealbano/android-remote-control-mcp",
+      "stars": 982,
+      "desc": "An MCP Server for Android running on the phone, optmized for token usage, supports also files downloads, camera, a privacy mode (to anonymiz",
+      "url": "https://github.com/danielealbano/android-remote-control-mcp",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "Zfinix/another",
+      "stars": 941,
+      "desc": "Mirror and control Android phones from your Mac, with an MCP server for AI agents and an another CLI. Built with Tauri and Rust.",
+      "url": "https://github.com/Zfinix/another",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "hridaya423/phonedriver",
+      "stars": 505,
+      "desc": "MCP server and CLI that lets AI agents (Claude Code, Codex, Cursor) see and control Android phones and iPhones. Reads the screen as text. As",
+      "url": "https://github.com/hridaya423/phonedriver",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "minpeter/agent-android",
+      "stars": 71,
+      "desc": "Let AI agents control a real Android phone from Linux. Read the screen, tap buttons, and type text over USB or Wi-Fi with the CLI or MCP ser",
+      "url": "https://github.com/minpeter/agent-android",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "droiddesk-cloudphone/android-phone-mcp",
+      "stars": 48,
+      "desc": "Self-hosted Android MCP server and companion app for AI agents. Control your own phone over Wi-Fi without ADB at runtime.",
+      "url": "https://github.com/droiddesk-cloudphone/android-phone-mcp",
+      "updated": "2026-12-01"
+    },
+    {
+      "repo": "htekdev/phone-mcp-server",
+      "stars": 23,
+      "desc": "Turn your Android phone into an MCP server for AI assistants — control SMS, contacts, flashlight, clipboard, and more via Termux",
+      "url": "https://github.com/htekdev/phone-mcp-server",
+      "updated": "2026-12-11"
+    },
+    {
+      "repo": "sweetheart-dev/secondphone",
+      "stars": 22,
+      "desc": "Let AI agents (Claude Code, Codex, ChatGPT and other MCP clients) see and control a real Android phone: open apps, read the screen, tap, typ",
+      "url": "https://github.com/sweetheart-dev/secondphone",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "Rudrasamadhiya/expo-mcp-bridge",
+      "stars": 10,
+      "desc": "MCP server that lets Claude Code, Cursor, Antigravity and other AI agents see and control your Expo / React Native app on a real phone - no ",
+      "url": "https://github.com/Rudrasamadhiya/expo-mcp-bridge",
+      "updated": "2026-12-20"
+    }
+  ]
+}

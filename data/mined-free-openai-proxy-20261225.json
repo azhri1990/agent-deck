@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "free openai compatible api proxy self hosted",
+  "count": 8,
+  "items": [
+    {
+      "repo": "justlovemaki/AIClient2API",
+      "stars": 9062,
+      "desc": "Self-hosted multi-protocol AI API proxy for Antigravity, Codex, Grok, Kiro, OpenAI, Claude, and custom providers. Supports OpenAI-compatible",
+      "url": "https://github.com/justlovemaki/AIClient2API",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "Open-Copilot-Proxy/Copilot_Proxy",
+      "stars": 14,
+      "desc": "A self-hosted proxy that converts the GitHub Copilot API into an OpenAI-compatible endpoint. Features automatic OAuth authentication, token ",
+      "url": "https://github.com/Open-Copilot-Proxy/Copilot_Proxy",
+      "updated": "2026-11-04"
+    },
+    {
+      "repo": "mjzd7/FreeLLM-Api-with-Proxy",
+      "stars": 6,
+      "desc": "FreeLLMAPI self-hosted on Google Cloud e2-micro (Always Free) behind a Caddy reverse proxy with a DuckDNS domain. One OpenAI-compatible endp",
+      "url": "https://github.com/mjzd7/FreeLLM-Api-with-Proxy",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "metimol/deepinfra-wrapper",
+      "stars": 4,
+      "desc": "Unlock DeepInfra's LLMs for free — unlimited, self-hosted, OpenAI-compatible proxy with auto-rotating public proxies, optional API auth, Swa",
+      "url": "https://github.com/metimol/deepinfra-wrapper",
+      "updated": "2026-09-21"
+    },
+    {
+      "repo": "flawsom/Gemini-api",
+      "stars": 3,
+      "desc": "Free, self-hosted OpenAI-compatible API for Google Gemini web chat. Local server + browser extension + Cloudflare Worker, zero API key requi",
+      "url": "https://github.com/flawsom/Gemini-api",
+      "updated": "2026-12-10"
+    },
+    {
+      "repo": "truepushkar/llm-proxy",
+      "stars": 2,
+      "desc": "Self-hosted OpenAI-compatible reverse proxy. Expose chat, models, images, embeddings & TTS behind one API. Bring your own keys (OpenAI, Gemi",
+      "url": "https://github.com/truepushkar/llm-proxy",
+      "updated": "2026-09-18"
+    },
+    {
+      "repo": "limccn/TokiAPI",
+      "stars": 2,
+      "desc": "OpenAI-compatible AI API gateway — one entry point proxying multiple model vendors, Self-hosted, 100% on Cloudflare, Free-tier friendly, no ",
+      "url": "https://github.com/limccn/TokiAPI",
+      "updated": "2026-11-09"
+    },
+    {
+      "repo": "Mulaudzi1/Jaws-AI",
+      "stars": 2,
+      "desc": "Self-hosted AI chat assistant: modal web UI + dependency-free Node.js proxy for any OpenAI-compatible API, with multi-pass UltraThink refine",
+      "url": "https://github.com/Mulaudzi1/Jaws-AI",
+      "updated": "2026-11-05"
+    }
+  ]
+}

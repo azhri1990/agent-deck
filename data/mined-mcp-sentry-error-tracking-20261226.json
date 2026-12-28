@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server sentry error tracking",
+  "count": 8,
+  "items": [
+    {
+      "repo": "olucurious/watchtower",
+      "stars": 19,
+      "desc": "Self-hosted error tracking. A drop-in for Sentry and AppSignal SDKs: one Go binary and Postgres, with Slack, Linear, email and an MCP server for coding agents.",
+      "url": "https://github.com/olucurious/watchtower",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "intake-es/mothlog",
+      "stars": 10,
+      "desc": "Self-hosted error tracking that speaks the Sentry protocol, with an MCP server so coding agents can fix what breaks.",
+      "url": "https://github.com/intake-es/mothlog",
+      "updated": "2026-12-07"
+    },
+    {
+      "repo": "fuenfwerk/faultline",
+      "stars": 2,
+      "desc": "Faultline is a self-hosted, Sentry-compatible error tracker. Keep the official Sentry SDKs and sentry-cli, just change the DSN. It groups errors, tracks perform",
+      "url": "https://github.com/fuenfwerk/faultline",
+      "updated": "2026-12-04"
+    },
+    {
+      "repo": "friendlygeorge/sentry-mcp-server",
+      "stars": 0,
+      "desc": "MCP server for Sentry — error tracking, issues, releases, events, and project management for AI assistants.",
+      "url": "https://github.com/friendlygeorge/sentry-mcp-server",
+      "updated": "2026-06-11"
+    },
+    {
+      "repo": "ibuildrun/mcp-glitchtip",
+      "stars": 0,
+      "desc": "MCP server for GlitchTip API (Sentry-compatible error tracking)",
+      "url": "https://github.com/ibuildrun/mcp-glitchtip",
+      "updated": "2026-03-06"
+    },
+    {
+      "repo": "hauju/thermite-rs",
+      "stars": 0,
+      "desc": "Self-hosted, Sentry-compatible error tracking with an agent-shaped API and an MCP server. Written in Rust.",
+      "url": "https://github.com/hauju/thermite-rs",
+      "updated": "2026-10-18"
+    },
+    {
+      "repo": "fers4t/bugsink-mcp",
+      "stars": 0,
+      "desc": "Full-featured MCP server for Bugsink (self-hosted, Sentry-protocol-compatible error tracking) — read + write: resolve/mute/reopen issues, comments, projects, te",
+      "url": "https://github.com/fers4t/bugsink-mcp",
+      "updated": "2026-08-24"
+    },
+    {
+      "repo": "Shankar1598/solid_trace",
+      "stars": 0,
+      "desc": "Self-hosted error tracking, logs and traces on one machine. Works with Sentry's SDKs, stores Logs in ClickHouse, and has an MCP server for coding agents.",
+      "url": "https://github.com/Shankar1598/solid_trace",
+      "updated": "2026-12-05"
+    }
+  ]
+}

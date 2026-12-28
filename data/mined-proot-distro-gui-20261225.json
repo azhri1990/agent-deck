@@ -1,0 +1,28 @@
+{
+  "generated": "2026-12-25",
+  "query": "proot-distro termux gui desktop",
+  "count": 3,
+  "items": [
+    {
+      "repo": "Nwokike/proot-distro",
+      "stars": 11,
+      "desc": "Linux on Android, no root. Run rootless Linux containers with terminal, and a real X11 display for desktops and GUI apps",
+      "url": "https://github.com/Nwokike/proot-distro",
+      "updated": "2026-12-15"
+    },
+    {
+      "repo": "arinadi/dexpro",
+      "stars": 1,
+      "desc": "Turn your DeX into a professional setup — native Termux desktop session + distrobox-style proot-distro containers, no proot in the GUI path.",
+      "url": "https://github.com/arinadi/dexpro",
+      "updated": "2026-08-29"
+    },
+    {
+      "repo": "KianoRoku18Ino/xlproot-guide",
+      "stars": 0,
+      "desc": "Tested guide to a Debian + XFCE4 desktop on arm64 Android using only Termux, Termux:X11 and proot-distro. Prerequisites, install stages, ban",
+      "url": "https://github.com/KianoRoku18Ino/xlproot-guide",
+      "updated": "2026-10-05"
+    }
+  ]
+}

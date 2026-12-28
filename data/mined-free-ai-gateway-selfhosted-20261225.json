@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "free ai api gateway self hosted",
+  "count": 8,
+  "items": [
+    {
+      "repo": "youssefvdel/qwengate",
+      "stars": 225,
+      "desc": "Drop-in OpenAI-compatible API gateway for Qwen AI models. Use your Qwen account (chat.qwen.ai) as a free AI API provider in any OpenAI-compa",
+      "url": "https://github.com/youssefvdel/qwengate",
+      "updated": "2026-12-21"
+    },
+    {
+      "repo": "allswebtech/trouteai",
+      "stars": 28,
+      "desc": "Free, self-hosted AI gateway: one OpenAI- and Anthropic-compatible API for Claude Code, Codex and your apps, with fallback across 290+ provi",
+      "url": "https://github.com/allswebtech/trouteai",
+      "updated": "2026-12-10"
+    },
+    {
+      "repo": "navneetyadav-code/WhatsGateway",
+      "stars": 13,
+      "desc": "⚡ WhatsGateway: Free, self-hosted WhatsApp API & AI Agent Gateway. High-performance Twilio & Meta Cloud API alternative. Send unlimited mess",
+      "url": "https://github.com/navneetyadav-code/WhatsGateway",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "Felixdiamond/free-ai-gateway",
+      "stars": 8,
+      "desc": "OpenAI-compatible API Gateway for Grok, ChatGPT, and Gemini. Self-hosted, free, and uses stealth browser automation (zendriver).",
+      "url": "https://github.com/Felixdiamond/free-ai-gateway",
+      "updated": "2026-12-10"
+    },
+    {
+      "repo": "SuperWang-AI/woolgate",
+      "stars": 4,
+      "desc": "Self-hosted AI gateway: aggregate free LLM APIs (国内免费大模型) behind one OpenAI-compatible endpoint, smart cost-saving routing. 自托管 AI 聚合网关：一个 K",
+      "url": "https://github.com/SuperWang-AI/woolgate",
+      "updated": "2026-10-05"
+    },
+    {
+      "repo": "mrtnrocks/awesome-ai-coding-on-a-budget",
+      "stars": 3,
+      "desc": "Coding on a budget. Free. Cheap.Curated list of open-source tools, free-tier strategies, and local runtimes for cost-efficient AI- assisted ",
+      "url": "https://github.com/mrtnrocks/awesome-ai-coding-on-a-budget",
+      "updated": "2026-10-20"
+    },
+    {
+      "repo": "MacTian/FreeAI-Gateway",
+      "stars": 3,
+      "desc": "Free LLM API keys in 60s — one OpenAI/Anthropic-compatible endpoint for Claude Code, Cline, Roo Code, Cherry Studio and any agent. Self-host",
+      "url": "https://github.com/MacTian/FreeAI-Gateway",
+      "updated": "2026-11-29"
+    },
+    {
+      "repo": "ReallyArtificial/freeport",
+      "stars": 3,
+      "desc": "Open-source LLM Gateway. Multi-provider routing, fallback, semantic caching, cost tracking, guardrails. Drop-in OpenAI API replacement. Self",
+      "url": "https://github.com/ReallyArtificial/freeport",
+      "updated": "2026-10-02"
+    }
+  ]
+}

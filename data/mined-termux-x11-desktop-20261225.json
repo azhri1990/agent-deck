@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "termux x11 android desktop",
+  "count": 8,
+  "items": [
+    {
+      "repo": "orailnoor/DroidDesk",
+      "stars": 5095,
+      "desc": "DroidDesk turns your Android phone into a real Linux desktop using Termux, Termux X11, TUR, and Proot. Run VS Code, Firefox, LibreOffice, Bl",
+      "url": "https://github.com/orailnoor/DroidDesk",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "AndronixApp/AndronixOrigin",
+      "stars": 3094,
+      "desc": "Andronix: Linux distros on Android without root (Termux + proot), with desktops in Termux:X11. App 8.x scripts are on the master branch.",
+      "url": "https://github.com/AndronixApp/AndronixOrigin",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "sabamdarif/termux-desktop",
+      "stars": 2439,
+      "desc": "Install a full Linux desktop environment on your Android device with Termux X11 ( VNC optional) and also enable hardware acceleration",
+      "url": "https://github.com/sabamdarif/termux-desktop",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "daryan044/tessera-linux",
+      "stars": 476,
+      "desc": "Run Linux desktop apps on Android as native-looking apps: Debian and Flathub, GPU acceleration, a desktop mode, PRoot or chroot, Material Yo",
+      "url": "https://github.com/daryan044/tessera-linux",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "mekhontsev/magicdesk",
+      "stars": 304,
+      "desc": "Android workstation with native multi-window desktops, X11/Wayland, Termux and MCP automation. Run Linux with Shroot without root or Shizuku",
+      "url": "https://github.com/mekhontsev/magicdesk",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "JesusChapman/termux-desktop-lxqt",
+      "stars": 171,
+      "desc": "Install a simple, fast and beautiful desktop in termux ",
+      "url": "https://github.com/JesusChapman/termux-desktop-lxqt",
+      "updated": "2026-12-09"
+    },
+    {
+      "repo": "Gbtzay/antigravity-app-mobile",
+      "stars": 42,
+      "desc": "Unofficial Android host running Linux ARM64 Antigravity desktop client locally via PRoot + embedded Termux:X11",
+      "url": "https://github.com/Gbtzay/antigravity-app-mobile",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "n2ray/xdesk",
+      "stars": 33,
+      "desc": "XDesk: Android apps or a Linux desktop on an external, car or wireless display, with the phone as touchpad and keyboard. No root. Based on T",
+      "url": "https://github.com/n2ray/xdesk",
+      "updated": "2026-12-18"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "generated": "2026-12-25",
+  "query": "Google AI Studio Gemini API free tier OpenAI compatible endpoint 2026",
+  "findings": [
+    {
+      "source": "https://aistudio.google.com/docs/pricing",
+      "note": "Google AI Studio free tier exists with generous limits (details on pricing page)."
+    },
+    {
+      "source": "https://tokenshelf.vercel.app/offers/gemini",
+      "note": "No card claimed; keys created in Google AI Studio; works with native Gemini API and OpenAI-compatible endpoint."
+    },
+    {
+      "source": "https://vandlnotes.com/en/free-api-keys/google-ai-studio",
+      "note": "OpenAI-compatible=yes; free tier model-specific limits; quotas per Google Cloud project reset 00:00 PT."
+    },
+    {
+      "source": "https://modelbase.app/blog/gemini-api-free-tier",
+      "note": "Free-of-charge listed for some Gemini/Gemma models (as reported)."
+    },
+    {
+      "source": "https://freellmapi.co/free-gemini-api",
+      "note": "Aggregator view; verify directly."
+    }
+  ],
+  "local": {
+    "gemini_cli_installed": true,
+    "gemini_cli_version": "0.74.1"
+  },
+  "blocker": "Requires user to create their own Google AI Studio API key (no key present/configured by agent). No secrets stored.",
+  "action": "If user provides their own AI Studio key, configure as OpenAI-compatible provider in OmniRoute/OpenCode; otherwise use existing local Ollama/OmniRoute free routes."
+}

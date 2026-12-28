@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "sqlite mcp server",
+  "count": 8,
+  "items": [
+    {
+      "repo": "t8y2/dbx",
+      "stars": 34600,
+      "desc": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI,",
+      "url": "https://github.com/t8y2/dbx",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "qybaihe/bla",
+      "stars": 9252,
+      "desc": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/",
+      "url": "https://github.com/qybaihe/bla",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "Gentleman-Programming/engram",
+      "stars": 8681,
+      "desc": "Persistent memory system for AI coding agents. Agent-agnostic Go binary with SQLite + FTS5, MCP server, HTTP API, CLI, and TUI.",
+      "url": "https://github.com/Gentleman-Programming/engram",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "TabularisDB/tabularis",
+      "stars": 5840,
+      "desc": "Tabularis is an open-source SQL workspace for MySQL/MariaDB, SQLite and PostgreSQL, with 30+ additional drivers available through plugins. Its MCP server lets A",
+      "url": "https://github.com/TabularisDB/tabularis",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "bytebase/dbhub",
+      "stars": 4194,
+      "desc": "Token conscious database MCP server for Postgres, MySQL, SQL Server, Oracle, MariaDB, SQLite, ClickHouse, DuckDB, MongoDB",
+      "url": "https://github.com/bytebase/dbhub",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "OpenTodoApp/OpenTodo",
+      "stars": 2010,
+      "desc": "Your tasks, your server. An open-source, local-first task manager you can host yourself. Everything you expect from a commercial task app, without the subscript",
+      "url": "https://github.com/OpenTodoApp/OpenTodo",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "Dataojitori/nocturne_memory",
+      "stars": 1457,
+      "desc": "A lightweight, rollbackable, and visual Long-Term Memory Server for MCP Agents. Say goodbye to Vector RAG and amnesia. Empower your AI with persistent, graph-li",
+      "url": "https://github.com/Dataojitori/nocturne_memory",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "StanislavV01/pdfctx",
+      "stars": 1224,
+      "desc": "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms ",
+      "url": "https://github.com/StanislavV01/pdfctx",
+      "updated": "2026-12-25"
+    }
+  ]
+}

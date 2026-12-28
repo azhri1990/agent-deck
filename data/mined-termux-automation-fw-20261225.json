@@ -1,0 +1,62 @@
+{
+  "generated": "2026-12-25",
+  "count": 8,
+  "items": [
+    {
+      "repo": "BleakNarratives/searchlabscouts",
+      "stars": 0,
+      "desc": "Self-evolving orchestration framework for constrained Android/Termux clients and cloud nodes.",
+      "url": "https://github.com/BleakNarratives/searchlabscouts",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "GuruProduction/GURUbyUnusLumen",
+      "stars": 27,
+      "desc": "GURU is an open-source Android AI agent framework that gives artificial intelligence the ability to interact with the physical and digital w",
+      "url": "https://github.com/GuruProduction/GURUbyUnusLumen",
+      "updated": "2026-12-11"
+    },
+    {
+      "repo": "zimiaonei/android-termux-uiauto-guide",
+      "stars": 3,
+      "desc": "Non-root Android pure UI-tree automation & Termux loopback ADB offline scheduling framework with CLI guide and AI prompt library",
+      "url": "https://github.com/zimiaonei/android-termux-uiauto-guide",
+      "updated": "2026-12-04"
+    },
+    {
+      "repo": "pentrestion/redmythos-claw",
+      "stars": 4,
+      "desc": "The ultimate autonomous AI agent framework for Termux, powered by Google Gemini. Features a high-autonomy reasoning loop and dynamic tool lo",
+      "url": "https://github.com/pentrestion/redmythos-claw",
+      "updated": "2026-10-21"
+    },
+    {
+      "repo": "AbuZar-Ansarii/PocketStrike-AI",
+      "stars": 116,
+      "desc": "Turn Android Termux into an autonomous AI agent and security orchestrator. Powered by a local ReAct framework with 50 system tools and MCP s",
+      "url": "https://github.com/AbuZar-Ansarii/PocketStrike-AI",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "MrFrostySU999/orange_citrus",
+      "stars": 2,
+      "desc": "# 🍊 Orange-Citrus Framework (v5.5.0-Stable)  ![Platform](https://shields.io) ![Python](https://shields.io) ![License](https://shields.io)  >",
+      "url": "https://github.com/MrFrostySU999/orange_citrus",
+      "updated": "2026-07-04"
+    },
+    {
+      "repo": "vweldcore/autoscout-airdrop-farmer",
+      "stars": 0,
+      "desc": "Lightweight Android + Termux multi-chain automation framework with TON wallet support",
+      "url": "https://github.com/vweldcore/autoscout-airdrop-farmer",
+      "updated": "2026-05-16"
+    },
+    {
+      "repo": "Shermanyes/android-automation-termux",
+      "stars": 0,
+      "desc": "Android automation framework for Termux environment",
+      "url": "https://github.com/Shermanyes/android-automation-termux",
+      "updated": "2025-08-03"
+    }
+  ]
+}

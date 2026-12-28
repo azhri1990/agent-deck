@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "ai shell assistant termux android",
+  "count": 8,
+  "items": [
+    {
+      "repo": "debojitsantra/PocketDevTermux",
+      "stars": 21,
+      "desc": "Turn Termux into a full mobile development workstation with languages, tools, AI coding assistants, and Linux containers.",
+      "url": "https://github.com/debojitsantra/PocketDevTermux",
+      "updated": "2026-12-14"
+    },
+    {
+      "repo": "ExTV/termux-bubble",
+      "stars": 17,
+      "desc": "⚡ A floating, agentic DeepSeek AI assistant that overlays every app on Android — clipboard quick-actions + a chat that can run shell command",
+      "url": "https://github.com/ExTV/termux-bubble",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "suyogpawate-lab/jarvis",
+      "stars": 8,
+      "desc": "JARVIS. An AI Personal Assistant for Android via Termux. Automates shell commands, manages background tasks, runs local RAG, and links with ",
+      "url": "https://github.com/suyogpawate-lab/jarvis",
+      "updated": "2026-12-21"
+    },
+    {
+      "repo": "Shadownex293/xyron-code",
+      "stars": 4,
+      "desc": "Xyron Code — Terminal AI coding assistant built in Python. Multi-provider (Gemini, Groq, DeepSeek, OpenRouter, Mistral & more), real-time st",
+      "url": "https://github.com/Shadownex293/xyron-code",
+      "updated": "2026-06-04"
+    },
+    {
+      "repo": "xnylh502/AndroidAssistant",
+      "stars": 3,
+      "desc": "On-device AI coding agent for Android: chat with an LLM that reads/edits files, runs real Termux shell commands, and manages a coding enviro",
+      "url": "https://github.com/xnylh502/AndroidAssistant",
+      "updated": "2026-11-10"
+    },
+    {
+      "repo": "since2006/shellrs-android",
+      "stars": 3,
+      "desc": "Free, open-source SSH client for Android phones, tablets, built on the same Rust core as the desktop app: host manager, terminal, SFTP, live",
+      "url": "https://github.com/since2006/shellrs-android",
+      "updated": "2026-12-16"
+    },
+    {
+      "repo": "SoundsguyZA/android-mcp-server",
+      "stars": 2,
+      "desc": "🔥 MCP Server for Android - Desktop Agent capabilities on mobile! Enables AI assistants (Claude, Genspark, Z.ai) to interact with Android dev",
+      "url": "https://github.com/SoundsguyZA/android-mcp-server",
+      "updated": "2026-08-25"
+    },
+    {
+      "repo": "SebuntAI/tux",
+      "stars": 1,
+      "desc": "Tux is a terminal-native AI assistant for Linux and Android (Termux), providing interactive conversations, shell integration, persistent con",
+      "url": "https://github.com/SebuntAI/tux",
+      "updated": "2026-12-17"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "generated": "2026-12-27",
+  "source": "https://www.instagram.com/drcintas?avpt=MTU2OHZvdTYyanVyMw==",
+  "profile_url": "https://www.instagram.com/drcintas/",
+  "handle": "drcintas",
+  "status": "partial",
+  "notes": [
+    "Public profile URL provided by user.",
+    "IG web_profile_info endpoint returned 429; yt-dlp profile extraction broken on this endpoint (yt-dlp 2026.12.06).",
+    "Profile page returned HTTP 200 but metadata is JS-rendered (no OG tags exposed in static HTML).",
+    "No auth bypass attempted."
+  ],
+  "evidence": {
+    "profile_http_status": 200,
+    "web_profile_info_status": 429,
+    "yt_dlp_profile_rc": 1,
+    "yt_dlp_profile_error": "instagram:user extractor marked broken / Unable to extract data"
+  }
+}

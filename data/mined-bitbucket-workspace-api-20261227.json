@@ -1,0 +1,950 @@
+{
+  "generated": "2026-12-27",
+  "query": "bitbucket public workspace repo listing API (no auth) for known workspaces",
+  "count": 94,
+  "items": [
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "ashrafmirza/laravel-sail",
+      "name": "Laravel Sail",
+      "url": "https://bitbucket.org/ashrafmirza/laravel-sail",
+      "description": "Laravel Sail project - consumes API for Kaynes West quotes and exposes an End Point for refreshed quotes",
+      "updated": "2023-11-14T00:08:58.775285+00:00",
+      "language": "php",
+      "workspace": "ashrafmirza"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "ashrafmirza/symfony-console-app",
+      "name": "Symfony Console App",
+      "url": "https://bitbucket.org/ashrafmirza/symfony-console-app",
+      "description": "A simple Symfony console APP greeting users based on current time",
+      "updated": "2023-11-22T13:36:43.006723+00:00",
+      "language": "php",
+      "workspace": "ashrafmirza"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "ashrafmirza/drupal-10-demo",
+      "name": "Drupal 10 Demo",
+      "url": "https://bitbucket.org/ashrafmirza/drupal-10-demo",
+      "description": "A decoupled Drupal 10 instance (not Detached) to demonstrate the following \n- Consume the Station multilingual feed from a live endpoint using CRON/Queue worker. \n- The endpoint is a JSON Server that sits on a GitHub repo.\n- Save / Update the fetched Station multilingual data from the endpoint.\n- Ex",
+      "updated": "2024-01-11T13:37:28.356859+00:00",
+      "language": "php",
+      "workspace": "ashrafmirza"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "ashrafmirza/react-nextjs-demo",
+      "name": "React Nextjs Demo",
+      "url": "https://bitbucket.org/ashrafmirza/react-nextjs-demo",
+      "description": "Project to demonstrate the following...\r\n- Consume API from detached Drupal (Content as a Service)\r\n- Authenticate using OAuth\r\n- Display data with pagination.\r\n- CRUD Operation.",
+      "updated": "2025-06-03T15:17:36.145838+00:00",
+      "language": "javascript",
+      "workspace": "ashrafmirza"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "ashrafmirza/json-server",
+      "name": "JSON Server",
+      "url": "https://bitbucket.org/ashrafmirza/json-server",
+      "description": "Station API - exposes Station data",
+      "updated": "2023-12-21T22:58:49.792153+00:00",
+      "language": "other",
+      "workspace": "ashrafmirza"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "ashrafmirza/mirza-ashraf-portfolio",
+      "name": "Mirza Ashraf Portfolio",
+      "url": "https://bitbucket.org/ashrafmirza/mirza-ashraf-portfolio",
+      "description": "Mirza Ashraf's Portfolio, built with Astro and Tailwind",
+      "updated": "2026-09-30T12:33:45.445477+00:00",
+      "language": "javascript",
+      "workspace": "ashrafmirza"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "ashrafmirza/drupal-cms-demo",
+      "name": "Drupal CMS Demo",
+      "url": "https://bitbucket.org/ashrafmirza/drupal-cms-demo",
+      "description": "A quick demo to test different AI providers specially Google Gemini. Google gemini API is free* with limits as compared to others AI APIs.\n\nTried out Pinecone Vector database with Search API.\n\n RAG\n\nImplemented RAG with \n- Gemini Embedding Model (gemini-embedding-exp-03-07) and Generation Model (gem",
+      "updated": "2025-05-21T23:27:39.523382+00:00",
+      "language": "php",
+      "workspace": "ashrafmirza"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "ashrafmirza/meal-plan-reactjs",
+      "name": "meal-plan-reactjs",
+      "url": "https://bitbucket.org/ashrafmirza/meal-plan-reactjs",
+      "description": "NextJS App to allow users to select a Meal plan and get weekly emails. Used AI Saas, Stripe, Clerk Authentication etc.",
+      "updated": "2025-06-19T15:56:52.040058+00:00",
+      "language": "typescript",
+      "workspace": "ashrafmirza"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "radboudradiolab/gwtoolbox",
+      "name": "GWToolbox",
+      "url": "https://bitbucket.org/radboudradiolab/gwtoolbox",
+      "description": "",
+      "updated": "2026-12-15T09:46:35.044221+00:00",
+      "language": "",
+      "workspace": "radboudradiolab"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "radboudradiolab/gwtoolbox-website",
+      "name": "GWToolbox-website",
+      "url": "https://bitbucket.org/radboudradiolab/gwtoolbox-website",
+      "description": "",
+      "updated": "2022-03-22T01:42:46.531487+00:00",
+      "language": "",
+      "workspace": "radboudradiolab"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "radboudradiolab/dreamreduce",
+      "name": "dreamreduce",
+      "url": "https://bitbucket.org/radboudradiolab/dreamreduce",
+      "description": "",
+      "updated": "2026-05-13T15:54:17.201535+00:00",
+      "language": "python",
+      "workspace": "radboudradiolab"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "radboudradiolab/dreamcontrol",
+      "name": "dreamcontrol",
+      "url": "https://bitbucket.org/radboudradiolab/dreamcontrol",
+      "description": "",
+      "updated": "2026-01-27T13:03:41.221069+00:00",
+      "language": "python",
+      "workspace": "radboudradiolab"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "radboudradiolab/pyfli",
+      "name": "pyfli",
+      "url": "https://bitbucket.org/radboudradiolab/pyfli",
+      "description": "",
+      "updated": "2024-02-13T16:26:14.079325+00:00",
+      "language": "",
+      "workspace": "radboudradiolab"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "radboudradiolab/radboudradiolab.bitbucket.io",
+      "name": "radboudradiolab.bitbucket.io",
+      "url": "https://bitbucket.org/radboudradiolab/radboudradiolab.bitbucket.io",
+      "description": "",
+      "updated": "2025-03-08T12:30:50.242567+00:00",
+      "language": "",
+      "workspace": "radboudradiolab"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "radboudradiolab/cookbook",
+      "name": "cookbook",
+      "url": "https://bitbucket.org/radboudradiolab/cookbook",
+      "description": "",
+      "updated": "2026-12-22T19:20:22.227654+00:00",
+      "language": "",
+      "workspace": "radboudradiolab"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "toryt/contracts",
+      "name": "contracts",
+      "url": "https://bitbucket.org/toryt/contracts",
+      "description": "Contracts for JavaScript",
+      "updated": "2026-11-30T18:17:29.855681+00:00",
+      "language": "javascript",
+      "workspace": "toryt"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "toryt/prism",
+      "name": "prism",
+      "url": "https://bitbucket.org/toryt/prism",
+      "description": "Fork of Prism, for safe keeping",
+      "updated": "2015-11-14T10:31:48.537083+00:00",
+      "language": "javascript",
+      "workspace": "toryt"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "toryt/www",
+      "name": "www",
+      "url": "https://bitbucket.org/toryt/www",
+      "description": "",
+      "updated": "2025-08-15T13:55:53.163605+00:00",
+      "language": "html/css",
+      "workspace": "toryt"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "toryt/contracts-usage",
+      "name": "contracts-usage",
+      "url": "https://bitbucket.org/toryt/contracts-usage",
+      "description": "Small project that uses toryt-contracts, to show that everything works.",
+      "updated": "2025-08-15T13:56:51.236424+00:00",
+      "language": "",
+      "workspace": "toryt"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "toryt/dns-sd-lookup",
+      "name": "dns-sd-lookup",
+      "url": "https://bitbucket.org/toryt/dns-sd-lookup",
+      "description": "Node library and CLI script that looks up service instance definitions for a service type defined with DNS-SD (RFC 6763)",
+      "updated": "2026-12-25T17:20:41.682026+00:00",
+      "language": "javascript",
+      "workspace": "toryt"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "toryt/git-backup",
+      "name": "git-backup",
+      "url": "https://bitbucket.org/toryt/git-backup",
+      "description": "Backup cloud-hosted git repositories locally",
+      "updated": "2026-05-18T07:01:23.100843+00:00",
+      "language": "javascript",
+      "workspace": "toryt"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "toryt/rax",
+      "name": "rax",
+      "url": "https://bitbucket.org/toryt/rax",
+      "description": "",
+      "updated": "2025-08-15T13:54:33.355479+00:00",
+      "language": "nodejs",
+      "workspace": "toryt"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "toryt/flowlogger",
+      "name": "flowlogger",
+      "url": "https://bitbucket.org/toryt/flowlogger",
+      "description": "",
+      "updated": "2026-01-27T09:25:56.308839+00:00",
+      "language": "javascript",
+      "workspace": "toryt"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "toryt/allen",
+      "name": "allen",
+      "url": "https://bitbucket.org/toryt/allen",
+      "description": "Validate and reason about relations between intervals, and between points and intervals, in JavaScript and TypeScript.",
+      "updated": "2025-08-15T13:57:33.016590+00:00",
+      "language": "typescript",
+      "workspace": "toryt"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "toryt/intervals",
+      "name": "intervals",
+      "url": "https://bitbucket.org/toryt/intervals",
+      "description": "",
+      "updated": "2025-08-15T13:57:33.167153+00:00",
+      "language": "typescript",
+      "workspace": "toryt"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "toryt/git-backup-test-subject",
+      "name": "git-backup-test-subject",
+      "url": "https://bitbucket.org/toryt/git-backup-test-subject",
+      "description": "This is a dummy repository, used in tests of git-backup.",
+      "updated": "2025-08-15T13:51:56.657573+00:00",
+      "language": "",
+      "workspace": "toryt"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "toryt/stuff",
+      "name": "stuff",
+      "url": "https://bitbucket.org/toryt/stuff",
+      "description": "Stuff for testing JavaScript and TypeScript.",
+      "updated": "2026-11-30T18:18:52.586735+00:00",
+      "language": "typescript",
+      "workspace": "toryt"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "toryt/scp-173",
+      "name": "scp-173",
+      "url": "https://bitbucket.org/toryt/scp-173",
+      "description": "Setup for running Claude Code and Codex with broad autonomy while limiting the assets and network paths available to them.",
+      "updated": "2026-11-20T15:08:19.992663+00:00",
+      "language": "",
+      "workspace": "toryt"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "toryt/devcontainer",
+      "name": "devcontainer",
+      "url": "https://bitbucket.org/toryt/devcontainer",
+      "description": "",
+      "updated": "2026-11-04T13:25:51.255110+00:00",
+      "language": "javascript",
+      "workspace": "toryt"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "P_W999/dbunit",
+      "name": "DBUnit",
+      "url": "https://bitbucket.org/P_W999/dbunit",
+      "description": "DBUnit example",
+      "updated": "2012-12-31T07:47:30.476081+00:00",
+      "language": "java",
+      "workspace": "P_W999"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "P_W999/geocopy",
+      "name": "GeoCopy",
+      "url": "https://bitbucket.org/P_W999/geocopy",
+      "description": "GeoCopy is a tool that allows you to copy the GPS information stored in a set of images to another set of images.",
+      "updated": "2012-04-09T09:13:28.421210+00:00",
+      "language": "java",
+      "workspace": "P_W999"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "P_W999/j-exiftool",
+      "name": "J-Exiftool",
+      "url": "https://bitbucket.org/P_W999/j-exiftool",
+      "description": "J-ExifTool is the first open-source, cross platform Java7 library which allows you to read and write Exif tags from any image file.",
+      "updated": "2025-02-10T10:33:21.521015+00:00",
+      "language": "java",
+      "workspace": "P_W999"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "P_W999/squirrelsql-dataimport-plugin-long-row-fix",
+      "name": "SquirrelSQL DataImport Plugin (Long Row Fix)",
+      "url": "https://bitbucket.org/P_W999/squirrelsql-dataimport-plugin-long-row-fix",
+      "description": "This is the data import plugin for SquirelSQL which is altered to support long rows (>100 000 characters).\r\nThe original author of this plugin is Thorsten Mürrel.",
+      "updated": "2016-04-27T21:54:24.444620+00:00",
+      "language": "java",
+      "workspace": "P_W999"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "P_W999/coins-monitor",
+      "name": "Coins Monitor",
+      "url": "https://bitbucket.org/P_W999/coins-monitor",
+      "description": "Coins monitor is a Windows Sidebar Gadget which can monitor up to three BitCoin (BTC) or LiteCoin (LTC) pools. The gadget shows:\r\n- rewards\r\n- estimated round rewards\r\n- total hashrate\r\n- list of workers + hashrate",
+      "updated": "2014-12-25T11:41:50.539820+00:00",
+      "language": "html/css",
+      "workspace": "P_W999"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "P_W999/lnxsense",
+      "name": "lnxsense",
+      "url": "https://bitbucket.org/P_W999/lnxsense",
+      "description": "This is a clone of lnxsense. Original source code and releases can be found at https://codeberg.org/PW999/lnxsense",
+      "updated": "2026-12-24T06:48:17.630448+00:00",
+      "language": "java",
+      "workspace": "P_W999"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "P_W999/ai",
+      "name": "ai",
+      "url": "https://bitbucket.org/P_W999/ai",
+      "description": "Me playing with local LLMs",
+      "updated": "2026-04-13T15:08:21.107424+00:00",
+      "language": "python",
+      "workspace": "P_W999"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "csusb/python-xldap",
+      "name": "python-xldap",
+      "url": "https://bitbucket.org/csusb/python-xldap",
+      "description": "Extension library around python-ldap.",
+      "updated": "2021-04-14T19:33:57.119650+00:00",
+      "language": "python",
+      "workspace": "csusb"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "csusb/shibboleth-idp-webapp",
+      "name": "shibboleth-idp-webapp",
+      "url": "https://bitbucket.org/csusb/shibboleth-idp-webapp",
+      "description": "",
+      "updated": "2018-05-24T22:30:50.913463+00:00",
+      "language": "java",
+      "workspace": "csusb"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "csusb/syslog-ng-paloalto",
+      "name": "syslog-ng-paloalto",
+      "url": "https://bitbucket.org/csusb/syslog-ng-paloalto",
+      "description": "syslog-ng parsers and filters",
+      "updated": "2018-01-30T01:03:07.129988+00:00",
+      "language": "",
+      "workspace": "csusb"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "csusb/international-studies",
+      "name": "International Studies",
+      "url": "https://bitbucket.org/csusb/international-studies",
+      "description": "",
+      "updated": "2016-12-15T22:52:06.857938+00:00",
+      "language": "",
+      "workspace": "csusb"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "csusb/calstate-shibboleth-templates",
+      "name": "calstate-shibboleth-templates",
+      "url": "https://bitbucket.org/csusb/calstate-shibboleth-templates",
+      "description": "This repository hosts template IdP and SP configuration distributed by the Chancellor's Office for the CSU to reduce the configuration overhead for our common services.",
+      "updated": "2025-08-06T03:39:25.589166+00:00",
+      "language": "",
+      "workspace": "csusb"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "csusb/mfa-resources",
+      "name": "MFA Resources",
+      "url": "https://bitbucket.org/csusb/mfa-resources",
+      "description": "This repository hosts MFA outreach, implementation, and distribution resources for the CSU.",
+      "updated": "2017-11-21T01:25:34.940745+00:00",
+      "language": "",
+      "workspace": "csusb"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "csusb/strongswan-conf",
+      "name": "strongswan-conf",
+      "url": "https://bitbucket.org/csusb/strongswan-conf",
+      "description": "StrongSwan template configuration for connecting to the CSUSB GlobalProtect IPSec gateway",
+      "updated": "2017-05-10T22:58:44.674434+00:00",
+      "language": "",
+      "workspace": "csusb"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "csusb/python-xaws",
+      "name": "python-xaws",
+      "url": "https://bitbucket.org/csusb/python-xaws",
+      "description": "An extension to boto/awscli mainly to add support for encrypting files with KMS.",
+      "updated": "2026-10-03T01:45:04.812170+00:00",
+      "language": "",
+      "workspace": "csusb"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "csusb/mobileapps-docker",
+      "name": "MobileApps-Docker",
+      "url": "https://bitbucket.org/csusb/mobileapps-docker",
+      "description": "",
+      "updated": "2017-11-03T23:03:31.996935+00:00",
+      "language": "",
+      "workspace": "csusb"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "csusb/algorithma2018",
+      "name": "AlgorithmA2018",
+      "url": "https://bitbucket.org/csusb/algorithma2018",
+      "description": "",
+      "updated": "2018-03-22T00:29:09.119990+00:00",
+      "language": "",
+      "workspace": "csusb"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "csusb/envizion",
+      "name": "Envizion",
+      "url": "https://bitbucket.org/csusb/envizion",
+      "description": "",
+      "updated": "2019-06-10T18:01:04.427733+00:00",
+      "language": "",
+      "workspace": "csusb"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "csusb/plugged-in",
+      "name": "Plugged In",
+      "url": "https://bitbucket.org/csusb/plugged-in",
+      "description": "",
+      "updated": "2018-06-18T03:28:51.330202+00:00",
+      "language": "",
+      "workspace": "csusb"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "csusb/optimal-state",
+      "name": "Optimal State",
+      "url": "https://bitbucket.org/csusb/optimal-state",
+      "description": "",
+      "updated": "2018-06-11T14:57:13.245189+00:00",
+      "language": "",
+      "workspace": "csusb"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "csusb/landsurveyor",
+      "name": "LandSurveyor",
+      "url": "https://bitbucket.org/csusb/landsurveyor",
+      "description": "",
+      "updated": "2019-06-14T15:31:04.639131+00:00",
+      "language": "",
+      "workspace": "csusb"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "csusb/yield",
+      "name": "Yield",
+      "url": "https://bitbucket.org/csusb/yield",
+      "description": "",
+      "updated": "2019-06-12T19:45:25.004746+00:00",
+      "language": "",
+      "workspace": "csusb"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "csusb/diviningrod",
+      "name": "DiviningRod",
+      "url": "https://bitbucket.org/csusb/diviningrod",
+      "description": "",
+      "updated": "2020-04-06T23:01:44.695649+00:00",
+      "language": "",
+      "workspace": "csusb"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "csusb/cbord-account-balance",
+      "name": "cbord-account-balance",
+      "url": "https://bitbucket.org/csusb/cbord-account-balance",
+      "description": "",
+      "updated": "2022-08-20T00:41:07.442844+00:00",
+      "language": "",
+      "workspace": "csusb"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "csusb/cas-simulation",
+      "name": "cas-simulation",
+      "url": "https://bitbucket.org/csusb/cas-simulation",
+      "description": "",
+      "updated": "2025-04-21T18:53:49.407450+00:00",
+      "language": "python",
+      "workspace": "csusb"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "csusb/lambda-footprint",
+      "name": "lambda-footprint",
+      "url": "https://bitbucket.org/csusb/lambda-footprint",
+      "description": "",
+      "updated": "2020-02-07T22:31:04.260831+00:00",
+      "language": "python",
+      "workspace": "csusb"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "csusb/airwave-nagios-plugin",
+      "name": "airwave-nagios-plugin",
+      "url": "https://bitbucket.org/csusb/airwave-nagios-plugin",
+      "description": "",
+      "updated": "2024-11-01T17:33:58.806045+00:00",
+      "language": "",
+      "workspace": "csusb"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "yhchang1990/orbit402",
+      "name": "orbit402",
+      "url": "https://bitbucket.org/yhchang1990/orbit402",
+      "description": "",
+      "updated": "2026-12-21T16:11:02.460483+00:00",
+      "language": "",
+      "workspace": "yhchang1990"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "yhchang1990/veilagent",
+      "name": "veilagent",
+      "url": "https://bitbucket.org/yhchang1990/veilagent",
+      "description": "",
+      "updated": "2026-12-21T15:06:24.220013+00:00",
+      "language": "",
+      "workspace": "yhchang1990"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "yhchang1990/agentlens",
+      "name": "agentlens",
+      "url": "https://bitbucket.org/yhchang1990/agentlens",
+      "description": "",
+      "updated": "2026-12-21T15:06:34.578417+00:00",
+      "language": "",
+      "workspace": "yhchang1990"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "yhchang1990/zecbnb-shielded-desk",
+      "name": "zecbnb-shielded-desk",
+      "url": "https://bitbucket.org/yhchang1990/zecbnb-shielded-desk",
+      "description": "",
+      "updated": "2026-12-21T15:06:46.997405+00:00",
+      "language": "",
+      "workspace": "yhchang1990"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "yhchang1990/fourveil-desk",
+      "name": "fourveil-desk",
+      "url": "https://bitbucket.org/yhchang1990/fourveil-desk",
+      "description": "",
+      "updated": "2026-12-22T01:02:33.229097+00:00",
+      "language": "",
+      "workspace": "yhchang1990"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "yhchang1990/atelierfit",
+      "name": "atelierfit",
+      "url": "https://bitbucket.org/yhchang1990/atelierfit",
+      "description": "",
+      "updated": "2026-12-22T01:08:58.928199+00:00",
+      "language": "",
+      "workspace": "yhchang1990"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "yhchang1990/veriflow-agents",
+      "name": "veriflow-agents",
+      "url": "https://bitbucket.org/yhchang1990/veriflow-agents",
+      "description": "",
+      "updated": "2026-12-24T15:30:01.633325+00:00",
+      "language": "",
+      "workspace": "yhchang1990"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "yhchang1990/zamavault-desk",
+      "name": "zamavault-desk",
+      "url": "https://bitbucket.org/yhchang1990/zamavault-desk",
+      "description": "",
+      "updated": "2026-12-24T15:30:09.655190+00:00",
+      "language": "",
+      "workspace": "yhchang1990"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "yhchang1990/patchpilot-nebius",
+      "name": "patchpilot-nebius",
+      "url": "https://bitbucket.org/yhchang1990/patchpilot-nebius",
+      "description": "",
+      "updated": "2026-12-24T15:30:18.283837+00:00",
+      "language": "",
+      "workspace": "yhchang1990"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "bmi-delfiol/garde-chat-repository",
+      "name": "GARDE-Chat-repository",
+      "url": "https://bitbucket.org/bmi-delfiol/garde-chat-repository",
+      "description": "The University of Utah chatbot authoring tool.",
+      "updated": "2026-12-15T18:04:32.342828+00:00",
+      "language": "java",
+      "workspace": "bmi-delfiol"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "cmsmanhattan/hibernatelucenesearch",
+      "name": "HibernateLuceneSearch",
+      "url": "https://bitbucket.org/cmsmanhattan/hibernatelucenesearch",
+      "description": "",
+      "updated": "2021-11-22T12:56:21.112406+00:00",
+      "language": "",
+      "workspace": "cmsmanhattan"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "cmsmanhattan/cmsannotations",
+      "name": "cmsannotations",
+      "url": "https://bitbucket.org/cmsmanhattan/cmsannotations",
+      "description": "",
+      "updated": "2024-12-08T00:10:19.316608+00:00",
+      "language": "",
+      "workspace": "cmsmanhattan"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "cmsmanhattan/cms2webmailadmin",
+      "name": "CMS2WebMailAdmin",
+      "url": "https://bitbucket.org/cmsmanhattan/cms2webmailadmin",
+      "description": "",
+      "updated": "2025-09-10T14:40:37.079340+00:00",
+      "language": "",
+      "workspace": "cmsmanhattan"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "cmsmanhattan/cms2angularui",
+      "name": "cms2angularui",
+      "url": "https://bitbucket.org/cmsmanhattan/cms2angularui",
+      "description": "",
+      "updated": "2025-07-07T17:44:50.154574+00:00",
+      "language": "",
+      "workspace": "cmsmanhattan"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "cmsmanhattan/cms2dartclient",
+      "name": "cms2dartclient",
+      "url": "https://bitbucket.org/cmsmanhattan/cms2dartclient",
+      "description": "",
+      "updated": "2025-07-01T19:11:03.411067+00:00",
+      "language": "",
+      "workspace": "cmsmanhattan"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "cmsmanhattan/rag",
+      "name": "RAG",
+      "url": "https://bitbucket.org/cmsmanhattan/rag",
+      "description": "",
+      "updated": "2026-08-06T02:49:29.667311+00:00",
+      "language": "",
+      "workspace": "cmsmanhattan"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "cmsmanhattan/corpmail",
+      "name": "CorpMail",
+      "url": "https://bitbucket.org/cmsmanhattan/corpmail",
+      "description": "",
+      "updated": "2026-07-14T01:31:12.980616+00:00",
+      "language": "",
+      "workspace": "cmsmanhattan"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "cmsmanhattan/jirack-agent-eclipse",
+      "name": "jirack-agent-eclipse",
+      "url": "https://bitbucket.org/cmsmanhattan/jirack-agent-eclipse",
+      "description": "",
+      "updated": "2026-09-16T21:03:59.773182+00:00",
+      "language": "",
+      "workspace": "cmsmanhattan"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "Thorium/demo",
+      "name": "Demo",
+      "url": "https://bitbucket.org/Thorium/demo",
+      "description": "F# enterprise application demo\r\n",
+      "updated": "2014-01-29T21:55:27.762886+00:00",
+      "language": "f#",
+      "workspace": "Thorium"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "Thorium/ws2demoproject",
+      "name": "WS2DemoProject",
+      "url": "https://bitbucket.org/Thorium/ws2demoproject",
+      "description": "",
+      "updated": "2012-03-14T19:11:00.706702+00:00",
+      "language": "",
+      "workspace": "Thorium"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "Thorium/fsharptraining.fi",
+      "name": "FSharpTraining.Fi",
+      "url": "https://bitbucket.org/Thorium/fsharptraining.fi",
+      "description": "",
+      "updated": "2014-01-30T17:00:15.326749+00:00",
+      "language": "",
+      "workspace": "Thorium"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "Thorium/simplecqrs-fsharp",
+      "name": "SimpleCQRS-FSharp",
+      "url": "https://bitbucket.org/Thorium/simplecqrs-fsharp",
+      "description": "",
+      "updated": "2026-08-30T08:25:20.138978+00:00",
+      "language": "f#",
+      "workspace": "Thorium"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "Thorium/sl5-duplex-chat",
+      "name": "SL5-Duplex-Chat",
+      "url": "https://bitbucket.org/Thorium/sl5-duplex-chat",
+      "description": "Silverlight 5 Chat: Full-duplex Publish/Subscribe -pattern on TCP/IP concept demo (F#)",
+      "updated": "2014-01-29T21:36:26.414177+00:00",
+      "language": "f#",
+      "workspace": "Thorium"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "Thorium/locationfinder",
+      "name": "LocationFinder",
+      "url": "https://bitbucket.org/Thorium/locationfinder",
+      "description": "F# (FSharp) based Windows Phone 7.5 software to answer the simple question: Where am I? ",
+      "updated": "2013-11-29T14:10:27.196355+00:00",
+      "language": "f#",
+      "workspace": "Thorium"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "Thorium/nservicebusfsharp",
+      "name": "NServiceBusFSharp",
+      "url": "https://bitbucket.org/Thorium/nservicebusfsharp",
+      "description": "Demo how to use NServiceBus from F-Sharp",
+      "updated": "2026-09-04T00:29:47.868540+00:00",
+      "language": "f#",
+      "workspace": "Thorium"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "Thorium/eventcalendar",
+      "name": "EventCalendar",
+      "url": "https://bitbucket.org/Thorium/eventcalendar",
+      "description": "EventCalendar is a free HTML + JavaScript-based event calendar, to display brief list of events/venues/gatherings/meetings information, dates and locations.\r\n\r\nThe data comes from index.html page html-table called: #datasource You can change index.html to PHP or ASP page and dynamically create your ",
+      "updated": "2014-01-29T22:17:10.402797+00:00",
+      "language": "other",
+      "workspace": "Thorium"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "Thorium/signalr-fsharp-example",
+      "name": "SignalR-FSharp-Example",
+      "url": "https://bitbucket.org/Thorium/signalr-fsharp-example",
+      "description": "Example of SignalR with F-Sharp (and Silverlight 5 or Javascript):\r\n• SignalR is a library (for web-based Publish/Subscribe -pattern) on top of WebSockets, which is HTML5 API that enables bi-directional communication between the browser and server. SignalR will fallback to other techniques and techn",
+      "updated": "2014-01-29T23:16:40.086669+00:00",
+      "language": "",
+      "workspace": "Thorium"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "Thorium/catvsdog",
+      "name": "CatVsDog",
+      "url": "https://bitbucket.org/Thorium/catvsdog",
+      "description": "Azure Owin FSharp",
+      "updated": "2014-03-27T00:07:07.003958+00:00",
+      "language": "f#",
+      "workspace": "Thorium"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "Thorium/roll-a-ball-fsharp",
+      "name": "Roll-a-ball-FSharp",
+      "url": "https://bitbucket.org/Thorium/roll-a-ball-fsharp",
+      "description": "Unity tutorial: Roll-a-ball F-Sharp\r\n",
+      "updated": "2026-04-04T08:32:57.625553+00:00",
+      "language": "f#",
+      "workspace": "Thorium"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "Thorium/volleyball",
+      "name": "Volleyball",
+      "url": "https://bitbucket.org/Thorium/volleyball",
+      "description": "Game using Unity 3D-engine with F#-programming language  \r\nhttp://thorium.github.io/Volleyball",
+      "updated": "2015-09-08T19:29:40.894748+00:00",
+      "language": "f#",
+      "workspace": "Thorium"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "Thorium/thomoku",
+      "name": "thomoku",
+      "url": "https://bitbucket.org/Thorium/thomoku",
+      "description": "",
+      "updated": "2026-10-19T18:37:59.312223+00:00",
+      "language": "",
+      "workspace": "Thorium"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "Thorium/terrarium-client",
+      "name": "terrarium-client",
+      "url": "https://bitbucket.org/Thorium/terrarium-client",
+      "description": "",
+      "updated": "2026-09-19T17:21:22.481484+00:00",
+      "language": "",
+      "workspace": "Thorium"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "Thorium/websiteplayground",
+      "name": "WebsitePlayground",
+      "url": "https://bitbucket.org/Thorium/websiteplayground",
+      "description": "",
+      "updated": "2026-11-23T14:37:34.381633+00:00",
+      "language": "",
+      "workspace": "Thorium"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "Thorium/owin.compression",
+      "name": "Owin.Compression",
+      "url": "https://bitbucket.org/Thorium/owin.compression",
+      "description": "",
+      "updated": "2026-09-18T12:26:43.037020+00:00",
+      "language": "f#",
+      "workspace": "Thorium"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "Thorium/linq.expression.optimizer",
+      "name": "Linq.Expression.Optimizer",
+      "url": "https://bitbucket.org/Thorium/linq.expression.optimizer",
+      "description": "",
+      "updated": "2026-11-11T16:00:04.361470+00:00",
+      "language": "f#",
+      "workspace": "Thorium"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "Thorium/signchange",
+      "name": "SignChange",
+      "url": "https://bitbucket.org/Thorium/signchange",
+      "description": "",
+      "updated": "2019-05-13T16:04:41.419850+00:00",
+      "language": "",
+      "workspace": "Thorium"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "Thorium/fsharp.data.jsonprovider.serializer",
+      "name": "FSharp.Data.JsonProvider.Serializer",
+      "url": "https://bitbucket.org/Thorium/fsharp.data.jsonprovider.serializer",
+      "description": "",
+      "updated": "2026-11-16T12:44:36.056172+00:00",
+      "language": "f#",
+      "workspace": "Thorium"
+    },
+    {
+      "source": "bitbucket-workspace-api",
+      "full_name": "Thorium/clearbank.net",
+      "name": "ClearBank.Net",
+      "url": "https://bitbucket.org/Thorium/clearbank.net",
+      "description": "",
+      "updated": "2026-11-11T15:57:53.945977+00:00",
+      "language": "f#",
+      "workspace": "Thorium"
+    }
+  ],
+  "notes": [
+    "Bitbucket global search not public; workspace listing is public."
+  ]
+}

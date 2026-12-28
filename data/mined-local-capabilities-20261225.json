@@ -1,0 +1,35 @@
+{
+  "generated": "2026-12-25",
+  "capabilities": {
+    "termux-api": true,
+    "openssh": false,
+    "python": true,
+    "nodejs-lts": true,
+    "git": true,
+    "ffmpeg": true,
+    "ollama": true,
+    "tmux": true,
+    "cronie": false,
+    "termux-services": false,
+    "ssh": true,
+    "node": true,
+    "crond": true,
+    "rg": true,
+    "adb": true
+  },
+  "termux_services": [
+    "cloudflared",
+    "crond",
+    "cupsd",
+    "emacsd",
+    "mysqld",
+    "ollama",
+    "omniroute",
+    "postgres",
+    "quota-gate-proxy",
+    "ssh-agent",
+    "sshd",
+    "toolshim",
+    "tor"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "generated": "2026-12-25",
+  "query": "self hosted llm api provider",
+  "count": 10,
+  "items": [
+    {
+      "repo": "sina2266/Gozar",
+      "stars": 130,
+      "desc": "Self-hosted, Docker-first OpenAI-compatible LLM gateway with provider routing, fallbacks, API keys, and usage controls.",
+      "url": "https://github.com/sina2266/Gozar",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "theguysudo/ENZO",
+      "stars": 127,
+      "desc": "Self-hosted AI workspace with agents, skills, and tools (Gmail, Calendar) that runs entirely on your own provider API keys (BYOK). Bring you",
+      "url": "https://github.com/theguysudo/ENZO",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "aurorallm/aurora",
+      "stars": 43,
+      "desc": "The Fastest enterprise AI gateway — route LLM traffic across OpenAI, Anthropic, Gemini, Groq & 30+ providers via a single API. Self-hosted, ",
+      "url": "https://github.com/aurorallm/aurora",
+      "updated": "2026-11-12"
+    },
+    {
+      "repo": "elixir-vibe/llm_proxy",
+      "stars": 28,
+      "desc": "Self-hosted, Elixir-native alternative to LiteLLM: one API for multi-provider routing, fallbacks, budgets, keys, and observability.",
+      "url": "https://github.com/elixir-vibe/llm_proxy",
+      "updated": "2026-12-08"
+    },
+    {
+      "repo": "labiium/routiium",
+      "stars": 25,
+      "desc": "A self-hosted LLM reverse proxy that adds managed auth, multi-provider model routing, rate limiting, llm as judge, history and cost tracking",
+      "url": "https://github.com/labiium/routiium",
+      "updated": "2026-10-22"
+    },
+    {
+      "repo": "bytevion-com/byte-gateway",
+      "stars": 20,
+      "desc": "Byte is a self-hosted AI gateway that cuts duplicate LLM calls, reuses cached context and tracks API costs by team and model. Keep your exis",
+      "url": "https://github.com/bytevion-com/byte-gateway",
+      "updated": "2026-12-18"
+    },
+    {
+      "repo": "ahwanulm/AMRouter",
+      "stars": 15,
+      "desc": "Self-hosted AI gateway — one endpoint, many providers, auto-fallback. OpenAI-compatible REST API with Cloudflare Workers AI automation.",
+      "url": "https://github.com/ahwanulm/AMRouter",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "DatanoiseTV/aigateway",
+      "stars": 14,
+      "desc": "Self-hosted AI API gateway with per-client provider config (Gemini, OpenAI, Anthropic, Ollama, LM Studio). Rate limits, quotas, model whitel",
+      "url": "https://github.com/DatanoiseTV/aigateway",
+      "updated": "2026-12-18"
+    },
+    {
+      "repo": "helv-io/skgate",
+      "stars": 14,
+      "desc": "Self-hosted MCP gateway and LLM proxy. Serve any MCP server or REST API behind OAuth 2.1, run stdio/git MCP servers on demand, and proxy AI ",
+      "url": "https://github.com/helv-io/skgate",
+      "updated": "2026-12-15"
+    },
+    {
+      "repo": "Pr0fess0rOP/free-llm-router",
+      "stars": 12,
+      "desc": "Open-source, self-hosted BYOK LLM API router with an OpenAI-compatible interface, multi-provider failover, model aliases, circuit breakers, ",
+      "url": "https://github.com/Pr0fess0rOP/free-llm-router",
+      "updated": "2026-12-25"
+    }
+  ]
+}

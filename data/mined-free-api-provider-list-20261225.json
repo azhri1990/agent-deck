@@ -1,0 +1,28 @@
+{
+  "generated": "2026-12-25",
+  "query": "free api provider list openai compatible",
+  "count": 3,
+  "items": [
+    {
+      "repo": "xyzs996/free-llm-api",
+      "stars": 18,
+      "desc": "Free LLM API providers list: verified free tier limits, API keys with no credit card, and OpenAI-compatible endpoints for developers.",
+      "url": "https://github.com/xyzs996/free-llm-api",
+      "updated": "2026-12-13"
+    },
+    {
+      "repo": "Cashcoin123/Cashcoin123",
+      "stars": 8,
+      "desc": "# Application card: GitHub Copilot Chat  Learn how to use GitHub Copilot Chat responsibly by understanding its purposes, capabilities, and l",
+      "url": "https://github.com/Cashcoin123/Cashcoin123",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "Vaibhavs25/free-ai-apis-llm",
+      "stars": 2,
+      "desc": "The ultimate list of free AI APIs and LLM APIs — verified providers, free models, rate limits, OpenAI-compatible APIs, and AI routers.",
+      "url": "https://github.com/Vaibhavs25/free-ai-apis-llm",
+      "updated": "2026-11-17"
+    }
+  ]
+}

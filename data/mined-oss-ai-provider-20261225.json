@@ -1,0 +1,168 @@
+{
+  "generated": "2026-12-25",
+  "query": "open source ai provider openai compatible",
+  "count": 10,
+  "items": [
+    {
+      "repo": "oriveo/oriveo",
+      "stars": 523,
+      "desc": "Open-source, bring-your-own-key (BYOK) multi-model AI chat client for iOS, Android and the web. One LLM client for OpenAI, Anthropic, Google",
+      "url": "https://github.com/oriveo/oriveo",
+      "updated": "2026-12-25",
+      "topics": [
+        "ai-chat",
+        "ai-chat-client",
+        "ai-client",
+        "android",
+        "anthropic",
+        "bring-your-own-key",
+        "byok",
+        "chatgpt-alternative"
+      ]
+    },
+    {
+      "repo": "labsai/EDDI",
+      "stars": 427,
+      "desc": "Open-source AI agent management: run agents on your own servers, limit what they may do, require human approval, audit every step. Works wit",
+      "url": "https://github.com/labsai/EDDI",
+      "updated": "2026-12-24",
+      "topics": [
+        "a2a",
+        "ai-agents",
+        "ai-orchestration",
+        "chatbot",
+        "conversation-memory",
+        "conversational-ai",
+        "docker",
+        "enterprise-ai"
+      ]
+    },
+    {
+      "repo": "baiibayu/srouter",
+      "stars": 68,
+      "desc": "Never hit rate limits again. One OpenAI-compatible endpoint for 60+ providers & 1,200+ models — smart auto-fallback, prompt compression, 60-",
+      "url": "https://github.com/baiibayu/srouter",
+      "updated": "2026-12-23",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "ai-gateway",
+        "api-gateway",
+        "claude-code",
+        "codex",
+        "cursor",
+        "docker"
+      ]
+    },
+    {
+      "repo": "lianluo-esign/ferrogate",
+      "stars": 32,
+      "desc": "Open-source AI gateway on Cloudflare Workers, in TypeScript: OpenAI/Anthropic-compatible chat with SSE streaming, Files + Batch APIs, provid",
+      "url": "https://github.com/lianluo-esign/ferrogate",
+      "updated": "2026-11-29",
+      "topics": [
+        "agentic-gateway",
+        "ai",
+        "ai-agent",
+        "ai-gateway",
+        "ai-tools",
+        "aigateway",
+        "api-gateway",
+        "cloudflare-workers"
+      ]
+    },
+    {
+      "repo": "felixszeto/NiceAPI",
+      "stars": 31,
+      "desc": "NiceAPI is a powerful, open-source API server designed to streamline your access to a diverse range of AI models. Acting as a smart intermed",
+      "url": "https://github.com/felixszeto/NiceAPI",
+      "updated": "2026-07-20",
+      "topics": []
+    },
+    {
+      "repo": "vstaln/gray",
+      "stars": 30,
+      "desc": "Gray is an open-source (MIT) AI agent harness shipped as one static Rust binary. Bash-only tools, resumable JSONL sessions, a self-compactin",
+      "url": "https://github.com/vstaln/gray",
+      "updated": "2026-12-21",
+      "topics": [
+        "agent-harness",
+        "ai-agent",
+        "always-on",
+        "anthropic",
+        "bot",
+        "cli",
+        "coding-agent",
+        "daemon"
+      ]
+    },
+    {
+      "repo": "eshanized/M31A",
+      "stars": 25,
+      "desc": "Terminal-first open-source AI coding agent with static dependency impact analysis, multi-provider routing (NVIDIA NIM, Groq, OpenRouter, Tok",
+      "url": "https://github.com/eshanized/M31A",
+      "updated": "2026-12-24",
+      "topics": [
+        "ai-assistant",
+        "ai-coding-agent",
+        "ai-tools",
+        "autonomous-agent",
+        "cli",
+        "coding-agent",
+        "coding-assistant",
+        "dependency-graph"
+      ]
+    },
+    {
+      "repo": "Saturday-Company/monsters",
+      "stars": 16,
+      "desc": "Open-source, local-first AI agent hub: an orchestrator and a squad of agents on your desktop. Any provider (Ollama, OpenRouter, Claude, Open",
+      "url": "https://github.com/Saturday-Company/monsters",
+      "updated": "2026-11-25",
+      "topics": [
+        "agentic-ai",
+        "agents",
+        "ai-agents",
+        "ai-assistant",
+        "anthropic",
+        "claude",
+        "desktop-app",
+        "electron"
+      ]
+    },
+    {
+      "repo": "894x/llm-test-studio",
+      "stars": 14,
+      "desc": "Open-source LLM API testing and benchmarking for AI gateways and model providers. Validate OpenAI-compatible APIs, load-test endpoints, and ",
+      "url": "https://github.com/894x/llm-test-studio",
+      "updated": "2026-12-17",
+      "topics": [
+        "ai-gateway",
+        "api-testing",
+        "developer-tools",
+        "llm",
+        "llm-benchmark",
+        "llm-evaluation",
+        "llm-testing",
+        "load-testing"
+      ]
+    },
+    {
+      "repo": "ariyanjm/zerocode-pentester",
+      "stars": 13,
+      "desc": "ZeroCode Pentester is an open-source Burp Suite extension for AI-powered HTTP security analysis, featuring Repeater integration, automated P",
+      "url": "https://github.com/ariyanjm/zerocode-pentester",
+      "updated": "2026-12-21",
+      "topics": [
+        "ai",
+        "burpsuit",
+        "burpsuite-ai",
+        "llm",
+        "local-ai",
+        "local-first",
+        "local-llm",
+        "pentest"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "mined_at": "2026-12-26",
+  "source": "github-search",
+  "query": "mcp server playwright browser automation",
+  "items": [
+    {
+      "name": "oss-invisible/playwright_mcp",
+      "url": "https://github.com/oss-invisible/playwright_mcp",
+      "stars": 571,
+      "description": "invisible playwright mcp: Playwright MCP server undetected by anti-bots and captchas: AI agent browses the web on anti-detect stealth Firefox, Python, undetected browser automation, scraping, computer",
+      "topics": [
+        "ai-tools",
+        "antidetect-browser",
+        "autonomous-agents",
+        "browser-agent",
+        "browser-automation",
+        "claude-code-plugin",
+        "computer-use",
+        "gemini-cli"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "redf0x1/camofox-browser",
+      "url": "https://github.com/redf0x1/camofox-browser",
+      "stars": 472,
+      "description": "Anti-detection browser server for AI agents — REST API wrapping Camoufox engine with OpenClaw plugin support",
+      "topics": [
+        "ai-agent",
+        "anti-detection",
+        "automation",
+        "bot-detection",
+        "browser-automation",
+        "browser-server",
+        "camofox",
+        "camoufox"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "banerjee-xin623/playwright-mcp",
+      "url": "https://github.com/banerjee-xin623/playwright-mcp",
+      "stars": 335,
+      "description": "Playwright MCP; browser automation server for AI agents; exposes Playwright controls via Model Context Protocol for web navigation, form filling and screenshot capture. Developers building agent workf",
+      "topics": [
+        "chromium",
+        "cli",
+        "cursor",
+        "data-extraction",
+        "end-to-end-testing",
+        "firefox",
+        "mcp-server",
+        "playwright"
+      ],
+      "license": "NOASSERTION"
+    },
+    {
+      "name": "VikashLoomba/MCP-Server-Playwright",
+      "url": "https://github.com/VikashLoomba/MCP-Server-Playwright",
+      "stars": 298,
+      "description": "MCP server for browser automation using Playwright",
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "name": "DebugBase/glance",
+      "url": "https://github.com/DebugBase/glance",
+      "stars": 159,
+      "description": "AI-powered browser automation MCP server for Claude Code. Navigate, click, screenshot, test — all from your terminal.",
+      "topics": [
+        "ai",
+        "ai-agent",
+        "browser-automation",
+        "claude",
+        "claude-code",
+        "debugbase",
+        "e2e",
+        "e2e-testing"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "TMSSS05/google-flow-browser-mcp",
+      "url": "https://github.com/TMSSS05/google-flow-browser-mcp",
+      "stars": 140,
+      "description": "MCP server for controlling Google Flow via browser automation (Playwright + CDP)",
+      "topics": [],
+      "license": null
+    },
+    {
+      "name": "Ying-Kai-Liao/jev-browser",
+      "url": "https://github.com/Ying-Kai-Liao/jev-browser",
+      "stars": 140,
+      "description": "Browser automation where an LLM plans and Jev (Typesafe System One) decides. Library, CLI and MCP server.",
+      "topics": [
+        "browser-automation",
+        "llm-agents",
+        "mcp",
+        "mcp-server",
+        "playwright"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "nhrbuilds/flashbrowse",
+      "url": "https://github.com/nhrbuilds/flashbrowse",
+      "stars": 129,
+      "description": "Token-compressed, AXTree-native headless browser controller and MCP server for AI agents. Sub-100ms CDP automation in pure Rust. Zero Python.",
+      "topics": [
+        "ai-agents",
+        "ax-tree",
+        "browser-automation",
+        "browser-controller",
+        "flashbrowser",
+        "headless-browser",
+        "playwright",
+        "puppeteer"
+      ],
+      "license": "Apache-2.0"
+    }
+  ]
+}

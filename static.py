@@ -17,6 +17,7 @@ _ASSETS = {
     "/manifest.webmanifest": ("manifest.webmanifest", "application/manifest+json"),
     "/sw.js": ("sw.js", "text/javascript"),
     "/icon.svg": ("icon.svg", "image/svg+xml"),
+    "/jarvis-orb.js": ("jarvis-orb.js", "text/javascript"),
     # Embedded terminal (xterm.js frontend over the PTY bridge).
     "/term.html": ("term.html", "text/html; charset=utf-8"),
     "/term.js": ("term.js", "text/javascript"),
@@ -52,6 +53,8 @@ _ASSETS = {
     # Providers dashboard.
     "/providers.html": ("providers.html", "text/html; charset=utf-8"),
     "/providers.js": ("providers.js", "text/javascript"),
+    "/mcp.html": ("mcp.html", "text/html; charset=utf-8"),
+    "/mcp.js": ("mcp.js", "text/javascript"),
     # Sessions graph dashboard.
     "/sessions.html": ("sessions.html", "text/html; charset=utf-8"),
     "/sessions.js": ("sessions.js", "text/javascript"),

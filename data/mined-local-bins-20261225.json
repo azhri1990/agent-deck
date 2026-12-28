@@ -1,0 +1,14 @@
+{
+  "generated": "2026-12-25",
+  "scrcpy": true,
+  "adb": true,
+  "fastboot": true,
+  "termux-x11": false,
+  "Xvnc": false,
+  "vncserver": false,
+  "ffmpeg": true,
+  "ollama": true,
+  "python3": true,
+  "node": true,
+  "git": true
+}

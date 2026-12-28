@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "android ai launcher open source",
+  "count": 8,
+  "items": [
+    {
+      "repo": "MedTahiri/ai-launcher-android",
+      "stars": 21,
+      "desc": "An open-source Android home screen you customize by describing what you want. Your AI coding agent builds it, installs it on your phone and ",
+      "url": "https://github.com/MedTahiri/ai-launcher-android",
+      "updated": "2026-12-06"
+    },
+    {
+      "repo": "damienmiheev/rusttv",
+      "stars": 16,
+      "desc": "Open-source, rootless toolkit for stock Android TVs: a fast Rust + Slint launcher, a safe ADB-based optimizer, and CLI/MCP tools for humans ",
+      "url": "https://github.com/damienmiheev/rusttv",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "haobyte/FinoTV",
+      "stars": 14,
+      "desc": "An open-source AI launcher for Android TV — bring your own LLM to see the screen, operate apps, and play shows by voice across platforms",
+      "url": "https://github.com/haobyte/FinoTV",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "muzhou07/DroidAgent",
+      "stars": 8,
+      "desc": "DroidAgent is a lightweight, open-source AI Agent for the Android platform, implemented natively with Kotlin and Jetpack Compose. It support",
+      "url": "https://github.com/muzhou07/DroidAgent",
+      "updated": "2026-12-15"
+    },
+    {
+      "repo": "wtfnixin/DevDeck",
+      "stars": 4,
+      "desc": "Open-source Android + Windows productivity remote for controlling your PC, launching apps, syncing clipboard, and automating developer workf",
+      "url": "https://github.com/wtfnixin/DevDeck",
+      "updated": "2026-12-10"
+    },
+    {
+      "repo": "sway-agency/tv",
+      "stars": 3,
+      "desc": "Open source Android TV and Google TV launcher: minimal, ad-free home screen, one-command reversible debloat, fireplace screensaver. Set up b",
+      "url": "https://github.com/sway-agency/tv",
+      "updated": "2026-11-27"
+    },
+    {
+      "repo": "trek-boldly-go/aria-launcher",
+      "stars": 2,
+      "desc": "ARIA — an open-source, AI-powered Android launcher. Context-aware app predictions, LLM-driven home screen cards, built-in chat, and an exten",
+      "url": "https://github.com/trek-boldly-go/aria-launcher",
+      "updated": "2026-11-02"
+    },
+    {
+      "repo": "frosty-sys/rnatv",
+      "stars": 2,
+      "desc": "Open-Source Android TV & Google TV launcher built with Jetpack Compose. Features 52+ free keyless AI models, autonomous on-screen AI agent, ",
+      "url": "https://github.com/frosty-sys/rnatv",
+      "updated": "2026-12-24"
+    }
+  ]
+}

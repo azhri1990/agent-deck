@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "scrcpy web browser android control",
+  "count": 8,
+  "items": [
+    {
+      "repo": "NetrisTV/ws-scrcpy",
+      "stars": 2650,
+      "desc": "Web client prototype for scrcpy.",
+      "url": "https://github.com/NetrisTV/ws-scrcpy",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "hqw700/ScrcpyOverWebRTC",
+      "stars": 452,
+      "desc": "A high-performance, web-based Android remote control solution powered by scrcpy and WebRTC. Control your devices with ultra-low latency dire",
+      "url": "https://github.com/hqw700/ScrcpyOverWebRTC",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "baixin1228/web-scrcpy",
+      "stars": 67,
+      "desc": "Allowing you to control your Android device from a web browser. Web server for scrcpy.",
+      "url": "https://github.com/baixin1228/web-scrcpy",
+      "updated": "2026-11-30"
+    },
+    {
+      "repo": "srrchysfzy/NowWebAdb",
+      "stars": 20,
+      "desc": "Control your local Android device from your browser.",
+      "url": "https://github.com/srrchysfzy/NowWebAdb",
+      "updated": "2026-12-07"
+    },
+    {
+      "repo": "zhoujun94511/WebAppFlaskscrcpy",
+      "stars": 8,
+      "desc": "📱基于Scrcpy的Web安卓设备群控平台 - A browser-based Android device control platform powered by scrcpy, supporting real-time screen streaming, low-latenc",
+      "url": "https://github.com/zhoujun94511/WebAppFlaskscrcpy",
+      "updated": "2026-11-24"
+    },
+    {
+      "repo": "PianoNic/Webcpy",
+      "stars": 5,
+      "desc": "Mirror and control your Android phone from the browser over USB. scrcpy on WebUSB - nothing to install.",
+      "url": "https://github.com/PianoNic/Webcpy",
+      "updated": "2026-12-18"
+    },
+    {
+      "repo": "Nick-wq/Android-Web-Control",
+      "stars": 3,
+      "desc": "An Android Web Control Platform powered by WebRTC, WebCodecs and ADB for browser-based screen mirroring, remote control and AI Agent integra",
+      "url": "https://github.com/Nick-wq/Android-Web-Control",
+      "updated": "2026-12-16"
+    },
+    {
+      "repo": "hma02/web-scrcpy",
+      "stars": 0,
+      "desc": "Allowing you to control your Android device from a web browser. Web server for scrcpy.",
+      "url": "https://github.com/hma02/web-scrcpy",
+      "updated": "2026-03-11"
+    }
+  ]
+}

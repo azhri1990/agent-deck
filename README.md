@@ -1,4 +1,4 @@
-# Agent Deck
+# JARVIS
 
 A mobile-first control plane for this device's AI stack: OmniRoute as the cloud
 gateway, Ollama as the local fallback, and a chat UI you can use from the phone or any
@@ -8,7 +8,7 @@ browser on the LAN.
 
 ```
 browser / phone PWA
-   └── Agent Deck server (python3 server.py --port 8099, stdlib only)
+   └── JARVIS server (python3 server.py --port 8099, stdlib only)
         ├── /api/models  → OmniRoute  http://127.0.0.1:20128/v1/models
         ├── /api/local   → Ollama     http://127.0.0.1:11434/api/tags
         ├── /api/usage   → ~/.omniroute/storage.sqlite (read-only aggregates)
@@ -29,7 +29,7 @@ models on the device, so a request almost never fails visibly.
 ## Run
 
 ```bash
-cd ~/agent-deck
+cd ~/jarvis
 python3 server.py --port 8099
 # open http://127.0.0.1:8099 (or http://<phone-lan-ip>:8099 from another device)
 ```
@@ -47,9 +47,9 @@ available in a browser.
 Build and install on-device (no Gradle):
 
 ```bash
-cd ~/agent-deck/android
+cd ~/jarvis/android
 ./build.sh                       # aapt2 + javac + d8 + apksigner
-adb install -r build/agent-deck.apk
+adb install -r build/jarvis.apk
 adb shell am start -n deck.agent.app/.MainActivity
 ```
 
@@ -97,13 +97,13 @@ Requesty publishes an OpenCode integration page (`docs.requesty.ai/integrations/
 APInex ships `Apinex-AI/APInexGate` (MIT self-hosted storefront), `APInex-CLI` and
 `hermes-provider-apinex`.
 
-## Agent Deck landscape (GitHub, 2026-12-19)
+## JARVIS landscape (GitHub, 2026-12-19)
 
-The name is already a category: `asheshgoplani/agent-deck` 1,419★ (terminal session
-manager for AI coding agents), `brushknight/agents-deck` 483★, `puritysb/AgentDeck` 314★
-(local dashboards + physical controls), `vfarcic/dot-agent-deck` 143★,
-`a-streetcoder/agent-deck` 128★, `MatsuriMW/obsidian-agent-deck` 83★,
-`Eric162/wezterm-agent-deck` 75★. This build differs by being **mobile-first**, backed
+The name is already a category: `asheshgoplani/jarvis` 1,419★ (terminal session
+manager for AI coding agents), `brushknight/agents-deck` 483★, `puritysb/JARVIS` 314★
+(local dashboards + physical controls), `vfarcic/dot-jarvis` 143★,
+`a-streetcoder/jarvis` 128★, `MatsuriMW/obsidian-jarvis` 83★,
+`Eric162/wezterm-jarvis` 75★. This build differs by being **mobile-first**, backed
 by the device's own OmniRoute + Ollama instead of a desktop terminal.
 
 ## Roadmap
@@ -117,7 +117,7 @@ by the device's own OmniRoute + Ollama instead of a desktop terminal.
 ## v0.3.0 - companion + self-heal/self-update
 
 - `companion.py` - JARVIS-style copilot: learns preferences from chats and app events into SQLite (`companion_prefs`, `companion_events`), knows every app feature, and returns recommendations/options/advice. Endpoints: `GET /api/companion/state`, `GET /api/companion/advice?q=`, `POST /api/companion/learn`, `POST /api/companion/forget`.
-- `selfheal.py` - subsystem probes (omniroute, ollama, database, workspace, disk) with a 0-100 health score, safe automatic remedies, an error ledger with remediation hints, and verified self-update from `agent-deck-<ver>.tar.gz` bundles (path traversal + file-type checks, backup before apply). Endpoints: `GET /api/selfheal/status`, `GET /api/selfheal/errors`, `POST /api/selfheal/run`, `GET /api/selfupdate/check`, `POST /api/selfupdate/apply`, `POST /api/selfupdate/restart` (restarts the server with the same argv).
+- `selfheal.py` - subsystem probes (omniroute, ollama, database, workspace, disk) with a 0-100 health score, safe automatic remedies, an error ledger with remediation hints, and verified self-update from `jarvis-<ver>.tar.gz` bundles (path traversal + file-type checks, backup before apply). Endpoints: `GET /api/selfheal/status`, `GET /api/selfheal/errors`, `POST /api/selfheal/run`, `GET /api/selfupdate/check`, `POST /api/selfupdate/apply`, `POST /api/selfupdate/restart` (restarts the server with the same argv).
 - UI v0.3: glass design system, animated thinking orb, message/entrance animations, mobile bottom navigation, Companion tab (advice, learned preferences, recommendations, health, error ledger, update check). All existing features preserved.
 
 ## API reference
@@ -243,6 +243,11 @@ Every endpoint the server exposes (GET unless marked POST/DELETE). `*` = prefix 
 | GET | `/api/skills?q=` | Search installed skills. |
 | GET | `/api/docs?name=` | The app's own documentation (README, CHANGELOG, REBUILD-MAP, MINING-* reports). |
 | GET | `/api/mining` | Mining artifacts: report list + sweep-registry summary (counts, channels). |
+| GET | `/api/mining/sources` | Mining source inventory (per-file source list/counts). |
+| GET | `/api/mining/summary` | Mining summary (top sources/categories; `?limit=`). |
+| GET | `/api/mining/targets` | Mining target suggestions derived from mined data. |
+| GET | `/api/provider-status` | Provider availability/status snapshot used by the deck UI. |
+| GET | `/api/mcp` | MCP servers from the official MCP registry (cached local snapshot, count + names). |
 | GET | `/api/agents` | Agent CLIs installed on this device with their versions (cached; `?force=1` to refresh). |
 | GET | `/api/traces?limit=` | Recent OmniRoute call logs (read-only trace view: model, provider, status, duration, tokens) plus stats (calls, errors, avg ms, top models). |
 | GET | `/api/spend` | Today's token usage vs the daily budget (status ok/warn/over; `DAILY_TOKEN_BUDGET`, default 60M). |
@@ -277,8 +282,8 @@ What this server actually does (audited 2026-12-20):
 - **Workspace sandbox** - all file operations resolve through `safe_under()` (12 call sites): anything outside the workspace realpath is rejected, including symlinks and `..` traversal. The workspace root itself cannot be deleted or renamed.
 - **Input limits** - 1 MB request bodies (413 beyond), 200 KB file writes, 20k-character PTY writes, clamped `max_tokens`, regex-validated skill names and remote paths.
 - **No shell interpolation** - no `os.system`, `eval`, `exec`, `shell=True` or `pickle` in the app code; SSH/SCP run as argv arrays with `BatchMode=yes`.
-- **Updates** - self-update bundles must be named `agent-deck-<x.y.z>.tar.gz` with a version newer than the running one, may contain only allowlisted file types, reject absolute paths and `..`, and the current files are backed up before extraction.
-- **Secrets** - no keys are stored in the repository; provider keys live only in `~/.agent-deck.env` (mode 600) written by `scripts/set-provider-keys.sh` with hidden input. The OmniRoute API key is never printed (only masked).
+- **Updates** - self-update bundles must be named `jarvis-<x.y.z>.tar.gz` with a version newer than the running one, may contain only allowlisted file types, reject absolute paths and `..`, and the current files are backed up before extraction.
+- **Secrets** - no keys are stored in the repository; provider keys live only in `~/.jarvis.env` (mode 600) written by `scripts/set-provider-keys.sh` with hidden input. The OmniRoute API key is never printed (only masked).
 - **When you share a link** - this app's `README` notes the exact limits; treat any content fetched from the internet as untrusted data.
 
 The companion and self-heal modules are imported defensively: a missing or broken module degrades the feature, never the server.

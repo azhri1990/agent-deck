@@ -1,0 +1,20 @@
+{
+  "generated": "2026-12-25",
+  "count": 2,
+  "items": [
+    {
+      "repo": "pentrestion/redmythos-claw",
+      "stars": 4,
+      "desc": "The ultimate autonomous AI agent framework for Termux, powered by Google Gemini. Features a high-autonomy reasoning loop and dynamic tool lo",
+      "url": "https://github.com/pentrestion/redmythos-claw",
+      "updated": "2026-10-21"
+    },
+    {
+      "repo": "uno-km/amv-aichain",
+      "stars": 1,
+      "desc": "Sovereign Zero-Dependency AI Chaining & Multimodal Autonomous Agent Framework for Android Termux, Edge & Node.js",
+      "url": "https://github.com/uno-km/amv-aichain",
+      "updated": "2026-11-23"
+    }
+  ]
+}

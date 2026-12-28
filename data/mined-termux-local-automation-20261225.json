@@ -1,0 +1,13 @@
+{
+  "generated": "2026-12-25",
+  "termux_boot_dir_exists": true,
+  "termux_boot_entries": [
+    "godseye",
+    "omniroute",
+    "quota-gate-proxy",
+    "toolshim"
+  ],
+  "termux_properties_exists": true,
+  "termux_tasker_dir_exists": false,
+  "termux_tasker_entries": []
+}

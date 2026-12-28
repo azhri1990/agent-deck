@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server email calendar",
+  "count": 8,
+  "items": [
+    {
+      "repo": "TKasperczyk/thunderbird-mcp",
+      "stars": 538,
+      "desc": "MCP server for Thunderbird - enables AI assistants to access email, contacts, and calendars",
+      "url": "https://github.com/TKasperczyk/thunderbird-mcp",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "henrikekblad/rave",
+      "stars": 158,
+      "desc": "All your email, chats, files and notes in one place, on your own server. Blazingly fast webmail with Gmail-like instant search and every account in one inbox, c",
+      "url": "https://github.com/henrikekblad/rave",
+      "updated": "2026-12-26"
+    },
+    {
+      "repo": "MadLlama25/fastmail-mcp",
+      "stars": 131,
+      "desc": "Unofficial MCP server for the Fastmail JMAP API — email, contacts, and calendar tools for AI assistants. Not affiliated with Fastmail. Includes an .mcpb for Cla",
+      "url": "https://github.com/MadLlama25/fastmail-mcp",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "adecubed/gigamail",
+      "stars": 52,
+      "desc": "Free desktop app and MCP server that brings Claude, ChatGPT, Codex or any AI agent into the mailbox you already have: Outlook/Microsoft 365, Gmail, IMAP. Search",
+      "url": "https://github.com/adecubed/gigamail",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "desek/outlook-local-mcp",
+      "stars": 49,
+      "desc": "Local MCP server for Microsoft Outlook — calendars, events, and email via Microsoft Graph API",
+      "url": "https://github.com/desek/outlook-local-mcp",
+      "updated": "2026-12-18"
+    },
+    {
+      "repo": "anasahmed07/Outlook-Classic-MCP",
+      "stars": 49,
+      "desc": "Local MCP server that exposes classic Outlook desktop (mail, calendar, contacts, tasks, rules) to Claude and other MCP clients via COM. No Azure app, no Graph A",
+      "url": "https://github.com/anasahmed07/Outlook-Classic-MCP",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "littlebearapps/outlook-assistant",
+      "stars": 42,
+      "desc": "MCP server for Outlook email, calendar, and contacts — let your AI assistant manage your inbox directly from the conversation.",
+      "url": "https://github.com/littlebearapps/outlook-assistant",
+      "updated": "2026-11-26"
+    },
+    {
+      "repo": "XenoXilus/outlook-mcp",
+      "stars": 33,
+      "desc": "MCP server for Microsoft Office 365 Outlook – email, calendar & SharePoint integration for Claude, ChatGPT, and AI assistants via Microsoft Graph API",
+      "url": "https://github.com/XenoXilus/outlook-mcp",
+      "updated": "2026-11-18"
+    }
+  ]
+}

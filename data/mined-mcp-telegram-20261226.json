@@ -1,0 +1,120 @@
+{
+  "mined_at": "2026-12-26",
+  "source": "github-search",
+  "query": "telegram mcp server bot",
+  "items": [
+    {
+      "name": "dryeab/mcp-telegram",
+      "url": "https://github.com/dryeab/mcp-telegram",
+      "stars": 257,
+      "description": "MCP Server for Telegram",
+      "topics": [
+        "ai",
+        "anthropic",
+        "anthropic-claude",
+        "bot",
+        "claude",
+        "cursor",
+        "llm",
+        "mcp"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "0xtbug/telbot",
+      "url": "https://github.com/0xtbug/telbot",
+      "stars": 93,
+      "description": "Go-based tool for managing Telkomsel accounts via Telegram Bot, Terminal CLI, or MCP Server (for AI agents).",
+      "topics": [
+        "ai-agents",
+        "mytelkomsel",
+        "telegram-bot"
+      ],
+      "license": null
+    },
+    {
+      "name": "qpd-v/mcp-communicator-telegram",
+      "url": "https://github.com/qpd-v/mcp-communicator-telegram",
+      "stars": 46,
+      "description": "An MCP server that enables communication with users through Telegram. This server provides a tool to ask questions to users and receive their responses via a Telegram bot.",
+      "topics": [],
+      "license": null
+    },
+    {
+      "name": "timoncool/telegram-api-mcp",
+      "url": "https://github.com/timoncool/telegram-api-mcp",
+      "stars": 41,
+      "description": "Ultimate Telegram Bot API MCP server — full v9.6 coverage, meta-mode, rate limiting, circuit breaker. TypeScript.",
+      "topics": [
+        "ai-tools",
+        "chatbot",
+        "claude",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "telegram",
+        "telegram-bot-api"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "archetyx/telegram-mcp-server",
+      "url": "https://github.com/archetyx/telegram-mcp-server",
+      "stars": 30,
+      "description": "Remote control AI Coding Harness (Antigravity/Claude Code/Codex) via Telegram Bot",
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "name": "nirholas/pumpfun-claims-bot",
+      "url": "https://github.com/nirholas/pumpfun-claims-bot",
+      "stars": 25,
+      "description": "Pump.fun Telegram bot and MCP server for Solana: posts GitHub social fee claims and token graduations with credibility scores, and gives Claude, Cursor and other AI assistants nine read-only tools for",
+      "topics": [
+        "claude-code-plugin",
+        "fee-claims",
+        "grammy",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "nodejs",
+        "on-chain"
+      ],
+      "license": "NOASSERTION"
+    },
+    {
+      "name": "psyb0t/docker-claudebox",
+      "url": "https://github.com/psyb0t/docker-claudebox",
+      "stars": 24,
+      "description": "Claude Code in a Docker image built on aicodebox, with an HTTP API, an OpenAI-compatible endpoint, an MCP server, a Telegram bot and a cron scheduler, in minimal or full-toolchain variants.",
+      "topics": [
+        "ai-agent",
+        "aicodebox",
+        "claude",
+        "claude-code",
+        "coding-agent",
+        "cron",
+        "docker",
+        "docker-image"
+      ],
+      "license": "WTFPL"
+    },
+    {
+      "name": "WireCatLabs/tg-cli",
+      "url": "https://github.com/WireCatLabs/tg-cli",
+      "stars": 23,
+      "description": "Telegram CLI for AI agents — your whole account in the terminal, local-first search, MCP server and full Bot API.",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "cli",
+        "codex",
+        "local-first",
+        "mcp",
+        "mcp-server",
+        "mtproto"
+      ],
+      "license": "Apache-2.0"
+    }
+  ]
+}

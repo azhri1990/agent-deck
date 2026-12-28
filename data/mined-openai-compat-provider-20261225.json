@@ -1,0 +1,77 @@
+{
+  "generated": "2026-12-25",
+  "query": "openai compatible provider open source",
+  "count": 10,
+  "items": [
+    {
+      "repo": "eshanized/M31A",
+      "stars": 25,
+      "desc": "Terminal-first open-source AI coding agent with static dependency impact analysis, multi-provider routing (NVIDIA NIM, Groq, OpenRouter, Tok",
+      "url": "https://github.com/eshanized/M31A",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "cheaper-inference/OmniRoute",
+      "stars": 96222,
+      "desc": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware ",
+      "url": "https://github.com/cheaper-inference/OmniRoute",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "dvarahq/dvara-ai-gateway",
+      "stars": 10,
+      "desc": "Open-source AI gateway for LLM calls: OpenAI-compatible, 14 providers, policy, PII redaction, guardrails and a tamper-evident audit log.",
+      "url": "https://github.com/dvarahq/dvara-ai-gateway",
+      "updated": "2026-12-18"
+    },
+    {
+      "repo": "labsai/EDDI",
+      "stars": 427,
+      "desc": "Open-source AI agent management: run agents on your own servers, limit what they may do, require human approval, audit every step. Works wit",
+      "url": "https://github.com/labsai/EDDI",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "aschoerk/spring-local-ai-assistant",
+      "stars": 0,
+      "desc": "Spring Boot AI assistant with OpenAI-compatible (OpenRouter) provider, web search tools, system info, and restricted file operations for loc",
+      "url": "https://github.com/aschoerk/spring-local-ai-assistant",
+      "updated": "2026-12-02"
+    },
+    {
+      "repo": "Cognis-AI-Pte-Ltd/openlux-integrations",
+      "stars": 1,
+      "desc": "Official OpenLux integrations for popular open-source AI agent tools: provider plugins for OpenClaw and DeepSeek Harness, plus ready-to-use ",
+      "url": "https://github.com/Cognis-AI-Pte-Ltd/openlux-integrations",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "imhimansu28/ChatterKey",
+      "stars": 1,
+      "desc": "Open-source AI voice typing for macOS. Hold Fn, speak naturally, and instantly insert polished, translated text into any app using your pref",
+      "url": "https://github.com/imhimansu28/ChatterKey",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "tom1030507/OpenNotebookLM",
+      "stars": 148,
+      "desc": "Self-hosted alternative to Google's NotebookLM: import PDFs, web pages and YouTube transcripts, then get answers with citations back to the ",
+      "url": "https://github.com/tom1030507/OpenNotebookLM",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "neuronection/desktop-assistant",
+      "stars": 4,
+      "desc": "Open-source AI launcher in your system tray: global hotkey, streaming chat, voice input, PDF and screen attachments. Local-only history, any",
+      "url": "https://github.com/neuronection/desktop-assistant",
+      "updated": "2026-12-20"
+    },
+    {
+      "repo": "vstaln/gray",
+      "stars": 30,
+      "desc": "Gray is an open-source (MIT) AI agent harness shipped as one static Rust binary. Bash-only tools, resumable JSONL sessions, a self-compactin",
+      "url": "https://github.com/vstaln/gray",
+      "updated": "2026-12-21"
+    }
+  ]
+}

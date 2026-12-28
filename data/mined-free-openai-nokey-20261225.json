@@ -1,0 +1,77 @@
+{
+  "generated": "2026-12-25",
+  "query": "free openai compatible api no key",
+  "count": 10,
+  "items": [
+    {
+      "repo": "Arthur-Ficial/apfel",
+      "stars": 6680,
+      "desc": "The free AI already on your Mac. CLI tool, OpenAI-compatible server, and interactive chat — all on-device via Apple Intelligence. No API key",
+      "url": "https://github.com/Arthur-Ficial/apfel",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "ss062353-prog/on-device-vision-model",
+      "stars": 201,
+      "desc": "On-device Vision Model - a fully offline, free vision pipeline that gives text-only models (e.g. DeepSeek) image understanding and multiling",
+      "url": "https://github.com/ss062353-prog/on-device-vision-model",
+      "updated": "2026-11-06"
+    },
+    {
+      "repo": "12errh/zen-proxy",
+      "stars": 168,
+      "desc": "Use OpenCode Zen's free models in any coding agent. OpenAI + Anthropic compatible, so Claude Code works too. No account, no API key.",
+      "url": "https://github.com/12errh/zen-proxy",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "ebouther/opencode-unlimited-proxy",
+      "stars": 118,
+      "desc": "OpenAI-compatible gateway for the OpenCode free tier. Works around 403 FreeTierError with a de-duplicated pool of rotating egress IPs. No AP",
+      "url": "https://github.com/ebouther/opencode-unlimited-proxy",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "Tsuev/opencode-deepseek",
+      "stars": 114,
+      "desc": "A local OpenAI-compatible bridge to the free DeepSeek web chat, which you can plug into opencode as a regular model provider and use as a fu",
+      "url": "https://github.com/Tsuev/opencode-deepseek",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "Manho/Panelize",
+      "stars": 101,
+      "desc": "Compare ChatGPT, Claude, Gemini, Grok, DeepSeek, Kimi, Qwen—plus custom AI sites (Perplexity, Poe) and OpenAI-compatible APIs (Ollama, OpenR",
+      "url": "https://github.com/Manho/Panelize",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "freellms/free-llm-api-keys",
+      "stars": 96,
+      "desc": "Get free LLM API keys — Groq, Gemini, Mistral, Cohere, OpenRouter, NVIDIA NIM, Cloudflare and 17 more providers (23 in total). No credit car",
+      "url": "https://github.com/freellms/free-llm-api-keys",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "piyush-tyagi-13/llm-keypool",
+      "stars": 68,
+      "desc": "Free-tier LLM API key pool with rotation, cooldown handling, and an OpenAI-compatible proxy. Use with Hermes Agent or any OpenAI-compatible ",
+      "url": "https://github.com/piyush-tyagi-13/llm-keypool",
+      "updated": "2026-12-13"
+    },
+    {
+      "repo": "shihabshahrier/freelm",
+      "stars": 41,
+      "desc": "Free LLM API for Python & Node.js: a free-only, lightweight LiteLLM/OpenRouter alternative. One OpenAI-compatible client and local /v1 endpo",
+      "url": "https://github.com/shihabshahrier/freelm",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "cyberanrhy/gemini-claude-web2api",
+      "stars": 30,
+      "desc": "OpenAI-compatible proxy for Gemini and Claude Web APIs. Free AI access via cookie auth — no API key needed. Windows/Linux/macOS.",
+      "url": "https://github.com/cyberanrhy/gemini-claude-web2api",
+      "updated": "2026-12-13"
+    }
+  ]
+}

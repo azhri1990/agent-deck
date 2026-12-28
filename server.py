@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Agent Deck - a mobile-first control plane for OmniRoute + local models.
+"""JARVIS - a mobile-first control plane for OmniRoute + local models.
 
 Stdlib only (Termux-friendly). Serves a PWA and proxies:
   /api/models         -> OmniRoute /v1/models (grouped) + optional APInex/Requesty
@@ -59,7 +59,7 @@ DEFAULT_LOCAL = os.environ.get("DEFAULT_LOCAL_MODEL", "qwen2.5-coder:3b")
 WORKSPACE = os.path.realpath(os.environ.get("WORKSPACE", os.path.join(HERE, "workspace")))
 SKILLS_DIR = os.environ.get("SKILLS_DIR", os.path.expanduser("~/.config/opencode/skills"))
 KEYLESS_PREFIXES = ("cfp", "aho", "aihorde", "pln", "g4f")
-MAX_FILE = 200_000
+MAX_FILE = 500_000
 MAX_BODY = 1_000_000  # reject oversized API request bodies
 os.makedirs(WORKSPACE, exist_ok=True)
 
@@ -330,7 +330,12 @@ def queue_flush():
             save_message("assistant", res.get("text", ""), res.get("via", ""), res.get("model", ""))
             results.append({"id": qid, "ok": True})
         else:
-            results.append({"id": qid, "ok": False})
+            attempts = int(item.get("attempts", 0) or 0) + 1
+            item["attempts"] = attempts
+            item["last_error"] = (res.get("errors") or ["unknown error"])[-1][:300]
+            status = "error" if attempts >= 3 else "pending"
+            con.execute("update queue set status = ?, payload = ? where id = ?", (status, json.dumps(item), qid))
+            results.append({"id": qid, "ok": False, "attempts": attempts, "status": status})
     con.commit(); con.close()
     return {"ok": True, "results": results, "pending": sum(1 for r in results if not r["ok"])}
 
@@ -346,11 +351,28 @@ def queue_clear():
 
 def http_json(url, payload=None, timeout=120, headers=None):
     data = json.dumps(payload).encode() if payload is not None else None
-    hdrs = {"Content-Type": "application/json", "User-Agent": "agent-deck/0.2"}
+    hdrs = {"Content-Type": "application/json", "User-Agent": "jarvis/0.2"}
     hdrs.update(headers or {})
     req = urllib.request.Request(url, data=data, headers=hdrs)
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        return json.load(resp)
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            raw = resp.read(2_000_000)
+    except urllib.error.HTTPError as exc:
+        body = ""
+        try:
+            body = exc.read(500).decode("utf-8", errors="replace")
+        except Exception:
+            body = ""
+        msg = f"HTTP {exc.code}"
+        if body:
+            msg += ": " + body[:200]
+        raise RuntimeError(msg) from None
+    except urllib.error.URLError as exc:
+        raise RuntimeError(str(exc.reason)[:200]) from None
+    try:
+        return json.loads(raw.decode("utf-8", errors="replace"))
+    except Exception as exc:
+        raise RuntimeError("invalid json response: " + str(exc)[:120]) from None
 
 
 def extra_providers(probe=True):
@@ -511,6 +533,477 @@ DOCS_ALLOWED = {
     "MINING-AGENTS": "data/mined-ai-agents-20261223.md",
     "MINING-PROVIDERS": "data/mined-ai-providers-20261223.md",
     "MINING-BROAD": "data/mined-broad-build-20261223.md",
+    "MINING-REVERSE-API": "data/reverse-api-apinex-requesty-freeapi-20261225.md",
+    "MINING-OPENCODE-SHORTLIST": "data/opencode-addon-shortlist-20261225.md",
+    "MINING-GIT-SITES": "data/mined-broad-gateways-mcp-20261225.md",
+    "MINING-TERMUX-MCP": "data/mined-termux-mcp-20261225.json",
+    "MINING-FDROID": "data/mined-fdroid-20261225.json",
+    "MINING-OPENCODE-TERMUX": "data/mined-opencode-termux-20261225.json",
+    "MINING-FREE-GATEWAY": "data/mined-free-gateway-20261225.json",
+    "MINING-JARVIS-ANDROID": "data/mined-jarvis-android-20261225.json",
+    "MINING-JARVIS-BUZZATTI": "data/mined-jarvis-buzzatti-20261227.json",
+    "MINING-OPEN-SOURCE-ALTERNATIVES-ECOSYSTEM": "data/mined-open-source-alternatives-ecosystem-20261227.json",
+    "MINING-USER-SHARED-LINKS-20261227": "data/mined-user-shared-links-20261227.json",
+    "MINING-BITBUCKET-WORKSPACE-API-20261227": "data/mined-bitbucket-workspace-api-20261227.json",
+    "MINING-INSTAGRAM-SHARE-LINKS-20261227": "data/mined-instagram-share-links-20261227.json",
+    "MINING-GITEE-WIDGET-JARVIS-20261227": "data/mined-gitee-widget-jarvis-20261227.json",
+    "MINING-TERMUX-AI-CODING": "data/mined-termux-ai-coding-20261225.json",
+    "MINING-TERMUX-LOCAL-API": "data/mined-termux-local-api-20261225.json",
+    "MINING-OPENCODE-SKILLS-TERMUX": "data/mined-opencode-skills-termux-20261225.json",
+    "MINING-ANDROID-AI-MCP": "data/mined-android-ai-mcp-20261225.json",
+    "MINING-FREE-NOSIGNUP": "data/mined-free-nosignup-20261225.json",
+    "MINING-TERMUX-AUTOMATION": "data/mined-termux-automation-20261225.json",
+    "MINING-OPENCLAW-TERMUX": "data/mined-openclaw-termux-20261225.json",
+    "MINING-TERMUX-API-MCP": "data/mined-termux-api-mcp-20261225.json",
+    "MINING-TERMUX-BROWSER-MCP": "data/mined-termux-browser-mcp-20261225.json",
+    "MINING-NPM-OPENCODE-MCP": "data/mined-npm-opencode-mcp-20261225.json",
+    "MINING-LLM-GATEWAYS": "data/mined-llm-gateways-20261225.json",
+    "MINING-VOICE-ANDROID": "data/mined-voice-android-20261225.json",
+    "MINING-MOBILE-INVENTORY": "data/mined-mobile-inventory-20261225.json",
+    "MINING-TERMUX-DASHBOARD": "data/mined-termux-dashboard-20261225.json",
+    "MINING-TERMUX-PYTHON-AGENT": "data/mined-termux-python-agent-20261225.json",
+    "MINING-CODING-AGENT-CLI": "data/mined-coding-agent-cli-20261225.json",
+    "MINING-AGENT-SKILLS-MARKETPLACE": "data/mined-agent-skills-marketplace-20261225.json",
+    "MINING-TERMUX-LOCAL-LLM": "data/mined-termux-local-llm-20261225.json",
+    "MINING-TERMUX-STT": "data/mined-termux-stt-20261225.json",
+    "MINING-TERMUX-VOICE-ASSISTANT": "data/mined-termux-voice-assistant-20261225.json",
+    "MINING-NPM-TERMUX-MCP": "data/mined-npm-termux-mcp-20261225.json",
+    "MINING-MCP-MEMORY": "data/mined-mcp-memory-20261225.json",
+    "MINING-TERMUX-AUTOMATION-FW": "data/mined-termux-automation-fw-20261225.json",
+    "MINING-ANDROID-PHONE-MCP": "data/mined-android-phone-mcp-20261225.json",
+    "MINING-AGENT-DASHBOARD": "data/mined-agent-dashboard-20261225.json",
+    "MINING-TERMUX-TASK-AUTOMATION": "data/mined-termux-task-automation-20261225.json",
+    "MINING-OPENCODE-PLUGINS": "data/mined-opencode-plugins-20261225.json",
+    "MINING-ANDROID-NOTIFICATION-MCP": "data/mined-android-notification-mcp-20261225.json",
+    "MINING-TERMUX-API-BINS": "data/mined-termux-api-bins-20261225.json",
+    "MINING-ANDROID-LOCAL-LLM-APPS": "data/mined-android-local-llm-apps-20261225.json",
+    "MINING-SELFHOSTED-AGENT-UI": "data/mined-selfhosted-agent-ui-20261225.json",
+    "MINING-FREE-AI-PROXY": "data/mined-free-ai-proxy-20261225.json",
+    "MINING-TERMUX-BOOT-AGENT": "data/mined-termux-boot-agent-20261225.json",
+    "MINING-ANDROID-DEVICE-MCP": "data/mined-android-device-mcp-20261225.json",
+    "MINING-NPM-ANDROID-MCP": "data/mined-npm-android-mcp-20261225.json",
+    "MINING-OFFLINE-VOICE-ANDROID": "data/mined-offline-voice-android-20261225.json",
+    "MINING-ANDROID-AGENT-FRAMEWORK": "data/mined-android-agent-framework-20261225.json",
+    "MINING-LOCAL-CAPABILITIES": "data/mined-local-capabilities-20261225.json",
+    "MINING-TERMUX-AI-LAUNCHER": "data/mined-termux-ai-launcher-20261225.json",
+    "MINING-AWESOME-TERMUX": "data/mined-awesome-termux-20261225.json",
+    "MINING-LLAMACPP-TERMUX": "data/mined-llamacpp-termux-20261225.json",
+    "MINING-OPENCLAW-TERMUX-SKILLS": "data/mined-openclaw-termux-skills-20261225.json",
+    "MINING-TERMUX-X11-DESKTOP": "data/mined-termux-x11-desktop-20261225.json",
+    "MINING-ANDROID-AI-LAUNCHER": "data/mined-android-ai-launcher-20261225.json",
+    "MINING-LOCAL-OPENCODE-ADDONS": "data/mined-local-opencode-addons-20261225.json",
+    "MINING-MCP-ANDROID-DEVICE": "data/mined-mcp-android-device-20261225.json",
+    "MINING-CLOUDFLARED-TERMUX": "data/mined-cloudflared-termux-20261225.json",
+    "MINING-TERMUX-WEB-DASHBOARD": "data/mined-termux-web-dashboard-20261225.json",
+    "MINING-ANDROID-LOCAL-LLM": "data/mined-android-local-llm-20261225.json",
+    "MINING-PIPER-TTS-TERMUX": "data/mined-piper-tts-termux-20261225.json",
+    "MINING-TAILSCALE-TERMUX": "data/mined-tailscale-termux-20261225.json",
+    "MINING-ANDROID-WHISPER-VOICE": "data/mined-android-whisper-voice-20261225.json",
+    "MINING-NPM-TERMUX-MCP": "data/mined-npm-termux-mcp-20261225.json",
+    "MINING-NPM-ANDROID-ADB-MCP": "data/mined-npm-android-adb-mcp-20261225.json",
+    "MINING-SELFHOSTED-LLM-GATEWAY": "data/mined-selfhosted-llm-gateway-20261225.json",
+    "MINING-FDROID-TERMUX": "data/mined-fdroid-termux-20261225.json",
+    "MINING-GITHUB-OPENCODE-MCP-PLUGIN": "data/mined-github-opencode-mcp-plugin-20261225.json",
+    "MINING-TERMUX-AI-AGENT": "data/mined-termux-ai-agent-20261225.json",
+    "MINING-FREE-OPENAI-PROXY": "data/mined-free-openai-proxy-20261225.json",
+    "MINING-AWESOME-TERMUX": "data/mined-awesome-termux-20261225.json",
+    "MINING-ANDROID-WEBUI-SELFHOSTED": "data/mined-android-webui-selfhosted-20261225.json",
+    "MINING-NPM-OPENAI-PROXY": "data/mined-npm-openai-proxy-20261225.json",
+    "MINING-TERMUX-API-AUTOMATION": "data/mined-termux-api-automation-20261225.json",
+    "MINING-COPILOT-OPENAI-PROXY": "data/mined-copilot-openai-proxy-20261225.json",
+    "MINING-FDROID-AI-ASSISTANT": "data/mined-fdroid-ai-assistant-20261225.json",
+    "MINING-TERMUX-TASKER-AUTOMATION": "data/mined-termux-tasker-automation-20261225.json",
+    "MINING-NPM-OPENCODE-PLUGIN": "data/mined-npm-opencode-plugin-20261225.json",
+    "MINING-FREE-LLM-NOKEY": "data/mined-free-llm-nokey-20261225.json",
+    "MINING-OLLAMA-TERMUX": "data/mined-ollama-termux-20261225.json",
+    "MINING-TERMUX-MCP-SERVER": "data/mined-termux-mcp-server-20261225.json",
+    "MINING-WEBADB-ANDROID": "data/mined-webadb-android-20261225.json",
+    "MINING-ANDROID-PHONE-AGENT": "data/mined-android-phone-agent-20261225.json",
+    "MINING-ANDROID-AI-CODING-APP": "data/mined-android-ai-coding-app-20261225.json",
+    "MINING-LOCAL-AI-SERVER-ANDROID": "data/mined-local-ai-server-android-20261225.json",
+    "MINING-MCP-ANDROID-SMS-NOTIFY": "data/mined-mcp-android-sms-notify-20261225.json",
+    "MINING-LOCAL-TERMUX-TOOLS": "data/mined-local-termux-tools-20261225.json",
+    "MINING-CODESERVER-TERMUX": "data/mined-codeserver-termux-20261225.json",
+    "MINING-PROOT-DISTRO-GUI": "data/mined-proot-distro-gui-20261225.json",
+    "MINING-NPM-SCRCPY-WEB": "data/mined-npm-scrcpy-web-20261225.json",
+    "MINING-TERMUX-API-TOOLS": "data/mined-termux-api-tools-20261225.json",
+    "MINING-ANDROID-REMOTE-WEB": "data/mined-android-remote-web-20261225.json",
+    "MINING-LLAMACPP-ANDROID": "data/mined-llamacpp-android-20261225.json",
+    "MINING-AI-SHELL-TERMUX": "data/mined-ai-shell-termux-20261225.json",
+    "MINING-FREE-API-PROVIDER-LIST": "data/mined-free-api-provider-list-20261225.json",
+    "MINING-ANDROID-REMOTE-CONTROL": "data/mined-android-remote-control-20261225.json",
+    "MINING-WEB-TERMINAL-TOOLS": "data/mined-web-terminal-tools-20261225.json",
+    "MINING-TERMUX-DESKTOP-ENV": "data/mined-termux-desktop-env-20261225.json",
+    "MINING-MCP-BROWSER-AUTOMATION": "data/mined-mcp-browser-automation-20261225.json",
+    "MINING-PROMPT-LIBRARY-WEB": "data/mined-prompt-library-web-20261225.json",
+    "MINING-LLM-GATEWAY-DASHBOARD": "data/mined-llm-gateway-dashboard-20261225.json",
+    "MINING-NPM-LLM-ROUTER": "data/mined-npm-llm-router-20261225.json",
+    "MINING-ANDROID-DEVICE-DASHBOARD": "data/mined-android-device-dashboard-20261225.json",
+    "MINING-MCP-AGENT-TOOLS": "data/mined-mcp-agent-tools-20261225.json",
+    "MINING-LOCAL-DPKG-RELEVANT": "data/mined-local-dpkg-relevant-20261225.json",
+    "MINING-NPM-TERMUX-API-SERVER": "data/mined-npm-termux-api-server-20261225.json",
+    "MINING-LLM-OBSERVABILITY-SELFHOSTED": "data/mined-llm-observability-selfhosted-20261225.json",
+    "MINING-LLM-GUARDRAILS-OSS": "data/mined-llm-guardrails-oss-20261225.json",
+    "MINING-LLM-SEMANTIC-CACHE": "data/mined-llm-semantic-cache-20261225.json",
+    "MINING-MCP-REGISTRY": "data/mined-mcp-registry-20261225.json",
+    "MINING-LLM-RATE-LIMIT-QUOTA": "data/mined-llm-rate-limit-quota-20261225.json",
+    "MINING-AI-AGENT-SANDBOX": "data/mined-ai-agent-sandbox-20261225.json",
+    "MINING-WORKFLOW-AUTOMATION-SELFHOSTED": "data/mined-workflow-automation-selfhosted-20261225.json",
+    "MINING-LLM-EVALS-FRAMEWORK": "data/mined-llm-evals-framework-20261225.json",
+    "MINING-LOCAL-RAG-SERVER": "data/mined-local-rag-server-20261225.json",
+    "MINING-BROWSER-USE-COMPUTER-AGENT": "data/mined-browser-use-computer-agent-20261225.json",
+    "MINING-SHIZUKU-ANDROID-AUTOMATION": "data/mined-shizuku-android-automation-20261225.json",
+    "MINING-OPENAI-TTS-SERVER": "data/mined-openai-tts-server-20261225.json",
+    "MINING-SYSTEM-MONITOR-MCP-SERVER": "data/mined-system-monitor-mcp-server-20261225.json",
+    "MINING-SELFHOSTED-PUSH-NOTIFICATION": "data/mined-selfhosted-push-notification-20261225.json",
+    "MINING-EMAIL-CALENDAR-MCP": "data/mined-email-calendar-mcp-20261225.json",
+    "MINING-OPENAI-STT-SERVER": "data/mined-openai-stt-server-20261225.json",
+    "MINING-UIAUTOMATOR-ANDROID-AUTOMATION": "data/mined-uiautomator-android-automation-20261225.json",
+    "MINING-SELFHOSTED-SEARCH-SEARXNG": "data/mined-selfhosted-search-searxng-20261225.json",
+    "MINING-AGENT-KNOWLEDGE-GRAPH-MEMORY": "data/mined-agent-knowledge-graph-memory-20261225.json",
+    "MINING-SQLITE-MCP-SERVER": "data/mined-sqlite-mcp-server-20261225.json",
+    "MINING-SELFHOSTED-CODE-EXECUTION-SANDBOX": "data/mined-selfhosted-code-execution-sandbox-20261226.json",
+    "MINING-QDRANT-MCP-SERVER": "data/mined-qdrant-mcp-server-20261226.json",
+    "MINING-PLAYWRIGHT-MCP-BROWSER-AUTOMATION": "data/mined-playwright-mcp-browser-automation-20261226.json",
+    "MINING-MCP-FILESYSTEM-FILES": "data/mined-mcp-filesystem-files-20261226.json",
+    "MINING-MCP-GIT-GITHUB": "data/mined-mcp-git-github-20261226.json",
+    "MINING-MCP-FILESYSTEM-FILE": "data/mined-mcp-filesystem-file-20261226.json",
+    "MINING-MCP-TERMINAL-SHELL-COMMAND": "data/mined-mcp-terminal-shell-command-20261226.json",
+    "MINING-MCP-DOCKER-CONTAINER-MANAGEMENT": "data/mined-mcp-docker-container-management-20261226.json",
+    "MINING-MCP-KUBERNETES-CLUSTER": "data/mined-mcp-kubernetes-cluster-20261226.json",
+    "MINING-MCP-OBSERVABILITY-LOGS-METRICS": "data/mined-mcp-observability-logs-metrics-20261226.json",
+    "MINING-MCP-NETWORK-SECURITY-SCANNING": "data/mined-mcp-network-security-scanning-20261226.json",
+    "MINING-MCP-CLOUD-AWS-GCP-AZURE": "data/mined-mcp-cloud-aws-gcp-azure-20261226.json",
+    "MINING-MCP-DEPENDENCY-MANAGEMENT-PACKAGES": "data/mined-mcp-dependency-management-packages-20261226.json",
+    "MINING-MCP-API-TESTING-POSTMAN": "data/mined-mcp-api-testing-postman-20261226.json",
+    "MINING-MCP-AI-CODE-REVIEW": "data/mined-mcp-ai-code-review-20261226.json",
+    "MINING-MCP-TEXT-TO-SPEECH-TTS": "data/mined-mcp-text-to-speech-tts-20261226.json",
+    "MINING-MCP-SPEECH-TO-TEXT-STT": "data/mined-mcp-speech-to-text-stt-20261226.json",
+    "MINING-MCP-VIDEO-GENERATION": "data/mined-mcp-video-generation-20261226.json",
+    "MINING-MCP-IMAGE-GENERATION": "data/mined-mcp-image-generation-20261226.json",
+    "MINING-MCP-OBSIDIAN-NOTES": "data/mined-mcp-obsidian-notes-20261226.json",
+    "MINING-MCP-LINEAR": "data/mined-mcp-linear-20261226.json",
+    "MINING-MCP-FIGMA-DESIGN": "data/mined-mcp-figma-design-20261226.json",
+    "MINING-MCP-SUPABASE": "data/mined-mcp-supabase-20261226.json",
+    "MINING-MCP-TERRAFORM-INFRA": "data/mined-mcp-terraform-infra-20261226.json",
+    "MINING-MCP-ELASTICSEARCH-SEARCH": "data/mined-mcp-elasticsearch-search-20261226.json",
+    "MINING-MCP-MONGODB-ATLAS": "data/mined-mcp-mongodb-atlas-20261226.json",
+    "MINING-MCP-NEO4J-GRAPH": "data/mined-mcp-neo4j-graph-20261226.json",
+    "MINING-MCP-GITLAB": "data/mined-mcp-gitlab-20261226.json",
+    "MINING-MCP-STRIPE-PAYMENTS": "data/mined-mcp-stripe-payments-20261226.json",
+    "MINING-MCP-DOCKER-KUBERNETES": "data/mined-mcp-docker-kubernetes-20261226.json",
+    "MINING-MCP-OBSIDIAN-NOTES": "data/mined-mcp-obsidian-notes-20261226.json",
+    "MINING-MCP-SECURITY-VULNERABILITY": "data/mined-mcp-security-vulnerability-20261226.json",
+    "MINING-MCP-DATABASE-SQL": "data/mined-mcp-database-sql-20261226.json",
+    "MINING-MCP-EMAIL-CALENDAR": "data/mined-mcp-email-calendar-20261226.json",
+    "MINING-MCP-GIT-GITHUB": "data/mined-mcp-git-github-20261226.json",
+    "MINING-MCP-SSH-REMOTE-TERMINAL": "data/mined-mcp-ssh-remote-terminal-20261226.json",
+    "MINING-MCP-VECTOR-DATABASE-EMBEDDING": "data/mined-mcp-vector-database-embedding-20261226.json",
+    "MINING-MCP-CODE-EXECUTION-SANDBOX": "data/mined-mcp-code-execution-sandbox-20261226.json",
+    "MINING-MCP-BROWSER-AUTOMATION-WEB-SCRAPING": "data/mined-mcp-browser-automation-web-scraping-20261226.json",
+    "MINING-MCP-FILESYSTEM-FILE-OPERATIONS": "data/mined-mcp-filesystem-file-operations-20261226.json",
+    "MINING-MCP-GITHUB-GIT-VERSION-CONTROL": "data/mined-mcp-github-git-version-control-20261226.json",
+    "MINING-MCP-DATABASE-SQL-POSTGRES-MYSQL": "data/mined-mcp-database-sql-postgres-mysql-20261226.json",
+    "MINING-MCP-SLACK-DISCORD": "data/mined-mcp-slack-discord-20261226.json",
+    "MINING-MCP-MONITORING-METRICS-PROMETHEUS": "data/mined-mcp-monitoring-metrics-prometheus-20261226.json",
+    "MINING-MCP-KNOWLEDGE-GRAPH": "data/mined-mcp-knowledge-graph-20261226.json",
+    "MINING-MCP-TESTING-QA-AUTOMATION": "data/mined-mcp-testing-qa-automation-20261226.json",
+    "MINING-MCP-ANALYTICS-DATA": "data/mined-mcp-analytics-data-20261226.json",
+    "MINING-MCP-CLOUD-AWS-AZURE": "data/mined-mcp-cloud-aws-azure-20261226.json",
+    "MINING-MCP-AI-AGENT-ORCHESTRATION": "data/mined-mcp-ai-agent-orchestration-20261226.json",
+    "MINING-MCP-WORKFLOW-AUTOMATION": "data/mined-mcp-workflow-automation-20261226.json",
+    "MINING-MCP-IMAGE-GENERATION": "data/mined-mcp-image-generation-20261226.json",
+    "MINING-MCP-WEB-SCRAPING": "data/mined-mcp-web-scraping-20261226.json",
+    "MINING-MCP-SEARCH-ENGINES": "data/mined-mcp-search-engines-20261226.json",
+    "MINING-MCP-NOTION-CONFLUENCE": "data/mined-mcp-notion-confluence-20261226.json",
+    "MINING-MCP-POSTGRES-MYSQL-DATABASE": "data/mined-mcp-postgres-mysql-database-20261226.json",
+    "MINING-MCP-SLACK-DISCORD-TELEGRAM": "data/mined-mcp-slack-discord-telegram-20261226.json",
+    "MINING-MCP-PDF-DOCUMENT-CONVERTER": "data/mined-mcp-pdf-document-converter-20261226.json",
+    "MINING-MCP-EMAIL-GMAIL-IMAP-SMTP": "data/mined-mcp-email-gmail-imap-smtp-20261226.json",
+    "MINING-MCP-GITLAB-GITEA": "data/mined-mcp-gitlab-gitea-20261226.json",
+    "MINING-MCP-CALENDAR-GOOGLE-OUTLOOK": "data/mined-mcp-calendar-google-outlook-20261226.json",
+    "MINING-MCP-BROWSER-AUTOMATION-PUPPETEER": "data/mined-mcp-browser-automation-puppeteer-20261226.json",
+    "MINING-MCP-MEMORY-KNOWLEDGE-GRAPH": "data/mined-mcp-memory-knowledge-graph-20261226.json",
+    "MINING-MCP-SHELL-COMMAND": "data/mined-mcp-shell-command-20261226.json",
+    "MINING-MCP-REDIS-CACHE": "data/mined-mcp-redis-cache-20261226.json",
+    "MINING-MCP-PROMETHEUS-GRAFANA-MONITORING": "data/mined-mcp-prometheus-grafana-monitoring-20261226.json",
+    "MINING-MCP-SCREENSHOT-CAPTURE-SCREEN": "data/mined-mcp-screenshot-capture-screen-20261226.json",
+    "MINING-MCP-DESKTOP-AUTOMATION-COMPUTER-USE": "data/mined-mcp-desktop-automation-computer-use-20261226.json",
+    "MINING-MCP-EMAIL-GMAIL-SMTP": "data/mined-mcp-email-gmail-smtp-20261226.json",
+    "MINING-MCP-CALENDAR-GOOGLE-CALENDAR": "data/mined-mcp-calendar-google-calendar-20261226.json",
+    "MINING-MCP-TRANSLATION-LANGUAGE": "data/mined-mcp-translation-language-20261226.json",
+    "MINING-MCP-WEATHER-FORECAST": "data/mined-mcp-weather-forecast-20261226.json",
+    "MINING-MCP-PDF-MARKDOWN-DOCX": "data/mined-mcp-pdf-markdown-docx-20261226.json",
+    "MINING-MCP-IMAGE-GENERATION": "data/mined-mcp-image-generation-20261226.json",
+    "MINING-LOCAL-AI-STACK": "data/mined-local-ai-stack-20261225.json",
+    "MINING-TERMUX-WEBUI": "data/mined-termux-webui-20261225.json",
+    "MINING-LOCAL-PROJECTS": "data/mined-local-projects-20261225.json",
+    "MINING-TERMUX-AI-CHAT": "data/mined-termux-ai-chat-20261225.json",
+    "MINING-NPM-TERMUX-AGENT": "data/mined-npm-termux-agent-20261225.json",
+    "MINING-FREE-NOKEY-API": "data/mined-free-nokey-api-20261225.json",
+    "MINING-OSS-AI-PROVIDER": "data/mined-oss-ai-provider-20261225.json",
+    "MINING-SELFHOSTED-LLM-PROVIDER": "data/mined-selfhosted-llm-provider-20261225.json",
+    "MINING-AI-PROVIDER-GATEWAY-PY": "data/mined-ai-provider-gateway-py-20261225.json",
+    "MINING-OSS-AI-PROVIDER-FREE": "data/mined-oss-ai-provider-free-20261225.json",
+    "MINING-LLM-PROVIDER-ROUTER": "data/mined-llm-provider-router-20261225.json",
+    "MINING-OSS-AI-GATEWAY": "data/mined-oss-ai-gateway-20261225.json",
+    "MINING-LLM-PROXY-OSS": "data/mined-llm-proxy-oss-20261225.json",
+    "MINING-OPENAI-COMPAT-PROVIDER": "data/mined-openai-compat-provider-20261225.json",
+    "MINING-OSS-AI-PROVIDER-REPORT": "data/mined-oss-ai-provider-report-20261225.md",
+    "MINING-MONGODB-MCP": "data/mined-mongodb-mcp-20261225.json",
+    "MINING-DEEPAI": "data/mined-deepai-20261225.json",
+    "MINING-CODERABBIT": "data/mined-coderabbit-20261225.json",
+    "MINING-OMNIROUTE": "data/mined-omniroute-20261225.json",
+    "MINING-REQUESTY": "data/mined-requesty-20261225.json",
+    "MINING-APINEX": "data/mined-apinex-20261225.json",
+    "MINING-FREEAPI-LLM": "data/mined-freeapi-llm-20261225.json",
+    "MINING-NPM-TARGET-PROVIDERS": "data/mined-npm-target-providers-20261225.json",
+    "MINING-LOCAL-PROVIDER-REFS": "data/mined-local-provider-refs-20261225.json",
+    "MINING-OPENROUTER-ALTS": "data/mined-openrouter-alts-20261225.json",
+    "MINING-FREE-LLM-AGGREGATOR": "data/mined-free-llm-aggregator-20261225.json",
+    "MINING-LITELLM-ALTS": "data/mined-litellm-alts-20261225.json",
+    "MINING-AWESOME-FREE-LLM": "data/mined-awesome-free-llm-20261225.json",
+    "MINING-FREE-PROVIDER-LISTS": "data/mined-free-provider-lists-20261225.json",
+    "MINING-G4F-PROVIDERS": "data/mined-g4f-providers-20261225.json",
+    "MINING-OMNIROUTE-DB-SHAPE": "data/mined-omniroute-db-shape-20261225.json",
+    "MINING-NPM-FREE-PROVIDER": "data/mined-npm-free-provider-20261225.json",
+    "MINING-AI-CODING-CLI-OSS": "data/mined-ai-coding-cli-oss-20261225.json",
+    "MINING-OPENAI-COMPAT-PROXY": "data/mined-openai-compat-proxy-20261225.json",
+    "MINING-GEMINI-PROXY": "data/mined-gemini-proxy-20261225.json",
+    "MINING-FREE-TIER-PROVIDER": "data/mined-free-tier-provider-20261225.json",
+    "MINING-TARGET-LOCAL-PRESENCE": "data/mined-target-local-presence-20261225.json",
+    "MINING-CODE-REVIEW-OSS": "data/mined-code-review-oss-20261225.json",
+    "MINING-FREE-INFERENCE-GATEWAY": "data/mined-free-inference-gateway-20261225.json",
+    "MINING-WEB-FREE-LLM-SOURCES": "data/mined-web-free-llm-sources-20261225.json",
+    "MINING-FREEAPI-APIHUB": "data/mined-freeapi-apihub-20261225.json",
+    "MINING-OMNIROUTE-MODELS": "data/mined-omniroute-models-20261225.json",
+    "MINING-CLI-BINS-TARGETS": "data/mined-cli-bins-targets-20261225.json",
+    "MINING-OPENCODE-FREE-MODELS": "data/mined-opencode-free-models-20261225.json",
+    "MINING-LLM-ROUTER-OSS": "data/mined-llm-router-oss-20261225.json",
+    "MINING-OPENROUTER-PROXY": "data/mined-openrouter-proxy-20261225.json",
+    "MINING-DEEPSEEK-FREE": "data/mined-deepseek-free-20261225.json",
+    "MINING-GITHUB-MODELS-FREE": "data/mined-github-models-free-20261225.json",
+    "MINING-GH-AUTH-STATUS": "data/mined-gh-auth-status-20261225.json",
+    "MINING-REQUESTY-GH": "data/mined-requesty-gh-20261225.json",
+    "MINING-NPM-MONGODB-MCP": "data/mined-npm-mongodb-mcp-20261225.json",
+    "MINING-NPM-CODERABBIT": "data/mined-npm-coderabbit-20261225.json",
+    "MINING-SELFHOSTED-AI-DASHBOARD": "data/mined-selfhosted-ai-dashboard-20261225.json",
+    "MINING-AI-SDK-GATEWAY": "data/mined-ai-sdk-gateway-20261225.json",
+    "MINING-FDROID-AI-CHAT": "data/mined-fdroid-ai-chat-20261225.json",
+    "MINING-GITHUB-MODELS-DEADEND": "data/mined-github-models-deadend-20261225.json",
+    "MINING-GOOGLE-AISTUDIO-FREE": "data/mined-google-aistudio-free-20261225.json",
+    "MINING-POLLINATIONS-VERIFIED": "data/mined-pollinations-verified-20261225.json",
+    "MINING-AIHORDE-VERIFIED": "data/mined-aihorde-verified-20261225.json",
+    "MINING-FREE-LLM-RESOURCES": "data/mined-free-llm-resources-20261225.json",
+    "MINING-LOCAL-COPILOT-REFS": "data/mined-local-copilot-refs-20261225.json",
+    "MINING-OMNIROUTE-LIVE-TEST": "data/mined-omniroute-live-test-20261225.json",
+    "MINING-FREE-AI-GATEWAY-SELFHOSTED": "data/mined-free-ai-gateway-selfhosted-20261225.json",
+    "MINING-GITHUB-OMNI-NAME": "data/mined-github-omni-name-20261225.json",
+    "MINING-TERMUX-AI-DASHBOARD": "data/mined-termux-ai-dashboard-20261225.json",
+    "MINING-OPENCODE-PLUGIN-FREEAPI": "data/mined-opencode-plugin-freeapi-20261225.json",
+    "MINING-ANDROID-LLM-AGENT": "data/mined-android-llm-agent-20261225.json",
+    "MINING-AWESOME-AI-PROVIDERS": "data/mined-awesome-ai-providers-20261225.json",
+    "MINING-COPILOT-PROXY-FREE": "data/mined-copilot-proxy-free-20261225.json",
+    "MINING-GROQ-ALT-FREE": "data/mined-groq-alt-free-20261225.json",
+    "MINING-CF-WORKER-LLM-PROXY": "data/mined-cf-worker-llm-proxy-20261225.json",
+    "MINING-FREE-OPENAI-NOKEY": "data/mined-free-openai-nokey-20261225.json",
+    "MINING-MOBILE-WEB-TERMINAL-DASH": "data/mined-mobile-web-terminal-dash-20261225.json",
+    "MINING-PY-WEB-FILEMGR": "data/mined-py-web-filemgr-20261225.json",
+    "MINING-NPM-TERMUX-API-MCP": "data/mined-npm-termux-api-mcp-20261225.json",
+    "MINING-SINGLEFILE-LLM-CHATUI": "data/mined-singlefile-llm-chatui-20261225.json",
+    "MINING-PUTER-FREE-AI": "data/mined-puter-free-ai-20261225.json",
+    "MINING-TAILSCALE-TERMUX": "data/mined-tailscale-termux-20261225.json",
+    "MINING-TERMUX-TASKER-PLUGIN": "data/mined-termux-tasker-plugin-20261225.json",
+    "MINING-LOCAL-TERMUX-ADDONS": "data/mined-local-termux-addons-20261225.json",
+    "MINING-TERMUX-SMS-BOT": "data/mined-termux-sms-bot-20261225.json",
+    "MINING-LOCAL-HOME-PROJECTS": "data/mined-local-home-projects-20261225.json",
+    "MINING-OLLAMA-TERMUX-UI": "data/mined-ollama-termux-ui-20261225.json",
+    "MINING-WHISPER-TERMUX-STT": "data/mined-whisper-termux-stt-20261225.json",
+    "MINING-TERMUX-CAMERA-AUTOMATION": "data/mined-termux-camera-automation-20261225.json",
+    "MINING-NPM-OPENAI-PROXY-GATEWAY": "data/mined-npm-openai-proxy-gateway-20261225.json",
+    "MINING-CF-WORKERS-AI-FREE": "data/mined-cf-workers-ai-free-20261225.json",
+    "MINING-GITLAB-TERMUX-AI": "data/mined-gitlab-termux-ai-20261225.json",
+    "MINING-WEBSEARCH-TERMUX-AI-AGENTS": "data/mined-websearch-termux-ai-agents-20261225.json",
+    "MINING-TERMUX-API-SCRIPTS": "data/mined-termux-api-scripts-20261225.json",
+    "MINING-ANDROID-OLLAMA-ASSISTANT": "data/mined-android-ollama-assistant-20261225.json",
+    "MINING-SCRCPY-WEB-ANDROID": "data/mined-scrcpy-web-android-20261225.json",
+    "MINING-FDROID-TERMUX-ADDONS": "data/mined-fdroid-termux-addons-20261225.json",
+    "MINING-TERMUX-API-PYTHON": "data/mined-termux-api-python-20261225.json",
+    "MINING-SOLUTION-REPORT": "data/mined-solution-report-20261225.md",
+    "MINING-TARGETS-REPORT": "data/mined-targets-20261225.md",
+    "MINING-WAKEWORD-ANDROID": "data/mined-wakeword-android-20261225.json",
+    "MINING-OPENCODE-FREE-PROVIDER": "data/mined-opencode-free-provider-20261225.json",
+    "MINING-POCKETPAL-ANDROID": "data/mined-pocketpal-android-20261225.json",
+    "MINING-ANDROID-ACCESSIBILITY-MCP": "data/mined-android-accessibility-mcp-20261225.json",
+    "MINING-TERMUX-BOOT": "data/mined-termux-boot-20261225.json",
+    "MINING-TERMUX-TASKER": "data/mined-termux-tasker-20261225.json",
+    "MINING-TERMUX-LOCAL-AUTOMATION": "data/mined-termux-local-automation-20261225.json",
+    "MINING-ANDROID-SMS-CALL-MCP": "data/mined-android-sms-call-mcp-20261225.json",
+    "MINING-SCRCPY-MCP": "data/mined-scrcpy-mcp-20261225.json",
+    "MINING-LOCAL-BINS": "data/mined-local-bins-20261225.json",
+    "MINING-AGENT-ZERO-TERMUX": "data/mined-agent-zero-termux-20261225.json",
+    "MINING-LLM-ROUTER-LIGHT": "data/mined-llm-router-light-20261225.json",
+    "MINING-TERMUX-SSH-MCP": "data/mined-termux-ssh-mcp-20261225.json",
+    "MINING-MOBILE-WEB-TERMINAL": "data/mined-mobile-web-terminal-20261225.json",
+    "MINING-REMOTE-ACCESS": "data/mined-remote-access-20261225.json",
+    "MINING-AI-AGENT-BROWSER-OBSCURA": "data/mined-ai-agent-browser-obscura-20261226.json",
+    "MINING-AI-AGENT-BROWSER-CDP": "data/mined-ai-agent-browser-cdp-20261226.json",
+    "MINING-ANDROID-WEBVIEW-MCP-20261226": "data/mined-android-webview-mcp-20261226.json",
+    "MINING-BROWSER-LLM-AGENT-AUTOMATION-20261226": "data/mined-browser-llm-agent-automation-20261226.json",
+    "MINING-MCP-ANDROID-PHONE-CONTROL-20261226": "data/mined-mcp-android-phone-control-20261226.json",
+    "MINING-MCP-WEAVIATE-VECTOR-20261226": "data/mined-mcp-weaviate-vector-20261226.json",
+    "MINING-MCP-QDRANT-20261226": "data/mined-mcp-qdrant-20261226.json",
+    "MINING-MCP-QDRANT-MILVUS-VECTOR-20261226": "data/mined-mcp-qdrant-milvus-vector-20261226.json",
+    "MINING-TERMUX-AI-AGENT-SELFHOSTED-20261226": "data/mined-termux-ai-agent-selfhosted-20261226.json",
+    "MINING-MCP-WHATSAPP-20261226": "data/mined-mcp-whatsapp-20261226.json",
+    "MINING-MCP-TELEGRAM-20261226": "data/mined-mcp-telegram-20261226.json",
+    "MINING-MCP-HOME-ASSISTANT-20261226": "data/mined-mcp-home-assistant-20261226.json",
+    "MINING-MCP-GOOGLE-DRIVE-20261226": "data/mined-mcp-google-drive-20261226.json",
+    "MINING-MCP-YOUTUBE-20261226": "data/mined-mcp-youtube-20261226.json",
+    "MINING-MCP-RSS-FEED-20261226": "data/mined-mcp-rss-feed-20261226.json",
+    "MINING-MCP-CRYPTO-BLOCKCHAIN-20261226": "data/mined-mcp-crypto-blockchain-20261226.json",
+    "MINING-MCP-MAPS-LOCATION-20261226": "data/mined-mcp-maps-location-20261226.json",
+    "MINING-MCP-PLAYWRIGHT-AUTOMATION-20261226": "data/mined-mcp-playwright-automation-20261226.json",
+    "MINING-MCP-SQLITE-LOCAL-20261226": "data/mined-mcp-sqlite-local-20261226.json",
+    "MINING-MCP-SQLITE-20261226": "data/mined-mcp-sqlite-20261226.json",
+    "MINING-MCP-JIRA-20261226": "data/mined-mcp-jira-20261226.json",
+    "MINING-MCP-AIRTABLE-20261226": "data/mined-mcp-airtable-20261226.json",
+    "MINING-MCP-CLOUDFLARE-20261226": "data/mined-mcp-cloudflare-20261226.json",
+    "MINING-MCP-VERCEL-DEPLOY-20261226": "data/mined-mcp-vercel-deploy-20261226.json",
+    "MINING-MCP-OFFICIAL-REFERENCE-SERVERS-20261226": "data/mined-mcp-official-reference-servers-20261226.json",
+    "MINING-NPM-MCP-TERMUX-ANDROID-20261226": "data/mined-npm-mcp-termux-android-20261226.json",
+    "MINING-FDROID-AI-ASSISTANT-20261226": "data/mined-fdroid-ai-assistant-20261226.json",
+    "MINING-FDROID-TERMUX-20261226": "data/mined-fdroid-termux-20261226.json",
+    "MINING-TERMUX-AI-CODING-AGENT-20261226": "data/mined-termux-ai-coding-agent-20261226.json",
+    "MINING-MCP-REDDIT-20261226": "data/mined-mcp-reddit-20261226.json",
+    "MINING-MCP-ARXIV-20261226": "data/mined-mcp-arxiv-20261226.json",
+    "MINING-MCP-NOTION-20261226": "data/mined-mcp-notion-20261226.json",
+    "MINING-MCP-TODOIST-TASKS-20261226": "data/mined-mcp-todoist-tasks-20261226.json",
+    "MINING-MCP-SPOTIFY-MUSIC-20261227": "data/mined-mcp-spotify-music-20261227.json",
+    "MINING-MCP-OPENAPI-SWAGGER-20261227": "data/mined-mcp-openapi-swagger-20261227.json",
+    "MINING-MCP-SOCIAL-BLUESKY-MASTODON-20261227": "data/mined-mcp-social-bluesky-mastodon-20261227.json",
+    "MINING-MCP-LINKEDIN-20261227": "data/mined-mcp-linkedin-20261227.json",
+    "MINING-AI_AGGREGATORS_20261225": "data/mined-ai-aggregators-20261225.json",
+    "MINING-AI_PHONE_AGENT_20261225": "data/mined-ai-phone-agent-20261225.json",
+    "MINING-ANDROID_LOGCAT_WEB_20261225": "data/mined-android-logcat-web-20261225.json",
+    "MINING-ANDROID_TERMINAL_DASHBOARD_20261225": "data/mined-android-terminal-dashboard-20261225.json",
+    "MINING-ANDROID_VNC_NOROOT_20261225": "data/mined-android-vnc-noroot-20261225.json",
+    "MINING-CLI_FREE_PROVIDER_20261225": "data/mined-cli-free-provider-20261225.json",
+    "MINING-CLOUDFLARE_AI_GATEWAY_20261225": "data/mined-cloudflare-ai-gateway-20261225.json",
+    "MINING-COPILOT_ALT_FREE_PROXY_20261225": "data/mined-copilot-alt-free-proxy-20261225.json",
+    "MINING-COPILOT_PROXY_OSS_20261225": "data/mined-copilot-proxy-oss-20261225.json",
+    "MINING-DROIDVNC_REMOTE_20261225": "data/mined-droidvnc-remote-20261225.json",
+    "MINING-EMBEDDED_DB_PYTHON_20261225": "data/mined-embedded-db-python-20261225.json",
+    "MINING-FDROID_LLM_20261225": "data/mined-fdroid-llm-20261225.json",
+    "MINING-FREE_IMAGE_AI_20261225": "data/mined-free-image-ai-20261225.json",
+    "MINING-FREE_LLM_SOLUTIONS_20261225": "data/mined-free-llm-solutions-20261225.json",
+    "MINING-FREE_NOCARD_LLM_20261225": "data/mined-free-nocard-llm-20261225.json",
+    "MINING-FREE_OPENROUTER_ALT_20261225": "data/mined-free-openrouter-alt-20261225.json",
+    "MINING-FRP_TERMUX_TUNNEL_20261225": "data/mined-frp-termux-tunnel-20261225.json",
+    "MINING-GATEWAY_TERMUX_FREE_20261225": "data/mined-gateway-termux-free-20261225.json",
+    "MINING-KILO_CLI_20261225": "data/mined-kilo-cli-20261225.json",
+    "MINING-LIGHTWEIGHT_CHATGPT_UI_20261225": "data/mined-lightweight-chatgpt-ui-20261225.json",
+    "MINING-LOCAL_TTS_ANDROID_20261225": "data/mined-local-tts-android-20261225.json",
+    "MINING-MCP_ANDROID_FILEMANAGER_20261225": "data/mined-mcp-android-filemanager-20261225.json",
+    "MINING-MCP_ANDROID_NOTIFY_LISTENER_20261225": "data/mined-mcp-android-notify-listener-20261225.json",
+    "MINING-MCP_CALENDAR_ICAL_EVENTS_20261226": "data/mined-mcp-calendar-ical-events-20261226.json",
+    "MINING-MCP_CALENDAR_SCHEDULE_CRON_20261226": "data/mined-mcp-calendar-schedule-cron-20261226.json",
+    "MINING-MCP_FILE_SYSTEM_STORAGE_20261226": "data/mined-mcp-file-system-storage-20261226.json",
+    "MINING-MCP_IMAGE_VISION_MEDIA_20261226": "data/mined-mcp-image-vision-media-20261226.json",
+    "MINING-MCP_MESSAGING_20261225": "data/mined-mcp-messaging-20261225.json",
+    "MINING-MCP_MONITORING_GRAFANA_20261226": "data/mined-mcp-monitoring-grafana-20261226.json",
+    "MINING-MCP_NOTIFICATION_SLACK_DISCORD_20261226": "data/mined-mcp-notification-slack-discord-20261226.json",
+    "MINING-MCP_PACKAGE_MANAGER_NPM_PYPI_20261226": "data/mined-mcp-package-manager-npm-pypi-20261226.json",
+    "MINING-MCP_SEARCH_ENGINE_TAVILY_BRAVE_20261226": "data/mined-mcp-search-engine-tavily-brave-20261226.json",
+    "MINING-MCP_SENTRY_ERROR_TRACKING_20261226": "data/mined-mcp-sentry-error-tracking-20261226.json",
+    "MINING-MCP_SUPABASE_FIREBASE_BACKEND_20261226": "data/mined-mcp-supabase-firebase-backend-20261226.json",
+    "MINING-MCP_TERMINAL_SHELL_COMMAND_EXECUTION_20261226": "data/mined-mcp-terminal-shell-command-execution-20261226.json",
+    "MINING-MCP_VECTOR_DB_20261226": "data/mined-mcp-vector-db-20261226.json",
+    "MINING-MONGO_LOCAL_ALTS_20261225": "data/mined-mongo-local-alts-20261225.json",
+    "MINING-NANOBOT_PICOCLAW_20261225": "data/mined-nanobot-picoclaw-20261225.json",
+    "MINING-NPM_OSS_LLM_PROVIDER_20261225": "data/mined-npm-oss-llm-provider-20261225.json",
+    "MINING-OPEN_INTERPRETER_TERMUX_20261225": "data/mined-open-interpreter-termux-20261225.json",
+    "MINING-OSS_LLM_INFERENCE_20261225": "data/mined-oss-llm-inference-20261225.json",
+    "MINING-POLLINATIONS_20261225": "data/mined-pollinations-20261225.json",
+    "MINING-PROMPT_COMPRESS_20261225": "data/mined-prompt-compress-20261225.json",
+    "MINING-PROOT_AI_20261225": "data/mined-proot-ai-20261225.json",
+    "MINING-PUTER_FREEAPI_20261225": "data/mined-puter-freeapi-20261225.json",
+    "MINING-REQUESTY_ALTS_20261225": "data/mined-requesty-alts-20261225.json",
+    "MINING-SELFHOSTED_AI_CHAT_MOBILEUI_20261225": "data/mined-selfhosted-ai-chat-mobileui-20261225.json",
+    "MINING-SELFHOSTED_VECTOR_DB_AGENT_MEMORY_20261226": "data/mined-selfhosted-vector-db-agent-memory-20261226.json",
+    "MINING-TERMUX_API_MCP_PY_20261225": "data/mined-termux-api-mcp-py-20261225.json",
+    "MINING-TERMUX_BOOT_STARTUP_20261225": "data/mined-termux-boot-startup-20261225.json",
+    "MINING-TERMUX_BOOT_SVC_20261225": "data/mined-termux-boot-svc-20261225.json",
+    "MINING-TERMUX_FILEMANAGER_WEBUI_20261225": "data/mined-termux-filemanager-webui-20261225.json",
+    "MINING-TERMUX_GUI_XFCE_20261225": "data/mined-termux-gui-xfce-20261225.json",
+    "MINING-TERMUX_LITELLM_NORUST_20261225": "data/mined-termux-litellm-norust-20261225.json",
+    "MINING-TERMUX_LLM_PROXY_NORUST_20261225": "data/mined-termux-llm-proxy-norust-20261225.json",
+    "MINING-TERMUX_NODE_DASHBOARD_20261225": "data/mined-termux-node-dashboard-20261225.json",
+    "MINING-TERMUX_PHONE_MCP_20261225": "data/mined-termux-phone-mcp-20261225.json",
+    "MINING-TERMUX_SERVICE_DAEMON_20261225": "data/mined-termux-service-daemon-20261225.json",
+    "MINING-TERMUX_SERVICES_20261225": "data/mined-termux-services-20261225.json",
+    "MINING-TERMUX_SHORTCUTS_SCRIPTS_20261225": "data/mined-termux-shortcuts-scripts-20261225.json",
+    "MINING-TERMUX_WEB_PANEL_20261225": "data/mined-termux-web-panel-20261225.json",
+    "MINING-TERMUX_WEBDASH_PWA_20261225": "data/mined-termux-webdash-pwa-20261225.json",
+    "MINING-TERMUX_WEBUI_NODE_20261225": "data/mined-termux-webui-node-20261225.json",
+    "MINING-TERMUX_WIDGET_ADDON_20261225": "data/mined-termux-widget-addon-20261225.json",
+    "MINING-TTYD_TERMUX_WEBTERM_20261225": "data/mined-ttyd-termux-webterm-20261225.json",
+    "MINING-TUNNEL_TERMUX_20261225": "data/mined-tunnel-termux-20261225.json",
+    "MINING-VERCEL_AI_GATEWAY_ALTS_20261225": "data/mined-vercel-ai-gateway-alts-20261225.json",
+    "MINING-WEB_TERMINAL_ANDROID_SELFHOSTED_20261225": "data/mined-web-terminal-android-selfhosted-20261225.json",
+    "MINING-CODEBERG_HARVEST_20261227": "data/codeberg_harvest.json",
+    "MINING-INSTAGRAM_MINED_20261225": "data/instagram_mined_20261225.json",
+    "MINING-INSTAGRAM_PROFILE_DRCINTAS_20261227": "data/mined-instagram-profile-drcintas-20261227.json",
+    "MINING-PLAYSTORE_JARVIS_AI_APPS_20261227": "data/mined-playstore-jarvis-ai-apps-20261227.json",
+    "MINING-GITHUB_JARVIS_REMAINING_20261227": "data/mined-github-jarvis-remaining-20261227.json",
+    "MINING-GITHUB_AGENT_TERMUX_REMAINING_20261227": "data/mined-github-agent-termux-remaining-20261227.json",
+    "MINING-SWEEP_GITLAB_RELEVANT_20261227": "data/mined-sweep-gitlab-relevant-20261227.json",
+    "MINING-SWEEP_CODEBERG_GITEE_BITBUCKET_20261227": "data/mined-sweep-codeberg-gitee-bitbucket-20261227.json",
+    "MINING-AWESOME_REPOS_FOUND_20261227": "data/mined-awesome-repos-found-20261227.json",
+    "MINING-GITLAB_HARVEST_HOME_20261227": "data/mined-gitlab-harvest-home-20261227.json",
+    "MINING-GITEA_DISROOT_HARVEST_20261227": "data/mined-gitea-disroot-harvest-20261227.json",
+    "MINING-HOME_JSON_RELEVANT_EXTRACT_20261227": "data/mined-home-json-relevant-extract-20261227.json",
+    "MINING-SITEMAP_KEYWORD_EXTRACT_20261227": "data/mined-sitemap-keyword-extract-20261227.json",
+    "MINING-SWEEP_MASTER_RELEVANT_20261227": "data/mined-sweep-master-relevant-20261227.json",
+    "MINING-RECOVERY_SESSION_URLS_20261227": "data/mined-recovery-session-urls-20261227.json",
+    "MINING-MINE_EVERYTHING_GIT_SOLUTIONS_20261227": "data/mined-mine-everything-git-solutions-20261227.json",
+    "MINING-MINE_EVERYTHING_SOCIAL_20261227": "data/mined-mine-everything-social-20261227.json",
+    "MINING-MINE_EVERYTHING_MOBILE_INVENTORY_20261227": "data/mined-mine-everything-mobile-inventory-20261227.json",
+    "MINING-GIT_SKILLS_TOOLS_TOP_STACK_20261227": "data/mined-git-skills-tools-top-stack-20261227.json",
+    "MINING-GIT_SKILLS_TOOLS_REPOS_RELEVANT_20261227": "data/mined-git-skills-tools-repos-relevant-20261227.json",
+    "MINING-BLOCKED_SOURCE_ALTERNATES_20261227": "data/mined-blocked-source-alternates-20261227.json",
+    "MINING-OPENALTERNATIVE_JARVIS_ALTERNATIVES_20261227": "data/mined-openalternative-jarvis-alternatives-20261227.json",
+    "MINING-NEO4J_GCP_AGENT_ALTERNATE_20261227": "data/mined-neo4j-gcp-agent-alternate-20261227.json",
+    "MINING-ACODE_20261228": "data/mined-acode-20261228.json",
+    "MINING-ACODE_AI_AGENT_20261228": "data/mined-acode_ai_agent-20261228.json",
+    "MINING-ACODE_OPENCODE_20261228": "data/mined-acode_opencode-20261228.json",
+    "MINING-ACODE_ROUTE_20261228": "data/mined-acode_route-20261228.json",
+    "MINING-ANYTHING_LLM_20261228": "data/mined-anything_llm-20261228.json",
+    "MINING-GITHUB_BACKUP_20261228": "data/mined-github-backup-20261228.json",
+    "MINING-JARVIS_APP_FLUTTER_20261228": "data/mined-jarvis_app_flutter-20261228.json",
+    "MINING-JARVIS_BOOT_20261228": "data/mined-jarvis_boot-20261228.json",
+    "MINING-JARVIS_GATEWAY_20261228": "data/mined-jarvis_gateway-20261228.json",
+    "MINING-JARVIS_GATEWAY_NODE_20261228": "data/mined-jarvis_gateway_node-20261228.json",
+    "MINING-JARVIS_MEGA_REPO_20261228": "data/mined-jarvis_mega_repo-20261228.json",
+    "MINING-JARVIS_MONOREPO_20261228": "data/mined-jarvis_monorepo-20261228.json",
+    "MINING-JARVIS_PLUGINS_20261228": "data/mined-jarvis_plugins-20261228.json",
+    "MINING-JARVIS_ROADMAP_20261228": "data/mined-jarvis_roadmap-20261228.json",
+    "MINING-JARVIS_SCRIPTS_20261228": "data/mined-jarvis_scripts-20261228.json",
+    "MINING-JARVIS_UNIFIED_20261228": "data/mined-jarvis_unified-20261228.json",
+    "MINING-LLAMA_CPP_CONFIG_20261228": "data/mined-llama_cpp_config-20261228.json",
+    "MINING-MY_AUTOMATOR_20261228": "data/mined-my_automator-20261228.json",
+    "MINING-NAS_EXTRA_20261228": "data/mined-nas_extra-20261228.json",
+    "MINING-NAS_GET_20261228": "data/mined-nas_get-20261228.json",
+    "MINING-NAS_HARNESS_20261228": "data/mined-nas_harness-20261228.json",
+    "MINING-NAS_LAPIS_20261228": "data/mined-nas_lapis-20261228.json",
+    "MINING-NAS_ROUTE_20261228": "data/mined-nas_route-20261228.json",
+    "MINING-NAS_SCRAPLING_20261228": "data/mined-nas_scrapling-20261228.json",
+    "MINING-NAS_SKILLZ_20261228": "data/mined-nas_skillz-20261228.json",
+    "MINING-OMNIROUTE_20261228": "data/mined-omniroute-20261228.json",
+    "MINING-OMNIROUTE_CONFIG_20261228": "data/mined-omniroute_config-20261228.json",
+    "MINING-POCKETSTRIKE_AI_20261228": "data/mined-pocketstrike_ai-20261228.json",
+    "MINING-PROJECT_GENESIS_20261228": "data/mined-project_genesis-20261228.json",
+    "MINING-PROJECT_NAS_20261228": "data/mined-project_nas-20261228.json",
 }
 
 
@@ -523,8 +1016,15 @@ def read_doc(name):
     if not fn:
         raise ValueError("unknown doc")
     p = os.path.join(HERE, fn)
+    size = os.path.getsize(p)
     with open(p, encoding="utf-8", errors="replace") as fh:
-        return {"ok": True, "name": key, "content": fh.read(MAX_FILE)}
+        content = fh.read(MAX_FILE)
+    truncated = size > len(content.encode("utf-8", errors="replace"))
+    out = {"ok": True, "name": key, "content": content, "bytes": size}
+    if truncated:
+        out["truncated"] = True
+        out["note"] = f"content capped at {MAX_FILE} chars; use /api/mining/summary or registry for full view"
+    return out
 
 
 def read_skill(name):
@@ -625,9 +1125,127 @@ def provider_catalog():
         return {"ok": False, "error": str(exc)[:160], "providers": []}
 
 
+def mining_sources_payload():
+    """List all MINING-* docs with file existence and item counts."""
+    out = {"ok": True, "sources": []}
+    for k in sorted(x for x in DOCS_ALLOWED if x.startswith("MINING-")):
+        pth = os.path.join(HERE, DOCS_ALLOWED[k])
+        item = {"name": k, "file": DOCS_ALLOWED[k], "exists": os.path.exists(pth)}
+        if item["exists"]:
+            try:
+                item["bytes"] = os.path.getsize(pth)
+                if pth.endswith(".json"):
+                    with open(pth, encoding="utf-8", errors="replace") as fh:
+                        d = json.load(fh)
+                    if isinstance(d, dict):
+                        item["count"] = d.get("count") or len(d.get("items") or d.get("entries") or d.get("results") or [])
+                    elif isinstance(d, list):
+                        item["count"] = len(d)
+            except Exception:
+                pass
+        out["sources"].append(item)
+    out["total"] = len(out["sources"])
+    return out
+
+
+def provider_status_payload():
+    """Local provider/CLI status (no secrets)."""
+    import shutil, subprocess
+    status={'ok':True,'generated':time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())}
+    # omniroute
+    try:
+        req=urllib.request.Request('http://127.0.0.1:20128/api/health', headers={'User-Agent':'jarvis/1.0'})
+        with urllib.request.urlopen(req, timeout=3) as r:
+            status['omniroute']=json.loads(r.read().decode('utf-8',errors='replace'))
+    except Exception as e:
+        status['omniroute']={'ok':False,'error':str(e)[:120]}
+    # ollama
+    status['ollama_installed']=bool(shutil.which('ollama'))
+    try:
+        r=subprocess.run(['ollama','list'], capture_output=True, text=True, timeout=5)
+        lines=[l for l in (r.stdout or '').splitlines() if l.strip()]
+        status['ollama_models'] = max(0, len(lines)-1) if lines else 0
+    except Exception as e:
+        status['ollama_models_error']=str(e)[:120]
+    # opencode
+    try:
+        r=subprocess.run(['opencode','--version'], capture_output=True, text=True, timeout=5)
+        status['opencode_version']=(r.stdout or r.stderr or '').strip()[:80]
+    except Exception as e:
+        status['opencode_version_error']=str(e)[:120]
+    # cli agents present
+    bins=['aider','codex','goose','pi','cline','crush','droid-proot','cursor-agent-proot','gemini','claude']
+    status['cli_agents']={b: bool(shutil.which(b)) for b in bins}
+    return status
+
+
+def mining_targets_payload():
+    """Curated view for named targets: omniroute/freeapi/apinex/requesty/mongodb/coderabbit/deepai."""
+    report_path = os.path.join(HERE, DOCS_ALLOWED.get("MINING-TARGETS-REPORT",""))
+    refs_path = os.path.join(HERE, DOCS_ALLOWED.get("MINING-LOCAL-PROVIDER-REFS",""))
+    report = ""
+    if os.path.exists(report_path):
+        try:
+            with open(report_path, encoding='utf-8', errors='replace') as fh:
+                report = fh.read()
+        except Exception:
+            report = ""
+    refs = {}
+    if os.path.exists(refs_path):
+        try:
+            with open(refs_path, encoding='utf-8', errors='replace') as fh:
+                refs = json.load(fh)
+        except Exception:
+            refs = {}
+    keys = ["omniroute","freeapi","apinex","requesty","mongodb","coderabbit","deepai"]
+    sources = []
+    for k in sorted(x for x in DOCS_ALLOWED if x.startswith("MINING-")):
+        kl=k.lower()
+        if any(t in kl for t in keys) or "target" in kl or "provider-ref" in kl:
+            sources.append(k)
+    return {"ok": True, "targets": keys, "sources": sources, "local_refs": refs, "report_chars": len(report), "report_preview": report[:4000]}
+
+
+def mining_summary_payload(limit=30):
+    """Aggregate top actionable items across MINING-* JSON artifacts."""
+    items=[]
+    for k in sorted(x for x in DOCS_ALLOWED if x.startswith("MINING-")):
+        pth = os.path.join(HERE, DOCS_ALLOWED[k])
+        if not os.path.exists(pth) or not pth.endswith('.json'):
+            continue
+        try:
+            with open(pth, encoding='utf-8', errors='replace') as fh:
+                d=json.load(fh)
+        except Exception:
+            continue
+        rows = d.get('items') if isinstance(d, dict) else (d if isinstance(d, list) else [])
+        for it in rows or []:
+            if not isinstance(it, dict):
+                continue
+            name = it.get('repo') or it.get('name') or it.get('full_name') or it.get('title')
+            url = it.get('url') or it.get('html_url') or it.get('link')
+            stars = it.get('stars') or it.get('stargazers_count') or 0
+            desc = (it.get('desc') or it.get('description') or '')[:140]
+            if not name and not url:
+                continue
+            try:
+                stars = int(stars)
+            except Exception:
+                stars = 0
+            items.append({'source':k,'name':name,'url':url,'stars':stars,'desc':desc})
+    # dedupe by name/url
+    seen=set(); uniq=[]
+    for it in sorted(items, key=lambda x:(-x.get('stars',0), (x.get('name') or ''))):
+        key=(it.get('url') or it.get('name') or '').lower()
+        if not key or key in seen: continue
+        seen.add(key); uniq.append(it)
+    return {'ok':True,'total_scanned':len(items),'unique':len(uniq),'top':uniq[:max(1,min(int(limit),100))]}
+
+
 def mining_payload():
     """Mining artifacts: report list (served as docs) + sweep-registry summary."""
-    out = {"ok": True, "reports": sorted(k for k in DOCS_ALLOWED if k.startswith("MINING-"))}
+    reports = sorted(k for k in DOCS_ALLOWED if k.startswith("MINING-"))
+    out = {"ok": True, "reports": reports, "sources_total": len(reports)}
     try:
         with open(SWEEP_REGISTRY, encoding="utf-8", errors="replace") as fh:
             reg = json.load(fh)
@@ -642,6 +1260,69 @@ def mining_payload():
         }
     except Exception as exc:  # noqa: BLE001
         out["registry"] = {"error": str(exc)[:160]}
+    # termux-mcp mining artifact
+    try:
+        pth = os.path.join(HERE, "data", "mined-termux-mcp-20261225.json")
+        with open(pth, encoding="utf-8", errors="replace") as fh:
+            tm = json.load(fh)
+        out["termux_mcp"] = {"count": tm.get("count"), "generated": tm.get("generated"), "top": (tm.get("items") or [])[:5]}
+    except Exception as exc:  # noqa: BLE001
+        out["termux_mcp"] = {"error": str(exc)[:160]}
+    # git-skills-tools-research index (external workspace)
+    try:
+        idx = os.path.expanduser("~/git-skills-tools-research/github_skills_tools_repos.json")
+        if os.path.exists(idx):
+            with open(idx, encoding="utf-8", errors="replace") as fh:
+                gi = json.load(fh)
+            if isinstance(gi, list):
+                out["git_skills_index"] = {"count": len(gi), "path": idx}
+            elif isinstance(gi, dict):
+                # try common shapes
+                n = gi.get("count") or len(gi.get("repos") or gi.get("items") or [])
+                out["git_skills_index"] = {"count": n, "path": idx}
+        else:
+            out["git_skills_index"] = {"count": 0, "path": idx}
+    except Exception as exc:  # noqa: BLE001
+        out["git_skills_index"] = {"error": str(exc)[:160]}
+    # fdroid mining
+    try:
+        pth = os.path.join(HERE, "data", "mined-fdroid-20261225.json")
+        with open(pth, encoding="utf-8", errors="replace") as fh:
+            fd = json.load(fh)
+        if isinstance(fd, dict):
+            out["fdroid"] = {k: len(v) for k, v in fd.items() if isinstance(v, list)}
+    except Exception as exc:  # noqa: BLE001
+        out["fdroid"] = {"error": str(exc)[:160]}
+    return out
+
+
+MCP_REGISTRY_PATHS = [
+    "/data/data/com.termux/files/usr/tmp/opencode/mcp_registry_20261225.json",
+    "/data/data/com.termux/files/home/agent-deck/data/mcp_registry.json",
+]
+
+
+def mcp_payload():
+    """MCP servers: curated list from the official MCP registry (local cache)."""
+    out = {"ok": True, "servers": [], "count": 0, "source": None}
+    for cand in MCP_REGISTRY_PATHS:
+        if os.path.exists(cand):
+            try:
+                with open(cand, encoding="utf-8", errors="replace") as fh:
+                    reg = json.load(fh)
+                srvs = reg.get("servers", []) if isinstance(reg, dict) else reg
+                names = []
+                for s in srvs:
+                    info = s.get("server", {}) if isinstance(s, dict) else {}
+                    name = info.get("name") or (s.get("name") if isinstance(s, dict) else None)
+                    if name:
+                        names.append(name)
+                out["servers"] = sorted(set(names))[:500]
+                out["count"] = len(set(names))
+                out["source"] = cand
+                break
+            except Exception as exc:  # noqa: BLE001
+                out["error"] = str(exc)[:160]
     return out
 
 
@@ -725,7 +1406,7 @@ def companion_ask(question, model=""):
             knowledge = "\n".join(f"- {k['about']}: {k['answer']}" for k in companion.APP_KNOWLEDGE if k.get("about"))
         except Exception:  # noqa: BLE001
             knowledge = ""
-    system = ("You are the Deck Companion inside Agent Deck, a local agent control plane on an Android phone. "
+    system = ("You are the Deck Companion inside JARVIS, a local agent control plane on an Android phone. "
               "Answer briefly and concretely. Be direct: challenge weak assumptions instead of agreeing, "
               "and keep facts, assumptions and guesses apart. You know the app:\n" + knowledge[:6000])
     res = chat({"messages": [{"role": "system", "content": system},
@@ -761,7 +1442,7 @@ def companion_plan():
         try:
             if selfheal.update_check().get("update_available"):
                 actions.append({"id": "update", "title": "Apply the pending update",
-                                "detail": "A newer agent-deck bundle is in the workspace.",
+                                "detail": "A newer jarvis bundle is in the workspace.",
                                 "action": "selfupdate"})
         except Exception:  # noqa: BLE001, S110
             pass
@@ -1493,13 +2174,17 @@ def chat(payload, persist=True):
             r = http_json(base + "/chat/completions",
                           {"model": mid, "messages": messages, "max_tokens": max_tokens},
                           timeout=180, headers=({"Authorization": "Bearer " + key} if key else {}))
-            res = {"ok": True, "via": model.split("/")[0], "model": mid,
-                   "text": (r.get("choices") or [{}])[0].get("message", {}).get("content", "")}
+            text = content_text((r.get("choices") or [{}])[0].get("message", {}).get("content", ""))
+            if not str(text).strip():
+                raise RuntimeError("empty model response")
+            res = {"ok": True, "via": model.split("/")[0], "model": mid, "text": text}
         else:
             r = http_json(OMNI + "/v1/chat/completions",
                           {"model": model, "messages": messages, "max_tokens": max_tokens}, timeout=180)
-            res = {"ok": True, "via": "omniroute", "model": r.get("model", model),
-                   "text": (r.get("choices") or [{}])[0].get("message", {}).get("content", "")}
+            text = content_text((r.get("choices") or [{}])[0].get("message", {}).get("content", ""))
+            if not str(text).strip():
+                raise RuntimeError("empty model response")
+            res = {"ok": True, "via": "omniroute", "model": r.get("model", model), "text": text}
     except Exception as exc:  # noqa: BLE001 - fall through to local
         errors.append("cloud: " + str(exc)[:180])
     if res is None:
@@ -1510,9 +2195,12 @@ def chat(payload, persist=True):
             try:
                 r = http_json(OMNI + "/v1/chat/completions",
                               {"model": fb, "messages": messages, "max_tokens": max_tokens}, timeout=45)
+                text = content_text((r.get("choices") or [{}])[0].get("message", {}).get("content", ""))
+                if not str(text).strip():
+                    raise RuntimeError("empty model response")
                 cb_record(fam, True)
                 res = {"ok": True, "via": fam, "model": fb,
-                       "text": (r.get("choices") or [{}])[0].get("message", {}).get("content", ""),
+                       "text": text,
                        "fallback_chain": errors + [fb]}
                 break
             except Exception as exc:  # noqa: BLE001
@@ -1523,8 +2211,11 @@ def chat(payload, persist=True):
             r = http_json(OLLAMA + "/api/chat",
                           {"model": local_model, "messages": messages, "stream": False,
                            "options": {"num_predict": max_tokens}}, timeout=300)
+            text = content_text((r.get("message") or {}).get("content", ""))
+            if not str(text).strip():
+                raise RuntimeError("empty model response")
             res = {"ok": True, "via": "ollama", "model": local_model,
-                   "text": (r.get("message") or {}).get("content", ""),
+                   "text": text,
                    "fallback_reason": errors[0] if errors else "",
                    "fallback_chain": errors}
         except Exception as exc:  # noqa: BLE001
@@ -1636,8 +2327,11 @@ def run_tools(text, root=WORKSPACE, approve=False):
             if name == "list_files":
                 out = sorted(os.listdir(p))[:100]
             elif name == "read_file":
-                with open(p, encoding="utf-8", errors="replace") as fh:
-                    out = fh.read(4000)
+                if not is_text_file(p):
+                    out = "ERR binary file (refusing to read)"
+                else:
+                    with open(p, encoding="utf-8", errors="replace") as fh:
+                        out = fh.read(4000)
             elif name == "write_file":
                 content = str(spec.get("content", ""))[:MAX_FILE]
                 if os.path.dirname(p):
@@ -1649,6 +2343,8 @@ def run_tools(text, root=WORKSPACE, approve=False):
                 pat = str(spec.get("pattern") or "")
                 if not pat:
                     out = "ERR pattern required"
+                elif len(pat) > 200:
+                    out = "ERR pattern too long"
                 else:
                     rx = re.compile(pat, re.IGNORECASE)
                     hits = []
@@ -1682,7 +2378,7 @@ def run_tools(text, root=WORKSPACE, approve=False):
 
 
 AGENT_SYSTEM = (
-    "You are Agent Deck, running on an Android phone. You can inspect and edit files "
+    "You are JARVIS, running on an Android phone. You can inspect and edit files "
     "inside the workspace with tools. To call a tool, emit a fenced block exactly like:\n"
     '```tool\n{"name": "list_files", "path": "."}\n```\n'
     "Tools: list_files(path), read_file(path), write_file(path, content), search_files(path, pattern). "
@@ -1814,7 +2510,8 @@ HOSTS_FILE = os.path.join(HERE, "data", "hosts.json")
 
 def load_hosts():
     try:
-        return json.load(open(HOSTS_FILE))
+        with open(HOSTS_FILE) as fh:
+            return json.load(fh)
     except (OSError, ValueError):
         return []
 
@@ -2175,12 +2872,19 @@ def maybe_gzip(raw, ctype, accept=""):
 
 
 class Handler(BaseHTTPRequestHandler):
-    server_version = "AgentDeck/0.4.212"
+    server_version = "JARVIS/0.5.0"
     protocol_version = "HTTP/1.1"   # keep-alive: reuse the connection on mobile
     timeout = 60                   # idle keep-alive connections close after 60 s
 
     def log_message(self, *args):
         pass
+
+    def handle(self):
+        try:
+            super().handle()
+        except (BrokenPipeError, ConnectionResetError, TimeoutError):
+            # Benign client disconnect/idle-timeout; avoid noisy traceback.
+            self.close_connection = True
 
     def _send(self, code, body, ctype="application/json"):
         raw = body if isinstance(body, bytes) else json.dumps(body).encode()
@@ -2192,8 +2896,14 @@ class Handler(BaseHTTPRequestHandler):
             self.send_header("Vary", "Accept-Encoding")
         self.send_header("Content-Length", str(len(raw)))
         self.send_header("Cache-Control", "no-store")
+        self.send_header("X-Content-Type-Options", "nosniff")
+        self.send_header("Referrer-Policy", "no-referrer")
         self.end_headers()
-        self.wfile.write(raw)
+        try:
+            self.wfile.write(raw)
+            self.wfile.flush()
+        except (BrokenPipeError, ConnectionResetError):
+            return
 
     def _sse(self, obj):
         self.wfile.write(b"data: " + json.dumps(obj).encode() + b"\n\n")
@@ -2206,6 +2916,8 @@ class Handler(BaseHTTPRequestHandler):
         self.send_header("Content-Type", "text/event-stream")
         self.send_header("Cache-Control", "no-store")
         self.send_header("X-Accel-Buffering", "no")
+        self.send_header("X-Content-Type-Options", "nosniff")
+        self.send_header("Referrer-Policy", "no-referrer")
         self.end_headers()
         self.close_connection = True
         try:
@@ -2259,6 +2971,8 @@ class Handler(BaseHTTPRequestHandler):
         self.send_response(200)
         self.send_header("Content-Type", "text/event-stream")
         self.send_header("Cache-Control", "no-store")
+        self.send_header("X-Content-Type-Options", "nosniff")
+        self.send_header("Referrer-Policy", "no-referrer")
         self.end_headers()
         self.close_connection = True  # SSE streams are one-shot
         sent = max(int(offset or 0), 0)
@@ -2413,6 +3127,8 @@ class Handler(BaseHTTPRequestHandler):
         self.send_response(200)
         self.send_header("Content-Type", "text/event-stream")
         self.send_header("Cache-Control", "no-store")
+        self.send_header("X-Content-Type-Options", "nosniff")
+        self.send_header("Referrer-Policy", "no-referrer")
         self.end_headers()
         self.close_connection = True  # SSE streams are one-shot
         err = ""
@@ -2570,9 +3286,9 @@ def register_endpoint(port, host="127.0.0.1", path=None):
 
 
 def main():
-    ap = argparse.ArgumentParser(description="Agent Deck local server")
+    ap = argparse.ArgumentParser(description="JARVIS local server")
     ap.add_argument("--port", type=int, default=8099)
-    ap.add_argument("--host", default="127.0.0.1", help="use 0.0.0.0 to expose on the LAN")
+    ap.add_argument("--host", default=os.environ.get("AGENT_DECK_HOST","127.0.0.1"), help="use 0.0.0.0 to expose on the LAN (or set AGENT_DECK_HOST)")
     ap.add_argument("--token", default="", help="require this token for /api requests (recommended with --host 0.0.0.0)")
     args = ap.parse_args()
     load_env_files()
@@ -2601,7 +3317,7 @@ def main():
             signal.signal(sig, _graceful)
         except (ValueError, OSError):
             pass
-    print(f"Agent Deck on http://{args.host}:{args.port}  (omniroute={OMNI}, ollama={OLLAMA}, workspace={WORKSPACE})")
+    print(f"JARVIS on http://{args.host}:{args.port}  (omniroute={OMNI}, ollama={OLLAMA}, workspace={WORKSPACE})")
     srv.serve_forever()
 
 

@@ -1,0 +1,21 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server notion confluence",
+  "count": 2,
+  "items": [
+    {
+      "repo": "aligndottech/align-cli",
+      "stars": 39,
+      "desc": "Your AI agents know the code. They don't know the company. Free, local CLI and MCP server that imports your team's decisions from Jira, Confluence, Linear, Noti",
+      "url": "https://github.com/aligndottech/align-cli",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "Faewon/itba-agent-skills",
+      "stars": 1,
+      "desc": "Zero-dependency 31-skill (124 EN/VI/ZH/JA) BABOK v3 + Enterprise ITBA Agent Skills suite, NPX installer, unified CLI, 8-tool local MCP server, Quality Scorecard",
+      "url": "https://github.com/Faewon/itba-agent-skills",
+      "updated": "2026-12-03"
+    }
+  ]
+}

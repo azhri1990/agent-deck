@@ -1,0 +1,67 @@
+{
+  "generated": "2026-12-25",
+  "query": "termux api mcp",
+  "count": 10,
+  "items": [
+    {
+      "name": "@modelcontextprotocol/inspector",
+      "version": "2.20.0",
+      "desc": "The Model Context Protocol Inspector",
+      "url": "https://www.npmjs.com/package/@modelcontextprotocol/inspector"
+    },
+    {
+      "name": "@dev-zero/mcp-agent",
+      "version": "0.0.169",
+      "desc": "Standalone Zero Agent for the Zero_SERVER MCP gateway",
+      "url": "https://www.npmjs.com/package/@dev-zero/mcp-agent"
+    },
+    {
+      "name": "@modelcontextprotocol/sdk",
+      "version": "1.32.3",
+      "desc": "Model Context Protocol implementation for TypeScript",
+      "url": "https://www.npmjs.com/package/@modelcontextprotocol/sdk"
+    },
+    {
+      "name": "@fitchmultz/pi-mcp-adapter",
+      "version": "9.0.33",
+      "desc": "Token-efficient MCP adapter for the Pi coding agent",
+      "url": "https://www.npmjs.com/package/@fitchmultz/pi-mcp-adapter"
+    },
+    {
+      "name": "@modelcontextprotocol/client",
+      "version": "2.6.0",
+      "desc": "Model Context Protocol implementation for TypeScript - Client package",
+      "url": "https://www.npmjs.com/package/@modelcontextprotocol/client"
+    },
+    {
+      "name": "aliyun-codex-bridge",
+      "version": "0.1.2",
+      "desc": "Local proxy that translates OpenAI Responses API format to Coding Plan Dashscope Chat Completions format for Codex",
+      "url": "https://www.npmjs.com/package/aliyun-codex-bridge"
+    },
+    {
+      "name": "agent-install",
+      "version": "0.0.8",
+      "desc": "Install SKILL.md files, MCP servers, and AGENTS.md guidance for any coding agent. Ships both a Node API and a CLI.",
+      "url": "https://www.npmjs.com/package/agent-install"
+    },
+    {
+      "name": "@modelcontextprotocol/server",
+      "version": "2.6.0",
+      "desc": "Model Context Protocol implementation for TypeScript - Server package",
+      "url": "https://www.npmjs.com/package/@modelcontextprotocol/server"
+    },
+    {
+      "name": "@modelcontextprotocol/ext-apps",
+      "version": "2.2.0",
+      "desc": "MCP Apps SDK — Enable MCP servers to display interactive user interfaces in conversational clients.",
+      "url": "https://www.npmjs.com/package/@modelcontextprotocol/ext-apps"
+    },
+    {
+      "name": "claude-code-termux",
+      "version": "1.0.191",
+      "desc": "Claude Code CLI with Termux/Android compatibility fixes - a wrapper that patches issues with Sharp, ripgrep, and path resolution on ARM64 An",
+      "url": "https://www.npmjs.com/package/claude-code-termux"
+    }
+  ]
+}

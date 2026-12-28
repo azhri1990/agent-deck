@@ -1,0 +1,49 @@
+{
+  "generated": "2026-12-25",
+  "query": "cloudflare worker llm proxy free",
+  "count": 6,
+  "items": [
+    {
+      "repo": "flawsom/Gemini-api",
+      "stars": 3,
+      "desc": "Free, self-hosted OpenAI-compatible API for Google Gemini web chat. Local server + browser extension + Cloudflare Worker, zero API key requi",
+      "url": "https://github.com/flawsom/Gemini-api",
+      "updated": "2026-12-10"
+    },
+    {
+      "repo": "ice-wocker/iceProxy",
+      "stars": 2,
+      "desc": "OpenAI-compatible API for 20 free AI models across 7 providers (Pollinations, Qwen, Gemini, GLM, Cerebras, Groq, OpenRouter) - Cloudflare Wo",
+      "url": "https://github.com/ice-wocker/iceProxy",
+      "updated": "2026-10-04"
+    },
+    {
+      "repo": "KhiryMcCurn/open-proxy",
+      "stars": 1,
+      "desc": "Cloudflare Worker gateway to free public APIs — stocks, sports, crypto, prediction markets, weather, news. LLM-ready with /tools manifest.",
+      "url": "https://github.com/KhiryMcCurn/open-proxy",
+      "updated": "2026-08-24"
+    },
+    {
+      "repo": "7a6163/free-ai-relay-worker",
+      "stars": 0,
+      "desc": "Cloudflare Worker that exposes free.ai as an OpenAI-compatible API",
+      "url": "https://github.com/7a6163/free-ai-relay-worker",
+      "updated": "2026-11-10"
+    },
+    {
+      "repo": "biswajit-halder/llm-gateway-api",
+      "stars": 0,
+      "desc": "Free-model LLM proxy on Cloudflare Workers: hashed API keys, durable rate limits, exact + semantic caching, and automatic model fallback.",
+      "url": "https://github.com/biswajit-halder/llm-gateway-api",
+      "updated": "2026-11-22"
+    },
+    {
+      "repo": "indicaindependent/vibemaestro-model-gateway",
+      "stars": 0,
+      "desc": "Per-user spend-capped LLM chat-completions proxy with tiered model routing and a free-tier fallback — a Cloudflare Worker reference from the",
+      "url": "https://github.com/indicaindependent/vibemaestro-model-gateway",
+      "updated": "2026-11-11"
+    }
+  ]
+}

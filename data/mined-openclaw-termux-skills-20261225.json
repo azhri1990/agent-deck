@@ -1,0 +1,49 @@
+{
+  "generated": "2026-12-25",
+  "query": "openclaw termux skills android",
+  "count": 6,
+  "items": [
+    {
+      "repo": "Mohd-Mursaleen/android-automation-agent",
+      "stars": 28,
+      "desc": "Termux friendly Android Automation skill for you Openclaw ",
+      "url": "https://github.com/Mohd-Mursaleen/android-automation-agent",
+      "updated": "2026-12-19"
+    },
+    {
+      "repo": "famclaw/famclaw",
+      "stars": 8,
+      "desc": "Self-hosted family AI gateway with parental controls. Runs on Linux, macOS, and Android (Termux) — Raspberry Pi, mini PC, old laptop, homela",
+      "url": "https://github.com/famclaw/famclaw",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "manmonthW/termux-openclaw-android",
+      "stars": 3,
+      "desc": "Claude Code skill: Install Termux + OpenClaw on Android & connect WhatsApp (with China GFW bypass)",
+      "url": "https://github.com/manmonthW/termux-openclaw-android",
+      "updated": "2026-06-12"
+    },
+    {
+      "repo": "Anatt562/pi-agent-android",
+      "stars": 2,
+      "desc": "Run the PI Coding Agent CLI on Android devices using Termux and a proot Ubuntu environment.",
+      "url": "https://github.com/Anatt562/pi-agent-android",
+      "updated": "2026-10-14"
+    },
+    {
+      "repo": "547895019/termux-tts-skill",
+      "stars": 1,
+      "desc": "OpenClaw skill for text-to-speech using Android TTS engine via Termux",
+      "url": "https://github.com/547895019/termux-tts-skill",
+      "updated": "2026-03-14"
+    },
+    {
+      "repo": "database-zuma/openclaw-mobile-skills",
+      "stars": 0,
+      "desc": "Portable OpenClaw skills for Android/Termux - extracted from Iris capabilities",
+      "url": "https://github.com/database-zuma/openclaw-mobile-skills",
+      "updated": "2026-03-15"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "generated": "2026-12-25",
+  "count": 4,
+  "items": [
+    {
+      "repo": "GuruProduction/GURUbyUnusLumen",
+      "stars": 27,
+      "desc": "GURU is an open-source Android AI agent framework that gives artificial intelligence the ability to interact with the physical and digital w",
+      "url": "https://github.com/GuruProduction/GURUbyUnusLumen",
+      "updated": "2026-12-11"
+    },
+    {
+      "repo": "SYNTHTECHLABS/synth-tasker-bridge",
+      "stars": 0,
+      "desc": "Open-source bridge between Tasker, Android broadcasts and local Termux services: allowlisted broadcasts, a Tasker import folder and boot hoo",
+      "url": "https://github.com/SYNTHTECHLABS/synth-tasker-bridge",
+      "updated": "2026-12-19"
+    },
+    {
+      "repo": "SYNTHTECHLABS/synth-tasker-gen",
+      "stars": 0,
+      "desc": "Open-source tool that uses your own Gemini CLI (read-only) to generate Tasker tasks from a description, lets you review them and saves a .ts",
+      "url": "https://github.com/SYNTHTECHLABS/synth-tasker-gen",
+      "updated": "2026-12-19"
+    },
+    {
+      "repo": "SYNTHTECHLABS/synth-claude-bridge",
+      "stars": 0,
+      "desc": "Open-source link between Tasker and Claude Code on Android: allowlisted broadcasts to the phone, an inbox folder from the phone, and ready-t",
+      "url": "https://github.com/SYNTHTECHLABS/synth-claude-bridge",
+      "updated": "2026-12-19"
+    }
+  ]
+}

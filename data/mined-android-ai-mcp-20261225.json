@@ -1,0 +1,62 @@
+{
+  "generated": "2026-12-25",
+  "count": 8,
+  "items": [
+    {
+      "repo": "droidrun/mobilerun",
+      "stars": 10485,
+      "desc": "Open-source mobile automation framework for Android and iOS. Use Python, the CLI, or MCP to control local devices and emulators or automate ",
+      "url": "https://github.com/droidrun/mobilerun",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "GHSaiMo/antigravity-mobile",
+      "stars": 312,
+      "desc": "Multigravity — Open-source (MIT) native iOS & Android mobile companion for Google Antigravity AI Agent. Dynamic Island, APNs approvals, 5h/7",
+      "url": "https://github.com/GHSaiMo/antigravity-mobile",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "seira-bot/seira",
+      "stars": 125,
+      "desc": "Your own team of AI agents in one chat app. Run Claude Code, Codex, Gemini, Cursor, Copilot, and 25+ more engines as bots, with approvals. L",
+      "url": "https://github.com/seira-bot/seira",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "aether-aiagent/aether",
+      "stars": 67,
+      "desc": "Aether — open-source AI agent for Android (Kotlin, Jetpack Compose). Local LLM chat app with bash, file and MCP tools, subagents, offline Al",
+      "url": "https://github.com/aether-aiagent/aether",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "adirh3/Lumi",
+      "stars": 42,
+      "desc": "The open-source agent for your desktop. Works with the AI you already have: GitHub Copilot, ChatGPT, API keys or local models. Native on Win",
+      "url": "https://github.com/adirh3/Lumi",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "thekaifansari01/Jarvis-OS-Agent",
+      "stars": 20,
+      "desc": "Open-source autonomous AI OS agent for Windows. Voice-native, MCP-ready, 5-tier local memory + hybrid RAG, live mid-run correction & Android",
+      "url": "https://github.com/thekaifansari01/Jarvis-OS-Agent",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "Wayne1145/yachiyo-claw",
+      "stars": 17,
+      "desc": "Open-source Android AI chat, on-device agent, local models, Live2D, Skills, MCP, and Vibe Coding",
+      "url": "https://github.com/Wayne1145/yachiyo-claw",
+      "updated": "2026-12-21"
+    },
+    {
+      "repo": "damienmiheev/rusttv",
+      "stars": 16,
+      "desc": "Open-source, rootless toolkit for stock Android TVs: a fast Rust + Slint launcher, a safe ADB-based optimizer, and CLI/MCP tools for humans ",
+      "url": "https://github.com/damienmiheev/rusttv",
+      "updated": "2026-12-24"
+    }
+  ]
+}

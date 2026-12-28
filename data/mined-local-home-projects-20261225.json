@@ -1,0 +1,90 @@
+{
+  "generated": "2026-12-25",
+  "source": "local-home-project-scan",
+  "count": 11,
+  "items": [
+    {
+      "name": "agent-deck",
+      "type": "dir",
+      "markers": [
+        "server.py",
+        "README.md"
+      ]
+    },
+    {
+      "name": "aider-chat-termux-wheels",
+      "type": "dir",
+      "markers": [
+        "README.md"
+      ]
+    },
+    {
+      "name": "cctv-app",
+      "type": "dir",
+      "markers": [
+        "README.md"
+      ]
+    },
+    {
+      "name": "ghost-tsushima-mobile",
+      "type": "dir",
+      "markers": [
+        "AndroidManifest.xml",
+        "README.md",
+        "build.sh"
+      ]
+    },
+    {
+      "name": "git-skills-tools-research",
+      "type": "dir",
+      "markers": [
+        "README.md"
+      ]
+    },
+    {
+      "name": "gods-eye-android",
+      "type": "dir",
+      "markers": [
+        "README.md"
+      ]
+    },
+    {
+      "name": "my-melty",
+      "type": "dir",
+      "markers": [
+        "package.json",
+        "README.md"
+      ]
+    },
+    {
+      "name": "own-coderabbit",
+      "type": "dir",
+      "markers": [
+        "README.md"
+      ]
+    },
+    {
+      "name": "streamhub",
+      "type": "dir",
+      "markers": [
+        "AndroidManifest.xml",
+        "README.md",
+        "build.sh"
+      ]
+    },
+    {
+      "name": "streamhub-next",
+      "type": "dir",
+      "markers": [
+        "README.md"
+      ]
+    },
+    {
+      "name": "vms-mobile",
+      "type": "dir",
+      "markers": [
+        "package.json"
+      ]
+    }
+  ]
+}

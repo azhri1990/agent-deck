@@ -1,0 +1,77 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server docker kubernetes",
+  "count": 10,
+  "items": [
+    {
+      "repo": "budtmo/docker-android",
+      "stars": 16347,
+      "desc": "Android in docker solution with noVNC supported, video recording, mcp server and AI-agent",
+      "url": "https://github.com/budtmo/docker-android",
+      "updated": "2026-12-26"
+    },
+    {
+      "repo": "slothflowlabs/duckle",
+      "stars": 1635,
+      "desc": "Open-source ETL/ELT on DuckDB for every environment: build data pipelines on a visual canvas, in Python or in SQL, then run them self-hosted on your servers, in",
+      "url": "https://github.com/slothflowlabs/duckle",
+      "updated": "2026-12-26"
+    },
+    {
+      "repo": "microsoft/mcp-gateway",
+      "stars": 948,
+      "desc": "MCP Gateway is a reverse proxy and management layer for MCP servers, enabling scalable, session-aware stateful routing and lifecycle management of MCP servers i",
+      "url": "https://github.com/microsoft/mcp-gateway",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "jeboehm/docker-mailserver",
+      "stars": 485,
+      "desc": "Self-hosted email server with Docker/Kubernetes support. Features IMAP, SMTP, spam filtering, webmail, and web admin.",
+      "url": "https://github.com/jeboehm/docker-mailserver",
+      "updated": "2026-12-18"
+    },
+    {
+      "repo": "alexei-led/k8s-mcp-server",
+      "stars": 212,
+      "desc": "K8s-mcp-server is a Model Context Protocol (MCP) server that enables AI assistants like Claude to securely execute Kubernetes commands. It provides a bridge bet",
+      "url": "https://github.com/alexei-led/k8s-mcp-server",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "hackclub/orchard",
+      "stars": 199,
+      "desc": "Open-source, self-hosted Deployment Platform. Deploy from Git to your own server with one command.",
+      "url": "https://github.com/hackclub/orchard",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "devantler-tech/ksail",
+      "stars": 168,
+      "desc": "All-in-one Kubernetes SDK: create, manage, and operate clusters across distributions (Kind, K3d, Talos, VCluster) with built-in GitOps, secrets, AI assistant, a",
+      "url": "https://github.com/devantler-tech/ksail",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "kubeara/core",
+      "stars": 44,
+      "desc": "Self-hosted PaaS for private infrastructure.  Deploy 200+ services on any server in one click.  GPU monitoring, AI model management,  VRAM checker, and MCP buil",
+      "url": "https://github.com/kubeara/core",
+      "updated": "2026-11-16"
+    },
+    {
+      "repo": "watchlog-light/watchlog",
+      "stars": 37,
+      "desc": "Open-source monitoring for Kubernetes, Docker and Linux servers. One agent finds your databases, queues and web servers, says in one sentence why something brok",
+      "url": "https://github.com/watchlog-light/watchlog",
+      "updated": "2026-12-17"
+    },
+    {
+      "repo": "10xGraph/10xGraph",
+      "stars": 31,
+      "desc": "Open-source, self-hosted infrastructure for AI applications. You write the agents, tools and tasks; 10xGraph runs them behind an API server with auth, role-base",
+      "url": "https://github.com/10xGraph/10xGraph",
+      "updated": "2026-12-19"
+    }
+  ]
+}

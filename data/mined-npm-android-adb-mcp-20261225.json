@@ -1,0 +1,77 @@
+{
+  "generated": "2026-12-25",
+  "query": "android adb mcp server",
+  "count": 10,
+  "items": [
+    {
+      "name": "appium-android-driver",
+      "version": "17.0.13",
+      "desc": "Android UiAutomator and Chrome support for Appium",
+      "date": "2026-12-24",
+      "links": "https://www.npmjs.com/package/appium-android-driver"
+    },
+    {
+      "name": "@devicefarmer/adbkit",
+      "version": "4.2.3",
+      "desc": "A Typescript client for the Android Debug Bridge.",
+      "date": "2026-12-24",
+      "links": "https://www.npmjs.com/package/@devicefarmer/adbkit"
+    },
+    {
+      "name": "appium-uiautomator2-server",
+      "version": "11.10.0",
+      "desc": "A netty server with uiautomator2 handlers",
+      "date": "2026-12-25",
+      "links": "https://www.npmjs.com/package/appium-uiautomator2-server"
+    },
+    {
+      "name": "io.appium.settings",
+      "version": "9.2.32",
+      "desc": "App for dealing with Android settings",
+      "date": "2026-12-23",
+      "links": "https://www.npmjs.com/package/io.appium.settings"
+    },
+    {
+      "name": "appium-adb",
+      "version": "18.0.7",
+      "desc": "Android Debug Bridge interface",
+      "date": "2026-12-23",
+      "links": "https://www.npmjs.com/package/appium-adb"
+    },
+    {
+      "name": "@metamask/device-mcp",
+      "version": "0.12.0",
+      "desc": "MCP server for mobile device interaction — iOS (IDB), Android (ADB), and Appium/BrowserStack",
+      "date": "2026-12-16",
+      "links": "https://www.npmjs.com/package/@metamask/device-mcp"
+    },
+    {
+      "name": "@meta-quest/metavr",
+      "version": "1.12.1",
+      "desc": "Meta VR CLI (metavr) - CLI and MCP server for Meta VR and Horizon OS development, device management, performance tracing, and AI-assisted wo",
+      "date": "2026-12-16",
+      "links": "https://www.npmjs.com/package/@meta-quest/metavr"
+    },
+    {
+      "name": "@yume-chan/adb",
+      "version": "2.6.4",
+      "desc": "TypeScript implementation of Android Debug Bridge (ADB) protocol.",
+      "date": "2026-09-02",
+      "links": "https://www.npmjs.com/package/@yume-chan/adb"
+    },
+    {
+      "name": "@yume-chan/adb-server-node-tcp",
+      "version": "2.5.2",
+      "desc": "ADB server connector for `@yume-chan/adb` using Node.js' `net` module",
+      "date": "2025-12-29",
+      "links": "https://www.npmjs.com/package/@yume-chan/adb-server-node-tcp"
+    },
+    {
+      "name": "adbkit",
+      "version": "2.11.1",
+      "desc": "A pure Node.js client for the Android Debug Bridge.",
+      "date": "2019-05-03",
+      "links": "https://www.npmjs.com/package/adbkit"
+    }
+  ]
+}

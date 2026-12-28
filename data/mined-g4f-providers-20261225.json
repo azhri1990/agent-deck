@@ -1,0 +1,21 @@
+{
+  "generated": "2026-12-25",
+  "query": "gpt4free provider list",
+  "count": 2,
+  "items": [
+    {
+      "repo": "Free-AI-Things/g4f-working",
+      "stars": 157,
+      "desc": "g4f-working is a daily-updated list of working no-auth AI providers and models from @xtekky/gpt4free. It helps developers, testers, and AI e",
+      "url": "https://github.com/Free-AI-Things/g4f-working",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "RimunAce/respy-tech",
+      "stars": 22,
+      "desc": "Discover and compare LLM API providers and GPT alternatives for AI integration. Features a curated list of both free and paid services for c",
+      "url": "https://github.com/RimunAce/respy-tech",
+      "updated": "2026-11-17"
+    }
+  ]
+}

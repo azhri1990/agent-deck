@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server screenshot capture screen",
+  "count": 8,
+  "items": [
+    {
+      "repo": "upnorthmedia/ScreenshotMCP",
+      "stars": 63,
+      "desc": "A Model Context Protocol MCP server for capturing website screenshots with full page, element, and device size features.",
+      "url": "https://github.com/upnorthmedia/ScreenshotMCP",
+      "updated": "2026-11-26"
+    },
+    {
+      "repo": "sethbang/mcp-screenshot-server",
+      "stars": 38,
+      "desc": "An MCP server that provides AI assistants with screenshot capabilities — both web page capture via Puppeteer and cross-platform system screenshots using native ",
+      "url": "https://github.com/sethbang/mcp-screenshot-server",
+      "updated": "2026-12-12"
+    },
+    {
+      "repo": "codingthefuturewithai/screenshot_mcp_server",
+      "stars": 26,
+      "desc": "MCP server that provides screenshot capabilities for AI tools, allowing them to capture and process screen content",
+      "url": "https://github.com/codingthefuturewithai/screenshot_mcp_server",
+      "updated": "2026-09-09"
+    },
+    {
+      "repo": "dimitar-radenkov/Pointframe",
+      "stars": 19,
+      "desc": "Screen capture, annotation and recording for Windows, plus an MCP server and CLI that give AI coding agents eyes and hands on the real desktop: capture, OCR, re",
+      "url": "https://github.com/dimitar-radenkov/Pointframe",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "eddiesanjuan/markupr",
+      "stars": 19,
+      "desc": "Give your AI coding agent eyes and ears. Screen + voice capture → structured Markdown. MCP server, CLI, and macOS app.",
+      "url": "https://github.com/eddiesanjuan/markupr",
+      "updated": "2026-11-20"
+    },
+    {
+      "repo": "rohanrav/screeny",
+      "stars": 18,
+      "desc": "Screeny is a privacy-focused macOS MCP server enabling AI agents to capture screenshots of user-approved windows",
+      "url": "https://github.com/rohanrav/screeny",
+      "updated": "2026-10-30"
+    },
+    {
+      "repo": "kmoulder/screen-capture-mcp",
+      "stars": 9,
+      "desc": "MCP server that gives Claude Code the ability to take screenshots (Windows)",
+      "url": "https://github.com/kmoulder/screen-capture-mcp",
+      "updated": "2026-11-24"
+    },
+    {
+      "repo": "harshitboots/ScreenSight",
+      "stars": 5,
+      "desc": "Let any coding agent see your screen. MCP server, CLI, and watch daemon for screen capture. Privacy-first: off by default, with blocklists and auto-redaction.",
+      "url": "https://github.com/harshitboots/ScreenSight",
+      "updated": "2026-12-02"
+    }
+  ]
+}

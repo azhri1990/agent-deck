@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Self-healing, self-rectifying and self-updating for Agent Deck.
+"""Self-healing, self-rectifying and self-updating for JARVIS.
 
 - check_all(): probes every subsystem the app depends on and scores health.
 - run(): applies *safe* remedies automatically to what is broken.
@@ -22,7 +22,7 @@ import urllib.parse
 import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-VERSION = "0.4.212"
+VERSION = "0.5.0"
 OMNI = os.environ.get("OMNI_BASE", "http://127.0.0.1:20128")
 OLLAMA = os.environ.get("OLLAMA_BASE", "http://127.0.0.1:11434")
 DECK_DB = os.environ.get("DECK_DB", os.path.join(HERE, "data", "deck.db"))
@@ -350,12 +350,12 @@ def version():
 
 
 def _bundle_version(name):
-    m = __import__("re").search(r"agent-deck-(\d+\.\d+\.\d+)\.tar\.gz$", name)
+    m = __import__("re").search(r"(?:jarvis|agent-deck)-(\d+\.\d+\.\d+)\.tar\.gz$", name)
     return m.group(1) if m else None
 
 
 def update_check():
-    """Look for agent-deck-<ver>.tar.gz bundles in the workspace."""
+    """Look for jarvis/agent-deck <ver>.tar.gz bundles in the workspace."""
     found = []
     try:
         for name in os.listdir(WORKSPACE):
@@ -385,7 +385,7 @@ def update_apply(bundle_name, dest=None):
         return {"ok": False, "error": "bundle not found"}
     v = _bundle_version(path)
     if not v:
-        return {"ok": False, "error": "bundle name must be agent-deck-<x.y.z>.tar.gz"}
+        return {"ok": False, "error": "bundle name must be jarvis-<x.y.z>.tar.gz (or legacy agent-deck-*)"}
     if _vtuple(v) <= _vtuple(VERSION):
         return {"ok": False, "error": "not newer"}
     plan = []

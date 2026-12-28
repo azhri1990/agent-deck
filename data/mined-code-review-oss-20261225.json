@@ -1,0 +1,35 @@
+{
+  "generated": "2026-12-25",
+  "query": "ai code review open source cli self hosted",
+  "count": 4,
+  "items": [
+    {
+      "repo": "harlan-zw/pulld",
+      "stars": 7,
+      "desc": "Open source AI code review for GitHub pull requests, on your own machine. A self-hosted alternative to CodeRabbit and Greptile. MIT licensed",
+      "url": "https://github.com/harlan-zw/pulld",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "mohocodes-team/Coding-Assistant",
+      "stars": 6,
+      "desc": "Open-source AI agent platform for autonomous software development. It can write code, run terminal commands, debug applications, review pull",
+      "url": "https://github.com/mohocodes-team/Coding-Assistant",
+      "updated": "2026-09-18"
+    },
+    {
+      "repo": "skelcrew/skelcrew-v6",
+      "stars": 1,
+      "desc": "Run a crew of AI coding agents from your terminal. Issues in, reviewed PRs out. Open source, self hosted, everything editable as files.",
+      "url": "https://github.com/skelcrew/skelcrew-v6",
+      "updated": "2026-12-03"
+    },
+    {
+      "repo": "anthony-jabbour/gitcko",
+      "stars": 0,
+      "desc": "Open-source AI code review: CLI, TUI, MCP server and self-hosted server.",
+      "url": "https://github.com/anthony-jabbour/gitcko",
+      "updated": "2026-11-07"
+    }
+  ]
+}

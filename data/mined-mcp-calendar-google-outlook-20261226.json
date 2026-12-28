@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server calendar google outlook",
+  "count": 8,
+  "items": [
+    {
+      "repo": "ridafkih/keeper.sh",
+      "stars": 1517,
+      "desc": "Calendar sync tool & universal calendar MCP server. Aggregate, sync and control calendars on Google, Outlook, Office 365, iCloud, CalDAV or ICS.",
+      "url": "https://github.com/ridafkih/keeper.sh",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "MarimerLLC/adjutant",
+      "stars": 31,
+      "desc": "Adjutant - a Model Context Protocol (MCP) server giving AI assistants unified access to email, calendar, and contacts across multiple accounts: Microsoft 365 (m",
+      "url": "https://github.com/MarimerLLC/adjutant",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "k3KAW8Pnf7mkmdSMPHz27/MorgenMCP",
+      "stars": 3,
+      "desc": "MCP server for Morgen: unified calendar, scheduling, and task management across Google Calendar, Outlook, and iCloud for Claude, Cursor, and AI agents.",
+      "url": "https://github.com/k3KAW8Pnf7mkmdSMPHz27/MorgenMCP",
+      "updated": "2026-11-06"
+    },
+    {
+      "repo": "Amaan7040/One-Tap-Calendar-Reminder-MCP-Server",
+      "stars": 1,
+      "desc": "Public stateless FastMCP server for Claude Custom Connectors. Generates downloadable RFC 5545 .ics calendar files, multi-event schedules, RRULE reminders, and 1",
+      "url": "https://github.com/Amaan7040/One-Tap-Calendar-Reminder-MCP-Server",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "hap04114/school-agent-mcp",
+      "stars": 0,
+      "desc": "Read-only MCP servers for Canvas, Outlook, and Google Calendar",
+      "url": "https://github.com/hap04114/school-agent-mcp",
+      "updated": "2026-10-19"
+    },
+    {
+      "repo": "ftdube/mailcal-mcp",
+      "stars": 0,
+      "desc": "Read-only, redacting MCP server for personal mail and calendar (Outlook, Gmail, Google Calendar)",
+      "url": "https://github.com/ftdube/mailcal-mcp",
+      "updated": "2026-12-19"
+    },
+    {
+      "repo": "marianasmall/mariana-outlook-mcp",
+      "stars": 0,
+      "desc": "Safety-first MCP server for Outlook Mail, Calendar & Contacts (Microsoft Graph) — drafts-only, no deletes, PKCE, multi-account. Sibling of mariana-google-mcp.",
+      "url": "https://github.com/marianasmall/mariana-outlook-mcp",
+      "updated": "2026-11-03"
+    },
+    {
+      "repo": "MatthiasMAigner/tap2cal-mcp",
+      "stars": 0,
+      "desc": "MCP server that lets AI assistants create shareable add-to-calendar links for Google Calendar, Apple Calendar and Outlook, with RSVPs.",
+      "url": "https://github.com/MatthiasMAigner/tap2cal-mcp",
+      "updated": "2026-11-14"
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "generated": "2026-12-25",
+  "source": "local-termux-tool-inventory",
+  "count": 38,
+  "tools": [
+    {
+      "tool": "python",
+      "path": "/data/data/com.termux/files/usr/bin/python"
+    },
+    {
+      "tool": "python3",
+      "path": "/data/data/com.termux/files/usr/bin/python3"
+    },
+    {
+      "tool": "node",
+      "path": "/data/data/com.termux/files/usr/bin/node"
+    },
+    {
+      "tool": "npm",
+      "path": "/data/data/com.termux/files/usr/bin/npm"
+    },
+    {
+      "tool": "npx",
+      "path": "/data/data/com.termux/files/usr/bin/npx"
+    },
+    {
+      "tool": "git",
+      "path": "/data/data/com.termux/files/usr/bin/git"
+    },
+    {
+      "tool": "gh",
+      "path": "/data/data/com.termux/files/usr/bin/gh"
+    },
+    {
+      "tool": "adb",
+      "path": "/data/data/com.termux/files/usr/bin/adb"
+    },
+    {
+      "tool": "tmux",
+      "path": "/data/data/com.termux/files/usr/bin/tmux"
+    },
+    {
+      "tool": "ssh",
+      "path": "/data/data/com.termux/files/usr/bin/ssh"
+    },
+    {
+      "tool": "sshd",
+      "path": "/data/data/com.termux/files/usr/bin/sshd"
+    },
+    {
+      "tool": "ollama",
+      "path": "/data/data/com.termux/files/home/bin/ollama"
+    },
+    {
+      "tool": "cloudflared",
+      "path": "/data/data/com.termux/files/usr/bin/cloudflared"
+    },
+    {
+      "tool": "rclone",
+      "path": "/data/data/com.termux/files/usr/bin/rclone"
+    },
+    {
+      "tool": "ffmpeg",
+      "path": "/data/data/com.termux/files/usr/bin/ffmpeg"
+    },
+    {
+      "tool": "rg",
+      "path": "/data/data/com.termux/files/usr/bin/rg"
+    },
+    {
+      "tool": "fd",
+      "path": "/data/data/com.termux/files/usr/bin/fd"
+    },
+    {
+      "tool": "fzf",
+      "path": "/data/data/com.termux/files/usr/bin/fzf"
+    },
+    {
+      "tool": "jq",
+      "path": "/data/data/com.termux/files/usr/bin/jq"
+    },
+    {
+      "tool": "curl",
+      "path": "/data/data/com.termux/files/usr/bin/curl"
+    },
+    {
+      "tool": "wget",
+      "path": "/data/data/com.termux/files/usr/bin/wget"
+    },
+    {
+      "tool": "proot",
+      "path": "/data/data/com.termux/files/usr/bin/proot"
+    },
+    {
+      "tool": "termux-notification",
+      "path": "/data/data/com.termux/files/usr/bin/termux-notification"
+    },
+    {
+      "tool": "crond",
+      "path": "/data/data/com.termux/files/usr/bin/crond"
+    },
+    {
+      "tool": "htop",
+      "path": "/data/data/com.termux/files/usr/bin/htop"
+    },
+    {
+      "tool": "nmap",
+      "path": "/data/data/com.termux/files/usr/bin/nmap"
+    },
+    {
+      "tool": "sqlite3",
+      "path": "/data/data/com.termux/files/usr/bin/sqlite3"
+    },
+    {
+      "tool": "redis-cli",
+      "path": "/data/data/com.termux/files/usr/bin/redis-cli"
+    },
+    {
+      "tool": "go",
+      "path": "/data/data/com.termux/files/usr/bin/go"
+    },
+    {
+      "tool": "rustc",
+      "path": "/data/data/com.termux/files/usr/bin/rustc"
+    },
+    {
+      "tool": "cargo",
+      "path": "/data/data/com.termux/files/usr/bin/cargo"
+    },
+    {
+      "tool": "ruby",
+      "path": "/data/data/com.termux/files/usr/bin/ruby"
+    },
+    {
+      "tool": "php",
+      "path": "/data/data/com.termux/files/usr/bin/php"
+    },
+    {
+      "tool": "java",
+      "path": "/data/data/com.termux/files/usr/bin/java"
+    },
+    {
+      "tool": "javac",
+      "path": "/data/data/com.termux/files/usr/bin/javac"
+    },
+    {
+      "tool": "aapt2",
+      "path": "/data/data/com.termux/files/usr/bin/aapt2"
+    },
+    {
+      "tool": "apksigner",
+      "path": "/data/data/com.termux/files/usr/bin/apksigner"
+    },
+    {
+      "tool": "d8",
+      "path": "/data/data/com.termux/files/usr/bin/d8"
+    }
+  ],
+  "local_bin_count": 46,
+  "local_bin_sample": [
+    "agent-deck",
+    "agent-deck-cli",
+    "agent-deck-mcp",
+    "agent-passthrough",
+    "agy",
+    "agy-omni",
+    "aider-omni",
+    "alphacode",
+    "blockrun",
+    "claude-mem",
+    "claude-native-omni",
+    "claude-omni",
+    "cline-omni",
+    "codex-exec-omni",
+    "codex-omni",
+    "crush",
+    "crush-omni",
+    "cursor-agent",
+    "cursor-agent-proot",
+    "cursor-cli-byok",
+    "cursor-cli-byok-omni",
+    "dotenv",
+    "droid-omni",
+    "droid-proot",
+    "fastapi",
+    "ffp",
+    "freellmpool",
+    "fuck-data-brokers",
+    "goose",
+    "goose-omni",
+    "goose-session-omni",
+    "jcode",
+    "lumo",
+    "mcp-probe",
+    "meson",
+    "oc-maintenance",
+    "pdfctx",
+    "pi-omni",
+    "playlist-audit",
+    "qr"
+  ]
+}

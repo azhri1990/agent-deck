@@ -1,0 +1,62 @@
+{
+  "generated": "2026-12-25",
+  "count": 8,
+  "items": [
+    {
+      "repo": "nerodtm/ReconCobra---Complete-Automated-Pentest-Framework-For-Information-Gathering",
+      "stars": 172,
+      "desc": "ReconCobra Reconcobra is Foot printing software for Ultimate Information Gathering Kali, Parrot OS, Black Arch, Termux, Android Led TV  Inte",
+      "url": "https://github.com/nerodtm/ReconCobra---Complete-Automated-Pentest-Framework-For-Information-Gathering",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "hackops-academy/AstralOSINT",
+      "stars": 21,
+      "desc": "AstraOSINT is a professional-grade, web-based Geospatial Intelligence (GEOINT) tool designed for researchers, OSINT analysts, and hobbyists.",
+      "url": "https://github.com/hackops-academy/AstralOSINT",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "ACT91/Website_CSS-color-extractor-tool",
+      "stars": 14,
+      "desc": "A Python tool that extracts all color values (HEX, RGB, RGBA, HSL) from websites by analyzing CSS files, inline styles, and HTML attributes.",
+      "url": "https://github.com/ACT91/Website_CSS-color-extractor-tool",
+      "updated": "2026-10-19"
+    },
+    {
+      "repo": "wwhoadie/Recon-Radar",
+      "stars": 10,
+      "desc": "This project aims to create a high-fidelity, tactical reconnaissance dashboard (\"Cyber-HUD\") inspired by SOPHIA CIVOPS. It will consist of t",
+      "url": "https://github.com/wwhoadie/Recon-Radar",
+      "updated": "2026-10-04"
+    },
+    {
+      "repo": "larsmartens/claude-android-ui",
+      "stars": 7,
+      "desc": "Claude Code UI fork optimized for Android/Termux - Run Claude web interface locally on your Android device without native compilation",
+      "url": "https://github.com/larsmartens/claude-android-ui",
+      "updated": "2026-04-06"
+    },
+    {
+      "repo": "ilhambintang17/Termux-WebStorage",
+      "stars": 5,
+      "desc": "A lightweight web-based file server for Termux on Android. Access and manage your Termux files from any device on your local network through",
+      "url": "https://github.com/ilhambintang17/Termux-WebStorage",
+      "updated": "2026-12-20"
+    },
+    {
+      "repo": "RainMT-dv/Grabr-YT-Downloader",
+      "stars": 5,
+      "desc": "Baixador de vídeos e áudios self-hosted com interface web, feito utilizando o yt-dlp.",
+      "url": "https://github.com/RainMT-dv/Grabr-YT-Downloader",
+      "updated": "2026-08-29"
+    },
+    {
+      "repo": "cameleonnbss/WormGPT-with-an-interface",
+      "stars": 4,
+      "desc": "Self-hosted local AI chatbot powered by Gemma 4 (7.5B). One-command install on Windows, Linux, macOS & Termux. Features streaming responses,",
+      "url": "https://github.com/cameleonnbss/WormGPT-with-an-interface",
+      "updated": "2026-12-14"
+    }
+  ]
+}

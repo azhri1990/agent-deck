@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server docker container management",
+  "count": 8,
+  "items": [
+    {
+      "repo": "RandomSynergy17/Arcane-MCP-Server",
+      "stars": 24,
+      "desc": "A comprehensive Model Context Protocol server that exposes the Arcane Docker Management API to AI assistants like Claude. 165+ tools covering containers, images",
+      "url": "https://github.com/RandomSynergy17/Arcane-MCP-Server",
+      "updated": "2026-12-18"
+    },
+    {
+      "repo": "sandraschi/filesystem-mcp",
+      "stars": 8,
+      "desc": "FastMCP 3.2.0+ server plus webapp for comprehensive file system operations, Git repository management, Docker container control, and developer tools for Claude ",
+      "url": "https://github.com/sandraschi/filesystem-mcp",
+      "updated": "2026-12-18"
+    },
+    {
+      "repo": "dinglebear-ai/rarcane",
+      "stars": 5,
+      "desc": "Rust MCP server and CLI for Arcane Docker/container management, with action-dispatched tools, CLI parity, auth, and plugin packaging.",
+      "url": "https://github.com/dinglebear-ai/rarcane",
+      "updated": "2026-12-02"
+    },
+    {
+      "repo": "nicolasestrem/komodo-mcp",
+      "stars": 4,
+      "desc": "MCP server for Komodo Docker/container management",
+      "url": "https://github.com/nicolasestrem/komodo-mcp",
+      "updated": "2026-11-06"
+    },
+    {
+      "repo": "loryanstrant/CaddyUI-MCP",
+      "stars": 3,
+      "desc": "A MCP server for CaddyUI, allowing LLM control of the centralised management system.",
+      "url": "https://github.com/loryanstrant/CaddyUI-MCP",
+      "updated": "2026-10-22"
+    },
+    {
+      "repo": "alisaitteke/docker-mcp",
+      "stars": 3,
+      "desc": "🚀 MCP server that enables AI assistants (Cursor, Claude Desktop) to manage Docker containers, images, networks, volumes, and registries. Features comprehensive ",
+      "url": "https://github.com/alisaitteke/docker-mcp",
+      "updated": "2026-12-17"
+    },
+    {
+      "repo": "LordNikon82/quantum-mcp-servers",
+      "stars": 2,
+      "desc": "Check Point Quantum Management MCP container setup based on the official @chkp/quantum-management-mcp package, including Docker/Compose assets for HTTP transpor",
+      "url": "https://github.com/LordNikon82/quantum-mcp-servers",
+      "updated": "2025-12-18"
+    },
+    {
+      "repo": "TadMSTR/dockhand-mcp",
+      "stars": 1,
+      "desc": "FastMCP Python MCP server wrapping the Dockhand REST API for Docker container and stack management",
+      "url": "https://github.com/TadMSTR/dockhand-mcp",
+      "updated": "2026-10-25"
+    }
+  ]
+}

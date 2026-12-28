@@ -1,0 +1,66 @@
+{
+  "generated": "2026-12-25",
+  "count": 10,
+  "items": [
+    {
+      "name": "@anthropic-ai/claude-agent-sdk",
+      "version": "0.3.358",
+      "desc": "SDK for building AI agents with Claude Code's capabilities. Programmatically interact with Claude to build autonomous agents that can unders",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-agent-sdk"
+    },
+    {
+      "name": "@vercel/detect-agent",
+      "version": "2.0.2",
+      "desc": "Detect if code is running in an AI agent or automated development environment",
+      "url": "https://www.npmjs.com/package/@vercel/detect-agent"
+    },
+    {
+      "name": "ua-parser-js",
+      "version": "2.0.11",
+      "desc": "Detect Browser, Engine, OS, CPU, and Device type/model from User-Agent & Client Hints data. Supports browser & node.js environment",
+      "url": "https://www.npmjs.com/package/ua-parser-js"
+    },
+    {
+      "name": "@dev-zero/mcp-agent",
+      "version": "0.0.169",
+      "desc": "Standalone Zero Agent for the Zero_SERVER MCP gateway",
+      "url": "https://www.npmjs.com/package/@dev-zero/mcp-agent"
+    },
+    {
+      "name": "@earendil-works/pi-agent-core",
+      "version": "1.11.0",
+      "desc": "General-purpose agent with transport abstraction, state management, and attachment support",
+      "url": "https://www.npmjs.com/package/@earendil-works/pi-agent-core"
+    },
+    {
+      "name": "@nemoobc/opencode-termux",
+      "version": "1.20.25",
+      "desc": "opencode CLI native untuk Termux/Android tanpa proot — membundel binary opencode resmi (upstream opencode 2.3.2) + patch ELF biar jalan nati",
+      "url": "https://www.npmjs.com/package/@nemoobc/opencode-termux"
+    },
+    {
+      "name": "@anthropic-ai/claude-agent-sdk-linux-x64",
+      "version": "0.3.358",
+      "desc": "Native CLI binary for @anthropic-ai/claude-agent-sdk on linux-x64",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-agent-sdk-linux-x64"
+    },
+    {
+      "name": "@tanstack/ai-react",
+      "version": "1.5.0",
+      "desc": "React hooks for TanStack AI streaming chat, realtime voice, structured outputs, and media generation.",
+      "url": "https://www.npmjs.com/package/@tanstack/ai-react"
+    },
+    {
+      "name": "@tanstack/ai-client",
+      "version": "1.6.0",
+      "desc": "Framework-agnostic headless client for TanStack AI chat, realtime sessions, streaming transports, and media generations.",
+      "url": "https://www.npmjs.com/package/@tanstack/ai-client"
+    },
+    {
+      "name": "ai",
+      "version": "7.1.20",
+      "desc": "The TypeScript AI library by Vercel. Type-safe text, streaming, structured outputs, tool calling, agents, embeddings, images, audio, and vid",
+      "url": "https://www.npmjs.com/package/ai"
+    }
+  ]
+}

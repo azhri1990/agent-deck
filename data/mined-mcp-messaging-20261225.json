@@ -1,0 +1,13 @@
+{
+  "generated": "2026-12-25",
+  "count": 1,
+  "items": [
+    {
+      "repo": "kovalpa/CopilotCliGateway",
+      "stars": 2,
+      "desc": "A gateway that bridges GitHub Copilot CLI to WhatsApp and Telegram. Features interactive command menus, session management, voice-to-text (W",
+      "url": "https://github.com/kovalpa/CopilotCliGateway",
+      "updated": "2026-05-28"
+    }
+  ]
+}

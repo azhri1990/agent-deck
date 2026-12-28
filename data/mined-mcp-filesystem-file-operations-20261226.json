@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server filesystem file operations",
+  "count": 8,
+  "items": [
+    {
+      "repo": "mark3labs/mcp-filesystem-server",
+      "stars": 697,
+      "desc": "Go server implementing Model Context Protocol (MCP) for filesystem operations.",
+      "url": "https://github.com/mark3labs/mcp-filesystem-server",
+      "updated": "2026-12-26"
+    },
+    {
+      "repo": "rust-mcp-stack/rust-mcp-filesystem",
+      "stars": 194,
+      "desc": "Blazing-fast, asynchronous MCP server for seamless filesystem operations.",
+      "url": "https://github.com/rust-mcp-stack/rust-mcp-filesystem",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "strawgate/filesystem-operations-mcp",
+      "stars": 25,
+      "desc": "MCP Server for reading many files at the same time",
+      "url": "https://github.com/strawgate/filesystem-operations-mcp",
+      "updated": "2026-09-23"
+    },
+    {
+      "repo": "sandraschi/filesystem-mcp",
+      "stars": 8,
+      "desc": "FastMCP 3.2.0+ server plus webapp for comprehensive file system operations, Git repository management, Docker container control, and developer tools for Claude ",
+      "url": "https://github.com/sandraschi/filesystem-mcp",
+      "updated": "2026-12-18"
+    },
+    {
+      "repo": "KubaZ2/agentic-filesystem-mcp",
+      "stars": 7,
+      "desc": "A secure, highly capable MCP server written in Rust. It exposes a comprehensive suite of filesystem operations as tools for AI agents.",
+      "url": "https://github.com/KubaZ2/agentic-filesystem-mcp",
+      "updated": "2026-12-07"
+    },
+    {
+      "repo": "open201miles/filecommander-mcp",
+      "stars": 6,
+      "desc": "Local filesystem MCP server with 50 tools: safe delete, process management, interactive sessions, async search, OCR, ZIP, Markdown/PDF export, and cloud-lock-sa",
+      "url": "https://github.com/open201miles/filecommander-mcp",
+      "updated": "2026-12-06"
+    },
+    {
+      "repo": "Epistates/turboedit",
+      "stars": 5,
+      "desc": "TurboEdit is a high-performance file editing MCP server that provides intelligent file operations optimized for LLMs.",
+      "url": "https://github.com/Epistates/turboedit",
+      "updated": "2026-09-15"
+    },
+    {
+      "repo": "max-rousseau/mcp-filesystem",
+      "stars": 4,
+      "desc": "MCP server for YAML filesystem operations",
+      "url": "https://github.com/max-rousseau/mcp-filesystem",
+      "updated": "2026-05-27"
+    }
+  ]
+}

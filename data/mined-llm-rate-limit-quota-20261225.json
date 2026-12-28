@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "llm rate limiting",
+  "count": 8,
+  "items": [
+    {
+      "repo": "fluxninja/aperture",
+      "stars": 732,
+      "desc": "Rate limiting, caching, and request prioritization for modern workloads",
+      "url": "https://github.com/fluxninja/aperture",
+      "updated": "2026-12-19"
+    },
+    {
+      "repo": "modelpointer/modelpointer",
+      "stars": 115,
+      "desc": "A high-performance AI gateway written in Rust. It sits in front of your LLM backends and exposes a unified API surface to clients, handling routing, load balanc",
+      "url": "https://github.com/modelpointer/modelpointer",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "JawherKl/ai-models-integration",
+      "stars": 114,
+      "desc": "Node.js backend that unifies multiple AI models into one API featuring rate limiting, caching, input validation, streaming, and monitoring.",
+      "url": "https://github.com/JawherKl/ai-models-integration",
+      "updated": "2026-12-21"
+    },
+    {
+      "repo": "JawherKl/llm-api-gateway",
+      "stars": 79,
+      "desc": "Scalable API gateway that aggregates calls to multiple LLMs (OpenAI, Hugging Face, Groq, Anthropic, Gemini, etc.), includes caching, rate limiting, logging, mon",
+      "url": "https://github.com/JawherKl/llm-api-gateway",
+      "updated": "2026-12-16"
+    },
+    {
+      "repo": "MiXaiLL76/auto_ai_router",
+      "stars": 62,
+      "desc": "High-performance proxy router for LLM APIs with automatic load balancing, rate limiting, and fail2ban protection",
+      "url": "https://github.com/MiXaiLL76/auto_ai_router",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "theRizwan/community-claude-code",
+      "stars": 50,
+      "desc": "Local proxy that connects Claude Code and other coding agents to any OpenAI-compatible AI provider. with streaming, tool use, fallbacks, and rate limiting.",
+      "url": "https://github.com/theRizwan/community-claude-code",
+      "updated": "2026-12-15"
+    },
+    {
+      "repo": "mhajder/librenms-mcp",
+      "stars": 48,
+      "desc": "MCP server for LibreNMS (network monitoring): devices, ports, inventory, locations and groups, alerts and alert rules, eventlog/syslog, graphs, billing, BGP/OSP",
+      "url": "https://github.com/mhajder/librenms-mcp",
+      "updated": "2026-12-16"
+    },
+    {
+      "repo": "Instawork/llm-proxy",
+      "stars": 42,
+      "desc": "Go-based LLM proxy for cost tracking and rate limiting",
+      "url": "https://github.com/Instawork/llm-proxy",
+      "updated": "2026-12-23"
+    }
+  ]
+}

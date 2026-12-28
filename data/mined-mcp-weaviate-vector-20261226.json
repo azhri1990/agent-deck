@@ -1,0 +1,24 @@
+{
+  "mined_at": "2026-12-26",
+  "source": "github-search",
+  "query": "weaviate mcp server vector database",
+  "items": [
+    {
+      "name": "kogunlowo123/mcp-server-vector-db",
+      "url": "https://github.com/kogunlowo123/mcp-server-vector-db",
+      "stars": 0,
+      "description": "MCP server for vector database operations - Pinecone, Weaviate, Qdrant, and ChromaDB",
+      "topics": [
+        "ai",
+        "anthropic",
+        "claude",
+        "developer-tools",
+        "embeddings",
+        "llm",
+        "mcp",
+        "mcp-server"
+      ],
+      "license": "NOASSERTION"
+    }
+  ]
+}

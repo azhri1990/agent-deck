@@ -1,4 +1,4 @@
-const CACHE = 'agent-deck-v122-0.4.212';
+const CACHE = 'jarvis-v122-0.5.0';
 const SHELL = ['/', '/index.html', '/manifest.webmanifest', '/icon.svg', '/icon-192.png', '/icon-512.png'];
 
 self.addEventListener('install', e => {

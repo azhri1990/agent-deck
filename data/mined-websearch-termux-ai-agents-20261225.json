@@ -1,0 +1,78 @@
+{
+  "generated": "2026-12-25",
+  "source": "websearch",
+  "query": "Termux AI agent dashboard web UI Android GitHub project 2025 2026",
+  "count": 10,
+  "items": [
+    {
+      "repo": "ebey317/hermes-android",
+      "url": "https://github.com/ebey317/hermes-android",
+      "desc": "Install Hermes Agent with Web UI on Android via Termux + Ollama Cloud; web UI on 127.0.0.1:8787, SSH 8022, Tailscale.",
+      "source": "websearch",
+      "date": "2026-12-25"
+    },
+    {
+      "repo": "myaiartist360-maker/mobot",
+      "url": "https://github.com/myaiartist360-maker/mobot",
+      "desc": "Android-friendly AI assistant (NanoBot fork) for Termux/PC; web config UI (mobot web), multi-channel, MCP, Ollama, device control.",
+      "source": "websearch",
+      "date": "2026-12-25"
+    },
+    {
+      "repo": "Ryuupyroxi/termux-agents-hub",
+      "url": "https://github.com/Ryuupyroxi/termux-agents-hub",
+      "desc": "AI Agent Manager for Termux: install/configure/manage agents (Hermes/Codex/OpenClaw), health monitor, quick connect.",
+      "source": "websearch",
+      "date": "2026-12-25"
+    },
+    {
+      "repo": "codyandersan/TermuxAgent",
+      "url": "https://github.com/codyandersan/TermuxAgent",
+      "desc": "Local coding+phone automation assistant for Android/Termux; stdlib Python backend+index.html UI; Gemini/Groq/Mistral/OpenRouter etc; approvals.",
+      "source": "websearch",
+      "date": "2026-12-25"
+    },
+    {
+      "repo": "joymadhu49/clawd-agent",
+      "url": "https://github.com/joymadhu49/clawd-agent",
+      "desc": "Lightweight self-hosted AI agent for Termux; Telegram+Web UI (localhost:3000), device access, plugins, MIT.",
+      "source": "websearch",
+      "date": "2026-12-25"
+    },
+    {
+      "repo": "dsundaravadhanan/Antigravity-for-Android",
+      "url": "https://github.com/dsundaravadhanan/Antigravity-for-Android",
+      "desc": "Run Google Antigravity AI with Web GUI natively on Android via Termux (localhost:4400), standalone.",
+      "source": "websearch",
+      "date": "2026-12-25"
+    },
+    {
+      "repo": "winnifredbalistreri60-prog/murf",
+      "url": "https://github.com/winnifredbalistreri60-prog/murf",
+      "desc": "Android client for Hermes Agent: chat, live agent desktop (noVNC), Termux phone bridge, or full agent on-phone in local Ubuntu.",
+      "source": "websearch",
+      "date": "2026-12-25"
+    },
+    {
+      "repo": "mithun50/openclaw-termux",
+      "url": "https://github.com/mithun50/openclaw-termux",
+      "desc": "Run OpenClaw AI Gateway on Android: Flutter app with built-in terminal, web dashboard, one-tap setup; also Termux CLI package.",
+      "source": "websearch",
+      "date": "2026-12-25"
+    },
+    {
+      "repo": "ZentralOffc/PocketAgent",
+      "url": "https://github.com/ZentralOffc/PocketAgent",
+      "desc": "Mobile agentic IDE for Android; Termux or SSH backend; agent chat with tools/permissions, BYO key, webview preview, terminal tab.",
+      "source": "websearch",
+      "date": "2026-12-25"
+    },
+    {
+      "repo": "perminder-klair/ruuh",
+      "url": "https://github.com/perminder-klair/ruuh",
+      "desc": "Termux setup turning Android into AI coding environment; Ubuntu/proot, Node, pi-coding-agent; optional web dashboard localhost:3000.",
+      "source": "websearch",
+      "date": "2026-12-25"
+    }
+  ]
+}

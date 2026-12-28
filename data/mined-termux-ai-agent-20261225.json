@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "termux ai agent automation",
+  "count": 8,
+  "items": [
+    {
+      "repo": "DevCoreXOfficial/core-termux",
+      "stars": 546,
+      "desc": "Turn Termux into a complete development workstation with AI coding agents, a modern code editor, databases, automation, and developer tools.",
+      "url": "https://github.com/DevCoreXOfficial/core-termux",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "niki914/zafiro",
+      "stars": 445,
+      "desc": "BYOK AI Agent on Android - Phone/Browser-Use · JIT Xposed Patching · Shell · SSH · Python · Web Search. Supports Skills & MCP, built with M3",
+      "url": "https://github.com/niki914/zafiro",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "ybblab/Droidance",
+      "stars": 321,
+      "desc": "Droidance: 将你的普通安卓手机变成 AI 手机。 Autonomous on-device Android AI agent powered by pure vision. Runs 100% natively on a background virtual displ",
+      "url": "https://github.com/ybblab/Droidance",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "Xposed-Modules-Repo/com.niki914.zafiro",
+      "stars": 175,
+      "desc": "Zafiro AI Agent | 换源小布 · Phone/Browser-Use · Xposed Patching · Shell · SSH · Python · Web Search. Supports Skills & MCP, built with M3E, run",
+      "url": "https://github.com/Xposed-Modules-Repo/com.niki914.zafiro",
+      "updated": "2026-12-19"
+    },
+    {
+      "repo": "iyeoh88-svg/openclaw-android",
+      "stars": 129,
+      "desc": "🦞 Automated installer for OpenClaw AI agent system on Android via Termux",
+      "url": "https://github.com/iyeoh88-svg/openclaw-android",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "AbuZar-Ansarii/PocketStrike-AI",
+      "stars": 116,
+      "desc": "Turn Android Termux into an autonomous AI agent and security orchestrator. Powered by a local ReAct framework with 50 system tools and MCP s",
+      "url": "https://github.com/AbuZar-Ansarii/PocketStrike-AI",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "wuyhong715/rikkahub-agent-pure",
+      "stars": 104,
+      "desc": "RikkaHub Agent · Pure — an Android AI agent that survives long runs. Independent hardening pass on the rikkahub on-device agent: usage ledge",
+      "url": "https://github.com/wuyhong715/rikkahub-agent-pure",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "lyracode-app/Lyra-Code",
+      "stars": 69,
+      "desc": "A highly integrated, plugin-based AI Agent app for Android",
+      "url": "https://github.com/lyracode-app/Lyra-Code",
+      "updated": "2026-12-25"
+    }
+  ]
+}

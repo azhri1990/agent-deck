@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server network scanning security",
+  "count": 8,
+  "items": [
+    {
+      "repo": "Cashcoin123/Cashcoin123",
+      "stars": 8,
+      "desc": "# Application card: GitHub Copilot Chat  Learn how to use GitHub Copilot Chat responsibly by understanding its purposes, capabilities, and limitations.  ## What",
+      "url": "https://github.com/Cashcoin123/Cashcoin123",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "ly1595/nmap-mcp",
+      "stars": 4,
+      "desc": "🔍 Enable AI-driven network security scanning with a production-ready Nmap MCP server supporting diverse tools, scan types, and timing templates.",
+      "url": "https://github.com/ly1595/nmap-mcp",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "FrenzyVJN/pentestfrenzymcp",
+      "stars": 4,
+      "desc": "A modular MCP server offering extensible penetration testing tools for network scanning, web security, and reconnaissance.",
+      "url": "https://github.com/FrenzyVJN/pentestfrenzymcp",
+      "updated": "2025-11-08"
+    },
+    {
+      "repo": "aplaceforallmystuff/mcp-homescan",
+      "stars": 2,
+      "desc": "MCP server for home network discovery and security scanning",
+      "url": "https://github.com/aplaceforallmystuff/mcp-homescan",
+      "updated": "2026-08-24"
+    },
+    {
+      "repo": "Swedishwizards/wifi-scanner-mcp",
+      "stars": 1,
+      "desc": "Let Claude scan nearby Wi-Fi networks: signal, channels, security and the best router channel. MCP server for macOS, Windows and Linux. Zero dependencies, 100% ",
+      "url": "https://github.com/Swedishwizards/wifi-scanner-mcp",
+      "updated": "2026-11-13"
+    },
+    {
+      "repo": "voxmortem/agent-security-vet",
+      "stars": 1,
+      "desc": "Claude Code skill + static scanner (the scanner runs offline; the separate page fetcher needs network) that vets agent skills, plugins, MCP servers, repos and w",
+      "url": "https://github.com/voxmortem/agent-security-vet",
+      "updated": "2026-11-26"
+    },
+    {
+      "repo": "rostradamus/klaws",
+      "stars": 1,
+      "desc": "MCP server & CLI that scans source code for possible Korean compliance risks (PIPA/개인정보보호법, Network Act, Credit Info Act, E-Commerce Act) and maps findings to l",
+      "url": "https://github.com/rostradamus/klaws",
+      "updated": "2026-07-08"
+    },
+    {
+      "repo": "edwiniac/mcp-security",
+      "stars": 0,
+      "desc": "MCP server for security tools - vulnerability scanning, CVE lookups, network analysis for AI assistants",
+      "url": "https://github.com/edwiniac/mcp-security",
+      "updated": "2026-03-02"
+    }
+  ]
+}

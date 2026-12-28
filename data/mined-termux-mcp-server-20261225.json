@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "termux mcp server",
+  "count": 8,
+  "items": [
+    {
+      "repo": "26zl/cybersec-toolkit",
+      "stars": 129,
+      "desc": "One command installs 670+ security tools on Debian/Ubuntu/Kali, Fedora, Arch, openSUSE and Termux. Its authorization-gated MCP server runs t",
+      "url": "https://github.com/26zl/cybersec-toolkit",
+      "updated": "2026-12-20"
+    },
+    {
+      "repo": "blorpleapp/blorple",
+      "stars": 62,
+      "desc": "Blorple (formerly PocketLLM Lite): private, offline AI chat for Android. On-device GGUF models, Ollama/OpenAI servers, no account. MIT.",
+      "url": "https://github.com/blorpleapp/blorple",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "termuxgpt/termux-mcp",
+      "stars": 54,
+      "desc": "Powerful MCP server for Termux — let AI agents run shell commands on your Android device in real time.",
+      "url": "https://github.com/termuxgpt/termux-mcp",
+      "updated": "2026-12-13"
+    },
+    {
+      "repo": "fullread/DeepADB",
+      "stars": 27,
+      "desc": "Full-featured Android Debug Bridge MCP server — 209 tools across 49 modules, 5 resources, and 4 prompts, from UI to baseband.",
+      "url": "https://github.com/fullread/DeepADB",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "salviz/termux-browser-pilot",
+      "stars": 26,
+      "desc": "Termux Browser Pilot — Firefox/Chromium automation for Android/Termux with CDP, MCP server, and accessibility-first design.",
+      "url": "https://github.com/salviz/termux-browser-pilot",
+      "updated": "2026-12-21"
+    },
+    {
+      "repo": "htekdev/phone-mcp-server",
+      "stars": 23,
+      "desc": "Turn your Android phone into an MCP server for AI assistants — control SMS, contacts, flashlight, clipboard, and more via Termux",
+      "url": "https://github.com/htekdev/phone-mcp-server",
+      "updated": "2026-12-11"
+    },
+    {
+      "repo": "krshforever/bwb-browser",
+      "stars": 20,
+      "desc": "Browser Without Bloat — 30KB MCP browser automation server. Raw CDP, zero bloat, works on any platform (Termux, Linux, macOS, Windows). The ",
+      "url": "https://github.com/krshforever/bwb-browser",
+      "updated": "2026-12-09"
+    },
+    {
+      "repo": "xlisp/termux-mcp-server",
+      "stars": 17,
+      "desc": "termux mcp server",
+      "url": "https://github.com/xlisp/termux-mcp-server",
+      "updated": "2026-11-11"
+    }
+  ]
+}

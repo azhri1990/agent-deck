@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "llm guardrails prompt injection open source",
+  "count": 8,
+  "items": [
+    {
+      "repo": "securelayer7/PROMPTPurify",
+      "stars": 84,
+      "desc": "Prompt-injection guardrail for LLM applications. Compact model that outperforms larger open-source guards. No regex, no signatures. Demo: anton.securelayer7.net",
+      "url": "https://github.com/securelayer7/PROMPTPurify",
+      "updated": "2026-12-08"
+    },
+    {
+      "repo": "yatuk/tamga",
+      "stars": 48,
+      "desc": "Open source LLM security proxy you run yourself: blocks, masks or routes personal data, secrets and prompt injection before they reach model APIs.",
+      "url": "https://github.com/yatuk/tamga",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "FastBuilderAI/safesemantics",
+      "stars": 26,
+      "desc": "139 open-source security rules for AI apps and agents: prompt injection, jailbreaks, data leaks, tool misuse and more. Use as a file or via MCP.",
+      "url": "https://github.com/FastBuilderAI/safesemantics",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "killertcell428/ai-guardian",
+      "stars": 14,
+      "desc": "🛡️ Open-source LLM security library for Python. Protect your AI apps from prompt injection, data leakage, and harmful outputs in 3 lines of code.",
+      "url": "https://github.com/killertcell428/ai-guardian",
+      "updated": "2026-09-21"
+    },
+    {
+      "repo": "0x0pointer/Seraph",
+      "stars": 12,
+      "desc": "\"You do not truly know someone until you fight them\" - Open Source guardrail proxy for LLM apps: every prompt and reply tested, injections and jailbreaks stoppe",
+      "url": "https://github.com/0x0pointer/Seraph",
+      "updated": "2026-11-28"
+    },
+    {
+      "repo": "gantrly/mobius-guard",
+      "stars": 4,
+      "desc": "An open-source firewall for LLM apps: Fortress-XS and Fortress-Base classifiers for prompt injection, red-team tooling, streaming secret/PII redaction that keep",
+      "url": "https://github.com/gantrly/mobius-guard",
+      "updated": "2026-12-15"
+    },
+    {
+      "repo": "bastio-ai/bastio",
+      "stars": 4,
+      "desc": "Open-source AI security gateway. PII, jailbreak, prompt injection,  secret detection - self-hosted.",
+      "url": "https://github.com/bastio-ai/bastio",
+      "updated": "2026-11-10"
+    },
+    {
+      "repo": "SowmyaLR/GuardFlow",
+      "stars": 3,
+      "desc": "GuardFlow is an open-source, local-first guardrail SDK for LLM applications, providing PII protection, prompt-injection detection, and groundedness checks with ",
+      "url": "https://github.com/SowmyaLR/GuardFlow",
+      "updated": "2026-11-29"
+    }
+  ]
+}

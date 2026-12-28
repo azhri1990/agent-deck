@@ -1,0 +1,141 @@
+{
+  "mined_at": "2026-12-26",
+  "source": "github-search",
+  "query": "arxiv mcp server",
+  "items": [
+    {
+      "name": "blazickjp/arxiv-mcp-server",
+      "url": "https://github.com/blazickjp/arxiv-mcp-server",
+      "stars": 3363,
+      "description": "A local MCP server for agent literature work. Original-LaTeX section reads, BibTeX from arXiv metadata, and topic watches. Papers stay on disk. Search is optional.",
+      "topics": [
+        "ai",
+        "arxiv",
+        "claude-ai",
+        "gpt",
+        "llm",
+        "mcp-server",
+        "model-context-protocol",
+        "papers"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "Rimagination/scansci-pdf",
+      "url": "https://github.com/Rimagination/scansci-pdf",
+      "stars": 1349,
+      "description": "用 DOI、arXiv 链接或文献清单批量下载可访问的论文 PDF，导出引用。Academic paper search, batch PDF download and citation export via MCP server, CLI or agent skill.",
+      "topics": [
+        "academic-papers",
+        "agent-skill",
+        "arxiv",
+        "citation-management",
+        "cli",
+        "doi",
+        "literature-search",
+        "mcp-server"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "aloth/olcli",
+      "url": "https://github.com/aloth/olcli",
+      "stars": 322,
+      "description": "Overleaf CLI - pull, push, sync, compile LaTeX projects from your terminal. Git remote helper, MCP server for AI agents, and TypeScript library.",
+      "topics": [
+        "academic-writing",
+        "agentskills",
+        "ai-agents",
+        "arxiv",
+        "cli",
+        "developer-tools",
+        "git",
+        "git-remote-helper"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "qualixar/superlocalmemory",
+      "url": "https://github.com/qualixar/superlocalmemory",
+      "stars": 299,
+      "description": "Persistent local memory for AI agents. MCP server and plugins for Claude Code, Codex, Cursor, VS Code Copilot, Antigravity and more: your agents remember across sessions, on your machine. arXiv:2608.0",
+      "topics": [
+        "agent-memory",
+        "agent-reliability",
+        "ai-agents",
+        "ai-memory",
+        "claude-code",
+        "codex",
+        "cursor",
+        "github-copilot"
+      ],
+      "license": "AGPL-3.0"
+    },
+    {
+      "name": "jaccen/Awesome-Gaussian-Skills",
+      "url": "https://github.com/jaccen/Awesome-Gaussian-Skills",
+      "stars": 253,
+      "description": "1000+ arXiv-verified 3DGS methods · 15 AI agent skills · MCP server (34 tools) · open ebook — the AI-native entry to 3D Gaussian Splatting research",
+      "topics": [
+        "3d-gaussian-splatting",
+        "3dgs",
+        "ai-agent",
+        "ai-skills",
+        "arxiv",
+        "claude-code",
+        "computer-graphics",
+        "cvpr"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "20235106-huynk/rosettex",
+      "url": "https://github.com/20235106-huynk/rosettex",
+      "stars": 199,
+      "description": "Translate scientific papers (TeX source or born-digital PDF) into 19+ languages with the paper's own layout - a CLI, MCP server and Agent Skill for AI coding agents",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "arxiv",
+        "claude-code-plugin",
+        "gemini-cli-extension",
+        "latex",
+        "mcp",
+        "mcp-server"
+      ],
+      "license": "NOASSERTION"
+    },
+    {
+      "name": "Dianel555/paper-search-mcp-nodejs",
+      "url": "https://github.com/Dianel555/paper-search-mcp-nodejs",
+      "stars": 192,
+      "description": "A Node.js implementation of the Model Context Protocol (MCP) server for searching and downloading academic papers from multiple sources, including **Web of Science**, arXiv, and more.",
+      "topics": [
+        "arxiv",
+        "biorxiv",
+        "google-scholar",
+        "iacr",
+        "medrxiv",
+        "paper-search",
+        "paper-search-mcp",
+        "pubmed"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "takashiishida/arxiv-latex-mcp",
+      "url": "https://github.com/takashiishida/arxiv-latex-mcp",
+      "stars": 153,
+      "description": "MCP server that uses arxiv-to-prompt to fetch and process arXiv LaTeX sources for precise interpretation of mathematical expressions in scientific papers.",
+      "topics": [
+        "arxiv",
+        "claude-desktop",
+        "cursor-ai",
+        "latex",
+        "llm",
+        "mcp-server"
+      ],
+      "license": "MIT"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "mined_at": "2026-12-26",
+  "source": "github-search",
+  "query": "youtube mcp server",
+  "items": [
+    {
+      "name": "zhouxiaoka/autoclip",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "stars": 25164,
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Sho",
+      "topics": [
+        "ai-agent",
+        "ai-video-editor",
+        "claude-code",
+        "content-repurposing",
+        "desktop-app",
+        "douyin",
+        "instagram-reels",
+        "local-first"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "tonhowtf/omniget",
+      "url": "https://github.com/tonhowtf/omniget",
+      "stars": 15109,
+      "description": "The original OmniGet. Free downloader for YouTube, music and the courses you bought (Hotmart, Udemy, Kiwify), and a local MCP server so Claude Code, Codex and Cursor can use your logged-in accounts, b",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "course-downloader",
+        "download-manager",
+        "downloader",
+        "hotmart",
+        "instagram-downloader"
+      ],
+      "license": "GPL-3.0"
+    },
+    {
+      "name": "darkzOGx/youtube-automation-agent",
+      "url": "https://github.com/darkzOGx/youtube-automation-agent",
+      "stars": 5838,
+      "description": "Self-hosted YouTube automation and AI video generator. Turn a topic, article or GitHub repo into narrated videos and Shorts with captions, thumbnails and YouTube SEO. Review scenes, schedule uploads a",
+      "topics": [
+        "ai-agents",
+        "ai-video-generator",
+        "content-automation",
+        "content-creation",
+        "faceless-youtube",
+        "ffmpeg",
+        "mcp-server",
+        "nodejs"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "chubbyguan/chubbyskills",
+      "url": "https://github.com/chubbyguan/chubbyskills",
+      "stars": 1392,
+      "description": "把中文全渠道内容（抖音 / B站 / 小红书 / 公众号 / X / 播客）采集进个人知识库的 14 个 AI Skill：图文存图、视频转文字稿、字幕优先免 GPU、RSS/YouTube 订阅调度与每日情报简报，附带知识库 MCP server。｜ Ingest Chinese content into your personal knowledge base — image/video ro",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "bilibili",
+        "chinese",
+        "claude-code",
+        "douyin",
+        "knowledge-base",
+        "mcp"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "runesleo/x-reader",
+      "url": "https://github.com/runesleo/x-reader",
+      "stars": 1047,
+      "description": "Universal content reader MCP Server for 10+ platforms",
+      "topics": [
+        "ai-agents",
+        "content-extraction",
+        "mcp",
+        "mcp-server",
+        "python",
+        "twitter",
+        "web-scraping",
+        "youtube"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "eat-pray-ai/yutu",
+      "url": "https://github.com/eat-pray-ai/yutu",
+      "stars": 766,
+      "description": "CLI, MCP server, and AI agent to automate YouTube workflows",
+      "topics": [
+        "agent",
+        "ai",
+        "automation",
+        "bot",
+        "chatgpt",
+        "claude",
+        "cli",
+        "docker"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "ZubeidHendricks/youtube-mcp-server",
+      "url": "https://github.com/ZubeidHendricks/youtube-mcp-server",
+      "stars": 635,
+      "description": "MCP Server for YouTube API, enabling video management, Shorts creation, and advanced analytics",
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "name": "kimtaeyoon83/mcp-server-youtube-transcript",
+      "url": "https://github.com/kimtaeyoon83/mcp-server-youtube-transcript",
+      "stars": 620,
+      "description": "This is an MCP server that allows you to directly download transcripts of YouTube videos.",
+      "topics": [],
+      "license": "MIT"
+    }
+  ]
+}

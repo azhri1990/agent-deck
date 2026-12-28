@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server shell command",
+  "count": 8,
+  "items": [
+    {
+      "repo": "20000419/fauxnix",
+      "stars": 793,
+      "desc": "Run Linux-style commands on Windows via deterministic bash→PowerShell translation. No VM, no WSL. MCP server + CLI built for AI agents (Claude Code, Codex, Open",
+      "url": "https://github.com/20000419/fauxnix",
+      "updated": "2026-12-21"
+    },
+    {
+      "repo": "tumf/mcp-shell-server",
+      "stars": 200,
+      "desc": "Secure MCP server for whitelisted shell command execution with stdin, argv pipelines, timeouts, and structured audit logging.",
+      "url": "https://github.com/tumf/mcp-shell-server",
+      "updated": "2026-12-09"
+    },
+    {
+      "repo": "sonirico/mcp-shell",
+      "stars": 116,
+      "desc": "Give hands to AI. MCP server to run shell commands securely, auditably, and on demand.",
+      "url": "https://github.com/sonirico/mcp-shell",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "egoist/shell-command-mcp",
+      "stars": 66,
+      "desc": "MCP server for executing shell commands.",
+      "url": "https://github.com/egoist/shell-command-mcp",
+      "updated": "2026-12-03"
+    },
+    {
+      "repo": "PhialsBasement/scheduler-mcp",
+      "stars": 59,
+      "desc": "MCP Scheduler is a task automation server that lets you schedule shell commands, API calls, AI tasks, and desktop notifications using cron expressions. Built wi",
+      "url": "https://github.com/PhialsBasement/scheduler-mcp",
+      "updated": "2026-09-17"
+    },
+    {
+      "repo": "Kiln-AI/Kilntainers",
+      "stars": 55,
+      "desc": "MCP server to give every agent an ephemeral Linux sandboxes for executing shell commands. ",
+      "url": "https://github.com/Kiln-AI/Kilntainers",
+      "updated": "2026-12-11"
+    },
+    {
+      "repo": "termuxgpt/termux-mcp",
+      "stars": 54,
+      "desc": "Powerful MCP server for Termux — let AI agents run shell commands on your Android device in real time.",
+      "url": "https://github.com/termuxgpt/termux-mcp",
+      "updated": "2026-12-13"
+    },
+    {
+      "repo": "codelion/dynamic-shell-server",
+      "stars": 42,
+      "desc": "Dynamic Shell Command MCP Server",
+      "url": "https://github.com/codelion/dynamic-shell-server",
+      "updated": "2026-09-07"
+    }
+  ]
+}

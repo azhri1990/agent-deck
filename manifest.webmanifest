@@ -1,7 +1,7 @@
 {
-  "name": "Agent Deck",
-  "short_name": "Agent Deck",
-  "description": "Mobile control plane for Agent Deck — chat, files, remote, skills, agents, self-heal.",
+  "name": "JARVIS",
+  "short_name": "JARVIS",
+  "description": "Mobile control plane for JARVIS — chat, files, remote, skills, agents, self-heal.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

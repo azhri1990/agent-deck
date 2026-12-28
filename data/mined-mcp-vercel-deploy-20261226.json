@@ -1,0 +1,139 @@
+{
+  "mined_at": "2026-12-26",
+  "source": "github-search",
+  "query": "vercel mcp server deploy",
+  "items": [
+    {
+      "name": "glincker/levelrail",
+      "url": "https://github.com/glincker/levelrail",
+      "stars": 506,
+      "description": "Deploy and run production apps on your own servers, from one machine to many. git push deploys, zero-downtime rollouts, free HTTPS, previews, backups, rollbacks. Idles at 223 MB RAM. Open source Verce",
+      "topics": [
+        "application-platform",
+        "blue-green-deployment",
+        "caprover-alternative",
+        "coolify-alternative",
+        "deployment-platform",
+        "devops-platform",
+        "docker-deployment",
+        "dokku-alternative"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "nirholas/x402-deploy",
+      "url": "https://github.com/nirholas/x402-deploy",
+      "stars": 26,
+      "description": "x402-deploy: CLI and library that turns an API or MCP server into a paid x402 (HTTP 402) service. Adds a payment gateway, deploys to Railway, Fly.io, Vercel or Docker, and reports earnings. USDC on Ba",
+      "topics": [
+        "ai-agents",
+        "api-monetization",
+        "base",
+        "claude-code-plugin",
+        "cli",
+        "deployment",
+        "http-402",
+        "mcp"
+      ],
+      "license": "NOASSERTION"
+    },
+    {
+      "name": "backmeupplz/tugport",
+      "url": "https://github.com/backmeupplz/tugport",
+      "stars": 22,
+      "description": "Self-hosted Heroku and Vercel alternative in one Rust binary: deploy Docker apps to your own servers, move off Easypanel or Coolify in one command, and give AI agents scoped keys and MCP.",
+      "topics": [
+        "coolify-alternative",
+        "deployment",
+        "docker",
+        "docker-compose",
+        "dokploy-alternative",
+        "easypanel-alternative",
+        "heroku-alternative",
+        "hetzner"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "erikunha/portfolio",
+      "url": "https://github.com/erikunha/portfolio",
+      "stars": 17,
+      "description": "Personal portfolio built with Next.js 16 (App Router, RSC-first), React 19, TypeScript, and Tailwind v4. Features a streaming AI endpoint (Anthropic Haiku via Vercel AI Gateway), Upstash Redis rate li",
+      "topics": [
+        "javascript",
+        "llms",
+        "nextjs",
+        "reactjs",
+        "typescript"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "vpv-group/dream-starter-kit",
+      "url": "https://github.com/vpv-group/dream-starter-kit",
+      "stars": 12,
+      "description": "[BETA] Open-source starter kit: a Next.js web app and an Expo mobile app on one Supabase backend. Auth, team workspaces, Payload CMS, Stripe, AI chat and push notifications, plus installable modules a",
+      "topics": [
+        "ai",
+        "ai-chatbot",
+        "android",
+        "expo",
+        "expo-app",
+        "ios",
+        "mcp",
+        "mcp-server"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "A79-ai/gtm-agentic-chat",
+      "url": "https://github.com/A79-ai/gtm-agentic-chat",
+      "stars": 7,
+      "description": "Self-deployable agentic chat over your CRM, meetings and knowledge base, powered by the AmpUp MCP server + Vercel AI SDK.",
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "anthropic",
+        "chatbot",
+        "claude",
+        "crm",
+        "gong",
+        "gtm"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "lucaperret/agent-skills",
+      "url": "https://github.com/lucaperret/agent-skills",
+      "stars": 7,
+      "description": "Agent Skills that give AI coding agents superpowers beyond code — macOS native apps, MCP server deployment, and AI connector publishing",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "applescript",
+        "calendar",
+        "claude-code",
+        "codex",
+        "cursor",
+        "gemini-cli"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "cris-achiardi/mcp-hono-vercel-template",
+      "url": "https://github.com/cris-achiardi/mcp-hono-vercel-template",
+      "stars": 3,
+      "description": "Template for building a remote MCP server with Hono, deployed on Vercel. Clone, add a tool, deploy.",
+      "topics": [
+        "claude",
+        "hono",
+        "mcp",
+        "model-context-protocol",
+        "template",
+        "typescript",
+        "vercel"
+      ],
+      "license": "MIT"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "generated": "2026-12-25",
+  "sshd": true,
+  "ssh": true,
+  "tailscale": false,
+  "cloudflared": true,
+  "ngrok": false,
+  "tor": true,
+  "tmux": true,
+  "sshd_processes": 2
+}

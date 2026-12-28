@@ -1,0 +1,35 @@
+{
+  "generated": "2026-12-25",
+  "query": "termux camera android automation",
+  "count": 4,
+  "items": [
+    {
+      "repo": "tobikuehl/irt-analysis-pipeline",
+      "stars": 1,
+      "desc": "End-to-end Python & Android automation pipeline for HIKMICRO MiniE IRT thermal camera reports, time-series data extraction, and statistical ",
+      "url": "https://github.com/tobikuehl/irt-analysis-pipeline",
+      "updated": "2026-12-10"
+    },
+    {
+      "repo": "supertony8/Termux-Bridge-APK-Server",
+      "stars": 0,
+      "desc": "Termux Bridge APK Server & API Suite Android HTTP REST Bridge APK generator and API suite for Termux, Python scripts, and web automation wit",
+      "url": "https://github.com/supertony8/Termux-Bridge-APK-Server",
+      "updated": "2026-08-27"
+    },
+    {
+      "repo": "fferi16/claude-tablet",
+      "stars": 0,
+      "desc": "Run Claude Code on your Android tablet or phone: touch-first app with dictation, read-aloud, floating Claude button, live camera and tablet ",
+      "url": "https://github.com/fferi16/claude-tablet",
+      "updated": "2026-11-27"
+    },
+    {
+      "repo": "al415607/imou-ranger-dual-api-control",
+      "stars": 0,
+      "desc": "Control motion and human detection on Imou Ranger Dual cameras using Python and the Imou Open Platform API. Supports Android automation with",
+      "url": "https://github.com/al415607/imou-ranger-dual-api-control",
+      "updated": "2026-10-13"
+    }
+  ]
+}

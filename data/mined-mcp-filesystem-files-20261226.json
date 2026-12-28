@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server filesystem files",
+  "count": 8,
+  "items": [
+    {
+      "repo": "agent-infra/sandbox",
+      "stars": 6508,
+      "desc": "All-in-One Sandbox for AI Agents that combines Browser, Shell, File, MCP and VSCode Server in a single Docker container.",
+      "url": "https://github.com/agent-infra/sandbox",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "mark3labs/mcp-filesystem-server",
+      "stars": 698,
+      "desc": "Go server implementing Model Context Protocol (MCP) for filesystem operations.",
+      "url": "https://github.com/mark3labs/mcp-filesystem-server",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "rust-mcp-stack/rust-mcp-filesystem",
+      "stars": 194,
+      "desc": "Blazing-fast, asynchronous MCP server for seamless filesystem operations.",
+      "url": "https://github.com/rust-mcp-stack/rust-mcp-filesystem",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "efforthye/fast-filesystem-mcp",
+      "stars": 66,
+      "desc": "A high-performance Model Context Protocol (MCP) server that provides secure filesystem access for Claude and other AI assistants.",
+      "url": "https://github.com/efforthye/fast-filesystem-mcp",
+      "updated": "2026-12-16"
+    },
+    {
+      "repo": "cyanheads/filesystem-mcp-server",
+      "stars": 56,
+      "desc": "A Model Context Protocol (MCP) server for platform-agnostic file capabilities, including advanced search/replace and directory tree traversal",
+      "url": "https://github.com/cyanheads/filesystem-mcp-server",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "MarcusJellinghaus/mcp-workspace",
+      "stars": 49,
+      "desc": "MCP Workspace Server: A secure Model Context Protocol server providing file, git, and GitHub tools for AI assistants within a sandboxed project directory.",
+      "url": "https://github.com/MarcusJellinghaus/mcp-workspace",
+      "updated": "2026-11-12"
+    },
+    {
+      "repo": "j0hanz/filesystem-mcp",
+      "stars": 36,
+      "desc": "Filesystem MCP server for AI assistants. Search, read, edit, and manage local files in directories you choose.",
+      "url": "https://github.com/j0hanz/filesystem-mcp",
+      "updated": "2026-12-14"
+    },
+    {
+      "repo": "strawgate/filesystem-operations-mcp",
+      "stars": 25,
+      "desc": "MCP Server for reading many files at the same time",
+      "url": "https://github.com/strawgate/filesystem-operations-mcp",
+      "updated": "2026-09-23"
+    }
+  ]
+}

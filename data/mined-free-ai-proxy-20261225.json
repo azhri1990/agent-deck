@@ -1,0 +1,62 @@
+{
+  "generated": "2026-12-25",
+  "count": 8,
+  "items": [
+    {
+      "repo": "haikuist/quota-pilot",
+      "stars": 0,
+      "desc": "Local ledger + OpenAI-compatible proxy for Alibaba Bailian and DeepSeek free quotas: track remaining quota, burn expiring-first, reconcile w",
+      "url": "https://github.com/haikuist/quota-pilot",
+      "updated": "2026-12-13"
+    },
+    {
+      "repo": "jhammant/free-llm-skill",
+      "stars": 8,
+      "desc": "Pool the free tiers of several LLM providers behind one OpenAI-compatible endpoint — rate-limit aware, never exceeds a published limit, neve",
+      "url": "https://github.com/jhammant/free-llm-skill",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "apimarty19x/llm-api-proxy-free-tier",
+      "stars": 71,
+      "desc": "AI API gateway / relay: 307 models behind one OpenAI-compatible key. image2.5 $0.0085/image, Seedance 2.0 Mini $0.01056/sec, LLM from $0.022",
+      "url": "https://github.com/apimarty19x/llm-api-proxy-free-tier",
+      "updated": "2026-12-13"
+    },
+    {
+      "repo": "apimartbfu0iej/api-proxy-free-tier",
+      "stars": 73,
+      "desc": "AI API gateway / relay: 307 models behind one OpenAI-compatible key. image2.5 $0.0085/image, Seedance 2.0 Mini $0.01056/sec, LLM from $0.022",
+      "url": "https://github.com/apimartbfu0iej/api-proxy-free-tier",
+      "updated": "2026-11-12"
+    },
+    {
+      "repo": "12errh/freepi-proxy",
+      "stars": 5,
+      "desc": "Zero-dependency local OpenAI-compatible proxy, dashboard, chat UI, and MCP server for free-pi (freepi.ai). Runs on Node.js ≥ 22 or Bun — no ",
+      "url": "https://github.com/12errh/freepi-proxy",
+      "updated": "2026-12-19"
+    },
+    {
+      "repo": "ihsan-ramadhan/freepi-bridge",
+      "stars": 45,
+      "desc": "An OpenAI-compatible HTTP API for a freepi account: one static rust binary, no runtime, no extra services.",
+      "url": "https://github.com/ihsan-ramadhan/freepi-bridge",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "Lord-Duo/free-llm-gateway",
+      "stars": 1,
+      "desc": "OpenAI-compatible proxy that chains free-tier LLM providers (MegaSeek, Groq, OpenRouter, Gemini) with automatic fallback on rate limits. Zer",
+      "url": "https://github.com/Lord-Duo/free-llm-gateway",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "Aviatorxx/free-llm-guard",
+      "stars": 0,
+      "desc": "Local OpenAI-compatible firewall, budget circuit breaker, and cross-platform official free-tier / Ollama fallback proxy for coding agents.",
+      "url": "https://github.com/Aviatorxx/free-llm-guard",
+      "updated": "2026-12-23"
+    }
+  ]
+}

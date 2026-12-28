@@ -1,0 +1,115 @@
+{
+  "mined_at": "2026-12-26",
+  "source": "github-search",
+  "query": "home assistant mcp server",
+  "items": [
+    {
+      "name": "Coolver/home-assistant-vibecode-agent",
+      "url": "https://github.com/Coolver/home-assistant-vibecode-agent",
+      "stars": 668,
+      "description": "Home Assistant MCP server agent. Enable Claude Code, Cursor, VS Code or any MCP-enabled IDE to help you vibe-code and manage Home Assistant: create and debug automations, design dashboards, tweak them",
+      "topics": [
+        "claude",
+        "claudecode",
+        "cursor-ai",
+        "home-assistant",
+        "home-assistant-addons",
+        "home-automation",
+        "homeassistant",
+        "mcp-server"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "tevonsb/homeassistant-mcp",
+      "url": "https://github.com/tevonsb/homeassistant-mcp",
+      "stars": 572,
+      "description": "A MCP server for Home Assistant",
+      "topics": [],
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "voska/hass-mcp",
+      "url": "https://github.com/voska/hass-mcp",
+      "stars": 352,
+      "description": "Control and query Home Assistant from Claude and other LLMs — a Model Context Protocol (MCP) server.",
+      "topics": [
+        "ai",
+        "anthropic",
+        "claude",
+        "home-assistant",
+        "home-automation",
+        "homeassistant",
+        "llm",
+        "mcp"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "samosa-ai-com/Chanakya-Local-Friend",
+      "url": "https://github.com/samosa-ai-com/Chanakya-Local-Friend",
+      "stars": 213,
+      "description": "Chanakya is an advanced, open-source, and self-hostable voice assistant designed for privacy, power, and flexibility. It leverages local AI/ML models to ensure your data stays with you. It Integrates ",
+      "topics": [],
+      "license": "NOASSERTION"
+    },
+    {
+      "name": "mr-tbot/mesh-api",
+      "url": "https://github.com/mr-tbot/mesh-api",
+      "stars": 194,
+      "description": "MESH-API  — Off-Grid AI & API Router & with MCP server & over 30 API extensions for Meshtastic & MeshCore - Seamlessly connect LM Studio, Ollama, AI Providers , 3rd-party APIs, Agents & Home Assistant",
+      "topics": [
+        "ai",
+        "api",
+        "chatbot",
+        "chatgpt",
+        "claude",
+        "deepseek",
+        "discord",
+        "emergency"
+      ],
+      "license": "GPL-3.0"
+    },
+    {
+      "name": "reolink/reolink-cli",
+      "url": "https://github.com/reolink/reolink-cli",
+      "stars": 132,
+      "description": "Local command-line control for Reolink cameras, doorbells, and NVRs — LAN only, no cloud account. JSON by default, with an MCP server and an agent skill. Works with Home Assistant, Frigate, and go2rtc",
+      "topics": [
+        "agent-skills",
+        "camera",
+        "claude-code",
+        "cli",
+        "doorbell",
+        "frigate",
+        "go2rtc",
+        "hermes"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "grimashevich/sweethome3d-mcp-server",
+      "url": "https://github.com/grimashevich/sweethome3d-mcp-server",
+      "stars": 117,
+      "description": "Sweet Home 3D plugin with a built-in HTTP MCP server — connect any AI assistant or coding agent to Sweet Home 3D",
+      "topics": [
+        "3d",
+        "ai-agents",
+        "interior-design",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "sweethome3d"
+      ],
+      "license": "GPL-2.0"
+    },
+    {
+      "name": "robbrad/homeassistant-mcp",
+      "url": "https://github.com/robbrad/homeassistant-mcp",
+      "stars": 106,
+      "description": "Home Assistant MCP Server - Control your smart home with AI assistants via the Model Context Protocol",
+      "topics": [],
+      "license": "MIT"
+    }
+  ]
+}

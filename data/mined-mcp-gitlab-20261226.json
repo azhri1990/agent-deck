@@ -1,0 +1,77 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server gitlab",
+  "count": 10,
+  "items": [
+    {
+      "repo": "zereight/gitlab-mcp",
+      "stars": 2169,
+      "desc": "MCP server for GitLab: 294 tools for projects, MRs, issues, pipelines, wikis and more via the GitLab REST/GraphQL API",
+      "url": "https://github.com/zereight/gitlab-mcp",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "MustacheCase/zanadir",
+      "stars": 206,
+      "desc": "Open-source CI/CD security tool: finds the security checks your pipeline is missing, and the ones that can never fail the build. CLI, GitHub Action, Claude Code",
+      "url": "https://github.com/MustacheCase/zanadir",
+      "updated": "2026-12-26"
+    },
+    {
+      "repo": "trahloff/Aldine",
+      "stars": 187,
+      "desc": "Aldine: self-hosted, open-source collaborative LaTeX editor (an Overleaf alternative). Real-time editing, git branches, GitHub/GitLab/Gitea sync, Zotero, MCP se",
+      "url": "https://github.com/trahloff/Aldine",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "ali-kamali/Axon.MCP.Server",
+      "stars": 167,
+      "desc": "Transform your codebase into an intelligent knowledge base for AI-powered development with Cursor IDE, Google AntiGravity, and MCP-enabled assistants",
+      "url": "https://github.com/ali-kamali/Axon.MCP.Server",
+      "updated": "2026-12-14"
+    },
+    {
+      "repo": "akari-sora/synology-nas-cli",
+      "stars": 161,
+      "desc": "nas: a zero-dependency Python CLI + MCP server for Synology DSM 7. One-command audit and fix for the C3RB3R / .L0CK3D ransomware campaign; hand it to your AI ag",
+      "url": "https://github.com/akari-sora/synology-nas-cli",
+      "updated": "2026-12-21"
+    },
+    {
+      "repo": "nguyenvanduocit/all-in-one-model-context-protocol",
+      "stars": 105,
+      "desc": "🚀 All-in-one MCP server with AI search, RAG, and multi-service integrations (GitLab/Jira/Confluence/YouTube) for AI-enhanced development workflows",
+      "url": "https://github.com/nguyenvanduocit/all-in-one-model-context-protocol",
+      "updated": "2026-12-05"
+    },
+    {
+      "repo": "yoda-digital/mcp-gitlab-server",
+      "stars": 66,
+      "desc": "Production-grade GitLab MCP server with 86 tools — full GitLab control from any AI agent (Claude, Cursor, Zed).",
+      "url": "https://github.com/yoda-digital/mcp-gitlab-server",
+      "updated": "2026-11-13"
+    },
+    {
+      "repo": "jmrplens/gitlab-mcp-server",
+      "stars": 58,
+      "desc": "Open source GitLab MCP server for AI assistants: 2-tool dynamic find/execute over 850+ GitLab actions (1,000+ Enterprise), stdio/HTTP/OAuth, safe/read-only mode",
+      "url": "https://github.com/jmrplens/gitlab-mcp-server",
+      "updated": "2026-12-26"
+    },
+    {
+      "repo": "aligndottech/align-cli",
+      "stars": 39,
+      "desc": "Your AI agents know the code. They don't know the company. Free, local CLI and MCP server that imports your team's decisions from Jira, Confluence, Linear, Noti",
+      "url": "https://github.com/aligndottech/align-cli",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "athapong/aio-mcp",
+      "stars": 38,
+      "desc": "🚀 All-in-one MCP server with AI search, RAG, and multi-service integrations (GitLab/Jira/Confluence/YouTube) for AI-enhanced development workflows. Folk from ht",
+      "url": "https://github.com/athapong/aio-mcp",
+      "updated": "2026-12-18"
+    }
+  ]
+}

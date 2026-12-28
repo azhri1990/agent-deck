@@ -1,0 +1,76 @@
+{
+  "generated": "2026-12-25",
+  "count": 10,
+  "items": [
+    {
+      "repo": "26zl/cybersec-toolkit",
+      "stars": 129,
+      "desc": "One command installs 670+ security tools on Debian/Ubuntu/Kali, Fedora, Arch, openSUSE and Termux. Its authorization-gated MCP server runs t",
+      "url": "https://github.com/26zl/cybersec-toolkit",
+      "updated": "2026-12-20"
+    },
+    {
+      "repo": "Sweezy88/opencode-termux-browser-skill",
+      "stars": 0,
+      "desc": "OpenCode skill: browser-first web research on Termux/proot (Firefox via OpenCode Browse, headless + headed Termux:X11 handoff for login/2FA/",
+      "url": "https://github.com/Sweezy88/opencode-termux-browser-skill",
+      "updated": "2026-12-15"
+    },
+    {
+      "repo": "rndsa/opencode-termux",
+      "stars": 0,
+      "desc": "Native OpenCode for Termux (Android aarch64) with interactive modular skills manager and architecture references",
+      "url": "https://github.com/rndsa/opencode-termux",
+      "updated": "2026-10-04"
+    },
+    {
+      "repo": "senpaiorbit/termux-opencode-setup",
+      "stars": 0,
+      "desc": "OpenCode + oh-my-opencode-slim on Termux/Android: install guide, free-model presets (Kilo + Zen), MCPs, skills, troubleshooting",
+      "url": "https://github.com/senpaiorbit/termux-opencode-setup",
+      "updated": "2026-11-20"
+    },
+    {
+      "repo": "DesolateMartial553/opencode-starter-android",
+      "stars": 0,
+      "desc": "OpenCode on Android: one-line Termux installer with tmux, research and analytics skills",
+      "url": "https://github.com/DesolateMartial553/opencode-starter-android",
+      "updated": "2026-11-01"
+    },
+    {
+      "repo": "MIOM-2025/opencode-skills-manual",
+      "stars": 0,
+      "desc": "Android + Termux 上的 OpenCode 技能手册合集：26 个技能，含环境依赖、权限清单与可直接运行的脚本",
+      "url": "https://github.com/MIOM-2025/opencode-skills-manual",
+      "updated": "2026-11-02"
+    },
+    {
+      "repo": "As-ok99/My-GoogleSearchTermux",
+      "stars": 0,
+      "desc": "Prompt Master: OpenCode V1 & MCP on Termux + Web Design Skills Knowledge Base (Nov 2026 Edition)",
+      "url": "https://github.com/As-ok99/My-GoogleSearchTermux",
+      "updated": "2026-11-26"
+    },
+    {
+      "repo": "Gm-aaa/opencode-android-operator-skill",
+      "stars": 0,
+      "desc": "A safety-hardened OpenCode skill and agent for controlling Android apps from a rooted Linux chroot.",
+      "url": "https://github.com/Gm-aaa/opencode-android-operator-skill",
+      "updated": "2026-07-24"
+    },
+    {
+      "repo": "omxreedit/OpenCode-Studio",
+      "stars": 0,
+      "desc": "Obsidian-dark Jetpack Compose Android developer console for local OpenCode CLI, shell workflows, offline agent skills, and a GitHub skills m",
+      "url": "https://github.com/omxreedit/OpenCode-Studio",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "Bvesroy/opencode-setup",
+      "stars": 0,
+      "desc": "One-command installer for a complete OpenCode v2 setup (config, providers, agents, commands, plugins, 235-skill library) on macOS, Linux, Wi",
+      "url": "https://github.com/Bvesroy/opencode-setup",
+      "updated": "2026-12-15"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server redis cache",
+  "count": 8,
+  "items": [
+    {
+      "repo": "zhenruyan/postgrebase",
+      "stars": 102,
+      "desc": "AI-Native No-Code API Development Platform  Based on PocketBase, with native PostgreSQL/MySQL/SQLite support, built-in MCP server, hybrid caching (Redis / memor",
+      "url": "https://github.com/zhenruyan/postgrebase",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "Rohit-Dnath/RAMen",
+      "stars": 40,
+      "desc": "RAMen is a fast in-memory data store like Redis, but built for AI: drop-in Redis protocol, native vector search, semantic caching, and a built-in MCP server for",
+      "url": "https://github.com/Rohit-Dnath/RAMen",
+      "updated": "2026-12-17"
+    },
+    {
+      "repo": "prajwalnayak7/mcp-server-redis",
+      "stars": 25,
+      "desc": "MCP server to interact with Redis Server, AWS Memory DB, etc for caching or other use-cases where in-memory and key-value based storage is appropriate",
+      "url": "https://github.com/prajwalnayak7/mcp-server-redis",
+      "updated": "2026-08-20"
+    },
+    {
+      "repo": "ABMJ/tenable-sc-mcp-server",
+      "stars": 10,
+      "desc": "Production-ready MCP server for Tenable Security Center with intelligent caching. 90% token savings, 1000x faster responses.",
+      "url": "https://github.com/ABMJ/tenable-sc-mcp-server",
+      "updated": "2026-12-18"
+    },
+    {
+      "repo": "corenzy/mcpinger",
+      "stars": 3,
+      "desc": "McPinger is a high-performance, lightweight Minecraft Server Status API built with Go and the Fiber web framework. It allows you to query the status of both Jav",
+      "url": "https://github.com/corenzy/mcpinger",
+      "updated": "2026-11-21"
+    },
+    {
+      "repo": "anIcedAntFA/goshort",
+      "stars": 3,
+      "desc": "Self-hosted URL shortener in Go — single binary, SQLite-backed, zero config. Custom aliases, expiration, CLI, Redis cache, MCP server for AI agents (Claude Code",
+      "url": "https://github.com/anIcedAntFA/goshort",
+      "updated": "2026-12-14"
+    },
+    {
+      "repo": "YawLabs/redis-mcp",
+      "stars": 2,
+      "desc": "Redis MCP server -- SCAN-based key exploration, TTL/memory/keyspace introspection, slowlog + INFO health, and a DBA advisor for AI assistants",
+      "url": "https://github.com/YawLabs/redis-mcp",
+      "updated": "2026-11-12"
+    },
+    {
+      "repo": "batraparas/calensync",
+      "stars": 2,
+      "desc": "Java 21 & Spring Boot 3.4 hexagonal clearing calendar engine — 204 countries, L1/L2 versioned caching, Spring AI MCP server, PostgreSQL/Flyway, Redis, Prometheu",
+      "url": "https://github.com/batraparas/calensync",
+      "updated": "2026-12-24"
+    }
+  ]
+}

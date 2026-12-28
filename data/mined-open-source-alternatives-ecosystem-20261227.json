@@ -1,0 +1,4425 @@
+{
+  "generated": "2026-12-27",
+  "query": "broad mine: open-source alternatives ecosystem (openalternative.org, opensourcealternative.to, openalternatives.online, webcatalog openalternative app, piotrkulpinski/open-source-alternatives) + Neo4j AI systems use case",
+  "sources_mined": [
+    {
+      "name": "OpenAlternative.org alternatives index",
+      "url": "https://openalternative.org/alternatives/",
+      "type": "web",
+      "evidence": "HTTP 200; 380 proprietary products listed (A-Z) with 3+ OSS alternatives each; categories and <3-alternatives section present"
+    },
+    {
+      "name": "OpenAlternative (piotrkulpinski/open-source-alternatives)",
+      "url": "https://github.com/piotrkulpinski/open-source-alternatives",
+      "type": "github",
+      "evidence": "gh repo view: 7004 stars, 351 forks, CC0-1.0, updated 2026-12-27T01:29:23Z",
+      "stars": 7004,
+      "forks": 351,
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "OpenAlternative.co (repo-backed site)",
+      "url": "https://openalternative.co",
+      "type": "web",
+      "evidence": "repo README points to openalternative.co; site catalog of OSS alternatives"
+    },
+    {
+      "name": "opensourcealternative.to",
+      "url": "https://opensourcealternative.to/",
+      "type": "web",
+      "evidence": "HTTP 200; 501 alternatives listed; categories/languages/licenses filters; projects incl omnigraph, grafana, metabase, appsmith, gitea, etc."
+    },
+    {
+      "name": "openalternatives.online",
+      "url": "https://www.openalternatives.online/",
+      "type": "web",
+      "evidence": "HTTP 200; 81 categories, alternatives index for SaaS (A-Z) incl ChatGPT/Copilot/Notion/Slack/Jira/GitHub etc."
+    },
+    {
+      "name": "webcatalog OpenAlternative app listing",
+      "url": "https://webcatalog.io/en/apps/openalternative",
+      "type": "web",
+      "evidence": "HTTP 200; desktop app wrapper listing for openalternative.co (Mac/Windows/Linux/WebCatalog)"
+    },
+    {
+      "name": "Neo4j AI systems use case",
+      "url": "https://neo4j.com/use-cases/ai-systems/",
+      "type": "web",
+      "evidence": "HTTP 200; GraphRAG/agent memory/MCP/agent skills/knowledge graph guidance for AI systems"
+    }
+  ],
+  "summary": {
+    "awesome_list_total_items": 908,
+    "awesome_list_relevant_ai_agent_items": 274,
+    "openalternative_org_products_indexed": 380,
+    "opensourcealternative_to_listed": 501,
+    "openalternatives_online_categories": 81,
+    "harvest_openalternatives_online_pages_count": 81,
+    "harvest_openalternatives_online_pages_source_count": 81,
+    "harvest_osalt_meta_pages_count": 120,
+    "harvest_osalt_meta_pages_source_count": 120
+  },
+  "relevant_items_from_awesome_open_source_alternatives": [
+    {
+      "name": "Social Fetch",
+      "url": "https://www.socialfetch.dev/?utm_source=openalternative&utm_medium=sponsored_directory&utm_campaign=gc028_gold_202612_oss_sdk_88platforms",
+      "desc": "Social media scraper for AI agents & apps. Zero proxies or maintenance."
+    },
+    {
+      "name": "Postiz",
+      "url": "https://go.openalternative.co/postiz?utm_source=openalternative.co",
+      "desc": "The All-in-One agentic social media scheduling tool"
+    },
+    {
+      "name": "Windshift",
+      "url": "https://windshift.sh?utm_source=openalternative.co",
+      "desc": "The self-hosted platform that replaces Jira."
+    },
+    {
+      "name": "Rakazo",
+      "url": "https://go.openalternative.co/rakazo?utm_source=openalternative.co",
+      "desc": "Persistent AI teammates you can self-host."
+    },
+    {
+      "name": "Cayu",
+      "url": "https://openalternative.co/cayu",
+      "desc": "Python framework for long-running AI agents with human approvals and spending limits `Apache-2.0` `⭐ 974`"
+    },
+    {
+      "name": "Parlant",
+      "url": "https://openalternative.co/parlant",
+      "desc": "Structured control layer for customer-facing AI agents `Apache-2.0` `⭐ 18K`"
+    },
+    {
+      "name": "Agent Router",
+      "url": "https://openalternative.co/agent-router",
+      "desc": "Open source control plane for agentic traffic `Apache-2.0` `⭐ 2.6K`"
+    },
+    {
+      "name": "Agent Zero",
+      "url": "https://openalternative.co/agent-zero",
+      "desc": "Agentic AI framework that runs, learns, and self-corrects `MIT` `⭐ 20K`"
+    },
+    {
+      "name": "agentgateway",
+      "url": "https://openalternative.co/agentgateway",
+      "desc": "One gateway for LLM, MCP and agent traffic with policy and cost tracking `Apache-2.0` `⭐ 7K`"
+    },
+    {
+      "name": "AgentOS",
+      "url": "https://openalternative.co/agentos",
+      "desc": "TypeScript framework for building autonomous AI agents `Apache-2.0` `⭐ 699`"
+    },
+    {
+      "name": "Agno",
+      "url": "https://openalternative.co/agno",
+      "desc": "Model-agnostic platform for building intelligent AI agents `Apache-2.0` `⭐ 44K`"
+    },
+    {
+      "name": "AutoGPT",
+      "url": "https://openalternative.co/autogpt",
+      "desc": "Build and run AI agents that handle recurring work for you `Other` `⭐ 189K`"
+    },
+    {
+      "name": "Bifrost",
+      "url": "https://openalternative.co/bifrost",
+      "desc": "Ultra-fast AI gateway with enterprise-grade reliability `Apache-2.0` `⭐ 11K`"
+    },
+    {
+      "name": "Botpress",
+      "url": "https://openalternative.co/botpress",
+      "desc": "Build powerful AI agents with cutting-edge LLM technology `MIT` `⭐ 15K`"
+    },
+    {
+      "name": "ByteChef",
+      "url": "https://openalternative.co/bytechef",
+      "desc": "Build AI agents and automate complex workflows seamlessly `Apache-2.0` `⭐ 1.1K`"
+    },
+    {
+      "name": "CodeZero",
+      "url": "https://openalternative.co/codezero",
+      "desc": "Build complex automations without code, deploy anywhere with full control `MIT` `⭐ 69`"
+    },
+    {
+      "name": "Dify",
+      "url": "https://openalternative.co/dify",
+      "desc": "Build and deploy AI agents and RAG pipelines visually `⭐ 164K`"
+    },
+    {
+      "name": "Dograh",
+      "url": "https://openalternative.co/dograh",
+      "desc": "Self-hostable voice agent platform with full model control `BSD-2-Clause` `⭐ 6.5K`"
+    },
+    {
+      "name": "E2B",
+      "url": "https://openalternative.co/e2b",
+      "desc": "Secure cloud environments for enterprise AI agents `Apache-2.0` `⭐ 15K`"
+    },
+    {
+      "name": "Executor",
+      "url": "https://openalternative.co/executor",
+      "desc": "One MCP server connecting your agent to every account `MIT` `⭐ 5K`"
+    },
+    {
+      "name": "Giselle",
+      "url": "https://openalternative.co/giselle",
+      "desc": "Build and deploy AI agents through visual workflows `Apache-2.0` `⭐ 565`"
+    },
+    {
+      "name": "Goose",
+      "url": "https://openalternative.co/goose",
+      "desc": "General-purpose AI agent for code, workflows, and more `Apache-2.0` `⭐ 58K`"
+    },
+    {
+      "name": "Grepture",
+      "url": "https://openalternative.co/grepture",
+      "desc": "Redact PII and secrets from LLM requests, then restore them `AGPL-3.0` `⭐ 13`"
+    },
+    {
+      "name": "Hermes Agent",
+      "url": "https://openalternative.co/hermes-agent",
+      "desc": "Desktop AI agent with persistent memory across platforms `MIT` `⭐ 276K`"
+    },
+    {
+      "name": "Hexabot",
+      "url": "https://openalternative.co/hexabot",
+      "desc": "Self-hosted AI agents and workflows across any channel `AGPL-3.0` `⭐ 1.2K`"
+    },
+    {
+      "name": "IronClaw",
+      "url": "https://openalternative.co/ironclaw",
+      "desc": "AI agent runtime with encrypted enclaves for your secrets `Apache-2.0` `⭐ 13K`"
+    },
+    {
+      "name": "Kortix",
+      "url": "https://openalternative.co/kortix",
+      "desc": "AI workforce platform where agents, skills, and memory live in your repo `Elastic-2.0` `⭐ 21K`"
+    },
+    {
+      "name": "Langflow",
+      "url": "https://openalternative.co/langflow",
+      "desc": "Visual builder for AI agents and RAG pipelines `MIT` `⭐ 157K`"
+    },
+    {
+      "name": "Letta",
+      "url": "https://openalternative.co/letta",
+      "desc": "Stateful AI agents that remember, learn, and improve over time `Apache-2.0` `⭐ 4.1K`"
+    },
+    {
+      "name": "LiteLLM",
+      "url": "https://openalternative.co/litellm",
+      "desc": "LLM gateway for auth, load balancing, and spend tracking `⭐ 66K`"
+    },
+    {
+      "name": "LiveKit",
+      "url": "https://openalternative.co/livekit",
+      "desc": "Full-stack platform for voice, video, and physical AI agents `Apache-2.0` `⭐ 23K`"
+    },
+    {
+      "name": "LLM Gateway",
+      "url": "https://openalternative.co/llm-gateway",
+      "desc": "Unified API for all LLM providers with analytics `MIT` `⭐ 1.8K`"
+    },
+    {
+      "name": "LobeHub",
+      "url": "https://openalternative.co/lobechat",
+      "desc": "AI agents that work inside your team chats and learn over time `Other` `⭐ 87K`"
+    },
+    {
+      "name": "Mem0",
+      "url": "https://openalternative.co/mem0",
+      "desc": "Persistent memory layer for AI agents and apps `Apache-2.0` `⭐ 71K`"
+    },
+    {
+      "name": "Multica",
+      "url": "https://openalternative.co/multica",
+      "desc": "Project management for teams mixing humans and AI agents `⭐ 62K`"
+    },
+    {
+      "name": "nanobot",
+      "url": "https://openalternative.co/nanobot",
+      "desc": "Self-hosted AI agent for chat, automation, and workflows `MIT` `⭐ 51K`"
+    },
+    {
+      "name": "NemoClaw",
+      "url": "https://openalternative.co/nemoclaw",
+      "desc": "Open blueprints for governed, always-on AI agents `Apache-2.0` `⭐ 23K`"
+    },
+    {
+      "name": "Omnara",
+      "url": "https://openalternative.co/omnara",
+      "desc": "One API to deploy and run agents on any model or machine `Apache-2.0` `⭐ 3.5K`"
+    },
+    {
+      "name": "OpenComputer",
+      "url": "https://openalternative.co/opencomputer",
+      "desc": "Persistent cloud VMs that hibernate and wake in seconds `Apache-2.0` `⭐ 2.1K`"
+    },
+    {
+      "name": "Otari",
+      "url": "https://openalternative.co/otari",
+      "desc": "Route LLM requests through one gateway with budgets and logs `Apache-2.0` `⭐ 1.1K`"
+    },
+    {
+      "name": "Paperclip",
+      "url": "https://openalternative.co/paperclip",
+      "desc": "Org chart, budgets, and governance for AI agent teams `MIT` `⭐ 124K`"
+    },
+    {
+      "name": "Portkey AI Gateway",
+      "url": "https://openalternative.co/portkey-ai-gateway",
+      "desc": "Complete production stack for AI teams `MIT` `⭐ 14K`"
+    },
+    {
+      "name": "Rivet",
+      "url": "https://openalternative.co/rivet",
+      "desc": "Build stateful backends with in-memory actors `Apache-2.0` `⭐ 7.1K`"
+    },
+    {
+      "name": "Sim",
+      "url": "https://openalternative.co/sim",
+      "desc": "Build, deploy, and govern AI agents from one workspace `Apache-2.0` `⭐ 30K`"
+    },
+    {
+      "name": "Tiledesk",
+      "url": "https://openalternative.co/tiledesk",
+      "desc": "No-code platform to build AI agents and automate support `MIT` `⭐ 20`"
+    },
+    {
+      "name": "Treg",
+      "url": "https://openalternative.co/treg",
+      "desc": "Pay per call for the tools your AI agent uses `Other` `⭐ 11K`"
+    },
+    {
+      "name": "ZeroClaw",
+      "url": "https://openalternative.co/zeroclaw",
+      "desc": "Self-hosted AI agent with 70+ providers and 30+ channels `Apache-2.0` `⭐ 34K`"
+    },
+    {
+      "name": "Agenta",
+      "url": "https://openalternative.co/agenta",
+      "desc": "Build, automate, and improve AI agents with your team `MIT` `⭐ 5K`"
+    },
+    {
+      "name": "Arize Phoenix",
+      "url": "https://openalternative.co/arize-phoenix",
+      "desc": "Open-source LLM tracing & evaluation for AI optimization `Elastic-2.0` `⭐ 13K`"
+    },
+    {
+      "name": "dstack",
+      "url": "https://openalternative.co/dstack",
+      "desc": "GPU orchestration across clouds, Kubernetes, and on-prem `MPL-2.0` `⭐ 2.4K`"
+    },
+    {
+      "name": "Laminar",
+      "url": "https://openalternative.co/laminar",
+      "desc": "AI-powered platform for engineering LLM products `Apache-2.0` `⭐ 3.6K`"
+    },
+    {
+      "name": "Langfuse",
+      "url": "https://openalternative.co/langfuse",
+      "desc": "Open source LLM engineering platform for AI-powered applications `MIT` `⭐ 39K`"
+    },
+    {
+      "name": "LangWatch",
+      "url": "https://openalternative.co/langwatch",
+      "desc": "Simulation-based testing and evaluation for AI agents `Apache-2.0` `⭐ 5.1K`"
+    },
+    {
+      "name": "Latitude",
+      "url": "https://openalternative.co/latitude",
+      "desc": "Full observability for AI agents in production `MIT` `⭐ 4.8K`"
+    },
+    {
+      "name": "llama.cpp",
+      "url": "https://openalternative.co/llama-cpp",
+      "desc": "Run LLMs locally with minimal setup, maximum hardware support `MIT` `⭐ 141K`"
+    },
+    {
+      "name": "LocalAI",
+      "url": "https://openalternative.co/localai",
+      "desc": "Self-hosted AI runtime for text, voice, vision, and agents `MIT` `⭐ 51K`"
+    },
+    {
+      "name": "Ollama",
+      "url": "https://openalternative.co/ollama",
+      "desc": "Run open-source LLMs locally on your own machine `MIT` `⭐ 191K`"
+    },
+    {
+      "name": "OpenLIT",
+      "url": "https://openalternative.co/openlit",
+      "desc": "Monitor, debug, and scale LLM applications with ease `Apache-2.0` `⭐ 3.2K`"
+    },
+    {
+      "name": "OpenLLMetry",
+      "url": "https://openalternative.co/openllmetry",
+      "desc": "Monitor LLM performance with open-source observability `Apache-2.0` `⭐ 7.6K`"
+    },
+    {
+      "name": "Spanlens",
+      "url": "https://openalternative.co/spanlens",
+      "desc": "LLM observability: cost, latency, and traces in one place `MIT` `⭐ 13`"
+    },
+    {
+      "name": "vLLM",
+      "url": "https://openalternative.co/vllm",
+      "desc": "High-throughput, memory-efficient serving engine for LLMs `Apache-2.0` `⭐ 100K`"
+    },
+    {
+      "name": "5ire",
+      "url": "https://openalternative.co/5ire",
+      "desc": "Smart desktop AI assistant with powerful local knowledge features `⭐ 5.4K`"
+    },
+    {
+      "name": "AnythingLLM",
+      "url": "https://openalternative.co/anythingllm",
+      "desc": "Chat with your documents using any LLM, fully private `MIT` `⭐ 70K`"
+    },
+    {
+      "name": "Browser Operator",
+      "url": "https://openalternative.co/browser-operator",
+      "desc": "Open-source AI browser for intelligent web automation `BSD-3-Clause` `⭐ 514`"
+    },
+    {
+      "name": "Browser Use",
+      "url": "https://openalternative.co/browser-use",
+      "desc": "Let AI agents control any browser, at scale `MIT` `⭐ 124K`"
+    },
+    {
+      "name": "Codync",
+      "url": "https://openalternative.co/codync",
+      "desc": "Message your coding agents as bots from any device `Apache-2.0` `⭐ 2.8K`"
+    },
+    {
+      "name": "ego lite",
+      "url": "https://openalternative.co/ego-lite",
+      "desc": "Chromium browser built for sharing with AI agents `MIT` `⭐ 30K`"
+    },
+    {
+      "name": "Eigent",
+      "url": "https://openalternative.co/eigent",
+      "desc": "Desktop multi-agent workforce for automating real tasks `Apache-2.0` `⭐ 16K`"
+    },
+    {
+      "name": "Fullmoon",
+      "url": "https://openalternative.co/fullmoon",
+      "desc": "Chat with private and local large language models `MIT` `⭐ 2.3K`"
+    },
+    {
+      "name": "Inbox Zero",
+      "url": "https://openalternative.co/inboxzero",
+      "desc": "AI email assistant that automates, organizes, and declutters `AGPL-3.0` `⭐ 13K`"
+    },
+    {
+      "name": "Jarvis",
+      "url": "https://openalternative.co/jarvis",
+      "desc": "Dictate faster and control your Mac with voice `MIT` `⭐ 692`"
+    },
+    {
+      "name": "Khoj",
+      "url": "https://openalternative.co/khoj",
+      "desc": "AI second brain for research, automation, and personal agents `AGPL-3.0` `⭐ 39K`"
+    },
+    {
+      "name": "Leon",
+      "url": "https://openalternative.co/leon",
+      "desc": "Your open-source personal assistant for server automation `MIT` `⭐ 18K`"
+    },
+    {
+      "name": "Lightpanda",
+      "url": "https://openalternative.co/lightpanda",
+      "desc": "Fast, AI-native web browser built for automation and scraping `AGPL-3.0` `⭐ 44K`"
+    },
+    {
+      "name": "MausBot",
+      "url": "https://openalternative.co/mausbot",
+      "desc": "A team of AI agents in a chat app, on your own machine `Apache-2.0` `⭐ 33K`"
+    },
+    {
+      "name": "MaxKB",
+      "url": "https://openalternative.co/maxkb",
+      "desc": "AI assistant that enhances enterprise knowledge management `GPL-3.0` `⭐ 24K`"
+    },
+    {
+      "name": "NanoClaw",
+      "url": "https://openalternative.co/nanoclaw",
+      "desc": "Personal AI agent for messaging apps, containerized `MIT` `⭐ 31K`"
+    },
+    {
+      "name": "Nod",
+      "url": "https://openalternative.co/nod",
+      "desc": "A personal agent that handles web errands and asks first `Apache-2.0` `⭐ 8K`"
+    },
+    {
+      "name": "Nuphos",
+      "url": "https://openalternative.co/nuphos",
+      "desc": "One workspace for your AI agents, bots and the computers they run on `Apache-2.0` `⭐ 1.1K`"
+    },
+    {
+      "name": "Omni",
+      "url": "https://openalternative.co/omni",
+      "desc": "AI assistant that searches and answers across all your work tools `Apache-2.0` `⭐ 843`"
+    },
+    {
+      "name": "OpenBot",
+      "url": "https://openalternative.co/openbot",
+      "desc": "Run a team of AI agents together on your desktop `Other` `⭐ 19K`"
+    },
+    {
+      "name": "OpenClaw",
+      "url": "https://openalternative.co/openclaw",
+      "desc": "An AI assistant that acts, not just answers `MIT` `⭐ 397K`"
+    },
+    {
+      "name": "Pearl",
+      "url": "https://openalternative.co/pearl",
+      "desc": "AI-powered automation that lives in your Slack workspace `Apache-2.0` `⭐ 1.1K`"
+    },
+    {
+      "name": "Prismical",
+      "url": "https://openalternative.co/prismical",
+      "desc": "Transcribe meetings and voice notes with local AI, no bots required `MIT` `⭐ 154`"
+    },
+    {
+      "name": "screenpipe",
+      "url": "https://openalternative.co/screenpipe",
+      "desc": "24/7 screen and audio recorder with AI memory search `Other` `⭐ 23K`"
+    },
+    {
+      "name": "Skyvern",
+      "url": "https://openalternative.co/skyvern",
+      "desc": "Automate any website workflow with AI and computer vision `AGPL-3.0` `⭐ 24K`"
+    },
+    {
+      "name": "Steel",
+      "url": "https://openalternative.co/steel",
+      "desc": "Cloud browser sessions for AI agents and web automation `Apache-2.0` `⭐ 8.2K`"
+    },
+    {
+      "name": "Typebot",
+      "url": "https://openalternative.co/typebot",
+      "desc": "Create powerful chatbots without coding `⭐ 11K`"
+    },
+    {
+      "name": "ComfyUI",
+      "url": "https://openalternative.co/comfyui",
+      "desc": "Node-based visual AI workflows with control over every model `GPL-3.0` `⭐ 153K`"
+    },
+    {
+      "name": "CRM",
+      "url": "https://openalternative.co/crm",
+      "desc": "An agentic CRM that keeps records current automatically `MIT` `⭐ 13K`"
+    },
+    {
+      "name": "Krayin",
+      "url": "https://openalternative.co/krayin",
+      "desc": "Self-hosted CRM for enhanced business relationships `MIT` `⭐ 24K`"
+    },
+    {
+      "name": "Relaticle",
+      "url": "https://openalternative.co/relaticle",
+      "desc": "Self-hosted CRM your AI agents can read and update `AGPL-3.0` `⭐ 2K`"
+    },
+    {
+      "name": "Warpdrive",
+      "url": "https://openalternative.co/warpdrive",
+      "desc": "Self-hosted CRM for business development teams `MIT` `⭐ 884`"
+    },
+    {
+      "name": "MyCompany ERP",
+      "url": "https://openalternative.co/mycompany-erp",
+      "desc": "Self-hosted ERP and CRM for SMBs, no license fees `Apache-2.0` `⭐ 407`"
+    },
+    {
+      "name": "Crater",
+      "url": "https://openalternative.co/crater",
+      "desc": "AI-powered embedded AR/AP automation for platforms `AGPL-3.0` `⭐ 8.4K`"
+    },
+    {
+      "name": "ezBookkeeping",
+      "url": "https://openalternative.co/ezbookkeeping",
+      "desc": "Lightweight self-hosted bookkeeping with AI receipt scanning `MIT` `⭐ 6.3K`"
+    },
+    {
+      "name": "Hyperswitch",
+      "url": "https://openalternative.co/hyperswitch",
+      "desc": "Open source payment orchestrator for global transactions `Apache-2.0` `⭐ 47K`"
+    },
+    {
+      "name": "Invoice Ninja",
+      "url": "https://openalternative.co/invoice-ninja",
+      "desc": "Send invoices, accept payments, manage your business—all free `Elastic-2.0` `⭐ 11K`"
+    },
+    {
+      "name": "OpenSEO",
+      "url": "https://openalternative.co/openseo",
+      "desc": "Self-hosted SEO platform for keyword, backlink, and rank tracking `MIT` `⭐ 31K`"
+    },
+    {
+      "name": "Canonry",
+      "url": "https://openalternative.co/canonry",
+      "desc": "Self-hosted platform for running AEO with agents `MIT` `⭐ 236`"
+    },
+    {
+      "name": "Chatwoot",
+      "url": "https://openalternative.co/chatwoot",
+      "desc": "Omnichannel customer support with a built-in AI assistant `MIT` `⭐ 42K`"
+    },
+    {
+      "name": "Dittofeed",
+      "url": "https://openalternative.co/dittofeed",
+      "desc": "Open-source customer engagement platform for automation `MIT` `⭐ 3.1K`"
+    },
+    {
+      "name": "Elmo",
+      "url": "https://openalternative.co/elmo",
+      "desc": "Self-hosted AI visibility tracking for your brand `MIT` `⭐ 956`"
+    },
+    {
+      "name": "Listmonk",
+      "url": "https://openalternative.co/listmonk",
+      "desc": "Self-hosted newsletter and mailing list manager `AGPL-3.0` `⭐ 25K`"
+    },
+    {
+      "name": "Mautic",
+      "url": "https://openalternative.co/mautic",
+      "desc": "Open source marketing automation for everyone `⭐ 11K`"
+    },
+    {
+      "name": "Mixpost",
+      "url": "https://openalternative.co/mixpost",
+      "desc": "Self-hosted social media management without limits `AGPL-3.0` `⭐ 4.1K`"
+    },
+    {
+      "name": "Notifuse",
+      "url": "https://openalternative.co/notifuse",
+      "desc": "Self-hosted email platform with visual editor & analytics `AGPL-3.0` `⭐ 2.3K`"
+    },
+    {
+      "name": "Sendportal",
+      "url": "https://openalternative.co/sendportal",
+      "desc": "Self-hosted email marketing with unlimited everything `MIT` `⭐ 2.2K`"
+    },
+    {
+      "name": "SEOmator SEO Audit",
+      "url": "https://openalternative.co/seomator-seo-audit",
+      "desc": "Audit any website against 398 SEO rules from the terminal or your AI agent `MIT` `⭐ 1.3K`"
+    },
+    {
+      "name": "Shlink",
+      "url": "https://openalternative.co/shlink",
+      "desc": "The definitive self-hosted URL shortener `MIT` `⭐ 5.5K`"
+    },
+    {
+      "name": "TryPost",
+      "url": "https://openalternative.co/trypost",
+      "desc": "Schedule posts to every major social network, self-hosted `AGPL-3.0` `⭐ 1.7K`"
+    },
+    {
+      "name": "useSend",
+      "url": "https://openalternative.co/usesend",
+      "desc": "Pay per email sent, not for contact storage `AGPL-3.0` `⭐ 4.9K`"
+    },
+    {
+      "name": "BugPin",
+      "url": "https://openalternative.co/bugpin",
+      "desc": "Self-hosted visual bug reporting with screenshot annotation `AGPL-3.0` `⭐ 56`"
+    },
+    {
+      "name": "Sayr",
+      "url": "https://openalternative.co/sayr",
+      "desc": "Bridge internal workflows with public collaboration `⭐ 33`"
+    },
+    {
+      "name": "Macro Tasks",
+      "url": "https://openalternative.co/macro-tasks",
+      "desc": "Task management with GitHub sync and AI agents for devs `AGPL-3.0` `⭐ 7.2K`"
+    },
+    {
+      "name": "Tuff",
+      "url": "https://openalternative.co/tuff",
+      "desc": "Tasks, docs and chat with AI agents, one flat team price `AGPL-3.0` `⭐ 402`"
+    },
+    {
+      "name": "Colanode",
+      "url": "https://openalternative.co/colanode",
+      "desc": "Self-hosted team workspace with chat, docs, and databases `Apache-2.0` `⭐ 5.3K`"
+    },
+    {
+      "name": "It's a Plan",
+      "url": "https://openalternative.co/its-a-plan",
+      "desc": "Issue tracker where people and AI agents share one board `AGPL-3.0` `⭐ 3.5K`"
+    },
+    {
+      "name": "Kanri",
+      "url": "https://openalternative.co/kanri",
+      "desc": "Simplify your workflow with offline Kanban boards `GPL-3.0` `⭐ 2.1K`"
+    },
+    {
+      "name": "Manage",
+      "url": "https://openalternative.co/manage",
+      "desc": "Self-hostable project management for tasks, events and docs `AGPL-3.0` `⭐ 71`"
+    },
+    {
+      "name": "OpenProject",
+      "url": "https://openalternative.co/openproject",
+      "desc": "Classic, agile, or hybrid project management, self-hosted `GPL-3.0` `⭐ 19K`"
+    },
+    {
+      "name": "Plane",
+      "url": "https://openalternative.co/plane",
+      "desc": "Project management for teams and AI agents `AGPL-3.0` `⭐ 65K`"
+    },
+    {
+      "name": "Planka",
+      "url": "https://openalternative.co/planka",
+      "desc": "Self-hosted Kanban board with real-time collaboration `⭐ 13K`"
+    },
+    {
+      "name": "Windshift",
+      "url": "https://openalternative.co/windshift",
+      "desc": "Self-hosted project management with boards and test tracking `AGPL-3.0` `⭐ 689`"
+    },
+    {
+      "name": "Baserow",
+      "url": "https://openalternative.co/baserow",
+      "desc": "No-code database and app builder you can self-host `MIT` `⭐ 6.6K`"
+    },
+    {
+      "name": "Busabase",
+      "url": "https://openalternative.co/busabase",
+      "desc": "A verified workspace where AI agents store and build knowledge `MIT` `⭐ 926`"
+    },
+    {
+      "name": "Buzz",
+      "url": "https://openalternative.co/buzz",
+      "desc": "Team chat, project management, and AI agents in one place `Apache-2.0` `⭐ 38K`"
+    },
+    {
+      "name": "Campfire",
+      "url": "https://openalternative.co/campfire",
+      "desc": "Self-hosted group chat without recurring subscription fees `MIT` `⭐ 4.9K`"
+    },
+    {
+      "name": "Ethora",
+      "url": "https://openalternative.co/ethora",
+      "desc": "Messaging SDK with AI agents for web, iOS, and Android `Apache-2.0` `⭐ 558`"
+    },
+    {
+      "name": "Rocket.Chat",
+      "url": "https://openalternative.co/rocket-chat",
+      "desc": "Self-hosted team messaging with voice, video, and AI `MIT` `⭐ 47K`"
+    },
+    {
+      "name": "Sync-in",
+      "url": "https://openalternative.co/sync-in",
+      "desc": "Open-source file storage with complete data sovereignty `AGPL-3.0` `⭐ 2K`"
+    },
+    {
+      "name": "Twake Chat",
+      "url": "https://openalternative.co/twake-chat",
+      "desc": "Secure open source messaging for professional teams `AGPL-3.0` `⭐ 175`"
+    },
+    {
+      "name": "UnInbox",
+      "url": "https://openalternative.co/uninbox",
+      "desc": "Transform team email into efficient collaborative workflows `AGPL-3.0` `⭐ 1.8K`"
+    },
+    {
+      "name": "Cal.com",
+      "url": "https://openalternative.co/cal-com",
+      "desc": "Self-host your own scheduling page, no vendor required `MIT` `⭐ 51K`"
+    },
+    {
+      "name": "Seafile",
+      "url": "https://openalternative.co/seafile",
+      "desc": "Self-hosted file sync with AI-powered organization `⭐ 16K`"
+    },
+    {
+      "name": "Wraft",
+      "url": "https://openalternative.co/wraft",
+      "desc": "Scale document creation with automated workflows `AGPL-3.0` `⭐ 174`"
+    },
+    {
+      "name": "Openlane",
+      "url": "https://openalternative.co/openlane",
+      "desc": "Continuous compliance automation for SOC 2, ISO 27001 & more `Apache-2.0` `⭐ 365`"
+    },
+    {
+      "name": "Vvveb CMS",
+      "url": "https://openalternative.co/vvveb-cms",
+      "desc": "Open source CMS with powerful drag-and-drop builder `AGPL-3.0` `⭐ 1.3K`"
+    },
+    {
+      "name": "Docmost",
+      "url": "https://openalternative.co/docmost",
+      "desc": "Self-hosted wiki with AI, compliance, and real-time editing `AGPL-3.0` `⭐ 23K`"
+    },
+    {
+      "name": "Ente",
+      "url": "https://openalternative.co/ente",
+      "desc": "Secure, private photo storage and sharing solution `AGPL-3.0` `⭐ 31K`"
+    },
+    {
+      "name": "imgproxy",
+      "url": "https://openalternative.co/imgproxy",
+      "desc": "On-the-fly image resizing and conversion for your own server `Apache-2.0` `⭐ 11K`"
+    },
+    {
+      "name": "Immich",
+      "url": "https://openalternative.co/immich",
+      "desc": "Self-hosted photo and video backup for your own server `AGPL-3.0` `⭐ 124K`"
+    },
+    {
+      "name": "Lychee",
+      "url": "https://openalternative.co/lychee",
+      "desc": "Self-hosted photo management with full control `MIT` `⭐ 4.3K`"
+    },
+    {
+      "name": "Openinary",
+      "url": "https://openalternative.co/openinary",
+      "desc": "Self-hostable image and video delivery with URL transforms `AGPL-3.0` `⭐ 460`"
+    },
+    {
+      "name": "Phrasea",
+      "url": "https://openalternative.co/phrasea",
+      "desc": "Self-hosted DAM with fast search and asset workflows `MIT` `⭐ 31`"
+    },
+    {
+      "name": "OpenPanel",
+      "url": "https://openalternative.co/openpanel",
+      "desc": "Cookie-free web and product analytics, self-hostable `AGPL-3.0` `⭐ 7.4K`"
+    },
+    {
+      "name": "OpenReplay",
+      "url": "https://openalternative.co/openreplay",
+      "desc": "Self-hosted session replay with complete data control `AGPL-3.0` `⭐ 13K`"
+    },
+    {
+      "name": "Kestra",
+      "url": "https://openalternative.co/kestra",
+      "desc": "Declarative workflow orchestration for data, AI, and infra `Apache-2.0` `⭐ 31K`"
+    },
+    {
+      "name": "Crawl4AI",
+      "url": "https://openalternative.co/crawl4ai",
+      "desc": "LLM-ready web crawler built for AI data pipelines `Apache-2.0` `⭐ 89K`"
+    },
+    {
+      "name": "fastCRW",
+      "url": "https://openalternative.co/fastcrw",
+      "desc": "Search, scrape, crawl and extract web data for AI agents `AGPL-3.0` `⭐ 1.4K`"
+    },
+    {
+      "name": "OpenSERP",
+      "url": "https://openalternative.co/openserp",
+      "desc": "Self-hosted SERP API for Google, Bing, Yandex, and more `MIT` `⭐ 1.7K`"
+    },
+    {
+      "name": "Ycode",
+      "url": "https://openalternative.co/ycode",
+      "desc": "Visual website builder and CMS you can self-host `MIT` `⭐ 363`"
+    },
+    {
+      "name": "Athas",
+      "url": "https://openalternative.co/athas",
+      "desc": "Lightweight code editor with agents, Git, and terminal built in `AGPL-3.0` `⭐ 3.4K`"
+    },
+    {
+      "name": "ActivePieces",
+      "url": "https://openalternative.co/activepieces",
+      "desc": "Automate workflows with no-code integration platform `MIT` `⭐ 26K`"
+    },
+    {
+      "name": "AITable",
+      "url": "https://openalternative.co/apitable",
+      "desc": "Visual database for workflow automation across apps `AGPL-3.0` `⭐ 16K`"
+    },
+    {
+      "name": "Automa",
+      "url": "https://openalternative.co/automa",
+      "desc": "Build AI agents and RPA workflows without writing code `⭐ 22K`"
+    },
+    {
+      "name": "Hercules",
+      "url": "https://openalternative.co/hercules",
+      "desc": "Open-source testing agent for UI, API, security, accessibility & visual QA `Apache-2.0` `⭐ 1.3K`"
+    },
+    {
+      "name": "n8n",
+      "url": "https://openalternative.co/n8n",
+      "desc": "Build AI agents and automations you can follow step by step `⭐ 216K`"
+    },
+    {
+      "name": "Apache APISIX",
+      "url": "https://openalternative.co/apache-apisix",
+      "desc": "High-performance API gateway with built-in LLM support `Apache-2.0` `⭐ 17K`"
+    },
+    {
+      "name": "Fusio",
+      "url": "https://openalternative.co/fusio",
+      "desc": "API management platform for developers and AI agents `Apache-2.0` `⭐ 2.1K`"
+    },
+    {
+      "name": "Gravitee",
+      "url": "https://openalternative.co/gravitee",
+      "desc": "Unified API, event, and AI agent management platform `Apache-2.0` `⭐ 482`"
+    },
+    {
+      "name": "Krakend",
+      "url": "https://openalternative.co/krakend",
+      "desc": "Blazing-fast API gateway with linear scalability `Apache-2.0` `⭐ 2.7K`"
+    },
+    {
+      "name": "Forgejo",
+      "url": "https://openalternative.co/forgejo",
+      "desc": "Self-hosted Git forge that's lightweight and secure `⭐ 6K`"
+    },
+    {
+      "name": "GitButler",
+      "url": "https://openalternative.co/gitbutler",
+      "desc": "Revolutionize your Git workflow with simultaneous branches `FSL-1.1-MIT` `⭐ 22K`"
+    },
+    {
+      "name": "Gitea",
+      "url": "https://openalternative.co/gitea",
+      "desc": "Self-hosted Git service for seamless collaboration `MIT` `⭐ 60K`"
+    },
+    {
+      "name": "Gogs",
+      "url": "https://openalternative.co/gogs",
+      "desc": "Self-hosted Git service that's lightweight and easy to install `MIT` `⭐ 48K`"
+    },
+    {
+      "name": "Bytebase",
+      "url": "https://openalternative.co/bytebase",
+      "desc": "Secure and streamline database changes with CI/CD automation `MIT` `⭐ 15K`"
+    },
+    {
+      "name": "Dokku",
+      "url": "https://openalternative.co/dokku",
+      "desc": "Self-hosted mini-PaaS for deploying applications easily `MIT` `⭐ 32K`"
+    },
+    {
+      "name": "Temps",
+      "url": "https://openalternative.co/temps",
+      "desc": "One self-hosted binary replaces Vercel, Sentry, and analytics tools `Apache-2.0` `⭐ 1.2K`"
+    },
+    {
+      "name": "Windmill",
+      "url": "https://openalternative.co/windmill",
+      "desc": "Open-source workflow automation for developers `⭐ 19K`"
+    },
+    {
+      "name": "ZaneOps",
+      "url": "https://openalternative.co/zaneops",
+      "desc": "Self-hosted PaaS for rapid app and database deployment `MIT` `⭐ 1.4K`"
+    },
+    {
+      "name": "Automatisch",
+      "url": "https://openalternative.co/automatisch",
+      "desc": "Open-source integration platform for seamless workflows `⭐ 14K`"
+    },
+    {
+      "name": "Aider",
+      "url": "https://openalternative.co/aider",
+      "desc": "AI pair programmer that works inside your terminal `Apache-2.0` `⭐ 51K`"
+    },
+    {
+      "name": "bb",
+      "url": "https://openalternative.co/bb",
+      "desc": "An agentic IDE that can control and automate itself `MIT` `⭐ 7.1K`"
+    },
+    {
+      "name": "Cline",
+      "url": "https://openalternative.co/cline",
+      "desc": "Open-source AI coding agent for your editor and terminal `Apache-2.0` `⭐ 72K`"
+    },
+    {
+      "name": "CodeAF",
+      "url": "https://openalternative.co/codeaf",
+      "desc": "Run a crew of coding agents on open models from one window `Apache-2.0` `⭐ 993`"
+    },
+    {
+      "name": "Codex CLI",
+      "url": "https://openalternative.co/codex-cli",
+      "desc": "AI coding agent that works inside your terminal `Apache-2.0` `⭐ 140K`"
+    },
+    {
+      "name": "Continue",
+      "url": "https://openalternative.co/continue",
+      "desc": "Open-source coding agent for your IDE and terminal `Apache-2.0` `⭐ 37K`"
+    },
+    {
+      "name": "Dray",
+      "url": "https://openalternative.co/dray",
+      "desc": "Run a fleet of coding agents with bots `Apache-2.0` `⭐ 200`"
+    },
+    {
+      "name": "Emdash",
+      "url": "https://openalternative.co/emdash",
+      "desc": "Dashboard for running multiple coding agents in parallel `Apache-2.0` `⭐ 6.4K`"
+    },
+    {
+      "name": "Forgecode",
+      "url": "https://openalternative.co/forgecode",
+      "desc": "Terminal-native AI coding agent built on ZSH `Apache-2.0` `⭐ 7.6K`"
+    },
+    {
+      "name": "Frontman",
+      "url": "https://openalternative.co/frontman",
+      "desc": "AI coding agent that sees your live app and edits code `Apache-2.0` `⭐ 750`"
+    },
+    {
+      "name": "Grok Build",
+      "url": "https://openalternative.co/grok-build",
+      "desc": "AI coding agent and CLI for complex terminal workflows `Apache-2.0` `⭐ 28K`"
+    },
+    {
+      "name": "Happy",
+      "url": "https://openalternative.co/happy",
+      "desc": "Desktop and phone app for your Claude, Codex and Grok sessions `MIT` `⭐ 25K`"
+    },
+    {
+      "name": "Jean",
+      "url": "https://openalternative.co/jean",
+      "desc": "Parallel AI agent workspaces with Git and project context `Apache-2.0` `⭐ 1.5K`"
+    },
+    {
+      "name": "Kilo",
+      "url": "https://openalternative.co/kilocode",
+      "desc": "AI coding agent for VS Code, JetBrains, CLI, and Cloud `MIT` `⭐ 28K`"
+    },
+    {
+      "name": "Omnigent",
+      "url": "https://openalternative.co/omnigent",
+      "desc": "Common layer for composing and governing AI agents `Apache-2.0` `⭐ 12K`"
+    },
+    {
+      "name": "Open Interpreter",
+      "url": "https://openalternative.co/open-interpreter",
+      "desc": "Coding agent that runs on local and open-weight models `Apache-2.0` `⭐ 69K`"
+    },
+    {
+      "name": "OpenCode",
+      "url": "https://openalternative.co/opencode",
+      "desc": "AI coding agent for terminal, IDE, and desktop `MIT` `⭐ 236K`"
+    },
+    {
+      "name": "OpenHands",
+      "url": "https://openalternative.co/openhands",
+      "desc": "Autonomous coding agents that complete real engineering tasks `MIT` `⭐ 96K`"
+    },
+    {
+      "name": "Orca",
+      "url": "https://openalternative.co/orca",
+      "desc": "Run multiple AI coding agents in parallel, side by side `MIT` `⭐ 213K`"
+    },
+    {
+      "name": "Orchestrator.inc",
+      "url": "https://openalternative.co/orchestrator-inc",
+      "desc": "Manage coding agents across branches, CI runs and PR reviews `Apache-2.0` `⭐ 16K`"
+    },
+    {
+      "name": "Paradev",
+      "url": "https://openalternative.co/paradev",
+      "desc": "Run dozens of AI coding agents in parallel on your machine `MIT` `⭐ 18K`"
+    },
+    {
+      "name": "Paseo",
+      "url": "https://openalternative.co/paseo",
+      "desc": "Run many coding agents in parallel, from desktop or phone `Apache-2.0` `⭐ 29K`"
+    },
+    {
+      "name": "pi",
+      "url": "https://openalternative.co/pi",
+      "desc": "Minimal terminal coding agent you can fully customize `MIT` `⭐ 130K`"
+    },
+    {
+      "name": "Pullfrog",
+      "url": "https://openalternative.co/pullfrog",
+      "desc": "AI agent workflows built natively into GitHub `MIT` `⭐ 1.6K`"
+    },
+    {
+      "name": "Qwen Code",
+      "url": "https://openalternative.co/qwen-code",
+      "desc": "Open source AI coding agent for the terminal and IDE `Apache-2.0` `⭐ 32K`"
+    },
+    {
+      "name": "Roomote",
+      "url": "https://openalternative.co/roomote",
+      "desc": "Self-hosted AI coding agent that opens real PRs `Apache-2.0` `⭐ 384`"
+    },
+    {
+      "name": "SWE-agent",
+      "url": "https://openalternative.co/swe-agent",
+      "desc": "AI agents that autonomously fix code and resolve GitHub issues `MIT` `⭐ 21K`"
+    },
+    {
+      "name": "Synara",
+      "url": "https://openalternative.co/synara",
+      "desc": "Code with Claude, Codex, Gemini, and more in one workspace `MIT` `⭐ 2.5K`"
+    },
+    {
+      "name": "Zero",
+      "url": "https://openalternative.co/zero",
+      "desc": "Terminal coding agent with full model and data control `MIT` `⭐ 1.8K`"
+    },
+    {
+      "name": "Ghostty",
+      "url": "https://openalternative.co/ghostty",
+      "desc": "Fast GPU-accelerated terminal with native UI design `MIT` `⭐ 65K`"
+    },
+    {
+      "name": "Warp",
+      "url": "https://openalternative.co/warp",
+      "desc": "A modern terminal built around AI coding agents `AGPL-3.0` `⭐ 66K`"
+    },
+    {
+      "name": "Digger",
+      "url": "https://openalternative.co/digger",
+      "desc": "Terraform automation with pull request workflows `MIT` `⭐ 5.1K`"
+    },
+    {
+      "name": "Terrateam",
+      "url": "https://openalternative.co/terrateam",
+      "desc": "GitOps orchestration for infrastructure as code `MPL-2.0` `⭐ 1.4K`"
+    },
+    {
+      "name": "Cosmos Server",
+      "url": "https://openalternative.co/cosmos-server",
+      "desc": "Self-hosted cloud platform with automated security `⭐ 6.2K`"
+    },
+    {
+      "name": "YunoHost",
+      "url": "https://openalternative.co/yunohost",
+      "desc": "Self-host your digital life with ease `AGPL-3.0` `⭐ 3K`"
+    },
+    {
+      "name": "Bugsink",
+      "url": "https://openalternative.co/bugsink",
+      "desc": "Self-hosted error tracking for full control and scalability `PolyForm-Shield-1.0.0` `⭐ 2.3K`"
+    },
+    {
+      "name": "EasyMonitor",
+      "url": "https://openalternative.co/easymonitor",
+      "desc": "Self-hosted uptime monitoring that runs on your hardware, not their servers `MIT` `⭐ 91`"
+    },
+    {
+      "name": "Keep",
+      "url": "https://openalternative.co/keep",
+      "desc": "Unify, automate, and elevate your monitoring workflow `MIT` `⭐ 13K`"
+    },
+    {
+      "name": "Peekaping",
+      "url": "https://openalternative.co/peekaping",
+      "desc": "Self-hosted uptime monitoring you own and control `MIT` `⭐ 1.2K`"
+    },
+    {
+      "name": "Prometheus",
+      "url": "https://openalternative.co/prometheus",
+      "desc": "Open source metrics collection, storage, and alerting `Apache-2.0` `⭐ 68K`"
+    },
+    {
+      "name": "Uptime Kuma",
+      "url": "https://openalternative.co/uptime-kuma",
+      "desc": "Self-hosted uptime monitoring with a clean dashboard `MIT` `⭐ 96K`"
+    },
+    {
+      "name": "Wachd",
+      "url": "https://openalternative.co/wachd",
+      "desc": "AI-powered root cause analysis for on-call alerts, self-hosted and air-gapped `Apache-2.0` `⭐ 42`"
+    },
+    {
+      "name": "Dragonfly",
+      "url": "https://openalternative.co/dragonfly",
+      "desc": "Blazing-fast in-memory data store for modern applications `⭐ 32K`"
+    },
+    {
+      "name": "FalkorDB",
+      "url": "https://openalternative.co/falkordb",
+      "desc": "Graph database built for GraphRAG and multi-tenant AI apps `SSPL-1.0` `⭐ 11K`"
+    },
+    {
+      "name": "SlateDB",
+      "url": "https://openalternative.co/slatedb",
+      "desc": "Embedded storage engine built on object storage `Apache-2.0` `⭐ 3.9K`"
+    },
+    {
+      "name": "Tabularis",
+      "url": "https://openalternative.co/tabularis",
+      "desc": "Desktop SQL client with built-in MCP for AI agent access `Apache-2.0` `⭐ 5.8K`"
+    },
+    {
+      "name": "Dagu",
+      "url": "https://openalternative.co/dagu",
+      "desc": "YAML-defined workflow orchestration, no database required `GPL-3.0` `⭐ 4.9K`"
+    },
+    {
+      "name": "Hatchet",
+      "url": "https://openalternative.co/hatchet",
+      "desc": "Distributed task queue for background jobs and workflows `MIT` `⭐ 8.5K`"
+    },
+    {
+      "name": "Inngest",
+      "url": "https://openalternative.co/inngest",
+      "desc": "Effortless event-driven workflows for modern applications `SSPL-1.0` `⭐ 6.2K`"
+    },
+    {
+      "name": "Prefect",
+      "url": "https://openalternative.co/prefect",
+      "desc": "Python-native workflow orchestration for data and ML teams `Apache-2.0` `⭐ 24K`"
+    },
+    {
+      "name": "Temporal",
+      "url": "https://openalternative.co/temporal",
+      "desc": "Build resilient applications with durable execution workflows `MIT` `⭐ 25K`"
+    },
+    {
+      "name": "Workbench",
+      "url": "https://openalternative.co/workbench",
+      "desc": "Inspect, debug, and replay BullMQ queues visually `MIT` `⭐ 456`"
+    },
+    {
+      "name": "Alarik",
+      "url": "https://openalternative.co/alarik",
+      "desc": "S3-compatible object storage built with Swift `Apache-2.0` `⭐ 597`"
+    },
+    {
+      "name": "Ceph",
+      "url": "https://openalternative.co/ceph",
+      "desc": "Scalable open-source distributed storage system `⭐ 17K`"
+    },
+    {
+      "name": "Filestash",
+      "url": "https://openalternative.co/filestash",
+      "desc": "Unified file management for your enterprise storage `AGPL-3.0` `⭐ 15K`"
+    },
+    {
+      "name": "Firefiles",
+      "url": "https://openalternative.co/firefiles",
+      "desc": "Bring your own cloud storage, managed in one place `AGPL-3.0` `⭐ 370`"
+    },
+    {
+      "name": "Garage",
+      "url": "https://openalternative.co/garage",
+      "desc": "Lightweight distributed storage for self-hosting `AGPL-3.0` `⭐ 5.1K`"
+    },
+    {
+      "name": "Storj",
+      "url": "https://openalternative.co/storj",
+      "desc": "Secure, decentralized cloud storage for your data `AGPL-3.0` `⭐ 3.3K`"
+    },
+    {
+      "name": "Pluton",
+      "url": "https://openalternative.co/pluton",
+      "desc": "Self-hosted encrypted backups with 70+ cloud storage options `Apache-2.0` `⭐ 919`"
+    },
+    {
+      "name": "Portabase",
+      "url": "https://openalternative.co/portabase",
+      "desc": "Automate database backups and restores, self-hosted `Apache-2.0` `⭐ 2K`"
+    },
+    {
+      "name": "Gladys Assistant",
+      "url": "https://openalternative.co/gladys-assistant",
+      "desc": "Self-hosted home automation without the cloud `Apache-2.0` `⭐ 3.3K`"
+    },
+    {
+      "name": "Home Assistant",
+      "url": "https://openalternative.co/home-assistant",
+      "desc": "Local control smart home automation with privacy first `Apache-2.0` `⭐ 93K`"
+    },
+    {
+      "name": "Tesserae",
+      "url": "https://openalternative.co/tesserae",
+      "desc": "Self-hosted dashboards for e-ink displays and LCD screens `AGPL-3.0` `⭐ 1.4K`"
+    },
+    {
+      "name": "Pascal Editor",
+      "url": "https://openalternative.co/pascal-editor",
+      "desc": "Draw, scan or trace a building, then edit it by hand or agent `MIT` `⭐ 27K`"
+    },
+    {
+      "name": "Jellyfin",
+      "url": "https://openalternative.co/jellyfin",
+      "desc": "Self-hosted media server for movies, music, and more `GPL-2.0` `⭐ 61K`"
+    },
+    {
+      "name": "Navidrome",
+      "url": "https://openalternative.co/navidrome",
+      "desc": "Self-hosted music streaming for your personal collection `GPL-3.0` `⭐ 26K`"
+    },
+    {
+      "name": "Darktable",
+      "url": "https://openalternative.co/darktable",
+      "desc": "Professional RAW photo editing and workflow management `GPL-3.0` `⭐ 14K`"
+    },
+    {
+      "name": "Macro Docs",
+      "url": "https://openalternative.co/macro-docs",
+      "desc": "Markdown docs wired into tasks, email, and agents `AGPL-3.0` `⭐ 7.2K`"
+    },
+    {
+      "name": "itsnotes",
+      "url": "https://openalternative.co/itsnotes",
+      "desc": "Self-hosted sticky notes with better organization `MIT` `⭐ 49`"
+    },
+    {
+      "name": "Koru",
+      "url": "https://openalternative.co/koru",
+      "desc": "Local-first workspace that runs AI agents on your documents `MPL-2.0` `⭐ 90`"
+    },
+    {
+      "name": "MemexAI",
+      "url": "https://openalternative.co/memexai",
+      "desc": "Local-first AI journal that organizes text, photos and voice `GPL-3.0` `⭐ 891`"
+    },
+    {
+      "name": "Memos",
+      "url": "https://openalternative.co/memos",
+      "desc": "Self-hosted timeline for quick notes, logs, and snippets `MIT` `⭐ 65K`"
+    },
+    {
+      "name": "Zen",
+      "url": "https://openalternative.co/zen",
+      "desc": "Clean, distraction-free note-taking with local storage `AGPL-3.0` `⭐ 1.2K`"
+    },
+    {
+      "name": "Psono",
+      "url": "https://openalternative.co/psono",
+      "desc": "Self-hosted password manager built for business teams `Apache-2.0` `⭐ 107`"
+    },
+    {
+      "name": "TeamPass",
+      "url": "https://openalternative.co/teampass",
+      "desc": "Self-hosted password vault built for teams and compliance `GPL-3.0` `⭐ 1.9K`"
+    },
+    {
+      "name": "Vaultwarden",
+      "url": "https://openalternative.co/vaultwarden",
+      "desc": "Self-hosted Bitwarden server that runs lean on your hardware `AGPL-3.0` `⭐ 73K`"
+    },
+    {
+      "name": "Snapify",
+      "url": "https://openalternative.co/snapify",
+      "desc": "Self-hosted screen recording for seamless collaboration `AGPL-3.0` `⭐ 1K`"
+    },
+    {
+      "name": "Hoodik",
+      "url": "https://openalternative.co/hoodik",
+      "desc": "Secure self-hosted cloud storage with end-to-end encryption `⭐ 1.6K`"
+    }
+  ],
+  "openalternative_org_product_index_sample": [
+    "1Password",
+    "ActiveCampaign",
+    "Adobe Acrobat",
+    "Adobe Commerce",
+    "Adobe Illustrator",
+    "Adobe Lightroom",
+    "Adobe Photoshop",
+    "Adobe Premiere Pro",
+    "Ahrefs",
+    "AirDrop",
+    "Airtable",
+    "Alfred",
+    "Algolia",
+    "Amazon API Gateway",
+    "Amazon Cognito",
+    "Amazon Redshift",
+    "Amazon S3",
+    "Amphetamine",
+    "Amplitude",
+    "AnyDesk",
+    "Apidog",
+    "Apify",
+    "Apigee",
+    "AppDynamics",
+    "Apple Sidecar",
+    "Arc",
+    "Arize",
+    "Asana",
+    "Auth0",
+    "Authy",
+    "AutoCAD",
+    "AWS Step Functions",
+    "Axiom",
+    "Azure Data Factory",
+    "BambooHR",
+    "Bartender",
+    "Basecamp",
+    "Better Stack",
+    "BigCommerce",
+    "Bitly",
+    "Bolt",
+    "Box",
+    "Brevo",
+    "Buffer",
+    "Burp Suite",
+    "Calendly",
+    "Canny",
+    "Canva",
+    "CapCut",
+    "Chargebee",
+    "Charles Proxy",
+    "ChatGPT",
+    "ChatGPT Atlas",
+    "Checkly",
+    "Claude",
+    "Claude Code",
+    "Claude Cowork",
+    "Claude Duet",
+    "Claude Motion",
+    "Claude Tag",
+    "Clay",
+    "CleanMyMac",
+    "CleanShot X",
+    "Clerk",
+    "ClickUp",
+    "Clockify",
+    "CloudConvert",
+    "Cloudflare AI Gateway",
+    "Cloudflare Tunnel",
+    "Cloudflare Turnstile",
+    "Cloudinary",
+    "Cluely",
+    "CodePen",
+    "CodePush",
+    "CodeRabbit",
+    "Confluence",
+    "Contentful",
+    "cPanel",
+    "CrossOver",
+    "Crowdin",
+    "Cursor",
+    "Customer.io",
+    "DaisyDisk",
+    "DAKboard",
+    "Datadog",
+    "DataGrip",
+    "DaVinci Resolve",
+    "dbdiagram.io",
+    "Descript",
+    "Devin",
+    "Dia",
+    "Discord",
+    "Disqus",
+    "Docker Desktop",
+    "DocuSign",
+    "Drata",
+    "DroidCam",
+    "Dropbox",
+    "Dropover",
+    "Duet Display",
+    "Duolingo",
+    "Dynatrace",
+    "ElevenLabs",
+    "Elgato Stream Deck",
+    "Eventbrite",
+    "Evernote",
+    "Everything",
+    "Excalidraw Plus",
+    "Fathom",
+    "Featurebase",
+    "Figma",
+    "Final Round AI",
+    "Finder",
+    "Firebase",
+    "Firebase Authentication",
+    "Fireflies.ai",
+    "FL Studio",
+    "Frame.io",
+    "Framer",
+    "FreshBooks",
+    "Freshdesk",
+    "FullStory",
+    "Gamma",
+    "GitBook",
+    "GitHub",
+    "GitHub Codespaces",
+    "GitHub Copilot",
+    "Glean",
+    "Gmail",
+    "GoLogin",
+    "Google Analytics",
+    "Google Calendar",
+    "Google Chrome",
+    "Google Docs",
+    "Google Drive",
+    "Google Forms",
+    "Google Gemini",
+    "Google Home",
+    "Google Keep",
+    "Google Maps",
+    "Google Meet",
+    "Google Photos",
+    "Google Reader",
+    "Google Sheets",
+    "Google Slides",
+    "Google Workspace",
+    "Grammarly",
+    "Granola",
+    "Grok Bot",
+    "hCaptcha",
+    "Help Scout",
+    "Heroku",
+    "Higgsfield",
+    "Honeycomb",
+    "Hootsuite",
+    "Hotjar",
+    "HubSpot",
+    "iCloud",
+    "IFTTT",
+    "iLovePDF",
+    "Imgur",
+    "Instantly",
+    "Intercom",
+    "Internet Download Manager",
+    "Interview Coder",
+    "Iriun",
+    "iVCam",
+    "JFrog Artifactory",
+    "Jira",
+    "Jotform",
+    "Klap",
+    "Klaviyo",
+    "Krisp",
+    "LangSmith",
+    "Laragon",
+    "Laravel Herd",
+    "LastPass",
+    "LaunchDarkly",
+    "Lenovo Vantage",
+    "Lens",
+    "Lindy",
+    "Linear",
+    "Linktree",
+    "Listary",
+    "Little Snitch",
+    "LM Studio",
+    "LockedIn AI",
+    "Loggly",
+    "Logitech Options+",
+    "Lokalise",
+    "Looker",
+    "Loom",
+    "Lovable",
+    "MacWhisper",
+    "Magma",
+    "Mailchimp",
+    "Mailgun",
+    "Make",
+    "MAMP",
+    "Manus",
+    "Manus Cue",
+    "ManyChat",
+    "Maple",
+    "Marker.io",
+    "Mathematica",
+    "Mathpix",
+    "MATLAB",
+    "Medium",
+    "Mendix",
+    "Meta Muse",
+    "Microsoft 365",
+    "Microsoft Authenticator",
+    "Microsoft Excel",
+    "Microsoft OneNote",
+    "Microsoft Outlook",
+    "Microsoft Phone Link",
+    "Microsoft PowerPoint",
+    "Microsoft Project",
+    "Microsoft Teams",
+    "Microsoft To Do",
+    "Microsoft Word",
+    "Mint",
+    "Mintlify",
+    "Miro",
+    "Mixpanel",
+    "MobaXterm",
+    "Monday.com",
+    "Multilogin",
+    "n8n",
+    "Navicat",
+    "Netlify",
+    "NetSuite",
+    "New Relic",
+    "ngrok",
+    "NotebookLM",
+    "Notion",
+    "Nova Launcher",
+    "Obsidian",
+    "Obsidian Sync",
+    "Okta",
+    "OneDrive",
+    "OneTab",
+    "OpenAI API",
+    "OpenAI Codex",
+    "OpenAI Dots",
+    "OpenAI Skydive",
+    "OpenRouter",
+    "Opus Clip",
+    "OrbStack",
+    "Otter.ai",
+    "PagerDuty",
+    "PandaDoc",
+    "Papertrail",
+    "Parakeet AI",
+    "Parsec",
+    "Paste",
+    "Pastebin",
+    "Patreon",
+    "Peec AI",
+    "Perplexity",
+    "Perplexity Comet",
+    "Pinboard",
+    "Pinecone",
+    "Pingdom",
+    "Pipedrive",
+    "PlanetScale",
+    "Plesk",
+    "Plex",
+    "Pocket",
+    "Postman",
+    "Postmark",
+    "Profound",
+    "PRTG Network Monitor",
+    "Pusher",
+    "Qualtrics",
+    "QuickBooks",
+    "Railway",
+    "Raindrop.io",
+    "Raycast",
+    "Raycast Notes",
+    "reCAPTCHA",
+    "Reddit",
+    "Render",
+    "Replit",
+    "Resend",
+    "Retell AI",
+    "Retool",
+    "Safari",
+    "Salesforce",
+    "Sanity",
+    "Screaming Frog",
+    "Screen Studio",
+    "Semrush",
+    "SendGrid",
+    "Sentry",
+    "SharePoint",
+    "Shopify",
+    "Sideloadly",
+    "Simulink",
+    "Skylight Calendar",
+    "Slack",
+    "Smallpdf",
+    "Smartsheet",
+    "Snowflake",
+    "Snyk",
+    "SolarWinds",
+    "spacedesk",
+    "Splitwise",
+    "Splunk",
+    "Spotify",
+    "Spotlight",
+    "Sprout Social",
+    "Squarespace",
+    "Stack Overflow",
+    "Stardock Fences",
+    "Statsig",
+    "Statuspage",
+    "SteamOS",
+    "Stripe Billing",
+    "strongDM",
+    "Submagic",
+    "Substack",
+    "Suno",
+    "Superwhisper",
+    "SurveyMonkey",
+    "Tableau",
+    "TablePlus",
+    "Tailscale",
+    "Tavily",
+    "Teachable",
+    "TeamSpeak",
+    "TeamViewer",
+    "Telegram",
+    "Termius",
+    "Terraform",
+    "Terraform Cloud",
+    "Thinkific",
+    "TinyURL",
+    "Todoist",
+    "Toggl Track",
+    "TradingView",
+    "Trello",
+    "Twitter",
+    "Typeform",
+    "Typeless",
+    "TypeSafe Jev",
+    "Typora",
+    "UiPath",
+    "Unity",
+    "UptimeRobot",
+    "v0",
+    "Vanta",
+    "Vapi",
+    "Vercel",
+    "Visual Studio Code",
+    "VMware",
+    "WakaTime",
+    "Wallpaper Engine",
+    "Warp",
+    "Webflow",
+    "WeTransfer",
+    "WhatsApp",
+    "WHMCS",
+    "Windows File Explorer",
+    "Wispr Flow",
+    "Wix",
+    "WizTree",
+    "WO Mic",
+    "Workato",
+    "WorkBuddy",
+    "WorkOS",
+    "Wrike",
+    "YNAB",
+    "Yoink",
+    "YouTube",
+    "Zapier",
+    "Zendesk",
+    "Zoho CRM",
+    "Zoho People",
+    "Zoom"
+  ],
+  "harvest_openalternatives_online_pages": {
+    "source": "openalternatives_online_pages.json",
+    "generated": "2026-12-27",
+    "count": 81,
+    "errors": 0,
+    "items": [
+      {
+        "url": "https://openalternatives.online/alternative/trello",
+        "title": "Best Open Source Trello Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Trello",
+        "desc": "Stop paying for Trello. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/slack",
+        "title": "Best Open Source Slack Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Slack",
+        "desc": "Stop paying for Slack. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/notion",
+        "title": "Best Open Source Notion Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Notion",
+        "desc": "Stop paying for Notion. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/jira",
+        "title": "Best Open Source Jira Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Jira",
+        "desc": "Stop paying for Jira. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/linear",
+        "title": "Best Open Source Linear Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Linear",
+        "desc": "Stop paying for Linear. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/asana",
+        "title": "Best Open Source Asana Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Asana",
+        "desc": "Stop paying for Asana. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/monday",
+        "title": "Best Open Source Monday.com Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Monday.com",
+        "desc": "Stop paying for Monday.com. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/airtable",
+        "title": "Best Open Source Airtable Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Airtable",
+        "desc": "Stop paying for Airtable. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/heroku",
+        "title": "Best Open Source Heroku Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Heroku",
+        "desc": "Stop paying for Heroku. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/vercel",
+        "title": "Best Open Source Vercel / Netlify Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Vercel / Netlify",
+        "desc": "Stop paying for Vercel / Netlify. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/firebase",
+        "title": "Best Open Source Firebase Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Firebase",
+        "desc": "Stop paying for Firebase. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/supabase",
+        "title": "Best Open Source Supabase (Self-Host) Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Supabase (Self-Host)",
+        "desc": "Stop paying for Supabase (Self-Host). Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/shopify",
+        "title": "Best Open Source Shopify Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Shopify",
+        "desc": "Stop paying for Shopify. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/magento",
+        "title": "Best Open Source Magento Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Magento",
+        "desc": "Stop paying for Magento. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/google-analytics",
+        "title": "Best Open Source Google Analytics Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Google Analytics",
+        "desc": "Stop paying for Google Analytics. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/mixpanel",
+        "title": "Best Open Source Mixpanel Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Mixpanel",
+        "desc": "Stop paying for Mixpanel. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/zoom",
+        "title": "Best Open Source Zoom Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Zoom",
+        "desc": "Stop paying for Zoom. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/teams",
+        "title": "Best Open Source Microsoft Teams Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Microsoft Teams",
+        "desc": "Stop paying for Microsoft Teams. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/figma",
+        "title": "Best Open Source Figma Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Figma",
+        "desc": "Stop paying for Figma. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/salesforce",
+        "title": "Best Open Source Salesforce Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Salesforce",
+        "desc": "Stop paying for Salesforce. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/hubspot",
+        "title": "Best Open Source HubSpot Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for HubSpot",
+        "desc": "Stop paying for HubSpot. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/password-managers",
+        "title": "Best Open Source LastPass / 1Password Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for LastPass / 1Password",
+        "desc": "Stop paying for LastPass / 1Password. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/dropbox",
+        "title": "Best Open Source Dropbox / Google Drive Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Dropbox / Google Drive",
+        "desc": "Stop paying for Dropbox / Google Drive. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/github",
+        "title": "Best Open Source GitHub Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for GitHub",
+        "desc": "Stop paying for GitHub. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/docker-hub",
+        "title": "Best Open Source Docker Hub Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Docker Hub",
+        "desc": "Stop paying for Docker Hub. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/zapier",
+        "title": "Best Open Source Zapier Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Zapier",
+        "desc": "Stop paying for Zapier. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/docusign",
+        "title": "Best Open Source DocuSign Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for DocuSign",
+        "desc": "Stop paying for DocuSign. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/calendly",
+        "title": "Best Open Source Calendly Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Calendly",
+        "desc": "Stop paying for Calendly. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/intercom",
+        "title": "Best Open Source Intercom Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Intercom",
+        "desc": "Stop paying for Intercom. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/zendesk",
+        "title": "Best Open Source Zendesk Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Zendesk",
+        "desc": "Stop paying for Zendesk. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/datadog",
+        "title": "Best Open Source Datadog Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Datadog",
+        "desc": "Stop paying for Datadog. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/splunk",
+        "title": "Best Open Source Splunk Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Splunk",
+        "desc": "Stop paying for Splunk. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/new-relic",
+        "title": "Best Open Source New Relic Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for New Relic",
+        "desc": "Stop paying for New Relic. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/sentry",
+        "title": "Best Open Source Sentry Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Sentry",
+        "desc": "Stop paying for Sentry. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/pagerduty",
+        "title": "Best Open Source PagerDuty Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for PagerDuty",
+        "desc": "Stop paying for PagerDuty. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/statuspage",
+        "title": "Best Open Source StatusPage Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for StatusPage",
+        "desc": "Stop paying for StatusPage. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/mailchimp",
+        "title": "Best Open Source Mailchimp Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Mailchimp",
+        "desc": "Stop paying for Mailchimp. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/sendgrid",
+        "title": "Best Open Source SendGrid Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for SendGrid",
+        "desc": "Stop paying for SendGrid. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/photoshop",
+        "title": "Best Open Source Adobe Photoshop Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Adobe Photoshop",
+        "desc": "Stop paying for Adobe Photoshop. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/illustrator",
+        "title": "Best Open Source Adobe Illustrator Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Adobe Illustrator",
+        "desc": "Stop paying for Adobe Illustrator. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/lightroom",
+        "title": "Best Open Source Adobe Lightroom Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Adobe Lightroom",
+        "desc": "Stop paying for Adobe Lightroom. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/premiere-pro",
+        "title": "Best Open Source Adobe Premiere Pro Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Adobe Premiere Pro",
+        "desc": "Stop paying for Adobe Premiere Pro. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/after-effects",
+        "title": "Best Open Source Adobe After Effects Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Adobe After Effects",
+        "desc": "Stop paying for Adobe After Effects. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/office",
+        "title": "Best Open Source Microsoft Office Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Microsoft Office",
+        "desc": "Stop paying for Microsoft Office. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/google-docs",
+        "title": "Best Open Source Google Docs Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Google Docs",
+        "desc": "Stop paying for Google Docs. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/evernote",
+        "title": "Best Open Source Evernote Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Evernote",
+        "desc": "Stop paying for Evernote. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/roam-research",
+        "title": "Best Open Source Roam Research Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Roam Research",
+        "desc": "Stop paying for Roam Research. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/auth0",
+        "title": "Best Open Source Auth0 Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Auth0",
+        "desc": "Stop paying for Auth0. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/secrets-management",
+        "title": "Best Open Source HashiCorp Vault Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for HashiCorp Vault",
+        "desc": "Stop paying for HashiCorp Vault. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/terraform",
+        "title": "Best Open Source Terraform Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Terraform",
+        "desc": "Stop paying for Terraform. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/postman",
+        "title": "Best Open Source Postman Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Postman",
+        "desc": "Stop paying for Postman. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/typeform",
+        "title": "Best Open Source Typeform Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Typeform",
+        "desc": "Stop paying for Typeform. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/discord",
+        "title": "Best Open Source Discord Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Discord",
+        "desc": "Stop paying for Discord. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/teamviewer",
+        "title": "Best Open Source TeamViewer Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for TeamViewer",
+        "desc": "Stop paying for TeamViewer. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/bitly",
+        "title": "Best Open Source Bitly Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Bitly",
+        "desc": "Stop paying for Bitly. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/algolia",
+        "title": "Best Open Source Algolia Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Algolia",
+        "desc": "Stop paying for Algolia. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/cloudinary",
+        "title": "Best Open Source Cloudinary Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Cloudinary",
+        "desc": "Stop paying for Cloudinary. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/plaid",
+        "title": "Best Open Source Plaid Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Plaid",
+        "desc": "Stop paying for Plaid. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/mint",
+        "title": "Best Open Source Mint Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Mint",
+        "desc": "Stop paying for Mint. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/quickbooks",
+        "title": "Best Open Source QuickBooks Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for QuickBooks",
+        "desc": "Stop paying for QuickBooks. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/linktree",
+        "title": "Best Open Source Linktree Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Linktree",
+        "desc": "Stop paying for Linktree. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/substack",
+        "title": "Best Open Source Substack Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Substack",
+        "desc": "Stop paying for Substack. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/medium",
+        "title": "Best Open Source Medium Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Medium",
+        "desc": "Stop paying for Medium. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/wordpress",
+        "title": "Best Open Source WordPress Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for WordPress",
+        "desc": "Stop paying for WordPress. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/canva",
+        "title": "Best Open Source Canva Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Canva",
+        "desc": "Stop paying for Canva. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/grammarly",
+        "title": "Best Open Source Grammarly Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Grammarly",
+        "desc": "Stop paying for Grammarly. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/google-photos",
+        "title": "Best Open Source Google Photos Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Google Photos",
+        "desc": "Stop paying for Google Photos. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/youtube",
+        "title": "Best Open Source YouTube Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for YouTube",
+        "desc": "Stop paying for YouTube. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/spotify",
+        "title": "Best Open Source Spotify Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Spotify",
+        "desc": "Stop paying for Spotify. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/netflix",
+        "title": "Best Open Source Netflix Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Netflix",
+        "desc": "Stop paying for Netflix. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/google-translate",
+        "title": "Best Open Source Google Translate Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Google Translate",
+        "desc": "Stop paying for Google Translate. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/chatgpt",
+        "title": "Best Open Source ChatGPT Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for ChatGPT",
+        "desc": "Stop paying for ChatGPT. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/copilot",
+        "title": "Best Open Source GitHub Copilot Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for GitHub Copilot",
+        "desc": "Stop paying for GitHub Copilot. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/midjourney",
+        "title": "Best Open Source MidJourney Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for MidJourney",
+        "desc": "Stop paying for MidJourney. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/tableau",
+        "title": "Best Open Source Tableau Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Tableau",
+        "desc": "Stop paying for Tableau. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/confluence",
+        "title": "Best Open Source Confluence Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Confluence",
+        "desc": "Stop paying for Confluence. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/todoist",
+        "title": "Best Open Source Todoist Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Todoist",
+        "desc": "Stop paying for Todoist. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/human-resources",
+        "title": "Best Open Source Workday Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Workday",
+        "desc": "Stop paying for Workday. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/circleci",
+        "title": "Best Open Source CircleCI Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for CircleCI",
+        "desc": "Stop paying for CircleCI. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/email-hosting",
+        "title": "Best Open Source Gmail Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Gmail",
+        "desc": "Stop paying for Gmail. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      },
+      {
+        "url": "https://openalternatives.online/alternative/home-automation",
+        "title": "Best Open Source Home Automation Alternatives (2025) - Self-Hosted &amp; Free",
+        "h1": "Stop paying for Home Automation",
+        "desc": "Stop paying for Home Automation. Discover the best free, self-hosted, and open-source alternatives. Compare features, stars, and deploy in 1-click.",
+        "github_links": [
+          "https://github.com/MRiazIsr",
+          "https://github.com/MRiazIsr/open-switcher/issues"
+        ]
+      }
+    ]
+  },
+  "harvest_osalt_meta_pages": {
+    "source": "osalt_meta_pages.json",
+    "generated": "2026-12-27",
+    "count": 120,
+    "errors": 0,
+    "items": [
+      {
+        "url": "https://opensourcealternative.to/about",
+        "title": "About Us - OpenSourceAlternativeTo",
+        "h1": "About OpenSourceAlternative.to",
+        "project_links": [],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/categories",
+        "title": "Open Source Alternatives by Category",
+        "h1": "Open Source Alternatives by Category",
+        "project_links": [],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/languages",
+        "title": "Open Source Alternatives by Language",
+        "h1": "Open Source Alternatives by Programming Language",
+        "project_links": [],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/submit",
+        "title": "Submit an Open Source Alternative",
+        "h1": "Submit an Open Source Alternative",
+        "project_links": [],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/sponsor",
+        "title": "Sponsor on OpenSourceAlternativesTo",
+        "h1": "Advertise on OpenSourceAlternativesTo",
+        "project_links": [],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/social-listening",
+        "title": "Social Listening Tools - Top Tools in 2025",
+        "h1": "Top Social Listening Tools",
+        "project_links": [],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/awario",
+        "title": "Awario Alternatives",
+        "h1": "Best Alternatives to Awario",
+        "project_links": [],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/brand24",
+        "title": "Brand24 Alternatives",
+        "h1": "Brand24 Alternatives",
+        "project_links": [],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/brandwatch",
+        "title": "Brandwatch Alternatives",
+        "h1": "Best Alternatives to Brandwatch",
+        "project_links": [],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/mention",
+        "title": "Best Alternatives to Mention.com",
+        "h1": "Best Alternatives to Mention.com",
+        "project_links": [],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/talkwalker",
+        "title": "Top Talkwalker Alternatives",
+        "h1": "Best Alternatives to Talkwalker",
+        "project_links": [],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/utilities",
+        "title": "Open Source Alternatives for Utilities",
+        "h1": "Open Source Alternatives for Utilities",
+        "project_links": [
+          "https://opensourcealternative.to/project/sharex",
+          "https://opensourcealternative.to/project/activitywatch",
+          "https://opensourcealternative.to/project/greenshot",
+          "https://opensourcealternative.to/project/mailspring",
+          "https://opensourcealternative.to/project/linkace"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/analytics",
+        "title": "Open Source Alternatives for Analytics",
+        "h1": "Open Source Alternatives for Analytics",
+        "project_links": [
+          "https://opensourcealternative.to/project/clickhouse",
+          "https://opensourcealternative.to/project/matomo",
+          "https://opensourcealternative.to/project/umami",
+          "https://opensourcealternative.to/project/goaccess",
+          "https://opensourcealternative.to/project/plausible-analytics",
+          "https://opensourcealternative.to/project/countly",
+          "https://opensourcealternative.to/project/open-web-analytics",
+          "https://opensourcealternative.to/project/goatcounter",
+          "https://opensourcealternative.to/project/ackee",
+          "https://opensourcealternative.to/project/shynet",
+          "https://opensourcealternative.to/project/fathom-analytics",
+          "https://opensourcealternative.to/project/kalker",
+          "https://opensourcealternative.to/project/aptabase",
+          "https://opensourcealternative.to/project/offen",
+          "https://opensourcealternative.to/project/pirsch",
+          "https://opensourcealternative.to/project/kindmetrics"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/automation",
+        "title": "Open Source Alternatives for Automation",
+        "h1": "Open Source Alternatives for Automation",
+        "project_links": [
+          "https://opensourcealternative.to/project/core",
+          "https://opensourcealternative.to/project/pipedream",
+          "https://opensourcealternative.to/project/openpilot",
+          "https://opensourcealternative.to/project/huginn",
+          "https://opensourcealternative.to/project/n8n",
+          "https://opensourcealternative.to/project/netbox",
+          "https://opensourcealternative.to/project/mautic",
+          "https://opensourcealternative.to/project/temporal",
+          "https://opensourcealternative.to/project/stackstorm",
+          "https://opensourcealternative.to/project/screenpipe",
+          "https://opensourcealternative.to/project/postiz",
+          "https://opensourcealternative.to/project/jenkins",
+          "https://opensourcealternative.to/project/automatisch",
+          "https://opensourcealternative.to/project/apache-nifi",
+          "https://opensourcealternative.to/project/formsflowai",
+          "https://opensourcealternative.to/project/testsigma",
+          "https://opensourcealternative.to/project/terrateam",
+          "https://opensourcealternative.to/project/activeworkflow"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/auth-and-sso",
+        "title": "Open Source Alternatives for Auth and sso",
+        "h1": "Open Source Alternatives for Auth And Sso",
+        "project_links": [
+          "https://opensourcealternative.to/project/keycloak",
+          "https://opensourcealternative.to/project/authentik",
+          "https://opensourcealternative.to/project/zitadel",
+          "https://opensourcealternative.to/project/ory",
+          "https://opensourcealternative.to/project/authelia",
+          "https://opensourcealternative.to/project/supertokens",
+          "https://opensourcealternative.to/project/hanko",
+          "https://opensourcealternative.to/project/aegis",
+          "https://opensourcealternative.to/project/cerbos",
+          "https://opensourcealternative.to/project/openam",
+          "https://opensourcealternative.to/project/fief"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/project-management",
+        "title": "Open Source Alternatives for Project management",
+        "h1": "Open Source Alternatives for Project Management",
+        "project_links": [
+          "https://opensourcealternative.to/project/focalboard",
+          "https://opensourcealternative.to/project/affine.pro",
+          "https://opensourcealternative.to/project/plane",
+          "https://opensourcealternative.to/project/drone",
+          "https://opensourcealternative.to/project/filegator",
+          "https://opensourcealternative.to/project/restyaboard",
+          "https://opensourcealternative.to/project/boost-note",
+          "https://opensourcealternative.to/project/orangehrm",
+          "https://opensourcealternative.to/project/openproject",
+          "https://opensourcealternative.to/project/redmine",
+          "https://opensourcealternative.to/project/scoold"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/eltetl",
+        "title": "Open Source Alternatives for Eltetl",
+        "h1": "Open Source Alternatives for Eltetl",
+        "project_links": [
+          "https://opensourcealternative.to/project/airbyte",
+          "https://opensourcealternative.to/project/dagster",
+          "https://opensourcealternative.to/project/prefect",
+          "https://opensourcealternative.to/project/orchest"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/accounting",
+        "title": "Open Source Alternatives for Accounting",
+        "h1": "Open Source Alternatives for Accounting",
+        "project_links": [
+          "https://opensourcealternative.to/project/akaunting"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/notetaking",
+        "title": "Open Source Alternatives for Notetaking",
+        "h1": "Open Source Alternatives for Notetaking",
+        "project_links": [
+          "https://opensourcealternative.to/project/logseq",
+          "https://opensourcealternative.to/project/trilium-notes",
+          "https://opensourcealternative.to/project/mdbook",
+          "https://opensourcealternative.to/project/xournalpp",
+          "https://opensourcealternative.to/project/anki",
+          "https://opensourcealternative.to/project/outline",
+          "https://opensourcealternative.to/project/notesnook",
+          "https://opensourcealternative.to/project/wallabag",
+          "https://opensourcealternative.to/project/planka",
+          "https://opensourcealternative.to/project/laverna",
+          "https://opensourcealternative.to/project/freeplane",
+          "https://opensourcealternative.to/project/dendron",
+          "https://opensourcealternative.to/project/paperless-ngx",
+          "https://opensourcealternative.to/project/standardnotes",
+          "https://opensourcealternative.to/project/bangle-io",
+          "https://opensourcealternative.to/project/leaflet"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/streaming",
+        "title": "Open Source Alternatives for Streaming",
+        "h1": "Open Source Alternatives for Streaming",
+        "project_links": [
+          "https://opensourcealternative.to/project/jellyfin",
+          "https://opensourcealternative.to/project/invidious",
+          "https://opensourcealternative.to/project/ant-media-server",
+          "https://opensourcealternative.to/project/glimesh"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/developer-tools",
+        "title": "Open Source Alternatives for Developer tools",
+        "h1": "Open Source Alternatives for Developer Tools",
+        "project_links": [
+          "https://opensourcealternative.to/project/gitea",
+          "https://opensourcealternative.to/project/neovim",
+          "https://opensourcealternative.to/project/sentry",
+          "https://opensourcealternative.to/project/gogs",
+          "https://opensourcealternative.to/project/thingsboard",
+          "https://opensourcealternative.to/project/raycast-extensions",
+          "https://opensourcealternative.to/project/meilisearch",
+          "https://opensourcealternative.to/project/beekeeper-studio",
+          "https://opensourcealternative.to/project/typesense",
+          "https://opensourcealternative.to/project/semgrep",
+          "https://opensourcealternative.to/project/responsively",
+          "https://opensourcealternative.to/project/vscodium",
+          "https://opensourcealternative.to/project/webmin",
+          "https://opensourcealternative.to/project/pyroscope",
+          "https://opensourcealternative.to/project/verdaccio",
+          "https://opensourcealternative.to/project/quickwit",
+          "https://opensourcealternative.to/project/formbricks",
+          "https://opensourcealternative.to/project/vesta",
+          "https://opensourcealternative.to/project/growthbook",
+          "https://opensourcealternative.to/project/windmill",
+          "https://opensourcealternative.to/project/univer"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/api-platform",
+        "title": "Open Source Alternatives for Api platform",
+        "h1": "Open Source Alternatives for Api Platform",
+        "project_links": [
+          "https://opensourcealternative.to/project/traefik",
+          "https://opensourcealternative.to/project/hoppscotch",
+          "https://opensourcealternative.to/project/parse-server",
+          "https://opensourcealternative.to/project/insomnia",
+          "https://opensourcealternative.to/project/apisix",
+          "https://opensourcealternative.to/project/karate",
+          "https://opensourcealternative.to/project/milkman",
+          "https://opensourcealternative.to/project/computir-cloud"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/cms",
+        "title": "Open Source Alternatives for Cms",
+        "h1": "Open Source Alternatives for Cms",
+        "project_links": [
+          "https://opensourcealternative.to/project/strapi",
+          "https://opensourcealternative.to/project/directus",
+          "https://opensourcealternative.to/project/zettlr",
+          "https://opensourcealternative.to/project/webiny",
+          "https://opensourcealternative.to/project/webstudio",
+          "https://opensourcealternative.to/project/microweber",
+          "https://opensourcealternative.to/project/builder",
+          "https://opensourcealternative.to/project/tina",
+          "https://opensourcealternative.to/project/saltcorn",
+          "https://opensourcealternative.to/project/concrete",
+          "https://opensourcealternative.to/project/apostrophecms-3",
+          "https://opensourcealternative.to/project/silex",
+          "https://opensourcealternative.to/project/sulu",
+          "https://opensourcealternative.to/project/plasmic"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/enterprise-search",
+        "title": "Open Source Alternatives for Enterprise search",
+        "h1": "Open Source Alternatives for Enterprise Search",
+        "project_links": [
+          "https://opensourcealternative.to/project/opensearch",
+          "https://opensourcealternative.to/project/searxng",
+          "https://opensourcealternative.to/project/qdrant",
+          "https://opensourcealternative.to/project/deepset",
+          "https://opensourcealternative.to/project/semi&#x27;s-weaviate",
+          "https://opensourcealternative.to/project/jina.ai",
+          "https://opensourcealternative.to/project/sonic",
+          "https://opensourcealternative.to/project/zinc",
+          "https://opensourcealternative.to/project/appbase"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/documentation",
+        "title": "Open Source Alternatives for Documentation",
+        "h1": "Open Source Alternatives for Documentation",
+        "project_links": [
+          "https://opensourcealternative.to/project/appflowy",
+          "https://opensourcealternative.to/project/docusaurus",
+          "https://opensourcealternative.to/project/vuepress",
+          "https://opensourcealternative.to/project/sumrat-pdf-reader",
+          "https://opensourcealternative.to/project/bookstack",
+          "https://opensourcealternative.to/project/etherpad",
+          "https://opensourcealternative.to/project/onlyoffice",
+          "https://opensourcealternative.to/project/wiki.js",
+          "https://opensourcealternative.to/project/docuwiki",
+          "https://opensourcealternative.to/project/docmost",
+          "https://opensourcealternative.to/project/colabora-online",
+          "https://opensourcealternative.to/project/hedgedoc",
+          "https://opensourcealternative.to/project/papermerge",
+          "https://opensourcealternative.to/project/libreoffice",
+          "https://opensourcealternative.to/project/peerpad",
+          "https://opensourcealternative.to/project/graphite-docs",
+          "https://opensourcealternative.to/project/openoffice",
+          "https://opensourcealternative.to/project/atom"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/internal-tool",
+        "title": "Open Source Alternatives for Internal tool",
+        "h1": "Open Source Alternatives for Internal Tool",
+        "project_links": [
+          "https://opensourcealternative.to/project/appsmith",
+          "https://opensourcealternative.to/project/minikube",
+          "https://opensourcealternative.to/project/tooljet",
+          "https://opensourcealternative.to/project/label-studio",
+          "https://opensourcealternative.to/project/budibase",
+          "https://opensourcealternative.to/project/kimai",
+          "https://opensourcealternative.to/project/illa",
+          "https://opensourcealternative.to/project/bleachbit",
+          "https://opensourcealternative.to/project/lowdefy",
+          "https://opensourcealternative.to/project/openscan"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/backend-service",
+        "title": "Open Source Alternatives for Backend service",
+        "h1": "Open Source Alternatives for Backend Service",
+        "project_links": [
+          "https://opensourcealternative.to/project/supabase",
+          "https://opensourcealternative.to/project/appwrite",
+          "https://opensourcealternative.to/project/pocketbase",
+          "https://opensourcealternative.to/project/nhost",
+          "https://opensourcealternative.to/project/fusio",
+          "https://opensourcealternative.to/project/rivet",
+          "https://opensourcealternative.to/project/kuzzle"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/database",
+        "title": "Open Source Alternatives for Database",
+        "h1": "Open Source Alternatives for Database",
+        "project_links": [
+          "https://opensourcealternative.to/project/tidb",
+          "https://opensourcealternative.to/project/prometheus",
+          "https://opensourcealternative.to/project/dbeaver",
+          "https://opensourcealternative.to/project/influxdb",
+          "https://opensourcealternative.to/project/nocodb",
+          "https://opensourcealternative.to/project/drawio",
+          "https://opensourcealternative.to/project/tdengine",
+          "https://opensourcealternative.to/project/ckan",
+          "https://opensourcealternative.to/project/uno",
+          "https://opensourcealternative.to/project/questdb",
+          "https://opensourcealternative.to/project/arangodb",
+          "https://opensourcealternative.to/project/timescaledb",
+          "https://opensourcealternative.to/project/neo4j",
+          "https://opensourcealternative.to/project/janusgraph",
+          "https://opensourcealternative.to/project/dragonfly",
+          "https://opensourcealternative.to/project/manticoresearch",
+          "https://opensourcealternative.to/project/heidisql",
+          "https://opensourcealternative.to/project/sandstorm",
+          "https://opensourcealternative.to/project/dgraph",
+          "https://opensourcealternative.to/project/grist",
+          "https://opensourcealternative.to/project/postgres"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/3d-modelling",
+        "title": "Open Source Alternatives for 3d modelling",
+        "h1": "Open Source Alternatives for 3d Modelling",
+        "project_links": [
+          "https://opensourcealternative.to/project/freecad",
+          "https://opensourcealternative.to/project/openscad",
+          "https://opensourcealternative.to/project/solvespace",
+          "https://opensourcealternative.to/project/armorpaint"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/product-management",
+        "title": "Open Source Alternatives for Product management",
+        "h1": "Open Source Alternatives for Product Management",
+        "project_links": [
+          "https://opensourcealternative.to/project/wekan",
+          "https://opensourcealternative.to/project/posthog",
+          "https://opensourcealternative.to/project/kanboard",
+          "https://opensourcealternative.to/project/leantime",
+          "https://opensourcealternative.to/project/openreplay",
+          "https://opensourcealternative.to/project/fider",
+          "https://opensourcealternative.to/project/astuto",
+          "https://opensourcealternative.to/project/taiga",
+          "https://opensourcealternative.to/project/logchimp",
+          "https://opensourcealternative.to/project/clearflask"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/music",
+        "title": "Open Source Alternatives for Music",
+        "h1": "Open Source Alternatives for Music",
+        "project_links": [
+          "https://opensourcealternative.to/project/musescore",
+          "https://opensourcealternative.to/project/audacity",
+          "https://opensourcealternative.to/project/mixxx",
+          "https://opensourcealternative.to/project/lmms",
+          "https://opensourcealternative.to/project/nuclear",
+          "https://opensourcealternative.to/project/audiobookshelf",
+          "https://opensourcealternative.to/project/navidrome",
+          "https://opensourcealternative.to/project/vlc"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/password-managers",
+        "title": "Open Source Alternatives for Password managers",
+        "h1": "Open Source Alternatives for Password Managers",
+        "project_links": [
+          "https://opensourcealternative.to/project/vault",
+          "https://opensourcealternative.to/project/keepassxc",
+          "https://opensourcealternative.to/project/bitwarden",
+          "https://opensourcealternative.to/project/buttercup",
+          "https://opensourcealternative.to/project/authpass",
+          "https://opensourcealternative.to/project/lesspass",
+          "https://opensourcealternative.to/project/padloc",
+          "https://opensourcealternative.to/project/passbolt",
+          "https://opensourcealternative.to/project/clipperz",
+          "https://opensourcealternative.to/project/passwordcockpit"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/browser",
+        "title": "Open Source Alternatives for Browser",
+        "h1": "Open Source Alternatives for Browser",
+        "project_links": [
+          "https://opensourcealternative.to/project/brave-browser",
+          "https://opensourcealternative.to/project/automa"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/video",
+        "title": "Open Source Alternatives for Video",
+        "h1": "Open Source Alternatives for Video",
+        "project_links": [
+          "https://opensourcealternative.to/project/obs-studio",
+          "https://opensourcealternative.to/project/mpv",
+          "https://opensourcealternative.to/project/losslesscut",
+          "https://opensourcealternative.to/project/freetube",
+          "https://opensourcealternative.to/project/avideo",
+          "https://opensourcealternative.to/project/rrweb",
+          "https://opensourcealternative.to/project/piped",
+          "https://opensourcealternative.to/project/shotcut",
+          "https://opensourcealternative.to/project/lbry-sdk",
+          "https://opensourcealternative.to/project/olive-editor",
+          "https://opensourcealternative.to/project/blender",
+          "https://opensourcealternative.to/project/nodetube",
+          "https://opensourcealternative.to/project/nexrender",
+          "https://opensourcealternative.to/project/mirotalk",
+          "https://opensourcealternative.to/project/briefing",
+          "https://opensourcealternative.to/project/kdenlive"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/e-commerce",
+        "title": "Open Source Alternatives for E commerce",
+        "h1": "Open Source Alternatives for E Commerce",
+        "project_links": [
+          "https://opensourcealternative.to/project/woocommerce",
+          "https://opensourcealternative.to/project/magento",
+          "https://opensourcealternative.to/project/prestashop",
+          "https://opensourcealternative.to/project/saleor-commerce",
+          "https://opensourcealternative.to/project/spree-commerce",
+          "https://opensourcealternative.to/project/medusa-commerce",
+          "https://opensourcealternative.to/project/nopcommerce",
+          "https://opensourcealternative.to/project/sylius",
+          "https://opensourcealternative.to/project/shopware",
+          "https://opensourcealternative.to/project/vendure",
+          "https://opensourcealternative.to/project/opencart",
+          "https://opensourcealternative.to/project/reaction-commerce",
+          "https://opensourcealternative.to/project/vue-storefront",
+          "https://opensourcealternative.to/project/bagisto",
+          "https://opensourcealternative.to/project/shuup",
+          "https://opensourcealternative.to/project/hievents",
+          "https://opensourcealternative.to/project/thelia",
+          "https://opensourcealternative.to/project/shopaholic"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/kyc",
+        "title": "Open Source Alternatives for Kyc",
+        "h1": "Open Source Alternatives for Kyc",
+        "project_links": [
+          "https://opensourcealternative.to/project/ballerine"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/communication",
+        "title": "Open Source Alternatives for Communication",
+        "h1": "Open Source Alternatives for Communication",
+        "project_links": [
+          "https://opensourcealternative.to/project/rocket.chat",
+          "https://opensourcealternative.to/project/zulip",
+          "https://opensourcealternative.to/project/mattermost",
+          "https://opensourcealternative.to/project/element",
+          "https://opensourcealternative.to/project/signal-android",
+          "https://opensourcealternative.to/project/bigbluebutton",
+          "https://opensourcealternative.to/project/chatwoot",
+          "https://opensourcealternative.to/project/jitsi",
+          "https://opensourcealternative.to/project/nvda",
+          "https://opensourcealternative.to/project/zammad",
+          "https://opensourcealternative.to/project/ntfy.sh",
+          "https://opensourcealternative.to/project/uvdesk",
+          "https://opensourcealternative.to/project/cinny",
+          "https://opensourcealternative.to/project/remark42",
+          "https://opensourcealternative.to/project/berty",
+          "https://opensourcealternative.to/project/session",
+          "https://opensourcealternative.to/project/helpy",
+          "https://opensourcealternative.to/project/twake",
+          "https://opensourcealternative.to/project/wire",
+          "https://opensourcealternative.to/project/chaskiq",
+          "https://opensourcealternative.to/project/isso"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/finances",
+        "title": "Open Source Alternatives for Finances",
+        "h1": "Open Source Alternatives for Finances",
+        "project_links": [
+          "https://opensourcealternative.to/project/invoiceninja",
+          "https://opensourcealternative.to/project/firefly-iii",
+          "https://opensourcealternative.to/project/openbb-terminal",
+          "https://opensourcealternative.to/project/boxbilling",
+          "https://opensourcealternative.to/project/lago"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/scheduling",
+        "title": "Open Source Alternatives for Scheduling",
+        "h1": "Open Source Alternatives for Scheduling",
+        "project_links": [
+          "https://opensourcealternative.to/project/cal.com",
+          "https://opensourcealternative.to/project/buildbot",
+          "https://opensourcealternative.to/project/rallly",
+          "https://opensourcealternative.to/project/sogo",
+          "https://opensourcealternative.to/project/kukkee"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/observability-and-monitoring",
+        "title": "Open Source Alternatives for Observability and monitoring",
+        "h1": "Open Source Alternatives for Observability And Monitoring",
+        "project_links": [
+          "https://opensourcealternative.to/project/grafana",
+          "https://opensourcealternative.to/project/uptime-kuma",
+          "https://opensourcealternative.to/project/netdata",
+          "https://opensourcealternative.to/project/signoz",
+          "https://opensourcealternative.to/project/victoriametrics",
+          "https://opensourcealternative.to/project/pimcore",
+          "https://opensourcealternative.to/project/cachet",
+          "https://opensourcealternative.to/project/checkmk"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/deployment",
+        "title": "Open Source Alternatives for Deployment",
+        "h1": "Open Source Alternatives for Deployment",
+        "project_links": [
+          "https://opensourcealternative.to/project/minio",
+          "https://opensourcealternative.to/project/dokku",
+          "https://opensourcealternative.to/project/caprover",
+          "https://opensourcealternative.to/project/openfaas",
+          "https://opensourcealternative.to/project/tsuru",
+          "https://opensourcealternative.to/project/dyrector",
+          "https://opensourcealternative.to/project/staticdeploy",
+          "https://opensourcealternative.to/project/flynn"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/cloud-storage",
+        "title": "Open Source Alternatives for Cloud storage",
+        "h1": "Open Source Alternatives for Cloud Storage",
+        "project_links": [
+          "https://opensourcealternative.to/project/filebrowser",
+          "https://opensourcealternative.to/project/storj",
+          "https://opensourcealternative.to/project/ceph",
+          "https://opensourcealternative.to/project/swiftstack"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/crm",
+        "title": "Open Source Alternatives for Crm",
+        "h1": "Open Source Alternatives for Crm",
+        "project_links": [
+          "https://opensourcealternative.to/project/odoo",
+          "https://opensourcealternative.to/project/erpnext",
+          "https://opensourcealternative.to/project/suitecrm",
+          "https://opensourcealternative.to/project/erxes",
+          "https://opensourcealternative.to/project/corteza",
+          "https://opensourcealternative.to/project/yetiforce-crm",
+          "https://opensourcealternative.to/project/krayin",
+          "https://opensourcealternative.to/project/hitobito",
+          "https://opensourcealternative.to/project/civicrm"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/cybersecurity",
+        "title": "Open Source Alternatives for Cybersecurity",
+        "h1": "Open Source Alternatives for Cybersecurity",
+        "project_links": [
+          "https://opensourcealternative.to/project/ghidra",
+          "https://opensourcealternative.to/project/nuclei",
+          "https://opensourcealternative.to/project/cryptomator",
+          "https://opensourcealternative.to/project/clamav",
+          "https://opensourcealternative.to/project/opnsense",
+          "https://opensourcealternative.to/project/crowdsec",
+          "https://opensourcealternative.to/project/cloudquery",
+          "https://opensourcealternative.to/project/firezone",
+          "https://opensourcealternative.to/project/portmaster",
+          "https://opensourcealternative.to/project/pfsense",
+          "https://opensourcealternative.to/project/opengrep",
+          "https://opensourcealternative.to/project/grapheneos",
+          "https://opensourcealternative.to/project/matano",
+          "https://opensourcealternative.to/project/picocrypt",
+          "https://opensourcealternative.to/project/comp-ai",
+          "https://opensourcealternative.to/project/probo",
+          "https://opensourcealternative.to/project/marble"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/gaming",
+        "title": "Open Source Alternatives for Gaming",
+        "h1": "Open Source Alternatives for Gaming",
+        "project_links": [
+          "https://opensourcealternative.to/project/godot",
+          "https://opensourcealternative.to/project/gdevelop",
+          "https://opensourcealternative.to/project/flax-engine",
+          "https://opensourcealternative.to/project/rfbx",
+          "https://opensourcealternative.to/project/modrinth",
+          "https://opensourcealternative.to/project/classquiz",
+          "https://opensourcealternative.to/project/wordle-global",
+          "https://opensourcealternative.to/project/retroarcher.bundle"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/platform-as-a-service",
+        "title": "Open Source Alternatives for Platform as a service",
+        "h1": "Open Source Alternatives for Platform As A Service",
+        "project_links": [
+          "https://opensourcealternative.to/project/podman",
+          "https://opensourcealternative.to/project/ghost",
+          "https://opensourcealternative.to/project/coolify",
+          "https://opensourcealternative.to/project/file-centipede",
+          "https://opensourcealternative.to/project/moodle",
+          "https://opensourcealternative.to/project/space-cloud",
+          "https://opensourcealternative.to/project/unigraph",
+          "https://opensourcealternative.to/project/qovery"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/ml-ops",
+        "title": "Open Source Alternatives for Ml ops",
+        "h1": "Open Source Alternatives for Ml Ops",
+        "project_links": [
+          "https://opensourcealternative.to/project/mindsdb",
+          "https://opensourcealternative.to/project/cortex",
+          "https://opensourcealternative.to/project/ploomber",
+          "https://opensourcealternative.to/project/zilliz&#x27;s-towhee"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/customer-data",
+        "title": "Open Source Alternatives for Customer data",
+        "h1": "Open Source Alternatives for Customer Data",
+        "project_links": [
+          "https://opensourcealternative.to/project/crowd.dev",
+          "https://opensourcealternative.to/project/jitsu",
+          "https://opensourcealternative.to/project/rudderstack"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/cloud",
+        "title": "Open Source Alternatives for Cloud",
+        "h1": "Open Source Alternatives for Cloud",
+        "project_links": [
+          "https://opensourcealternative.to/project/nextcloud",
+          "https://opensourcealternative.to/project/owncloud",
+          "https://opensourcealternative.to/project/seafile",
+          "https://opensourcealternative.to/project/cryptpad",
+          "https://opensourcealternative.to/project/cozystack",
+          "https://opensourcealternative.to/project/univention-corporate-server"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/metric-store",
+        "title": "Open Source Alternatives for Metric store",
+        "h1": "Open Source Alternatives for Metric Store",
+        "project_links": [
+          "https://opensourcealternative.to/project/cube.js",
+          "https://opensourcealternative.to/project/lightdash",
+          "https://opensourcealternative.to/project/metriql",
+          "https://opensourcealternative.to/project/mlcraft"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/design",
+        "title": "Open Source Alternatives for Design",
+        "h1": "Open Source Alternatives for Design",
+        "project_links": [
+          "https://opensourcealternative.to/project/penpot",
+          "https://opensourcealternative.to/project/darktable",
+          "https://opensourcealternative.to/project/modulz",
+          "https://opensourcealternative.to/project/opentoonz",
+          "https://opensourcealternative.to/project/natron",
+          "https://opensourcealternative.to/project/pixelorama",
+          "https://opensourcealternative.to/project/quant-ux",
+          "https://opensourcealternative.to/project/vokoscreenng",
+          "https://opensourcealternative.to/project/sozi",
+          "https://opensourcealternative.to/project/strut",
+          "https://opensourcealternative.to/project/images.weserv.nl",
+          "https://opensourcealternative.to/project/flowchart.fun",
+          "https://opensourcealternative.to/project/gimp",
+          "https://opensourcealternative.to/project/krita",
+          "https://opensourcealternative.to/project/flyimg",
+          "https://opensourcealternative.to/project/inkscape"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/community",
+        "title": "Open Source Alternatives for Community",
+        "h1": "Open Source Alternatives for Community",
+        "project_links": [
+          "https://opensourcealternative.to/project/forem",
+          "https://opensourcealternative.to/project/fritzing",
+          "https://opensourcealternative.to/project/discourse",
+          "https://opensourcealternative.to/project/flarum",
+          "https://opensourcealternative.to/project/mybb",
+          "https://opensourcealternative.to/project/librepcb",
+          "https://opensourcealternative.to/project/phpbb"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/erp",
+        "title": "Open Source Alternatives for Erp",
+        "h1": "Open Source Alternatives for Erp",
+        "project_links": [
+          "https://opensourcealternative.to/project/dolicloud",
+          "https://opensourcealternative.to/project/ever-gausy"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/link-shortener",
+        "title": "Open Source Alternatives for Link shortener",
+        "h1": "Open Source Alternatives for Link Shortener",
+        "project_links": [
+          "https://opensourcealternative.to/project/dub",
+          "https://opensourcealternative.to/project/yourls"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/visual-database",
+        "title": "Open Source Alternatives for Visual database",
+        "h1": "Open Source Alternatives for Visual Database",
+        "project_links": [
+          "https://opensourcealternative.to/project/superset",
+          "https://opensourcealternative.to/project/redash",
+          "https://opensourcealternative.to/project/photprism",
+          "https://opensourcealternative.to/project/piwigo",
+          "https://opensourcealternative.to/project/ente.io"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/file-hosting",
+        "title": "Open Source Alternatives for File hosting",
+        "h1": "Open Source Alternatives for File Hosting",
+        "project_links": [
+          "https://opensourcealternative.to/project/filestash",
+          "https://opensourcealternative.to/project/privatebin",
+          "https://opensourcealternative.to/project/papermark"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/social-media",
+        "title": "Open Source Alternatives for Social media",
+        "h1": "Open Source Alternatives for Social Media",
+        "project_links": [
+          "https://opensourcealternative.to/project/mastodon",
+          "https://opensourcealternative.to/project/peertube",
+          "https://opensourcealternative.to/project/humhub",
+          "https://opensourcealternative.to/project/lemmy",
+          "https://opensourcealternative.to/project/pixelfed",
+          "https://opensourcealternative.to/project/friendica",
+          "https://opensourcealternative.to/project/lobsters-rails-project",
+          "https://opensourcealternative.to/project/lokinet",
+          "https://opensourcealternative.to/project/shoutify",
+          "https://opensourcealternative.to/project/linkfree",
+          "https://opensourcealternative.to/project/okuna"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/vpn",
+        "title": "Open Source Alternatives for Vpn",
+        "h1": "Open Source Alternatives for Vpn",
+        "project_links": [
+          "https://opensourcealternative.to/project/netbird",
+          "https://opensourcealternative.to/project/headscale",
+          "https://opensourcealternative.to/project/gravitl"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/log-management",
+        "title": "Open Source Alternatives for Log management",
+        "h1": "Open Source Alternatives for Log Management",
+        "project_links": [
+          "https://opensourcealternative.to/project/graylog"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/reverse-etl",
+        "title": "Open Source Alternatives for Reverse etl",
+        "h1": "Open Source Alternatives for Reverse Etl",
+        "project_links": [
+          "https://opensourcealternative.to/project/grouparoo"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/smart-home",
+        "title": "Open Source Alternatives for Smart home",
+        "h1": "Open Source Alternatives for Smart Home",
+        "project_links": [
+          "https://opensourcealternative.to/project/homebridge"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/voicechat",
+        "title": "Open Source Alternatives for Voicechat",
+        "h1": "Open Source Alternatives for Voicechat",
+        "project_links": [
+          "https://opensourcealternative.to/project/jam"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/email-marketing",
+        "title": "Open Source Alternatives for Email marketing",
+        "h1": "Open Source Alternatives for Email Marketing",
+        "project_links": [
+          "https://opensourcealternative.to/project/listmonk",
+          "https://opensourcealternative.to/project/postal",
+          "https://opensourcealternative.to/project/sendportal",
+          "https://opensourcealternative.to/project/keila"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/food",
+        "title": "Open Source Alternatives for Food",
+        "h1": "Open Source Alternatives for Food",
+        "project_links": [
+          "https://opensourcealternative.to/project/kitchenowl"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/os",
+        "title": "Open Source Alternatives for Os",
+        "h1": "Open Source Alternatives for Os",
+        "project_links": [
+          "https://opensourcealternative.to/project/lineage-os"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/remote-desktop",
+        "title": "Open Source Alternatives for Remote desktop",
+        "h1": "Open Source Alternatives for Remote Desktop",
+        "project_links": [
+          "https://opensourcealternative.to/project/rustdesk",
+          "https://opensourcealternative.to/project/meshcentral",
+          "https://opensourcealternative.to/project/remotely",
+          "https://opensourcealternative.to/project/myrtille"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/business-intelligence",
+        "title": "Open Source Alternatives for Business intelligence",
+        "h1": "Open Source Alternatives for Business Intelligence",
+        "project_links": [
+          "https://opensourcealternative.to/project/metabase"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/blogging",
+        "title": "Open Source Alternatives for Blogging",
+        "h1": "Open Source Alternatives for Blogging",
+        "project_links": [
+          "https://opensourcealternative.to/project/misskey",
+          "https://opensourcealternative.to/project/writefreely",
+          "https://opensourcealternative.to/project/sigle"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/form-builder",
+        "title": "Open Source Alternatives for Form builder",
+        "h1": "Open Source Alternatives for Form Builder",
+        "project_links": [
+          "https://opensourcealternative.to/project/typebot.io",
+          "https://opensourcealternative.to/project/super-easy-forms",
+          "https://opensourcealternative.to/project/ohmyform"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/web-mapping-platform",
+        "title": "Open Source Alternatives for Web mapping platform",
+        "h1": "Open Source Alternatives for Web Mapping Platform",
+        "project_links": [
+          "https://opensourcealternative.to/project/qgis",
+          "https://opensourcealternative.to/project/organic-maps"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/customer-engagement",
+        "title": "Open Source Alternatives for Customer engagement",
+        "h1": "Open Source Alternatives for Customer Engagement",
+        "project_links": [
+          "https://opensourcealternative.to/project/papercups",
+          "https://opensourcealternative.to/project/peppermint"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/virtual-space",
+        "title": "Open Source Alternatives for Virtual space",
+        "h1": "Open Source Alternatives for Virtual Space",
+        "project_links": [
+          "https://opensourcealternative.to/project/popspace"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/robotic-process-automation-(rpa)",
+        "title": "Open Source Alternatives for Robotic process automation (rpa)",
+        "h1": "Open Source Alternatives for Robotic Process Automation (rpa)",
+        "project_links": [
+          "https://opensourcealternative.to/project/robocorp"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/category/graph-database",
+        "title": "Open Source Alternatives for Graph database",
+        "h1": "Open Source Alternatives for Graph Database",
+        "project_links": [
+          "https://opensourcealternative.to/project/omnigraph",
+          "https://opensourcealternative.to/project/arangodb",
+          "https://opensourcealternative.to/project/neo4j",
+          "https://opensourcealternative.to/project/janusgraph",
+          "https://opensourcealternative.to/project/dgraph",
+          "https://opensourcealternative.to/project/memgraph",
+          "https://opensourcealternative.to/project/terminusdb"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/language/javascript",
+        "title": "Open Source Alternatives in Javascript",
+        "h1": "Open Source Alternatives written in Javascript",
+        "project_links": [
+          "https://opensourcealternative.to/project/odoo",
+          "https://opensourcealternative.to/project/rocket.chat",
+          "https://opensourcealternative.to/project/mastodon",
+          "https://opensourcealternative.to/project/woocommerce",
+          "https://opensourcealternative.to/project/metabase",
+          "https://opensourcealternative.to/project/superset",
+          "https://opensourcealternative.to/project/zulip",
+          "https://opensourcealternative.to/project/appsmith",
+          "https://opensourcealternative.to/project/erpnext",
+          "https://opensourcealternative.to/project/magento",
+          "https://opensourcealternative.to/project/strapi",
+          "https://opensourcealternative.to/project/brave-browser",
+          "https://opensourcealternative.to/project/pipedream",
+          "https://opensourcealternative.to/project/dbeaver",
+          "https://opensourcealternative.to/project/nextcloud",
+          "https://opensourcealternative.to/project/mattermost",
+          "https://opensourcealternative.to/project/gogs",
+          "https://opensourcealternative.to/project/uptime-kuma",
+          "https://opensourcealternative.to/project/vault",
+          "https://opensourcealternative.to/project/docusaurus",
+          "https://opensourcealternative.to/project/traefik"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/language/kotlin",
+        "title": "Open Source Alternatives in Kotlin",
+        "h1": "Open Source Alternatives written in Kotlin",
+        "project_links": [
+          "https://opensourcealternative.to/project/airbyte",
+          "https://opensourcealternative.to/project/signal-android",
+          "https://opensourcealternative.to/project/affine.pro",
+          "https://opensourcealternative.to/project/formbricks",
+          "https://opensourcealternative.to/project/builder",
+          "https://opensourcealternative.to/project/tolgee",
+          "https://opensourcealternative.to/project/kontalk",
+          "https://opensourcealternative.to/project/grapheneos",
+          "https://opensourcealternative.to/project/matano",
+          "https://opensourcealternative.to/project/metriql",
+          "https://opensourcealternative.to/project/ente.io"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/language/mdx",
+        "title": "Open Source Alternatives in Mdx",
+        "h1": "Open Source Alternatives written in Mdx",
+        "project_links": [
+          "https://opensourcealternative.to/project/sentry",
+          "https://opensourcealternative.to/project/strapi",
+          "https://opensourcealternative.to/project/pipedream",
+          "https://opensourcealternative.to/project/cal.com",
+          "https://opensourcealternative.to/project/vault",
+          "https://opensourcealternative.to/project/supabase",
+          "https://opensourcealternative.to/project/cube.js",
+          "https://opensourcealternative.to/project/raycast-extensions",
+          "https://opensourcealternative.to/project/anki",
+          "https://opensourcealternative.to/project/authentik",
+          "https://opensourcealternative.to/project/typebot.io",
+          "https://opensourcealternative.to/project/deepset",
+          "https://opensourcealternative.to/project/zitadel",
+          "https://opensourcealternative.to/project/webiny",
+          "https://opensourcealternative.to/project/formbricks",
+          "https://opensourcealternative.to/project/cloudquery",
+          "https://opensourcealternative.to/project/clickvote",
+          "https://opensourcealternative.to/project/nhost",
+          "https://opensourcealternative.to/project/unleash",
+          "https://opensourcealternative.to/project/rallly",
+          "https://opensourcealternative.to/project/peppermint"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/language/clarity",
+        "title": "Open Source Alternatives in Clarity",
+        "h1": "Open Source Alternatives written in Clarity",
+        "project_links": [
+          "https://opensourcealternative.to/project/sigle"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/language/typescript",
+        "title": "Open Source Alternatives in Typescript",
+        "h1": "Open Source Alternatives written in Typescript",
+        "project_links": [
+          "https://opensourcealternative.to/project/grafana",
+          "https://opensourcealternative.to/project/rocket.chat",
+          "https://opensourcealternative.to/project/mastodon",
+          "https://opensourcealternative.to/project/woocommerce",
+          "https://opensourcealternative.to/project/metabase",
+          "https://opensourcealternative.to/project/superset",
+          "https://opensourcealternative.to/project/gitea",
+          "https://opensourcealternative.to/project/zulip",
+          "https://opensourcealternative.to/project/appsmith",
+          "https://opensourcealternative.to/project/erpnext",
+          "https://opensourcealternative.to/project/sentry",
+          "https://opensourcealternative.to/project/keycloak",
+          "https://opensourcealternative.to/project/prometheus",
+          "https://opensourcealternative.to/project/strapi",
+          "https://opensourcealternative.to/project/pipedream",
+          "https://opensourcealternative.to/project/nextcloud",
+          "https://opensourcealternative.to/project/cal.com",
+          "https://opensourcealternative.to/project/prestashop",
+          "https://opensourcealternative.to/project/mattermost",
+          "https://opensourcealternative.to/project/gogs",
+          "https://opensourcealternative.to/project/uptime-kuma"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/language/scss",
+        "title": "Open Source Alternatives in Scss",
+        "h1": "Open Source Alternatives written in Scss",
+        "project_links": [
+          "https://opensourcealternative.to/project/odoo",
+          "https://opensourcealternative.to/project/rocket.chat",
+          "https://opensourcealternative.to/project/tooljet",
+          "https://opensourcealternative.to/project/n8n",
+          "https://opensourcealternative.to/project/directus",
+          "https://opensourcealternative.to/project/signoz",
+          "https://opensourcealternative.to/project/focalboard",
+          "https://opensourcealternative.to/project/drone",
+          "https://opensourcealternative.to/project/peertube",
+          "https://opensourcealternative.to/project/penpot",
+          "https://opensourcealternative.to/project/humhub",
+          "https://opensourcealternative.to/project/victoriametrics",
+          "https://opensourcealternative.to/project/beekeeper-studio",
+          "https://opensourcealternative.to/project/losslesscut",
+          "https://opensourcealternative.to/project/wallabag",
+          "https://opensourcealternative.to/project/wiki.js",
+          "https://opensourcealternative.to/project/vendure",
+          "https://opensourcealternative.to/project/nuclear",
+          "https://opensourcealternative.to/project/postiz",
+          "https://opensourcealternative.to/project/pyroscope",
+          "https://opensourcealternative.to/project/planka"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/language/makefile",
+        "title": "Open Source Alternatives in Makefile",
+        "h1": "Open Source Alternatives written in Makefile",
+        "project_links": [
+          "https://opensourcealternative.to/project/mindsdb",
+          "https://opensourcealternative.to/project/minio",
+          "https://opensourcealternative.to/project/temporal",
+          "https://opensourcealternative.to/project/dokku",
+          "https://opensourcealternative.to/project/ntfy.sh",
+          "https://opensourcealternative.to/project/navidrome",
+          "https://opensourcealternative.to/project/gravitl",
+          "https://opensourcealternative.to/project/lbry-sdk",
+          "https://opensourcealternative.to/project/cloudquery",
+          "https://opensourcealternative.to/project/bleachbit",
+          "https://opensourcealternative.to/project/sonic",
+          "https://opensourcealternative.to/project/tsuru",
+          "https://opensourcealternative.to/project/apache-guacamole",
+          "https://opensourcealternative.to/project/openoffice",
+          "https://opensourcealternative.to/project/schildichat",
+          "https://opensourcealternative.to/project/marble",
+          "https://opensourcealternative.to/project/pirsch",
+          "https://opensourcealternative.to/project/arcbox"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/language/python",
+        "title": "Open Source Alternatives in Python",
+        "h1": "Open Source Alternatives written in Python",
+        "project_links": [
+          "https://opensourcealternative.to/project/omnigraph",
+          "https://opensourcealternative.to/project/core",
+          "https://opensourcealternative.to/project/odoo",
+          "https://opensourcealternative.to/project/clickhouse",
+          "https://opensourcealternative.to/project/superset",
+          "https://opensourcealternative.to/project/zulip",
+          "https://opensourcealternative.to/project/erpnext",
+          "https://opensourcealternative.to/project/sentry",
+          "https://opensourcealternative.to/project/prometheus",
+          "https://opensourcealternative.to/project/qgis",
+          "https://opensourcealternative.to/project/influxdb",
+          "https://opensourcealternative.to/project/freecad",
+          "https://opensourcealternative.to/project/airbyte",
+          "https://opensourcealternative.to/project/redash",
+          "https://opensourcealternative.to/project/openpilot",
+          "https://opensourcealternative.to/project/saleor-commerce",
+          "https://opensourcealternative.to/project/audacity",
+          "https://opensourcealternative.to/project/dagster",
+          "https://opensourcealternative.to/project/label-studio",
+          "https://opensourcealternative.to/project/rustdesk",
+          "https://opensourcealternative.to/project/posthog"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/language/c",
+        "title": "Open Source Alternatives in C",
+        "h1": "Open Source Alternatives written in C",
+        "project_links": [
+          "https://opensourcealternative.to/project/godot",
+          "https://opensourcealternative.to/project/clickhouse",
+          "https://opensourcealternative.to/project/neovim",
+          "https://opensourcealternative.to/project/ghidra",
+          "https://opensourcealternative.to/project/dbeaver",
+          "https://opensourcealternative.to/project/obs-studio",
+          "https://opensourcealternative.to/project/qgis",
+          "https://opensourcealternative.to/project/freecad",
+          "https://opensourcealternative.to/project/appflowy",
+          "https://opensourcealternative.to/project/musescore",
+          "https://opensourcealternative.to/project/appwrite",
+          "https://opensourcealternative.to/project/openpilot",
+          "https://opensourcealternative.to/project/netdata",
+          "https://opensourcealternative.to/project/mpv",
+          "https://opensourcealternative.to/project/tdengine",
+          "https://opensourcealternative.to/project/audacity",
+          "https://opensourcealternative.to/project/jellyfin",
+          "https://opensourcealternative.to/project/rustdesk",
+          "https://opensourcealternative.to/project/sharex",
+          "https://opensourcealternative.to/project/organic-maps",
+          "https://opensourcealternative.to/project/affine.pro"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/language/go",
+        "title": "Open Source Alternatives in Go",
+        "h1": "Open Source Alternatives written in Go",
+        "project_links": [
+          "https://opensourcealternative.to/project/grafana",
+          "https://opensourcealternative.to/project/tidb",
+          "https://opensourcealternative.to/project/gitea",
+          "https://opensourcealternative.to/project/prometheus",
+          "https://opensourcealternative.to/project/mattermost",
+          "https://opensourcealternative.to/project/gogs",
+          "https://opensourcealternative.to/project/vault",
+          "https://opensourcealternative.to/project/traefik",
+          "https://opensourcealternative.to/project/minikube",
+          "https://opensourcealternative.to/project/netdata",
+          "https://opensourcealternative.to/project/tdengine",
+          "https://opensourcealternative.to/project/podman",
+          "https://opensourcealternative.to/project/photprism",
+          "https://opensourcealternative.to/project/apisix",
+          "https://opensourcealternative.to/project/signoz",
+          "https://opensourcealternative.to/project/focalboard",
+          "https://opensourcealternative.to/project/nuclei",
+          "https://opensourcealternative.to/project/drone",
+          "https://opensourcealternative.to/project/victoriametrics",
+          "https://opensourcealternative.to/project/filebrowser",
+          "https://opensourcealternative.to/project/authentik"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/language/nsis",
+        "title": "Open Source Alternatives in Nsis",
+        "h1": "Open Source Alternatives written in Nsis",
+        "project_links": [
+          "https://opensourcealternative.to/project/bleachbit",
+          "https://opensourcealternative.to/project/pixelorama"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/language/dockerfile",
+        "title": "Open Source Alternatives in Dockerfile",
+        "h1": "Open Source Alternatives written in Dockerfile",
+        "project_links": [
+          "https://opensourcealternative.to/project/core",
+          "https://opensourcealternative.to/project/appwrite",
+          "https://opensourcealternative.to/project/saleor-commerce",
+          "https://opensourcealternative.to/project/mindsdb",
+          "https://opensourcealternative.to/project/meilisearch",
+          "https://opensourcealternative.to/project/gravitl",
+          "https://opensourcealternative.to/project/erxes",
+          "https://opensourcealternative.to/project/papermerge",
+          "https://opensourcealternative.to/project/ackee",
+          "https://opensourcealternative.to/project/lago",
+          "https://opensourcealternative.to/project/jitsu",
+          "https://opensourcealternative.to/project/linkace",
+          "https://opensourcealternative.to/project/shynet",
+          "https://opensourcealternative.to/project/images.weserv.nl",
+          "https://opensourcealternative.to/project/sigle",
+          "https://opensourcealternative.to/project/zilliz&#x27;s-towhee",
+          "https://opensourcealternative.to/project/coyim",
+          "https://opensourcealternative.to/project/snikket",
+          "https://opensourcealternative.to/project/passwordcockpit",
+          "https://opensourcealternative.to/project/ohmyform",
+          "https://opensourcealternative.to/project/linkfree"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/language/php",
+        "title": "Open Source Alternatives in Php",
+        "h1": "Open Source Alternatives written in Php",
+        "project_links": [
+          "https://opensourcealternative.to/project/woocommerce",
+          "https://opensourcealternative.to/project/magento",
+          "https://opensourcealternative.to/project/nextcloud",
+          "https://opensourcealternative.to/project/prestashop",
+          "https://opensourcealternative.to/project/matomo",
+          "https://opensourcealternative.to/project/appwrite",
+          "https://opensourcealternative.to/project/dolicloud",
+          "https://opensourcealternative.to/project/suitecrm",
+          "https://opensourcealternative.to/project/invoiceninja",
+          "https://opensourcealternative.to/project/bookstack",
+          "https://opensourcealternative.to/project/coolify",
+          "https://opensourcealternative.to/project/humhub",
+          "https://opensourcealternative.to/project/mautic",
+          "https://opensourcealternative.to/project/owncloud",
+          "https://opensourcealternative.to/project/sylius",
+          "https://opensourcealternative.to/project/shopware",
+          "https://opensourcealternative.to/project/wallabag",
+          "https://opensourcealternative.to/project/pimcore",
+          "https://opensourcealternative.to/project/avideo",
+          "https://opensourcealternative.to/project/kanboard",
+          "https://opensourcealternative.to/project/firefly-iii"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/language/blade",
+        "title": "Open Source Alternatives in Blade",
+        "h1": "Open Source Alternatives written in Blade",
+        "project_links": [
+          "https://opensourcealternative.to/project/invoiceninja",
+          "https://opensourcealternative.to/project/bookstack",
+          "https://opensourcealternative.to/project/coolify",
+          "https://opensourcealternative.to/project/firefly-iii",
+          "https://opensourcealternative.to/project/pixelfed",
+          "https://opensourcealternative.to/project/bagisto",
+          "https://opensourcealternative.to/project/leantime",
+          "https://opensourcealternative.to/project/akaunting",
+          "https://opensourcealternative.to/project/cachet",
+          "https://opensourcealternative.to/project/krayin",
+          "https://opensourcealternative.to/project/sendportal",
+          "https://opensourcealternative.to/project/linkace"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/language/ruby",
+        "title": "Open Source Alternatives in Ruby",
+        "h1": "Open Source Alternatives written in Ruby",
+        "project_links": [
+          "https://opensourcealternative.to/project/mastodon",
+          "https://opensourcealternative.to/project/huginn",
+          "https://opensourcealternative.to/project/forem",
+          "https://opensourcealternative.to/project/chatwoot",
+          "https://opensourcealternative.to/project/spree-commerce",
+          "https://opensourcealternative.to/project/zammad",
+          "https://opensourcealternative.to/project/ory",
+          "https://opensourcealternative.to/project/lobsters-rails-project",
+          "https://opensourcealternative.to/project/discourse",
+          "https://opensourcealternative.to/project/postal",
+          "https://opensourcealternative.to/project/gitlab",
+          "https://opensourcealternative.to/project/helpy",
+          "https://opensourcealternative.to/project/chaskiq",
+          "https://opensourcealternative.to/project/openproject",
+          "https://opensourcealternative.to/project/redmine",
+          "https://opensourcealternative.to/project/hitobito",
+          "https://opensourcealternative.to/project/astuto",
+          "https://opensourcealternative.to/project/activeworkflow",
+          "https://opensourcealternative.to/project/oso"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/language/html",
+        "title": "Open Source Alternatives in Html",
+        "h1": "Open Source Alternatives written in Html",
+        "project_links": [
+          "https://opensourcealternative.to/project/grafana",
+          "https://opensourcealternative.to/project/superset",
+          "https://opensourcealternative.to/project/erpnext",
+          "https://opensourcealternative.to/project/magento",
+          "https://opensourcealternative.to/project/sentry",
+          "https://opensourcealternative.to/project/ghidra",
+          "https://opensourcealternative.to/project/cal.com",
+          "https://opensourcealternative.to/project/influxdb",
+          "https://opensourcealternative.to/project/minikube",
+          "https://opensourcealternative.to/project/thingsboard",
+          "https://opensourcealternative.to/project/element",
+          "https://opensourcealternative.to/project/tooljet",
+          "https://opensourcealternative.to/project/huginn",
+          "https://opensourcealternative.to/project/drawio",
+          "https://opensourcealternative.to/project/forem",
+          "https://opensourcealternative.to/project/saleor-commerce",
+          "https://opensourcealternative.to/project/parse-server",
+          "https://opensourcealternative.to/project/jellyfin",
+          "https://opensourcealternative.to/project/wekan",
+          "https://opensourcealternative.to/project/sharex",
+          "https://opensourcealternative.to/project/spree-commerce"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/language/roff",
+        "title": "Open Source Alternatives in Roff",
+        "h1": "Open Source Alternatives written in Roff",
+        "project_links": [
+          "https://opensourcealternative.to/project/gitea",
+          "https://opensourcealternative.to/project/goaccess",
+          "https://opensourcealternative.to/project/aegis",
+          "https://opensourcealternative.to/project/vokoscreenng",
+          "https://opensourcealternative.to/project/codeberg"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/language/css",
+        "title": "Open Source Alternatives in Css",
+        "h1": "Open Source Alternatives written in Css",
+        "project_links": [
+          "https://opensourcealternative.to/project/rocket.chat",
+          "https://opensourcealternative.to/project/cal.com",
+          "https://opensourcealternative.to/project/gogs",
+          "https://opensourcealternative.to/project/docusaurus",
+          "https://opensourcealternative.to/project/appwrite",
+          "https://opensourcealternative.to/project/element",
+          "https://opensourcealternative.to/project/drawio",
+          "https://opensourcealternative.to/project/logseq",
+          "https://opensourcealternative.to/project/wekan",
+          "https://opensourcealternative.to/project/sharex",
+          "https://opensourcealternative.to/project/insomnia",
+          "https://opensourcealternative.to/project/dolicloud",
+          "https://opensourcealternative.to/project/ghost",
+          "https://opensourcealternative.to/project/trilium-notes",
+          "https://opensourcealternative.to/project/raycast-extensions",
+          "https://opensourcealternative.to/project/humhub",
+          "https://opensourcealternative.to/project/mdbook",
+          "https://opensourcealternative.to/project/ckan",
+          "https://opensourcealternative.to/project/mautic",
+          "https://opensourcealternative.to/project/etherpad",
+          "https://opensourcealternative.to/project/umami"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/language/java",
+        "title": "Open Source Alternatives in Java",
+        "h1": "Open Source Alternatives written in Java",
+        "project_links": [
+          "https://opensourcealternative.to/project/godot",
+          "https://opensourcealternative.to/project/appsmith",
+          "https://opensourcealternative.to/project/ghidra",
+          "https://opensourcealternative.to/project/keycloak",
+          "https://opensourcealternative.to/project/dbeaver",
+          "https://opensourcealternative.to/project/airbyte",
+          "https://opensourcealternative.to/project/thingsboard",
+          "https://opensourcealternative.to/project/signal-android",
+          "https://opensourcealternative.to/project/drawio",
+          "https://opensourcealternative.to/project/tdengine",
+          "https://opensourcealternative.to/project/opensearch",
+          "https://opensourcealternative.to/project/organic-maps",
+          "https://opensourcealternative.to/project/graylog",
+          "https://opensourcealternative.to/project/uno",
+          "https://opensourcealternative.to/project/questdb",
+          "https://opensourcealternative.to/project/notesnook",
+          "https://opensourcealternative.to/project/neo4j",
+          "https://opensourcealternative.to/project/janusgraph",
+          "https://opensourcealternative.to/project/semgrep",
+          "https://opensourcealternative.to/project/ant-media-server",
+          "https://opensourcealternative.to/project/cryptomator"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/language/svelte",
+        "title": "Open Source Alternatives in Svelte",
+        "h1": "Open Source Alternatives written in Svelte",
+        "project_links": [
+          "https://opensourcealternative.to/project/budibase",
+          "https://opensourcealternative.to/project/anki",
+          "https://opensourcealternative.to/project/pocketbase",
+          "https://opensourcealternative.to/project/windmill",
+          "https://opensourcealternative.to/project/kalker",
+          "https://opensourcealternative.to/project/classquiz",
+          "https://opensourcealternative.to/project/terrateam"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/language/scala",
+        "title": "Open Source Alternatives in Scala",
+        "h1": "Open Source Alternatives written in Scala",
+        "project_links": [
+          "https://opensourcealternative.to/project/bigbluebutton",
+          "https://opensourcealternative.to/project/neo4j",
+          "https://opensourcealternative.to/project/space-cloud"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/language/vue",
+        "title": "Open Source Alternatives in Vue",
+        "h1": "Open Source Alternatives written in Vue",
+        "project_links": [
+          "https://opensourcealternative.to/project/nextcloud",
+          "https://opensourcealternative.to/project/uptime-kuma",
+          "https://opensourcealternative.to/project/traefik",
+          "https://opensourcealternative.to/project/matomo",
+          "https://opensourcealternative.to/project/hoppscotch",
+          "https://opensourcealternative.to/project/nocodb",
+          "https://opensourcealternative.to/project/n8n",
+          "https://opensourcealternative.to/project/chatwoot",
+          "https://opensourcealternative.to/project/directus",
+          "https://opensourcealternative.to/project/vuepress",
+          "https://opensourcealternative.to/project/misskey",
+          "https://opensourcealternative.to/project/photprism",
+          "https://opensourcealternative.to/project/prefect",
+          "https://opensourcealternative.to/project/beekeeper-studio",
+          "https://opensourcealternative.to/project/filebrowser",
+          "https://opensourcealternative.to/project/freetube",
+          "https://opensourcealternative.to/project/wiki.js",
+          "https://opensourcealternative.to/project/zammad",
+          "https://opensourcealternative.to/project/zettlr",
+          "https://opensourcealternative.to/project/pixelfed",
+          "https://opensourcealternative.to/project/piped"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/language/dart",
+        "title": "Open Source Alternatives in Dart",
+        "h1": "Open Source Alternatives written in Dart",
+        "project_links": [
+          "https://opensourcealternative.to/project/appflowy",
+          "https://opensourcealternative.to/project/rustdesk",
+          "https://opensourcealternative.to/project/authpass",
+          "https://opensourcealternative.to/project/kitchenowl",
+          "https://opensourcealternative.to/project/openscan",
+          "https://opensourcealternative.to/project/leaflet",
+          "https://opensourcealternative.to/project/ente.io"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/language/shell",
+        "title": "Open Source Alternatives in Shell",
+        "h1": "Open Source Alternatives written in Shell",
+        "project_links": [
+          "https://opensourcealternative.to/project/omnigraph",
+          "https://opensourcealternative.to/project/core",
+          "https://opensourcealternative.to/project/clickhouse",
+          "https://opensourcealternative.to/project/tidb",
+          "https://opensourcealternative.to/project/pipedream",
+          "https://opensourcealternative.to/project/influxdb",
+          "https://opensourcealternative.to/project/gogs",
+          "https://opensourcealternative.to/project/minikube",
+          "https://opensourcealternative.to/project/appwrite",
+          "https://opensourcealternative.to/project/openpilot",
+          "https://opensourcealternative.to/project/saleor-commerce",
+          "https://opensourcealternative.to/project/netdata",
+          "https://opensourcealternative.to/project/parse-server",
+          "https://opensourcealternative.to/project/tdengine",
+          "https://opensourcealternative.to/project/audacity",
+          "https://opensourcealternative.to/project/opensearch",
+          "https://opensourcealternative.to/project/jellyfin",
+          "https://opensourcealternative.to/project/wekan",
+          "https://opensourcealternative.to/project/podman",
+          "https://opensourcealternative.to/project/spree-commerce",
+          "https://opensourcealternative.to/project/apisix"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/language/tsql",
+        "title": "Open Source Alternatives in Tsql",
+        "h1": "Open Source Alternatives written in Tsql",
+        "project_links": [
+          "https://opensourcealternative.to/project/nopcommerce",
+          "https://opensourcealternative.to/project/bitwarden"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/language/less",
+        "title": "Open Source Alternatives in Less",
+        "h1": "Open Source Alternatives written in Less",
+        "project_links": [
+          "https://opensourcealternative.to/project/gogs",
+          "https://opensourcealternative.to/project/humhub",
+          "https://opensourcealternative.to/project/cryptpad",
+          "https://opensourcealternative.to/project/espocrm",
+          "https://opensourcealternative.to/project/writefreely",
+          "https://opensourcealternative.to/project/lowdefy",
+          "https://opensourcealternative.to/project/atom"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/language/coffeescript",
+        "title": "Open Source Alternatives in Coffeescript",
+        "h1": "Open Source Alternatives written in Coffeescript",
+        "project_links": [
+          "https://opensourcealternative.to/project/zammad",
+          "https://opensourcealternative.to/project/atom"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/language/smarty",
+        "title": "Open Source Alternatives in Smarty",
+        "h1": "Open Source Alternatives written in Smarty",
+        "project_links": [
+          "https://opensourcealternative.to/project/suitecrm",
+          "https://opensourcealternative.to/project/vesta",
+          "https://opensourcealternative.to/project/friendica",
+          "https://opensourcealternative.to/project/hestia",
+          "https://opensourcealternative.to/project/yetiforce-crm",
+          "https://opensourcealternative.to/project/open-web-analytics",
+          "https://opensourcealternative.to/project/cozystack",
+          "https://opensourcealternative.to/project/movim",
+          "https://opensourcealternative.to/project/cerbos",
+          "https://opensourcealternative.to/project/civicrm",
+          "https://opensourcealternative.to/project/qovery"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/language/raku",
+        "title": "Open Source Alternatives in Raku",
+        "h1": "Open Source Alternatives written in Raku",
+        "project_links": [
+          "https://opensourcealternative.to/project/webmin",
+          "https://opensourcealternative.to/project/ceph"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/language/rust",
+        "title": "Open Source Alternatives in Rust",
+        "h1": "Open Source Alternatives written in Rust",
+        "project_links": [
+          "https://opensourcealternative.to/project/omnigraph",
+          "https://opensourcealternative.to/project/influxdb",
+          "https://opensourcealternative.to/project/appflowy",
+          "https://opensourcealternative.to/project/appwrite",
+          "https://opensourcealternative.to/project/hoppscotch",
+          "https://opensourcealternative.to/project/forem",
+          "https://opensourcealternative.to/project/netdata",
+          "https://opensourcealternative.to/project/opensearch",
+          "https://opensourcealternative.to/project/rustdesk",
+          "https://opensourcealternative.to/project/posthog",
+          "https://opensourcealternative.to/project/cube.js",
+          "https://opensourcealternative.to/project/affine.pro",
+          "https://opensourcealternative.to/project/penpot",
+          "https://opensourcealternative.to/project/mdbook",
+          "https://opensourcealternative.to/project/questdb",
+          "https://opensourcealternative.to/project/meilisearch",
+          "https://opensourcealternative.to/project/anki",
+          "https://opensourcealternative.to/project/authentik",
+          "https://opensourcealternative.to/project/qdrant",
+          "https://opensourcealternative.to/project/lemmy",
+          "https://opensourcealternative.to/project/screenpipe"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/language/hcl",
+        "title": "Open Source Alternatives in Hcl",
+        "h1": "Open Source Alternatives written in Hcl",
+        "project_links": [
+          "https://opensourcealternative.to/project/mindsdb",
+          "https://opensourcealternative.to/project/formbricks",
+          "https://opensourcealternative.to/project/dgraph",
+          "https://opensourcealternative.to/project/terrateam",
+          "https://opensourcealternative.to/project/qovery",
+          "https://opensourcealternative.to/project/marble",
+          "https://opensourcealternative.to/project/cloudogu-ecosystem"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/language/elixir",
+        "title": "Open Source Alternatives in Elixir",
+        "h1": "Open Source Alternatives written in Elixir",
+        "project_links": [
+          "https://opensourcealternative.to/project/arangodb",
+          "https://opensourcealternative.to/project/firezone",
+          "https://opensourcealternative.to/project/plausible-analytics",
+          "https://opensourcealternative.to/project/papercups",
+          "https://opensourcealternative.to/project/keila",
+          "https://opensourcealternative.to/project/glimesh"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/language/lookml",
+        "title": "Open Source Alternatives in Lookml",
+        "h1": "Open Source Alternatives written in Lookml",
+        "project_links": [
+          "https://opensourcealternative.to/project/dagster"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/language/fluent",
+        "title": "Open Source Alternatives in Fluent",
+        "h1": "Open Source Alternatives written in Fluent",
+        "project_links": [
+          "https://opensourcealternative.to/project/odoo",
+          "https://opensourcealternative.to/project/trilium-notes",
+          "https://opensourcealternative.to/project/cryptpad",
+          "https://opensourcealternative.to/project/mailspring"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/language/jinja",
+        "title": "Open Source Alternatives in Jinja",
+        "h1": "Open Source Alternatives written in Jinja",
+        "project_links": [
+          "https://opensourcealternative.to/project/deepset",
+          "https://opensourcealternative.to/project/stackstorm",
+          "https://opensourcealternative.to/project/shuup",
+          "https://opensourcealternative.to/project/taiga",
+          "https://opensourcealternative.to/project/metriql"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/language/yacc",
+        "title": "Open Source Alternatives in Yacc",
+        "h1": "Open Source Alternatives written in Yacc",
+        "project_links": [
+          "https://opensourcealternative.to/project/prometheus",
+          "https://opensourcealternative.to/project/semgrep"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/language/ocaml",
+        "title": "Open Source Alternatives in Ocaml",
+        "h1": "Open Source Alternatives written in Ocaml",
+        "project_links": [
+          "https://opensourcealternative.to/project/logseq",
+          "https://opensourcealternative.to/project/semgrep",
+          "https://opensourcealternative.to/project/opengrep",
+          "https://opensourcealternative.to/project/terrateam"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/language/lua",
+        "title": "Open Source Alternatives in Lua",
+        "h1": "Open Source Alternatives written in Lua",
+        "project_links": [
+          "https://opensourcealternative.to/project/neovim",
+          "https://opensourcealternative.to/project/mpv",
+          "https://opensourcealternative.to/project/jitsi",
+          "https://opensourcealternative.to/project/apisix",
+          "https://opensourcealternative.to/project/xournalpp",
+          "https://opensourcealternative.to/project/darktable",
+          "https://opensourcealternative.to/project/snikket"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/language/twig",
+        "title": "Open Source Alternatives in Twig",
+        "h1": "Open Source Alternatives written in Twig",
+        "project_links": [
+          "https://opensourcealternative.to/project/mautic",
+          "https://opensourcealternative.to/project/sylius",
+          "https://opensourcealternative.to/project/shopware",
+          "https://opensourcealternative.to/project/wallabag",
+          "https://opensourcealternative.to/project/pimcore",
+          "https://opensourcealternative.to/project/firefly-iii",
+          "https://opensourcealternative.to/project/opencart",
+          "https://opensourcealternative.to/project/kimai",
+          "https://opensourcealternative.to/project/uvdesk",
+          "https://opensourcealternative.to/project/mybb",
+          "https://opensourcealternative.to/project/galae"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/language/groovy",
+        "title": "Open Source Alternatives in Groovy",
+        "h1": "Open Source Alternatives written in Groovy",
+        "project_links": [
+          "https://opensourcealternative.to/project/opensearch",
+          "https://opensourcealternative.to/project/janusgraph",
+          "https://opensourcealternative.to/project/freeplane"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/language/handlebars",
+        "title": "Open Source Alternatives in Handlebars",
+        "h1": "Open Source Alternatives written in Handlebars",
+        "project_links": [
+          "https://opensourcealternative.to/project/gitea",
+          "https://opensourcealternative.to/project/strapi",
+          "https://opensourcealternative.to/project/vault",
+          "https://opensourcealternative.to/project/signal-android",
+          "https://opensourcealternative.to/project/ghost",
+          "https://opensourcealternative.to/project/meshcentral",
+          "https://opensourcealternative.to/project/bitwarden",
+          "https://opensourcealternative.to/project/sigle"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/language/pascal",
+        "title": "Open Source Alternatives in Pascal",
+        "h1": "Open Source Alternatives written in Pascal",
+        "project_links": [
+          "https://opensourcealternative.to/project/heidisql"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/language/nix",
+        "title": "Open Source Alternatives in Nix",
+        "h1": "Open Source Alternatives written in Nix",
+        "project_links": [
+          "https://opensourcealternative.to/project/headscale",
+          "https://opensourcealternative.to/project/nhost",
+          "https://opensourcealternative.to/project/schildichat"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/language/crystal",
+        "title": "Open Source Alternatives in Crystal",
+        "h1": "Open Source Alternatives written in Crystal",
+        "project_links": [
+          "https://opensourcealternative.to/project/invidious",
+          "https://opensourcealternative.to/project/kindmetrics"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/language/xslt",
+        "title": "Open Source Alternatives in Xslt",
+        "h1": "Open Source Alternatives written in Xslt",
+        "project_links": [
+          "https://opensourcealternative.to/project/invoiceninja",
+          "https://opensourcealternative.to/project/vscodium",
+          "https://opensourcealternative.to/project/freeplane"
+        ],
+        "alt_links": []
+      },
+      {
+        "url": "https://opensourcealternative.to/language/qmake",
+        "title": "Open Source Alternatives in Qmake",
+        "h1": "Open Source Alternatives written in Qmake",
+        "project_links": [
+          "https://opensourcealternative.to/project/fritzing",
+          "https://opensourcealternative.to/project/vokoscreenng"
+        ],
+        "alt_links": []
+      }
+    ]
+  },
+  "notes": [
+    "This mine captures source metadata + extracted relevant AI/agent/assistant/LLM/voice/gateway items; full upstream lists remain at sources.",
+    "No secrets stored. No credentials used.",
+    "Some pages are JS-rendered/dynamic; counts taken from fetched page text where available."
+  ]
+}

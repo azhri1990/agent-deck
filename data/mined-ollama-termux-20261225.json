@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "ollama termux android setup",
+  "count": 8,
+  "items": [
+    {
+      "repo": "sachin8842/Andro-llama-turbo",
+      "stars": 6,
+      "desc": "Turn your Android phone into an AI powerhouse. Optimized Ollama + Termux setup for running Dolphin, Qwen, and Phi-4 locally with Turbo short",
+      "url": "https://github.com/sachin8842/Andro-llama-turbo",
+      "updated": "2026-11-11"
+    },
+    {
+      "repo": "mystry112000/termux-android-setup",
+      "stars": 5,
+      "desc": "Complete Termux setup for Android - OpenCode, Ollama, AI models, and dev tools",
+      "url": "https://github.com/mystry112000/termux-android-setup",
+      "updated": "2026-12-13"
+    },
+    {
+      "repo": "eliranwong/termux-agents-setup",
+      "stars": 1,
+      "desc": "Setup Notes: Install Antigravity CLI, Claude Code, Codex CLI, and Ollama on Android Termux",
+      "url": "https://github.com/eliranwong/termux-agents-setup",
+      "updated": "2026-12-11"
+    },
+    {
+      "repo": "brad3393/termux-offline-ai",
+      "stars": 1,
+      "desc": "100% offline AI assistant setup for Termux on Android ARM64 with Ollama, GGUF models, and local development tools",
+      "url": "https://github.com/brad3393/termux-offline-ai",
+      "updated": "2026-09-30"
+    },
+    {
+      "repo": "kpmagno/openclaw-ollama-android",
+      "stars": 0,
+      "desc": "Public playbook for running OpenClaw + Ollama on Android (Termux + Ubuntu PRoot), with offline local inference setup.",
+      "url": "https://github.com/kpmagno/openclaw-ollama-android",
+      "updated": "2026-03-21"
+    },
+    {
+      "repo": "amiitdev/OpenClaw-Termux-Setup",
+      "stars": 0,
+      "desc": "OpenClaw + OmniRoute + Ollama Cloud on Termux — turn your Android phone into a 24/7 AI agent gateway (Telegram, mobile app, watchog, runit)",
+      "url": "https://github.com/amiitdev/OpenClaw-Termux-Setup",
+      "updated": "2026-09-07"
+    },
+    {
+      "repo": "Johndevils/claude-code-termux",
+      "stars": 0,
+      "desc": "Run Claude Code with Ollama on Android via Termux — AI coding in your pocket. Cyberpunk-themed SaaS landing page with copy-paste setup comma",
+      "url": "https://github.com/Johndevils/claude-code-termux",
+      "updated": "2026-05-10"
+    },
+    {
+      "repo": "Dexter2344/gemma4-phone-setup",
+      "stars": 0,
+      "desc": "Step-by-step guide and scripts for running Gemma 4 locally on an Android phone via Termux and Ollama. No cloud. No API keys. Visibility Publ",
+      "url": "https://github.com/Dexter2344/gemma4-phone-setup",
+      "updated": "2026-06-06"
+    }
+  ]
+}

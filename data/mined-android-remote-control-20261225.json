@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "android remote control open source phone",
+  "count": 8,
+  "items": [
+    {
+      "repo": "cloveric/tarobird",
+      "stars": 915,
+      "desc": "Open-source, self-hosted ADE (agentic development environment) that works like a chat app (IM). Run Claude Code, Codex, Antigravity and othe",
+      "url": "https://github.com/cloveric/tarobird",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "shayanline/OpenIPTV",
+      "stars": 23,
+      "desc": "Open source IPTV player for Samsung Tizen TVs and Android TV. Watch live TV, movies and series with M3U playlists or Xtream Codes, with subt",
+      "url": "https://github.com/shayanline/OpenIPTV",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "itaki33-bjk/telefon-ciftligi",
+      "stars": 20,
+      "desc": "Open-source Android phone farm management platform: ADB-based device fleet control, batch automation (YouTube/Instagram/WhatsApp/Play Store)",
+      "url": "https://github.com/itaki33-bjk/telefon-ciftligi",
+      "updated": "2026-12-21"
+    },
+    {
+      "repo": "Eeman1113/MacRemote",
+      "stars": 10,
+      "desc": "Remotely control your Mac from anywhere in your room. Free, open-source app that turns your iPhone or Android phone into a trackpad (MacBook",
+      "url": "https://github.com/Eeman1113/MacRemote",
+      "updated": "2026-12-21"
+    },
+    {
+      "repo": "LucienLassalle/Beam-RemotePlus-Mod",
+      "stars": 7,
+      "desc": "BeamNG.drive mod: advanced phone remote control with analog pedals, rich live telemetry, damage view and haptic feedback. Game side of the B",
+      "url": "https://github.com/LucienLassalle/Beam-RemotePlus-Mod",
+      "updated": "2026-12-13"
+    },
+    {
+      "repo": "kamyarps/TunesLink",
+      "stars": 7,
+      "desc": "Open-source Android remote for iTunes on Windows - browse your library and control playback from your phone or tablet over your local networ",
+      "url": "https://github.com/kamyarps/TunesLink",
+      "updated": "2026-11-20"
+    },
+    {
+      "repo": "maarkN/remote-harness",
+      "stars": 6,
+      "desc": "Control Claude Code, Codex, Gemini CLI, Kimi CLI and Qwen Code from your phone: a mobile app (iPhone, Android) for AI coding agents in tmux.",
+      "url": "https://github.com/maarkN/remote-harness",
+      "updated": "2026-12-10"
+    },
+    {
+      "repo": "ammarwaelai/Knit-App",
+      "stars": 5,
+      "desc": "100% Open-Source (GPL-3.0) Smart PC ↔ Android Control Suite: Remote PC over 4G/5G, 1080p 60fps Virtual Webcam, Phone Mirror, AI Hub & 0 MB L",
+      "url": "https://github.com/ammarwaelai/Knit-App",
+      "updated": "2026-12-16"
+    }
+  ]
+}

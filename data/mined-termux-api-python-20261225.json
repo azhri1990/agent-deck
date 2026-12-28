@@ -1,0 +1,42 @@
+{
+  "generated": "2026-12-25",
+  "query": "termux api python wrapper",
+  "count": 5,
+  "items": [
+    {
+      "repo": "Ublimjo/termux",
+      "stars": 19,
+      "desc": "Termux-api wrapper for python",
+      "url": "https://github.com/Ublimjo/termux",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "kubefay/termux-api-python",
+      "stars": 10,
+      "desc": "the python wrapper for termux-api",
+      "url": "https://github.com/kubefay/termux-api-python",
+      "updated": "2026-06-13"
+    },
+    {
+      "repo": "rompelhd/TermInA",
+      "stars": 7,
+      "desc": "Automated tool for installing and running Ollama on Linux and Termux, with support for both local and remote usage. It includes a Python scr",
+      "url": "https://github.com/rompelhd/TermInA",
+      "updated": "2026-08-08"
+    },
+    {
+      "repo": "lAndbz/termux",
+      "stars": 0,
+      "desc": "Python based termux api wrapper",
+      "url": "https://github.com/lAndbz/termux",
+      "updated": "2020-12-10"
+    },
+    {
+      "repo": "KroazerNetwork/muxpy",
+      "stars": 0,
+      "desc": "Ultra-light async Python wrapper for Termux:API. Control Android hardware from asyncio bots and automation scripts.",
+      "url": "https://github.com/KroazerNetwork/muxpy",
+      "updated": "2026-10-11"
+    }
+  ]
+}

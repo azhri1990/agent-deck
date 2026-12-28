@@ -1,0 +1,21 @@
+{
+  "generated": "2026-12-25",
+  "query": "lightweight self hosted chatgpt ui",
+  "count": 2,
+  "items": [
+    {
+      "repo": "galibhabibullah786/ai-workspace",
+      "stars": 1,
+      "desc": "A self-hosted, ChatGPT-like environment that runs entirely on free tools: a lightweight local control-plane (chat UI, API gateway, agent run",
+      "url": "https://github.com/galibhabibullah786/ai-workspace",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "mohsenshokrollahi/Ollama-Nginx-Web-Chat-UI-",
+      "stars": 0,
+      "desc": "A lightweight, self‑hosted AI chat interface powered by **Ollama**, served through **Nginx**, with a clean streaming web UI.  This guide wal",
+      "url": "https://github.com/mohsenshokrollahi/Ollama-Nginx-Web-Chat-UI-",
+      "updated": "2026-03-27"
+    }
+  ]
+}

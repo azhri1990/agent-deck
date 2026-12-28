@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server image generation",
+  "count": 8,
+  "items": [
+    {
+      "repo": "MiniMax-AI/MiniMax-MCP",
+      "stars": 1622,
+      "desc": "Official MiniMax Model Context Protocol (MCP) server that enables interaction with powerful Text to Speech, image generation and video generation APIs.",
+      "url": "https://github.com/MiniMax-AI/MiniMax-MCP",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "varunvasudeva1/llm-server-docs",
+      "stars": 863,
+      "desc": "End-to-end documentation to set up your own local & fully private LLM server on Debian. Equipped with chat, web search, RAG, model management, MCP servers, imag",
+      "url": "https://github.com/varunvasudeva1/llm-server-docs",
+      "updated": "2026-12-26"
+    },
+    {
+      "repo": "guaardvark/guaardvark",
+      "stars": 430,
+      "desc": "Self-hosted AI studio on your own GPU: chat with your files (RAG), screen and browser agents, coding swarms, LoRA training, an MCP server for Claude Code and Cu",
+      "url": "https://github.com/guaardvark/guaardvark",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "zhongweili/nanobanana-mcp-server",
+      "stars": 420,
+      "desc": "AI image generation MCP server powered by Google Gemini, with smart model selection and 4K output",
+      "url": "https://github.com/zhongweili/nanobanana-mcp-server",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "glincker/awesome-selfhosted-ai",
+      "stars": 352,
+      "desc": "Curated list of self-hosted open-source AI: local LLMs, chat UIs, agents, MCP servers, RAG, speech and image generation. Health-checked weekly, dead projects re",
+      "url": "https://github.com/glincker/awesome-selfhosted-ai",
+      "updated": "2026-12-26"
+    },
+    {
+      "repo": "DojoCodingLabs/remotion-superpowers",
+      "stars": 229,
+      "desc": "🎬 Full video production studio for Remotion — for Claude Code, Codex, Gemini CLI & any Agent Skills agent. AI voiceovers, music, stock footage, image/video gene",
+      "url": "https://github.com/DojoCodingLabs/remotion-superpowers",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "shinpr/mcp-image",
+      "stars": 215,
+      "desc": "MCP server for AI image generation and editing with automatic prompt optimization and quality presets. Supports Nano Banana (Gemini), OpenAI GPT Image, and Byte",
+      "url": "https://github.com/shinpr/mcp-image",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "duckmartians/G-Labs-Studio",
+      "stars": 206,
+      "desc": "Desktop app for batch AI image & video generation with your own accounts - Google Flow (Veo 3.1, Omni Flash, Nano Banana), Google Vids, Google Pics, GPT Image, ",
+      "url": "https://github.com/duckmartians/G-Labs-Studio",
+      "updated": "2026-12-26"
+    }
+  ]
+}

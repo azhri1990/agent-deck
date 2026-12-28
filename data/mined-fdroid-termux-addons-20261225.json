@@ -1,0 +1,72 @@
+{
+  "generated": "2026-12-25",
+  "source": "websearch+f-droid",
+  "query": "Termux plugins apps list F-Droid",
+  "count": 9,
+  "items": [
+    {
+      "name": "Termux",
+      "package": "com.termux",
+      "url": "https://f-droid.org/en/packages/com.termux/",
+      "source": "f-droid",
+      "desc": "Core Termux app (F-Droid)."
+    },
+    {
+      "name": "Termux:API",
+      "package": "com.termux.api",
+      "url": "https://f-droid.org/en/packages/com.termux.api/",
+      "source": "f-droid",
+      "desc": "Access Android functions from Termux (SMS/GPS/TTS/vibrate/clipboard/contacts etc). Requires termux-api pkg."
+    },
+    {
+      "name": "Termux:Boot",
+      "package": "com.termux.boot",
+      "url": "https://f-droid.org/en/packages/com.termux.boot/",
+      "source": "f-droid",
+      "desc": "Run scripts in ~/.termux/boot at device boot."
+    },
+    {
+      "name": "Termux:Float",
+      "package": "com.termux.window",
+      "url": "https://f-droid.org/en/packages/com.termux.window/",
+      "source": "f-droid",
+      "desc": "Floating terminal window."
+    },
+    {
+      "name": "Termux:Styling",
+      "package": "com.termux.styling",
+      "url": "https://f-droid.org/en/packages/com.termux.styling/",
+      "source": "f-droid",
+      "desc": "Color schemes and fonts for Termux."
+    },
+    {
+      "name": "Termux:Tasker",
+      "package": "com.termux.tasker",
+      "url": "https://f-droid.org/en/packages/com.termux.tasker/",
+      "source": "f-droid",
+      "desc": "Tasker plug-in to run Termux scripts."
+    },
+    {
+      "name": "Termux:Widget",
+      "package": "com.termux.widget",
+      "url": "https://f-droid.org/en/packages/com.termux.widget/",
+      "source": "f-droid",
+      "desc": "Home screen shortcuts/widgets for Termux scripts (~/.shortcuts/)."
+    },
+    {
+      "name": "Termux:GUI",
+      "package": "com.termux.gui",
+      "url": "https://f-droid.org/en/packages/com.termux.gui/",
+      "source": "f-droid",
+      "desc": "Plugin for Termux to use Android GUI from terminal applications."
+    },
+    {
+      "name": "OkcAgent",
+      "package": "org.ddosolitary.okcagent",
+      "url": "https://f-droid.org/en/packages/org.ddosolitary.okcagent/",
+      "source": "f-droid",
+      "desc": "Make OpenKeychain available in Termux shell."
+    }
+  ],
+  "note": "Official Termux add-ons; install from same source as Termux (F-Droid/GitHub) to avoid signature mismatch."
+}

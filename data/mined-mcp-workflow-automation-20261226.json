@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server workflow automation",
+  "count": 8,
+  "items": [
+    {
+      "repo": "activepieces/activepieces",
+      "stars": 26315,
+      "desc": "AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agent",
+      "url": "https://github.com/activepieces/activepieces",
+      "updated": "2026-12-26"
+    },
+    {
+      "repo": "eat-pray-ai/yutu",
+      "stars": 767,
+      "desc": "CLI, MCP server, and AI agent to automate YouTube workflows",
+      "url": "https://github.com/eat-pray-ai/yutu",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "pardnchiu/Agenvoy",
+      "stars": 758,
+      "desc": "A local AI agent written in Go for workflow automation. Run models with Ollama, schedule tasks and share custom tools with Claude Code and Codex via an MCP serv",
+      "url": "https://github.com/pardnchiu/Agenvoy",
+      "updated": "2026-12-26"
+    },
+    {
+      "repo": "capture0x/AdStrike",
+      "stars": 526,
+      "desc": "AI-powered modular Active Directory red-team framework for authorized penetration testing, AD enumeration, attack-path analysis,   Kerberos/ADCS workflows, repo",
+      "url": "https://github.com/capture0x/AdStrike",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "diasartem381/pipedream-mcp",
+      "stars": 329,
+      "desc": "Pipedream Mcp is a server that connects AI assistants to Pipedream workflows on Windows. Supports workflow triggering, app integrations and event sources, plus ",
+      "url": "https://github.com/diasartem381/pipedream-mcp",
+      "updated": "2026-12-26"
+    },
+    {
+      "repo": "banerjee-xin623/playwright-mcp",
+      "stars": 320,
+      "desc": "Playwright MCP; browser automation server for AI agents; exposes Playwright controls via Model Context Protocol for web navigation, form filling and screenshot ",
+      "url": "https://github.com/banerjee-xin623/playwright-mcp",
+      "updated": "2026-12-26"
+    },
+    {
+      "repo": "salacoste/mcp-n8n-workflow-builder",
+      "stars": 242,
+      "desc": "AI-powered n8n workflow automation through natural language. MCP server enabling Claude AI & Cursor IDE to create, manage, and monitor workflows via Model Conte",
+      "url": "https://github.com/salacoste/mcp-n8n-workflow-builder",
+      "updated": "2026-12-04"
+    },
+    {
+      "repo": "duckmartians/G-Labs-Studio",
+      "stars": 206,
+      "desc": "Desktop app for batch AI image & video generation with your own accounts - Google Flow (Veo 3.1, Omni Flash, Nano Banana), Google Vids, Google Pics, GPT Image, ",
+      "url": "https://github.com/duckmartians/G-Labs-Studio",
+      "updated": "2026-12-26"
+    }
+  ]
+}

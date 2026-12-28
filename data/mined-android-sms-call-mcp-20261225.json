@@ -1,0 +1,27 @@
+{
+  "generated": "2026-12-25",
+  "count": 3,
+  "items": [
+    {
+      "repo": "Chris-Chai-Minjae/android-call-agent",
+      "stars": 1,
+      "desc": "Rooted Samsung Android (12-14) telephony/SMS/LMS/RCS bridge + LiveKit Agents Korean AI call agent & MCP starter",
+      "url": "https://github.com/Chris-Chai-Minjae/android-call-agent",
+      "updated": "2026-12-05"
+    },
+    {
+      "repo": "Mahdi-mortazavi/angaros",
+      "stars": 1,
+      "desc": "Your phone, for your AI agents: SMS, OTP codes, contacts and call log for Claude, Hermes, Codex and any MCP client. E2E encrypted, self-host",
+      "url": "https://github.com/Mahdi-mortazavi/angaros",
+      "updated": "2026-12-08"
+    },
+    {
+      "repo": "Mr-Sunglasses/mobile-mcp",
+      "stars": 0,
+      "desc": "Give AI agents a real phone: AI voice calls from your own SIM (Raspberry Pi as Bluetooth headset), SMS, contacts and Android control over MC",
+      "url": "https://github.com/Mr-Sunglasses/mobile-mcp",
+      "updated": "2026-12-20"
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "mined_at": "2026-12-26",
+  "source": "github-search",
+  "query": "whatsapp mcp server",
+  "items": [
+    {
+      "name": "lharries/whatsapp-mcp",
+      "url": "https://github.com/lharries/whatsapp-mcp",
+      "stars": 7139,
+      "description": "WhatsApp MCP server",
+      "topics": [
+        "ai",
+        "mcp",
+        "whatsapp",
+        "whatsapp-api"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "moltis-org/moltis",
+      "url": "https://github.com/moltis-org/moltis",
+      "stars": 3038,
+      "description": "A secure persistent personal agent server in Rust. One binary, sandboxed execution, multi-provider LLMs, voice, memory, Telegram, WhatsApp, Discord, Teams, and MCP tools. Secure by design, runs on you",
+      "topics": [
+        "ai-agent",
+        "ai-assistant",
+        "clawdbot",
+        "llm",
+        "mcp",
+        "openclaw",
+        "rust",
+        "sandbox"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "finereli/whatsapp-mcp",
+      "url": "https://github.com/finereli/whatsapp-mcp",
+      "stars": 431,
+      "description": "A read-only MCP server that lets your AI agent search and read your own WhatsApp messages. Use it free at whatsapp.finereli.com, or run your own copy on Cloudflare.",
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "name": "verygoodplugins/whatsapp-mcp",
+      "url": "https://github.com/verygoodplugins/whatsapp-mcp",
+      "stars": 405,
+      "description": "WhatsApp MCP server - Connect Claude to WhatsApp for reading and sending messages",
+      "topics": [
+        "anthropic",
+        "claude",
+        "mcp",
+        "mcp-server",
+        "messaging",
+        "model-context-protocol",
+        "whatsapp"
+      ],
+      "license": "NOASSERTION"
+    },
+    {
+      "name": "ConnectChats/ConnectChats",
+      "url": "https://github.com/ConnectChats/ConnectChats",
+      "stars": 337,
+      "description": "Open-source MCP server to connect WhatsApp, Telegram, Signal, Slack and more to Claude, ChatGPT, and Gemini",
+      "topics": [
+        "chatgpt",
+        "claude",
+        "golang",
+        "mautrix",
+        "mcp",
+        "mcp-server",
+        "self-hosted",
+        "slack"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "henrikekblad/rave",
+      "url": "https://github.com/henrikekblad/rave",
+      "stars": 159,
+      "description": "All your email, chats, files and notes in one place, on your own server. Blazingly fast webmail with Gmail-like instant search and every account in one inbox, chat with WhatsApp, Signal, Slack and mor",
+      "topics": [
+        "android",
+        "calendar",
+        "chat",
+        "docker",
+        "email",
+        "email-client",
+        "full-text-search",
+        "gmail-alternative"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "felipeadeildo/whatsapp-mcp",
+      "url": "https://github.com/felipeadeildo/whatsapp-mcp",
+      "stars": 108,
+      "description": "Give your AI agents your WhatsApp. An MCP server that reads, searches and sends your messages, running on your own Cloudflare account with one-click deploy.",
+      "topics": [
+        "cloudflare-workers",
+        "durable-objects",
+        "mcp",
+        "mcp-server",
+        "whatsapp",
+        "whatsapp-api",
+        "whatsapp-mcp",
+        "whatsapp-web"
+      ],
+      "license": "GPL-3.0"
+    },
+    {
+      "name": "jlucaso1/whatsapp-mcp-ts",
+      "url": "https://github.com/jlucaso1/whatsapp-mcp-ts",
+      "stars": 77,
+      "description": "WhatsApp MCP Server (TypeScript/Baileys)",
+      "topics": [
+        "ai",
+        "claude",
+        "mcp",
+        "nodejs",
+        "typescript",
+        "whatsapp"
+      ],
+      "license": null
+    }
+  ]
+}

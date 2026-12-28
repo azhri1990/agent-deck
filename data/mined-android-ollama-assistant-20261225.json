@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "android local ai assistant ollama",
+  "count": 8,
+  "items": [
+    {
+      "repo": "AprileNunzio/Nuxiva",
+      "stars": 43,
+      "desc": "Self-hosted, local-first, Jarvis-inspired AI assistant for home & work on Linux. Offline voice, computer vision, Ollama local LLMs, autonomo",
+      "url": "https://github.com/AprileNunzio/Nuxiva",
+      "updated": "2026-12-14"
+    },
+    {
+      "repo": "chadakenn/Kellies-Voice",
+      "stars": 26,
+      "desc": " A local-first AI voice assistant for Android TV, powered by Home Assistant and Ollama.",
+      "url": "https://github.com/chadakenn/Kellies-Voice",
+      "updated": "2026-11-05"
+    },
+    {
+      "repo": "smartworldarafath/Local-AI",
+      "stars": 21,
+      "desc": "An open-source, on-device AI assistant for Android. Chat with GPT, Claude, Gemini or your own local models, keep long-term memory on your ph",
+      "url": "https://github.com/smartworldarafath/Local-AI",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "perminder-klair/ruuh",
+      "stars": 21,
+      "desc": "A personal AI assistant that lives on your Android device — chat, code, control your phone, and automate your life. Powered by cloud APIs or",
+      "url": "https://github.com/perminder-klair/ruuh",
+      "updated": "2026-10-26"
+    },
+    {
+      "repo": "coders-farm-official/domovoi",
+      "stars": 13,
+      "desc": "Self-hosted voice assistant and home server: wake-word rooms, private local AI, music, video and files. Runs offline on Linux, Windows or a ",
+      "url": "https://github.com/coders-farm-official/domovoi",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "janik96v/firn-local-ai",
+      "stars": 9,
+      "desc": "Firn – private, on-device AI assistant & agent for Android. Runs LLMs fully offline.",
+      "url": "https://github.com/janik96v/firn-local-ai",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "JanithaIllankoon/ghost-in-the-script",
+      "stars": 8,
+      "desc": "A Windows teleprompter that floats over your slides but stays invisible to screen recorders like Panopto, OBS, Teams and Zoom. Scroll by voi",
+      "url": "https://github.com/JanithaIllankoon/ghost-in-the-script",
+      "updated": "2026-12-20"
+    },
+    {
+      "repo": "CopperArch/AI-Copper-Maker",
+      "stars": 7,
+      "desc": "Uncensored, fully local AI coding assistant and Android app development studio — Ollama-powered (with optional LM Studio and cloud-provider ",
+      "url": "https://github.com/CopperArch/AI-Copper-Maker",
+      "updated": "2026-12-23"
+    }
+  ]
+}

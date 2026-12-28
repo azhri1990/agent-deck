@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "self hosted push notification server android",
+  "count": 8,
+  "items": [
+    {
+      "repo": "saiday/kukuroo",
+      "stars": 137,
+      "desc": "Self-hosted Web Push (Declarative Web Push) on a Cloudflare Worker: Safari on iOS/macOS, Firefox on   macOS/Linux/Android/Windows notifications with no server t",
+      "url": "https://github.com/saiday/kukuroo",
+      "updated": "2026-12-21"
+    },
+    {
+      "repo": "Buildsoftwaresphere/Window",
+      "stars": 16,
+      "desc": "window.hjSiteSettings = {\"forms\":[],\"record\":true,\"polls\":[],\"r\":1.0,\"record_targeting_rules\":[],\"deferred_page_contents\":[{\"targeting\":[{\"pattern\":\"http:\\/\\/ww",
+      "url": "https://github.com/Buildsoftwaresphere/Window",
+      "updated": "2026-12-21"
+    },
+    {
+      "repo": "anand34577/gotify-plus",
+      "stars": 3,
+      "desc": "Modern Android client for self-hosted Gotify push notifications, built with Jetpack Compose and Material 3: per-app channels, real-time WebSocket streaming and ",
+      "url": "https://github.com/anand34577/gotify-plus",
+      "updated": "2026-12-20"
+    },
+    {
+      "repo": "adrianlaborda/hermes-mobile",
+      "stars": 2,
+      "desc": "Android client for your own Hermes Agent server: chat, sessions, bots, routines and self-hosted push notifications.",
+      "url": "https://github.com/adrianlaborda/hermes-mobile",
+      "updated": "2026-10-31"
+    },
+    {
+      "repo": "gwenvador/pushbox",
+      "stars": 1,
+      "desc": "Self-hosted Pushbullet: notes, links, files and notification forwarding between your phone and computers. Node server, native Android app, browser extension.",
+      "url": "https://github.com/gwenvador/pushbox",
+      "updated": "2026-11-19"
+    },
+    {
+      "repo": "mskian/gotntfy",
+      "stars": 1,
+      "desc": "Private Android push notification app for self-hosted ntfy and Gotify servers. No Firebase, HTTPS only, WSS & SSE streaming, and encrypted local history.",
+      "url": "https://github.com/mskian/gotntfy",
+      "updated": "2026-12-13"
+    },
+    {
+      "repo": "DakPush/dakpush-android",
+      "stars": 0,
+      "desc": "Android SDK for DakPush, a self-hosted push notification server.",
+      "url": "https://github.com/DakPush/dakpush-android",
+      "updated": "2026-11-09"
+    },
+    {
+      "repo": "cemdrman/herald",
+      "stars": 0,
+      "desc": "Self-hosted push notification server for iOS and Android apps",
+      "url": "https://github.com/cemdrman/herald",
+      "updated": "2026-12-24"
+    }
+  ]
+}

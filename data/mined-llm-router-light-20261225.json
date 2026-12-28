@@ -1,0 +1,62 @@
+{
+  "generated": "2026-12-25",
+  "count": 8,
+  "items": [
+    {
+      "repo": "titisseptian-SS/omniroute-explorer",
+      "stars": 165,
+      "desc": "OmniRoute Explorer: Lightweight, Open-Access Routing Tool",
+      "url": "https://github.com/titisseptian-SS/omniroute-explorer",
+      "updated": "2026-12-14"
+    },
+    {
+      "repo": "Rahul-14507/MELLM",
+      "stars": 34,
+      "desc": "Lightweight Modular AI Routing Engine for Local LLMs — Run specialised experts efficiently on consumer GPUs using smart Mixture-of-Experts r",
+      "url": "https://github.com/Rahul-14507/MELLM",
+      "updated": "2026-10-23"
+    },
+    {
+      "repo": "borhen68/picoagents",
+      "stars": 21,
+      "desc": "Ultra-lightweight AI agent framework. Shannon Entropy routing, zero-trust sandbox, GraphRAG memory. Only 2 dependencies.",
+      "url": "https://github.com/borhen68/picoagents",
+      "updated": "2026-11-13"
+    },
+    {
+      "repo": "nabinkhadka/free-llm-api",
+      "stars": 17,
+      "desc": "Lightweight Python router for free LLM APIs with automatic provider rotation, failover, rate-limit cooldowns, weighted round-robin, latency ",
+      "url": "https://github.com/nabinkhadka/free-llm-api",
+      "updated": "2026-12-13"
+    },
+    {
+      "repo": "jeremylongshore/Hybrid-ai-stack-intent-solutions",
+      "stars": 5,
+      "desc": "Production AI orchestration routing requests between local models (Ollama) and cloud APIs (Claude/OpenAI). Reduces AI costs 60-80% by runnin",
+      "url": "https://github.com/jeremylongshore/Hybrid-ai-stack-intent-solutions",
+      "updated": "2026-10-14"
+    },
+    {
+      "repo": "KrypticKode007/Golden-Agent",
+      "stars": 3,
+      "desc": "Autonomous multi-agent DAG orchestration platform, hybrid AST RAG engine, and autonomic self-healing cognitive runtime. Features tiered loca",
+      "url": "https://github.com/KrypticKode007/Golden-Agent",
+      "updated": "2026-11-28"
+    },
+    {
+      "repo": "singhhimanshu2901/free-llm-router",
+      "stars": 2,
+      "desc": "Lightweight Python fallback router for free-tier LLM APIs (Gemini, Groq, OpenRouter) with rate-limit cooldowns, token compression, and chaos",
+      "url": "https://github.com/singhhimanshu2901/free-llm-router",
+      "updated": "2026-12-16"
+    },
+    {
+      "repo": "Olleflygar/ProviderRouter",
+      "stars": 2,
+      "desc": "A lightweight Python router for native LLM calls, with provider fallback, health tracking, streaming recovery,   persistent metrics, and his",
+      "url": "https://github.com/Olleflygar/ProviderRouter",
+      "updated": "2026-08-07"
+    }
+  ]
+}

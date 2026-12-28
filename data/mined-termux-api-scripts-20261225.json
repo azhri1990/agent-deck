@@ -1,0 +1,49 @@
+{
+  "generated": "2026-12-25",
+  "query": "termux-api scripts automation",
+  "count": 6,
+  "items": [
+    {
+      "repo": "hlecuanda/termux-api-scripts",
+      "stars": 10,
+      "desc": "Scripts for task automation on android phones using Termux and the termux-api package. Mostly written in Python 3 and zsh",
+      "url": "https://github.com/hlecuanda/termux-api-scripts",
+      "updated": "2026-09-15"
+    },
+    {
+      "repo": "mmgghh/termux-utils",
+      "stars": 2,
+      "desc": "Android automation CLI for Termux:API. Read sensors and battery data, use the clipboard, send notifications, and manage SMS from scripts or ",
+      "url": "https://github.com/mmgghh/termux-utils",
+      "updated": "2026-12-05"
+    },
+    {
+      "repo": "sanwebinfo/termux-scripts",
+      "stars": 1,
+      "desc": "Termux Terminal Emulator for Android - Bring a Linux Environment on your Android device - Collection of bash shell script for Automation and",
+      "url": "https://github.com/sanwebinfo/termux-scripts",
+      "updated": "2026-09-11"
+    },
+    {
+      "repo": "zenith-8-bit/pythonadbtermuxprojects",
+      "stars": 0,
+      "desc": "simple scripting projects made using python and termux api or adb for automation",
+      "url": "https://github.com/zenith-8-bit/pythonadbtermuxprojects",
+      "updated": "2026-01-30"
+    },
+    {
+      "repo": "KroazerNetwork/muxpy",
+      "stars": 0,
+      "desc": "Ultra-light async Python wrapper for Termux:API. Control Android hardware from asyncio bots and automation scripts.",
+      "url": "https://github.com/KroazerNetwork/muxpy",
+      "updated": "2026-10-11"
+    },
+    {
+      "repo": "KarProg12/Huawei-band9-automation",
+      "stars": 0,
+      "desc": "Automation script in python on android phone in termux app using termux:API. Use quick responses on the wearable to trigger the action on th",
+      "url": "https://github.com/KarProg12/Huawei-band9-automation",
+      "updated": "2026-10-06"
+    }
+  ]
+}

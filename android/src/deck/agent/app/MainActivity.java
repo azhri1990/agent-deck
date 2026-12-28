@@ -17,6 +17,8 @@ import android.net.Uri;
 import android.os.Build;
 import android.os.Bundle;
 import android.os.Environment;
+import android.os.Handler;
+import android.os.Looper;
 import android.provider.MediaStore;
 import android.text.InputType;
 import android.view.Menu;
@@ -45,9 +47,9 @@ import android.widget.Toast;
 import java.io.OutputStream;
 
 /**
- * Agent Deck Android shell.
+ * JARVIS Android shell.
  *
- * A native WebView wrapper around the Agent Deck local/LAN web control plane.
+ * A native WebView wrapper around the JARVIS local/LAN control plane.
  * Rewired for: configurable server URL, upload/download bridge, resilient
  * error/retry UX, and a dark deck-themed shell.
  */
@@ -69,6 +71,14 @@ public class MainActivity extends Activity {
     private final long appStartMs = System.currentTimeMillis();
     private String currentPageTitle = "";
     private long lastBackMs = 0;
+    private PermissionRequest pendingWebPermissionRequest;
+    private final Handler healthHandler = new Handler(Looper.getMainLooper());
+    private final Runnable healthTick = new Runnable() {
+        @Override public void run() {
+            checkHealthAsync(true);
+            healthHandler.postDelayed(this, Math.max(8000, Math.min(retryDelayMs, 30000)));
+        }
+    };
 
     @Override
     protected void onCreate(Bundle state) {
@@ -92,8 +102,8 @@ public class MainActivity extends Activity {
         s.setBuiltInZoomControls(false);
         s.setDisplayZoomControls(false);
         String ua = s.getUserAgentString();
-        if (ua == null) ua = "AgentDeckWebView";
-        s.setUserAgentString(ua + " AgentDeckAPK/0.4.212");
+        if (ua == null) ua = "JARVISWebView";
+        s.setUserAgentString(ua + " JARVIS-APK/0.5.0");
 
         web.setWebViewClient(new WebViewClient() {
             @Override
@@ -227,9 +237,13 @@ public class MainActivity extends Activity {
             public void onPermissionRequest(final PermissionRequest request) {
                 runOnUiThread(() -> {
                     for (String res : request.getResources()) {
-                        if (PermissionRequest.RESOURCE_AUDIO_CAPTURE.equals(res)
-                                && checkSelfPermission(Manifest.permission.RECORD_AUDIO) == PackageManager.PERMISSION_GRANTED) {
-                            request.grant(new String[]{res});
+                        if (PermissionRequest.RESOURCE_AUDIO_CAPTURE.equals(res)) {
+                            if (checkSelfPermission(Manifest.permission.RECORD_AUDIO) == PackageManager.PERMISSION_GRANTED) {
+                                request.grant(new String[]{res});
+                            } else {
+                                pendingWebPermissionRequest = request;
+                                requestPermissions(new String[]{Manifest.permission.RECORD_AUDIO}, MIC_REQ);
+                            }
                             return;
                         }
                     }
@@ -311,6 +325,8 @@ public class MainActivity extends Activity {
         root.addView(actionStrip, stripLp);
         setContentView(root);
 
+        healthHandler.removeCallbacks(healthTick);
+        healthHandler.postDelayed(healthTick, 5000);
         loadConfiguredUrl(getIntent());
     }
     private void loadConfiguredUrl(Intent intent) {
@@ -399,8 +415,8 @@ public class MainActivity extends Activity {
                 + "button,a{display:inline-block;margin:8px 8px 0 0;padding:12px 16px;border-radius:10px;border:0;font-size:15px;text-decoration:none}"
                 + ".primary{background:#60d394;color:#062012}.secondary{background:#1a273a;color:#e6eef8;border:1px solid #2d405f}"
                 + ".muted{font-size:13px;color:#8ea3bf}</style></head><body><div class='card'>"
-                + "<h1>Agent Deck offline</h1>"
-                + "<p>The Android shell could not reach the Agent Deck server. Start the server on Termux, then retry.</p>"
+                + "<h1>JARVIS offline</h1>"
+                + "<p>The Android shell could not reach the JARVIS server. Start the server on Termux, then retry.</p>"
                 + "<code>" + safeUrl + "</code>"
                 + "<p>" + safeMsg + "</p>"
                 + "<p class='muted' id='retry'>Auto-retry in <span id='s'>" + (delay/1000) + "</span>s (backoff).</p>"
@@ -411,7 +427,7 @@ public class MainActivity extends Activity {
                 + "<p><a class='secondary' href='agentdeck://fix-connection'>Fix connection</a>"
                 + "<a class='secondary' href='agentdeck://copy-start'>Copy start command</a>"
                 + "<a class='secondary' href='agentdeck://open-termux'>Open Termux</a></p>"
-                + "<p class='muted'>Start server in Termux: <code>cd ~/agent-deck &amp;&amp; python3 server.py --port 8099</code></p>"
+                + "<p class='muted'>Start server in Termux: <code>cd ~/agent-deck &amp;&amp; python3 server.py --port 8099 --host 0.0.0.0</code> (LAN; omit --host for local-only)</p>"
                 + "</div><script>var n=" + (delay/1000) + ";var t=setInterval(function(){n--;document.getElementById('s').textContent=n; if(n<=0){clearInterval(t);location.href='" + safeUrl + "';}},1000);</script></body></html>";
         web.loadDataWithBaseURL(currentUrl, html, "text/html", "UTF-8", null);
     }
@@ -426,18 +442,22 @@ public class MainActivity extends Activity {
             if (statusBar == null) return;
             statusBar.setText(text);
             try { statusBar.setTextColor(Color.parseColor(colorHex)); } catch (Exception ignored) {}
+            try { statusBar.setContentDescription("status:" + text); } catch (Exception ignored) {}
         });
     }
 
     private void checkHealthAsync(final boolean quiet) {
         final String base = normalizeUrl(prefs().getString(KEY_URL, DEFAULT_URL));
         new Thread(() -> {
+            for (int attempt = 0; attempt < 2; attempt++) {
+            long t0 = System.currentTimeMillis();
             try {
                 java.net.URL url = new java.net.URL(base + "api/health");
                 java.net.HttpURLConnection c = (java.net.HttpURLConnection) url.openConnection();
-                c.setConnectTimeout(4000);
-                c.setReadTimeout(4000);
+                c.setConnectTimeout(8000);
+                c.setReadTimeout(8000);
                 c.setRequestMethod("GET");
+                c.setUseCaches(false);
                 c.setRequestProperty("Accept", "application/json");
                 int code = c.getResponseCode();
                 java.io.InputStream is = (code >= 200 && code < 400) ? c.getInputStream() : c.getErrorStream();
@@ -449,10 +469,10 @@ public class MainActivity extends Activity {
                     is.close();
                 }
                 c.disconnect();
+                long ms = System.currentTimeMillis() - t0;
                 String body = bos.toString("UTF-8");
-                boolean ok = code >= 200 && code < 300 && body.contains("\"ok\"");
+                boolean ok = code >= 200 && code < 300 && (body.contains("\"ok\":true") || body.contains("\"ok\": true"));
                 String ver = extractJsonString(body, "version");
-                String autoHeal = extractJsonString(body, "ts");
                 String autoHealBlock = "";
                 int ah = body == null ? -1 : body.indexOf("\"auto_heal\"");
                 if (ah >= 0) {
@@ -464,12 +484,13 @@ public class MainActivity extends Activity {
                             .putLong("last_health_ok_ms", System.currentTimeMillis())
                             .putString("last_health_version", ver == null ? "" : ver)
                             .putString("last_health_base", base)
+                            .putLong("last_health_latency_ms", ms)
                             .putString("last_auto_heal_ts", autoHealBlock.replace(" • heal ",""))
                             .remove("last_error").remove("last_error_ms")
                             .apply();
                     retryDelayMs = 3000;
-                    recordConnEvent("ok", base + (ver == null ? "" : " v" + ver));
-                    setStatus("CONNECTED • " + base + (ver == null ? "" : " • v" + ver) + " • " + healthAgeLabel() + autoHealBlock, "#60D394");
+                    recordConnEvent("ok", base + (ver == null ? "" : " v" + ver) + " " + ms + "ms");
+                    setStatus("CONNECTED • " + base + (ver == null ? "" : " • v" + ver) + " • " + ms + "ms • " + healthAgeLabel() + autoHealBlock, "#60D394");
                     updateActionStripState(true);
                 } else {
                     prefs().edit().putString("last_error", "HTTP " + code).putLong("last_error_ms", System.currentTimeMillis()).apply();
@@ -477,24 +498,34 @@ public class MainActivity extends Activity {
                     setStatus("OFFLINE/ERROR • HTTP " + code + " • " + base, "#F0A36A");
                     updateActionStripState(false);
                 }
+                break;
             } catch (Exception e) {
-                prefs().edit().putString("last_error", String.valueOf(e)).putLong("last_error_ms", System.currentTimeMillis()).apply();
-                recordConnEvent("offline", base + " " + e.getClass().getSimpleName());
+                if (attempt == 0) {
+                    try { Thread.sleep(1200); } catch (InterruptedException ignored) { Thread.currentThread().interrupt(); }
+                    continue;
+                }
+                long ms = System.currentTimeMillis() - t0;
+                prefs().edit().putString("last_error", String.valueOf(e)).putLong("last_error_ms", System.currentTimeMillis()).putLong("last_health_latency_ms", -1).apply();
+                recordConnEvent("offline", base + " " + e.getClass().getSimpleName() + " " + ms + "ms");
                 setStatus("OFFLINE/ERROR • " + base + " • " + e.getClass().getSimpleName() + " • last ok " + healthAgeLabel(), "#F0A36A");
                 updateActionStripState(false);
                 if (!quiet) {
                     runOnUiThread(() -> Toast.makeText(MainActivity.this, "Health check failed: " + e, Toast.LENGTH_LONG).show());
                 }
             }
+            }
         }).start();
     }
 
     private String extractJsonString(String json, String key) {
         if (json == null) return null;
-        String needle = "\"" + key + "\":\"";
+        String needle = "\"" + key + "\":";
         int i = json.indexOf(needle);
         if (i < 0) return null;
         int start = i + needle.length();
+        while (start < json.length() && Character.isWhitespace(json.charAt(start))) start++;
+        if (start >= json.length() || json.charAt(start) != '"') return null;
+        start++;
         int end = json.indexOf("\"", start);
         if (end < 0) return null;
         return json.substring(start, end);
@@ -511,7 +542,7 @@ public class MainActivity extends Activity {
             String name = URLUtil.guessFileName(url, contentDisposition, mimetype);
             req.setDestinationInExternalPublicDir(Environment.DIRECTORY_DOWNLOADS, name);
             req.setTitle(name);
-            req.setDescription("Agent Deck download");
+            req.setDescription("JARVIS download");
             DownloadManager dm = (DownloadManager) getSystemService(Context.DOWNLOAD_SERVICE);
             if (dm == null) throw new IllegalStateException("DownloadManager unavailable");
             dm.enqueue(req);
@@ -572,7 +603,7 @@ public class MainActivity extends Activity {
 
         @JavascriptInterface
         public String getShellInfo() {
-            return "{\"app\":\"AgentDeckAndroid\",\"versionName\":\"0.4.212\",\"versionCode\":612,\"serverUrl\":\"" + escapeJson(prefs().getString(KEY_URL, DEFAULT_URL)) + "\"}";
+            return "{\"app\":\"AgentDeckAndroid\",\"versionName\":\"0.5.0\",\"versionCode\":900,\"serverUrl\":\"" + escapeJson(prefs().getString(KEY_URL, DEFAULT_URL)) + "\"}";
         }
 
         @JavascriptInterface
@@ -641,7 +672,7 @@ public class MainActivity extends Activity {
     }
 
     private String appVersion() {
-        return "0.4.212";
+        return "0.5.0";
     }
 
     private int appVersionCode() {
@@ -845,7 +876,7 @@ public class MainActivity extends Activity {
         if (id == 3) {
             ClipboardManager cm = (ClipboardManager) getSystemService(Context.CLIPBOARD_SERVICE);
             if (cm != null) {
-                cm.setPrimaryClip(ClipData.newPlainText("Agent Deck server URL", prefs().getString(KEY_URL, DEFAULT_URL)));
+                cm.setPrimaryClip(ClipData.newPlainText("JARVIS server URL", prefs().getString(KEY_URL, DEFAULT_URL)));
                 Toast.makeText(this, "Server URL copied", Toast.LENGTH_SHORT).show();
             }
             return true;
@@ -853,7 +884,7 @@ public class MainActivity extends Activity {
         if (id == 26) {
             ClipboardManager cm = (ClipboardManager) getSystemService(Context.CLIPBOARD_SERVICE);
             if (cm != null) {
-                cm.setPrimaryClip(ClipData.newPlainText("Agent Deck page URL", currentUrl));
+                cm.setPrimaryClip(ClipData.newPlainText("JARVIS page URL", currentUrl));
                 Toast.makeText(this, "Current page URL copied", Toast.LENGTH_SHORT).show();
             }
             return true;
@@ -863,7 +894,7 @@ public class MainActivity extends Activity {
             String text = (title == null || title.isEmpty() ? "(no title)" : title) + "\n" + currentUrl;
             ClipboardManager cm = (ClipboardManager) getSystemService(Context.CLIPBOARD_SERVICE);
             if (cm != null) {
-                cm.setPrimaryClip(ClipData.newPlainText("Agent Deck page", text));
+                cm.setPrimaryClip(ClipData.newPlainText("JARVIS page", text));
                 Toast.makeText(this, "Page title+URL copied", Toast.LENGTH_SHORT).show();
             }
             return true;
@@ -881,7 +912,7 @@ public class MainActivity extends Activity {
             String url = base + "api/health";
             ClipboardManager cm = (ClipboardManager) getSystemService(Context.CLIPBOARD_SERVICE);
             if (cm != null) {
-                cm.setPrimaryClip(ClipData.newPlainText("Agent Deck health URL", url));
+                cm.setPrimaryClip(ClipData.newPlainText("JARVIS health URL", url));
                 Toast.makeText(this, "Health URL copied", Toast.LENGTH_SHORT).show();
             }
             return true;
@@ -891,7 +922,7 @@ public class MainActivity extends Activity {
             String url = base + "api/selfheal/status";
             ClipboardManager cm = (ClipboardManager) getSystemService(Context.CLIPBOARD_SERVICE);
             if (cm != null) {
-                cm.setPrimaryClip(ClipData.newPlainText("Agent Deck selfheal URL", url));
+                cm.setPrimaryClip(ClipData.newPlainText("JARVIS selfheal URL", url));
                 Toast.makeText(this, "Self-heal URL copied", Toast.LENGTH_SHORT).show();
             }
             return true;
@@ -899,12 +930,12 @@ public class MainActivity extends Activity {
         if (id == 68) {
             String base = normalizeUrl(prefs().getString(KEY_URL, DEFAULT_URL));
             String url = base + "api/selfheal/last";
-            copyText("Agent Deck selfheal last URL", url, "Self-heal last URL copied");
+            copyText("JARVIS selfheal last URL", url, "Self-heal last URL copied");
             return true;
         }
         if (id == 69) {
             String base = normalizeUrl(prefs().getString(KEY_URL, DEFAULT_URL));
-            shareText("Agent Deck selfheal last URL", base + "api/selfheal/last");
+            shareText("JARVIS selfheal last URL", base + "api/selfheal/last");
             return true;
         }
         if (id == 42) {
@@ -1047,11 +1078,11 @@ public class MainActivity extends Activity {
             return true;
         }
         if (id == 17) {
-            shareText("Agent Deck start command", startCommand());
+            shareText("JARVIS start command", startCommand());
             return true;
         }
         if (id == 18) {
-            shareText("Agent Deck diagnostics", diagnosticsJson());
+            shareText("JARVIS diagnostics", diagnosticsJson());
             return true;
         }
         if (id == 19) {
@@ -1194,7 +1225,7 @@ public class MainActivity extends Activity {
     }
 
     private String supportBundleText() {
-        String summary = "Agent Deck APK 0.4.212 (612)\n"
+        String summary = "JARVIS APK 0.5.0 (900)\n"
                 + "Server: " + normalizeUrl(prefs().getString(KEY_URL, DEFAULT_URL)) + "\n"
                 + "State: " + connectionStateLabel() + "\n"
                 + "Current page: " + currentUrl + "\n"
@@ -1237,8 +1268,8 @@ public class MainActivity extends Activity {
 
     private String releaseSummaryText() {
         final String base = normalizeUrl(prefs().getString(KEY_URL, DEFAULT_URL));
-        return "Agent Deck Android shell\n"
-                + "Version: 0.4.212 (612)\n"
+        return "JARVIS Android shell\n"
+                + "Version: 0.5.0 (900)\n"
                 + "Package: deck.agent.app\n"
                 + "Server: " + base + "\n"
                 + "State: " + connectionStateLabel() + "\n"
@@ -1328,7 +1359,7 @@ public class MainActivity extends Activity {
         String lastVer = prefs().getString("last_health_version", "");
         String last = lastOk > 0 ? (android.text.format.DateFormat.format("yyyy-MM-dd HH:mm:ss", lastOk).toString()
                 + (lastVer == null || lastVer.isEmpty() ? "" : " (v" + lastVer + ")")) : "never";
-        String msg = "Agent Deck Android shell\nVersion: 0.4.212 (612)\nServer: " + prefs().getString(KEY_URL, DEFAULT_URL)
+        String msg = "JARVIS Android shell\nVersion: 0.5.0 (900)\nServer: " + prefs().getString(KEY_URL, DEFAULT_URL)
                 + "\nLast good health: " + last
                 + "\nStartup local help: " + (prefs().getBoolean("startup_local_help", false) ? "ON" : "OFF")
                 + "\n\nLocal control plane for Agent Deck (Termux/OmniRoute/Ollama/OpenCode).";
@@ -1336,7 +1367,7 @@ public class MainActivity extends Activity {
                 .setTitle("About Agent Deck")
                 .setMessage(msg)
                 .setPositiveButton("OK", null)
-                .setNeutralButton("Share diagnostics", (d, w) -> shareText("Agent Deck diagnostics", diagnosticsJson()))
+                .setNeutralButton("Share diagnostics", (d, w) -> shareText("JARVIS diagnostics", diagnosticsJson()))
                 .setNegativeButton("Fix connection", (d, w) -> showFixConnectionDialog())
                 .show();
     }
@@ -1370,7 +1401,7 @@ public class MainActivity extends Activity {
                     else if (which == 4) showServerPresets();
                     else if (which == 5) showSavedServers();
                     else if (which == 6) copyStartCommand();
-                    else if (which == 7) shareText("Agent Deck start command", startCommand());
+                    else if (which == 7) shareText("JARVIS start command", startCommand());
                     else if (which == 8) openTermux();
                     else if (which == 9) showLocalDiagnosticsPage();
                     else if (which == 10) copyCurrentStatusLine();
@@ -1410,10 +1441,14 @@ public class MainActivity extends Activity {
         long lastHealthLatency = prefs().getLong("last_health_latency_ms", -1);
         int lastQa = prefs().getInt("last_quick_action", -1);
         long now = System.currentTimeMillis();
+        long micOk = prefs().getLong("mic_feed_last_ok_ms", 0);
+        long micErrMs = prefs().getLong("mic_feed_last_error_ms", 0);
+        String micErr = prefs().getString("mic_feed_last_error", "");
+        int micCode = prefs().getInt("mic_feed_last_code", -1);
         return "{\n"
                 + "  \"app\": \"AgentDeckAndroid\",\n"
-                + "  \"versionName\": \"0.4.9\",\n"
-                + "  \"versionCode\": 409,\n"
+                + "  \"versionName\": \"0.5.0\",\n"
+                + "  \"versionCode\": 900,\n"
                 + "  \"android\": \"" + escapeJson(Build.VERSION.RELEASE) + " (SDK " + Build.VERSION.SDK_INT + ")\",\n"
                 + "  \"device\": \"" + escapeJson(Build.MANUFACTURER + " " + Build.MODEL) + "\",\n"
                 + "  \"serverUrl\": \"" + escapeJson(prefs().getString(KEY_URL, DEFAULT_URL)) + "\",\n"
@@ -1432,6 +1467,10 @@ public class MainActivity extends Activity {
                 + "  \"lastQuickAction\": " + lastQa + ",\n"
                 + "  \"lastQuickActionLabel\": \"" + escapeJson(quickActionLabel(lastQa)) + "\",\n"                + "  \"lastStripAction\": " + prefs().getInt("last_strip_action", -1) + ",\n"                + "  \"lastStripActionLabel\": \"" + escapeJson(stripActionLabel(prefs().getInt("last_strip_action", -1))) + "\",\n"
                 + "  \"startupLocalHelp\": " + prefs().getBoolean("startup_local_help", false) + ",\n"
+                + "  \"micFeedLastOkMs\": " + micOk + ",\n"
+                + "  \"micFeedLastCode\": " + micCode + ",\n"
+                + "  \"micFeedLastErrorMs\": " + micErrMs + ",\n"
+                + "  \"micFeedLastError\": \"" + escapeJson(micErr) + "\",\n"
                 + "  \"appStartMs\": " + appStartMs + ",\n"
                 + "  \"uptimeMs\": " + (now - appStartMs) + ",\n"
                 + "  \"generatedAtMs\": " + now + ",\n"
@@ -1441,7 +1480,7 @@ public class MainActivity extends Activity {
 
     private String[] quickActionLabels() {
         return new String[]{
-                "Open Agent Deck home",
+                "Open JARVIS home",
                 "Open /api/health",
                 "Open /api/selfheal/status",
                 "Open docs (README)",
@@ -1577,7 +1616,8 @@ public class MainActivity extends Activity {
                 "Open selfHeal last (/selfheallast.html)",
                 "Open companion profile (/companionprofile.html)",
                 "Open selfUpdate check (/selfupdatecheck.html)",
-                "Open work board (/work.html)"
+                "Open work board (/work.html)",
+                "Open MCP registry dashboard (/mcp.html)"
         };
     }
 
@@ -1680,12 +1720,12 @@ public class MainActivity extends Activity {
             if (which == 0) copyLocalDiagnosticsSnapshot();
             else if (which == 1) shareLocalDiagnosticsSnapshot();
             else if (which == 2) exportDiagnostics();
-            else if (which == 3) shareText("Agent Deck diagnostics", diagnosticsJson());
+            else if (which == 3) shareText("JARVIS diagnostics", diagnosticsJson());
             else if (which == 4) copyConnectionHistory();
             else if (which == 5) shareConnectionHistory();
         } else if (idx == 4) {
             if (which == 0) copyStartCommand();
-            else if (which == 1) shareText("Agent Deck start command", startCommand());
+            else if (which == 1) shareText("JARVIS start command", startCommand());
             else if (which == 2) openTermux();
             else if (which == 3) runLastQuickAction();
         } else {
@@ -1697,12 +1737,14 @@ public class MainActivity extends Activity {
     }
 
     private void updateActionStripState(boolean ok) {
-        int bg = ok ? Color.parseColor("#163126") : Color.parseColor("#3A1F1F");
-        int fg = ok ? Color.parseColor("#CFF6DF") : Color.parseColor("#FFD7D7");
-        // color Health/Fix/Logs to reflect state
-        if (actionButtons[1] != null) { actionButtons[1].setBackgroundColor(bg); actionButtons[1].setTextColor(fg); }
-        if (actionButtons[3] != null) { actionButtons[3].setBackgroundColor(ok ? Color.parseColor("#182437") : bg); actionButtons[3].setTextColor(ok ? Color.parseColor("#D7E7F7") : fg); }
-        if (actionButtons[4] != null) { actionButtons[4].setBackgroundColor(ok ? Color.parseColor("#182437") : bg); actionButtons[4].setTextColor(ok ? Color.parseColor("#D7E7F7") : fg); }
+        runOnUiThread(() -> {
+            int bg = ok ? Color.parseColor("#163126") : Color.parseColor("#3A1F1F");
+            int fg = ok ? Color.parseColor("#CFF6DF") : Color.parseColor("#FFD7D7");
+            // color Health/Fix/Logs to reflect state
+            if (actionButtons[1] != null) { actionButtons[1].setBackgroundColor(bg); actionButtons[1].setTextColor(fg); }
+            if (actionButtons[3] != null) { actionButtons[3].setBackgroundColor(ok ? Color.parseColor("#182437") : bg); actionButtons[3].setTextColor(ok ? Color.parseColor("#D7E7F7") : fg); }
+            if (actionButtons[4] != null) { actionButtons[4].setBackgroundColor(ok ? Color.parseColor("#182437") : bg); actionButtons[4].setTextColor(ok ? Color.parseColor("#D7E7F7") : fg); }
+        });
     }
 
     private int quickActionCategory(String label) {
@@ -1774,13 +1816,13 @@ public class MainActivity extends Activity {
         } else if (which == 7) {
             ClipboardManager cm = (ClipboardManager) getSystemService(Context.CLIPBOARD_SERVICE);
             if (cm != null) {
-                cm.setPrimaryClip(ClipData.newPlainText("Agent Deck health URL", base + "api/health"));
+                cm.setPrimaryClip(ClipData.newPlainText("JARVIS health URL", base + "api/health"));
                 Toast.makeText(this, "Health URL copied", Toast.LENGTH_SHORT).show();
             }
         } else if (which == 8) {
             ClipboardManager cm = (ClipboardManager) getSystemService(Context.CLIPBOARD_SERVICE);
             if (cm != null) {
-                cm.setPrimaryClip(ClipData.newPlainText("Agent Deck selfheal URL", base + "api/selfheal/status"));
+                cm.setPrimaryClip(ClipData.newPlainText("JARVIS selfheal URL", base + "api/selfheal/status"));
                 Toast.makeText(this, "Self-heal URL copied", Toast.LENGTH_SHORT).show();
             }
         } else if (which == 9) {
@@ -1849,7 +1891,7 @@ public class MainActivity extends Activity {
         } else if (which == 31) {
             ClipboardManager cm = (ClipboardManager) getSystemService(Context.CLIPBOARD_SERVICE);
             if (cm != null) {
-                cm.setPrimaryClip(ClipData.newPlainText("Agent Deck page URL", currentUrl));
+                cm.setPrimaryClip(ClipData.newPlainText("JARVIS page URL", currentUrl));
                 Toast.makeText(this, "Current page URL copied", Toast.LENGTH_SHORT).show();
             }
         } else if (which == 32) {
@@ -1871,7 +1913,7 @@ public class MainActivity extends Activity {
             String text = (title == null || title.isEmpty() ? "(no title)" : title) + "\n" + currentUrl;
             ClipboardManager cm = (ClipboardManager) getSystemService(Context.CLIPBOARD_SERVICE);
             if (cm != null) {
-                cm.setPrimaryClip(ClipData.newPlainText("Agent Deck page", text));
+                cm.setPrimaryClip(ClipData.newPlainText("JARVIS page", text));
                 Toast.makeText(this, "Page title+URL copied", Toast.LENGTH_SHORT).show();
             }
         } else if (which == 40) {
@@ -1888,7 +1930,7 @@ public class MainActivity extends Activity {
         } else if (which == 44) {
             showServerPresets();
         } else if (which == 45) {
-            shareText("Agent Deck diagnostics", diagnosticsJson());
+            shareText("JARVIS diagnostics", diagnosticsJson());
         } else if (which == 46) {
             copyDiagnosticsJson();
         } else if (which == 47) {
@@ -1921,7 +1963,7 @@ public class MainActivity extends Activity {
         } else if (which == 58) {
             String title = (web != null && web.getTitle() != null) ? web.getTitle() : currentPageTitle;
             String text = (title == null || title.isEmpty() ? "(no title)" : title) + "\n" + currentUrl;
-            shareText("Agent Deck page", text);
+            shareText("JARVIS page", text);
         } else if (which == 59) {
             showConnectionHistory();
         } else if (which == 60) {
@@ -1933,7 +1975,7 @@ public class MainActivity extends Activity {
         } else if (which == 63) {
             shareText("Agent Deck base URL", normalizeUrl(prefs().getString(KEY_URL, DEFAULT_URL)));
         } else if (which == 64) {
-            shareText("Agent Deck start command", startCommand());
+            shareText("JARVIS start command", startCommand());
         } else if (which == 65) {
             shareText("Agent Deck health URL", base + "api/health");
         } else if (which == 66) {
@@ -2092,6 +2134,8 @@ public class MainActivity extends Activity {
             web.loadUrl(base + "selfupdatecheck.html");
         } else if (which == 136) {
             web.loadUrl(base + "work.html");
+        } else if (which == 137) {
+            web.loadUrl(base + "mcp.html");
         }
     }
 
@@ -2102,32 +2146,53 @@ public class MainActivity extends Activity {
             requestPermissions(new String[]{Manifest.permission.RECORD_AUDIO}, MIC_FEED_REQ);
             return;
         }
+        if (Build.VERSION.SDK_INT >= 33 && checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS)
+                != PackageManager.PERMISSION_GRANTED) {
+            requestPermissions(new String[]{Manifest.permission.POST_NOTIFICATIONS}, 9002);
+        }
         Intent i = new Intent(this, MicFeedService.class).setAction(MicFeedService.ACTION_START);
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
             startForegroundService(i);
         } else {
             startService(i);
         }
+        prefs().edit().putLong("mic_feed_last_start_ms", System.currentTimeMillis()).remove("mic_feed_last_error").apply();
         setStatus("Mic feed started", "#B7C7DD");
     }
 
     private void stopMicFeed() {
         Intent i = new Intent(this, MicFeedService.class).setAction(MicFeedService.ACTION_STOP);
         startService(i);
+        prefs().edit().putLong("mic_feed_last_stop_ms", System.currentTimeMillis()).apply();
         setStatus("Mic feed stopped", "#B7C7DD");
     }
 
     @Override
     public void onRequestPermissionsResult(int requestCode, String[] permissions, int[] grantResults) {
         super.onRequestPermissionsResult(requestCode, permissions, grantResults);
+        boolean granted = grantResults.length > 0 && grantResults[0] == PackageManager.PERMISSION_GRANTED;
         if (requestCode == MIC_FEED_REQ) {
             prefs().edit().putBoolean("pending_mic_start", false).apply();
-            boolean granted = grantResults.length > 0
-                    && grantResults[0] == PackageManager.PERMISSION_GRANTED;
             if (granted) {
                 startMicFeed();
             } else {
+                prefs().edit().putString("mic_feed_last_error","Microphone permission denied").putLong("mic_feed_last_error_ms",System.currentTimeMillis()).apply();
                 setStatus("Microphone permission denied", "#F28B82");
+            }
+        }
+        if (requestCode == 9002) {
+            if (!granted) {
+                prefs().edit().putString("mic_feed_last_error","Notification permission denied (mic feed may be hidden)").putLong("mic_feed_last_error_ms",System.currentTimeMillis()).apply();
+            }
+        }
+        if (requestCode == MIC_REQ) {
+            if (pendingWebPermissionRequest != null) {
+                if (granted) {
+                    pendingWebPermissionRequest.grant(new String[]{PermissionRequest.RESOURCE_AUDIO_CAPTURE});
+                } else {
+                    pendingWebPermissionRequest.deny();
+                }
+                pendingWebPermissionRequest = null;
             }
         }
     }
@@ -2280,8 +2345,8 @@ public class MainActivity extends Activity {
             try {
                 java.net.URL url = new java.net.URL(base + "api/health");
                 java.net.HttpURLConnection c = (java.net.HttpURLConnection) url.openConnection();
-                c.setConnectTimeout(4000);
-                c.setReadTimeout(4000);
+                c.setConnectTimeout(8000);
+                c.setReadTimeout(8000);
                 c.setRequestMethod("GET");
                 c.setRequestProperty("Accept", "application/json");
                 int code = c.getResponseCode();
@@ -2295,7 +2360,7 @@ public class MainActivity extends Activity {
                 c.disconnect();
                 long ms = System.currentTimeMillis() - t0;
                 String body = bos.toString("UTF-8");
-                ok = code >= 200 && code < 300 && body.contains("\"ok\"");
+                ok = code >= 200 && code < 300 && (body.contains("\"ok\":true") || body.contains("\"ok\": true"));
                 String ver = extractJsonString(body, "version");
                 String autoHealBlock = "";
                 int ah = body == null ? -1 : body.indexOf("\"auto_heal\"");
@@ -2347,7 +2412,7 @@ public class MainActivity extends Activity {
 
     private String startCommand() {
         // Keep default port explicit; user can edit if they run custom port.
-        return "cd ~/agent-deck && python3 server.py --port 8099";
+        return "cd ~/agent-deck && python3 server.py --port 8099  # LAN: add --host 0.0.0.0";
     }
 
     private void setServerFromClipboard() {
@@ -2506,7 +2571,7 @@ public class MainActivity extends Activity {
     private void copyServerPageStateBundle() {
         String base = normalizeUrl(prefs().getString(KEY_URL, DEFAULT_URL));
         String title = (web != null && web.getTitle() != null) ? web.getTitle() : currentPageTitle;
-        String text = "Agent Deck APK " + appVersion() + " (" + appVersionCode() + ")"
+        String text = "JARVIS APK " + appVersion() + " (" + appVersionCode() + ")"
                 + "\nstate=" + connectionStateLabel()
                 + "\nserver=" + base
                 + "\ncurrentPage=" + currentUrl
@@ -2546,7 +2611,7 @@ public class MainActivity extends Activity {
             String body = diagnosticsJson();
             ClipboardManager cm = (ClipboardManager) getSystemService(Context.CLIPBOARD_SERVICE);
             if (cm != null) {
-                cm.setPrimaryClip(ClipData.newPlainText("Agent Deck diagnostics", body));
+                cm.setPrimaryClip(ClipData.newPlainText("JARVIS diagnostics", body));
                 Toast.makeText(this, "Diagnostics copied", Toast.LENGTH_SHORT).show();
             }
         } catch (Exception e) {
@@ -2749,8 +2814,8 @@ public class MainActivity extends Activity {
             try {
                 java.net.URL url = new java.net.URL(base + "api/health");
                 java.net.HttpURLConnection c = (java.net.HttpURLConnection) url.openConnection();
-                c.setConnectTimeout(4000);
-                c.setReadTimeout(4000);
+                c.setConnectTimeout(8000);
+                c.setReadTimeout(8000);
                 c.setRequestMethod("GET");
                 c.setRequestProperty("Accept", "application/json");
                 int code = c.getResponseCode();
@@ -2765,7 +2830,7 @@ public class MainActivity extends Activity {
                 }
                 c.disconnect();
                 String body = bos.toString("UTF-8");
-                ok = code >= 200 && code < 300 && body.contains("\"ok\"");
+                ok = code >= 200 && code < 300 && (body.contains("\"ok\":true") || body.contains("\"ok\": true"));
                 result = "HTTP " + code + (ok ? " OK" : "") + "\n" + base + "api/health";
                 if (body.length() > 180) body = body.substring(0, 180) + "...";
                 result += "\n\n" + body;
@@ -2835,6 +2900,7 @@ public class MainActivity extends Activity {
 
     @Override
     protected void onDestroy() {
+        healthHandler.removeCallbacks(healthTick);
         if (web != null) {
             web.stopLoading();
             web.destroy();

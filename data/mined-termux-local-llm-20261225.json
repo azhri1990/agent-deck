@@ -1,0 +1,48 @@
+{
+  "generated": "2026-12-25",
+  "count": 6,
+  "items": [
+    {
+      "repo": "Huangqia123/termux-ai-harness",
+      "stars": 2,
+      "desc": "Fully offline local-LLM shell agent for Termux, Linux, macOS and Windows. Chat client plus human-in-the-loop command execution on a local ll",
+      "url": "https://github.com/Huangqia123/termux-ai-harness",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "DIIIUA/ForgeMind",
+      "stars": 2,
+      "desc": "Android AI workstation: 81 tools/Code Mode, local RAG, scoped memory, plans, Termux/SSH, files, browsers, voice, MCP and LiteRT-LM. Kotlin/C",
+      "url": "https://github.com/DIIIUA/ForgeMind",
+      "updated": "2026-12-07"
+    },
+    {
+      "repo": "user01234-sl/Termux-AI",
+      "stars": 1,
+      "desc": "A lightweight Python-based AI client for Android running Termux, supporting online AI APIs and offline local LLMs through llama-cpp.",
+      "url": "https://github.com/user01234-sl/Termux-AI",
+      "updated": "2026-11-18"
+    },
+    {
+      "repo": "tigrohvost/pi-deck",
+      "stars": 1,
+      "desc": "Local Android coding agent with Nord/DECK UI, on-device GGUF inference, and Pi via llama.cpp + Termux. Локальный coding agent без облачного ",
+      "url": "https://github.com/tigrohvost/pi-deck",
+      "updated": "2026-12-11"
+    },
+    {
+      "repo": "hangyolkim-droid/ondev",
+      "stars": 0,
+      "desc": "The on-device LLM builder — a model + a target device → an optimized, packaged, reproducibly measured local runtime. Wraps llama.cpp.",
+      "url": "https://github.com/hangyolkim-droid/ondev",
+      "updated": "2026-10-06"
+    },
+    {
+      "repo": "DeepakCurio/LocalMind",
+      "stars": 0,
+      "desc": "A local-first coding agent for Android. Runs Qwen3.5-2B on-device through llama.cpp: read a project, preview a patch, approve it, run the bu",
+      "url": "https://github.com/DeepakCurio/LocalMind",
+      "updated": "2026-12-25"
+    }
+  ]
+}

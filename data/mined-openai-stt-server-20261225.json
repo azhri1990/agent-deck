@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "openai compatible speech to text server self hosted",
+  "count": 8,
+  "items": [
+    {
+      "repo": "izwi-ai/izwi",
+      "stars": 518,
+      "desc": "Voice AI that runs on your own machine: speech-to-text, text-to-speech, voice cloning, diarization, and voice chat behind an OpenAI-compatible API. Desktop app,",
+      "url": "https://github.com/izwi-ai/izwi",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "hwdsl2/scribecrate",
+      "stars": 129,
+      "desc": "ScribeCrate: open-source, self-hosted Whisper speech-to-text server powered by faster-whisper. OpenAI-compatible transcription and English translation APIs, spe",
+      "url": "https://github.com/hwdsl2/scribecrate",
+      "updated": "2026-12-21"
+    },
+    {
+      "repo": "kreolsky/stt-api-server",
+      "stars": 40,
+      "desc": "Self-hosted, OpenAI-compatible speech-to-text API with pluggable ASR backends (Whisper, GigaAM)",
+      "url": "https://github.com/kreolsky/stt-api-server",
+      "updated": "2026-10-29"
+    },
+    {
+      "repo": "tems-ai/temsai-asr-server",
+      "stars": 10,
+      "desc": "Self-hosted, OpenAI/Whisper-compatible speech-to-text server for NVIDIA Parakeet-TDT. CPU and GPU, amd64 and arm64, Docker and Kubernetes, air-gap ready, with d",
+      "url": "https://github.com/tems-ai/temsai-asr-server",
+      "updated": "2026-10-29"
+    },
+    {
+      "repo": "wachawo/speech-to-text",
+      "stars": 7,
+      "desc": "Self-hosted speech-to-text server with openai-whisper, faster-whisper and NVIDIA Parakeet, speaker diarization, live streaming and an OpenAI-compatible API (Fla",
+      "url": "https://github.com/wachawo/speech-to-text",
+      "updated": "2026-12-14"
+    },
+    {
+      "repo": "kobidkunda/MagpieTTS",
+      "stars": 4,
+      "desc": "Self-hosted realtime multilingual text-to-speech API server on NVIDIA Magpie TTS 357M. OpenAI-compatible REST + WebSocket streaming, 12 languages, 5 voices, low",
+      "url": "https://github.com/kobidkunda/MagpieTTS",
+      "updated": "2026-08-18"
+    },
+    {
+      "repo": "amirrouh/inferhost",
+      "stars": 4,
+      "desc": "Self-hosted multi-modal AI server: chat/vision LLMs (Qwen, Llama, Gemma, DeepSeek), text-to-speech (OuteTTS, Qwen3-TTS) and image generation (SDXL, Flux, Z-Imag",
+      "url": "https://github.com/amirrouh/inferhost",
+      "updated": "2026-09-14"
+    },
+    {
+      "repo": "mazixs/kamerton",
+      "stars": 3,
+      "desc": "Self-hosted Russian speech-to-text server with GigaAM v3, OpenAI-compatible API and Docker.",
+      "url": "https://github.com/mazixs/kamerton",
+      "updated": "2026-12-25"
+    }
+  ]
+}

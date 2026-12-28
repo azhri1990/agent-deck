@@ -1,0 +1,134 @@
+{
+  "mined_at": "2026-12-26",
+  "source": "github-search",
+  "query": "reddit mcp",
+  "items": [
+    {
+      "name": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "stars": 124607,
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "topics": [
+        "agent-infrastructure",
+        "ai-agent",
+        "ai-search",
+        "automation",
+        "bilibili",
+        "claude-code",
+        "cli",
+        "cursor"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "dansugc/reverse-engineer-marketing",
+      "url": "https://github.com/dansugc/reverse-engineer-marketing",
+      "stars": 1709,
+      "description": "Paste a link, get the whole marketing machine behind it: paid ads, organic social, SEO, Reddit, founders, funnel — evidence-cited. CLI, MCP server and a local web app that uses your Claude Code or Cod",
+      "topics": [
+        "ad-library",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "competitor-analysis",
+        "growth",
+        "marketing",
+        "mcp"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "pipeboard-co/meta-ads-mcp",
+      "url": "https://github.com/pipeboard-co/meta-ads-mcp",
+      "stars": 1418,
+      "description": "Meta Ads (Facebook/Instagram) MCP server for Claude, ChatGPT, Perplexity & Cursor — the Meta node of Pipeboard’s 5-platform family (+ Google, TikTok, Snap, Reddit). Hosted remote MCP, badged Meta Busi",
+      "topics": [
+        "advertising",
+        "ai-agents",
+        "chatgpt",
+        "claude",
+        "facebook-ads",
+        "instagram-ads",
+        "mcp",
+        "meta-ads"
+      ],
+      "license": "NOASSERTION"
+    },
+    {
+      "name": "Cappybara12/mcp-use",
+      "url": "https://github.com/Cappybara12/mcp-use",
+      "stars": 1008,
+      "description": "An AI-powered content workflow that turns RSS feeds and industry discussions into research-backed, SEO-ready content and Reddit ideas.",
+      "topics": [],
+      "license": null
+    },
+    {
+      "name": "karanb192/reddit-mcp-buddy",
+      "url": "https://github.com/karanb192/reddit-mcp-buddy",
+      "stars": 934,
+      "description": "Clean, LLM-optimized Reddit MCP server. Browse posts, search content, analyze users. No fluff, just Reddit data.",
+      "topics": [
+        "ai-assistant",
+        "claude",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "reddit",
+        "reddit-api",
+        "typescript"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "Kymo-MCP/mcpcan",
+      "url": "https://github.com/Kymo-MCP/mcpcan",
+      "stars": 730,
+      "description": "MCPCAN is a centralized management platform for MCP services. It deploys each MCP service using a container deployment method. The platform supports container monitoring and MCP service token verifica",
+      "topics": [
+        "ai",
+        "apitomcp",
+        "container",
+        "dify-synchronous",
+        "docker",
+        "helm",
+        "kubernetes",
+        "mcp"
+      ],
+      "license": "NOASSERTION"
+    },
+    {
+      "name": "rokpiy/auto-commenter",
+      "url": "https://github.com/rokpiy/auto-commenter",
+      "stars": 591,
+      "description": "A Claude skill that automatically posts personalized, authentic comments in your target communities.",
+      "topics": [
+        "automation",
+        "chatgpt",
+        "claude-ai",
+        "comment",
+        "cursor-ai",
+        "mcp",
+        "openclaw",
+        "openclaw-skills"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "AeternaLabsHQ/pullmd",
+      "url": "https://github.com/AeternaLabsHQ/pullmd",
+      "stars": 539,
+      "description": "Self-hosted URL- and file-to-Markdown service for humans and AI agents - web pages, documents, images, audio, YouTube. PWA + REST + MCP + Claude Code skill, Reddit-aware, refreshable share links.",
+      "topics": [
+        "claude",
+        "claude-code",
+        "docker",
+        "document-conversion",
+        "html-to-markdown",
+        "markdown",
+        "markitdown",
+        "mcp"
+      ],
+      "license": "AGPL-3.0"
+    }
+  ]
+}

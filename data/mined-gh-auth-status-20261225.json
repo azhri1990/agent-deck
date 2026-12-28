@@ -1,0 +1,6 @@
+{
+  "generated": "2026-12-25",
+  "gh_installed": true,
+  "gh_auth_status_redacted": "github.com\n  ✓ Logged in to github.com account azhri1990 (/data/data/com.termux/files/home/.config/gh/hosts.yml)\n  - Active account: true\n  - Git operations protocol: https\n  - Token: gho_************************************\n  - Token scopes: 'gist', 'read:org', 'repo', 'workflow'",
+  "gh_logged_in": true
+}

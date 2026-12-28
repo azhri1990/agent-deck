@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "ollama termux android ui",
+  "count": 8,
+  "items": [
+    {
+      "repo": "Mr-Dark-debug/sms-ai-agent",
+      "stars": 8,
+      "desc": "AI SMS Auto-Responder for Android. Turn your Android device into an autonomous AI communication hub. A Python-based SMS auto-responder runni",
+      "url": "https://github.com/Mr-Dark-debug/sms-ai-agent",
+      "updated": "2026-12-17"
+    },
+    {
+      "repo": "ebey317/hermes-android",
+      "stars": 1,
+      "desc": "Install Hermes Agent with Web UI on Android via Termux + Ollama Cloud",
+      "url": "https://github.com/ebey317/hermes-android",
+      "updated": "2026-09-17"
+    },
+    {
+      "repo": "Andy-hub-byte/tablet-full-ai-workbench",
+      "stars": 1,
+      "desc": "安卓平板 Termux 本地 AI 工作台：Ollama + Open WebUI，带完整 Agent 能力（工具调用/任务规划/长期记忆）、网页代码编辑器、触屏适配 UI",
+      "url": "https://github.com/Andy-hub-byte/tablet-full-ai-workbench",
+      "updated": "2026-10-18"
+    },
+    {
+      "repo": "Noah-Scherzer/Ollama-Termux-WebUI",
+      "stars": 0,
+      "desc": "An open source ollama web ui for Android Using termux",
+      "url": "https://github.com/Noah-Scherzer/Ollama-Termux-WebUI",
+      "updated": "2024-11-27"
+    },
+    {
+      "repo": "realgoodguyalways/EZOllama",
+      "stars": 0,
+      "desc": "A user friendly ui to use ollama models through termux on android devices.",
+      "url": "https://github.com/realgoodguyalways/EZOllama",
+      "updated": "2026-09-13"
+    },
+    {
+      "repo": "Peekabot/a15-digital-astrolabe",
+      "stars": 0,
+      "desc": "Digital Astrolabe: Interactive medieval instrument with astronomy, stereographic projection, Flask UI + Ollama agent. Local Termux/Android.",
+      "url": "https://github.com/Peekabot/a15-digital-astrolabe",
+      "updated": "2026-06-27"
+    },
+    {
+      "repo": "ankitkumarmishra006-hue/local-ai-personal-assistant",
+      "stars": 0,
+      "desc": "Local AI personal assistant for Android Termux and desktop: Ollama chat, Whisper voice, WhatsApp Cloud API, device tools, and web UI.",
+      "url": "https://github.com/ankitkumarmishra006-hue/local-ai-personal-assistant",
+      "updated": "2026-12-09"
+    },
+    {
+      "repo": "Peekabot/digital-astrolabe",
+      "stars": 0,
+      "desc": "Digital Astrolabe: Interactive medieval instrument simulation with accurate astronomy, stereographic projection, Flask web UI, and Ollama LL",
+      "url": "https://github.com/Peekabot/digital-astrolabe",
+      "updated": "2026-06-27"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "generated": "2026-12-25",
+  "query": "open source ai api provider free",
+  "count": 10,
+  "items": [
+    {
+      "repo": "slive777/OpenAver",
+      "stars": 403,
+      "desc": "Free open-source desktop app that scrapes JAV metadata and generates NFO + cover art for Jellyfin, Emby & Kodi. No Docker, no CLI — one-clic",
+      "url": "https://github.com/slive777/OpenAver",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "SamurAIGPT/pixelrelay",
+      "stars": 20,
+      "desc": "The open-source, self-hosted unified API for generative media. One webhook-native endpoint across Fal, Replicate, and more — bring your own ",
+      "url": "https://github.com/SamurAIGPT/pixelrelay",
+      "updated": "2026-12-01"
+    },
+    {
+      "repo": "bilalshemsu1/ai-gateway",
+      "stars": 17,
+      "desc": "Open-source AI orchestration service. One API, multiple AI providers.",
+      "url": "https://github.com/bilalshemsu1/ai-gateway",
+      "updated": "2026-10-23"
+    },
+    {
+      "repo": "Pr0fess0rOP/free-llm-router",
+      "stars": 12,
+      "desc": "Open-source, self-hosted BYOK LLM API router with an OpenAI-compatible interface, multi-provider failover, model aliases, circuit breakers, ",
+      "url": "https://github.com/Pr0fess0rOP/free-llm-router",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "Cashcoin123/Cashcoin123",
+      "stars": 8,
+      "desc": "# Application card: GitHub Copilot Chat  Learn how to use GitHub Copilot Chat responsibly by understanding its purposes, capabilities, and l",
+      "url": "https://github.com/Cashcoin123/Cashcoin123",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "itsPremkumar/phoenix",
+      "stars": 6,
+      "desc": "Phoenix — free, open-source, self-hosted AI agent platform in Rust: autonomous agents with durable memory (SurrealDB), 90 plugin crates, bot",
+      "url": "https://github.com/itsPremkumar/phoenix",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "adelpro/lubb-writer",
+      "stars": 5,
+      "desc": "Open-source AI writing tool with 13 enhancement modes, multi-provider support (OpenAI, Claude, Gemini,Open Router, Ollama), browser extensio",
+      "url": "https://github.com/adelpro/lubb-writer",
+      "updated": "2026-11-29"
+    },
+    {
+      "repo": "Woodic-Way/WoodicAI",
+      "stars": 5,
+      "desc": "Woodic AI is a free, open-source Android app that connects to multiple AI providers like Groq, Gemini, Cloudflare, and OpenRouter. It suppor",
+      "url": "https://github.com/Woodic-Way/WoodicAI",
+      "updated": "2026-11-19"
+    },
+    {
+      "repo": "ReallyArtificial/freeport",
+      "stars": 3,
+      "desc": "Open-source LLM Gateway. Multi-provider routing, fallback, semantic caching, cost tracking, guardrails. Drop-in OpenAI API replacement. Self",
+      "url": "https://github.com/ReallyArtificial/freeport",
+      "updated": "2026-10-02"
+    },
+    {
+      "repo": "arshiaxbt/wireseal",
+      "stars": 3,
+      "desc": "Open-source AI API gateway routing zero-card free providers behind OpenAI, Anthropic, and MCP endpoints with Ed25519 receipts, C2SP Merkle l",
+      "url": "https://github.com/arshiaxbt/wireseal",
+      "updated": "2026-12-24"
+    }
+  ]
+}

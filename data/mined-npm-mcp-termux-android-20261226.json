@@ -1,0 +1,77 @@
+{
+  "mined_at": "2026-12-26",
+  "source": "npm-search",
+  "query": "mcp server termux android",
+  "items": [
+    {
+      "name": "@dev-zero/mcp-agent",
+      "version": "0.0.173",
+      "description": "Standalone Zero Agent for the Zero_SERVER MCP gateway",
+      "url": "https://www.npmjs.com/package/@dev-zero/mcp-agent",
+      "repo": ""
+    },
+    {
+      "name": "@fitchmultz/pi-mcp-adapter",
+      "version": "9.0.35",
+      "description": "Token-efficient MCP adapter for the Pi coding agent",
+      "url": "https://www.npmjs.com/package/@fitchmultz/pi-mcp-adapter",
+      "repo": "git+https://github.com/fitchmultz/pi-mcp-adapter.git"
+    },
+    {
+      "name": "agent-device",
+      "version": "0.22.15",
+      "description": "Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, and desktop apps on devices and simulators, locally or in the cl",
+      "url": "https://www.npmjs.com/package/agent-device",
+      "repo": "git+https://github.com/callstack/agent-device.git"
+    },
+    {
+      "name": "@modelcontextprotocol/sdk",
+      "version": "1.32.3",
+      "description": "Model Context Protocol implementation for TypeScript",
+      "url": "https://www.npmjs.com/package/@modelcontextprotocol/sdk",
+      "repo": "git+https://github.com/modelcontextprotocol/typescript-sdk.git"
+    },
+    {
+      "name": "@modelcontextprotocol/inspector",
+      "version": "2.21.0",
+      "description": "The Model Context Protocol Inspector",
+      "url": "https://www.npmjs.com/package/@modelcontextprotocol/inspector",
+      "repo": "git+https://github.com/modelcontextprotocol/inspector.git"
+    },
+    {
+      "name": "@mmmbuto/codex-vl",
+      "version": "0.172.0-vl.1",
+      "description": "Optimized version of OpenAI Codex for side-by-side installs, loop-driven workflows, and Vivling companions",
+      "url": "https://www.npmjs.com/package/@mmmbuto/codex-vl",
+      "repo": "git+https://github.com/DioNanos/codex-vl.git"
+    },
+    {
+      "name": "@mobilenext/mobile-mcp",
+      "version": "1.0.24",
+      "description": "Lets AI agents drive iOS and Android apps: tap, swipe, type, list elements on screen, take screenshots, install and launch apps, and read device logs and crash reports. Works on si",
+      "url": "https://www.npmjs.com/package/@mobilenext/mobile-mcp",
+      "repo": "git+https://github.com/mobile-next/mobile-mcp.git"
+    },
+    {
+      "name": "@hypothesi/tauri-mcp-server",
+      "version": "0.13.3",
+      "description": "A Model Context Protocol server for use with Tauri v2 applications",
+      "url": "https://www.npmjs.com/package/@hypothesi/tauri-mcp-server",
+      "repo": "git+https://github.com/hypothesi/mcp-server-tauri.git"
+    },
+    {
+      "name": "@modelcontextprotocol/server",
+      "version": "2.6.0",
+      "description": "Model Context Protocol implementation for TypeScript - Server package",
+      "url": "https://www.npmjs.com/package/@modelcontextprotocol/server",
+      "repo": "git+https://github.com/modelcontextprotocol/typescript-sdk.git"
+    },
+    {
+      "name": "codexui-android",
+      "version": "0.1.125",
+      "description": "A lightweight web interface for Codex that runs on top of the Codex app-server, allowing remote access from any browser",
+      "url": "https://www.npmjs.com/package/codexui-android",
+      "repo": "git+https://github.com/friuns2/codexui.git"
+    }
+  ]
+}

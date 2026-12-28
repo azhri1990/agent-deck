@@ -1,0 +1,62 @@
+{
+  "generated": "2026-12-25",
+  "count": 8,
+  "items": [
+    {
+      "repo": "Yhoanes/minimax-android",
+      "stars": 5,
+      "desc": "Standalone MiniMax Code Desktop (v3.1.23) agentic IDE & native ARM64 Android APK (zero PRoot, zero Termux, native Rust Zstd bootstrap, Elect",
+      "url": "https://github.com/Yhoanes/minimax-android",
+      "updated": "2026-12-21"
+    },
+    {
+      "repo": "Yhoanes/hermes-android",
+      "stars": 5,
+      "desc": "Standalone Nous Research Hermes Agent (v0.23.6) autonomous AI agent, Gateway & native ARM64 Android APK — zero PRoot, zero Termux, isolated ",
+      "url": "https://github.com/Yhoanes/hermes-android",
+      "updated": "2026-12-19"
+    },
+    {
+      "repo": "Yhoanes/kilo-android",
+      "stars": 5,
+      "desc": "Standalone Kilo Desktop agentic IDE & native @kilocode/cli-linux-arm64 (v7.8.40) Android APK (zero PRoot, zero Termux, native Rust Zstd boot",
+      "url": "https://github.com/Yhoanes/kilo-android",
+      "updated": "2026-12-19"
+    },
+    {
+      "repo": "Yhoanes/openclaw-android",
+      "stars": 4,
+      "desc": "Standalone OpenClaw (v2026.11.13) multi-channel AI Gateway, Control UI, Agents & native ARM64 Android APK — zero PRoot, zero Termux, zero Do",
+      "url": "https://github.com/Yhoanes/openclaw-android",
+      "updated": "2026-12-19"
+    },
+    {
+      "repo": "senpai-101/Ghost-Coder",
+      "stars": 3,
+      "desc": "Generative Heuristic Orchestration Shell Terminal A free, provider-agnostic Claude Code clone built for Termux. 21 AI providers. Auto-failov",
+      "url": "https://github.com/senpai-101/Ghost-Coder",
+      "updated": "2026-06-08"
+    },
+    {
+      "repo": "Daemon-018/DaemonMind",
+      "stars": 3,
+      "desc": "Zero-API-key autonomous AI hacking assistant for Termux — ReAct agent, self-learning memory, keyless web intel, device-adaptive LLM routing,",
+      "url": "https://github.com/Daemon-018/DaemonMind",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "raine-x/CodeForge-GO",
+      "stars": 3,
+      "desc": "Go 编写的跨平台 Web Agent，浏览器里对话，Agent 直接在项目目录干活。适用平台Windows-x64,Linux-amd64,Android-arm64。Cross-platform Web Agent. Chat in the browser; the agen",
+      "url": "https://github.com/raine-x/CodeForge-GO",
+      "updated": "2026-12-17"
+    },
+    {
+      "repo": "Faraz-Sarkari/hmas-zero-cloud-android",
+      "stars": 2,
+      "desc": "Heterogeneous Multi-Agent System built on Android using Python & Termux — 6 agents, zero cloud, zero budget",
+      "url": "https://github.com/Faraz-Sarkari/hmas-zero-cloud-android",
+      "updated": "2026-08-03"
+    }
+  ]
+}

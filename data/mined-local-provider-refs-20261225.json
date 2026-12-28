@@ -1,0 +1,35 @@
+{
+  "top_keys": [
+    "$schema",
+    "compaction",
+    "lsp",
+    "plugins",
+    "mcp",
+    "provider",
+    "skills",
+    "update",
+    "share"
+  ],
+  "matches": [
+    {
+      "path": ".mcp.servers.coderabbit.url",
+      "value": "https://mcp.coderabbit.ai/"
+    },
+    {
+      "path": ".provider.omniroute.name",
+      "value": "OmniRoute"
+    },
+    {
+      "path": ".provider.omniroute.models.pln/openai-fast.name",
+      "value": "Pollinations GPT-6 Luna (keyless)"
+    },
+    {
+      "path": ".provider.omniroute.models.g4f-pollinations/openai-fast.name",
+      "value": "g4f-pollinations/openai-fast (Paris tool-call verified)"
+    },
+    {
+      "path": ".provider.omniroute.models.g4f-pollinations/openai.name",
+      "value": "openai (g4f-pollinations, Paris tool-call verified)"
+    }
+  ]
+}

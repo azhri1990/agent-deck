@@ -1,0 +1,28 @@
+{
+  "generated": "2026-12-25",
+  "query": "groq free api alternative openai compatible",
+  "count": 3,
+  "items": [
+    {
+      "repo": "shihabshahrier/freelm",
+      "stars": 41,
+      "desc": "Free LLM API for Python & Node.js: a free-only, lightweight LiteLLM/OpenRouter alternative. One OpenAI-compatible client and local /v1 endpo",
+      "url": "https://github.com/shihabshahrier/freelm",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "Synapsr/Parler",
+      "stars": 17,
+      "desc": "Open-source voice dictation app for macOS, Windows and Linux. Hold a shortcut, speak, and your words are typed in any app. Cloud speech-to-t",
+      "url": "https://github.com/Synapsr/Parler",
+      "updated": "2026-12-08"
+    },
+    {
+      "repo": "freellms/free-openai-compatible-api",
+      "stars": 5,
+      "desc": "Free OpenAI-compatible API — drop-in ChatGPT API replacement. Use OpenAI SDK with Groq, Gemini, Mistral, Cohere, OpenRouter. No OpenAI bill,",
+      "url": "https://github.com/freellms/free-openai-compatible-api",
+      "updated": "2026-12-19"
+    }
+  ]
+}

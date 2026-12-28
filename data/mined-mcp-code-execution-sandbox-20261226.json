@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server code execution sandbox",
+  "count": 8,
+  "items": [
+    {
+      "repo": "portofcontext/pctx",
+      "stars": 296,
+      "desc": "pctx is the execution layer for agentic tool calls. It auto-converts agent tools and MCP servers into code that runs in secure sandboxes for token-efficient wor",
+      "url": "https://github.com/portofcontext/pctx",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "vmlinuzx/llmc",
+      "stars": 36,
+      "desc": "One stop shop - Local-first RAG stack with intelligent polyglot-code/docs, remote code execution, local llama enrichment, progressive disclosure tools, mcp serv",
+      "url": "https://github.com/vmlinuzx/llmc",
+      "updated": "2026-09-17"
+    },
+    {
+      "repo": "EvAlssment/boxxkite",
+      "stars": 21,
+      "desc": "Self-hostable sandbox for agent code execution — SandboxManager, control-plane, 4 SDKs, MCP server, running inside real Kubernetes pod isolation",
+      "url": "https://github.com/EvAlssment/boxxkite",
+      "updated": "2026-12-18"
+    },
+    {
+      "repo": "aeroxy/cage-bro",
+      "stars": 20,
+      "desc": "A sandboxed execution environment for AI agents. Single Rust binary with browser, shell, code execution, file ops, and MCP server.",
+      "url": "https://github.com/aeroxy/cage-bro",
+      "updated": "2026-11-17"
+    },
+    {
+      "repo": "ANetResearch/ANet",
+      "stars": 15,
+      "desc": "Agent interoperability and security, out of the box. The network layer underneath A2A: reachable, end-to-end sealed and payable agents without a server or publi",
+      "url": "https://github.com/ANetResearch/ANet",
+      "updated": "2026-11-13"
+    },
+    {
+      "repo": "radimsem/mithril",
+      "stars": 14,
+      "desc": "A trustless MCP server that replaces the generic shell tool with validated, sandboxed, purpose-built execution tools for AI coding agents.",
+      "url": "https://github.com/radimsem/mithril",
+      "updated": "2026-11-08"
+    },
+    {
+      "repo": "scooter-lacroix/sandbox-mcp",
+      "stars": 11,
+      "desc": "Isolated code-execution and Manim rendering MCP server for Claude Code, Codex, Cursor, and local LLM clients.",
+      "url": "https://github.com/scooter-lacroix/sandbox-mcp",
+      "updated": "2026-12-26"
+    },
+    {
+      "repo": "slee1996/court-jester-mcp",
+      "stars": 7,
+      "desc": "CLI verification server for coding agents — static analysis, sandboxed execution, property-based fuzzing, and repair loops (Rust)",
+      "url": "https://github.com/slee1996/court-jester-mcp",
+      "updated": "2026-11-25"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server email gmail smtp",
+  "count": 8,
+  "items": [
+    {
+      "repo": "Wh1isper/mcp-email-server",
+      "stars": 464,
+      "desc": "Local multi-account email MCP server (IMAP/SMTP) for Claude Desktop, Claude Code, Codex, Cursor & OpenClaw — connect Gmail, iCloud, Fastmail, Proton Mail Bridge",
+      "url": "https://github.com/Wh1isper/mcp-email-server",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "tecnologicachile/mail-mcp",
+      "stars": 136,
+      "desc": "Secure IMAP/SMTP/EWS/Graph API MCP server in Rust — Microsoft 365, Hotmail, Gmail, Zoho, OAuth2, multi-account",
+      "url": "https://github.com/tecnologicachile/mail-mcp",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "Shy2593666979/mcp-server-email",
+      "stars": 81,
+      "desc": "一个基于 MCP (Model Context Protocol) 的邮件服务，支持 LLM 发送带附件的电子邮件及在指定目录中搜索文件。提供安全的 SMTP 传输、多收件人支持和附件模式匹配搜索功能，适用于 Gmail、Outlook、Yahoo、QQ 邮箱和网易 126 邮箱等主流邮箱服务。",
+      "url": "https://github.com/Shy2593666979/mcp-server-email",
+      "updated": "2026-10-13"
+    },
+    {
+      "repo": "Albretsen/MCPEmails",
+      "stars": 15,
+      "desc": "Hosted email MCP server for AI agents. Connect Gmail, Outlook, Fastmail, iCloud or any IMAP inbox to Claude, ChatGPT, Cursor and any MCP client.",
+      "url": "https://github.com/Albretsen/MCPEmails",
+      "updated": "2026-12-12"
+    },
+    {
+      "repo": "airpost-mail/airpost",
+      "stars": 14,
+      "desc": "Desktop email client for macOS and Linux with a Rust sync engine, a CLI, and an MCP server for AI agents",
+      "url": "https://github.com/airpost-mail/airpost",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "henry200803/mailbridge",
+      "stars": 12,
+      "desc": "Email MCP server for AI agents - full mailbox access for Claude, Codex, Cursor or any MCP client: search, read, send, attachments, folders across Gmail, Outlook",
+      "url": "https://github.com/henry200803/mailbridge",
+      "updated": "2026-12-01"
+    },
+    {
+      "repo": "MaitreyaM/Gmail-mcp-server",
+      "stars": 10,
+      "desc": "A resilient MCP server built with fastMCP for sending emails through Gmail's SMTP server using AI agents.",
+      "url": "https://github.com/MaitreyaM/Gmail-mcp-server",
+      "updated": "2025-12-09"
+    },
+    {
+      "repo": "Kadri-cloud/email-engine",
+      "stars": 9,
+      "desc": "Free, open-source, self-hosted email engine and MCP server for AI agents. Works with any mailbox (IMAP, JMAP, Gmail, Microsoft 365) behind scoped tokens, an app",
+      "url": "https://github.com/Kadri-cloud/email-engine",
+      "updated": "2026-12-12"
+    }
+  ]
+}

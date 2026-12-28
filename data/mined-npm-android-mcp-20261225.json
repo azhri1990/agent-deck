@@ -1,0 +1,66 @@
+{
+  "generated": "2026-12-25",
+  "count": 10,
+  "items": [
+    {
+      "name": "@us-all/android-mcp",
+      "version": "1.14.4",
+      "desc": "Android MCP server - ADB-based device management, UI automation, logcat, emulator control, and more",
+      "url": "https://www.npmjs.com/package/@us-all/android-mcp"
+    },
+    {
+      "name": "@midscene/mcp",
+      "version": "1.9.8",
+      "desc": "Deprecated - Use @midscene/web-bridge-mcp, @midscene/android-mcp, or @midscene/ios-mcp",
+      "url": "https://www.npmjs.com/package/@midscene/mcp"
+    },
+    {
+      "name": "replicant-mcp",
+      "version": "1.6.7",
+      "desc": "Android MCP server for AI-assisted Android development",
+      "url": "https://www.npmjs.com/package/replicant-mcp"
+    },
+    {
+      "name": "android-mcp",
+      "version": "1.0.0",
+      "desc": "Android MCP Server for automated app control using uiautomator2",
+      "url": "https://www.npmjs.com/package/android-mcp"
+    },
+    {
+      "name": "android-mcp-server",
+      "version": "1.3.0",
+      "desc": "MCP server for controlling Android emulators via ADB",
+      "url": "https://www.npmjs.com/package/android-mcp-server"
+    },
+    {
+      "name": "@jhhlin/figma-android-plugin",
+      "version": "0.1.5",
+      "desc": "Figma-to-Android MCP plugin for analysis, asset extraction, and UI implementation.",
+      "url": "https://www.npmjs.com/package/@jhhlin/figma-android-plugin"
+    },
+    {
+      "name": "the-android-mcp",
+      "version": "3.24.1",
+      "desc": "ADB-powered MCP server for Android app install, control, hot reload, screenshots, and test automation",
+      "url": "https://www.npmjs.com/package/the-android-mcp"
+    },
+    {
+      "name": "turbo-android-mcp",
+      "version": "0.1.0",
+      "desc": "MCP server for Android UI automation over ADB or rooted chroot. Parses uiautomator XML into compact clickable/text nodes with delta diffs, s",
+      "url": "https://www.npmjs.com/package/turbo-android-mcp"
+    },
+    {
+      "name": "@midscene/android-mcp",
+      "version": "1.9.8",
+      "desc": "Midscene MCP Server for Android automation",
+      "url": "https://www.npmjs.com/package/@midscene/android-mcp"
+    },
+    {
+      "name": "@iflow-mcp/thecombatwombat-replicant-mcp",
+      "version": "1.6.0",
+      "desc": "Android MCP server for AI-assisted Android development",
+      "url": "https://www.npmjs.com/package/@iflow-mcp/thecombatwombat-replicant-mcp"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "mined_at": "2026-12-26",
+  "source": "github-search",
+  "query": "google maps location mcp server",
+  "items": [
+    {
+      "name": "Garblesnarff/google-maps-mcp",
+      "url": "https://github.com/Garblesnarff/google-maps-mcp",
+      "stars": 10,
+      "description": "A comprehensive Model Context Protocol (MCP) server that provides 14 powerful Google Maps tools for location services, visual mapping, weather data, and environmental information. Perfect for camping ",
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "name": "HasData/google-maps-mcp",
+      "url": "https://github.com/HasData/google-maps-mcp",
+      "stars": 10,
+      "description": "Hosted Google Maps MCP server from HasData, no Google Cloud project needed. Search places, reviews, contributor history, photos and posts for Claude, Cursor and any MCP client.",
+      "topics": [
+        "ai-agents",
+        "claude",
+        "cursor",
+        "google-maps",
+        "hasdata",
+        "llm-tools",
+        "local-seo",
+        "location"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "luuisotorres/mcp-ai-agent",
+      "url": "https://github.com/luuisotorres/mcp-ai-agent",
+      "stars": 9,
+      "description": "AI Agent built with Google ADK that leverages Google Maps MCP Server to answer real-world location questions with tool usage and traceable execution via Opik.",
+      "topics": [
+        "adk-python",
+        "ai-agent",
+        "ai-agents",
+        "artificial-intelligence",
+        "comet-ml",
+        "google-maps-api",
+        "gpt-4o",
+        "llm-agent"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "BALADURGAG24/BakeryIQ-Agent",
+      "url": "https://github.com/BALADURGAG24/BakeryIQ-Agent",
+      "stars": 2,
+      "description": "AI-powered bakery business intelligence agent using Google ADK, Gemini, BigQuery, Google Maps, and MCP servers for location analytics, sales forecasting, and competitor analysis.",
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "bigquery",
+        "cloud-shell",
+        "data-analytics",
+        "enterprise-ai",
+        "gcloud",
+        "gemini-api"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "blakepennel/location-platform",
+      "url": "https://github.com/blakepennel/location-platform",
+      "stars": 1,
+      "description": "Self-hosted MCP servers that let Claude and ChatGPT answer questions about your Google Maps Timeline history and live location.",
+      "topics": [
+        "chatgpt",
+        "claude",
+        "docker",
+        "google-maps",
+        "google-timeline",
+        "location-history",
+        "mcp",
+        "model-context-protocol"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "dxsim/AWS-GeoPlaces-MCP-Server",
+      "url": "https://github.com/dxsim/AWS-GeoPlaces-MCP-Server",
+      "stars": 1,
+      "description": "MCP server to directly access AWS location services using the GeoPlaces API, provides direct geocoding or reverse-geocoding capabilities like Google Maps API",
+      "topics": [],
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "Uzeyr-Odysseus/GoogleMapsMCP",
+      "url": "https://github.com/Uzeyr-Odysseus/GoogleMapsMCP",
+      "stars": 0,
+      "description": "An MCP Server to lookup locations, their details, and travel time among them via Google Maps",
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "name": "jonzarecki/google-location-handler-mcp",
+      "url": "https://github.com/jonzarecki/google-location-handler-mcp",
+      "stars": 0,
+      "description": "Python Library and MCP server for handling saved locations including google maps API, persistent caching and exporting to google my maps",
+      "topics": [],
+      "license": null
+    }
+  ]
+}

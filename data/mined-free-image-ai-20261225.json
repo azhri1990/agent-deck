@@ -1,0 +1,28 @@
+{
+  "generated": "2026-12-25",
+  "query": "free ai image api open source self hosted",
+  "count": 3,
+  "items": [
+    {
+      "repo": "Cashcoin123/Cashcoin123",
+      "stars": 8,
+      "desc": "# Application card: GitHub Copilot Chat  Learn how to use GitHub Copilot Chat responsibly by understanding its purposes, capabilities, and l",
+      "url": "https://github.com/Cashcoin123/Cashcoin123",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "kalprajsolutions/image-enhance-api",
+      "stars": 2,
+      "desc": "Free and open-source AI image upscaler API powered by Real-ESRGAN. Upscale images 2x, 3x, or 4x with privacy-first local processing, batch s",
+      "url": "https://github.com/kalprajsolutions/image-enhance-api",
+      "updated": "2026-09-30"
+    },
+    {
+      "repo": "cheesejaguar/tintype",
+      "stars": 0,
+      "desc": "Free, open-source AI image detector. Checks photos and videos for signs of AI generation, offline. Command line, bulk scans and a self-hoste",
+      "url": "https://github.com/cheesejaguar/tintype",
+      "updated": "2026-12-22"
+    }
+  ]
+}

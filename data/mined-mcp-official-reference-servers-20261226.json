@@ -1,0 +1,97 @@
+{
+  "mined_at": "2026-12-26",
+  "source": "github-search",
+  "query": "modelcontextprotocol servers reference",
+  "items": [
+    {
+      "name": "modelcontextprotocol/servers",
+      "url": "https://github.com/modelcontextprotocol/servers",
+      "stars": 0,
+      "description": "Official Model Context Protocol reference servers (filesystem, fetch, memory, git, time, etc.).",
+      "topics": [
+        "mcp",
+        "reference",
+        "official"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "mcp-use/mcp-use",
+      "url": "https://github.com/mcp-use/mcp-use",
+      "stars": 11107,
+      "description": "The fullstack MCP framework to develop MCP Apps for ChatGPT / Claude & MCP Servers for AI Agents.",
+      "topics": [
+        "agent-plugins",
+        "agentic-framework",
+        "ai",
+        "apps-sdk",
+        "chatgpt",
+        "claude-code",
+        "claude-connectors",
+        "llms"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "awslabs/mcp",
+      "url": "https://github.com/awslabs/mcp",
+      "stars": 10066,
+      "description": "Open source MCP Servers for AWS",
+      "topics": [
+        "aws",
+        "mcp",
+        "mcp-client",
+        "mcp-clients",
+        "mcp-host",
+        "mcp-server",
+        "mcp-servers",
+        "mcp-tools"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "modelcontextprotocol/csharp-sdk",
+      "url": "https://github.com/modelcontextprotocol/csharp-sdk",
+      "stars": 4711,
+      "description": "The official C# SDK for Model Context Protocol servers and clients. Maintained in collaboration with Microsoft.",
+      "topics": [
+        "csharp",
+        "dotnet",
+        "mcp",
+        "mcp-client",
+        "mcp-server",
+        "modelcontextprotocol"
+      ],
+      "license": "NOASSERTION"
+    },
+    {
+      "name": "snyk/agent-scan",
+      "url": "https://github.com/snyk/agent-scan",
+      "stars": 3398,
+      "description": "Security scanner for AI agents, MCP servers and agent skills.",
+      "topics": [
+        "agent",
+        "ai",
+        "mcp",
+        "modelcontextprotocol",
+        "security"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "modelcontextprotocol/ext-apps",
+      "url": "https://github.com/modelcontextprotocol/ext-apps",
+      "stars": 3301,
+      "description": "Official repo for spec & SDK of MCP Apps protocol - standard for UIs embedded AI chatbots, served by MCP servers",
+      "topics": [
+        "ai",
+        "apps",
+        "mcp",
+        "mcp-apps",
+        "modelcontextprotocol",
+        "ui"
+      ],
+      "license": "NOASSERTION"
+    }
+  ]
+}

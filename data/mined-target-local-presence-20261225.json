@@ -1,0 +1,17 @@
+{
+  "generated": "2026-12-25",
+  "bin_mongosh": true,
+  "bin_mongo": false,
+  "bin_coderabbit": false,
+  "bin_cr": false,
+  "bin_rabbit": false,
+  "bin_openclaw": false,
+  "bin_hermes": true,
+  "dir_coderabbit": false,
+  "dir_.coderabbit": false,
+  "dir_.mongodb": false,
+  "dir_requesty": false,
+  "dir_apinex": false,
+  "dir_deepai": false,
+  "opencode_skills_count": 103
+}

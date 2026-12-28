@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "self hosted workflow automation open source ai",
+  "count": 8,
+  "items": [
+    {
+      "repo": "bytechefhq/bytechef",
+      "stars": 1075,
+      "desc": "Open-source AI agents and workflow automation. Self-host or embed in your SaaS. Apache 2.0 alternative to n8n and Zapier.",
+      "url": "https://github.com/bytechefhq/bytechef",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "tridz-dev/huf",
+      "stars": 130,
+      "desc": "Open-source, self-hosted multi-agent AI infrastructure for teams and apps with support for cloud and local models, tool integrations, workflows, and automation ",
+      "url": "https://github.com/tridz-dev/huf",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "generalbots/generalbots",
+      "stars": 109,
+      "desc": "Multi-agent AI platform for autonomous agents, agentic AI orchestration and LLM workflow automation. 80 self-hosted apps - Chat, CRM, Mail, Drive, Calendar, Adv",
+      "url": "https://github.com/generalbots/generalbots",
+      "updated": "2026-12-21"
+    },
+    {
+      "repo": "Milvasoft/fulow",
+      "stars": 85,
+      "desc": "Self-hosted workflow automation with a real job scheduler underneath. Visual builder, app connectors, forms, AI agents and workers in any language. Open-source ",
+      "url": "https://github.com/Milvasoft/fulow",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "z8run/z8run",
+      "stars": 55,
+      "desc": "Open-source visual flow engine for workflow automation, AI pipelines, and IoT - built with Rust + React. Self-hosted alternative to n8n and Node-RED.",
+      "url": "https://github.com/z8run/z8run",
+      "updated": "2026-12-21"
+    },
+    {
+      "repo": "Anton-Barinov/TropaTT",
+      "stars": 30,
+      "desc": "Free self-hosted open-source CRM, task manager, project platform, team chat, automation, API and AI workflows for PHP/MySQL.",
+      "url": "https://github.com/Anton-Barinov/TropaTT",
+      "updated": "2026-12-15"
+    },
+    {
+      "repo": "Sapheron/AgenticCRM",
+      "stars": 25,
+      "desc": "Open-source, self-hosted AI CRM with WhatsApp integration, automation, inbox, leads, deals, and multi-agent workflows.",
+      "url": "https://github.com/Sapheron/AgenticCRM",
+      "updated": "2026-12-16"
+    },
+    {
+      "repo": "manu14357/Zelaxy",
+      "stars": 16,
+      "desc": "🌱 Open-source visual platform to build, run & ship AI agents and workflows — built-in RAG, real-time collaboration, self-hosted. No code required.",
+      "url": "https://github.com/manu14357/Zelaxy",
+      "updated": "2026-11-11"
+    }
+  ]
+}

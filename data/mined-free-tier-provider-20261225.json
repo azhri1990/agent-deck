@@ -1,0 +1,21 @@
+{
+  "generated": "2026-12-25",
+  "query": "free tier llm api provider open source",
+  "count": 2,
+  "items": [
+    {
+      "repo": "mohammedabdulqaadirpy-qv/freetier-check",
+      "stars": 0,
+      "desc": "freetier-check is an open-source command-line tool for checking free-tier LLM APIs. Add your own keys and it sends a small test request to e",
+      "url": "https://github.com/mohammedabdulqaadirpy-qv/freetier-check",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "jd-chiles/freebench-v3",
+      "stars": 0,
+      "desc": "Open-source leaderboard tracking live free-tier LLM APIs & agentic coding benchmarks across 15+ providers.",
+      "url": "https://github.com/jd-chiles/freebench-v3",
+      "updated": "2026-12-01"
+    }
+  ]
+}

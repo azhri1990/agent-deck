@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server gitlab gitea",
+  "count": 8,
+  "items": [
+    {
+      "repo": "trahloff/Aldine",
+      "stars": 187,
+      "desc": "Aldine: self-hosted, open-source collaborative LaTeX editor (an Overleaf alternative). Real-time editing, git branches, GitHub/GitLab/Gitea sync, Zotero, MCP se",
+      "url": "https://github.com/trahloff/Aldine",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "seuros/skipper",
+      "stars": 26,
+      "desc": "MCP server for git repositories: local git in-process via gitoxide, plus GitHub, GitLab, Gitea and Forgejo through their CLIs",
+      "url": "https://github.com/seuros/skipper",
+      "updated": "2026-12-08"
+    },
+    {
+      "repo": "amonstack/gitea_mcp",
+      "stars": 3,
+      "desc": "MCP server that exposes Gitea and GitLab repository operations — issues, labels, milestones, comments, pull requests, releases, Actions, and wiki — as tools for",
+      "url": "https://github.com/amonstack/gitea_mcp",
+      "updated": "2026-12-07"
+    },
+    {
+      "repo": "sebastienrousseau/corralctl",
+      "stars": 2,
+      "desc": "Multi-forge git repository organiser & MCP server for AI coding agents. Clones & structures repos from GitHub, GitLab, Gitea, Forgejo, Codeberg & Bitbucket by v",
+      "url": "https://github.com/sebastienrousseau/corralctl",
+      "updated": "2026-11-24"
+    },
+    {
+      "repo": "TadMSTR/githost-mcp",
+      "stars": 1,
+      "desc": "Unified local + multi-provider git MCP server with per-agent audit trail",
+      "url": "https://github.com/TadMSTR/githost-mcp",
+      "updated": "2026-11-09"
+    },
+    {
+      "repo": "phil65/githarbor-rs",
+      "stars": 1,
+      "desc": "Unified async Rust client for GitHub, GitLab, and Gitea/Forgejo with Python (PyO3), TypeScript/Bun (napi-rs), CLI, and MCP server",
+      "url": "https://github.com/phil65/githarbor-rs",
+      "updated": "2026-12-13"
+    },
+    {
+      "repo": "matteo-sung/lockvet",
+      "stars": 1,
+      "desc": "Explain any lockfile change: bumps release-verified against 22 registries, vulns (OSV), ages, deprecations, typosquats, integrity tampering — 61 formats incl. p",
+      "url": "https://github.com/matteo-sung/lockvet",
+      "updated": "2026-09-24"
+    },
+    {
+      "repo": "SoulInfernoDE/gitswitch",
+      "stars": 0,
+      "desc": "GTK app and MCP server for switching GitHub CLI, Forgejo, Gitea and GitLab accounts · GTK-App und MCP-Server zum Wechseln von GitHub-CLI-, Forgejo-, Gitea- und ",
+      "url": "https://github.com/SoulInfernoDE/gitswitch",
+      "updated": "2026-11-12"
+    }
+  ]
+}

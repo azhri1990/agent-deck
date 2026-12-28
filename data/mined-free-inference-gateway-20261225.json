@@ -1,0 +1,28 @@
+{
+  "generated": "2026-12-25",
+  "query": "free inference api open source gateway",
+  "count": 3,
+  "items": [
+    {
+      "repo": "felipetruman/free-llm-hub",
+      "stars": 3,
+      "desc": "Curated catalog of LLM APIs, inference engines, gateways, and open-source AI tools, with automated documentation validation.",
+      "url": "https://github.com/felipetruman/free-llm-hub",
+      "updated": "2026-12-21"
+    },
+    {
+      "repo": "mrtnrocks/awesome-ai-coding-on-a-budget",
+      "stars": 3,
+      "desc": "Coding on a budget. Free. Cheap.Curated list of open-source tools, free-tier strategies, and local runtimes for cost-efficient AI- assisted ",
+      "url": "https://github.com/mrtnrocks/awesome-ai-coding-on-a-budget",
+      "updated": "2026-10-20"
+    },
+    {
+      "repo": "CodesbyFebin/Open-Source-Ai-Full-Stack",
+      "stars": 1,
+      "desc": "🛠Open Source Ai Ecosystem by CodesbyFebin – all open-source AI agent & LLM stacks in one repo: LLM gateways, free LLM APIs, chat UIs, local ",
+      "url": "https://github.com/CodesbyFebin/Open-Source-Ai-Full-Stack",
+      "updated": "2026-10-20"
+    }
+  ]
+}

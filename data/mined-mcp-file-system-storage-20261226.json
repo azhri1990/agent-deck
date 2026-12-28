@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server file system storage",
+  "count": 8,
+  "items": [
+    {
+      "repo": "HurriKane/skyfactory-2.4-faults",
+      "stars": 9,
+      "desc": "[16/5/2015 18:44:34 PM] Loading Language: English [16/5/2015 18:44:34 PM] Loading Language: English [16/5/2015 18:44:34 PM] ATLauncher Version: 3.2.2.6 [16/5/20",
+      "url": "https://github.com/HurriKane/skyfactory-2.4-faults",
+      "updated": "2026-11-11"
+    },
+    {
+      "repo": "gayoreo/Server-crash",
+      "stars": 7,
+      "desc": "[14:27:46] [main/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.FMLServerTweaker [14:27:46] [main/INFO] [LaunchWrapper]:",
+      "url": "https://github.com/gayoreo/Server-crash",
+      "updated": "2026-12-17"
+    },
+    {
+      "repo": "HurriKane/skyfactory-2.4",
+      "stars": 5,
+      "desc": "[16/5/2015 18:44:34 PM] Loading Language: English [16/5/2015 18:44:34 PM] Loading Language: English [16/5/2015 18:44:34 PM] ATLauncher Version: 3.2.2.6 [16/5/20",
+      "url": "https://github.com/HurriKane/skyfactory-2.4",
+      "updated": "2026-12-17"
+    },
+    {
+      "repo": "bryankthompson/memory-system-mcp",
+      "stars": 1,
+      "desc": "This fork extends the original memory-mcp with production-ready enhancements focused on developer experience, observability, and protocol compliance. Knowledge ",
+      "url": "https://github.com/bryankthompson/memory-system-mcp",
+      "updated": "2025-12-30"
+    },
+    {
+      "repo": "Markusdexter/Masterdexter",
+      "stars": 1,
+      "desc": "# FLOW BROWSER v1 - MASTER INSTRUCTION # Version: 1.0.0 - December 17, 2026 # Owner: Private personal project. Local-first. No cloud by default. # Status: This ",
+      "url": "https://github.com/Markusdexter/Masterdexter",
+      "updated": "2026-12-17"
+    },
+    {
+      "repo": "tionmon/storageui",
+      "stars": 0,
+      "desc": "Open-source file browser and macOS Finder-style blog system with autonomous AI Agent MCP server",
+      "url": "https://github.com/tionmon/storageui",
+      "updated": "2026-09-08"
+    },
+    {
+      "repo": "Priyonuj/mcp-file-navigator",
+      "stars": 0,
+      "desc": "A secure Model Context Protocol (MCP) server for file system operations. Enables AI assistants like Claude and Cursor to access, read, write, and manage files o",
+      "url": "https://github.com/Priyonuj/mcp-file-navigator",
+      "updated": "2025-03-30"
+    },
+    {
+      "repo": "ejlalshah/MCP-Server",
+      "stars": 0,
+      "desc": "A customizable MCP server built with FastMCP that demonstrates tool creation, file handling, and local data storage. Easily adaptable for note-taking, task mana",
+      "url": "https://github.com/ejlalshah/MCP-Server",
+      "updated": "2026-05-31"
+    }
+  ]
+}

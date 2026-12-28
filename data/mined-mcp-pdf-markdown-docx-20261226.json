@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server pdf markdown docx",
+  "count": 8,
+  "items": [
+    {
+      "repo": "chrisryugj/kordoc",
+      "stars": 3411,
+      "desc": "📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대조·서식 보존 편집까지. 라이브러리·CLI·MCP 서버 | Korean documents for AI: HWP, H",
+      "url": "https://github.com/chrisryugj/kordoc",
+      "updated": "2026-12-26"
+    },
+    {
+      "repo": "SylphxAI/anymd",
+      "stars": 1129,
+      "desc": "Any file → clean Markdown for AI agents: PDF, Word, PowerPoint, Excel, EPUB, HTML and web pages, images (OCR), audio and video (metadata, subtitles, transcripts",
+      "url": "https://github.com/SylphxAI/anymd",
+      "updated": "2026-12-26"
+    },
+    {
+      "repo": "DocSlicer/DocSlicer",
+      "stars": 38,
+      "desc": "Fast, deterministic document parser and chunker for RAG and agent pipelines. Ships an MCP server for agents navigating long documents with precision.",
+      "url": "https://github.com/DocSlicer/DocSlicer",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "thomas-villani/all2md",
+      "stars": 34,
+      "desc": "Convert PDF, Word, PowerPoint, HTML, email & 40+ formats to clean Markdown — and back. Built for LLMs, RAG & Python pipelines, with a built-in MCP server.",
+      "url": "https://github.com/thomas-villani/all2md",
+      "updated": "2026-12-17"
+    },
+    {
+      "repo": "drolosoft/go-docs-mcp",
+      "stars": 13,
+      "desc": "📄🐹⚡ Go MCP server that lets your AI read documents: PDF, DOCX, XLSX, PPTX, ODT, EPUB, HTML, RTF, Markdown, CSV, Jupyter and images, with OCR, search, tables and",
+      "url": "https://github.com/drolosoft/go-docs-mcp",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "Detective-XH/DocGraph",
+      "stars": 9,
+      "desc": "Govern your documents like code. MCP server that indexes .md/.docx/.html/.pdf into a SQLite knowledge graph and runs drift audits — stale policies, conflicting ",
+      "url": "https://github.com/Detective-XH/DocGraph",
+      "updated": "2026-12-16"
+    },
+    {
+      "repo": "MaitreyaM/FILE-CONVERTER-MCP",
+      "stars": 7,
+      "desc": "A Python-based MCP (Model Context Protocol) server powered by FastMCP that leverages Pandoc for flexible document conversion between various formats (Markdown, ",
+      "url": "https://github.com/MaitreyaM/FILE-CONVERTER-MCP",
+      "updated": "2026-04-08"
+    },
+    {
+      "repo": "dedalus-labs/pdf-generator-mcp",
+      "stars": 7,
+      "desc": "MCP server that generates PDF and DOCX documents from markdown",
+      "url": "https://github.com/dedalus-labs/pdf-generator-mcp",
+      "updated": "2026-06-30"
+    }
+  ]
+}

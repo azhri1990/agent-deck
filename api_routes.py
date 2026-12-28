@@ -1,4 +1,4 @@
-"""General API route dispatch for the Agent Deck server.
+"""General API route dispatch for the JARVIS server.
 
 Extracted from server.py ``do_GET`` / ``do_POST``. These functions send the
 response through the handler and report whether the path was handled; the
@@ -42,7 +42,8 @@ def handle_get(handler, path, params):
                 "/version.html", "/version.js",
                 "/selfheallast.html", "/selfheallast.js",
                 "/companionprofile.html", "/companionprofile.js",
-                "/selfupdatecheck.html", "/selfupdatecheck.js"):
+                "/selfupdatecheck.html", "/selfupdatecheck.js",
+                "/mcp.html", "/mcp.js"):
         static.serve_static(handler, path)
     elif path in static._ASSETS:
         static.serve_static(handler, path)
@@ -87,6 +88,16 @@ def handle_get(handler, path, params):
             handler._send(404, {"ok": False, "error": str(exc)[:160]})
     elif path == "/api/mining":
         handler._send(200, srv.mining_payload())
+    elif path == "/api/mining/sources":
+        handler._send(200, srv.mining_sources_payload())
+    elif path == "/api/mining/summary":
+        handler._send(200, srv.mining_summary_payload(int(params.get("limit", 30) or 30)))
+    elif path == "/api/mining/targets":
+        handler._send(200, srv.mining_targets_payload())
+    elif path == "/api/provider-status":
+        handler._send(200, srv.provider_status_payload())
+    elif path == "/api/mcp":
+        handler._send(200, srv.mcp_payload())
     elif path == "/api/agents":
         handler._send(200, srv.agents_payload(force=bool(params.get("force"))))
     elif path.startswith("/api/skills/"):
@@ -125,11 +136,11 @@ def handle_get(handler, path, params):
             provs = {pid: bool(e.get("configured")) for pid, e in srv.providers_payload(probe=False)["providers"].items()}
         except Exception:  # noqa: BLE001
             provs = {}
-        handler._send(200, {"ok": True, "app": "agent-deck", "version": srv.selfheal.VERSION if srv.selfheal else "0.2",
+        handler._send(200, {"ok": True, "app": "jarvis", "version": srv.selfheal.VERSION if srv.selfheal else "0.2",
                             "workspace": srv.WORKSPACE, "remote": bool(shutil.which("ssh")),
                             "mosh": bool(shutil.which("mosh")), "requests": dict(srv.REQS),
                             "providers": provs, "auto_heal": srv.AUTO_HEAL["last"],
-                            "apk": {"package": "deck.agent.app", "versionName": "0.4.212", "versionCode": 611}})
+                            "apk": {"package": "deck.agent.app", "versionName": "0.5.0", "versionCode": 900}})
     elif path == "/api/fs/list":
         try:
             p = srv.safe_under(srv.WORKSPACE, urllib.parse.unquote(params.get("path", ".")))

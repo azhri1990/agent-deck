@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server terminal shell command",
+  "count": 8,
+  "items": [
+    {
+      "repo": "sonirico/mcp-shell",
+      "stars": 116,
+      "desc": "Give hands to AI. MCP server to run shell commands securely, auditably, and on demand.",
+      "url": "https://github.com/sonirico/mcp-shell",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "yotsuda/SplashShell",
+      "stars": 30,
+      "desc": "Shared console MCP server for any shell (bash, pwsh, cmd) — AI and user work in the same terminal. Real-time command visibility, interactive prompt support, ses",
+      "url": "https://github.com/yotsuda/SplashShell",
+      "updated": "2026-12-15"
+    },
+    {
+      "repo": "cfdude/mac-shell-mcp",
+      "stars": 29,
+      "desc": "An MCP (Model Context Protocol) server for executing macOS terminal commands with ZSH shell. This server provides a secure way to execute shell commands with bu",
+      "url": "https://github.com/cfdude/mac-shell-mcp",
+      "updated": "2026-11-29"
+    },
+    {
+      "repo": "Zelaron/Pandoras-Shell",
+      "stars": 23,
+      "desc": "MCP server enabling AI assistants to execute terminal commands through a secure shell interface",
+      "url": "https://github.com/Zelaron/Pandoras-Shell",
+      "updated": "2026-07-28"
+    },
+    {
+      "repo": "JoasASantos/terminal-mcp",
+      "stars": 19,
+      "desc": "MCP server that executes shell commands and captures terminal output as styled PNG screenshots — perfect for pentest reports, documentation, and professional te",
+      "url": "https://github.com/JoasASantos/terminal-mcp",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "1160054/claude-code-zsh-completion",
+      "stars": 18,
+      "desc": "Zsh completion for the Claude Code CLI: press TAB to see every command and option with what it does, plus your own sessions, MCP servers and agents. 120 languag",
+      "url": "https://github.com/1160054/claude-code-zsh-completion",
+      "updated": "2026-11-26"
+    },
+    {
+      "repo": "Cashcoin123/Cashcoin123",
+      "stars": 8,
+      "desc": "# Application card: GitHub Copilot Chat  Learn how to use GitHub Copilot Chat responsibly by understanding its purposes, capabilities, and limitations.  ## What",
+      "url": "https://github.com/Cashcoin123/Cashcoin123",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "owen-alderson/crypto-terminal",
+      "stars": 6,
+      "desc": "A free, open-source crypto terminal for your shell: live Coinbase prices, candles, order book and trade tape, the same pair on Kraken, Binance, Bybit and OKX, p",
+      "url": "https://github.com/owen-alderson/crypto-terminal",
+      "updated": "2026-10-31"
+    }
+  ]
+}

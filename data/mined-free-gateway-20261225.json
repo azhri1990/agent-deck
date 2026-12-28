@@ -1,0 +1,27 @@
+{
+  "generated": "2026-12-25",
+  "count": 3,
+  "items": [
+    {
+      "repo": "developingchet/zengate",
+      "stars": 12,
+      "desc": "Keyless OpenAI-compatible API gateway for OpenCode Zen free models: Chat Completions, Responses, tool calling, vision, key auth by default",
+      "url": "https://github.com/developingchet/zengate",
+      "updated": "2026-12-05"
+    },
+    {
+      "repo": "notlousybook/wormhole",
+      "stars": 0,
+      "desc": "Wormhole — free OpenRouter-style LLM gateway. One OpenAI-compatible API, keyless + free-tier providers, dashboard, CLI.",
+      "url": "https://github.com/notlousybook/wormhole",
+      "updated": "2026-10-10"
+    },
+    {
+      "repo": "arminzr/rotating-llm-gateway",
+      "stars": 0,
+      "desc": "Self-hosted OpenAI-compatible gateway with a rotating proxy pool for keyless free LLM APIs. Multiplies per-IP rate limits across N egress IP",
+      "url": "https://github.com/arminzr/rotating-llm-gateway",
+      "updated": "2026-11-27"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "generated": "2026-12-25",
+  "count": 4,
+  "items": [
+    {
+      "repo": "skipday-io/omni-mcp",
+      "stars": 1,
+      "desc": "Self-hosted, zero-build MCP server with OAuth 2.1 + PKCE and reverse SSH tunnels for connecting VPS, macOS, Linux, and Android (Termux) devi",
+      "url": "https://github.com/skipday-io/omni-mcp",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "0xOpCode/sysbridge-mcp",
+      "stars": 1,
+      "desc": "Zero-install remote OS and filesystem MCP server in Go. Native SFTP VFS editing, detached tmux execution, SSH/Mosh roaming, and P2P mesh dis",
+      "url": "https://github.com/0xOpCode/sysbridge-mcp",
+      "updated": "2026-11-06"
+    },
+    {
+      "repo": "NjProVk/machine-pilot-mcp",
+      "stars": 1,
+      "desc": "MCP server that lets an AI model work on your other computers: commands and files over SSH or through one small program, on one machine or a",
+      "url": "https://github.com/NjProVk/machine-pilot-mcp",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "Lukaze0909/android-phone-mcp",
+      "stars": 0,
+      "desc": "Give your Claude Code a spare Android phone as a body: Termux + Shizuku (rish) + SSH reverse tunnel + a zero-dependency HTTP MCP server.",
+      "url": "https://github.com/Lukaze0909/android-phone-mcp",
+      "updated": "2026-10-26"
+    }
+  ]
+}

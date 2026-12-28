@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server git github",
+  "count": 8,
+  "items": [
+    {
+      "repo": "github/github-mcp-server",
+      "stars": 35559,
+      "desc": "GitHub's official MCP Server",
+      "url": "https://github.com/github/github-mcp-server",
+      "updated": "2026-12-26"
+    },
+    {
+      "repo": "idosal/git-mcp",
+      "stars": 8585,
+      "desc": "Put an end to code hallucinations! GitMCP is a free, open-source, remote MCP server for any GitHub project",
+      "url": "https://github.com/idosal/git-mcp",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "adhikasp/mcp-git-ingest",
+      "stars": 315,
+      "desc": "A Model Context Protocol (MCP) server that helps read GitHub repository structure and important files.",
+      "url": "https://github.com/adhikasp/mcp-git-ingest",
+      "updated": "2026-11-25"
+    },
+    {
+      "repo": "trahloff/Aldine",
+      "stars": 187,
+      "desc": "Aldine: self-hosted, open-source collaborative LaTeX editor (an Overleaf alternative). Real-time editing, git branches, GitHub/GitLab/Gitea sync, Zotero, MCP se",
+      "url": "https://github.com/trahloff/Aldine",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "puravparab/Gitingest-MCP",
+      "stars": 139,
+      "desc": "mcp server for gitingest",
+      "url": "https://github.com/puravparab/Gitingest-MCP",
+      "updated": "2026-11-28"
+    },
+    {
+      "repo": "miantiao-me/github-stars",
+      "stars": 121,
+      "desc": "A Cloudflare-powered MCP (Model Context Protocol) Server that allows you to search and query your GitHub starred repositories using natural language.",
+      "url": "https://github.com/miantiao-me/github-stars",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "kunwarVivek/mcp-github-project-manager",
+      "stars": 107,
+      "desc": "MCP server for AI-powered GitHub project management — 20 tools, 169 actions, agent swarm orchestration, GitHub Actions/Releases/Branches, MCP Resources & Prompt",
+      "url": "https://github.com/kunwarVivek/mcp-github-project-manager",
+      "updated": "2026-12-03"
+    },
+    {
+      "repo": "LoamStudios/zed-mcp-server-github",
+      "stars": 97,
+      "desc": "A GitHub MCP Server extension for Zed",
+      "url": "https://github.com/LoamStudios/zed-mcp-server-github",
+      "updated": "2026-12-19"
+    }
+  ]
+}

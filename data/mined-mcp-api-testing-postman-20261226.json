@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server api testing postman",
+  "count": 8,
+  "items": [
+    {
+      "repo": "cocaxcode/api-testing-mcp",
+      "stars": 14,
+      "desc": "Test APIs from your AI assistant: OpenAPI import, assertions, authenticated request flows, Postman collections, response diffing and load tests. Local MCP serve",
+      "url": "https://github.com/cocaxcode/api-testing-mcp",
+      "updated": "2026-12-02"
+    },
+    {
+      "repo": "nattergabriel/mcp-api-client",
+      "stars": 4,
+      "desc": "Postman for LLMs: A resource-efficient MCP server for rapid REST API testing.",
+      "url": "https://github.com/nattergabriel/mcp-api-client",
+      "updated": "2026-06-09"
+    },
+    {
+      "repo": "kikutano/tinyprobe",
+      "stars": 3,
+      "desc": "API tests your AI writes and your CI runs: YAML files in your repository, one native binary, no account. A Postman alternative with a VS Code extension, a brows",
+      "url": "https://github.com/kikutano/tinyprobe",
+      "updated": "2026-11-10"
+    },
+    {
+      "repo": "VarunKesarwani/VarunKesarwani",
+      "stars": 2,
+      "desc": "run Gupta  Senior Technical Lead · Enterprise Solution Architect  C# / .NET · Distributed Systems · Azure · Edge & Cloud Platforms · AI Systems  📍 Chennai, Indi",
+      "url": "https://github.com/VarunKesarwani/VarunKesarwani",
+      "updated": "2026-11-23"
+    },
+    {
+      "repo": "AJambla/APIWeaver-Autonomous-Multi-Agent-API-Integration-Platform",
+      "stars": 1,
+      "desc": "Autonomous multi-agent platform powered by LangGraph that ingests OpenAPI, Postman, & documentation to generate production-ready SDKs, FastAPI bridges, and MCP ",
+      "url": "https://github.com/AJambla/APIWeaver-Autonomous-Multi-Agent-API-Integration-Platform",
+      "updated": "2026-11-03"
+    },
+    {
+      "repo": "P1Piyush/api-tester-mcp",
+      "stars": 0,
+      "desc": "Postman-grade HTTP testing MCP server for AI coding agents",
+      "url": "https://github.com/P1Piyush/api-tester-mcp",
+      "updated": "2026-04-19"
+    },
+    {
+      "repo": "PGNextGen/Postman-Runner-MCP",
+      "stars": 0,
+      "desc": "An MCP server that executes Postman collections and returns structured test results. Enables LLMs to run API tests, chain variables, handle auth (OAuth2, Bearer",
+      "url": "https://github.com/PGNextGen/Postman-Runner-MCP",
+      "updated": "2026-06-06"
+    },
+    {
+      "repo": "tonyyang0504/api-to-mcp",
+      "stars": 0,
+      "desc": "Turn any API (OpenAPI, Swagger, Postman, RAML, API Blueprint, WSDL, GraphQL, RSS, HTML docs) into a tested MCP server",
+      "url": "https://github.com/tonyyang0504/api-to-mcp",
+      "updated": "2026-10-04"
+    }
+  ]
+}

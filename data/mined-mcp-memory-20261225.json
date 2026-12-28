@@ -1,0 +1,62 @@
+{
+  "generated": "2026-12-25",
+  "count": 8,
+  "items": [
+    {
+      "repo": "claude-world/claude-agent",
+      "stars": 6,
+      "desc": "Persistent personal assistant powered by Claude Code — autonomous memory, 13 skills, 4 MCP servers, content pipeline, OpenClaw migration",
+      "url": "https://github.com/claude-world/claude-agent",
+      "updated": "2026-12-07"
+    },
+    {
+      "repo": "amanzoni1/pa_agent",
+      "stars": 3,
+      "desc": "A modular personal assistant built with LangGraph, featuring RAG over any document type, live data via an MCP server (25+ endpoints), long a",
+      "url": "https://github.com/amanzoni1/pa_agent",
+      "updated": "2026-04-21"
+    },
+    {
+      "repo": "h3ro-dev/limitless-mcp-server",
+      "stars": 1,
+      "desc": "Connect AI assistants to Limitless for personal memory and lifelog access",
+      "url": "https://github.com/h3ro-dev/limitless-mcp-server",
+      "updated": "2025-10-03"
+    },
+    {
+      "repo": "cmdparkour/memory-mcp-server",
+      "stars": 1,
+      "desc": "Universal personal memory system for AI assistants - MCP server with local vector search. Works with Claude Desktop, Cursor, Windsurf, Cline",
+      "url": "https://github.com/cmdparkour/memory-mcp-server",
+      "updated": "2026-04-05"
+    },
+    {
+      "repo": "Asher-Plihal/personal-assistant",
+      "stars": 1,
+      "desc": "Personal assistant build for claude code. Use a memory system, google cli, and playwright mcp server.",
+      "url": "https://github.com/Asher-Plihal/personal-assistant",
+      "updated": "2026-08-24"
+    },
+    {
+      "repo": "jonburchel/claude-rag-memory",
+      "stars": 1,
+      "desc": "Personal semantic memory MCP server for AI assistants (Qdrant + OpenAI embeddings)",
+      "url": "https://github.com/jonburchel/claude-rag-memory",
+      "updated": "2026-04-25"
+    },
+    {
+      "repo": "ag4852/memory-bear",
+      "stars": 1,
+      "desc": "MCP server-based personal knowledge management system to solve AI‬ ‭assistant memory retrieval limitations",
+      "url": "https://github.com/ag4852/memory-bear",
+      "updated": "2026-06-28"
+    },
+    {
+      "repo": "TidyFactor/TidyAgent",
+      "stars": 1,
+      "desc": "Sovereign Personal Assistant & Memory OS with SQLite SSOT, local MCP server, and multi-agent studio",
+      "url": "https://github.com/TidyFactor/TidyAgent",
+      "updated": "2026-10-19"
+    }
+  ]
+}

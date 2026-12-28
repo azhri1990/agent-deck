@@ -1,0 +1,21 @@
+{
+  "generated": "2026-12-25",
+  "query": "android terminal web ui self hosted",
+  "count": 2,
+  "items": [
+    {
+      "repo": "Lewin671/remote-agent",
+      "stars": 2,
+      "desc": "Control Claude Code, Codex, and Antigravity from your phone. Mobile & web UI for the real CLI on your Mac or Linux — approvals, live termina",
+      "url": "https://github.com/Lewin671/remote-agent",
+      "updated": "2026-12-12"
+    },
+    {
+      "repo": "padz24/nusaserver",
+      "stars": 0,
+      "desc": "Panel Web Self-Hosted Mini-VPS & Process Manager lintas platform (Android Termux + proot-distro Debian, Linux, Windows 10/11) berbasis Node.",
+      "url": "https://github.com/padz24/nusaserver",
+      "updated": "2026-12-04"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "generated": "2026-12-25",
+  "query": "mcp server android sms notifications",
+  "count": 2,
+  "items": [
+    {
+      "repo": "1fancy/sms8-sms-gateway",
+      "stars": 23,
+      "desc": "MCP server for AI coding tools and developers to integrate SMS messaging, notifications, OTPs, alerts, reminders, and automations into apps ",
+      "url": "https://github.com/1fancy/sms8-sms-gateway",
+      "updated": "2026-12-21"
+    },
+    {
+      "repo": "wexi/phone-mcp",
+      "stars": 0,
+      "desc": "Give your AI assistant senses on your phone over KDE Connect — an MCP server for camera, notifications, SMS, typing, media control, and file",
+      "url": "https://github.com/wexi/phone-mcp",
+      "updated": "2026-06-14"
+    }
+  ]
+}

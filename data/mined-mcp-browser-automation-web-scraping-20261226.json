@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server browser automation web scraping",
+  "count": 8,
+  "items": [
+    {
+      "repo": "oss-invisible/playwright_mcp",
+      "stars": 571,
+      "desc": "invisible playwright mcp: Playwright MCP server undetected by anti-bots and captchas: AI agent browses the web on anti-detect stealth Firefox, Python, undetecte",
+      "url": "https://github.com/oss-invisible/playwright_mcp",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "atagon-GmbH/kogiqa-mcp",
+      "stars": 87,
+      "desc": "This web browser has been designed to help your agent debug and develop complex web applications. (MCP Server)",
+      "url": "https://github.com/atagon-GmbH/kogiqa-mcp",
+      "updated": "2026-12-12"
+    },
+    {
+      "repo": "2captcha/2captcha-mcp",
+      "stars": 48,
+      "desc": "2Captcha MCP server for AI agents with web search, web scraping, browser automation, captcha solving, and scalable web data collection.",
+      "url": "https://github.com/2captcha/2captcha-mcp",
+      "updated": "2026-12-16"
+    },
+    {
+      "repo": "BDuba/pinchtab-mcp-wrapper",
+      "stars": 14,
+      "desc": "Token-efficient browser automation MCP server for AI agents.  Web scraping, monitoring & testing with 12x cost savings vs  traditional browsers.",
+      "url": "https://github.com/BDuba/pinchtab-mcp-wrapper",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "seleniumbase/seleniumbase-mcp",
+      "stars": 12,
+      "desc": "SeleniumBase MCP Servers. Browser automation that bypasses anti-bot systems and handles web-scraping. The main SeleniumBase repo is here: https://github.com/sel",
+      "url": "https://github.com/seleniumbase/seleniumbase-mcp",
+      "updated": "2026-11-30"
+    },
+    {
+      "repo": "epicsagas/obscura-plugin",
+      "stars": 6,
+      "desc": "MCP server for Obscura headless browser — CLI wrapper for AI agent integration with web scraping, JavaScript rendering, and browser automation",
+      "url": "https://github.com/epicsagas/obscura-plugin",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "suwubee/browserbot",
+      "stars": 3,
+      "desc": "Open-source browser automation extension for Chrome and Edge: recorder, AI agent and MCP server for Claude Code, Cursor and Codex. Web scraping, RPA, scheduling",
+      "url": "https://github.com/suwubee/browserbot",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "ariangibson/firecrawl-lite-mcp-server",
+      "stars": 3,
+      "desc": "Privacy-first, standalone MCP server for web scraping and data extraction using local browser automation and your own LLM API key",
+      "url": "https://github.com/ariangibson/firecrawl-lite-mcp-server",
+      "updated": "2026-10-21"
+    }
+  ]
+}

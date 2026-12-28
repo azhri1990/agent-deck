@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server memory knowledge graph",
+  "count": 8,
+  "items": [
+    {
+      "repo": "0xK3vin/MegaMemory",
+      "stars": 961,
+      "desc": "Persistent project knowledge graph for coding agents. MCP server with semantic search, in-process embeddings, and web explorer.",
+      "url": "https://github.com/0xK3vin/MegaMemory",
+      "updated": "2026-12-26"
+    },
+    {
+      "repo": "HelpCode-ai/anythingmcp",
+      "stars": 895,
+      "desc": "Enterprise Agent Harness & MCP Gateway: connect APIs, databases, file servers and 600+ connectors (SAP, Odoo, Etsy…) to Claude, ChatGPT, Microsoft Copilot and y",
+      "url": "https://github.com/HelpCode-ai/anythingmcp",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "shaneholloman/mcp-knowledge-graph",
+      "stars": 887,
+      "desc": "MCP server enabling persistent memory for Claude through a local knowledge graph - fork focused on local development",
+      "url": "https://github.com/shaneholloman/mcp-knowledge-graph",
+      "updated": "2026-12-10"
+    },
+    {
+      "repo": "GreatScottyMac/context-portal",
+      "stars": 765,
+      "desc": "Context Portal (ConPort): A memory bank MCP server building a project-specific knowledge graph to supercharge AI assistants. Enables powerful Retrieval Augmente",
+      "url": "https://github.com/GreatScottyMac/context-portal",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "CheMiguel23/MemoryMesh",
+      "stars": 358,
+      "desc": "A knowledge graph server that uses the Model Context Protocol (MCP) to provide structured memory persistence for AI models.",
+      "url": "https://github.com/CheMiguel23/MemoryMesh",
+      "updated": "2026-12-15"
+    },
+    {
+      "repo": "win4r/codebase-memory-mcp-pro",
+      "stars": 262,
+      "desc": "Community fork of DeusData/codebase-memory-mcp (MIT) — incremental-reindex CALLS-edge fix + 9 integrated upstream PRs. Pure-C code knowledge-graph MCP server.",
+      "url": "https://github.com/win4r/codebase-memory-mcp-pro",
+      "updated": "2026-12-15"
+    },
+    {
+      "repo": "Eshaan-Nair/ArcRift",
+      "stars": 251,
+      "desc": "Persistent local memory layer for AI. ArcRift uses a extension and a native MCP server to sync context and decisions from your browser chats (Claude, ChatGPT, D",
+      "url": "https://github.com/Eshaan-Nair/ArcRift",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "okooo5km/memory-mcp-server",
+      "stars": 105,
+      "desc": "A Model Context Protocol server that provides knowledge graph management capabilities. ",
+      "url": "https://github.com/okooo5km/memory-mcp-server",
+      "updated": "2026-12-21"
+    }
+  ]
+}

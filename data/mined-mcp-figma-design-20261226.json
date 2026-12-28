@@ -1,0 +1,77 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server figma design",
+  "count": 10,
+  "items": [
+    {
+      "repo": "Manavarya09/design-extract",
+      "stars": 5415,
+      "desc": "Extract any website's complete design system with one command. DTCG tokens, semantic+primitive+composite, MCP server for Claude Code/Cursor/Windsurf, multi-plat",
+      "url": "https://github.com/Manavarya09/design-extract",
+      "updated": "2026-12-26"
+    },
+    {
+      "repo": "mhmzdev/figma-flutter-mcp",
+      "stars": 245,
+      "desc": "An MCP server that provides the coding agents Figma's design token to write Flutter code.",
+      "url": "https://github.com/mhmzdev/figma-flutter-mcp",
+      "updated": "2026-12-03"
+    },
+    {
+      "repo": "jangtrinh/design-os-studio",
+      "stars": 186,
+      "desc": "Native, GPU-accelerated interface design tool built in Rust. Opens and saves .fig files, runs your own coding agent on the open file, ships an MCP server. FREE ",
+      "url": "https://github.com/jangtrinh/design-os-studio",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "southleft/figma-console-mcp-skills",
+      "stars": 104,
+      "desc": "The most powerful Figma Console MCP capabilities, repackaged as Markdown skills for the native Figma MCP server — design tokens, variables, component analysis, ",
+      "url": "https://github.com/southleft/figma-console-mcp-skills",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "Sepantapouya/Kashi",
+      "stars": 85,
+      "desc": "Open-source Persian design system — RTL-first, dark-first, accessible. React, Web Components, CSS, Tailwind, 15,000 icons, Figma kit and an MCP server. دیزاین‌س",
+      "url": "https://github.com/Sepantapouya/Kashi",
+      "updated": "2026-12-26"
+    },
+    {
+      "repo": "AsifKabirAntu/figsor",
+      "stars": 73,
+      "desc": "Figsor is an MCP server that bridges Cursor to Figma, enabling chat-driven design creation and editing - directly on your Figma canvas.",
+      "url": "https://github.com/AsifKabirAntu/figsor",
+      "updated": "2026-06-09"
+    },
+    {
+      "repo": "themesberg/flowbite-mcp",
+      "stars": 42,
+      "desc": "Convert Figma design to code with the official Flowbite MCP server",
+      "url": "https://github.com/themesberg/flowbite-mcp",
+      "updated": "2026-09-12"
+    },
+    {
+      "repo": "panktishah62/MCP-Stack-for-UI-UX-Designers",
+      "stars": 29,
+      "desc": "An end-to-end Model Context Protocol (MCP) solution that streamlines the entire UI/UX design workflow - from gathering inspiration to development handoff. This ",
+      "url": "https://github.com/panktishah62/MCP-Stack-for-UI-UX-Designers",
+      "updated": "2026-12-09"
+    },
+    {
+      "repo": "gojodennis/OpenKombai",
+      "stars": 27,
+      "desc": "OpenKombai - free, open-source, local-first Kombai alternative: AI coding agent + design-to-code canvas (screenshot & Figma to HTML), Ollama/BYOK models, MCP se",
+      "url": "https://github.com/gojodennis/OpenKombai",
+      "updated": "2026-12-20"
+    },
+    {
+      "repo": "PavelDemyanenko/figma-mcp-compact",
+      "stars": 25,
+      "desc": "Give AI coding agents your Figma design in a compact format: ~94% fewer tokens than raw Figma JSON. Figma plugin + Spring AI MCP server.",
+      "url": "https://github.com/PavelDemyanenko/figma-mcp-compact",
+      "updated": "2026-12-26"
+    }
+  ]
+}

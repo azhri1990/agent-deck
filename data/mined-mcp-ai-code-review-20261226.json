@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server ai code review",
+  "count": 8,
+  "items": [
+    {
+      "repo": "Gentleman-Programming/gentle-ai",
+      "stars": 10112,
+      "desc": "Gentle-AI configures the AI coding agents you already use: Claude Code, Cursor, OpenCode, Codex, Pi, and more. Choose persistent memory, Organic-Driven Developm",
+      "url": "https://github.com/Gentleman-Programming/gentle-ai",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "Aletheore/Aletheore",
+      "stars": 766,
+      "desc": "Open-source code intelligence for AI agents and PR review. Scans a repo into evidence-backed context: dependency graph, change impact, vulnerabilities, secrets.",
+      "url": "https://github.com/Aletheore/Aletheore",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "Heyosseus/sloppy",
+      "stars": 244,
+      "desc": "Static analysis for the debt AI agents leave in PHP: 34 rules, Claude Code hooks, git-diff review, a Rector and Pint fix pass, Pest expectations, CI annotations",
+      "url": "https://github.com/Heyosseus/sloppy",
+      "updated": "2026-12-16"
+    },
+    {
+      "repo": "node9-ai/node9-proxy",
+      "stars": 233,
+      "desc": "Access control for AI agents. Set what Claude Code, Codex, Gemini, Cursor and any MCP server are allowed to do, review risky actions before they run, and keep e",
+      "url": "https://github.com/node9-ai/node9-proxy",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "DojoCodingLabs/remotion-superpowers",
+      "stars": 229,
+      "desc": "🎬 Full video production studio for Remotion — for Claude Code, Codex, Gemini CLI & any Agent Skills agent. AI voiceovers, music, stock footage, image/video gene",
+      "url": "https://github.com/DojoCodingLabs/remotion-superpowers",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "Goldziher/ai-rulez",
+      "stars": 186,
+      "desc": "Author, generate, validate and govern AI agent rules, skills, plugins and MCP configuration across 52 coding assistants. Review with verified model evidence, ev",
+      "url": "https://github.com/Goldziher/ai-rulez",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "calebl/ynab-mcp-server",
+      "stars": 177,
+      "desc": "Open-source MCP server for YNAB: a balance forecast with its lowest point, recurring charges found in your history and a year in review, worked out in code. Try",
+      "url": "https://github.com/calebl/ynab-mcp-server",
+      "updated": "2026-12-18"
+    },
+    {
+      "repo": "OpenVulcan/vulcan-code",
+      "stars": 128,
+      "desc": "Open-source AI coding workbench in Rust: desktop app (GUI) + terminal TUI. Multi-session agents, plan and goal modes, built-in terminal and browser, diff review",
+      "url": "https://github.com/OpenVulcan/vulcan-code",
+      "updated": "2026-12-21"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "generated": "2026-12-25",
+  "source": "local-termux-mobile",
+  "tools": [
+    {
+      "name": "termux-api",
+      "present": false
+    },
+    {
+      "name": "termux-services",
+      "present": false
+    },
+    {
+      "name": "openssh",
+      "present": false
+    },
+    {
+      "name": "nodejs-lts",
+      "present": false
+    },
+    {
+      "name": "python",
+      "present": true
+    },
+    {
+      "name": "git",
+      "present": true
+    },
+    {
+      "name": "curl",
+      "present": true
+    },
+    {
+      "name": "jq",
+      "present": true
+    },
+    {
+      "name": "sqlite",
+      "present": false
+    },
+    {
+      "name": "ffmpeg",
+      "present": true
+    },
+    {
+      "name": "sox",
+      "present": true
+    },
+    {
+      "name": "espeak",
+      "present": true
+    },
+    {
+      "name": "termux-tts-speak",
+      "present": true
+    },
+    {
+      "name": "termux-microphone-record",
+      "present": true
+    }
+  ],
+  "termux_bin_count": 84,
+  "termux_bins_sample": [
+    "termux-am",
+    "termux-am-socket",
+    "termux-api-start",
+    "termux-api-stop",
+    "termux-apps-info-app-version-name",
+    "termux-apps-info-app-version-name.bash",
+    "termux-apps-info-app-version-name.sh",
+    "termux-apps-info-env-variable",
+    "termux-apps-info-env-variable.bash",
+    "termux-apps-info-env-variable.sh",
+    "termux-audio-info",
+    "termux-backup",
+    "termux-battery-status",
+    "termux-brightness",
+    "termux-call-log",
+    "termux-camera-info",
+    "termux-camera-photo",
+    "termux-change-repo",
+    "termux-chroot",
+    "termux-clipboard-get",
+    "termux-clipboard-set",
+    "termux-contact-list",
+    "termux-dialog",
+    "termux-download",
+    "termux-exec-ld-preload-lib",
+    "termux-exec-system-linker-exec",
+    "termux-fingerprint",
+    "termux-fix-shebang",
+    "termux-info",
+    "termux-infrared-frequencies",
+    "termux-infrared-transmit",
+    "termux-job-scheduler",
+    "termux-keystore",
+    "termux-location",
+    "termux-media-player",
+    "termux-media-scan",
+    "termux-microphone-record",
+    "termux-nfc",
+    "termux-notification",
+    "termux-notification-channel"
+  ],
+  "dpkg_hits": [
+    "ii  openssh                        10.6p2-1                         aarch64      Secure shell for logging into a remote machine",
+    "ii  openssh-sftp-server            10.6p2-1                         aarch64      OpenSSH SFTP server subsystem",
+    "ii  termux-api                     0.60.1                           aarch64      Termux API commands (install also the Termux:API app)",
+    "ii  termux-services                0.13-1                           all          Service daemon for Termux"
+  ]
+}

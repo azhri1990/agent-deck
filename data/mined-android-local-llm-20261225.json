@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "android local llm app open source",
+  "count": 8,
+  "items": [
+    {
+      "repo": "memex-lab/memex",
+      "stars": 890,
+      "desc": "Open-source, local-first AI journal app for iOS and Android. Capture text, photos, and voice — AI agents organize them into timeline cards a",
+      "url": "https://github.com/memex-lab/memex",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "seira-bot/seira",
+      "stars": 126,
+      "desc": "Your own team of AI agents in one chat app. Run Claude Code, Codex, Gemini, Cursor, Copilot, and 25+ more engines as bots, with approvals. L",
+      "url": "https://github.com/seira-bot/seira",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "judejulius/jarvis",
+      "stars": 75,
+      "desc": "Jarvis is an open-source Android AI voice assistant that controls your apps hands-free using natural language, offline speech recognition, a",
+      "url": "https://github.com/judejulius/jarvis",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "aether-aiagent/aether",
+      "stars": 67,
+      "desc": "Aether — open-source AI agent for Android (Kotlin, Jetpack Compose). Local LLM chat app with bash, file and MCP tools, subagents, offline Al",
+      "url": "https://github.com/aether-aiagent/aether",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "ishangautam7/Talvio",
+      "stars": 66,
+      "desc": "Talk to your computer: dictation into any app, a voice assistant that answers out loud and gets things done, meeting notes, and a phone app ",
+      "url": "https://github.com/ishangautam7/Talvio",
+      "updated": "2026-12-15"
+    },
+    {
+      "repo": "ShintoChakkiath/Silica-Cluster-Decentralized-Mobile-AI",
+      "stars": 15,
+      "desc": "SilicaCluster is an open-source (AGPLv3) application designed to turn Android devices into nodes for a decentralized, local AI infrastructur",
+      "url": "https://github.com/ShintoChakkiath/Silica-Cluster-Decentralized-Mobile-AI",
+      "updated": "2026-12-17"
+    },
+    {
+      "repo": "AnshRajput/dhruva-app",
+      "stars": 3,
+      "desc": "Dhruva AI — your AI, your phone, nobody else's business. Open-source on-device AI for Android & iOS: offline chat, characters, vision, image",
+      "url": "https://github.com/AnshRajput/dhruva-app",
+      "updated": "2026-11-10"
+    },
+    {
+      "repo": "gthgomez/PrismLocal",
+      "stars": 3,
+      "desc": "Open-source Android app for private, on-device GGUF LLM inference via llama.cpp JNI bridge with chat and local RAG.",
+      "url": "https://github.com/gthgomez/PrismLocal",
+      "updated": "2026-11-11"
+    }
+  ]
+}

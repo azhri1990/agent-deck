@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "android device dashboard web adb",
+  "count": 8,
+  "items": [
+    {
+      "repo": "hamdalaa/MaterialX",
+      "stars": 2,
+      "desc": "Control Android on Apple silicon with a native SwiftUI app, a live web dashboard and 92 MCP tools for device testing and automation.",
+      "url": "https://github.com/hamdalaa/MaterialX",
+      "updated": "2026-12-13"
+    },
+    {
+      "repo": "Neverlow512/epifania",
+      "stars": 2,
+      "desc": "Epifania provides a local web interface for Android security testing and runtime analysis. It wraps Frida and ADB functionality into a singl",
+      "url": "https://github.com/Neverlow512/epifania",
+      "updated": "2026-09-03"
+    },
+    {
+      "repo": "noflcl/dashdroid",
+      "stars": 1,
+      "desc": "Web dashboard to manage ADB enabled Android devices",
+      "url": "https://github.com/noflcl/dashdroid",
+      "updated": "2026-04-15"
+    },
+    {
+      "repo": "Jaswanth776/android-device-monitor",
+      "stars": 1,
+      "desc": "Web-based Android device monitoring dashboard using ADB for real-time system analysis and device management.",
+      "url": "https://github.com/Jaswanth776/android-device-monitor",
+      "updated": "2026-07-10"
+    },
+    {
+      "repo": "Rama-X2/andora-ex-wami-ram",
+      "stars": 1,
+      "desc": "🌸LuCI-based Android modem management interface for OpenWrt using ADB integration, featuring SMS access, real-time network monitoring, signal",
+      "url": "https://github.com/Rama-X2/andora-ex-wami-ram",
+      "updated": "2026-02-14"
+    },
+    {
+      "repo": "leonardobernardy/android-mission-control",
+      "stars": 0,
+      "desc": "Web Dashboard & FastAPI controller for remote monitoring and automation of Android devices via ADB",
+      "url": "https://github.com/leonardobernardy/android-mission-control",
+      "updated": "2026-09-20"
+    },
+    {
+      "repo": "ranjeetthorat/adb-tools-suite",
+      "stars": 0,
+      "desc": "A modern, non-root, TypeScript-powered web dashboard and diagnostics suite for Android devices over ADB.",
+      "url": "https://github.com/ranjeetthorat/adb-tools-suite",
+      "updated": "2026-10-02"
+    },
+    {
+      "repo": "ashrafsyhmie/scrpy-hub",
+      "stars": 0,
+      "desc": "Zero-dependency local web dashboard for managing Android devices with scrcpy and OBS",
+      "url": "https://github.com/ashrafsyhmie/scrpy-hub",
+      "updated": "2026-12-22"
+    }
+  ]
+}

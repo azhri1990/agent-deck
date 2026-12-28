@@ -1,0 +1,62 @@
+{
+  "generated": "2026-12-25",
+  "count": 8,
+  "items": [
+    {
+      "repo": "Zfinix/another",
+      "stars": 941,
+      "desc": "Mirror and control Android phones from your Mac, with an MCP server for AI agents and an another CLI. Built with Tauri and Rust.",
+      "url": "https://github.com/Zfinix/another",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "JuanCF/scrcpy-mcp",
+      "stars": 163,
+      "desc": "MCP server for Android device control via ADB and scrcpy — gives AI agents vision and control over Android devices",
+      "url": "https://github.com/JuanCF/scrcpy-mcp",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "az-coder-123/azdroid",
+      "stars": 8,
+      "desc": "🚀 Next-gen Android screen mirroring, desktop control, and Model Context Protocol (MCP) server for macOS & Windows. Built with Flutter Deskto",
+      "url": "https://github.com/az-coder-123/azdroid",
+      "updated": "2026-11-07"
+    },
+    {
+      "repo": "ESeungJun/droidlens",
+      "stars": 7,
+      "desc": "Flipper alternative for Android — inspect any app via adb (mirroring, view hierarchy, screen flow, network), with an MCP server for Claude C",
+      "url": "https://github.com/ESeungJun/droidlens",
+      "updated": "2026-12-02"
+    },
+    {
+      "repo": "V0val0x/AndOnMac",
+      "stars": 6,
+      "desc": "Native macOS SwiftUI, Metal & VideoToolbox app for up to 120 FPS Android mirroring — HEVC/H.264 streaming, QR/Hotspot/BT bypass, Continuity,",
+      "url": "https://github.com/V0val0x/AndOnMac",
+      "updated": "2026-12-08"
+    },
+    {
+      "repo": "EF-Code/android-agent-mcp",
+      "stars": 5,
+      "desc": "Secure MCP server that enables AI agents to observe and control an authorized Android device using ADB, UIAutomator, and optional scrcpy liv",
+      "url": "https://github.com/EF-Code/android-agent-mcp",
+      "updated": "2026-11-25"
+    },
+    {
+      "repo": "JMINN0/ai-background-screen",
+      "stars": 4,
+      "desc": "Android virtual display for AI agents: run any app on a hidden second screen while you keep using your phone. No root, ADB only. MCP server ",
+      "url": "https://github.com/JMINN0/ai-background-screen",
+      "updated": "2026-12-11"
+    },
+    {
+      "repo": "ZevnixAi-Applications/OpenMob",
+      "stars": 4,
+      "desc": "Your phones on your desktop — and in Claude. Open-source Android + iOS device lab: live mirror, tap/type, app-scoped logs, Flutter hot reloa",
+      "url": "https://github.com/ZevnixAi-Applications/OpenMob",
+      "updated": "2026-11-02"
+    }
+  ]
+}

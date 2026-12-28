@@ -1,0 +1,62 @@
+{
+  "generated": "2026-12-25",
+  "count": 8,
+  "items": [
+    {
+      "repo": "0xvibly/whatstrending-api",
+      "stars": 3,
+      "desc": "Free AI models API and trending AI repos API — no auth, no signup. Real-time LLM leaderboard, daily GitHub star velocity, and AI news. OpenA",
+      "url": "https://github.com/0xvibly/whatstrending-api",
+      "updated": "2026-09-18"
+    },
+    {
+      "repo": "vaibhav4046/cogniloop",
+      "stars": 2,
+      "desc": "Cogniloop — the AI tutor that refuses to give you the answer. Active-recall study tool using Feynman-technique Socratic prompts. Free, no si",
+      "url": "https://github.com/vaibhav4046/cogniloop",
+      "updated": "2026-12-05"
+    },
+    {
+      "repo": "MrDwarf7/url-to-md",
+      "stars": 1,
+      "desc": "Any URL → clean markdown for LLMs. Free API, no signup.",
+      "url": "https://github.com/MrDwarf7/url-to-md",
+      "updated": "2026-04-21"
+    },
+    {
+      "repo": "aiplayground3934-byte/freeforagents",
+      "stars": 1,
+      "desc": "Free, zero-auth utility APIs built for humans and AI agents. No keys, no signup.",
+      "url": "https://github.com/aiplayground3934-byte/freeforagents",
+      "updated": "2026-09-18"
+    },
+    {
+      "repo": "replynodes/free-markdown-brand-logo-api",
+      "stars": 1,
+      "desc": "Free Markdown API, Brand API, and Logo API for developers and AI agents — no signup, no API key.",
+      "url": "https://github.com/replynodes/free-markdown-brand-logo-api",
+      "updated": "2026-11-20"
+    },
+    {
+      "repo": "German-glissade758/free-multimodal-proxy",
+      "stars": 1,
+      "desc": "Deploy an OpenAI-compatible proxy for InferencePort's free multimodal API—no signup, no API key, supporting text, image, and video generatio",
+      "url": "https://github.com/German-glissade758/free-multimodal-proxy",
+      "updated": "2026-10-13"
+    },
+    {
+      "repo": "cheneychen2000/ai-station-tools",
+      "stars": 1,
+      "desc": "Free tools for LLM API cost estimation and model comparison, with source-linked pricing data, transparent assumptions, and no signup.",
+      "url": "https://github.com/cheneychen2000/ai-station-tools",
+      "updated": "2026-10-31"
+    },
+    {
+      "repo": "D-L-Narayana/nova-ai-assistant",
+      "stars": 1,
+      "desc": "✦ Nova — a free, no-signup AI chat assistant. Next.js 14, server-side token streaming, expert personas, markdown + code rendering. No API ke",
+      "url": "https://github.com/D-L-Narayana/nova-ai-assistant",
+      "updated": "2026-07-14"
+    }
+  ]
+}

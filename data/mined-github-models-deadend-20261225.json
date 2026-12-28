@@ -1,0 +1,11 @@
+{
+  "generated": "2026-12-25",
+  "finding": "GitHub Models inference endpoint retired/dead-end for new use",
+  "evidence": [
+    "https://peerfinds.com/p/models-github-ai-returns-http-200-ok-to-every-request-dec-2026-github-models-was.md (reports models.github.ai retired 2026-07-30; returns OK/empty stream behavior)",
+    "https://www.promptfoo.dev/docs/providers/github/ (GitHub Models retired on July 30, 2026; migrate)",
+    "https://tensahub.com/en/providers/github (notes endpoint https://models.github.ai/inference - historical/now-retired context)"
+  ],
+  "local_implication": "gh CLI is authenticated (user-owned) but GitHub Models inference is not a reliable free-provider path now; use OmniRoute/Ollama/Pollinations/g4f or user-owned paid provider keys instead.",
+  "action": "Do not configure models.github.ai as a provider; keep gh for repo mining/API."
+}

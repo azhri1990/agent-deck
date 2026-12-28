@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "openrouter free proxy",
+  "count": 8,
+  "items": [
+    {
+      "repo": "trefeon/pi-freeflow",
+      "stars": 168,
+      "desc": "🌊 28 verified free models (plus dynamically discovered Zen and Kilo models, up to 1M context) for Oh My Pi & Pi. Thin by design — model list",
+      "url": "https://github.com/trefeon/pi-freeflow",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "aaravarr/openrouter-proxy",
+      "stars": 77,
+      "desc": "A zero-dependency proxy that unlocks free Xiaomi MiMo on OpenRouter for any client, and fixes SSE streaming issues with the VS Code Claude C",
+      "url": "https://github.com/aaravarr/openrouter-proxy",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "xor0110xor-prog/free-llm-proxy-mixture",
+      "stars": 55,
+      "desc": "Multi-account proxy for Gemini, Qwen, iFlow and OpenRouter with intelligent response merging for quality or speed",
+      "url": "https://github.com/xor0110xor-prog/free-llm-proxy-mixture",
+      "updated": "2026-12-13"
+    },
+    {
+      "repo": "kaiser-data/free-llm-proxy-router",
+      "stars": 49,
+      "desc": "One small Go binary that turns every free LLM tier (Groq, Gemini, OpenRouter, Cerebras, NVIDIA…) into a single OpenAI-compatible endpoint wi",
+      "url": "https://github.com/kaiser-data/free-llm-proxy-router",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "shashankpandya/claude-code-freellmapi",
+      "stars": 46,
+      "desc": "Run Claude Code on free LLMs via LiteLLM + FreeLLMAPI. Setup guides for Windows/macOS/Linux, doctor script, model routing, troubleshooting",
+      "url": "https://github.com/shashankpandya/claude-code-freellmapi",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "sepehrbayat/SEPCC",
+      "stars": 44,
+      "desc": "SEPCC — A Claude Code proxy with context that survives. Route Claude Code through 17+ providers, resume sessions across restarts, and never ",
+      "url": "https://github.com/sepehrbayat/SEPCC",
+      "updated": "2026-11-28"
+    },
+    {
+      "repo": "xrip/ollama-api-proxy",
+      "stars": 40,
+      "desc": "NPX/Docker package that creates Ollama API server and forward requests to Gemni/OpenAI/Deepseek/Kimi K2. Mainly purpose to use Free tier API",
+      "url": "https://github.com/xrip/ollama-api-proxy",
+      "updated": "2026-08-17"
+    },
+    {
+      "repo": "vahapogut/free-antigravity-cli",
+      "stars": 32,
+      "desc": "Wrap the official Antigravity CLI (agy) with OpenAI, Anthropic, Ollama, OpenRouter and any OpenAI ompatible provider support.",
+      "url": "https://github.com/vahapogut/free-antigravity-cli",
+      "updated": "2026-12-22"
+    }
+  ]
+}

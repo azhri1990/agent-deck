@@ -1,0 +1,21 @@
+{
+  "generated": "2026-12-25",
+  "query": "cli ai coding agent free provider open source",
+  "count": 2,
+  "items": [
+    {
+      "repo": "K-Arthur/opencode-harness",
+      "stars": 16,
+      "desc": "OpenCode — an open-source, community-built VS Code client for the opencode CLI agent. Multi-tab AI chat, side-by-side diffs, checkpoints, co",
+      "url": "https://github.com/K-Arthur/opencode-harness",
+      "updated": "2026-10-25"
+    },
+    {
+      "repo": "eurafaeldecarvalho/turno",
+      "stars": 2,
+      "desc": "Schedule and run AI coding agents unattended on a cron schedule — the Claude Code CLI on your subscription or local Ollama models. Free, ope",
+      "url": "https://github.com/eurafaeldecarvalho/turno",
+      "updated": "2026-10-30"
+    }
+  ]
+}

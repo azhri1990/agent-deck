@@ -1,0 +1,1055 @@
+{
+  "codeberg": [],
+  "crates": [
+    {
+      "name": "rmcp",
+      "downloads": 71197241,
+      "desc": "Rust SDK for Model Context Protocol",
+      "url": "https://crates.io/crates/rmcp",
+      "updated": "2026-12-22"
+    },
+    {
+      "name": "rmcp-macros",
+      "downloads": 48892951,
+      "desc": "Rust SDK for Model Context Protocol macros library",
+      "url": "https://crates.io/crates/rmcp-macros",
+      "updated": "2026-12-22"
+    },
+    {
+      "name": "polars",
+      "downloads": 19333115,
+      "desc": "DataFrame library based on Apache Arrow",
+      "url": "https://crates.io/crates/polars",
+      "updated": "2026-08-06"
+    },
+    {
+      "name": "russh",
+      "downloads": 14771553,
+      "desc": "A client and server SSH library.",
+      "url": "https://crates.io/crates/russh",
+      "updated": "2026-12-22"
+    },
+    {
+      "name": "agent-client-protocol",
+      "downloads": 8218513,
+      "desc": "Core protocol types and traits for the Agent Client Protocol",
+      "url": "https://crates.io/crates/agent-client-protocol",
+      "updated": "2026-12-22"
+    },
+    {
+      "name": "rig-core",
+      "downloads": 5823605,
+      "desc": "An opinionated library for building LLM powered applications.",
+      "url": "https://crates.io/crates/rig-core",
+      "updated": "2026-12-21"
+    },
+    {
+      "name": "pdf_oxide",
+      "downloads": 2212312,
+      "desc": "The fastest Rust PDF library — median 0.8 ms per document and 5× faster than the industry leaders on 3,830 conformance and regression PDFs, ",
+      "url": "https://crates.io/crates/pdf_oxide",
+      "updated": "2026-12-24"
+    },
+    {
+      "name": "spider",
+      "downloads": 2156425,
+      "desc": "A web crawler and scraper in Rust. The engine behind Spider Cloud.",
+      "url": "https://crates.io/crates/spider",
+      "updated": "2026-12-13"
+    },
+    {
+      "name": "smg-mcp",
+      "downloads": 2069882,
+      "desc": "Model Context Protocol (MCP) client implementation",
+      "url": "https://crates.io/crates/smg-mcp",
+      "updated": "2026-12-24"
+    },
+    {
+      "name": "usearch",
+      "downloads": 2050850,
+      "desc": "Smaller & Faster Single-File Vector Search Engine from Unum",
+      "url": "https://crates.io/crates/usearch",
+      "updated": "2026-10-31"
+    },
+    {
+      "name": "hotpath",
+      "downloads": 2031181,
+      "desc": "One profiler for CPU, time, memory, SQL, and async code - quickly find and debug performance bottlenecks.",
+      "url": "https://crates.io/crates/hotpath",
+      "updated": "2026-12-10"
+    },
+    {
+      "name": "hotpath-macros",
+      "downloads": 2029083,
+      "desc": "One profiler for CPU, time, memory, SQL, and async code - quickly find and debug performance bottlenecks. Proc macros crate.",
+      "url": "https://crates.io/crates/hotpath-macros",
+      "updated": "2026-12-10"
+    },
+    {
+      "name": "umya-spreadsheet",
+      "downloads": 1920851,
+      "desc": "umya-spreadsheet is a library written in pure Rust to read and write xlsx file.",
+      "url": "https://crates.io/crates/umya-spreadsheet",
+      "updated": "2026-10-26"
+    },
+    {
+      "name": "office_oxide",
+      "downloads": 1892764,
+      "desc": "The fastest Office document processing library — DOCX, XLSX, PPTX, DOC, XLS, PPT",
+      "url": "https://crates.io/crates/office_oxide",
+      "updated": "2026-11-11"
+    },
+    {
+      "name": "rig-agent",
+      "downloads": 1331924,
+      "desc": "Rig's classic agent runtime.",
+      "url": "https://crates.io/crates/rig-agent",
+      "updated": "2026-12-21"
+    },
+    {
+      "name": "i-slint-backend-testing",
+      "downloads": 1328062,
+      "desc": "Testing backend for Slint",
+      "url": "https://crates.io/crates/i-slint-backend-testing",
+      "updated": "2026-11-24"
+    },
+    {
+      "name": "rust-mcp-schema",
+      "downloads": 1280776,
+      "desc": "Type-safe implementation of the Model Context Protocol in Rust, designed to reduce errors and accelerate development with powerful utilities",
+      "url": "https://crates.io/crates/rust-mcp-schema",
+      "updated": "2026-12-22"
+    },
+    {
+      "name": "sherpa-onnx",
+      "downloads": 1253149,
+      "desc": "Safe Rust wrapper for sherpa-onnx speech recognition toolkit",
+      "url": "https://crates.io/crates/sherpa-onnx",
+      "updated": "2026-12-09"
+    },
+    {
+      "name": "sherpa-onnx-sys",
+      "downloads": 1175126,
+      "desc": "Raw FFI bindings to the sherpa-onnx C API",
+      "url": "https://crates.io/crates/sherpa-onnx-sys",
+      "updated": "2026-12-09"
+    },
+    {
+      "name": "evmole",
+      "downloads": 756586,
+      "desc": "Analyzes deployed EVM bytecode: extracts function selectors and CBOR metadata; infers argument types, state mutability, storage layouts, con",
+      "url": "https://crates.io/crates/evmole",
+      "updated": "2026-12-14"
+    },
+    {
+      "name": "jiter",
+      "downloads": 29334660,
+      "desc": "Fast Iterable JSON parser",
+      "url": "https://crates.io/crates/jiter",
+      "updated": "2026-12-17"
+    },
+    {
+      "name": "libsais-rs",
+      "downloads": 3286824,
+      "desc": "Rust translation of libsais for suffix array construction and related transforms",
+      "url": "https://crates.io/crates/libsais-rs",
+      "updated": "2026-11-18"
+    },
+    {
+      "name": "burn",
+      "downloads": 3011339,
+      "desc": "Flexible and Comprehensive Deep Learning Framework in Rust",
+      "url": "https://crates.io/crates/burn",
+      "updated": "2026-12-21"
+    },
+    {
+      "name": "llm-tokenizer",
+      "downloads": 2561233,
+      "desc": "LLM tokenizer library with caching and chat template support",
+      "url": "https://crates.io/crates/llm-tokenizer",
+      "updated": "2026-12-24"
+    },
+    {
+      "name": "anydoc",
+      "downloads": 2487449,
+      "desc": "Convert documents (doc, docx, odt, rtf, epub, pdf, presentations, spreadsheets, csv) to GitHub-Flavored Markdown",
+      "url": "https://crates.io/crates/anydoc",
+      "updated": "2026-11-18"
+    },
+    {
+      "name": "burn-candle",
+      "downloads": 2358020,
+      "desc": "[Deprecated] Candle backend for the Burn framework - use burn-cubecl, burn-ndarray, or burn-tch instead",
+      "url": "https://crates.io/crates/burn-candle",
+      "updated": "2026-08-10"
+    },
+    {
+      "name": "dynamo-protocols",
+      "downloads": 2207235,
+      "desc": "Protocol types for OpenAI-compatible inference APIs with inference-serving extensions.",
+      "url": "https://crates.io/crates/dynamo-protocols",
+      "updated": "2026-12-09"
+    },
+    {
+      "name": "spider_cli",
+      "downloads": 1817901,
+      "desc": "The fastest web crawler CLI written in Rust.",
+      "url": "https://crates.io/crates/spider_cli",
+      "updated": "2026-12-13"
+    },
+    {
+      "name": "databento",
+      "downloads": 1489901,
+      "desc": "Official Databento client library",
+      "url": "https://crates.io/crates/databento",
+      "updated": "2026-12-22"
+    },
+    {
+      "name": "google-cloud-aiplatform-v1",
+      "downloads": 1015354,
+      "desc": "Google Cloud Client Libraries for Rust - Vertex AI API",
+      "url": "https://crates.io/crates/google-cloud-aiplatform-v1",
+      "updated": "2026-12-15"
+    },
+    {
+      "name": "pctx_code_mode",
+      "downloads": 468932,
+      "desc": "TypeScript code execution engine for AI agents with tool schemas, sandboxed Deno runtime, and Rust callbacks",
+      "url": "https://crates.io/crates/pctx_code_mode",
+      "updated": "2026-11-02"
+    },
+    {
+      "name": "tree-sitter-language-pack",
+      "downloads": 437193,
+      "desc": "Core library for tree-sitter language pack - provides compiled parsers for 426 languages",
+      "url": "https://crates.io/crates/tree-sitter-language-pack",
+      "updated": "2026-12-12"
+    },
+    {
+      "name": "regress",
+      "downloads": 63397280,
+      "desc": "A regular expression engine targeting EcmaScript syntax",
+      "url": "https://crates.io/crates/regress",
+      "updated": "2026-08-23"
+    },
+    {
+      "name": "minijinja",
+      "downloads": 57383141,
+      "desc": "a powerful template engine for Rust with minimal dependencies",
+      "url": "https://crates.io/crates/minijinja",
+      "updated": "2026-11-07"
+    },
+    {
+      "name": "ort",
+      "downloads": 32970087,
+      "desc": "A safe Rust wrapper for ONNX Runtime 1.31 - Optimize and accelerate machine learning inference & training",
+      "url": "https://crates.io/crates/ort",
+      "updated": "2026-10-19"
+    },
+    {
+      "name": "html2text",
+      "downloads": 8333506,
+      "desc": "Render HTML as plain text.",
+      "url": "https://crates.io/crates/html2text",
+      "updated": "2026-10-18"
+    },
+    {
+      "name": "spinners",
+      "downloads": 8131647,
+      "desc": "🛎 60+ Elegant terminal spinners for Rust",
+      "url": "https://crates.io/crates/spinners",
+      "updated": "2026-11-19"
+    },
+    {
+      "name": "fastembed",
+      "downloads": 7732540,
+      "desc": "Library for generating vector embeddings, reranking locally.",
+      "url": "https://crates.io/crates/fastembed",
+      "updated": "2026-12-25"
+    },
+    {
+      "name": "rust-i18n-support",
+      "downloads": 7088827,
+      "desc": "Support for rust-i18n crate.",
+      "url": "https://crates.io/crates/rust-i18n-support",
+      "updated": "2026-09-29"
+    },
+    {
+      "name": "rust-i18n",
+      "downloads": 7043672,
+      "desc": "Rust I18n is use Rust codegen for load YAML file storage translations on compile time, and give you a t! macro for simply get translation te",
+      "url": "https://crates.io/crates/rust-i18n",
+      "updated": "2026-09-29"
+    },
+    {
+      "name": "rust-i18n-macro",
+      "downloads": 7006618,
+      "desc": "Macro for rust-i18n crate.",
+      "url": "https://crates.io/crates/rust-i18n-macro",
+      "updated": "2026-09-29"
+    },
+    {
+      "name": "dial9",
+      "downloads": 3480907,
+      "desc": "Low-overhead async runtime telemetry: event recording, Tokio integration, CPU/memory profiling, and a trace viewer CLI",
+      "url": "https://crates.io/crates/dial9",
+      "updated": "2026-12-22"
+    },
+    {
+      "name": "aristo-macros",
+      "downloads": 3435793,
+      "desc": "Aristo SDK proc-macros: #[aristo::intent], #[aristo::assume].",
+      "url": "https://crates.io/crates/aristo-macros",
+      "updated": "2026-10-20"
+    },
+    {
+      "name": "aristo",
+      "downloads": 3435116,
+      "desc": "Aristo SDK — annotation macros and verification (meta-crate).",
+      "url": "https://crates.io/crates/aristo",
+      "updated": "2026-10-20"
+    },
+    {
+      "name": "google-cloud-spanner",
+      "downloads": 2158489,
+      "desc": "Google Cloud Client Libraries for Rust - Spanner",
+      "url": "https://crates.io/crates/google-cloud-spanner",
+      "updated": "2026-12-15"
+    },
+    {
+      "name": "genai",
+      "downloads": 841838,
+      "desc": "Multi-AI Providers Library for Rust. (OpenAI, Gemini, Anthropic, DeepSeek, Ollama, OMLX, AWS Bedrock, Vertex, Xai, Groq, Kimi, GLM and many ",
+      "url": "https://crates.io/crates/genai",
+      "updated": "2026-12-11"
+    },
+    {
+      "name": "tuirealm",
+      "downloads": 288843,
+      "desc": "A tui-rs framework to build tui interfaces, inspired by React and Elm.",
+      "url": "https://crates.io/crates/tuirealm",
+      "updated": "2026-05-02"
+    },
+    {
+      "name": "atuin",
+      "downloads": 142804,
+      "desc": "atuin - magical shell history",
+      "url": "https://crates.io/crates/atuin",
+      "updated": "2026-12-18"
+    },
+    {
+      "name": "cortexkit-role-llm-runner",
+      "downloads": 128273,
+      "desc": "Wire contract of the CortexKit llm-runner/v1 role: role.describe, transcript reads, run results, subscriptions, owner sends and the session ",
+      "url": "https://crates.io/crates/cortexkit-role-llm-runner",
+      "updated": "2026-12-25"
+    },
+    {
+      "name": "atuin-common",
+      "downloads": 126330,
+      "desc": "common library for atuin",
+      "url": "https://crates.io/crates/atuin-common",
+      "updated": "2026-12-18"
+    },
+    {
+      "name": "atuin-client",
+      "downloads": 118873,
+      "desc": "client library for atuin",
+      "url": "https://crates.io/crates/atuin-client",
+      "updated": "2026-12-18"
+    },
+    {
+      "name": "railwayapp",
+      "downloads": 103968,
+      "desc": "Interact with Railway via CLI",
+      "url": "https://crates.io/crates/railwayapp",
+      "updated": "2026-12-19"
+    },
+    {
+      "name": "adk-model",
+      "downloads": 98221,
+      "desc": "LLM model integrations for Rust Agent Development Kit (ADK-Rust) (Gemini, OpenAI, Claude, DeepSeek, etc.)",
+      "url": "https://crates.io/crates/adk-model",
+      "updated": "2026-12-23"
+    },
+    {
+      "name": "crawlberg",
+      "downloads": 97135,
+      "desc": "High-performance web crawling engine",
+      "url": "https://crates.io/crates/crawlberg",
+      "updated": "2026-12-14"
+    },
+    {
+      "name": "atuin-server",
+      "downloads": 93533,
+      "desc": "server library for atuin",
+      "url": "https://crates.io/crates/atuin-server",
+      "updated": "2026-12-18"
+    },
+    {
+      "name": "cortexkit-agent-identity",
+      "downloads": 93461,
+      "desc": "Serde-only agent identity, session, fleet and context reads for the agent registry",
+      "url": "https://crates.io/crates/cortexkit-agent-identity",
+      "updated": "2026-12-16"
+    },
+    {
+      "name": "synchttp",
+      "downloads": 88995,
+      "desc": "A single threaded sync HTTP/1 server.",
+      "url": "https://crates.io/crates/synchttp",
+      "updated": "2026-12-08"
+    }
+  ],
+  "pypi": [],
+  "dockerhub": [
+    {
+      "name": "mongodb/mongodb-mcp-server",
+      "namespace": "",
+      "desc": "The Official MongoDB MCP Server.",
+      "stars": 4,
+      "pulls": 916154,
+      "url": "https://hub.docker.com/r//mongodb/mongodb-mcp-server"
+    },
+    {
+      "name": "hashicorp/vault-mcp-server",
+      "namespace": "",
+      "desc": "Vault MCP Server",
+      "stars": 0,
+      "pulls": 216413,
+      "url": "https://hub.docker.com/r//hashicorp/vault-mcp-server"
+    },
+    {
+      "name": "hashicorp/terraform-mcp-server",
+      "namespace": "",
+      "desc": "Automatic build of Terraform MCP Server based on the current release.",
+      "stars": 11,
+      "pulls": 2059921,
+      "url": "https://hub.docker.com/r//hashicorp/terraform-mcp-server"
+    },
+    {
+      "name": "mcp/playwright",
+      "namespace": "",
+      "desc": "Playwright MCP server",
+      "stars": 40,
+      "pulls": 3375000,
+      "url": "https://hub.docker.com/r//mcp/playwright"
+    },
+    {
+      "name": "penpotapp/mcp",
+      "namespace": "",
+      "desc": "mcp server",
+      "stars": 0,
+      "pulls": 1134230,
+      "url": "https://hub.docker.com/r//penpotapp/mcp"
+    },
+    {
+      "name": "acuvity/mcp-server-github",
+      "namespace": "",
+      "desc": "GitHub's official MCP Server",
+      "stars": 3,
+      "pulls": 37853,
+      "url": "https://hub.docker.com/r//acuvity/mcp-server-github"
+    },
+    {
+      "name": "zabbix/zabbix-mcp-server",
+      "namespace": "",
+      "desc": "Zabbix MCP server bridges MCP and the Zabbix API, enabling AI agents to manage incidents.",
+      "stars": 1,
+      "pulls": 154840,
+      "url": "https://hub.docker.com/r//zabbix/zabbix-mcp-server"
+    },
+    {
+      "name": "acuvity/mcp-server-coda",
+      "namespace": "",
+      "desc": "MCP server for Coda.",
+      "stars": 0,
+      "pulls": 29415,
+      "url": "https://hub.docker.com/r//acuvity/mcp-server-coda"
+    },
+    {
+      "name": "mcp/grafana",
+      "namespace": "",
+      "desc": "MCP server for Grafana",
+      "stars": 23,
+      "pulls": 1349696,
+      "url": "https://hub.docker.com/r//mcp/grafana"
+    },
+    {
+      "name": "acuvity/mcp-server-filesystem",
+      "namespace": "",
+      "desc": "MCP server for filesystem access",
+      "stars": 3,
+      "pulls": 32187,
+      "url": "https://hub.docker.com/r//acuvity/mcp-server-filesystem"
+    },
+    {
+      "name": "mcp/vectra-ai-rux-mcp-server",
+      "namespace": "",
+      "desc": "Vectra AI MCP Server - An MCP server that connects AI assistants & agents to the Vectra AI secu...",
+      "stars": 0,
+      "pulls": 13062,
+      "url": "https://hub.docker.com/r//mcp/vectra-ai-rux-mcp-server"
+    },
+    {
+      "name": "acuvity/mcp-server-slack",
+      "namespace": "",
+      "desc": "MCP server for interacting with Slack",
+      "stars": 4,
+      "pulls": 24260,
+      "url": "https://hub.docker.com/r//acuvity/mcp-server-slack"
+    },
+    {
+      "name": "serversideup/php",
+      "namespace": "",
+      "desc": "Production-ready PHP Docker images optimized for Laravel and WordPress.",
+      "stars": 70,
+      "pulls": 8877177,
+      "url": "https://hub.docker.com/r//serversideup/php"
+    },
+    {
+      "name": "octopusdeploy/mcp-server",
+      "namespace": "",
+      "desc": "Official Octopus Deploy MCP Server",
+      "stars": 0,
+      "pulls": 17112,
+      "url": "https://hub.docker.com/r//octopusdeploy/mcp-server"
+    },
+    {
+      "name": "hashicorp/vault-radar-mcp-server",
+      "namespace": "",
+      "desc": "Vault Radar MCP Server",
+      "stars": 0,
+      "pulls": 18259,
+      "url": "https://hub.docker.com/r//hashicorp/vault-radar-mcp-server"
+    },
+    {
+      "name": "acuvity/mcp-server-memory",
+      "namespace": "",
+      "desc": "MCP server for enabling memory for Claude through a knowledge graph",
+      "stars": 2,
+      "pulls": 50961,
+      "url": "https://hub.docker.com/r//acuvity/mcp-server-memory"
+    },
+    {
+      "name": "acuvity/mcp-server-risken",
+      "namespace": "",
+      "desc": "RISKEN's official MCP Server",
+      "stars": 0,
+      "pulls": 14260,
+      "url": "https://hub.docker.com/r//acuvity/mcp-server-risken"
+    },
+    {
+      "name": "mcp/clickhouse",
+      "namespace": "",
+      "desc": "Official ClickHouse MCP Server",
+      "stars": 3,
+      "pulls": 421469,
+      "url": "https://hub.docker.com/r//mcp/clickhouse"
+    },
+    {
+      "name": "acuvity/mcp-server-bugsnag",
+      "namespace": "",
+      "desc": "An MCP server for interacting with Bugsnag.",
+      "stars": 1,
+      "pulls": 22394,
+      "url": "https://hub.docker.com/r//acuvity/mcp-server-bugsnag"
+    },
+    {
+      "name": "acuvity/mcp-server-gitlab",
+      "namespace": "",
+      "desc": "MCP server for using the GitLab API",
+      "stars": 3,
+      "pulls": 24640,
+      "url": "https://hub.docker.com/r//acuvity/mcp-server-gitlab"
+    },
+    {
+      "name": "gatewaydio/gatewayd",
+      "namespace": "",
+      "desc": "GatewayD: like API gateways, but for databases",
+      "stars": 2,
+      "pulls": 25513,
+      "url": "https://hub.docker.com/r//gatewaydio/gatewayd"
+    },
+    {
+      "name": "kong/kong-gateway",
+      "namespace": "",
+      "desc": "Kong Gateway Enterprise - The world’s most popular API gateway.",
+      "stars": 67,
+      "pulls": 929221644,
+      "url": "https://hub.docker.com/r//kong/kong-gateway"
+    },
+    {
+      "name": "express-gateway",
+      "namespace": "",
+      "desc": "DEPRECATED; The Official Docker Image of Express Gateway, an API Gateway for APIs and Microservices",
+      "stars": 77,
+      "pulls": 2546367,
+      "url": "https://hub.docker.com/r//express-gateway"
+    },
+    {
+      "name": "lintoai/llm-gateway",
+      "namespace": "",
+      "desc": "",
+      "stars": 0,
+      "pulls": 68359,
+      "url": "https://hub.docker.com/r//lintoai/llm-gateway"
+    },
+    {
+      "name": "kong/kong-gateway-dev",
+      "namespace": "",
+      "desc": "Kong Gateway nightly Builds",
+      "stars": 3,
+      "pulls": 16650523,
+      "url": "https://hub.docker.com/r//kong/kong-gateway-dev"
+    },
+    {
+      "name": "lintoai/llm-gateway-frontend",
+      "namespace": "",
+      "desc": "",
+      "stars": 0,
+      "pulls": 47918,
+      "url": "https://hub.docker.com/r//lintoai/llm-gateway-frontend"
+    },
+    {
+      "name": "zabbix/zabbix-java-gateway",
+      "namespace": "",
+      "desc": "Zabbix Java Gateway",
+      "stars": 38,
+      "pulls": 5711642,
+      "url": "https://hub.docker.com/r//zabbix/zabbix-java-gateway"
+    },
+    {
+      "name": "kong/kong-ai-gateway-dev",
+      "namespace": "",
+      "desc": "Kong AI Gateway nightly Builds",
+      "stars": 0,
+      "pulls": 3787769,
+      "url": "https://hub.docker.com/r//kong/kong-ai-gateway-dev"
+    },
+    {
+      "name": "kaazing-gateway",
+      "namespace": "",
+      "desc": "DEPRECATED; lacking active maintainer",
+      "stars": 65,
+      "pulls": 3362203,
+      "url": "https://hub.docker.com/r//kaazing-gateway"
+    },
+    {
+      "name": "docker/mcp-gateway",
+      "namespace": "",
+      "desc": "MCP Gateway for Agents",
+      "stars": 5,
+      "pulls": 1371998,
+      "url": "https://hub.docker.com/r//docker/mcp-gateway"
+    },
+    {
+      "name": "opennix/getprufai-llm-gateway",
+      "namespace": "",
+      "desc": "",
+      "stars": 0,
+      "pulls": 9184,
+      "url": "https://hub.docker.com/r//opennix/getprufai-llm-gateway"
+    },
+    {
+      "name": "kong/kong-ai-gateway",
+      "namespace": "",
+      "desc": "Kong AI Gateway Enterprise - The world’s most popular AI gateway",
+      "stars": 0,
+      "pulls": 185456,
+      "url": "https://hub.docker.com/r//kong/kong-ai-gateway"
+    },
+    {
+      "name": "envoyproxy/gateway-crds-helm",
+      "namespace": "",
+      "desc": "CRDs for Envoy Gateway",
+      "stars": 0,
+      "pulls": 11176216,
+      "url": "https://hub.docker.com/r//envoyproxy/gateway-crds-helm"
+    },
+    {
+      "name": "kong/gateway-operator",
+      "namespace": "",
+      "desc": "Docker Hub repo for https://github.com/Kong/gateway-operator",
+      "stars": 2,
+      "pulls": 469812,
+      "url": "https://hub.docker.com/r//kong/gateway-operator"
+    },
+    {
+      "name": "pingidentity/pingone-ldap-gateway",
+      "namespace": "",
+      "desc": "",
+      "stars": 0,
+      "pulls": 5993675,
+      "url": "https://hub.docker.com/r//pingidentity/pingone-ldap-gateway"
+    },
+    {
+      "name": "kasmweb/rdp-gateway",
+      "namespace": "",
+      "desc": "",
+      "stars": 0,
+      "pulls": 1703291,
+      "url": "https://hub.docker.com/r//kasmweb/rdp-gateway"
+    },
+    {
+      "name": "kong/kong-event-gateway-dev",
+      "namespace": "",
+      "desc": "KEG The Kong Event Gateway dev repository. These images are not to be used in production.",
+      "stars": 0,
+      "pulls": 526637,
+      "url": "https://hub.docker.com/r//kong/kong-event-gateway-dev"
+    },
+    {
+      "name": "envoyproxy/gateway",
+      "namespace": "",
+      "desc": "",
+      "stars": 11,
+      "pulls": 84505245,
+      "url": "https://hub.docker.com/r//envoyproxy/gateway"
+    },
+    {
+      "name": "kasmweb/rdp-https-gateway",
+      "namespace": "",
+      "desc": "",
+      "stars": 1,
+      "pulls": 1675696,
+      "url": "https://hub.docker.com/r//kasmweb/rdp-https-gateway"
+    },
+    {
+      "name": "envoyproxy/gateway-helm",
+      "namespace": "",
+      "desc": "",
+      "stars": 4,
+      "pulls": 78862366,
+      "url": "https://hub.docker.com/r//envoyproxy/gateway-helm"
+    },
+    {
+      "name": "agentcatalog/pirate",
+      "namespace": "",
+      "desc": "An agent that talks like a pirate",
+      "stars": 0,
+      "pulls": 51145,
+      "url": "https://hub.docker.com/r//agentcatalog/pirate"
+    },
+    {
+      "name": "datadog/agent",
+      "namespace": "",
+      "desc": "Docker container for the new Datadog Agent",
+      "stars": 175,
+      "pulls": 11338513053,
+      "url": "https://hub.docker.com/r//datadog/agent"
+    },
+    {
+      "name": "airbyte/source-free-agent-connector",
+      "namespace": "",
+      "desc": "",
+      "stars": 0,
+      "pulls": 35845,
+      "url": "https://hub.docker.com/r//airbyte/source-free-agent-connector"
+    },
+    {
+      "name": "amazon/cloudwatch-agent",
+      "namespace": "",
+      "desc": "Amazon CloudWatch Agent",
+      "stars": 38,
+      "pulls": 2186730376,
+      "url": "https://hub.docker.com/r//amazon/cloudwatch-agent"
+    },
+    {
+      "name": "amazon/amazon-ecs-agent",
+      "namespace": "",
+      "desc": "Amazon Elastic Container Service Agent",
+      "stars": 109,
+      "pulls": 1274476069,
+      "url": "https://hub.docker.com/r//amazon/amazon-ecs-agent"
+    },
+    {
+      "name": "rancher/fleet-agent",
+      "namespace": "",
+      "desc": "Rancher Fleet Agent",
+      "stars": 7,
+      "pulls": 297464992,
+      "url": "https://hub.docker.com/r//rancher/fleet-agent"
+    },
+    {
+      "name": "hashicorp/tfc-agent",
+      "namespace": "",
+      "desc": "Terraform Cloud Agent",
+      "stars": 15,
+      "pulls": 182141227,
+      "url": "https://hub.docker.com/r//hashicorp/tfc-agent"
+    },
+    {
+      "name": "acuvity/apex-agent",
+      "namespace": "",
+      "desc": "APEX agent runs the proxy and routes all AI traffic through the Acuvity APEX proxy.",
+      "stars": 0,
+      "pulls": 1081354,
+      "url": "https://hub.docker.com/r//acuvity/apex-agent"
+    },
+    {
+      "name": "agentcatalog/review-pr",
+      "namespace": "",
+      "desc": "Docker Agent-powered PR review team. Analyzes code changes, posts reviews, and learns from feedback.",
+      "stars": 2,
+      "pulls": 7140,
+      "url": "https://hub.docker.com/r//agentcatalog/review-pr"
+    },
+    {
+      "name": "agentcatalog/github-action-jest-flaky-test-analyzer",
+      "namespace": "",
+      "desc": "Identifies and diagnoses flaky Jest tests with actionable fixes and coverage recommendations",
+      "stars": 0,
+      "pulls": 9189,
+      "url": "https://hub.docker.com/r//agentcatalog/github-action-jest-flaky-test-analyzer"
+    },
+    {
+      "name": "agentcatalog/github-action-security-scanner",
+      "namespace": "",
+      "desc": "Scans code changes for security vulnerabilities, secrets, and compliance issues",
+      "stars": 0,
+      "pulls": 9008,
+      "url": "https://hub.docker.com/r//agentcatalog/github-action-security-scanner"
+    },
+    {
+      "name": "agentcatalog/github-action-release-notes",
+      "namespace": "",
+      "desc": "Automatically generates release notes from commits, PRs, and changelogs",
+      "stars": 0,
+      "pulls": 8512,
+      "url": "https://hub.docker.com/r//agentcatalog/github-action-release-notes"
+    },
+    {
+      "name": "agentcatalog/github-action-pr-description-generator",
+      "namespace": "",
+      "desc": "Automatically generates comprehensive PR descriptions from commits and code changes",
+      "stars": 0,
+      "pulls": 9038,
+      "url": "https://hub.docker.com/r//agentcatalog/github-action-pr-description-generator"
+    },
+    {
+      "name": "agentcatalog/github-action-playwright-flaky-test-analyzer",
+      "namespace": "",
+      "desc": "Identifies and diagnoses flaky Playwright E2E tests with browser-specific insights",
+      "stars": 0,
+      "pulls": 9333,
+      "url": "https://hub.docker.com/r//agentcatalog/github-action-playwright-flaky-test-analyzer"
+    },
+    {
+      "name": "portainer/agent",
+      "namespace": "",
+      "desc": "Connect your Kubernetes, Docker and Podman environments to Portainer.",
+      "stars": 297,
+      "pulls": 1653173430,
+      "url": "https://hub.docker.com/r//portainer/agent"
+    },
+    {
+      "name": "agentcatalog/secrets-manager",
+      "namespace": "",
+      "desc": "Specialized in secure credential storage, rotation, and access control",
+      "stars": 0,
+      "pulls": 5514,
+      "url": "https://hub.docker.com/r//agentcatalog/secrets-manager"
+    },
+    {
+      "name": "datadog/agent-dev",
+      "namespace": "",
+      "desc": "Development builds for the Datadog Agent",
+      "stars": 4,
+      "pulls": 43162963,
+      "url": "https://hub.docker.com/r//datadog/agent-dev"
+    },
+    {
+      "name": "agentcatalog/microservices-architect",
+      "namespace": "",
+      "desc": "Specialized in distributed systems design, service decomposition, and inter-service communication",
+      "stars": 0,
+      "pulls": 5340,
+      "url": "https://hub.docker.com/r//agentcatalog/microservices-architect"
+    },
+    {
+      "name": "agentcatalog/unit-test-coach",
+      "namespace": "",
+      "desc": "Specialized in test-driven development, unit test best practices, and testing patterns",
+      "stars": 0,
+      "pulls": 5562,
+      "url": "https://hub.docker.com/r//agentcatalog/unit-test-coach"
+    },
+    {
+      "name": "agentcatalog/code-security",
+      "namespace": "",
+      "desc": "Specialized in sast, dependency scanning, and secure coding practices",
+      "stars": 0,
+      "pulls": 5021,
+      "url": "https://hub.docker.com/r//agentcatalog/code-security"
+    },
+    {
+      "name": "sbx/opencode",
+      "namespace": "",
+      "desc": "OpenCode coding agent on Docker Hardened Images for Docker Sandboxes",
+      "stars": 5,
+      "pulls": 410453,
+      "url": "https://hub.docker.com/r//sbx/opencode"
+    },
+    {
+      "name": "openeuler/opencode",
+      "namespace": "",
+      "desc": "",
+      "stars": 4,
+      "pulls": 69068,
+      "url": "https://hub.docker.com/r//openeuler/opencode"
+    },
+    {
+      "name": "smanx/opencode",
+      "namespace": "",
+      "desc": "An out-of-the-box Docker image for running `opencode web` on Ubuntu",
+      "stars": 6,
+      "pulls": 273298,
+      "url": "https://hub.docker.com/r//smanx/opencode"
+    },
+    {
+      "name": "jcabillot/opencode",
+      "namespace": "",
+      "desc": "opencode",
+      "stars": 0,
+      "pulls": 28630,
+      "url": "https://hub.docker.com/r//jcabillot/opencode"
+    },
+    {
+      "name": "reduardo7/opencode",
+      "namespace": "",
+      "desc": "Official OpenCode image with basic tools.",
+      "stars": 0,
+      "pulls": 49263,
+      "url": "https://hub.docker.com/r//reduardo7/opencode"
+    },
+    {
+      "name": "sprisa/opencode",
+      "namespace": "",
+      "desc": "Opencode ubuntu for general-purpose agents. Web, Server, cli, and mobile. 10+ tools out of the box.",
+      "stars": 0,
+      "pulls": 51116,
+      "url": "https://hub.docker.com/r//sprisa/opencode"
+    },
+    {
+      "name": "alexandremblah/opencode",
+      "namespace": "",
+      "desc": "",
+      "stars": 0,
+      "pulls": 117850,
+      "url": "https://hub.docker.com/r//alexandremblah/opencode"
+    },
+    {
+      "name": "cardellier/opencode",
+      "namespace": "",
+      "desc": "OpenCode on NixOS",
+      "stars": 0,
+      "pulls": 5298,
+      "url": "https://hub.docker.com/r//cardellier/opencode"
+    },
+    {
+      "name": "kall/opencode",
+      "namespace": "",
+      "desc": "OpenCode(https://opencode.ai/) for CI.\nNodeJS 22 base. Add Git, GitLab CLI and jq.",
+      "stars": 0,
+      "pulls": 9279,
+      "url": "https://hub.docker.com/r//kall/opencode"
+    },
+    {
+      "name": "mwaeckerlin/opencode",
+      "namespace": "",
+      "desc": "",
+      "stars": 0,
+      "pulls": 38595,
+      "url": "https://hub.docker.com/r//mwaeckerlin/opencode"
+    },
+    {
+      "name": "1dev/opencode",
+      "namespace": "",
+      "desc": "",
+      "stars": 0,
+      "pulls": 23521,
+      "url": "https://hub.docker.com/r//1dev/opencode"
+    },
+    {
+      "name": "rhyknowscerious/opencode",
+      "namespace": "",
+      "desc": "",
+      "stars": 0,
+      "pulls": 32933,
+      "url": "https://hub.docker.com/r//rhyknowscerious/opencode"
+    },
+    {
+      "name": "vibepod/opencode",
+      "namespace": "",
+      "desc": "",
+      "stars": 0,
+      "pulls": 18715,
+      "url": "https://hub.docker.com/r//vibepod/opencode"
+    },
+    {
+      "name": "naoyoshinori/opencode",
+      "namespace": "",
+      "desc": "",
+      "stars": 0,
+      "pulls": 28025,
+      "url": "https://hub.docker.com/r//naoyoshinori/opencode"
+    },
+    {
+      "name": "httpdiegov/opencode",
+      "namespace": "",
+      "desc": "Custom opencode image with node.js",
+      "stars": 0,
+      "pulls": 2444,
+      "url": "https://hub.docker.com/r//httpdiegov/opencode"
+    },
+    {
+      "name": "offrakki/opencode",
+      "namespace": "",
+      "desc": "Simple opencode environment",
+      "stars": 0,
+      "pulls": 1184,
+      "url": "https://hub.docker.com/r//offrakki/opencode"
+    },
+    {
+      "name": "arranhs/opencode",
+      "namespace": "",
+      "desc": "",
+      "stars": 0,
+      "pulls": 23414,
+      "url": "https://hub.docker.com/r//arranhs/opencode"
+    },
+    {
+      "name": "beclab/opencode",
+      "namespace": "",
+      "desc": "",
+      "stars": 0,
+      "pulls": 14206,
+      "url": "https://hub.docker.com/r//beclab/opencode"
+    },
+    {
+      "name": "brimstone/opencode",
+      "namespace": "",
+      "desc": "",
+      "stars": 0,
+      "pulls": 21334,
+      "url": "https://hub.docker.com/r//brimstone/opencode"
+    },
+    {
+      "name": "peakimages/opencode",
+      "namespace": "",
+      "desc": "Hardened OpenCode server container image with the tools an agent needs, built from the tagged source",
+      "stars": 0,
+      "pulls": 4874,
+      "url": "https://hub.docker.com/r//peakimages/opencode"
+    }
+  ],
+  "fdroid": [],
+  "counts": {
+    "codeberg": 0,
+    "crates": 57,
+    "pypi": 0,
+    "dockerhub": 80,
+    "fdroid": 0
+  }
+}

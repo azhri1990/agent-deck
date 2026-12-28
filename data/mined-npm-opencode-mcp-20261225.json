@@ -1,0 +1,66 @@
+{
+  "generated": "2026-12-25",
+  "count": 10,
+  "items": [
+    {
+      "name": "opencode-chatgpt-web-mcp",
+      "version": "0.5.6",
+      "desc": "OpenCode MCP + plugin: ChatGPT web thinks, OpenCode executes. Use /chatgpt.",
+      "url": "https://www.npmjs.com/package/opencode-chatgpt-web-mcp"
+    },
+    {
+      "name": "opencode-obsidian",
+      "version": "1.1.3",
+      "desc": "OpenCode MCP plugin for Obsidian vault integration",
+      "url": "https://www.npmjs.com/package/opencode-obsidian"
+    },
+    {
+      "name": "@egbe-ai/opencode",
+      "version": "0.1.284",
+      "desc": "Egbe's plugin for OpenCode: the Egbe connector, Egbe's skills and session logging.",
+      "url": "https://www.npmjs.com/package/@egbe-ai/opencode"
+    },
+    {
+      "name": "@joe-broadhead/opencode-mem",
+      "version": "0.15.14",
+      "desc": "Durable private and shared-space memory for OpenCode agents",
+      "url": "https://www.npmjs.com/package/@joe-broadhead/opencode-mem"
+    },
+    {
+      "name": "@opencode/plugin",
+      "version": "2.6.7",
+      "desc": "Authoring interfaces and runtime loader support for OpenCode V2 plugins:",
+      "url": "https://www.npmjs.com/package/@opencode/plugin"
+    },
+    {
+      "name": "opencode-gitlab-auth",
+      "version": "3.0.0",
+      "desc": "GitLab OAuth authentication plugin for OpenCode",
+      "url": "https://www.npmjs.com/package/opencode-gitlab-auth"
+    },
+    {
+      "name": "opencode-subagent-mcp",
+      "version": "0.2.0",
+      "desc": "Run Claude Code subagents on cheaper opencode models (DeepSeek, opencode Go) via an MCP server, with native subagent parity",
+      "url": "https://www.npmjs.com/package/opencode-subagent-mcp"
+    },
+    {
+      "name": "opencode-poe-auth",
+      "version": "0.0.6",
+      "desc": "Poe OAuth authentication plugin for OpenCode",
+      "url": "https://www.npmjs.com/package/opencode-poe-auth"
+    },
+    {
+      "name": "opencode-mcp",
+      "version": "4.0.0",
+      "desc": "MCP server for OpenCode coding workflows, durable async jobs, project resources, and explicit user input",
+      "url": "https://www.npmjs.com/package/opencode-mcp"
+    },
+    {
+      "name": "@runpod/mcp-server",
+      "version": "6.4.0",
+      "desc": "MCP server for interacting with Runpod API",
+      "url": "https://www.npmjs.com/package/@runpod/mcp-server"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "generated": "2026-12-25",
+  "count": 8,
+  "items": [
+    {
+      "repo": "sanhlaaung006-prog/arena-bridge-rust",
+      "stars": 0,
+      "desc": "Let an AI agent safely control your phone or PC — 102 tools (files, shell, git, media, skills) in one tiny Rust binary. Termux-first, MCP-re",
+      "url": "https://github.com/sanhlaaung006-prog/arena-bridge-rust",
+      "updated": "2026-12-20"
+    },
+    {
+      "repo": "xyh930312/termux-mcp",
+      "stars": 0,
+      "desc": "Termux MCP server: 106 tools over HTTP/JSON-RPC (BLE/Bluetooth/WebView/ADB/USB/FS/shell) for Android AI agents, with multi-ABI release APK C",
+      "url": "https://github.com/xyh930312/termux-mcp",
+      "updated": "2026-12-18"
+    },
+    {
+      "repo": "nebigoktug/android-agent",
+      "stars": 10,
+      "desc": "Let an AI agent use your Android phone and its apps - ~10x cheaper than screenshot-based tools. CLI + MCP server, works from a PC or on the ",
+      "url": "https://github.com/nebigoktug/android-agent",
+      "updated": "2026-12-12"
+    },
+    {
+      "repo": "lorenzz20105-del/agentdev",
+      "stars": 0,
+      "desc": "Android device tools for AI agents: adb, logcat and UI automation over a pure-stdlib ADB client. Works inside Termux + proot with no adb bin",
+      "url": "https://github.com/lorenzz20105-del/agentdev",
+      "updated": "2026-11-05"
+    },
+    {
+      "repo": "wuyhong715/rikkahub-agent-pure",
+      "stars": 104,
+      "desc": "RikkaHub Agent · Pure — an Android AI agent that survives long runs. Independent hardening pass on the rikkahub on-device agent: usage ledge",
+      "url": "https://github.com/wuyhong715/rikkahub-agent-pure",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "AbuZar-Ansarii/PocketStrike-AI",
+      "stars": 116,
+      "desc": "Turn Android Termux into an autonomous AI agent and security orchestrator. Powered by a local ReAct framework with 50 system tools and MCP s",
+      "url": "https://github.com/AbuZar-Ansarii/PocketStrike-AI",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "Muffy1/infra-automation",
+      "stars": 0,
+      "desc": "Muffy1 personal AI infrastructure: agent automation, MCP servers, Z Fold edge tooling, GitHub Actions, and infra-as-code. Self-hosted, local",
+      "url": "https://github.com/Muffy1/infra-automation",
+      "updated": "2026-09-06"
+    },
+    {
+      "repo": "amir89hamzah/s22-web-agent",
+      "stars": 0,
+      "desc": "Mobile-first web automation and MCP tool server running on Samsung S22 using Termux, Node.js, SQLite, Express, MCP, and Debian proot Playwri",
+      "url": "https://github.com/amir89hamzah/s22-web-agent",
+      "updated": "2026-07-19"
+    }
+  ]
+}

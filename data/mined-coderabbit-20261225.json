@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "coderabbit ai code review open source",
+  "count": 8,
+  "items": [
+    {
+      "repo": "openqodex/openqodex",
+      "stars": 1688,
+      "desc": "Open source AI code review (Apache 2.0), an alternative to CodeRabbit and Greptile. Choose your review model or use your ChatGPT subscriptio",
+      "url": "https://github.com/openqodex/openqodex",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "harlan-zw/pulld",
+      "stars": 7,
+      "desc": "Open source AI code review for GitHub pull requests, on your own machine. A self-hosted alternative to CodeRabbit and Greptile. MIT licensed",
+      "url": "https://github.com/harlan-zw/pulld",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "ismoil793/mega-miya",
+      "stars": 4,
+      "desc": "Mega Miya is an open-source, AI powered code review tool",
+      "url": "https://github.com/ismoil793/mega-miya",
+      "updated": "2026-11-12"
+    },
+    {
+      "repo": "Joelorbit/code-review",
+      "stars": 4,
+      "desc": "Free AI code reviewer for GitHub pull requests and your terminal: line comments, one-click fixes, approve or block. Gemini, Groq, or OpenRou",
+      "url": "https://github.com/Joelorbit/code-review",
+      "updated": "2026-12-19"
+    },
+    {
+      "repo": "xiaofuqing13/ai-code-reviewer",
+      "stars": 1,
+      "desc": "Self-hosted AI code review on every pull request. Bring your own model: Claude, OpenAI, Ollama, or any OpenAI-compatible endpoint. Open-sour",
+      "url": "https://github.com/xiaofuqing13/ai-code-reviewer",
+      "updated": "2026-11-26"
+    },
+    {
+      "repo": "techwithgbenga/ai_code_reviewer",
+      "stars": 1,
+      "desc": "​AI-driven code review tools have surged in popularity, with services like CodeRabbit offering open-source tiers for free GitHub/GitLab inte",
+      "url": "https://github.com/techwithgbenga/ai_code_reviewer",
+      "updated": "2025-09-09"
+    },
+    {
+      "repo": "imtiyazakiwat/ownrabbit",
+      "stars": 1,
+      "desc": "Open-source AI code reviewer for GitHub PRs. Multi-agent reviews, inline suggestions, per-repo control. Self-hostable CodeRabbit alternative",
+      "url": "https://github.com/imtiyazakiwat/ownrabbit",
+      "updated": "2026-11-04"
+    },
+    {
+      "repo": "vvamzy/prsentinel",
+      "stars": 0,
+      "desc": "Open-source AI code review for pull requests, running entirely inside GitHub Actions. A self-hostable alternative to CodeRabbit.",
+      "url": "https://github.com/vvamzy/prsentinel",
+      "updated": "2026-10-22"
+    }
+  ]
+}

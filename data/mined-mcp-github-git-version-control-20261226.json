@@ -1,0 +1,35 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server github git version control",
+  "count": 4,
+  "items": [
+    {
+      "repo": "0xshariq/github-mcp-server",
+      "stars": 10,
+      "desc": "A Model Context Protocol (MCP) server that provides 29 Git operations + 11 workflow combinations for AI assistants and developers. This server exposes comprehen",
+      "url": "https://github.com/0xshariq/github-mcp-server",
+      "updated": "2026-06-22"
+    },
+    {
+      "repo": "Markusdexter/Masterdexter",
+      "stars": 1,
+      "desc": "# FLOW BROWSER v1 - MASTER INSTRUCTION # Version: 1.0.0 - December 17, 2026 # Owner: Private personal project. Local-first. No cloud by default. # Status: This ",
+      "url": "https://github.com/Markusdexter/Masterdexter",
+      "updated": "2026-12-17"
+    },
+    {
+      "repo": "vineetha00/promptops",
+      "stars": 0,
+      "desc": "Git-native version control for LLM prompts. Semantic diff, Thompson Sampling A/B, LLM-as-judge eval, MCP server, drop-in GitHub Actions regression gate.",
+      "url": "https://github.com/vineetha00/promptops",
+      "updated": "2026-10-21"
+    },
+    {
+      "repo": "richapma78/hashstash",
+      "stars": 0,
+      "desc": "hashstash: a version control system for AI/SI agentic coding. Content-addressed, function-level versioning with git-style commands, call graphs, agent locks, an",
+      "url": "https://github.com/richapma78/hashstash",
+      "updated": "2026-11-15"
+    }
+  ]
+}

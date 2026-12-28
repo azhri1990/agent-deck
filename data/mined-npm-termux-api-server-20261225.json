@@ -1,0 +1,43 @@
+{
+  "generated": "2026-12-25",
+  "query": "termux api server",
+  "count": 5,
+  "items": [
+    {
+      "name": "claude-code-termux",
+      "version": "1.0.191",
+      "desc": "Claude Code CLI with Termux/Android compatibility fixes - a wrapper that patches issues with Sharp, ripgrep, and path resolution on ARM64 An",
+      "date": "2026-10-10",
+      "links": "https://www.npmjs.com/package/claude-code-termux"
+    },
+    {
+      "name": "d8-termux",
+      "version": "1.0.0",
+      "desc": "Provides the d8 dex tool for use in Termux",
+      "date": "2021-02-02",
+      "links": "https://www.npmjs.com/package/d8-termux"
+    },
+    {
+      "name": "aliyun-codex-bridge",
+      "version": "0.1.2",
+      "desc": "Local proxy that translates OpenAI Responses API format to Coding Plan Dashscope Chat Completions format for Codex",
+      "date": "2026-03-05",
+      "links": "https://www.npmjs.com/package/aliyun-codex-bridge"
+    },
+    {
+      "name": "@dev-zero/mcp-agent",
+      "version": "0.0.169",
+      "desc": "Standalone Zero Agent for the Zero_SERVER MCP gateway",
+      "date": "2026-12-24",
+      "links": "https://www.npmjs.com/package/@dev-zero/mcp-agent"
+    },
+    {
+      "name": "@mmmbuto/codex-cli-termux",
+      "version": "0.163.0-termux.3",
+      "desc": "Final release of the Termux-packaged Codex CLI. End-of-life: the first interactive launch hands the installation over to the official Termux",
+      "date": "2026-10-25",
+      "links": "https://www.npmjs.com/package/@mmmbuto/codex-cli-termux"
+    }
+  ],
+  "note": "filtered to termux/android/mcp/codex/claude relevant from npm search"
+}

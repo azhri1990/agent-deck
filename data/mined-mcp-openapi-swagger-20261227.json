@@ -1,0 +1,129 @@
+{
+  "mined_at": "2026-12-27",
+  "source": "github-search",
+  "query": "openapi swagger mcp server",
+  "items": [
+    {
+      "name": "cortex-docs/cortex",
+      "url": "https://github.com/cortex-docs/cortex",
+      "stars": 3283,
+      "description": "Cortex - Generates interactive API documentation, typed SDKs, and MCP servers from OpenAPI, AsyncAPI, GraphQL, gRPC, OpenRPC, and Markdown.",
+      "topics": [
+        "api-client",
+        "api-documentation",
+        "api-reference",
+        "asyncapi",
+        "code-generation",
+        "docs",
+        "documentation-generator",
+        "graphql"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "rapi-doc/RapiDoc",
+      "url": "https://github.com/rapi-doc/RapiDoc",
+      "stars": 1926,
+      "description": "RapiDoc: open-source tools for OpenAPI and Arazzo: the <rapi-doc> web component for interactive API references, a docs-as-code developer portal, a mock server, Arazzo workflows, PDFs and MCP",
+      "topics": [
+        "api-documentation",
+        "api-portal",
+        "api-reference",
+        "arazzo",
+        "custom-element",
+        "developer-portal",
+        "docs-as-code",
+        "documentation"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "andrea-magni/MARS",
+      "url": "https://github.com/andrea-magni/MARS",
+      "stars": 400,
+      "description": "REST framework for Delphi: JAX-RS style resources and routes, servers and clients, JWT, OpenAPI 3, FireDAC and Devart UniDAC/MyDAC/IBDAC, SSE, MCP servers for AI agents. Windows, Linux, Docker.",
+      "topics": [
+        "delphi",
+        "devart",
+        "docker",
+        "firedac",
+        "http-server",
+        "ibdac",
+        "jwt",
+        "linux"
+      ],
+      "license": "MPL-2.0"
+    },
+    {
+      "name": "brizzai/auto-mcp",
+      "url": "https://github.com/brizzai/auto-mcp",
+      "stars": 196,
+      "description": "Transform any OpenAPI/Swagger definition into a fully-featured Model Context Protocol (MCP) server",
+      "topics": [],
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "lyeslabs/mcpgen",
+      "url": "https://github.com/lyeslabs/mcpgen",
+      "stars": 92,
+      "description": "Generate Go MCP server boilerplate from OpenAPI 3 specifications",
+      "topics": [
+        "go",
+        "golang",
+        "mcp-server",
+        "mcp-server-generator",
+        "openapi",
+        "openapi-codegen",
+        "openapi3",
+        "swagger"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "ReAPI-com/mcp-openapi",
+      "url": "https://github.com/ReAPI-com/mcp-openapi",
+      "stars": 89,
+      "description": "OpenAPI specification MCP server.",
+      "topics": [
+        "cline",
+        "cursor",
+        "mcp-server",
+        "openapi",
+        "swagger"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "gabrielekarra/mcp-anything",
+      "url": "https://github.com/gabrielekarra/mcp-anything",
+      "stars": 82,
+      "description": "Grade any MCP server on how easy it is for an agent to use. Also builds servers from OpenAPI specs, code or a brief.",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "anthropic",
+        "automation",
+        "claude",
+        "cli",
+        "code-generation",
+        "developer-tools"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "zaizaizhao/mcp-swagger-server",
+      "url": "https://github.com/zaizaizhao/mcp-swagger-server",
+      "stars": 77,
+      "description": "MCP Swagger Server 将任何符合 OpenAPI/Swagger 规范的 REST API 转换为 Model Context Protocol (MCP) 格式，让 AI 助手能够理解和调用您的 API。",
+      "topics": [
+        "mcp",
+        "mcpserver",
+        "openapi",
+        "openapi-mcp",
+        "swagger",
+        "swagger-mcp"
+      ],
+      "license": "MIT"
+    }
+  ]
+}

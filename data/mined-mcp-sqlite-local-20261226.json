@@ -1,0 +1,110 @@
+{
+  "mined_at": "2026-12-26",
+  "source": "github-search",
+  "query": "mcp server sqlite database local",
+  "items": [
+    {
+      "name": "nrvim/garmin-givemydata",
+      "url": "https://github.com/nrvim/garmin-givemydata",
+      "stars": 180,
+      "description": "It's YOUR data. Take it back. Get your Garmin Connect data into a local SQLite database and AI ready (MCP server)",
+      "topics": [],
+      "license": "AGPL-3.0"
+    },
+    {
+      "name": "zhaohb/deskmate",
+      "url": "https://github.com/zhaohb/deskmate",
+      "stars": 109,
+      "description": "Local-first PC activity recorder for Windows. Captures screenshots, accessibility text, UI events, clipboard activity, and optional audio transcription into a local SQLite database — then exposes ever",
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "name": "addlayer-io/dbine",
+      "url": "https://github.com/addlayer-io/dbine",
+      "stars": 70,
+      "description": "DBine database manager: a free desktop app for 140+ SQL, NoSQL and vector databases and cloud services, with notebooks, schema & data compare, cross-engine migration, a local AI assistant, an MCP serv",
+      "topics": [
+        "cassandra",
+        "clickhouse",
+        "database-client",
+        "database-gui",
+        "database-manager",
+        "databricks",
+        "duckdb",
+        "kdb"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "bsmi021/mcp-task-manager-server",
+      "url": "https://github.com/bsmi021/mcp-task-manager-server",
+      "stars": 25,
+      "description": "A local Model Context Protocol (MCP) server providing backend tools for client-driven project and task management using a SQLite database.",
+      "topics": [
+        "claude",
+        "cline",
+        "mcp",
+        "modelcontextprotocol",
+        "roo",
+        "task",
+        "task-management",
+        "task-manager"
+      ],
+      "license": "GPL-3.0"
+    },
+    {
+      "name": "spences10/mcp-sqlite-tools",
+      "url": "https://github.com/spences10/mcp-sqlite-tools",
+      "stars": 20,
+      "description": "A Model Context Protocol (MCP) server that provides comprehensive SQLite database operations for LLMs. This server enables AI assistants to interact with local SQLite databases safely and efficiently,",
+      "topics": [
+        "mcp",
+        "sqlite"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "ChrisGVE/localdata-mcp",
+      "url": "https://github.com/ChrisGVE/localdata-mcp",
+      "stars": 16,
+      "description": "MCP server giving LLM agents access to databases, files, graphs, and a full data science toolkit — 52 tools across 13 database types and 20+ file formats",
+      "topics": [
+        "ai-tools",
+        "claude-code",
+        "claude-desktop",
+        "data-analytics",
+        "data-science",
+        "duckdb",
+        "fastmcp",
+        "graph-database"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "vpcoderli/wxq",
+      "url": "https://github.com/vpcoderli/wxq",
+      "stars": 7,
+      "description": "微信本地聊天记录查询工具：解密本地 WeChat 数据库，提供命令行查询与 MCP 服务供 AI Agent 调用。WeChat local chat history query — decrypt local SQLCipher 4 databases, CLI + MCP server for AI agents. Pure Python, read-only, nothing leaves ",
+      "topics": [
+        "ai-agents",
+        "chat-export",
+        "chat-history",
+        "chatlog",
+        "claude",
+        "claude-code",
+        "cli",
+        "decryption"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "hrirkslab/context-server-rs",
+      "url": "https://github.com/hrirkslab/context-server-rs",
+      "stars": 7,
+      "description": "A Rust-based Model Context Protocol (MCP) server for AI code generation. Solves the context engineering problem by organizing and serving structured context from a local SQLite database to LLMs and AI",
+      "topics": [],
+      "license": "MIT"
+    }
+  ]
+}

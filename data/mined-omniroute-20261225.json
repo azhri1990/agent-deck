@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "omniroute ai gateway",
+  "count": 8,
+  "items": [
+    {
+      "repo": "47thtechcorner/RayCodes_OmniRoute-Explorer",
+      "stars": 86,
+      "desc": "A lightweight dashboard and reporting tool powered by OmniRoute - The Free AI Gateway",
+      "url": "https://github.com/47thtechcorner/RayCodes_OmniRoute-Explorer",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "mrliumdfkk/OmniRoute-Android",
+      "stars": 14,
+      "desc": "OmniRoute Android app — runs the OmniRoute AI gateway inside a proot sandbox on Android, with WebView dashboard, rootfs import/versioning an",
+      "url": "https://github.com/mrliumdfkk/OmniRoute-Android",
+      "updated": "2026-12-21"
+    },
+    {
+      "repo": "NFTHiKe/OmniRoute",
+      "stars": 12,
+      "desc": "Never stop coding. Free AI gateway: one endpoint, 231+ providers (50+ free), connect Claude Code, Codex, Cursor, Cline & Copilot to FREE Cla",
+      "url": "https://github.com/NFTHiKe/OmniRoute",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "Vishnu-tppr/Fleece-Radar",
+      "stars": 11,
+      "desc": "🐑 Fleece Radar — 薅羊毛雷达  - Automated radar & passive intelligence pipeline for 200+ Chinese AI gateways and free API relays. Zero-auth model ",
+      "url": "https://github.com/Vishnu-tppr/Fleece-Radar",
+      "updated": "2026-12-15"
+    },
+    {
+      "repo": "liudasheng/omniroute-rust",
+      "stars": 9,
+      "desc": "Full Rust rewrite of the OmniRoute AI gateway: OpenAI-compatible endpoint, multi-provider routing, quota-aware fallback, SSE streaming trans",
+      "url": "https://github.com/liudasheng/omniroute-rust",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "101xAnshu/OmniRoute",
+      "stars": 7,
+      "desc": "OpenRouter-style AI gateway platform built with Bun, Express, Next.js, Prisma/PostgreSQL, Redis, BullMQ, and TanStack Query.",
+      "url": "https://github.com/101xAnshu/OmniRoute",
+      "updated": "2026-10-30"
+    },
+    {
+      "repo": "mrmm/opencode-omniroute-plugin",
+      "stars": 5,
+      "desc": "OpenCode plugin for OmniRoute AI Gateway — personal fork with release pipeline",
+      "url": "https://github.com/mrmm/opencode-omniroute-plugin",
+      "updated": "2026-12-20"
+    },
+    {
+      "repo": "leandrogigi1210-ai/OmniRoute",
+      "stars": 5,
+      "desc": "An open-source, multi-provider AI gateway with a unified API.",
+      "url": "https://github.com/leandrogigi1210-ai/OmniRoute",
+      "updated": "2026-11-01"
+    }
+  ]
+}

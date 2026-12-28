@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "mcp registry server",
+  "count": 8,
+  "items": [
+    {
+      "repo": "modelcontextprotocol/registry",
+      "stars": 7601,
+      "desc": "A community driven registry service for Model Context Protocol (MCP) servers.",
+      "url": "https://github.com/modelcontextprotocol/registry",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "rustyardorg/rustyard",
+      "stars": 1624,
+      "desc": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+      "url": "https://github.com/rustyardorg/rustyard",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "agentic-community/mcp-gateway-registry",
+      "stars": 1106,
+      "desc": "Enterprise-ready MCP Gateway & Registry that centralizes AI development tools with secure OAuth authentication, dynamic tool discovery, and unified access for b",
+      "url": "https://github.com/agentic-community/mcp-gateway-registry",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "pathintegral-institute/mcpm.sh",
+      "stars": 1036,
+      "desc": "CLI MCP package manager & registry for all platforms and all clients. Search & configure MCP servers. Advanced Router & Profile features.",
+      "url": "https://github.com/pathintegral-institute/mcpm.sh",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "DevnorsAI/devnors-data-mcp",
+      "stars": 993,
+      "desc": "MCP Server：让 AI Agent 用一个 API Key 调用中国数据——裁判文书检索、法律法规、企业工商信息查询与企业风险、海关编码（HS编码）、论文与专利检索、招投标数据、高考志愿填报；支持远程 Streamable HTTP 与本地 stdio。MCP server for Chinese legal ",
+      "url": "https://github.com/DevnorsAI/devnors-data-mcp",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "toolsdk-ai/toolsdk-mcp-registry",
+      "stars": 814,
+      "desc": "MCPSDK.dev(ToolSDK.ai)'s Awesome MCP Servers and Packages Registry and Database with Structured JSON configurations. Supports OAuth2.1, DCR...",
+      "url": "https://github.com/toolsdk-ai/toolsdk-mcp-registry",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "marvkr/better-design",
+      "stars": 640,
+      "desc": "Open-source design MCP server and shadcn/ui registry: every Better Design design system, with design tokens, UI principles and accessibility rules for Claude Co",
+      "url": "https://github.com/marvkr/better-design",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "JSONbored/awesome-claude",
+      "stars": 312,
+      "desc": "HeyClaude is a curated registry and distribution surface for Claude and AI-workflow assets: agents, MCP servers, skills, commands, hooks, rules, guides, tools, ",
+      "url": "https://github.com/JSONbored/awesome-claude",
+      "updated": "2026-12-23"
+    }
+  ]
+}

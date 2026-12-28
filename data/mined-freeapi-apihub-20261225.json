@@ -1,0 +1,22 @@
+{
+  "generated": "2026-12-25",
+  "query": "freeapi.app/apihub",
+  "count": 1,
+  "items": [
+    {
+      "repo": "hiteshchoudhary/apihub",
+      "stars": 9886,
+      "desc": "Your own API Hub to learn and master API interaction. Ideal for frontend, mobile dev and backend developers. ",
+      "url": "https://github.com/hiteshchoudhary/apihub",
+      "updated": "2026-12-24",
+      "topics": [
+        "api",
+        "backend",
+        "backend-api",
+        "frontend",
+        "mobile-development"
+      ],
+      "homepage": "https://freeapi.app"
+    }
+  ]
+}

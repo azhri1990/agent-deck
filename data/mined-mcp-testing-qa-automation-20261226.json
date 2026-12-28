@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server testing qa automation",
+  "count": 8,
+  "items": [
+    {
+      "repo": "momoaftabi/qa-sec-scan-mcp-server",
+      "stars": 3,
+      "desc": "Passive security scanner MCP server — analyzes HAR files from QA test automation (Playwright, etc.) for missing security headers, insecure cookies, CORS misconf",
+      "url": "https://github.com/momoaftabi/qa-sec-scan-mcp-server",
+      "updated": "2026-09-08"
+    },
+    {
+      "repo": "shruthi-r18/ClaudeCode_MCP_QA_Automation_Performance",
+      "stars": 2,
+      "desc": "End-to-end API performance testing —  using Apache JMeter, the JMeter MCP Server, and Claude Code",
+      "url": "https://github.com/shruthi-r18/ClaudeCode_MCP_QA_Automation_Performance",
+      "updated": "2026-10-22"
+    },
+    {
+      "repo": "code-by-nanthu/mcp-qa-expert-engine",
+      "stars": 2,
+      "desc": "A universal Model Context Protocol (MCP) server that transforms AI coding agents (Claude Code, Codex, Antigravity, Cursor) into an expert Senior QA Automation a",
+      "url": "https://github.com/code-by-nanthu/mcp-qa-expert-engine",
+      "updated": "2026-11-02"
+    },
+    {
+      "repo": "seleniumboot/selenium-mcp",
+      "stars": 2,
+      "desc": "A Python MCP server that brings Selenium WebDriver automation to Claude and other AI assistants — with built-in code generation for Python (pytest), Java TestNG",
+      "url": "https://github.com/seleniumboot/selenium-mcp",
+      "updated": "2026-11-01"
+    },
+    {
+      "repo": "ParthiCM/qa-agentic-pipeline",
+      "stars": 2,
+      "desc": "An AI-powered QA automation system built with Claude Code + MCP servers. It reads your JIRA tickets, generates test cases in BrowserStack, writes Playwright tes",
+      "url": "https://github.com/ParthiCM/qa-agentic-pipeline",
+      "updated": "2026-09-16"
+    },
+    {
+      "repo": "nadavk23/qa-ai-kit",
+      "stars": 1,
+      "desc": "Personal QA toolkit — skills + MCP servers for test plans, execution, automation.",
+      "url": "https://github.com/nadavk23/qa-ai-kit",
+      "updated": "2026-10-24"
+    },
+    {
+      "repo": "Zain-Imam/playwright-mcp-ai-testing",
+      "stars": 1,
+      "desc": "AI-augmented test automation — Playwright MCP server, agent-assisted authoring, documented case study, human-refined TypeScript suite.",
+      "url": "https://github.com/Zain-Imam/playwright-mcp-ai-testing",
+      "updated": "2026-12-09"
+    },
+    {
+      "repo": "Aravindargutus/mcp-automation-framework",
+      "stars": 1,
+      "desc": "The first comprehensive QA automation framework for Model Context Protocol (MCP) servers. 8 test suites covering protocol compliance, schema validation, securit",
+      "url": "https://github.com/Aravindargutus/mcp-automation-framework",
+      "updated": "2026-10-13"
+    }
+  ]
+}

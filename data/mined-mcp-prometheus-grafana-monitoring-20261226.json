@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server prometheus grafana monitoring",
+  "count": 8,
+  "items": [
+    {
+      "repo": "sandraschi/monitoring-mcp",
+      "stars": 2,
+      "desc": "A comprehensive FastMCP 2.14.3-powered monitoring server providing intelligent operations across Grafana, Prometheus, and Loki ecosystems with conversational AI",
+      "url": "https://github.com/sandraschi/monitoring-mcp",
+      "updated": "2026-11-02"
+    },
+    {
+      "repo": "aamir456/k8s-ai-debugger",
+      "stars": 2,
+      "desc": "Monitor and debug a Kubernetes (kind) cluster with Claude + the read-only kubernetes-mcp-server, Prometheus and Grafana. Includes chaos scenarios and runbooks.",
+      "url": "https://github.com/aamir456/k8s-ai-debugger",
+      "updated": "2026-11-23"
+    },
+    {
+      "repo": "jeremylongshore/waygate-mcp",
+      "stars": 2,
+      "desc": "Enterprise MCP server framework with secure file ops, command execution, and TaskWarrior integration. Zero-config security, Claude Desktop ready, comprehensive ",
+      "url": "https://github.com/jeremylongshore/waygate-mcp",
+      "updated": "2026-11-10"
+    },
+    {
+      "repo": "TMHSDigital/Home-Lab-Developer-Tools",
+      "stars": 1,
+      "desc": "Lets your AI assistant check and repair your home server over SSH. 62 MCP tools, 22 skills and 11 rules for Claude Code, Cursor and other MCP clients.",
+      "url": "https://github.com/TMHSDigital/Home-Lab-Developer-Tools",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "alan66603/talyx-mcp",
+      "stars": 1,
+      "desc": "Zero-code Prometheus exporter and alerting proxy for MCP servers. Stateless, no database. Catches silent Multi Round-Trip failures.",
+      "url": "https://github.com/alan66603/talyx-mcp",
+      "updated": "2026-11-11"
+    },
+    {
+      "repo": "aide-support/advantech-gais-mcp",
+      "stars": 0,
+      "desc": "A MCP server implementation for monitoring system status via Grafana and Prometheus",
+      "url": "https://github.com/aide-support/advantech-gais-mcp",
+      "updated": "2025-08-13"
+    },
+    {
+      "repo": "rogerchucker/poly-observability-mcp",
+      "stars": 0,
+      "desc": "Unified MCP server for observability and monitoring. Tools for Prometheus, Grafana, Loki, and Jaeger.",
+      "url": "https://github.com/rogerchucker/poly-observability-mcp",
+      "updated": "2026-01-16"
+    },
+    {
+      "repo": "AbdAllAh950/mcp-monitoring-project",
+      "stars": 0,
+      "desc": "🔍 Real-time monitoring & auto-diagnostics system for Kafka, Spark & HDFS using Prometheus, Grafana, MCP Server and a Remediation Agent",
+      "url": "https://github.com/AbdAllAh950/mcp-monitoring-project",
+      "updated": "2026-07-16"
+    }
+  ]
+}

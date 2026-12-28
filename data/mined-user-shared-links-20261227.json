@@ -1,0 +1,310 @@
+{
+  "generated": "2026-12-27",
+  "query": "deep mine 5 user-shared links (Play Store apps + TikTok profile) with non-credential extraction",
+  "count": 26,
+  "items": [
+    {
+      "source": "user-shared-link",
+      "kind": "playstore",
+      "url": "https://play.google.com/store/apps/details?id=dev.orca.app",
+      "name": "Orca IDE",
+      "title": "",
+      "description": "Companion app for Orca open-source agentic coding workspace; mirrors desktop terminal/AI agent sessions; E2E encrypted pairing; open source https://github.com/stablyai/orca",
+      "http_status": 200,
+      "evidence": "Play Store page fetched (HTTP 200); metadata extracted from visible page content (JS-rendered page)"
+    },
+    {
+      "source": "user-shared-link",
+      "kind": "playstore",
+      "url": "https://play.google.com/store/apps/details?id=com.tarasovmobile.cc2",
+      "name": "Chaos Control 2: AI Organizer",
+      "title": "",
+      "description": "Personal goals/tasks organizer with AI assistant, GTD, Chaos Box, cloud sync, Telegram bot capture",
+      "http_status": 200,
+      "evidence": "Play Store page fetched (HTTP 200); metadata extracted from visible page content (JS-rendered page)"
+    },
+    {
+      "source": "user-shared-link",
+      "kind": "playstore",
+      "url": "https://play.google.com/store/apps/details?id=com.ifttt.ifttt",
+      "name": "IFTTT.ai: Automation made easy",
+      "title": "",
+      "description": "No-code automation platform connecting 1000+ apps/devices; AI Agent/action features; Android/Wear OS",
+      "http_status": 200,
+      "evidence": "Play Store page fetched (HTTP 200); metadata extracted from visible page content (JS-rendered page)"
+    },
+    {
+      "source": "user-shared-link",
+      "kind": "playstore",
+      "url": "https://play.google.com/store/apps/details?id=ai.docseek.mobile",
+      "name": "Docseek: AI Health Assistant",
+      "title": "",
+      "description": "AI health assistant for symptoms/lab results/doctor booking in Singapore; not medical diagnosis",
+      "http_status": 200,
+      "evidence": "Play Store page fetched (HTTP 200); metadata extracted from visible page content (JS-rendered page)"
+    },
+    {
+      "source": "user-shared-link",
+      "kind": "tiktok",
+      "url": "https://www.tiktok.com/@eniprivacy?_r=1&_t=ZS-9CZMCrTM02u",
+      "name": "ojailbreaks (@eniprivacy) TikTok profile",
+      "title": "TikTok - Make Your Day",
+      "description": "TikTok profile; yt-dlp --flat-playlist (no login) extracted public video metadata sample (id 7722839551928061223, \"oobliterated...\" 2026-12-24, 2059 views, 111 likes).",
+      "http_status": 200,
+      "oembed": {
+        "author_name": "ojailbreaks",
+        "author_url": "https://www.tiktok.com/@eniprivacy",
+        "title": "ojailbreaks's Creator Profile",
+        "provider_name": "TikTok"
+      },
+      "evidence": "tiktok oembed (200) + yt-dlp --dump-json --no-download --flat-playlist (no login) extracted public metadata.",
+      "yt_dlp_sample": {
+        "id": "7722839551928061223",
+        "title": "oobliterated really is the best harness for free ai! #jailbreak #prom...",
+        "timestamp": 1798113709,
+        "view_count": 2059,
+        "like_count": 111,
+        "comment_count": 13
+      }
+    },
+    {
+      "url": "https://acode.app/plugins",
+      "ok": true,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "title": "Acode Plugins - 500+ Community Extensions",
+      "description": "Browse 500+ community plugins for Acode. Find language support, themes, AI assistants, build tools, and more.",
+      "og_description": "Browse 500+ community plugins for Acode. Find language support, themes, AI assistants, build tools, and more.",
+      "snippet": "Acode Plugins - 500+ Community Extensions Please enable javascript to view this page.",
+      "source_note": "chat-shared-urls.json other_interesting (on-device) 2026-12-27"
+    },
+    {
+      "url": "https://bananaprompts.org/trend-prompts",
+      "ok": true,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "title": "Trend Prompts - Discover Popular AI Art Prompts",
+      "description": "Explore trending AI art prompts for Midjourney, Stable Diffusion, and more. Copy, create, and get inspired by the best community prompts.",
+      "og_description": "Explore trending AI art prompts for Midjourney, Stable Diffusion, and more. Copy, create, and get inspired by the best community prompts.",
+      "snippet": "Trend Prompts - Discover Popular AI Art Prompts Banana Prompts AI Tools Prompts Pricing Blog LiveSwapFace Toggle mode Switch language self.__next_f.push([1,\"4c:\\\"TrendPromptClient\\\"\\n4d:I[41388,[\\\"1554\\\",\\\"$b\\\",\\\"2125\\\",\\\"$c\\\",\\\"7942\\\",\\\"$d\\\",\\\"6774\\\",\\\"$e\\\",\\\"3872\\\",\\\"$2c\\\",\\\"3781\\\",\\\"$2d\\\",\\\"8093\\\",\\\"$2e\\\",\\\"8814\\\",\\\"$2f\\\",\\\"1999\\\",\\\"$30\\\"],\\\"$4c\\\"]\\n6a:I[96292,[\\\"1554\\\",\\\"$b\\\",\\\"2125\\\",\\\"$c\\\",\\\"7942\\\",\\\"$d\\\",\\\"6774\\\",\\\"$e\\\",\\\"3872\\\",\\\"$2c\\\",\\\"3781\\\",\\\"$2d\\\",\\\"8093\\\",\\\"$2e\\\",\\\"8814\\\",\\\"$2f\\\",\\\"1999\\\",\\\"$30\\\"],\\\"default\\\"]\\n6b:I[29227,[\\\"1554\\\",\\\"$b\\\",\\\"2125\\\",\\\"$c\\\",\\\"7942\\\",\\\"$d\\\",\\\"6774\\\",\\\"$e\\\",\\\"3872\\\",\\\"$2c\\\",\\\"3781\\\",\\\"$2d\\\",\\\"8093\\\",\\\"$2e\\\",\\\"8814\\\",\\\"$2f\\\",\\\"1999\\\",\\\"$30\\\"],\\\"default\\\"]\\n6c:I[19146,[\\\"1554\\\",\\\"$b\\\",\\\"2125\\\",\\\"$c\\\",\\\"7942\\\",\\\"$d\\\",\\\"6774\\\",\\\"$e\\\",\\\"3872\\\",\\\"$2c\\\",",
+      "source_note": "chat-shared-urls.json other_interesting (on-device) 2026-12-27"
+    },
+    {
+      "url": "https://codeberg.org/gitnex/GitNex.git",
+      "ok": true,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "title": "gitnex/GitNex: Android client for Forgejo(https://codeberg.org), Gitea(https://gitea.com) [OR your custom hosted server] - Codeberg.org",
+      "description": "GitNex - Android client for Forgejo(https://codeberg.org), Gitea(https://gitea.com) [OR your custom hosted server]",
+      "og_description": "Android client for Forgejo(https://codeberg.org), Gitea(https://gitea.com) [OR your custom hosted server]",
+      "h1": "GitNex - Android Client for Forgejo and Gitea",
+      "snippet": "gitnex/GitNex: Android client for Forgejo(https://codeberg.org), Gitea(https://gitea.com) [OR your custom hosted server] - Codeberg.org Codeberg has changed its Terms of Use. View complete changes . LLM-generated content is being restricted. View change or read the blog post Cryptocurrency projects are no longer allowed. View change Dismiss This website requires JavaScript. Explore About FAQ Help Donate Register Sign in gitnex / GitNex Watch 46 Star 955 Fork You've already forked GitNex 53 Code Issues 54 Pull requests 4 Projects Releases 77 Wiki Activity Android client for Forgejo( https://codeberg.org ), Gitea( https://gitea.com ) [OR your custom hosted server] https://gitnex.com android apk application codeberg fdroid forgejo git gitea google-playstore 1,167 commits 41 branches 77 tags 4",
+      "source_note": "chat-shared-urls.json other_interesting (on-device) 2026-12-27"
+    },
+    {
+      "url": "https://docs.acode.app/docs/global-apis/acode",
+      "ok": true,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "title": "Acode | Acode Docs",
+      "description": "The global acode object: register plugins, load modules, and more.",
+      "og_description": "The global acode object: register plugins, load modules, and more.",
+      "h1": "Acode ​",
+      "snippet": "Acode | Acode Docs Skip to content Acode Docs Search K Main Navigation Home User Guide Plugin Docs Tutorials Appearance Menu Return to top Sidebar Navigation Getting Started Introduction Create new plugin Understanding Plugins Publish from CI Plugin Essentials Manifest Core File Plugin Context (ctx) Global APIs CodeMirror & Legacy Ace Acode Added Folder EditorManager Other Global Utilities UI Components Dialogs Alert Confirm Color Picker Loader Multi Prompt Prompt Select Custom Dialog Toast Tutorial Selection Menu Utilities File System(fs) URL Projects Commands CodeMirror packages Editor Languages Editor Themes File Icons Code Highlight Encoding OpenFolder Keyboard CreateKeyboardEvent Window Resize Fullscreen and Orientation Editor Components File Browser Editor File File List File Index P",
+      "source_note": "chat-shared-urls.json other_interesting (on-device) 2026-12-27"
+    },
+    {
+      "url": "https://docs.cloud.google.com/architecture/migrations",
+      "ok": true,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "title": "Migration resources  |  Cloud Architecture Center  |  Google Cloud Documentation",
+      "description": "Architecture guides for migrating workloads to Google Cloud.",
+      "og_description": "Architecture guides for migrating workloads to Google Cloud.",
+      "h1": "Migration resources Stay organized with collections Save and categorize content based on your preferences.",
+      "snippet": "Migration resources  |  Cloud Architecture Center  |  Google Cloud Documentation Skip to main content Documentation close Get Started Get Started with Google Cloud Product List Cloud Customer Care Featured Products Agent Platform Apigee API Management BigQuery Compute Engine Cloud CDN Cloud Run Cloud Storage Cloud SQL Gemini Enterprise Google Kubernetes Engine Looker Cross-product Tools Access and resources management Costs and usage management Infrastructure as code SDK, languages, frameworks, and tools Technology Areas AI and ML Application development Application hosting Compute Data analytics and pipelines Databases Distributed, hybrid, and multicloud Industry solutions Migration Networking Observability and monitoring Security Storage / Console English Deutsch Español Español – Améric",
+      "source_note": "chat-shared-urls.json other_interesting (on-device) 2026-12-27"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/ai-ml",
+      "ok": true,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "title": "AI and ML  |  Google Cloud Documentation",
+      "description": "Documentation and resources for Google Cloud AI and ML products, covering platforms, pre-trained models, and tools for building smart applications.",
+      "og_description": "Documentation and resources for Google Cloud AI and ML products, covering platforms, pre-trained models, and tools for building smart applications.",
+      "snippet": "AI and ML  |  Google Cloud Documentation Skip to main content Documentation close Get Started Get Started with Google Cloud Product List Cloud Customer Care Featured Products Agent Platform Apigee API Management BigQuery Compute Engine Cloud CDN Cloud Run Cloud Storage Cloud SQL Gemini Enterprise Google Kubernetes Engine Looker Cross-product Tools Access and resources management Costs and usage management Infrastructure as code SDK, languages, frameworks, and tools Technology Areas AI and ML Application development Application hosting Compute Data analytics and pipelines Databases Distributed, hybrid, and multicloud Industry solutions Migration Networking Observability and monitoring Security Storage / Console English Deutsch Español Español – América Latina Français Indonesia Italiano Por",
+      "source_note": "chat-shared-urls.json other_interesting (on-device) 2026-12-27"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/generative-ai/choose-models-infra-for-ai",
+      "ok": true,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "title": "Gen AI  |  AI and ML  |  Google Cloud Documentation",
+      "description": "Choose models and infrastructure for your generative AI application",
+      "og_description": "Choose models and infrastructure for your generative AI application",
+      "h1": "",
+      "snippet": "Gen AI  |  AI and ML  |  Google Cloud Documentation Skip to main content Documentation close Get Started Get Started with Google Cloud Product List Cloud Customer Care Featured Products Agent Platform Apigee API Management BigQuery Compute Engine Cloud CDN Cloud Run Cloud Storage Cloud SQL Gemini Enterprise Google Kubernetes Engine Looker Cross-product Tools Access and resources management Costs and usage management Infrastructure as code SDK, languages, frameworks, and tools Technology Areas AI and ML Application development Application hosting Compute Data analytics and pipelines Databases Distributed, hybrid, and multicloud Industry solutions Migration Networking Observability and monitoring Security Storage / Console English Deutsch Español – América Latina Français Indonesia Italiano ",
+      "source_note": "chat-shared-urls.json other_interesting (on-device) 2026-12-27"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs/samples",
+      "ok": true,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "title": "Google Cloud samples  |  Google Cloud Documentation",
+      "description": "Search for samples demonstrating the usage of Google Cloud products.",
+      "og_description": "Search for samples demonstrating the usage of Google Cloud products.",
+      "h1": "Google Cloud samples",
+      "snippet": "Google Cloud samples  |  Google Cloud Documentation Skip to main content Documentation close Get Started Get Started with Google Cloud Product List Cloud Customer Care Featured Products Agent Platform Apigee API Management BigQuery Compute Engine Cloud CDN Cloud Run Cloud Storage Cloud SQL Gemini Enterprise Google Kubernetes Engine Looker Cross-product Tools Access and resources management Costs and usage management Infrastructure as code SDK, languages, frameworks, and tools Technology Areas AI and ML Application development Application hosting Compute Data analytics and pipelines Databases Distributed, hybrid, and multicloud Industry solutions Migration Networking Observability and monitoring Security Storage / Console English Deutsch Español Español – América Latina Français Indonesia I",
+      "source_note": "chat-shared-urls.json other_interesting (on-device) 2026-12-27"
+    },
+    {
+      "url": "https://docs.cloud.google.com/document-ai/docs/ce-with-genai",
+      "ok": true,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "title": "Custom extractor with generative AI  |  Document AI  |  Google Cloud Documentation",
+      "description": "",
+      "og_description": "",
+      "h1": "Custom extractor with generative AI Stay organized with collections Save and categorize content based on your preferences.",
+      "snippet": "Custom extractor with generative AI  |  Document AI  |  Google Cloud Documentation Skip to main content Documentation close Get Started Get Started with Google Cloud Product List Cloud Customer Care Featured Products Agent Platform Apigee API Management BigQuery Compute Engine Cloud CDN Cloud Run Cloud Storage Cloud SQL Gemini Enterprise Google Kubernetes Engine Looker Cross-product Tools Access and resources management Costs and usage management Infrastructure as code SDK, languages, frameworks, and tools Technology Areas AI and ML Application development Application hosting Compute Data analytics and pipelines Databases Distributed, hybrid, and multicloud Industry solutions Migration Networking Observability and monitoring Security Storage / Console English Deutsch Español Español – Amér",
+      "source_note": "chat-shared-urls.json other_interesting (on-device) 2026-12-27"
+    },
+    {
+      "url": "https://docs.cloud.google.com/gemini/docs/overview",
+      "ok": true,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "title": "Google Cloud with Gemini overview  |  Gemini for Google Cloud  |  Google Cloud Documentation",
+      "description": "Explore how Gemini provides AI-powered assistance for development, data analysis, and operations in Google Cloud.",
+      "og_description": "Explore how Gemini provides AI-powered assistance for development, data analysis, and operations in Google Cloud.",
+      "h1": "Google Cloud with Gemini overview Stay organized with collections Save and categorize content based on your preferences.",
+      "snippet": "Google Cloud with Gemini overview  |  Gemini for Google Cloud  |  Google Cloud Documentation Skip to main content Documentation close Get Started Get Started with Google Cloud Product List Cloud Customer Care Featured Products Agent Platform Apigee API Management BigQuery Compute Engine Cloud CDN Cloud Run Cloud Storage Cloud SQL Gemini Enterprise Google Kubernetes Engine Looker Cross-product Tools Access and resources management Costs and usage management Infrastructure as code SDK, languages, frameworks, and tools Technology Areas AI and ML Application development Application hosting Compute Data analytics and pipelines Databases Distributed, hybrid, and multicloud Industry solutions Migration Networking Observability and monitoring Security Storage / Console English Deutsch Español Espa",
+      "source_note": "chat-shared-urls.json other_interesting (on-device) 2026-12-27"
+    },
+    {
+      "url": "https://nanoprompts.org/",
+      "ok": true,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "title": "Nano Banana Prompt Library — Free Prompts for GPT Image 2",
+      "description": "Explore 400+ free Nano Banana prompts for character sheets, product mockups and photo edits. Compare examples and copy prompts for GPT Image 2.",
+      "og_description": "Explore 400+ free Nano Banana prompts for character sheets, product mockups and photo edits. Compare examples and copy prompts for GPT Image 2.",
+      "h1": "Nano Banana Prompt Library",
+      "snippet": "Nano Banana Prompt Library — Free Prompts for GPT Image 2 Home Use Cases Prompt Guide GPT Image 2 Prompts GPT Image 2 vs Nano Banana Getting Started Tools Nano Banana GPT Image 2 Nano Banana Prompt Library Explore 400+ image prompts. Pick a result, copy its prompt, then swap in your subject. 中文 日本語 Español 한국어 Character sheets Product mockups Three views Art styles How to adapt a prompt Where should I start if I already have an image? Look for a card with a Compare button. Switch between the input and the result to see which parts changed. If the example keeps the pose but changes the clothing, start with a photo where the whole outfit is visible. Copy the prompt, attach your own image in the image tool, and replace the clothing description. Leave the pose and framing alone for the first a",
+      "source_note": "chat-shared-urls.json other_interesting (on-device) 2026-12-27"
+    },
+    {
+      "url": "https://newsletter.alphasignal.ai/?utm_source=facebookads&ut",
+      "ok": true,
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Free Daily AI Newsletter for Engineers | AlphaSignal",
+      "description": "Sign up to the AlphaSignal newsletter for the top AI news, tools and research, picked for engineers. Free, in your inbox each morning.",
+      "og_description": "Sign up to the AlphaSignal newsletter for the top AI news, tools and research, picked for engineers. Free, in your inbox each morning.",
+      "h1": "Stay on top of the latest AI News",
+      "snippet": "Free Daily AI Newsletter for Engineers | AlphaSignal Skip to main content Advertise Stay on top of the latest AI News Get a daily 5-min email summary of the most important breakthroughs in the industry. All signal. No noise. Join Join 397,254 AI engineers from Meta DeepMind Google Perplexity Cursor Pause AI moves faster than any field in history. AlphaSignal tracks every paper, repo, model and release in real time: organized, searchable, and tuned to your work. Newsletter Email Subscribe Product Feed Topics Companies Resources Newsletter Archive Advertise Support Company Editorial team About Terms Privacy Cookie preferences © 2026 AlphaSignal",
+      "source_note": "chat-shared-urls.json other_interesting (on-device) 2026-12-27"
+    },
+    {
+      "url": "https://newsletter.alphasignal.ai/?utm_source=facebookads&utm_medium=DCT_025_Reddit%20-ROW%20-%20NEWSLETTER%20LP%20-%20V2&utm_campaign=DCT_025_Reddit%20-ROW%20-%20NEWSLETTER%20",
+      "ok": true,
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Free Daily AI Newsletter for Engineers | AlphaSignal",
+      "description": "Sign up to the AlphaSignal newsletter for the top AI news, tools and research, picked for engineers. Free, in your inbox each morning.",
+      "og_description": "Sign up to the AlphaSignal newsletter for the top AI news, tools and research, picked for engineers. Free, in your inbox each morning.",
+      "h1": "Stay on top of the latest AI News",
+      "snippet": "Free Daily AI Newsletter for Engineers | AlphaSignal Skip to main content Advertise Stay on top of the latest AI News Get a daily 5-min email summary of the most important breakthroughs in the industry. All signal. No noise. Join Join 397,254 AI engineers from Meta DeepMind Google Perplexity Cursor Pause AI moves faster than any field in history. AlphaSignal tracks every paper, repo, model and release in real time: organized, searchable, and tuned to your work. Newsletter Email Subscribe Product Feed Topics Companies Resources Newsletter Archive Advertise Support Company Editorial team About Terms Privacy Cookie preferences © 2026 AlphaSignal",
+      "source_note": "chat-shared-urls.json other_interesting (on-device) 2026-12-27"
+    },
+    {
+      "url": "https://novita.ai/",
+      "ok": true,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "title": "Novita AI - AI & Agent Cloud for Developers",
+      "description": "Access open-source LLMs and multimodal models with Novita AI Model APIs. Run tools and automate workflows in isolated environments with Agent Sandbox.",
+      "og_description": "Access open-source LLMs and multimodal models with Novita AI Model APIs. Run tools and automate workflows in isolated environments with Agent Sandbox.",
+      "h1": "The AI-Native Cloud for Builders and Agents",
+      "snippet": "Novita AI - AI & Agent Cloud for Developers The website requires JavaScript to function properly. For agents: fetch the complete documentation index at llms.txt . Markdown is available with Accept: text/markdown and with .md URL variants. Model APIs Agent Sandbox Resources Pricing Sign in Model APIs Agent Sandbox The AI-Native Cloud for Builders and Agents Novita AI brings model inference and agent execution together. Build with open-source models and run AI agents in secure sandboxes. Get API Key Copy Agent Prompt Click to copy instructions for you agent: Read https://docs.novita.ai/skill.md and follow the instructions. Contact Sales Trusted by Why Novita AI Built for AI from day one. Designed for what you're actually building. Get Started Better price-performance Up to 50% less than majo",
+      "source_note": "chat-shared-urls.json other_interesting (on-device) 2026-12-27"
+    },
+    {
+      "url": "https://promptbase.com/?srsltid=AfmBOoqBgAAejJNMT2hvXWdCm5N3HVR8m0oLwKSvpmT6tOpRtETtA4U6",
+      "ok": false,
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden",
+      "source_note": "chat-shared-urls.json other_interesting (on-device) 2026-12-27"
+    },
+    {
+      "url": "https://promptbase.com/free-prompts?srsltid=AfmBOooXQ3obiesu-sq0DgDgrz-PmsDC-Bhr2WBEnVapcVJTgJeBSHII",
+      "ok": false,
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden",
+      "source_note": "chat-shared-urls.json other_interesting (on-device) 2026-12-27"
+    },
+    {
+      "url": "https://promptgather.io/prompts/gpt-ima",
+      "ok": false,
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "source_note": "chat-shared-urls.json other_interesting (on-device) 2026-12-27"
+    },
+    {
+      "url": "https://promptgather.io/prompts/gpt-image-2",
+      "ok": true,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "title": "GPT Image 2 Prompt Library - Free Prompts & Examples - PromptGather.io",
+      "description": "Browse GPT Image 2 prompts and examples. Discover prompt ideas for photorealistic images, accurate text rendering, UI mockups, product visuals, and image editing workflows with OpenAI's GPT Image 2.",
+      "og_description": "Browse GPT Image 2 prompts and examples. Discover prompt ideas for photorealistic images, accurate text rendering, UI mockups, product visuals, and image editing workflows with OpenAI's GPT Image 2.",
+      "h1": "Discover Useful GPT Image 2 Prompts and Real Examples",
+      "snippet": "GPT Image 2 Prompt Library - Free Prompts & Examples - PromptGather.io --> --> tag --> AI Music Generator — turn any idea into a full song, just by chatting. Free to start! AI Songs · Free to start Start Free Prompt Gather .io Home Video AI AI Video Tools Text to Video AI Generate AI videos from text Image to Video AI Generate AI videos from images AI Video Models Seedance 2.5 HOT Seedance 2.0 Veo 3 HOT Gemini Omni HOT Wan 2.7 Video Wan 2.6 Kling 3.0 HOT Kling 2.6 HOT Grok Imagine MiniMax H3 HOT Hailuo 2.3 Image AI AI Image Tools Text to Image AI Generate AI images from text Image to Image AI Generate AI images from images AI Image Models GPT Image 2.5 HOT GPT Image 2 Wan 2.7 Image HOT Z-Image HOT Flux.2 Pro HOT Nano Banana 2 HOT Nano Banana Pro HOT Seedream 5.0 Lite Seedream 4.5 GPT Image",
+      "source_note": "chat-shared-urls.json other_interesting (on-device) 2026-12-27"
+    },
+    {
+      "url": "https://serpapi.com/integrations",
+      "ok": true,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "title": "SerpApi: Integrations",
+      "description": "Easy integration. SerpApi provides APIs and integrations for multiple programming languages and AI tools, including Model Context Protocol (MCP).",
+      "og_description": "Easy integration. SerpApi provides APIs and integrations for multiple programming languages and AI tools, including Model Context Protocol (MCP).",
+      "h1": "SerpApi Integrations & SDKs",
+      "snippet": "SerpApi: Integrations APIs Solutions Integrations Features Pricing Company Sign In Register APIs Integrations Features Pricing Use Cases Team Careers FAQ Contact Us Sign In Register Pricing Choose the plan that suits you best. Standard Enterprise APIs Explore the search engines we support or check out our complete API list. Google Search API Google Light Search API Google AI Mode API Google AI Overview API Google Ads API Google Ads Transparency API Google Autocomplete API Google Books API Google Events API Google Finance API Google Finance Autocomplete API Google Finance Markets API Google Flights API Google Flights Autocomplete API Google Flights Calendar API Google Flights Deals API Google Forums API Google Gemini API Google Hotels API Google Hotels Autocomplete API Google Hotels Photos ",
+      "source_note": "chat-shared-urls.json other_interesting (on-device) 2026-12-27"
+    },
+    {
+      "url": "https://ssstik.io/",
+      "ok": true,
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "title": "TikTok Downloader - Download TikTok Video Without Watermark",
+      "description": "Fastest TikTok video downloader! Save TikTok videos in HD with two taps, fast and free. With or without a watermark online – start now for high-quality downloads!",
+      "og_description": "Fastest TikTok video downloader! Save TikTok videos in HD with two taps, fast and free. With or without a watermark online – start now for high-quality downloads!",
+      "h1": "TikTok Video Downloader",
+      "snippet": "TikTok Downloader - Download TikTok Video Without Watermark sssTik Download TikTok Stories APK Download TikTok MP3 Install App TikTok Video Downloader Paste Clear Download Please wait Unlimited Save TikTok videos as much as you need - without any limits. No Watermark! Download TikTok video in MP4 or remove a TT logo. MP4 and MP3 Save files in HD quality, convert TikTok to MP4 or MP3. Download TikTok videos online SSSTik is a free TikTok download tool that helps you download TikTok videos without watermark online. Save TT videos with the highest quality in an MP4 file format and HD resolution. To find out how to use the TikTok watermark remover, follow the instructions below. Here’s how it’s done: How to download TikTok without watermark? Find a TT - Open the TikTok app on your mobile devic",
+      "source_note": "chat-shared-urls.json other_interesting (on-device) 2026-12-27"
+    },
+    {
+      "url": "https://ssstik.io/download-tiktok-mp3#google_vignette",
+      "ok": true,
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Download TikTok MP3 online with Free Tik Tok mp3 downloader",
+      "description": "Download TikTok MP3 or MP4 for free, no watermark, no registration! Save videos or audio fast and easy online with our TikTok converter. Start now!",
+      "og_description": "Download TikTok MP3 or MP4 for free, no watermark, no registration! Save videos or audio fast and easy online with our TikTok converter. Start now!",
+      "h1": "Download TikTok MP3",
+      "snippet": "Download TikTok MP3 online with Free Tik Tok mp3 downloader sssTik Download TikTok Stories APK Download TikTok MP3 Install App Download TikTok MP3 Paste Clear Download Please wait If you want to download TikTok audio, paste the TT link on this page and then press the button. TikTok, ex musically (also known as Douyin in China) is a social network for viewing and creating short viral videos. The application for this social network takes leading positions for the number of installations worldwide. The official app allows you to save your videos, as well as your friends’ videos, but the bad news is that each saved video will have a watermark www.ssstik.io TikTok downloader offers you the fastest way to download videos from TikTok in mp3 or mp4. Download one video and see how it works. Find th",
+      "source_note": "chat-shared-urls.json other_interesting (on-device) 2026-12-27"
+    }
+  ],
+  "notes": [
+    "Play Store pages: HTTP 200; visible content extracted; JSON-LD not present in shell. TikTok: oembed public endpoint used (no login). DeepSeek share: 403. No secrets stored."
+  ],
+  "updated": "2026-12-27T10:26:59Z",
+  "note": "expanded with other_interesting non-social URLs mined 2026-12-27"
+}

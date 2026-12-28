@@ -1,0 +1,143 @@
+{
+  "mined_at": "2026-12-27",
+  "source": "github-search",
+  "query": "bluesky mastodon mcp server",
+  "items": [
+    {
+      "name": "publora/skills",
+      "url": "https://github.com/publora/skills",
+      "stars": 80,
+      "description": "Official Publora skills for AI agents: post and schedule to LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon and Telegram from Claude Code, Codex, Cursor or OpenClaw throu",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "bluesky",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "content-scheduling",
+        "instagram-automation"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "postbasehq/postbase",
+      "url": "https://github.com/postbasehq/postbase",
+      "stars": 35,
+      "description": "Open-source social media scheduler with an MCP server: post to X, LinkedIn, Bluesky, Mastodon, TikTok and YouTube, or let your AI do it.",
+      "topics": [
+        "ai",
+        "bluesky",
+        "buffer-alternative",
+        "linkedin",
+        "mastodon",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol"
+      ],
+      "license": "AGPL-3.0"
+    },
+    {
+      "name": "postbasehq/mcp",
+      "url": "https://github.com/postbasehq/mcp",
+      "stars": 10,
+      "description": "MCP server for Postbase: let Claude, Cursor or any MCP client schedule posts and threads to X, LinkedIn, Bluesky and Mastodon.",
+      "topics": [
+        "bluesky",
+        "claude",
+        "cursor",
+        "linkedin",
+        "mastodon",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol"
+      ],
+      "license": "AGPL-3.0"
+    },
+    {
+      "name": "MendleM/Pipepost",
+      "url": "https://github.com/MendleM/Pipepost",
+      "stars": 5,
+      "description": "MCP server to publish to Dev.to, Ghost, Hashnode, WordPress, Medium, LinkedIn, X, Bluesky, Mastodon from Claude Code. SEO scoring, canonical-URL wiring, social-post generation, Unsplash covers, IndexN",
+      "topics": [
+        "bluesky",
+        "claude-code",
+        "content-publishing",
+        "devto",
+        "ghost-blog",
+        "hashnode",
+        "linkedin",
+        "mcp"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "kareem2099/DotShare",
+      "url": "https://github.com/kareem2099/DotShare",
+      "stars": 3,
+      "description": "Let AI agents draft and publish posts to X, LinkedIn, Bluesky, Mastodon, Telegram, Discord and Dev.to, only after you approve the exact preview. MCP server, CLI and VS Code extension.",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "bluesky",
+        "build-in-public",
+        "claude-code",
+        "cli",
+        "devto",
+        "linkedin"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "Aleksey-Panf/crosspost-mcp",
+      "url": "https://github.com/Aleksey-Panf/crosspost-mcp",
+      "stars": 2,
+      "description": "MCP server for AI agents to cross-post to Telegram, Discord, Mastodon, Bluesky, and Reddit using free APIs only",
+      "topics": [
+        "ai-agents",
+        "automation",
+        "claude-code",
+        "crossposting",
+        "discord-webhook",
+        "fastmcp",
+        "llm-tools",
+        "mcp"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "postory-io/postory-agent",
+      "url": "https://github.com/postory-io/postory-agent",
+      "stars": 2,
+      "description": "Your AI social media studio: create posts, images and short videos, then schedule and publish them to X, Threads, Bluesky, LinkedIn, Instagram, Facebook, TikTok, YouTube, Pinterest, Mastodon, Telegram",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "bluesky",
+        "claude-code",
+        "claude-code-plugin",
+        "codex",
+        "codex-plugin",
+        "cursor-plugin"
+      ],
+      "license": "NOASSERTION"
+    },
+    {
+      "name": "iHatePostingOrg/agent-skill",
+      "url": "https://github.com/iHatePostingOrg/agent-skill",
+      "stars": 2,
+      "description": "Let Claude, Claude Code, Cursor, Gemini CLI, Grok Build, Kimi Code and Qwen Code draft, check, schedule and publish posts on 14 social networks (X, LinkedIn, Instagram, Facebook, TikTok, YouTube, Thre",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "bluesky",
+        "claude",
+        "claude-code",
+        "claude-code-plugin",
+        "cursor",
+        "gemini-cli-extension"
+      ],
+      "license": "MIT"
+    }
+  ]
+}

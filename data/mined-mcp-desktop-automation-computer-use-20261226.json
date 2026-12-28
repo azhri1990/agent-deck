@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server desktop automation computer use",
+  "count": 8,
+  "items": [
+    {
+      "repo": "mrpulor-gh/nuphus-mcp",
+      "stars": 338,
+      "desc": "Desktop automation MCP server — computer use for any AI agent: control screen, windows, mouse/keyboard, and Chrome via Model Context Protocol (stdio). Not a DSH",
+      "url": "https://github.com/mrpulor-gh/nuphus-mcp",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "sandraschi/windows-computer-use-mcp",
+      "stars": 68,
+      "desc": "Windows Computer Use for AI Agents. Both a tool (22 MCP tools for click, type, screenshot, OCR, UI inspection) and an agent (autonomous mission engine, macro re",
+      "url": "https://github.com/sandraschi/windows-computer-use-mcp",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "Sensrey/Sensreys-windows-computer-use-pro",
+      "stars": 57,
+      "desc": "High-precision, zero-lockout Windows desktop automation MCP server & Agent Skill kit (Enhanced Windows-MCP v3.1: 3ms Win32 inventory, zero-mouse isolated STA UI",
+      "url": "https://github.com/Sensrey/Sensreys-windows-computer-use-pro",
+      "updated": "2026-12-26"
+    },
+    {
+      "repo": "Harusame64/desktop-touch-mcp",
+      "stars": 28,
+      "desc": "Windows computer-use MCP server: drive any desktop app via semantic discover-then-act targeting (entities + leases, not pixel coordinates), with per-action perc",
+      "url": "https://github.com/Harusame64/desktop-touch-mcp",
+      "updated": "2026-12-03"
+    },
+    {
+      "repo": "VersoXBT/desktop-pilot-mcp",
+      "stars": 13,
+      "desc": "Universal macOS app automation MCP server — 30-100x faster than screenshot-based computer-use. Uses Accessibility API, AppleScript, and CGEvent.",
+      "url": "https://github.com/VersoXBT/desktop-pilot-mcp",
+      "updated": "2026-11-13"
+    },
+    {
+      "repo": "AIYantra/extra",
+      "stars": 12,
+      "desc": "Open-source Computer Use MCP server for Windows, macOS, and Linux. Native accessibility trees, GPU perception, and local desktop automation.",
+      "url": "https://github.com/AIYantra/extra",
+      "updated": "2026-12-26"
+    },
+    {
+      "repo": "Jason26214/omni-computer-use",
+      "stars": 10,
+      "desc": "Windows computer-use MCP server - 1:1 replica of Claude Desktop's tool surface, for the Claude Code CLI or any MCP client. Screenshots, mouse, keyboard, multi-m",
+      "url": "https://github.com/Jason26214/omni-computer-use",
+      "updated": "2026-11-26"
+    },
+    {
+      "repo": "shamisen-dev/gemini-mcp-hub",
+      "stars": 9,
+      "desc": "零依赖 Go 单文件 Windows MCP Server (32 工具)：内核级零打扰隔离桌面 Computer Use、实时侧边栏监视接管与 Cloudflare 永久隧道 | Zero-dependency Go MCP Hub for Gemini Web with OS-isolated virtual de",
+      "url": "https://github.com/shamisen-dev/gemini-mcp-hub",
+      "updated": "2026-12-24"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server analytics data",
+  "count": 8,
+  "items": [
+    {
+      "repo": "googleanalytics/google-analytics-mcp",
+      "stars": 4056,
+      "desc": "MCP server for Google Analytics. Lets AI assistants like Gemini and Claude query Google Analytics reports, realtime data, and account/property info via the Admi",
+      "url": "https://github.com/googleanalytics/google-analytics-mcp",
+      "updated": "2026-12-26"
+    },
+    {
+      "repo": "retentioneering/retentioneering-tools",
+      "stars": 956,
+      "desc": "Python toolkit, MCP server, and agent skills for reproducible, auditable clickstream and event log analytics. Helps AI agents, data scientists and analysts buil",
+      "url": "https://github.com/retentioneering/retentioneering-tools",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "saurabhsharma2u/search-console-mcp",
+      "stars": 347,
+      "desc": "Search & analytics data as infrastructure — MCP server for Google Search Console, Bing Webmaster Tools, Google Adsense and GA4, designed for AI agents and autom",
+      "url": "https://github.com/saurabhsharma2u/search-console-mcp",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "surendranb/google-analytics-mcp",
+      "stars": 242,
+      "desc": "Google Analytics 4 data to AI agents, agentic workflows, and MCP clients. Give agents analysis-ready access to website traffic, user behavior, and performance d",
+      "url": "https://github.com/surendranb/google-analytics-mcp",
+      "updated": "2026-11-27"
+    },
+    {
+      "repo": "mcpHQ/awesome-mcp-servers",
+      "stars": 209,
+      "desc": "A curated catalog of Model Context Protocol (MCP) servers for discovering and integrating AI tools, data sources, and services. Explore MCP servers across datab",
+      "url": "https://github.com/mcpHQ/awesome-mcp-servers",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "disler/quick-data-mcp",
+      "stars": 149,
+      "desc": "Prompt focused MCP Server for .json and .csv agentic data analytics for Claude Code",
+      "url": "https://github.com/disler/quick-data-mcp",
+      "updated": "2026-11-30"
+    },
+    {
+      "repo": "cobanov/teslamate-mcp",
+      "stars": 147,
+      "desc": "A Model Context Protocol (MCP) server that provides access to your TeslaMate database, allowing AI assistants to query Tesla vehicle data and analytics.",
+      "url": "https://github.com/cobanov/teslamate-mcp",
+      "updated": "2026-12-19"
+    },
+    {
+      "repo": "santhoshravindran7/Fabric-Analytics-MCP",
+      "stars": 111,
+      "desc": "A Model Context Protocol (MCP) server that enables AI assistants to securely access and analyze Microsoft Fabric Analytics data through authenticated API calls.",
+      "url": "https://github.com/santhoshravindran7/Fabric-Analytics-MCP",
+      "updated": "2026-12-03"
+    }
+  ]
+}

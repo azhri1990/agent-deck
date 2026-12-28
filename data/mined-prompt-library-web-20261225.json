@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "prompt library ai web app",
+  "count": 8,
+  "items": [
+    {
+      "repo": "weam-ai/weam",
+      "stars": 225,
+      "desc": "Web app for teams of 20+ members. In-built connections to major LLMs via API. Share chats, prompts, and agents in team or private folders. M",
+      "url": "https://github.com/weam-ai/weam",
+      "updated": "2026-12-02"
+    },
+    {
+      "repo": "falktravis/Prompt-Builder",
+      "stars": 134,
+      "desc": "Modular Prompting IDE - A lightweight web app allowing developers to componentize their prompt library for better, faster prompts.",
+      "url": "https://github.com/falktravis/Prompt-Builder",
+      "updated": "2026-11-15"
+    },
+    {
+      "repo": "SarutobiSasuke8/Prompt-Library",
+      "stars": 9,
+      "desc": "A curated library of production-ready system prompts for building with AI. Static, dark-themed, mobile-first web app. No frameworks, no buil",
+      "url": "https://github.com/SarutobiSasuke8/Prompt-Library",
+      "updated": "2026-10-18"
+    },
+    {
+      "repo": "1999AZZAR/prompt-sanctuary",
+      "stars": 5,
+      "desc": "A Flask web app employing the Generative AI API. Users create custom or random prompts, exploring creative possibilities. Structured or spon",
+      "url": "https://github.com/1999AZZAR/prompt-sanctuary",
+      "updated": "2026-08-25"
+    },
+    {
+      "repo": "AryamanSi17/prompts",
+      "stars": 2,
+      "desc": "Prompt library web app (client + server), deployed on Vercel",
+      "url": "https://github.com/AryamanSi17/prompts",
+      "updated": "2026-11-10"
+    },
+    {
+      "repo": "Srinidhi262005/promptcraft-ai",
+      "stars": 2,
+      "desc": "PromptCraft AI: A full-stack web app that turns raw prompts into professional, structured instructions. Features a smart improver (Role+Task",
+      "url": "https://github.com/Srinidhi262005/promptcraft-ai",
+      "updated": "2026-07-27"
+    },
+    {
+      "repo": "liatrio-labs/prompt-library-app",
+      "stars": 1,
+      "desc": "Next.js web application for discovering, organizing, and sharing AI prompts with Supabase backend and search capabilities",
+      "url": "https://github.com/liatrio-labs/prompt-library-app",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "HeyBo-AI-Chat/PromptIQ",
+      "stars": 1,
+      "desc": "PromptIQ is a free, API-powered web app that engineers better AI prompts from plain-language descriptions. Features a prompt generator, 9-le",
+      "url": "https://github.com/HeyBo-AI-Chat/PromptIQ",
+      "updated": "2026-11-04"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "generated": "2026-12-25",
+  "query": "mobile web terminal dashboard self hosted",
+  "count": 3,
+  "items": [
+    {
+      "repo": "voglster/lumbergh",
+      "stars": 33,
+      "desc": "Self-hosted web dashboard for supervising multiple Claude Code AI sessions in tmux. Live terminals, real-time git diffs, file browser, todo ",
+      "url": "https://github.com/voglster/lumbergh",
+      "updated": "2026-12-21"
+    },
+    {
+      "repo": "lucafchala/homelab-webssh",
+      "stars": 1,
+      "desc": "Self-hosted web SSH console for your homelab: browser terminals that survive disconnects, SFTP file manager, Docker/systemd dashboard, offli",
+      "url": "https://github.com/lucafchala/homelab-webssh",
+      "updated": "2026-10-02"
+    },
+    {
+      "repo": "crazyqin/unraid-plus",
+      "stars": 0,
+      "desc": "A web-first, self-hosted Unraid server manager. Connect via SSH with password or key auth, monitor CPU/memory/storage/Docker/VMs, manage fil",
+      "url": "https://github.com/crazyqin/unraid-plus",
+      "updated": "2026-07-24"
+    }
+  ]
+}

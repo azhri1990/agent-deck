@@ -1,0 +1,60 @@
+{
+  "generated": "2026-12-25",
+  "source": "websearch+f-droid",
+  "count": 9,
+  "items": [
+    {
+      "name": "Maskan — Private AI Chat",
+      "package": "app.maskan.chat",
+      "url": "https://f-droid.org/en/packages/app.maskan.chat",
+      "desc": "BYO API key (OpenAI/Anthropic/Gemini/DeepSeek/Groq/Mistral/OpenRouter/Together/local Ollama/LM Studio). Private chat."
+    },
+    {
+      "name": "oxproxion",
+      "package": "io.github.stardomains3.oxproxion",
+      "url": "https://f-droid.org/en/packages/io.github.stardomains3.oxproxion",
+      "desc": "Chat with OpenRouter models or local models (Ollama/LM Studio/llama.cpp/MLX LM). Multi-model support."
+    },
+    {
+      "name": "Knotwork",
+      "package": "app.knotwork.android",
+      "url": "https://f-droid.org/en/packages/app.knotwork.android",
+      "desc": "Local AI agent/chat with editable node pipeline (on-device LLM + optional cloud LLM + tools)."
+    },
+    {
+      "name": "Agent (Hermes Agent)",
+      "package": "com.mobilefork.hermesagent",
+      "url": "https://f-droid.org/en/packages/com.mobilefork.hermesagent",
+      "desc": "Local AI chat and practical device workflows; choose local model in settings."
+    },
+    {
+      "name": "NekoChat",
+      "package": "app.auriel.realm.nekochat",
+      "url": "https://f-droid.org/en/packages/app.auriel.realm.nekochat",
+      "desc": "On-device LLM chat via own C++ inference engine; no accounts/ads/analytics."
+    },
+    {
+      "name": "Agora",
+      "package": "com.newoether.agora",
+      "url": "https://f-droid.org/en/packages/com.newoether.agora",
+      "desc": "Agentic workflows/remote control; pairs with desktop; local-first chats."
+    },
+    {
+      "name": "Maid Native",
+      "package": "com.hatsyrei.maidnative",
+      "url": "https://f-droid.org/en/packages/com.hatsyrei.maidnative",
+      "desc": "Lightweight Material3 client for own OpenAI-compatible server (llama.cpp/Ollama/LM Studio). No telemetry."
+    },
+    {
+      "name": "Kai 9000",
+      "package": "com.inspiredandroid.kai",
+      "url": "https://f-droid.org/en/packages/com.inspiredandroid.kai",
+      "desc": "Direct-to-provider API calls (or local models); open source, no tracking."
+    },
+    {
+      "name": "AI Chat category",
+      "url": "https://f-droid.org/en/categories/ai-chat/",
+      "desc": "F-Droid AI Chat category listing."
+    }
+  ]
+}

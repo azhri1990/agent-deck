@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "free llm api resources",
+  "count": 8,
+  "items": [
+    {
+      "repo": "CelaDaniel/free-ai-resources-x",
+      "stars": 1064,
+      "desc": "🌟 A curated collection of free, high quality AI tools 🤖, APIs 🔗, datasets 📊, and learning resources 📚 covering machine learning 🧠, deep lear",
+      "url": "https://github.com/CelaDaniel/free-ai-resources-x",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "abbosaliboev/free-ai-bible",
+      "stars": 257,
+      "desc": "🧠 The Ultimate Directory of Free AI APIs & Tools for Developers 2026 — Free LLM APIs, Image Generation, Model Hosting, Local AI. No credit c",
+      "url": "https://github.com/abbosaliboev/free-ai-bible",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "jtig37/free-llm-api-resources",
+      "stars": 246,
+      "desc": "A list of free LLM inference resources accessible via API.",
+      "url": "https://github.com/jtig37/free-llm-api-resources",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "CYBIRD-D/FREE-LLM-API-Provider",
+      "stars": 136,
+      "desc": "This is a list of free LLM provider resources accessible via API. Including some cn platform  免费llm api平台（包括cn平台）",
+      "url": "https://github.com/CYBIRD-D/FREE-LLM-API-Provider",
+      "updated": "2026-12-20"
+    },
+    {
+      "repo": "xinrui-z/free-llm",
+      "stars": 31,
+      "desc": "🔥 Free LLM APIs & Resources List — collect free GPT / Claude / open-source LLM endpoints, tools and guides for developers.",
+      "url": "https://github.com/xinrui-z/free-llm",
+      "updated": "2026-12-18"
+    },
+    {
+      "repo": "Krushnaapatil/free-llm-api-resources",
+      "stars": 24,
+      "desc": "Free LLM API Resources is a curated list of providers that offer free access or trial credits for API-based LLM usage. It is designed to hel",
+      "url": "https://github.com/Krushnaapatil/free-llm-api-resources",
+      "updated": "2026-12-13"
+    },
+    {
+      "repo": "tatn/awesome-free-ai-apis",
+      "stars": 15,
+      "desc": "A curated list of free AI and LLM API resources with rate limits and pricing details",
+      "url": "https://github.com/tatn/awesome-free-ai-apis",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "jobsimi/awesome-llm-free-apis",
+      "stars": 13,
+      "desc": "😎 Awesome lists about free apis powered by large language model(LLM)",
+      "url": "https://github.com/jobsimi/awesome-llm-free-apis",
+      "updated": "2026-12-13"
+    }
+  ]
+}

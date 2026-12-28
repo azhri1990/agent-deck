@@ -1,0 +1,62 @@
+{
+  "generated": "2026-12-25",
+  "count": 8,
+  "items": [
+    {
+      "repo": "droidrun/mobilerun",
+      "stars": 10486,
+      "desc": "Open-source mobile automation framework for Android and iOS. Use Python, the CLI, or MCP to control local devices and emulators or automate ",
+      "url": "https://github.com/droidrun/mobilerun",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "JetBrains/koog",
+      "stars": 4698,
+      "desc": "Koog is a JVM (Java and Kotlin) framework for building predictable, fault-tolerant and enterprise-ready AI agents across all platforms – fro",
+      "url": "https://github.com/JetBrains/koog",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "cirosantilli/china-dictatorship",
+      "stars": 3421,
+      "desc": "反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠状病毒审查郝海东新疆改造中心六四事件法轮功 996.ICU709大抓捕巴拿马文件邓家",
+      "url": "https://github.com/cirosantilli/china-dictatorship",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "gege-circle/.github",
+      "stars": 2176,
+      "desc": "这里是GitHub的草场，也是戈戈圈爱好者的交流地，主要讨论动漫、游戏、科技、人文、生活等所有话题，欢迎各位小伙伴们在此讨论趣事。This is GitHub grassland, and the community place for Gege circle lovers, m",
+      "url": "https://github.com/gege-circle/.github",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "Core-Mate/OpenGUI",
+      "stars": 1799,
+      "desc": "OpenGUI is an Android GUI agent framework for phone-use AI that can see, plan, and operate real mobile apps through the GUI.",
+      "url": "https://github.com/Core-Mate/OpenGUI",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "Meliwat/awesome-ios-design-md",
+      "stars": 685,
+      "desc": "200 production-grade DESIGN.md design systems for the world's best apps. Framework-neutral plus SwiftUI, Jetpack Compose, and Expo. Hand one",
+      "url": "https://github.com/Meliwat/awesome-ios-design-md",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "mozarkai/optics-framework",
+      "stars": 608,
+      "desc": "Open-source test automation for Android, iOS, web, smart TV (Android TV, Tizen, webOS) and Bluetooth (BLE) devices. Write tests as CSV/YAML,",
+      "url": "https://github.com/mozarkai/optics-framework",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "HoangNguyen0403/agent-skills-standard",
+      "stars": 601,
+      "desc": "A collection of Agent Skills Standard and Best Practice for Programming Languages, Frameworks that help our AI Agent follow best practies on",
+      "url": "https://github.com/HoangNguyen0403/agent-skills-standard",
+      "updated": "2026-12-24"
+    }
+  ]
+}

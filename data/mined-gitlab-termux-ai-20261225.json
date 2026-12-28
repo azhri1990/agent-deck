@@ -1,0 +1,36 @@
+{
+  "generated": "2026-12-25",
+  "source": "gitlab",
+  "query": "termux ai agent",
+  "count": 4,
+  "items": [
+    {
+      "repo": "malwar77/termux-ai-lab",
+      "stars": 0,
+      "desc": "One-command AI coding lab for Termux (Android) + desktop: Debian proot, agent CLI, local web UI",
+      "url": "https://gitlab.com/malwar77/termux-ai-lab",
+      "updated": "2026-12-05"
+    },
+    {
+      "repo": "aa22396584/grok-build-termux",
+      "stars": 0,
+      "desc": "Unofficial native port of the Grok Build terminal AI coding agent for Android / Termux (Bionic, 16 KiB pages).",
+      "url": "https://gitlab.com/aa22396584/grok-build-termux",
+      "updated": "2026-11-10"
+    },
+    {
+      "repo": "drstone101/Hermes-Agent-On-Android",
+      "stars": 0,
+      "desc": "Run Hermes Agent - a self-evolving AI assistant - on any Android device using Termux. One-line installation.",
+      "url": "https://gitlab.com/drstone101/Hermes-Agent-On-Android",
+      "updated": "2026-06-13"
+    },
+    {
+      "repo": "soli-rsa/zerm",
+      "stars": 0,
+      "desc": "Zerm is a Neovim Runtime Platform for Termux that combines terminal multiplexing, workspace management, AI agents, local LLMs, automation wo",
+      "url": "https://gitlab.com/soli-rsa/zerm",
+      "updated": "2026-06-04"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "generated": "2026-12-25",
+  "query": "free ai provider",
+  "count": 10,
+  "items": [
+    {
+      "name": "@marinoscar/platform-ai-providers",
+      "version": "0.1.0-next.5",
+      "desc": "Framework-free AI provider adapters (OpenAI, OpenAI-compatible, Azure OpenAI, Anthropic, Gemini) and their core types. Runs in a plain Node ",
+      "url": "https://www.npmjs.com/package/@marinoscar/platform-ai-providers"
+    },
+    {
+      "name": "everyai-core",
+      "version": "1.1.3",
+      "desc": "Connect to every free AI provider with zero setup",
+      "url": "https://www.npmjs.com/package/everyai-core"
+    },
+    {
+      "name": "@ai-sdk/provider",
+      "version": "4.0.43",
+      "desc": "Provider specification and TypeScript interfaces for the AI SDK.",
+      "url": "https://www.npmjs.com/package/@ai-sdk/provider"
+    },
+    {
+      "name": "@ai-sdk/provider-utils",
+      "version": "5.0.99",
+      "desc": "Shared utilities for implementing AI SDK providers and integrations in TypeScript.",
+      "url": "https://www.npmjs.com/package/@ai-sdk/provider-utils"
+    },
+    {
+      "name": "hypeai",
+      "version": "1.0.0",
+      "desc": "Free AI provider in Node.js environment",
+      "url": "https://www.npmjs.com/package/hypeai"
+    },
+    {
+      "name": "@ai-sdk/gateway",
+      "version": "4.0.180",
+      "desc": "Vercel AI Gateway provider for the AI SDK — call 100+ models from OpenAI, Anthropic, Google, and more with one API key, fallbacks, and obser",
+      "url": "https://www.npmjs.com/package/@ai-sdk/gateway"
+    },
+    {
+      "name": "@ai-sdk/anthropic",
+      "version": "4.0.128",
+      "desc": "Anthropic provider for the AI SDK — use Claude models in TypeScript with typed structured outputs, streaming, tool loops, and agents.",
+      "url": "https://www.npmjs.com/package/@ai-sdk/anthropic"
+    },
+    {
+      "name": "ollama-ai-provider-v2",
+      "version": "4.1.0",
+      "desc": "Use Ollama with the Vercel AI SDK, implementing the official Ollama API. This provider has minimal dependencies and is web-compatible out of",
+      "url": "https://www.npmjs.com/package/ollama-ai-provider-v2"
+    },
+    {
+      "name": "@ai-sdk/openai",
+      "version": "4.0.144",
+      "desc": "OpenAI provider for the AI SDK — use OpenAI models in TypeScript with typed structured outputs, streaming, tool loops, and agents.",
+      "url": "https://www.npmjs.com/package/@ai-sdk/openai"
+    },
+    {
+      "name": "@openrouter/ai-sdk-provider",
+      "version": "3.1.0",
+      "desc": "![hero illustration](./assets/banner.png)",
+      "url": "https://www.npmjs.com/package/@openrouter/ai-sdk-provider"
+    }
+  ]
+}

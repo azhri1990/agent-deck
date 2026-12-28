@@ -1,0 +1,67 @@
+{
+  "generated": "2026-12-25",
+  "query": "openai compatible proxy gateway",
+  "count": 10,
+  "items": [
+    {
+      "name": "@ai-sdk/openai-compatible",
+      "version": "3.0.112",
+      "desc": "OpenAI-compatible provider for the AI SDK — connect Ollama, vLLM, LM Studio, and any OpenAI-compatible API to AI SDK's TypeScript primitives",
+      "url": "https://www.npmjs.com/package/@ai-sdk/openai-compatible"
+    },
+    {
+      "name": "@ai-sdk/openai",
+      "version": "4.0.144",
+      "desc": "OpenAI provider for the AI SDK — use OpenAI models in TypeScript with typed structured outputs, streaming, tool loops, and agents.",
+      "url": "https://www.npmjs.com/package/@ai-sdk/openai"
+    },
+    {
+      "name": "@ai-sdk/azure",
+      "version": "4.0.152",
+      "desc": "Azure OpenAI provider for the AI SDK — use Azure OpenAI models in TypeScript with typed structured outputs, streaming, tool loops, and agent",
+      "url": "https://www.npmjs.com/package/@ai-sdk/azure"
+    },
+    {
+      "name": "@encodets/copilot-api",
+      "version": "2.0.0-rc.9",
+      "desc": "GitHub Copilot, OpenAI Codex, and third-party AI provider gateway with OpenAI and Anthropic API compatibility.",
+      "url": "https://www.npmjs.com/package/@encodets/copilot-api"
+    },
+    {
+      "name": "@qwen-code/arena-agent",
+      "version": "0.0.8",
+      "desc": "A TypeScript CodeAgent harness reconstructed from Arena message and tool traces.",
+      "url": "https://www.npmjs.com/package/@qwen-code/arena-agent"
+    },
+    {
+      "name": "@openai/codex-responses-api-proxy",
+      "version": "0.180.0",
+      "desc": "<p align=\"center\"><code>npm i -g @openai/codex-responses-api-proxy</code> to install <code>codex-responses-api-proxy</code></p>",
+      "url": "https://www.npmjs.com/package/@openai/codex-responses-api-proxy"
+    },
+    {
+      "name": "http-proxy-middleware",
+      "version": "4.2.2",
+      "desc": "The one-liner node.js proxy middleware for connect, express, next.js and more",
+      "url": "https://www.npmjs.com/package/http-proxy-middleware"
+    },
+    {
+      "name": "cli-openai-proxy",
+      "version": "0.7.0",
+      "desc": "OpenAI-compatible API for Claude Code and Codex, with outbound-only reverse tunneling and automated gateway setup for Collavre or any compat",
+      "url": "https://www.npmjs.com/package/cli-openai-proxy"
+    },
+    {
+      "name": "@agentproto/inference-endpoint",
+      "version": "1.0.21",
+      "desc": "@agentproto/inference-endpoint — a multi-surface inference proxy gateway. Exposes Anthropic Messages, OpenAI Chat Completions, and OpenAI Re",
+      "url": "https://www.npmjs.com/package/@agentproto/inference-endpoint"
+    },
+    {
+      "name": "harmony-reflect",
+      "version": "1.6.2",
+      "desc": "ES5 shim for ES6 (ECMAScript 6) Reflect and Proxy objects",
+      "url": "https://www.npmjs.com/package/harmony-reflect"
+    }
+  ]
+}

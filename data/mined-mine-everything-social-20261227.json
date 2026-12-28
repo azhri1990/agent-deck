@@ -1,0 +1,370 @@
+{
+  "mine": "mined-mine-everything-social-20261227",
+  "mined_at": "2026-12-27T10:59:22Z",
+  "origin": "~/mine-everything-2026-12-25/social/*.json (on-device HN/reddit/pullpush dumps)",
+  "note": "Relevant HN/social hits from on-device mine-everything dumps; deduped against existing mines.",
+  "total_hits_scanned": 176,
+  "total_new": 45,
+  "items": [
+    {
+      "source_file": "hn_opencode_plugin.json",
+      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+      "url": "https://github.com/day50-dev/unrefuse",
+      "points": 143,
+      "num_comments": 27,
+      "created_at": "2026-12-22T03:39:25Z"
+    },
+    {
+      "source_file": "hn_android_coding_agent.json",
+      "title": "Show HN: Firebender, a simple coding agent for Android Engineers",
+      "url": "https://docs.firebender.com/get-started/agent",
+      "points": 53,
+      "num_comments": 18,
+      "created_at": "2025-03-03T17:48:57Z"
+    },
+    {
+      "source_file": "hn_termux_ai_agent.json",
+      "title": "Show HN: Teemux – Zero-config log multiplexer with built-in MCP server",
+      "url": "https://teemux.com/",
+      "points": 11,
+      "num_comments": 9,
+      "created_at": "2026-01-23T15:49:35Z"
+    },
+    {
+      "source_file": "hn_local_llm_gateway.json",
+      "title": "Show HN: Attach Gateway – one-command OIDC/DID auth for local LLMs",
+      "url": "https://github.com/attach-dev/attach-gateway",
+      "points": 7,
+      "num_comments": 0,
+      "created_at": "2025-06-30T18:08:23Z"
+    },
+    {
+      "source_file": "hn_opencode_skills.json",
+      "title": "Show HN: Mini-coder – small, fast CLI coding agent",
+      "url": "https://github.com/sacenox/mini-coder",
+      "points": 6,
+      "num_comments": 0,
+      "created_at": "2026-03-02T09:03:43Z"
+    },
+    {
+      "source_file": "hn_android_coding_agent.json",
+      "title": "Show HN: Horus – Turn an old Android phone into a box for coding agents",
+      "url": "https://github.com/scarif-labs/horus",
+      "points": 5,
+      "num_comments": 2,
+      "created_at": "2026-11-24T12:25:39Z"
+    },
+    {
+      "source_file": "hn_local_llm_gateway.json",
+      "title": "Show HN: Sipp – Run small local LLMs in browser 3x faster",
+      "url": "https://www.sipp.sh",
+      "points": 5,
+      "num_comments": 3,
+      "created_at": "2026-06-24T14:52:44Z"
+    },
+    {
+      "source_file": "hn_local_llm_gateway.json",
+      "title": "Show HN: I made PromptMask, a local LLM-based privacy filter for cloud LLMs",
+      "url": "https://github.com/cxumol/promptmask",
+      "points": 4,
+      "num_comments": 0,
+      "created_at": "2025-08-26T23:42:41Z"
+    },
+    {
+      "source_file": "hn_android_coding_agent.json",
+      "title": "Show HN: Herdr for Android – The runtime coding agents run on",
+      "url": "https://droidtty.com/",
+      "points": 3,
+      "num_comments": 1,
+      "created_at": "2026-10-14T14:53:59Z"
+    },
+    {
+      "source_file": "hn_android_coding_agent.json",
+      "title": "Unofficial Android app for Multica, the AI coding agent task board",
+      "url": "https://github.com/1270011/multica-android-unofficial",
+      "points": 3,
+      "num_comments": 0,
+      "created_at": "2026-10-20T14:54:52Z"
+    },
+    {
+      "source_file": "hn_opencode_plugin.json",
+      "title": "Getting OpenCode plugins working in your organisation",
+      "url": "https://sinn.io/opencode-setup/",
+      "points": 3,
+      "num_comments": 0,
+      "created_at": "2026-06-20T18:35:44Z"
+    },
+    {
+      "source_file": "hn_opencode_plugin.json",
+      "title": "Open-artisan: OpenCode plugin for structured AI workflow orchestration",
+      "url": "https://github.com/yehudacohen/open-artisan/",
+      "points": 3,
+      "num_comments": 0,
+      "created_at": "2026-03-17T03:26:43Z"
+    },
+    {
+      "source_file": "hn_opencode_plugin.json",
+      "title": "Show HN: OpenCode plugin for interactive plan annotation",
+      "url": "https://github.com/backnotprop/plannotator/tree/main/apps/opencode-plugin",
+      "points": 3,
+      "num_comments": 0,
+      "created_at": "2025-12-31T15:31:13Z"
+    },
+    {
+      "source_file": "hn_termux_ai_agent.json",
+      "title": "Show HN: A terminal AI coding agent that compiles natively on Termux – no root",
+      "url": "https://www.reddit.com/r/termux/s/FqS76rc2z3",
+      "points": 3,
+      "num_comments": 3,
+      "created_at": "2026-08-05T00:33:11Z"
+    },
+    {
+      "source_file": "hn_android_coding_agent.json",
+      "title": "Most comprehensive review of AI coding agents for Kotlin/Android tasks",
+      "url": "https://www.jasonpearson.dev/ai-code-assistants-for-android-engineers/",
+      "points": 2,
+      "num_comments": 0,
+      "created_at": "2025-07-10T05:12:49Z"
+    },
+    {
+      "source_file": "hn_android_coding_agent.json",
+      "title": "Show HN: Haindy, a CLI that gives coding agents computer use",
+      "url": "https://github.com/Haindy/haindy",
+      "points": 2,
+      "num_comments": 0,
+      "created_at": "2026-04-16T11:07:51Z"
+    },
+    {
+      "source_file": "hn_opencode_plugin.json",
+      "title": "Show HN: Yet Another OpenCode Plugin",
+      "url": "https://github.com/smokeeaasd/yet-another-opencode-plugin",
+      "points": 2,
+      "num_comments": 0,
+      "created_at": "2026-08-17T19:39:43Z"
+    },
+    {
+      "source_file": "hn_opencode_plugin.json",
+      "title": "Yet Another OpenCode Plugin",
+      "url": "https://npmjs.com/package/yet-another-opencode-plugin",
+      "points": 2,
+      "num_comments": 0,
+      "created_at": "2026-08-04T21:31:51Z"
+    },
+    {
+      "source_file": "hn_opencode_plugin.json",
+      "title": "Show HN: OpenCode Ensemble – parallel agent teams for OpenCode (plugin)",
+      "url": "https://github.com/hueyexe/opencode-ensemble",
+      "points": 2,
+      "num_comments": 0,
+      "created_at": "2026-03-17T09:22:42Z"
+    },
+    {
+      "source_file": "hn_opencode_plugin.json",
+      "title": "TraceMem OpenCode Plugin – Decision Tracing for AI Agents",
+      "url": "https://github.com/tracemem/tracemem-opencode-plugin",
+      "points": 2,
+      "num_comments": 0,
+      "created_at": "2026-01-21T18:26:13Z"
+    },
+    {
+      "source_file": "hn_opencode_skills.json",
+      "title": "Show HN: Rafter – an MCP server that shares one team's memory, skills and agents",
+      "url": "https://heyrafter.xyz/",
+      "points": 2,
+      "num_comments": 0,
+      "created_at": "2026-08-28T08:45:35Z"
+    },
+    {
+      "source_file": "hn_opencode_skills.json",
+      "title": "Show HN: Agentloom – import skills, agents, commands, and MCP from repos",
+      "url": "https://agentloom.sh",
+      "points": 2,
+      "num_comments": 0,
+      "created_at": "2026-02-22T23:08:59Z"
+    },
+    {
+      "source_file": "hn_opencode_skills.json",
+      "title": "Show HN: OpenBrowser MCP: Give your AI agent a real efficient browser",
+      "url": "https://openbrowser.me/",
+      "points": 2,
+      "num_comments": 0,
+      "created_at": "2026-02-22T13:57:23Z"
+    },
+    {
+      "source_file": "hn_local_llm_gateway.json",
+      "title": "Show HN: aiport – A self-improving local LLM gateway for the erratic vibe coder",
+      "url": "https://github.com/harelix/aiport",
+      "points": 1,
+      "num_comments": 0,
+      "created_at": "2026-11-08T11:44:16Z"
+    },
+    {
+      "source_file": "hn_local_llm_gateway.json",
+      "title": "Show HN: Secret Guard – a local LLM gateway; keys never leave your machine",
+      "url": "https://github.com/luochen1990/secret-guard",
+      "points": 1,
+      "num_comments": 0,
+      "created_at": "2026-10-18T15:24:48Z"
+    },
+    {
+      "source_file": "hn_opencode_skills.json",
+      "title": "Show HN: PatchPal – a small, hackable Claude Code–style coding agent in Python",
+      "url": "https://github.com/amaiya/patchpal",
+      "points": 1,
+      "num_comments": 0,
+      "created_at": "2026-01-20T18:01:12Z"
+    },
+    {
+      "source_file": "hn_opencode_skills.json",
+      "title": "Show HN: Sk` – manage AI agent skills across Claude, codex, opencode, et all",
+      "url": "https://github.com/803/skills-supply",
+      "points": 1,
+      "num_comments": 0,
+      "created_at": "2026-01-02T20:38:39Z"
+    },
+    {
+      "source_file": "hn_termux_ai_agent.json",
+      "title": "Show HN: ClawLite – AI agent runtime built on Android Termux",
+      "url": "https://github.com/eobarretooo/ClawLite",
+      "points": 1,
+      "num_comments": 0,
+      "created_at": "2026-03-05T15:13:06Z"
+    },
+    {
+      "source_file": "hn_termux_mcp.json",
+      "title": "Teemux: Zero-config log multiplexer with built-in MCP server",
+      "url": "https://github.com/gajus/teemux",
+      "points": 1,
+      "num_comments": 0,
+      "created_at": "2026-01-23T17:21:54Z"
+    },
+    {
+      "source_file": "reddit_all_dedup.json",
+      "title": "I just ported opencode to run natively on Termux",
+      "url": "https://reddit.com/r/termux/comments/1x3xnzx/i_just_ported_opencode_to_run_natively_on_termux/",
+      "points": null,
+      "num_comments": null,
+      "created_at": null
+    },
+    {
+      "source_file": "reddit_all_dedup.json",
+      "title": "Opencode-termux",
+      "url": "https://reddit.com/r/commandline/comments/1x3q8al/opencodetermux/",
+      "points": null,
+      "num_comments": null,
+      "created_at": null
+    },
+    {
+      "source_file": "reddit_all_dedup.json",
+      "title": "Opencode-termux",
+      "url": "https://reddit.com/r/opencodeCLI/comments/1x3fiaa/opencodetermux/",
+      "points": null,
+      "num_comments": null,
+      "created_at": null
+    },
+    {
+      "source_file": "reddit_all_dedup.json",
+      "title": "Opencode-termux",
+      "url": "https://reddit.com/r/termux/comments/1x3ffw8/opencodetermux/",
+      "points": null,
+      "num_comments": null,
+      "created_at": null
+    },
+    {
+      "source_file": "reddit_all_dedup.json",
+      "title": "Termux native Opencode",
+      "url": "https://reddit.com/r/termux/comments/1x2ex0m/termux_native_opencode/",
+      "points": null,
+      "num_comments": null,
+      "created_at": null
+    },
+    {
+      "source_file": "reddit_all_dedup.json",
+      "title": "รัน OpenCode v2 อย่างเป็นทางการบน Termux โดยไม่ต้องใช้ proot",
+      "url": "https://reddit.com/r/u_Bright_Assistance163/comments/1x0qiy1/รน_opencode_v2_อยางเปนทางการบน_termux_โดยไมตองใช/",
+      "points": null,
+      "num_comments": null,
+      "created_at": null
+    },
+    {
+      "source_file": "reddit_all_dedup.json",
+      "title": "Run official OpenCode v2 natively on Termux, no proot",
+      "url": "https://reddit.com/r/termux/comments/1wzlz8y/run_official_opencode_v2_natively_on_termux_no/",
+      "points": null,
+      "num_comments": null,
+      "created_at": null
+    },
+    {
+      "source_file": "reddit_all_dedup.json",
+      "title": "Has anyone checked out Zafiro? Really neat open source agent for Android (Root, LSPosed, Termux)",
+      "url": "https://reddit.com/r/androidroot/comments/1wxrkbo/has_anyone_checked_out_zafiro_really_neat_open/",
+      "points": null,
+      "num_comments": null,
+      "created_at": null
+    },
+    {
+      "source_file": "reddit_all_dedup.json",
+      "title": "Sick of AI coding agents treating Termux like a standard Ubuntu box, so I built a fix (termux-elite)",
+      "url": "https://reddit.com/r/termux/comments/1wxc21t/sick_of_ai_coding_agents_treating_termux_like_a/",
+      "points": null,
+      "num_comments": null,
+      "created_at": null
+    },
+    {
+      "source_file": "reddit_all_dedup.json",
+      "title": "Open-source Android agent app with a built-in proot Linux terminal + Android shell via Shizuku — looking for testers",
+      "url": "https://reddit.com/r/termux/comments/1x15l6c/opensource_android_agent_app_with_a_builtin_proot/",
+      "points": null,
+      "num_comments": null,
+      "created_at": null
+    },
+    {
+      "source_file": "reddit_all_dedup.json",
+      "title": "Update: Buddy 2.1, computer use for Android with Codex running on the phone. No Termux anymore, mid-task instructions, ChatGPT voice, per-app safety rules",
+      "url": "https://reddit.com/r/codex/comments/1x3jm5i/update_buddy_21_computer_use_for_android_with/",
+      "points": null,
+      "num_comments": null,
+      "created_at": null
+    },
+    {
+      "source_file": "reddit_all_dedup.json",
+      "title": "[Workflow] Local Claude Code CLI on Android with Dynamic Model Routing and Cost Control via Termux and Node.js",
+      "url": "https://reddit.com/r/ClaudeWorkflows/comments/1x300p9/workflow_local_claude_code_cli_on_android_with/",
+      "points": null,
+      "num_comments": null,
+      "created_at": null
+    },
+    {
+      "source_file": "reddit_all_dedup.json",
+      "title": "Honcho Support for OpenCode v2",
+      "url": "https://reddit.com/r/opencodeCLI/comments/1x4yngd/honcho_support_for_opencode_v2/",
+      "points": null,
+      "num_comments": null,
+      "created_at": null
+    },
+    {
+      "source_file": "reddit_all_dedup.json",
+      "title": "i built an open-source desktop app that runs codex next to other coding agents and gives gpt agents their own roles, memory and routines",
+      "url": "https://reddit.com/r/codex/comments/1x4r5z4/i_built_an_opensource_desktop_app_that_runs_codex/",
+      "points": null,
+      "num_comments": null,
+      "created_at": null
+    },
+    {
+      "source_file": "reddit_all_dedup.json",
+      "title": "Bro, I’m trying to turn OpenCode into a multi-agent cockpit for Devin, Antigravity, and whatever comes next",
+      "url": "https://reddit.com/r/opencodeCLI/comments/1x478ba/bro_im_trying_to_turn_opencode_into_a_multiagent/",
+      "points": null,
+      "num_comments": null,
+      "created_at": null
+    },
+    {
+      "source_file": "reddit_all_dedup.json",
+      "title": "Made a plugin for using multiple OpenCode Go keys: opencode-go-keys",
+      "url": "https://reddit.com/r/opencode/comments/1x3vmfm/made_a_plugin_for_using_multiple_opencode_go_keys/",
+      "points": null,
+      "num_comments": null,
+      "created_at": null
+    }
+  ]
+}

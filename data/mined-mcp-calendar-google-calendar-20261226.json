@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "calendar mcp server google calendar",
+  "count": 8,
+  "items": [
+    {
+      "repo": "taylorwilsdon/google_workspace_mcp",
+      "stars": 3698,
+      "desc": "Control Gmail, Google Calendar, Docs, Sheets, Slides, Chat, Forms, Tasks, Search & Drive with AI - Comprehensive Google Workspace MCP Server & CLI Tool",
+      "url": "https://github.com/taylorwilsdon/google_workspace_mcp",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "ridafkih/keeper.sh",
+      "stars": 1517,
+      "desc": "Calendar sync tool & universal calendar MCP server. Aggregate, sync and control calendars on Google, Outlook, Office 365, iCloud, CalDAV or ICS.",
+      "url": "https://github.com/ridafkih/keeper.sh",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "a-bonus/google-docs-mcp",
+      "stars": 696,
+      "desc": "The Ultimate Google Docs, Sheets, Drive, Gmail, & Google Calendar MCP Server. This MCP (primarily for use in Claude Desktop) gains full access to your google su",
+      "url": "https://github.com/a-bonus/google-docs-mcp",
+      "updated": "2026-12-20"
+    },
+    {
+      "repo": "piotr-agier/google-drive-mcp",
+      "stars": 251,
+      "desc": "A Model Context Protocol (MCP) server that provides secure integration with Google Drive, Docs, Sheets, Slides and Calendar. It allows Claude Desktop and other ",
+      "url": "https://github.com/piotr-agier/google-drive-mcp",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "aaronsb/google-workspace-mcp",
+      "stars": 224,
+      "desc": "A Model Context Protocol (MCP) server that provides authenticated access to Google Workspace APIs, offering integrated Authentication, Gmail, Calendar, and Driv",
+      "url": "https://github.com/aaronsb/google-workspace-mcp",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "takumi0706/google-calendar-mcp",
+      "stars": 59,
+      "desc": "Google Calendar MCP server for Claude Desktop integration",
+      "url": "https://github.com/takumi0706/google-calendar-mcp",
+      "updated": "2026-09-10"
+    },
+    {
+      "repo": "iceener/google-calendar-streamable-mcp-server",
+      "stars": 50,
+      "desc": "MCP Server for interacting with Google Calendar. Written in TypeScript, Node and Hono.dev",
+      "url": "https://github.com/iceener/google-calendar-streamable-mcp-server",
+      "updated": "2026-11-13"
+    },
+    {
+      "repo": "PsychQuant/che-ical-mcp",
+      "stars": 48,
+      "desc": "macOS Calendar & Reminders MCP server (29 tools) — native Swift EventKit for Claude Desktop & Code. Events + reminders CRUD, recurring, batch ops, conflict & du",
+      "url": "https://github.com/PsychQuant/che-ical-mcp",
+      "updated": "2026-12-05"
+    }
+  ]
+}

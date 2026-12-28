@@ -1,0 +1,77 @@
+{
+  "generated": "2026-12-25",
+  "query": "termux mcp",
+  "count": 10,
+  "items": [
+    {
+      "name": "@modelcontextprotocol/inspector",
+      "version": "2.20.0",
+      "desc": "The Model Context Protocol Inspector",
+      "date": "2026-12-18",
+      "links": "https://www.npmjs.com/package/@modelcontextprotocol/inspector"
+    },
+    {
+      "name": "termux-mcp",
+      "version": "1.0.0",
+      "desc": "Model Context Protocol (MCP) server for controlling Android devices via Termux",
+      "date": "2026-04-24",
+      "links": "https://www.npmjs.com/package/termux-mcp"
+    },
+    {
+      "name": "@dev-zero/mcp-agent",
+      "version": "0.0.169",
+      "desc": "Standalone Zero Agent for the Zero_SERVER MCP gateway",
+      "date": "2026-12-24",
+      "links": "https://www.npmjs.com/package/@dev-zero/mcp-agent"
+    },
+    {
+      "name": "@fitchmultz/pi-mcp-adapter",
+      "version": "9.0.33",
+      "desc": "Token-efficient MCP adapter for the Pi coding agent",
+      "date": "2026-12-21",
+      "links": "https://www.npmjs.com/package/@fitchmultz/pi-mcp-adapter"
+    },
+    {
+      "name": "d8-termux",
+      "version": "1.0.0",
+      "desc": "Provides the d8 dex tool for use in Termux",
+      "date": "2021-02-02",
+      "links": "https://www.npmjs.com/package/d8-termux"
+    },
+    {
+      "name": "@modelcontextprotocol/sdk",
+      "version": "1.32.3",
+      "desc": "Model Context Protocol implementation for TypeScript",
+      "date": "2026-12-17",
+      "links": "https://www.npmjs.com/package/@modelcontextprotocol/sdk"
+    },
+    {
+      "name": "@mmmbuto/codex-cli-termux",
+      "version": "0.163.0-termux.3",
+      "desc": "Final release of the Termux-packaged Codex CLI. End-of-life: the first interactive launch hands the installation over to the official Termux",
+      "date": "2026-10-25",
+      "links": "https://www.npmjs.com/package/@mmmbuto/codex-cli-termux"
+    },
+    {
+      "name": "@bash0816/copilot-termux",
+      "version": "1.0.129",
+      "desc": "GitHub Copilot CLI for Termux (Android aarch64)",
+      "date": "2026-12-25",
+      "links": "https://www.npmjs.com/package/@bash0816/copilot-termux"
+    },
+    {
+      "name": "@modelcontextprotocol/client",
+      "version": "2.6.0",
+      "desc": "Model Context Protocol implementation for TypeScript - Client package",
+      "date": "2026-12-17",
+      "links": "https://www.npmjs.com/package/@modelcontextprotocol/client"
+    },
+    {
+      "name": "@mmmbuto/codex-vl",
+      "version": "0.172.0-vl.1",
+      "desc": "Optimized version of OpenAI Codex for side-by-side installs, loop-driven workflows, and Vivling companions",
+      "date": "2026-11-30",
+      "links": "https://www.npmjs.com/package/@mmmbuto/codex-vl"
+    }
+  ]
+}

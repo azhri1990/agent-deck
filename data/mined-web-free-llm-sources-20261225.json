@@ -1,0 +1,47 @@
+{
+  "generated": "2026-12-25",
+  "source": "websearch+github",
+  "count": 6,
+  "items": [
+    {
+      "repo": "Grexlabs/grexlabs",
+      "stars": 3,
+      "desc": "🚀 Free AI API — 314+ LLMs, free text-to-image + image-to-image, web search. OpenAI/Anthropic/Gemini compatible. No API key for free tier. freeapi · free-llm-api",
+      "url": "https://github.com/Grexlabs/grexlabs",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "joachimber/awesome-free-llm-apis-dir",
+      "stars": 0,
+      "desc": "Best free LLM APIs: 56 permanently free providers with rate limits, OpenAI compatibility, SDKs, speed tiers and free model lists. No trial credits and no credit",
+      "url": "https://github.com/joachimber/awesome-free-llm-apis-dir",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "0xzr/freellmpool",
+      "stars": 175,
+      "desc": "Free LLM gateway: 24 LLM providers, 118 enabled chat routes, 470 cataloged chat models; keyless start when available.",
+      "url": "https://github.com/0xzr/freellmpool",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "ai-gateways/awesome-free-ai-providers",
+      "stars": 20,
+      "desc": "Free tiers, free models, and signup credits from hosted AI model APIs, with limits, requirements, and data-use terms sourced from each provider's own pages.",
+      "url": "https://github.com/ai-gateways/awesome-free-ai-providers",
+      "updated": "2026-12-24"
+    },
+    {
+      "name": "freellm.net",
+      "url": "https://freellm.net",
+      "desc": "Directory referenced by awesome-freellm-apis (web search result)",
+      "source": "websearch"
+    },
+    {
+      "name": "scriptrun.ai free-llm-api-providers-limits-and-real-catches",
+      "url": "https://scriptrun.ai/blog/free-llm-api-providers-limits-and-real-catches",
+      "desc": "Blog list of free-tier providers (Gemini/Groq/OpenRouter/Mistral/Cloudflare/NVIDIA/Cohere/Z.ai) as of 2026-11-16",
+      "source": "websearch"
+    }
+  ]
+}

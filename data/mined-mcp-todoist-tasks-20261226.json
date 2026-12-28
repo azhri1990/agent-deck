@@ -1,0 +1,94 @@
+{
+  "mined_at": "2026-12-26",
+  "source": "github-search",
+  "query": "todoist mcp server tasks",
+  "items": [
+    {
+      "name": "abhiz123/todoist-mcp-server",
+      "url": "https://github.com/abhiz123/todoist-mcp-server",
+      "stars": 392,
+      "description": "MCP server for Todoist integration enabling natural language task management with Claude",
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "name": "greirson/mcp-todoist",
+      "url": "https://github.com/greirson/mcp-todoist",
+      "stars": 245,
+      "description": "MCP server that connects Claude to Todoist for natural language task and project   management with bulk operations",
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "name": "mingolladaniele/taskMaster-todoist-mcp",
+      "url": "https://github.com/mingolladaniele/taskMaster-todoist-mcp",
+      "stars": 42,
+      "description": "A lightweight Model Context Protocol (MCP) server that enables natural language interaction with your Todoist tasks directly from your IDE. Built with simplicity and maintainability in mind.",
+      "topics": [
+        "ai-assistant",
+        "cursor-ai",
+        "mcp",
+        "todoist"
+      ],
+      "license": null
+    },
+    {
+      "name": "shayonpal/mcp-todoist",
+      "url": "https://github.com/shayonpal/mcp-todoist",
+      "stars": 7,
+      "description": "A MCP server for the Todoist task tracking app, using their unified v1 APIs",
+      "topics": [],
+      "license": "GPL-3.0"
+    },
+    {
+      "name": "amattas/todoist-mcp",
+      "url": "https://github.com/amattas/todoist-mcp",
+      "stars": 3,
+      "description": "MCP server for interacting with Todoist task management",
+      "topics": [
+        "mcp",
+        "mcp-server",
+        "python",
+        "task-management",
+        "todoist"
+      ],
+      "license": null
+    },
+    {
+      "name": "koji0701/todoist-mcp-server",
+      "url": "https://github.com/koji0701/todoist-mcp-server",
+      "stars": 2,
+      "description": "Open-source Python MCP server for Todoist. Use to create & provide structured tasks for Cursor, or to automatically create tasks based on your Gmail/Drive with Claude Desktop. ",
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "name": "kpanko/todoist-mcp",
+      "url": "https://github.com/kpanko/todoist-mcp",
+      "stars": 1,
+      "description": "MCP server for Todoist with safe rescheduling — preserves recurring tasks and reminders",
+      "topics": [
+        "mcp",
+        "python",
+        "todoist"
+      ],
+      "license": null
+    },
+    {
+      "name": "stevesimpson418/todoist-mcp-server",
+      "url": "https://github.com/stevesimpson418/todoist-mcp-server",
+      "stars": 1,
+      "description": "A local MCP server for Todoist — task management integration for Claude",
+      "topics": [
+        "claude",
+        "fastmcp",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "python",
+        "todoist"
+      ],
+      "license": "MIT"
+    }
+  ]
+}

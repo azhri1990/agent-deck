@@ -1,0 +1,952 @@
+{
+  "spaces": [
+    {
+      "id": "Agents-MCP-Hackathon/Graphify",
+      "likes": 205,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "Agents-MCP-Hackathon/AI-Marketing-Content-Creator",
+      "likes": 203,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "MCP-1st-Birthday/gradio-hackathon-registration-winter25",
+      "likes": 182,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "aiqcamp/MCP-kokoro",
+      "likes": 166,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "Agents-MCP-Hackathon/consilium_mcp",
+      "likes": 137,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "MCP-1st-Birthday/anim-lab-ai",
+      "likes": 130,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "Agents-MCP-Hackathon/web-scraper",
+      "likes": 125,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "Agents-MCP-Hackathon/LLMGameHub",
+      "likes": 119,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "mcp-tools/Z-Image-Turbo",
+      "likes": 81,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "Agents-MCP-Hackathon/gradio_workflowbuilder",
+      "likes": 69,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "mcp-tools/FLUX.1-Krea-dev",
+      "likes": 65,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "Agents-MCP-Hackathon/ScouterAI",
+      "likes": 61,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "MCP-1st-Birthday/Murder.Ai",
+      "likes": 60,
+      "sdk": "docker",
+      "updated": ""
+    },
+    {
+      "id": "MCP-1st-Birthday/voicekit",
+      "likes": 54,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "Agents-MCP-Hackathon/doc-mcp",
+      "likes": 51,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "Agents-MCP-Hackathon/ShallowCodeResearch",
+      "likes": 51,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "burtenshaw/autotrain-mcp",
+      "likes": 47,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "Agents-MCP-Hackathon/geocalc-mcp",
+      "likes": 44,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "Agents-MCP-Hackathon/universal-file-converter",
+      "likes": 41,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "LiquidAI/LFM2-MCP",
+      "likes": 40,
+      "sdk": "docker",
+      "updated": ""
+    },
+    {
+      "id": "reasonwang/ToolGen-Agent",
+      "likes": 2,
+      "sdk": "docker",
+      "updated": ""
+    },
+    {
+      "id": "m-ric/agent_toolcall2",
+      "likes": 2,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "s4um1l/agent-tool-chainlit",
+      "likes": 1,
+      "sdk": "docker",
+      "updated": ""
+    },
+    {
+      "id": "jomasego/universal-api-agent-tool",
+      "likes": 1,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "AI-Agent-Exercise-2025/Cause_estimation_tool",
+      "likes": 1,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "panda0007/Search_ENGINE_LLM_Agent_Tools",
+      "likes": 1,
+      "sdk": "streamlit",
+      "updated": ""
+    },
+    {
+      "id": "stoicdigu/Developer-Tool-Research-AI-Agent",
+      "likes": 1,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "Augustus003/Deep_Research_Agent_Tool",
+      "likes": 1,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "Oracle-kyaten/agent-zero-super-toolbox",
+      "likes": 1,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "Crealink/spaces-as-agent-tools",
+      "likes": 1,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "waseek/multi-agent-tool-calling",
+      "likes": 1,
+      "sdk": "streamlit",
+      "updated": ""
+    },
+    {
+      "id": "ToolW/desi-agent-lab",
+      "likes": 1,
+      "sdk": "static",
+      "updated": ""
+    },
+    {
+      "id": "chihminfan/CMF_Agent_Tool",
+      "likes": 0,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "Mightypeacock/AgentTools",
+      "likes": 0,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "rprav007/LangGraph_3_Tool_Research_Agent",
+      "likes": 0,
+      "sdk": "docker",
+      "updated": ""
+    },
+    {
+      "id": "JeCabrera/First_agent_template_tool",
+      "likes": 0,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "marcoluquer/multi_tool_agent",
+      "likes": 0,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "Gmrock/First_agent_tool_template",
+      "likes": 0,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "theothecat/First_agent_tool_creation",
+      "likes": 0,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "parjun/Langgraph_Ai_agent_with_tools",
+      "likes": 0,
+      "sdk": "streamlit",
+      "updated": ""
+    },
+    {
+      "id": "ImadAMRI/clinical_trials_selection_llm",
+      "likes": 1,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "i-chan/Neurodegenerative_Clinical_QA_LLM",
+      "likes": 1,
+      "sdk": "streamlit",
+      "updated": ""
+    },
+    {
+      "id": "Sahar7888/Climate_Change_LLM",
+      "likes": 0,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "albmor/llm-hill-climber",
+      "likes": 0,
+      "sdk": "static",
+      "updated": ""
+    },
+    {
+      "id": "anews9340/llm-cli",
+      "likes": 0,
+      "sdk": "docker",
+      "updated": ""
+    },
+    {
+      "id": "anews9340/llm-cli-2",
+      "likes": 0,
+      "sdk": "docker",
+      "updated": ""
+    },
+    {
+      "id": "SenY/llmclient",
+      "likes": 0,
+      "sdk": "static",
+      "updated": ""
+    },
+    {
+      "id": "anews9340/llm-cli-3",
+      "likes": 0,
+      "sdk": "docker",
+      "updated": ""
+    },
+    {
+      "id": "jonmabe/tiny-llm-cli-sft",
+      "likes": 0,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "jonmabe/tiny-llm-cli-sft-demo",
+      "likes": 0,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "anews9340/llm-cli-4",
+      "likes": 0,
+      "sdk": "docker",
+      "updated": ""
+    },
+    {
+      "id": "aakthepaak/clinical-llm-demo",
+      "likes": 0,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "sugumaran/clinical-llm-eval",
+      "likes": 0,
+      "sdk": "docker",
+      "updated": ""
+    },
+    {
+      "id": "Chetanajakate/diabetes-llm-clinical-assistant",
+      "likes": 0,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "bsenst/repro-automatic-construction-of-clinical-scoring-systems-with-llm-agents",
+      "likes": 0,
+      "sdk": "static",
+      "updated": ""
+    },
+    {
+      "id": "Catts/llm-client-builder-interactive-pattern-explorer",
+      "likes": 0,
+      "sdk": "static",
+      "updated": ""
+    },
+    {
+      "id": "lethanhdatphumy/clinical-llm",
+      "likes": 0,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "Groq/groq-gradio-voice-assistant",
+      "likes": 59,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "google/gemma-4-webgpu-voice-assistant",
+      "likes": 17,
+      "sdk": "static",
+      "updated": ""
+    },
+    {
+      "id": "mrbeliever/Voice-Assistant-AI",
+      "likes": 5,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "heliosbrahma/voice-assistant",
+      "likes": 4,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "asiffarhankhan/custom-gpt-voice-assistant",
+      "likes": 4,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "Sharmitha/AI_VOICE_ASSISTANT",
+      "likes": 4,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "geethareddy/Voiceassistant1",
+      "likes": 4,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "build-small-hackathon/bharat_voice_assistant",
+      "likes": 4,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "AutoGeneralAI/voice-assistant",
+      "likes": 3,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "Zeebra/chatGPT_whisper_AI_voice_assistant",
+      "likes": 2,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "Siddhant/Voice_Assistant_Demo",
+      "likes": 2,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "Sreenadhan-Reddy/VoiceAssistant-AI",
+      "likes": 2,
+      "sdk": "docker",
+      "updated": ""
+    },
+    {
+      "id": "besucoder/voice-wiki-assistant",
+      "likes": 2,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "ahmadsanafarooq/Voice_To_Summary_Meeting_Assistant",
+      "likes": 2,
+      "sdk": "streamlit",
+      "updated": ""
+    },
+    {
+      "id": "rahulyadav101/voice-rag-assistant",
+      "likes": 2,
+      "sdk": "docker",
+      "updated": ""
+    },
+    {
+      "id": "RidhamChitre/voice-assistant",
+      "likes": 1,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "Nymbo/groq-gradio-voice-assistant",
+      "likes": 1,
+      "sdk": "gradio",
+      "updated": ""
+    },
+    {
+      "id": "Baskar2005/Voice_Assistant",
+      "likes": 1,
+      "sdk": null,
+      "updated": ""
+    },
+    {
+      "id": "bijayjr/AI-voice-assistant",
+      "likes": 1,
+      "sdk": "streamlit",
+      "updated": ""
+    },
+    {
+      "id": "Techno-1/groq-gradio-voice-assistant",
+      "likes": 1,
+      "sdk": "gradio",
+      "updated": ""
+    }
+  ],
+  "models": [
+    {
+      "id": "Groq/Llama-3-Groq-8B-Tool-Use",
+      "likes": 311,
+      "downloads": 714,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "Groq/Llama-3-Groq-70B-Tool-Use",
+      "likes": 171,
+      "downloads": 495,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "ewin-reg/MiniCPM5-1B-Agentic-Tooluse-GGUF",
+      "likes": 84,
+      "downloads": 2125,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "quotientai/limbic-tool-use-0.5B-32K",
+      "likes": 28,
+      "downloads": 65,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "lmstudio-community/Llama-3-Groq-8B-Tool-Use-GGUF",
+      "likes": 20,
+      "downloads": 2620,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "rogue-security/mcp-tool-use-quality-ranger-0.6b",
+      "likes": 19,
+      "downloads": 2,
+      "pipeline": "text-classification"
+    },
+    {
+      "id": "qualifire-oss/mcp-tool-use-quality-ranger-0.6b-GGUF",
+      "likes": 14,
+      "downloads": 0,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "ewin-reg/MiniCPM5-1B-Agentic-Tooluse-v3-GGUF",
+      "likes": 14,
+      "downloads": 1242,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "ewin-reg/MiniCPM5-1B-Agentic-Tooluse-Merged-FP16",
+      "likes": 13,
+      "downloads": 162,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "MaziyarPanahi/Llama-3-Groq-8B-Tool-Use-GGUF",
+      "likes": 11,
+      "downloads": 2066,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "lmstudio-community/Llama-3-Groq-70B-Tool-Use-GGUF",
+      "likes": 11,
+      "downloads": 1315,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "mlx-community/Llama-3-Groq-8B-Tool-Use-4bit",
+      "likes": 10,
+      "downloads": 1043,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "MaziyarPanahi/Llama-3-Groq-70B-Tool-Use-GGUF",
+      "likes": 4,
+      "downloads": 1199,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "QuantFactory/Llama-3-Groq-8B-Tool-Use-GGUF",
+      "likes": 4,
+      "downloads": 930,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "shawhin/gemma-3-1b-tool-use",
+      "likes": 4,
+      "downloads": 0,
+      "pipeline": null
+    },
+    {
+      "id": "mlx-community/Llama-3-Groq-8B-Tool-Use-bf16",
+      "likes": 3,
+      "downloads": 55,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "qualifire/mcp-tool-use-quality-ranger-0.6b-GGUF",
+      "likes": 3,
+      "downloads": 1,
+      "pipeline": "text-classification"
+    },
+    {
+      "id": "mradermacher/Llama-3-Groq-8B-Tool-Use-GGUF",
+      "likes": 2,
+      "downloads": 2068,
+      "pipeline": null
+    },
+    {
+      "id": "bartowski/Llama-3-Groq-8B-Tool-Use-GGUF",
+      "likes": 2,
+      "downloads": 3081,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "mradermacher/Llama-3-Groq-70B-Tool-Use-i1-GGUF",
+      "likes": 2,
+      "downloads": 1494,
+      "pipeline": null
+    },
+    {
+      "id": "Trelis/Llama-2-7b-chat-hf-function-calling-v2",
+      "likes": 138,
+      "downloads": 3378,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "glaiveai/glaive-function-calling-v1",
+      "likes": 76,
+      "downloads": 83,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "hiieu/Meta-Llama-3-8B-Instruct-function-calling-json-mode",
+      "likes": 73,
+      "downloads": 99,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "Trelis/Llama-2-7b-chat-hf-function-calling",
+      "likes": 48,
+      "downloads": 79,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "Trelis/Meta-Llama-3-8B-Instruct-function-calling",
+      "likes": 44,
+      "downloads": 66,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "Trelis/Llama-2-7b-chat-hf-function-calling-v3",
+      "likes": 41,
+      "downloads": 620,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "ibm-granite/granite-20b-functioncalling",
+      "likes": 36,
+      "downloads": 666,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "Trelis/Mistral-7B-Instruct-v0.1-function-calling-v2",
+      "likes": 33,
+      "downloads": 0,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "Trelis/Mixtral-8x7B-Instruct-v0.1-function-calling-v3",
+      "likes": 32,
+      "downloads": 0,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "smangrul/llama-3-8B-instruct-function-calling",
+      "likes": 30,
+      "downloads": 202,
+      "pipeline": null
+    },
+    {
+      "id": "mzbac/llama-3-8B-Instruct-function-calling",
+      "likes": 30,
+      "downloads": 34,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "DiTy/gemma-2-9b-it-russian-function-calling-GGUF",
+      "likes": 30,
+      "downloads": 1900,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "Trelis/openchat_3.5-function-calling-v3",
+      "likes": 21,
+      "downloads": 0,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "mzbac/llama-3-8B-Instruct-function-calling-v0.2",
+      "likes": 21,
+      "downloads": 27,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "glaiveai/glaive-function-calling-v2-small",
+      "likes": 15,
+      "downloads": 50,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "Trelis/Phi-3-mini-128k-instruct-function-calling",
+      "likes": 14,
+      "downloads": 0,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "rodrigo-pedro/gemma-2b-function-calling",
+      "likes": 13,
+      "downloads": 0,
+      "pipeline": null
+    },
+    {
+      "id": "NovachronoAI/LFM2.5-1.2B-Nova-Function-Calling-GGUF",
+      "likes": 12,
+      "downloads": 3087,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "DiTy/gemma-2-9b-it-function-calling-GGUF",
+      "likes": 11,
+      "downloads": 1117,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "Trelis/Mistral-7B-Instruct-v0.2-function-calling-v3",
+      "likes": 10,
+      "downloads": 5,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "KartiOS/Karti-Small-Agent-3B",
+      "likes": 8,
+      "downloads": 0,
+      "pipeline": null
+    },
+    {
+      "id": "agentlans/multilingual-e5-small-aligned-sentiment",
+      "likes": 7,
+      "downloads": 625,
+      "pipeline": "text-classification"
+    },
+    {
+      "id": "agentlans/flan-t5-small-keywords",
+      "likes": 6,
+      "downloads": 140,
+      "pipeline": null
+    },
+    {
+      "id": "agentlans/multilingual-e5-small-pii-detector",
+      "likes": 4,
+      "downloads": 63,
+      "pipeline": "text-classification"
+    },
+    {
+      "id": "patronus-studio/wolf-defender-agent-trace-small",
+      "likes": 3,
+      "downloads": 69,
+      "pipeline": "text-classification"
+    },
+    {
+      "id": "agentlans/flan-t5-small-simplifier",
+      "likes": 2,
+      "downloads": 66,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "UraionLabs/Uraion-Agent-Small",
+      "likes": 2,
+      "downloads": 2905,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "agentlans/multilingual-e5-small-aligned-quality",
+      "likes": 1,
+      "downloads": 62,
+      "pipeline": "text-classification"
+    },
+    {
+      "id": "amarb887/small-math-agent-v1",
+      "likes": 1,
+      "downloads": 0,
+      "pipeline": null
+    },
+    {
+      "id": "agentlans/multilingual-e5-small-refusal-classifier",
+      "likes": 1,
+      "downloads": 107,
+      "pipeline": "text-classification"
+    },
+    {
+      "id": "agentlans/bge-small-en-v1.5-prompt-difficulty",
+      "likes": 1,
+      "downloads": 24,
+      "pipeline": null
+    },
+    {
+      "id": "agentic-in/elephant-embeddings-v1-text-small",
+      "likes": 1,
+      "downloads": 10,
+      "pipeline": "sentence-similarity"
+    },
+    {
+      "id": "agentlans/bge-small-en-region-classifier",
+      "likes": 1,
+      "downloads": 31,
+      "pipeline": "text-classification"
+    },
+    {
+      "id": "joaosollatori/small-agentic-model-1.5B",
+      "likes": 1,
+      "downloads": 296,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "cortex-agent-llc/kodiak-small-r1-preview",
+      "likes": 1,
+      "downloads": 0,
+      "pipeline": null
+    },
+    {
+      "id": "cortex-agent-llc/kodiak-small-v2-preview",
+      "likes": 1,
+      "downloads": 0,
+      "pipeline": null
+    },
+    {
+      "id": "ehzawad/inkling-small-terminal-agent",
+      "likes": 1,
+      "downloads": 39,
+      "pipeline": null
+    },
+    {
+      "id": "SmallAICreator/GRAFT-1B-Agentic",
+      "likes": 1,
+      "downloads": 295,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "agenttylostudios/DialoGPT-small-Bocchi",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline": null
+    },
+    {
+      "id": "cl-trier/flan-t5-small_twon-debug-generative-agent",
+      "likes": 0,
+      "downloads": 19,
+      "pipeline": null
+    },
+    {
+      "id": "Janvitos/gemma-4-12B-it-qat-assistant-MTP-Q8_0-GGUF",
+      "likes": 40,
+      "downloads": 1385,
+      "pipeline": null
+    },
+    {
+      "id": "AtomicChat/gemma-4-26B-A4B-it-assistant-GGUF",
+      "likes": 37,
+      "downloads": 3389,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "AtomicChat/gemma-4-E4B-it-assistant-GGUF",
+      "likes": 26,
+      "downloads": 2217,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "AtomicChat/gemma-4-31B-it-assistant-GGUF",
+      "likes": 22,
+      "downloads": 1659,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "SicariusSicariiStuff/Assistant_Pepe_8B_GGUF",
+      "likes": 19,
+      "downloads": 1370,
+      "pipeline": null
+    },
+    {
+      "id": "RachidAR/gemma-4-26B-A4B-it-qat-assistant-q4_0-gguf",
+      "likes": 19,
+      "downloads": 3352,
+      "pipeline": null
+    },
+    {
+      "id": "Radamanthys11/Gemma-4-31B-it-assistant-GGUF",
+      "likes": 16,
+      "downloads": 342,
+      "pipeline": null
+    },
+    {
+      "id": "NotMe404/gemma-4-31b-it-assistant-mtp-gguf",
+      "likes": 11,
+      "downloads": 1961,
+      "pipeline": null
+    },
+    {
+      "id": "mradermacher/Assistant_Pepe_8B-GGUF",
+      "likes": 9,
+      "downloads": 1235,
+      "pipeline": null
+    },
+    {
+      "id": "AtomicChat/gemma-4-E2B-it-assistant-GGUF",
+      "likes": 9,
+      "downloads": 2573,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "Simplepotat/gemma-4-31b-it-qat-q4_0-assistant-gguf",
+      "likes": 9,
+      "downloads": 116,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "id": "mradermacher/Assistant_Pepe_8B-i1-GGUF",
+      "likes": 8,
+      "downloads": 1165,
+      "pipeline": null
+    },
+    {
+      "id": "mradermacher/Assistant_Pepe_32B-i1-GGUF",
+      "likes": 8,
+      "downloads": 3851,
+      "pipeline": null
+    },
+    {
+      "id": "cafkafk/gemma-4-31B-it-assistant-GGUF-noimatrix",
+      "likes": 8,
+      "downloads": 768,
+      "pipeline": null
+    },
+    {
+      "id": "bartowski/SicariusSicariiStuff_Assistant_Pepe_70B-GGUF",
+      "likes": 7,
+      "downloads": 4905,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "SicariusSicariiStuff/Assistant_Pepe_32B_GGUF",
+      "likes": 7,
+      "downloads": 1350,
+      "pipeline": null
+    },
+    {
+      "id": "mradermacher/Assistant_Pepe_32B-GGUF",
+      "likes": 7,
+      "downloads": 2119,
+      "pipeline": null
+    },
+    {
+      "id": "grapeV-ai/gemma-4-12B-it-assistant-gguf",
+      "likes": 7,
+      "downloads": 158,
+      "pipeline": null
+    },
+    {
+      "id": "ji-farthing/gemma-4-qat-q4_0-MTP-assistants-ik-llama-GGUF",
+      "likes": 6,
+      "downloads": 567,
+      "pipeline": null
+    },
+    {
+      "id": "Agnuxo/Mamba-Codestral-7B-v0.1-instruct-python_coding_assistant-GGUF_4bit",
+      "likes": 5,
+      "downloads": 835,
+      "pipeline": "text-generation"
+    }
+  ],
+  "counts": {
+    "spaces": 77,
+    "models": 80
+  }
+}

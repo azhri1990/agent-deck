@@ -1,0 +1,158 @@
+{
+  "mined_at": "2026-12-26",
+  "source": "github-search",
+  "query": "browser automation agent LLM open source",
+  "items": [
+    {
+      "name": "browserable/browserable",
+      "url": "https://github.com/browserable/browserable",
+      "stars": 1226,
+      "description": "Open source and self-hostable browser automation library for AI agents",
+      "topics": [
+        "ai-agents",
+        "ai-tools",
+        "browser-automation",
+        "browser-use",
+        "browser-use-js",
+        "deep-research",
+        "javascript",
+        "llm"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "EDEAI/OpenFlux",
+      "url": "https://github.com/EDEAI/OpenFlux",
+      "stars": 238,
+      "description": "⚡ Open-source AI Agent desktop client — multi-LLM, long-term memory, browser automation & tool orchestration | Tauri v2",
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "name": "Agenta-AI/awesome-ai-agent-platforms",
+      "url": "https://github.com/Agenta-AI/awesome-ai-agent-platforms",
+      "stars": 191,
+      "description": "A curated list of open-source AI agent platforms: AI coworkers and teammates, agent builders and frameworks, workflow automation platforms, browser agents, and coding agents, with licenses.",
+      "topics": [
+        "agent-frameworks",
+        "ai-agent-platforms",
+        "ai-agents",
+        "ai-coworker",
+        "awesome",
+        "awesome-list",
+        "browser-agents",
+        "coding-agents"
+      ],
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "yxq953/MuseLite",
+      "url": "https://github.com/yxq953/MuseLite",
+      "stars": 84,
+      "description": "MuseLite is an open-source AI workspace combining chat, Agent tools, browser automation, and scheduled tasks for users who enjoy Muse and Dots.",
+      "topics": [
+        "ai-agent",
+        "computer-use",
+        "dots",
+        "gui-agent",
+        "llm",
+        "mobile-agent",
+        "muse"
+      ],
+      "license": "GPL-3.0"
+    },
+    {
+      "name": "Past-da-king/agent",
+      "url": "https://github.com/Past-da-king/agent",
+      "stars": 71,
+      "description": "An autonomous, always-on agent on your Android phone. It has its own browser, keeps a wiki memory of you, and hands the heavy jobs to your own machines. Free and open source, and you bring the model.",
+      "topics": [
+        "agent",
+        "ai-agent",
+        "android",
+        "android-app",
+        "automation",
+        "autonomous-agents",
+        "bring-your-own-key",
+        "composio"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "Prem95/socialautonomies",
+      "url": "https://github.com/Prem95/socialautonomies",
+      "stars": 25,
+      "description": "Open source Twitter AI Agent to post-tweet, schedule-tweet, auto-reply, auto-engage using X API and Browser Cookies",
+      "topics": [
+        "agents",
+        "ai-agents",
+        "automation",
+        "claude",
+        "deepseek",
+        "llm",
+        "openai",
+        "openrouter-api"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "manu14357/tota-agent",
+      "url": "https://github.com/manu14357/tota-agent",
+      "stars": 13,
+      "description": "Open-source AI agent: 11 LLM providers (OpenAI, Claude, Ollama, DeepSeek…), 60+ tools, web search, vision, browser & Android automation, MCP plugins, Second Brain memory — CLI · Telegram · WhatsApp · ",
+      "topics": [
+        "ai-agent",
+        "anthropic",
+        "automation",
+        "cli",
+        "coding-agent",
+        "deepseek",
+        "developer-tools",
+        "llm"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "fishisnow/midscene-browser",
+      "url": "https://github.com/fishisnow/midscene-browser",
+      "stars": 10,
+      "description": "Open-Source Chrome extension for AI-powered web automation. Run multi-agent workflows using your own LLM API key. Alternative to OpenAI Operator. Base on midscene.js.",
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "name": "LiamFuller07/openwork",
+      "url": "https://github.com/LiamFuller07/openwork",
+      "stars": 8,
+      "description": "Open-source alternative to Claude Cowork - Universal AI agent platform for completing tasks with AI. Model-agnostic (Claude, Gemini, OpenAI, Ollama), plan-mode by default, sandboxed file ops, browser ",
+      "topics": [
+        "ai-agents",
+        "claude",
+        "desktop-app",
+        "electron",
+        "gemini",
+        "llm",
+        "ollama",
+        "open-source"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "farhanic017/agent-swarm",
+      "url": "https://github.com/farhanic017/agent-swarm",
+      "stars": 8,
+      "description": "Open-source Python framework for multi-agent AI orchestration, coding-agent swarms, council voting, provider routing, browser tools, MCP connectors, and workflow automation.",
+      "topics": [
+        "agent-framework",
+        "agent-swarm",
+        "ai-agents",
+        "anthropic",
+        "autonomous-agents",
+        "azure-openai",
+        "browser-agents",
+        "coding-agents"
+      ],
+      "license": "GPL-3.0"
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "mined_at": "2026-12-27",
+  "source": "github-search",
+  "query": "spotify music mcp server",
+  "items": [
+    {
+      "name": "listill/Tunesync",
+      "url": "https://github.com/listill/Tunesync",
+      "stars": 78,
+      "description": "Self-hosted cross-platform music & video-music sync hub across 13 platforms (Spotify, Apple, QQ, NetEase, Bilibili, YouTube, YouTube Music, Tidal, Deezer, Qobuz, Navidrome, Jellyfin, Plex) with Live/S",
+      "topics": [
+        "apple-music",
+        "bilibili",
+        "deezer",
+        "docker",
+        "jellyfin",
+        "music-sync",
+        "navidrome",
+        "netease-cloud-music"
+      ],
+      "license": "AGPL-3.0"
+    },
+    {
+      "name": "Carrieukie/spotify-mcp-server",
+      "url": "https://github.com/Carrieukie/spotify-mcp-server",
+      "stars": 19,
+      "description": "A Model Context Protocol (MCP) server that connects AI assistants to the Spotify Web API. Enables natural language access to Spotify playback, search, playlists, and user profile data — ideal for buil",
+      "topics": [],
+      "license": null
+    },
+    {
+      "name": "oauramos/tunetape",
+      "url": "https://github.com/oauramos/tunetape",
+      "stars": 8,
+      "description": "🎧 Terminal music player for YouTube, Spotify, KHInsider, audio links and local files. Plays in the background, with a CLI and a built-in MCP server so AI agents like Claude can DJ for you.",
+      "topics": [
+        "ai-agents",
+        "audio-player",
+        "claude",
+        "cli",
+        "cross-platform",
+        "khinsider",
+        "mcp",
+        "mcp-server"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "Ussi-Group/spotussi",
+      "url": "https://github.com/Ussi-Group/spotussi",
+      "stars": 7,
+      "description": "Self-hosted Spotify listening stats: live capture, full history import, fast dashboards, API and MCP server",
+      "topics": [
+        "dashboard",
+        "docker",
+        "golang",
+        "homelab",
+        "listening-history",
+        "mcp",
+        "music",
+        "self-hosted"
+      ],
+      "license": "AGPL-3.0"
+    },
+    {
+      "name": "Chiru144/Spotify-MCP-Web-And-MCP-Server",
+      "url": "https://github.com/Chiru144/Spotify-MCP-Web-And-MCP-Server",
+      "stars": 6,
+      "description": "A local Model Context Protocol (MCP) server integration to search actor filmographies, match movie soundtrack albums, and generate curated Spotify playlists.",
+      "topics": [
+        "ai",
+        "ai-agent",
+        "ai-agents",
+        "ai-tools",
+        "claude",
+        "claude-plugin",
+        "claude-skills",
+        "mcp"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "llyfn/spotify-mcp",
+      "url": "https://github.com/llyfn/spotify-mcp",
+      "stars": 5,
+      "description": "MCP server for the Spotify Web API — gives Claude and other AI assistants tools to search music, control playback, manage playlists, library, and podcasts.",
+      "topics": [
+        "ai",
+        "ai-assistant",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "llm",
+        "llm-tools",
+        "mcp"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "suleyman416/mcp-applemusic",
+      "url": "https://github.com/suleyman416/mcp-applemusic",
+      "stars": 4,
+      "description": "The ultimate 74-tool Apple Music MCP server for macOS: playback, Spotify playlist importer, listening journal, Replay reports, smart DJ crossfades, and AirPlay.",
+      "topics": [
+        "apple-music",
+        "apple-music-replay",
+        "applescript",
+        "claude-desktop",
+        "cursor",
+        "dj-transitions",
+        "fast-mcp",
+        "macos"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "toolcallsdev/tapedeck",
+      "url": "https://github.com/toolcallsdev/tapedeck",
+      "stars": 4,
+      "description": "Self-hosted music player and server: search YouTube Music, play without ads, save tagged .m4a files for Navidrome. Desktop apps, web app, Docker and MCP server. No Google or Spotify account.",
+      "topics": [
+        "docker",
+        "homelab",
+        "lyrics",
+        "macos",
+        "mcp",
+        "mcp-server",
+        "music",
+        "music-downloader"
+      ],
+      "license": "GPL-3.0"
+    }
+  ]
+}

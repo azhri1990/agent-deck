@@ -1,0 +1,134 @@
+{
+  "mined_at": "2026-12-26",
+  "source": "github-search",
+  "query": "airtable mcp server",
+  "items": [
+    {
+      "name": "domdomegg/airtable-mcp-server",
+      "url": "https://github.com/domdomegg/airtable-mcp-server",
+      "stars": 455,
+      "description": "🗂️🤖 Airtable Model Context Protocol Server, for allowing AI systems to interact with your Airtable bases",
+      "topics": [
+        "airtable",
+        "mcp-server",
+        "model-context-protocol"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "Automations-Project/VSCode-Airtable-Formula",
+      "url": "https://github.com/Automations-Project/VSCode-Airtable-Formula",
+      "stars": 32,
+      "description": "VS Code extension and MCP server for Airtable, formula editor, schema tools, and 60+ automation utilities for bases, views, and fields.",
+      "topics": [
+        "ai-coding",
+        "airtable",
+        "airtable-api",
+        "airtable-block",
+        "airtable-setup",
+        "automation",
+        "claude",
+        "claude-code"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "renezander030/agentic-task-system",
+      "url": "https://github.com/renezander030/agentic-task-system",
+      "stars": 19,
+      "description": "CLI + MCP for agent context: a task layer over TickTick, Notion, GitHub, Obsidian & more (RRF retrieval, provenance, reviewed writes, undo) plus a knowledge-graph layer — ats kg: facts from any source",
+      "topics": [
+        "agent-context",
+        "agent-memory",
+        "ai-agents",
+        "airtable",
+        "claude-code",
+        "cli",
+        "context-engineering",
+        "github"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "rashidazarang/airtable-ai-agent",
+      "url": "https://github.com/rashidazarang/airtable-ai-agent",
+      "stars": 10,
+      "description": "🤖 The most comprehensive AI Agent for Airtable operations - Natural language interface with 33 MCP tools, complete API knowledge, and production-ready deployment",
+      "topics": [
+        "ai-agents",
+        "airtable",
+        "airtable-api",
+        "artificial-intelligence",
+        "claude",
+        "claude-code",
+        "nlp",
+        "server"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "MrAliHasan/mcp-maker",
+      "url": "https://github.com/MrAliHasan/mcp-maker",
+      "stars": 5,
+      "description": "MCP Maker - MCP server generator. Connect Claude, Cursor, ChatGPT, Grok & DeepSeek to PostgreSQL, MySQL, MongoDB, Airtable, Notion + 13 data sources. Zero code.",
+      "topics": [
+        "ai",
+        "automation",
+        "chatgpt",
+        "claude",
+        "cli",
+        "cli-tool",
+        "cursor",
+        "database"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "rowflare/rowflare",
+      "url": "https://github.com/rowflare/rowflare",
+      "stars": 4,
+      "description": "Open-source Airtable alternative that runs on your own Cloudflare account. Grid, kanban, calendar, timeline and gallery views, formulas, automations, AI fields, REST API and MCP server. One base per S",
+      "topics": [
+        "airtable",
+        "airtable-alternative",
+        "cloudflare",
+        "cloudflare-workers",
+        "database",
+        "kanban",
+        "low-code",
+        "no-code"
+      ],
+      "license": "AGPL-3.0"
+    },
+    {
+      "name": "jak-myers/agents-os",
+      "url": "https://github.com/jak-myers/agents-os",
+      "stars": 4,
+      "description": "Collection of MCP servers for AI agent teams - Seamless integrations with Airtable, Asana, and Slack for powerful AI-driven workflows",
+      "topics": [
+        "ai-agents",
+        "ai-tools",
+        "airtable",
+        "asana",
+        "automation",
+        "claude",
+        "mcp",
+        "model-context-protocol"
+      ],
+      "license": null
+    },
+    {
+      "name": "onimsha/airtable-mcp-server-oauth",
+      "url": "https://github.com/onimsha/airtable-mcp-server-oauth",
+      "stars": 3,
+      "description": "Airtable MCP Server With HTTP Streaming & Oauth2.1 Support",
+      "topics": [
+        "airtable",
+        "mcp-server",
+        "oauth2",
+        "remote-mcp-server"
+      ],
+      "license": "MIT"
+    }
+  ]
+}

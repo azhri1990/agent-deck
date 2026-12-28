@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "browser automation mcp server android",
+  "count": 8,
+  "items": [
+    {
+      "repo": "vectora-foundry/native-devtools-mcp",
+      "stars": 143,
+      "desc": "MCP server for computer use & browser automation  - screenshot, OCR, click, type, find_text, Chrome/Electron CDP, template matching. macOS, ",
+      "url": "https://github.com/vectora-foundry/native-devtools-mcp",
+      "updated": "2026-12-21"
+    },
+    {
+      "repo": "salviz/termux-browser-pilot",
+      "stars": 26,
+      "desc": "Termux Browser Pilot — Firefox/Chromium automation for Android/Termux with CDP, MCP server, and accessibility-first design.",
+      "url": "https://github.com/salviz/termux-browser-pilot",
+      "updated": "2026-12-21"
+    },
+    {
+      "repo": "ulpi-io/browse",
+      "stars": 15,
+      "desc": "Fast headless browser and native app automation CLI for AI coding agents — persistent Chromium via Playwright, camoufox stealth runtime, ses",
+      "url": "https://github.com/ulpi-io/browse",
+      "updated": "2026-09-18"
+    },
+    {
+      "repo": "ZennoLab/zennoposter-mcp",
+      "stars": 8,
+      "desc": "MCP servers for ZennoPoster and ZennoDroid: let AI agents edit automation projects, run tasks, drive browser instances and Android devices f",
+      "url": "https://github.com/ZennoLab/zennoposter-mcp",
+      "updated": "2026-11-29"
+    },
+    {
+      "repo": "mvsaran/Appium-MCP-AI-Driven-Mobile-Automation-on-Android",
+      "stars": 4,
+      "desc": "A TestNG/Maven-based mobile automation framework that runs Appium tests against Android emulators/devices and browser sessions, collects res",
+      "url": "https://github.com/mvsaran/Appium-MCP-AI-Driven-Mobile-Automation-on-Android",
+      "updated": "2026-08-20"
+    },
+    {
+      "repo": "metahub-tech/agent-fleet",
+      "stars": 4,
+      "desc": "MCP servers that give AI agents real Windows, macOS, Android and iOS devices: screenshots, taps, UI trees, app install/launch, shell, browse",
+      "url": "https://github.com/metahub-tech/agent-fleet",
+      "updated": "2026-12-04"
+    },
+    {
+      "repo": "muhrifqie/inceptor-ai",
+      "stars": 3,
+      "desc": "🤖 See & drive any Android emulator or phone over ADB — UI inspector, n8n-style automation canvas, app/activity browser, cross-brand emulator",
+      "url": "https://github.com/muhrifqie/inceptor-ai",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "cirkasssian/Droid-Lab-MCP",
+      "stars": 2,
+      "desc": " Android emulator control for AI agents: an MCP server with 42 tools (env lifecycle, AVD/SDK management, UI automation with multitouch, adb ",
+      "url": "https://github.com/cirkasssian/Droid-Lab-MCP",
+      "updated": "2026-10-24"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "generated": "2026-12-25",
+  "query": "ai provider gateway open source python",
+  "count": 10,
+  "items": [
+    {
+      "repo": "mozilla-ai/otari",
+      "stars": 1146,
+      "desc": "Open-source AI gateway you run yourself. One endpoint for 40+ providers, with virtual keys, budgets, and usage tracking.",
+      "url": "https://github.com/mozilla-ai/otari",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "Threatlabs-LLC/veil-public",
+      "stars": 3,
+      "desc": "Open-source LLM sanitization proxy. Detects and replaces PII before it reaches AI providers, then restores it in responses. Self-hosted Dock",
+      "url": "https://github.com/Threatlabs-LLC/veil-public",
+      "updated": "2026-05-27"
+    },
+    {
+      "repo": "varunahuja70/LLM-Gateway",
+      "stars": 3,
+      "desc": "An open-source LLM Gateway with multi-provider API routing, usage tracking, cost analytics, and quality monitoring.",
+      "url": "https://github.com/varunahuja70/LLM-Gateway",
+      "updated": "2026-11-15"
+    },
+    {
+      "repo": "enternovate/xavani-agent",
+      "stars": 2,
+      "desc": "Xavani Agent — the open-source AI agent gateway. Local-first, private, cross-platform: MCP, memory, 30+ providers, zero telemetry. Built by ",
+      "url": "https://github.com/enternovate/xavani-agent",
+      "updated": "2026-09-14"
+    },
+    {
+      "repo": "Wenyari/Mirage",
+      "stars": 1,
+      "desc": "🎬 Open-source AIGC platform for text-to-video and text-to-image. Self-hosted multi-provider AI gateway — Sora, Veo, Nano Banana, ComfyUI — w",
+      "url": "https://github.com/Wenyari/Mirage",
+      "updated": "2026-11-03"
+    },
+    {
+      "repo": "Irsalistic/ai-gateway",
+      "stars": 0,
+      "desc": "Open-source LLM gateway with unified API, multi-provider routing, and hard monthly spend caps.",
+      "url": "https://github.com/Irsalistic/ai-gateway",
+      "updated": "2026-09-06"
+    },
+    {
+      "repo": "YuriyMaslov385/ai-gateway-test",
+      "stars": 0,
+      "desc": "Open-source FastAPI AI gateway for routing and testing LLM provider integrations",
+      "url": "https://github.com/YuriyMaslov385/ai-gateway-test",
+      "updated": "2026-07-11"
+    },
+    {
+      "repo": "NadeemAhmad3/unified-llm-proxy-server",
+      "stars": 0,
+      "desc": "Universal Open Source AI Gateway & Unified LLM Proxy Server for 100+ Model Providers.",
+      "url": "https://github.com/NadeemAhmad3/unified-llm-proxy-server",
+      "updated": "2026-08-26"
+    },
+    {
+      "repo": "0xyz-exe/modelgate",
+      "stars": 0,
+      "desc": "Open-source unified API gateway for AI providers with usage metering, quotas, and analytics.",
+      "url": "https://github.com/0xyz-exe/modelgate",
+      "updated": "2026-12-02"
+    },
+    {
+      "repo": "irishtechconnect/waffler-click",
+      "stars": 0,
+      "desc": "Waffler.Click an open-source conversational AI web application by Irish Tech Connect. Flask-based, with persistent chat, guest sessions and ",
+      "url": "https://github.com/irishtechconnect/waffler-click",
+      "updated": "2026-12-08"
+    }
+  ]
+}

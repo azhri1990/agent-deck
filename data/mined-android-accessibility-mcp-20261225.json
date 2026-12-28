@@ -1,0 +1,27 @@
+{
+  "generated": "2026-12-25",
+  "count": 3,
+  "items": [
+    {
+      "repo": "youichi-uda/droidpilot",
+      "stars": 13,
+      "desc": "Stable Android device automation for AI agents. Uses Accessibility Service + MCP protocol — no ADB, no OCR, just native OS APIs over WiFi.",
+      "url": "https://github.com/youichi-uda/droidpilot",
+      "updated": "2026-12-11"
+    },
+    {
+      "repo": "Magi-Labs/mobilemcp",
+      "stars": 11,
+      "desc": "Let AI agents use your real Android phone through its accessibility service: screen tree with stable refs, taps, typing, gestures, notificat",
+      "url": "https://github.com/Magi-Labs/mobilemcp",
+      "updated": "2026-12-15"
+    },
+    {
+      "repo": "Ukipap/phonebridge",
+      "stars": 0,
+      "desc": "Android app that turns a phone into an MCP server so an AI agent can control it remotely: accessibility service, Cloudflare tunnel, no root ",
+      "url": "https://github.com/Ukipap/phonebridge",
+      "updated": "2026-12-07"
+    }
+  ]
+}

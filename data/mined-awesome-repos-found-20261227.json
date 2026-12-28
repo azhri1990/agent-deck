@@ -1,0 +1,471 @@
+{
+  "mine": "mined-awesome-repos-found-20261227",
+  "mined_at": "2026-12-27T10:29:31Z",
+  "origin": "~/awesome-repos-found.json (on-device)",
+  "note": "Curated awesome-list links found on device; useful for agent-deck/JARVIS/Termux/Android/LLM build research.",
+  "total": 66,
+  "items": [
+    {
+      "topic": "awesome termux",
+      "url": "https://github.com/may215/awesome-termux-hacking",
+      "name": "may215/awesome-termux-hacking",
+      "desc": "⚡️An awesome list of the best Termux hacking tools ",
+      "stars": 4993
+    },
+    {
+      "topic": "awesome termux",
+      "url": "https://github.com/T4P4N/Awesome-Termux",
+      "name": "T4P4N/Awesome-Termux",
+      "desc": "Awesome Termux :- Bash Scripts, Wiki, Articles,Shells & Many More...",
+      "stars": 654
+    },
+    {
+      "topic": "awesome termux",
+      "url": "https://github.com/adrianogil/awesome-termux",
+      "name": "adrianogil/awesome-termux",
+      "desc": "A list of awesome things related to Termux",
+      "stars": 279
+    },
+    {
+      "topic": "awesome termux",
+      "url": "https://github.com/Genplat/awesome-termux",
+      "name": "Genplat/awesome-termux",
+      "desc": "Customize termux like never before, add thousands of features and get the most out of your mobile phone.",
+      "stars": 71
+    },
+    {
+      "topic": "awesome termux",
+      "url": "https://github.com/QWERTSKIHACK/awesome-termux-hacking",
+      "name": "QWERTSKIHACK/awesome-termux-hacking",
+      "desc": "",
+      "stars": 26
+    },
+    {
+      "topic": "awesome android",
+      "url": "https://github.com/wasabeef/awesome-android-ui",
+      "name": "wasabeef/awesome-android-ui",
+      "desc": "A curated list of awesome Android UI/UX libraries",
+      "stars": 58839
+    },
+    {
+      "topic": "awesome android",
+      "url": "https://github.com/JStumpp/awesome-android",
+      "name": "JStumpp/awesome-android",
+      "desc": "A curated list of awesome Android packages and resources.",
+      "stars": 12515
+    },
+    {
+      "topic": "awesome android",
+      "url": "https://github.com/ashishb/android-security-awesome",
+      "name": "ashishb/android-security-awesome",
+      "desc": "A collection of android security related resources",
+      "stars": 9884
+    },
+    {
+      "topic": "awesome android",
+      "url": "https://github.com/awesome-android-root/awesome-android-root",
+      "name": "awesome-android-root/awesome-android-root",
+      "desc": "Discover best root apps, Magisk, KernelSu & LSPosed(xposed) modules & rooting guides",
+      "stars": 6563
+    },
+    {
+      "topic": "awesome android",
+      "url": "https://github.com/snowdream/awesome-android",
+      "name": "snowdream/awesome-android",
+      "desc": "android libs from github or other websites",
+      "stars": 5900
+    },
+    {
+      "topic": "awesome vpn",
+      "url": "https://github.com/awesome-vpn/awesome-vpn",
+      "name": "awesome-vpn/awesome-vpn",
+      "desc": "Free proxy node aggregator. Daily updated vmess/vless/trojan/ss. 免费 代理节点 翻墙 梯子 科学上网 机场订阅 网络加速 VPN 免翻墙每日更新 一键导入",
+      "stars": 7090
+    },
+    {
+      "topic": "awesome vpn",
+      "url": "https://github.com/udpsec/awesome-vpn",
+      "name": "udpsec/awesome-vpn",
+      "desc": "科学上网的有趣项目集锦，欢迎大家pr自己喜欢的项目到这里。",
+      "stars": 544
+    },
+    {
+      "topic": "awesome vpn",
+      "url": "https://github.com/kozlovartem20201/awesome-vpn-list-russia",
+      "name": "kozlovartem20201/awesome-vpn-list-russia",
+      "desc": "Актуальный список работающих VPN-сервисов для России в 2025–2026 году: сравнительная таблица с ценами, протоколами и поддержкой оплаты карто",
+      "stars": 50
+    },
+    {
+      "topic": "awesome vpn",
+      "url": "https://github.com/GNU-Linux-libre/Awesome-VPN-Network",
+      "name": "GNU-Linux-libre/Awesome-VPN-Network",
+      "desc": "The best vpn service 2022 Lifetime free anonymous Awesome dVPN foss Network decentralized Ethereum Blockchain DHT-VPN Peer-to-peer open-sour",
+      "stars": 37
+    },
+    {
+      "topic": "awesome vpn",
+      "url": "https://github.com/woodlyer/awesome-vpn-tools",
+      "name": "woodlyer/awesome-vpn-tools",
+      "desc": "awesome vpn client tools",
+      "stars": 16
+    },
+    {
+      "topic": "awesome ide",
+      "url": "https://github.com/NirantK/awesome-project-ideas",
+      "name": "NirantK/awesome-project-ideas",
+      "desc": "Curated list of Machine Learning, NLP, Vision, Recommender Systems Project Ideas",
+      "stars": 9399
+    },
+    {
+      "topic": "awesome ide",
+      "url": "https://github.com/tastejs/awesome-app-ideas",
+      "name": "tastejs/awesome-app-ideas",
+      "desc": "List of awesome app ideas",
+      "stars": 5667
+    },
+    {
+      "topic": "awesome ide",
+      "url": "https://github.com/styfle/awesome-online-ide",
+      "name": "styfle/awesome-online-ide",
+      "desc": "🌩️ A list of awesome online development environments",
+      "stars": 3545
+    },
+    {
+      "topic": "awesome ide",
+      "url": "https://github.com/xiaoxiunique/awesome-IntelliJ-IDEA",
+      "name": "xiaoxiunique/awesome-IntelliJ-IDEA",
+      "desc": "收集一些 Intellij IDEA 的一些技巧",
+      "stars": 3168
+    },
+    {
+      "topic": "awesome ide",
+      "url": "https://github.com/bismex/Awesome-person-re-identification",
+      "name": "bismex/Awesome-person-re-identification",
+      "desc": "Awesome Person Re-identification",
+      "stars": 1370
+    },
+    {
+      "topic": "awesome cli",
+      "url": "https://github.com/agarrharr/awesome-cli-apps",
+      "name": "agarrharr/awesome-cli-apps",
+      "desc": "🖥 📊 🕹 🛠 A curated list of command line apps",
+      "stars": 20680
+    },
+    {
+      "topic": "awesome cli",
+      "url": "https://github.com/punkpeye/awesome-mcp-clients",
+      "name": "punkpeye/awesome-mcp-clients",
+      "desc": "A collection of MCP clients.",
+      "stars": 6653
+    },
+    {
+      "topic": "awesome cli",
+      "url": "https://github.com/toolleeo/awesome-cli-apps-in-a-csv",
+      "name": "toolleeo/awesome-cli-apps-in-a-csv",
+      "desc": "The largest Awesome Curated list of command line programs (CLI/TUI) with source data organized into CSV files",
+      "stars": 2696
+    },
+    {
+      "topic": "awesome cli",
+      "url": "https://github.com/bradAGI/awesome-cli-coding-agents",
+      "name": "bradAGI/awesome-cli-coding-agents",
+      "desc": "Curated directory of terminal-native AI coding agents and the harnesses that orchestrate them. Covers open-source tools (Pi, OpenCode, Aider",
+      "stars": 1516
+    },
+    {
+      "topic": "awesome cli",
+      "url": "https://github.com/yzhuoning/Awesome-CLIP",
+      "name": "yzhuoning/Awesome-CLIP",
+      "desc": "Awesome list for research on CLIP (Contrastive Language-Image Pre-Training).",
+      "stars": 1233
+    },
+    {
+      "topic": "awesome llm",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "name": "Shubhamsaboo/awesome-llm-apps",
+      "desc": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+      "stars": 147151
+    },
+    {
+      "topic": "awesome llm",
+      "url": "https://github.com/Hannibal046/Awesome-LLM",
+      "name": "Hannibal046/Awesome-LLM",
+      "desc": "Awesome-LLM: a curated list of Large Language Model",
+      "stars": 27544
+    },
+    {
+      "topic": "awesome llm",
+      "url": "https://github.com/AiHubCN/Awesome-Chinese-LLM",
+      "name": "AiHubCN/Awesome-Chinese-LLM",
+      "desc": "整理开源的中文大语言模型，以规模较小、可私有化部署、训练成本较低的模型为主，包括底座模型，垂直领域微调及应用，数据集与教程等。",
+      "stars": 22792
+    },
+    {
+      "topic": "awesome llm",
+      "url": "https://github.com/mnfst/awesome-free-llm-apis",
+      "name": "mnfst/awesome-free-llm-apis",
+      "desc": "List of Permanent Free LLM API  (API Keys)",
+      "stars": 14844
+    },
+    {
+      "topic": "awesome llm",
+      "url": "https://github.com/WangRongsheng/awesome-LLM-resources",
+      "name": "WangRongsheng/awesome-LLM-resources",
+      "desc": "🧑‍🚀 全世界最好的LLM资料总结（多模态生成、Agent、辅助编程、AI审稿、数据处理、模型训练、模型推理、o1 模型、MCP、小语言模型、视觉语言模型） | Summary of the world's best LLM resources. ",
+      "stars": 9176
+    },
+    {
+      "topic": "awesome agent",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "name": "sickn33/agentic-awesome-skills",
+      "desc": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection ",
+      "stars": 51000
+    },
+    {
+      "topic": "awesome agent",
+      "url": "https://github.com/VoltAgent/awesome-agent-skills",
+      "name": "VoltAgent/awesome-agent-skills",
+      "desc": "A curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor",
+      "stars": 37892
+    },
+    {
+      "topic": "awesome agent",
+      "url": "https://github.com/e2b-dev/awesome-ai-agents",
+      "name": "e2b-dev/awesome-ai-agents",
+      "desc": "A list of AI autonomous agents",
+      "stars": 31236
+    },
+    {
+      "topic": "awesome agent",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "name": "gamedev-skills/awesome-gamedev-agent-skills",
+      "desc": "Make games with your AI coding agent: 79 game-dev skills and a router for Godot, Unity, Unreal, Roblox, three.js, Phaser and 6 more engines.",
+      "stars": 13800
+    },
+    {
+      "topic": "awesome agent",
+      "url": "https://github.com/WenyuChiou/awesome-agentic-ai-zh",
+      "name": "WenyuChiou/awesome-agentic-ai-zh",
+      "desc": "A trilingual (繁中 / English / 简中) learning roadmap for agentic AI: from LLM basics to multi-agent systems, with 240+ curated resources and ha",
+      "stars": 9191
+    },
+    {
+      "topic": "awesome coding agent",
+      "url": "https://github.com/shaftoe/awesome-pi-coding-agent",
+      "name": "shaftoe/awesome-pi-coding-agent",
+      "desc": "An auto-discovered, LLM curated directory of resources for the Pi Coding Agent ecosystem. Updated daily.",
+      "stars": 199
+    },
+    {
+      "topic": "awesome coding agent",
+      "url": "https://github.com/iSEngLab/Awesome-Self-Evolving-Coding-Agents",
+      "name": "iSEngLab/Awesome-Self-Evolving-Coding-Agents",
+      "desc": "Repository for Self-Evolving Coding Agents",
+      "stars": 154
+    },
+    {
+      "topic": "awesome coding agent",
+      "url": "https://github.com/harooos/awesome-coding-agents-for-robot-learning",
+      "name": "harooos/awesome-coding-agents-for-robot-learning",
+      "desc": "A curated research map of coding agents for robot learning",
+      "stars": 112
+    },
+    {
+      "topic": "awesome coding agent",
+      "url": "https://github.com/jiangjin1999/awesome-multimodal-agentic-coding",
+      "name": "jiangjin1999/awesome-multimodal-agentic-coding",
+      "desc": "A curated list of 640+ papers and tools on multimodal coding agents: visual feedback → models as tools → bridging digital and physical world",
+      "stars": 76
+    },
+    {
+      "topic": "awesome local llm",
+      "url": "https://github.com/rafska/awesome-local-llm",
+      "name": "rafska/awesome-local-llm",
+      "desc": "A curated list of awesome platforms, tools, practices and resources that helps run LLMs locally",
+      "stars": 3119
+    },
+    {
+      "topic": "awesome local llm",
+      "url": "https://github.com/vince-lam/awesome-local-llms",
+      "name": "vince-lam/awesome-local-llms",
+      "desc": "Compare compatible open-source local LLM projects by their metrics to assess popularity and activeness.",
+      "stars": 825
+    },
+    {
+      "topic": "awesome local llm",
+      "url": "https://github.com/WaterPistolAI/Awesome-Local-LLM",
+      "name": "WaterPistolAI/Awesome-Local-LLM",
+      "desc": "A curated list of resources, libraries, tools, and communities for working with Local Large Language Models (LLMs).",
+      "stars": 11
+    },
+    {
+      "topic": "awesome local llm",
+      "url": "https://github.com/secret-ai-labs/awesome-local-llm",
+      "name": "secret-ai-labs/awesome-local-llm",
+      "desc": "Your complete guide to running powerful AI models locally in 2025. Covers open-source LLMs, hardware requirements, deployment strategies, an",
+      "stars": 6
+    },
+    {
+      "topic": "awesome local llm",
+      "url": "https://github.com/Hallicopter/AwesomeLocalLLM",
+      "name": "Hallicopter/AwesomeLocalLLM",
+      "desc": "Curated list of tools and resources for running LLMs locally.",
+      "stars": 3
+    },
+    {
+      "topic": "awesome ssh",
+      "url": "https://github.com/moul/awesome-ssh",
+      "name": "moul/awesome-ssh",
+      "desc": ":computer: A curated list of SSH resources.",
+      "stars": 2883
+    },
+    {
+      "topic": "awesome ssh",
+      "url": "https://github.com/manfred-kaiser/awesome-ssh",
+      "name": "manfred-kaiser/awesome-ssh",
+      "desc": ":computer: A curated list of SSH resources.",
+      "stars": 6
+    },
+    {
+      "topic": "awesome ssh",
+      "url": "https://github.com/RajdeepVerma/awesome-ssh-login-screen",
+      "name": "RajdeepVerma/awesome-ssh-login-screen",
+      "desc": "fastfetch / btop-style SSH login screen for any Linux server — distro logo, system info, live CPU/RAM/net, Docker stacks, security status",
+      "stars": 3
+    },
+    {
+      "topic": "awesome ssh",
+      "url": "https://github.com/sahil-ssh/awesome-vulnerability-vault",
+      "name": "sahil-ssh/awesome-vulnerability-vault",
+      "desc": "A curated list of tools, frameworks, and resources for everything related vulnerability management realm. ",
+      "stars": 3
+    },
+    {
+      "topic": "awesome ssh",
+      "url": "https://github.com/justin-j/awesome-ssh",
+      "name": "justin-j/awesome-ssh",
+      "desc": "Simple ssh setup for Mac and AWS",
+      "stars": 2
+    },
+    {
+      "topic": "awesome terminal",
+      "url": "https://github.com/cdleon/awesome-terminals",
+      "name": "cdleon/awesome-terminals",
+      "desc": "Terminal Emulators",
+      "stars": 3073
+    },
+    {
+      "topic": "awesome terminal",
+      "url": "https://github.com/gabrielelana/awesome-terminal-fonts",
+      "name": "gabrielelana/awesome-terminal-fonts",
+      "desc": "Tools and instructions on how to have awesome symbols in a terminal with a monospace font",
+      "stars": 2524
+    },
+    {
+      "topic": "awesome terminal",
+      "url": "https://github.com/orangekame3/awesome-terminal-recorder",
+      "name": "orangekame3/awesome-terminal-recorder",
+      "desc": "🎥 Curated list of outstanding terminal recording tools to enhance your CLI demonstrations and tutorials.",
+      "stars": 264
+    },
+    {
+      "topic": "awesome terminal",
+      "url": "https://github.com/CodeMaxx/Awesome-Terminal-Commands",
+      "name": "CodeMaxx/Awesome-Terminal-Commands",
+      "desc": "An awesome resource listing and explaining various commonly used *nix commands",
+      "stars": 156
+    },
+    {
+      "topic": "awesome terminal",
+      "url": "https://github.com/ahampriyanshu/making-linux-terminal-awesome",
+      "name": "ahampriyanshu/making-linux-terminal-awesome",
+      "desc": "zsh, zshrc, ohmyzsh, nerd font, powerlevel10k, themes, autocompletion, syntax-highlighting, autojump, fzf, linux terminal customization",
+      "stars": 51
+    },
+    {
+      "topic": "awesome proxy",
+      "url": "https://github.com/mn-api/awesome-ai-proxy",
+      "name": "mn-api/awesome-ai-proxy",
+      "desc": "列出了市面上主流的api中转站，及其简单介绍",
+      "stars": 1012
+    },
+    {
+      "topic": "awesome proxy",
+      "url": "https://github.com/mikaelbr/awesome-es2015-proxy",
+      "name": "mikaelbr/awesome-es2015-proxy",
+      "desc": "For learning how to use JavaScript Proxy, or just to see what is possible",
+      "stars": 609
+    },
+    {
+      "topic": "awesome proxy",
+      "url": "https://github.com/apimart-awesome-ai-api-proxy/nano-banana-pro-api",
+      "name": "apimart-awesome-ai-api-proxy/nano-banana-pro-api",
+      "desc": "Nano Banana Pro API (gemini-3-pro-image-preview): model id, per-image pricing, aspect ratios, resolution tiers, curl, Python and JavaScript ",
+      "stars": 137
+    },
+    {
+      "topic": "awesome proxy",
+      "url": "https://github.com/howardpen9/awesome-ai-api-proxy",
+      "name": "howardpen9/awesome-ai-api-proxy",
+      "desc": "One key. Every model. Anywhere. — A curated map of AI API relay stations & LLM gateways.",
+      "stars": 134
+    },
+    {
+      "topic": "awesome proxy",
+      "url": "https://github.com/apimart-awesome-ai-api-proxy/nano-banana-pro-prompts",
+      "name": "apimart-awesome-ai-api-proxy/nano-banana-pro-prompts",
+      "desc": "Nano Banana Pro prompts: tested prompt recipes with example renders, aspect ratios, the model id (gemini-3-pro-image-preview) and the cost e",
+      "stars": 125
+    },
+    {
+      "topic": "awesome skills",
+      "url": "https://github.com/ComposioHQ/awesome-claude-skills",
+      "name": "ComposioHQ/awesome-claude-skills",
+      "desc": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
+      "stars": 81197
+    },
+    {
+      "topic": "awesome skills",
+      "url": "https://github.com/VoltAgent/awesome-openclaw-skills",
+      "name": "VoltAgent/awesome-openclaw-skills",
+      "desc": "The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞",
+      "stars": 54146
+    },
+    {
+      "topic": "awesome skills",
+      "url": "https://github.com/composio-community/awesome-codex-skills",
+      "name": "composio-community/awesome-codex-skills",
+      "desc": "A curated list of practical Codex skills for automating workflows across the Codex CLI and API.",
+      "stars": 17537
+    },
+    {
+      "topic": "awesome mcp",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "name": "punkpeye/awesome-mcp-servers",
+      "desc": "A collection of MCP servers.",
+      "stars": 98914
+    },
+    {
+      "topic": "awesome mcp",
+      "url": "https://github.com/yzfly/Awesome-MCP-ZH",
+      "name": "yzfly/Awesome-MCP-ZH",
+      "desc": "MCP 资源精选， MCP指南，Claude MCP，MCP Servers, MCP Clients",
+      "stars": 7898
+    },
+    {
+      "topic": "awesome mcp",
+      "url": "https://github.com/appcypher/awesome-mcp-servers",
+      "name": "appcypher/awesome-mcp-servers",
+      "desc": "Awesome MCP Servers - A curated list of Model Context Protocol servers",
+      "stars": 5854
+    },
+    {
+      "topic": "awesome mcp",
+      "url": "https://github.com/punkpeye/awesome-remote-mcp-servers",
+      "name": "punkpeye/awesome-remote-mcp-servers",
+      "desc": "A collection of remote MCP servers.",
+      "stars": 5127
+    }
+  ]
+}

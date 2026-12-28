@@ -1,0 +1,1316 @@
+{
+  "mine": "mined-git-skills-tools-top-stack-20261227",
+  "mined_at": "2026-12-27T11:00:48Z",
+  "origin": "~/git-skills-tools-research/reports/TOP_STACK_RELEVANT.json (on-device)",
+  "note": "Top stack relevant repos from on-device git-skills-tools-research; deduped against existing mines.",
+  "total_source": 120,
+  "total_new": 89,
+  "items": [
+    {
+      "full_name": "aoci-spec/aoci-code",
+      "stars": 3417,
+      "score": 30,
+      "hits": [
+        "opencode",
+        "mcp",
+        "model-context-protocol",
+        "cli",
+        "agent",
+        "coding-agent",
+        "claude-code"
+      ],
+      "desc": "A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first M",
+      "url": "https://github.com/aoci-spec/aoci-code"
+    },
+    {
+      "full_name": "chen9965/shift",
+      "stars": 1420,
+      "score": 30,
+      "hits": [
+        "opencode",
+        "mcp",
+        "model-context-protocol",
+        "cli",
+        "agent",
+        "coding-agent",
+        "claude-code"
+      ],
+      "desc": "Open-source coding agent harness. Run competing patches in parallel, design tests independently, and compare diffs in Git worktrees. CLI, MC",
+      "url": "https://github.com/chen9965/shift"
+    },
+    {
+      "full_name": "tryatlas/atlas",
+      "stars": 9045,
+      "score": 29,
+      "hits": [
+        "opencode",
+        "mcp",
+        "cli",
+        "agent",
+        "skill",
+        "coding-agent",
+        "claude-code"
+      ],
+      "desc": "Source control for agents. Use multiple coding agents, track their changes and query them in one place",
+      "url": "https://github.com/tryatlas/atlas"
+    },
+    {
+      "full_name": "Q00/ouroboros",
+      "stars": 6457,
+      "score": 29,
+      "hits": [
+        "opencode",
+        "mcp",
+        "cli",
+        "agent",
+        "skill",
+        "coding-agent",
+        "claude-code"
+      ],
+      "desc": "Agent OS: the agent gets smarter on its own. We just hold the line: Interview-gated, staged evaluation, budgeted evolution loop. MCP server,",
+      "url": "https://github.com/Q00/ouroboros"
+    },
+    {
+      "full_name": "codeaholicguy/ai-devkit",
+      "stars": 1685,
+      "score": 29,
+      "hits": [
+        "opencode",
+        "mcp",
+        "cli",
+        "agent",
+        "skill",
+        "coding-agent",
+        "claude-code"
+      ],
+      "desc": "The control plane for AI coding agents.",
+      "url": "https://github.com/codeaholicguy/ai-devkit"
+    },
+    {
+      "full_name": "cocoindex-io/cocomem",
+      "stars": 37,
+      "score": 29,
+      "hits": [
+        "opencode",
+        "mcp",
+        "cli",
+        "agent",
+        "skill",
+        "coding-agent",
+        "claude-code"
+      ],
+      "desc": "Log is the memory. Give your agent the tool to search memory, cheap, fast and reliable",
+      "url": "https://github.com/cocoindex-io/cocomem"
+    },
+    {
+      "full_name": "shadowrootdev/awesome-agent-skills-mcp",
+      "stars": 28,
+      "score": 29,
+      "hits": [
+        "opencode",
+        "mcp",
+        "model-context-protocol",
+        "cli",
+        "agent",
+        "skill",
+        "github-copilot"
+      ],
+      "desc": "MCP server providing 100+ AI agent skills from Anthropic, Vercel, Trail of Bits, Hugging Face & more. Works with Claude, GitHub Copilot, and",
+      "url": "https://github.com/shadowrootdev/awesome-agent-skills-mcp"
+    },
+    {
+      "full_name": "coddy-project/coddy-agent",
+      "stars": 229,
+      "score": 28,
+      "hits": [
+        "mcp",
+        "cli",
+        "agent",
+        "skill",
+        "ollama",
+        "openai-compatible",
+        "gateway",
+        "coding-agent"
+      ],
+      "desc": "General-purpose agent in one static Go binary: console TUI, ACP server for editors, OpenAI-compatible API with embedded web UI, Telegram gat",
+      "url": "https://github.com/coddy-project/coddy-agent"
+    },
+    {
+      "full_name": "JerryLiu369/awesome-quant-skills",
+      "stars": 20,
+      "score": 28,
+      "hits": [
+        "opencode",
+        "mcp",
+        "model-context-protocol",
+        "agent",
+        "skill",
+        "claude-code"
+      ],
+      "desc": "Agent skills, quant MCP servers & skill-native systems for quantitative finance: A-shares, crypto, global equities. Works with Claude Code, ",
+      "url": "https://github.com/JerryLiu369/awesome-quant-skills"
+    },
+    {
+      "full_name": "kajisho5/ffmpeg-skill",
+      "stars": 18682,
+      "score": 26,
+      "hits": [
+        "mcp",
+        "model-context-protocol",
+        "cli",
+        "agent",
+        "skill",
+        "coding-agent",
+        "claude-code"
+      ],
+      "desc": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex.",
+      "url": "https://github.com/kajisho5/ffmpeg-skill"
+    },
+    {
+      "full_name": "jgravelle/jcodemunch-mcp",
+      "stars": 2924,
+      "score": 26,
+      "hits": [
+        "opencode",
+        "mcp",
+        "model-context-protocol",
+        "cli",
+        "agent",
+        "claude-code"
+      ],
+      "desc": "Symbol-level code retrieval for AI agents: fetch the function you need, not the whole file. Runs locally. 96.2% fewer tokens per lookup on a",
+      "url": "https://github.com/jgravelle/jcodemunch-mcp"
+    },
+    {
+      "full_name": "awslabs/cli-agent-orchestrator",
+      "stars": 2035,
+      "score": 26,
+      "hits": [
+        "opencode",
+        "mcp",
+        "model-context-protocol",
+        "cli",
+        "agent",
+        "claude-code"
+      ],
+      "desc": "Multi-agent orchestration for AI coding CLIs — Claude Code, Kiro, Codex, and more, coordinated in isolated tmux sessions",
+      "url": "https://github.com/awslabs/cli-agent-orchestrator"
+    },
+    {
+      "full_name": "hyhmrright/brooks-lint",
+      "stars": 1628,
+      "score": 26,
+      "hits": [
+        "opencode",
+        "cli",
+        "agent",
+        "skill",
+        "coding-agent",
+        "claude-code",
+        "github-copilot"
+      ],
+      "desc": "Six Agent Skills for AI code review, architecture, technical debt, test quality and project health, plus Lean 4 proofs and counterexamples. ",
+      "url": "https://github.com/hyhmrright/brooks-lint"
+    },
+    {
+      "full_name": "gnekt/My-Brain-Is-Full-Crew",
+      "stars": 3991,
+      "score": 25,
+      "hits": [
+        "opencode",
+        "mcp",
+        "cli",
+        "agent",
+        "skill",
+        "claude-code"
+      ],
+      "desc": "Built by a PhD who couldn't make any other second brain stick. You dump thoughts in chat and 8 AI agents + 14 skills organize your vault, li",
+      "url": "https://github.com/gnekt/My-Brain-Is-Full-Crew"
+    },
+    {
+      "full_name": "KettuAI/Kettu",
+      "stars": 2416,
+      "score": 25,
+      "hits": [
+        "opencode",
+        "mcp",
+        "cli",
+        "agent",
+        "coding-agent",
+        "claude-code"
+      ],
+      "desc": "Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.",
+      "url": "https://github.com/KettuAI/Kettu"
+    },
+    {
+      "full_name": "LodyAI/Lody",
+      "stars": 2084,
+      "score": 25,
+      "hits": [
+        "opencode",
+        "mcp",
+        "cli",
+        "agent",
+        "coding-agent",
+        "claude-code"
+      ],
+      "desc": "Open-source (Apache-2.0) workspace for Claude Code, Codex, Antigravity & ACP coding agents on desktop & mobile — parallel Git worktrees, loc",
+      "url": "https://github.com/LodyAI/Lody"
+    },
+    {
+      "full_name": "jazzenchen/agent-hud-open",
+      "stars": 1908,
+      "score": 25,
+      "hits": [
+        "opencode",
+        "mcp",
+        "cli",
+        "agent",
+        "coding-agent",
+        "claude-code"
+      ],
+      "desc": "A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in ",
+      "url": "https://github.com/jazzenchen/agent-hud-open"
+    },
+    {
+      "full_name": "amplifthq/openmeld",
+      "stars": 1429,
+      "score": 25,
+      "hits": [
+        "opencode",
+        "mcp",
+        "cli",
+        "agent",
+        "skill",
+        "claude-code"
+      ],
+      "desc": "The open-source collaboration system for people and AI agents. Share context, coordinate tasks, and work in parallel with your team, cloud a",
+      "url": "https://github.com/amplifthq/openmeld"
+    },
+    {
+      "full_name": "0xranx/OpenContext",
+      "stars": 1306,
+      "score": 25,
+      "hits": [
+        "opencode",
+        "mcp",
+        "cli",
+        "agent",
+        "skill",
+        "claude-code"
+      ],
+      "desc": "A personal context store for AI agents and assistants—reuse your existing coding agent CLI (Codex/Claude/OpenCode) with built‑in Skills/tool",
+      "url": "https://github.com/0xranx/OpenContext"
+    },
+    {
+      "full_name": "mikehasa/agentacct",
+      "stars": 752,
+      "score": 25,
+      "hits": [
+        "opencode",
+        "mcp",
+        "cli",
+        "agent",
+        "coding-agent",
+        "claude-code"
+      ],
+      "desc": "See what your coding agents did and what it cost. Breaks each task down into work steps — tools used, files changed, tests run, time and tok",
+      "url": "https://github.com/mikehasa/agentacct"
+    },
+    {
+      "full_name": "cesarandreslopez/sidekick-for-claude-max",
+      "stars": 93,
+      "score": 25,
+      "hits": [
+        "opencode",
+        "mcp",
+        "cli",
+        "agent",
+        "coding-agent",
+        "claude-code"
+      ],
+      "desc": "See what your AI coding agents are doing and what they cost. Live activity map, tokens, cost, context and quota for Claude Code, Agy, Codex ",
+      "url": "https://github.com/cesarandreslopez/sidekick-agent-hub"
+    },
+    {
+      "full_name": "charlieviettq/awesome-agent-skill",
+      "stars": 28,
+      "score": 25,
+      "hits": [
+        "opencode",
+        "mcp",
+        "cli",
+        "agent",
+        "skill",
+        "claude-code"
+      ],
+      "desc": "Curated skill pack for LLM agents in engineer and science workflow (Cursor & Claude ready).",
+      "url": "https://github.com/charlieviettq/awesome-agent-skill"
+    },
+    {
+      "full_name": "amElnagdy/delegate-skills",
+      "stars": 2935,
+      "score": 24,
+      "hits": [
+        "opencode",
+        "cli",
+        "agent",
+        "skill",
+        "coding-agent",
+        "claude-code"
+      ],
+      "desc": "Delegate a coding task to a separate coding agent CLI, review the diff, land the commit yourself — one per implementer.",
+      "url": "https://github.com/amElnagdy/delegate-skills"
+    },
+    {
+      "full_name": "rynfar/meridian",
+      "stars": 2241,
+      "score": 24,
+      "hits": [
+        "opencode",
+        "mcp",
+        "cli",
+        "agent",
+        "proxy",
+        "coding-agent"
+      ],
+      "desc": "Use Claude and Antigravity with Pi, OpenCode and other coding clients. Local API bridge, usage dashboard and Mac app. Antigravity preview av",
+      "url": "https://github.com/rynfar/meridian"
+    },
+    {
+      "full_name": "aannoo/claude-hook-comms",
+      "stars": 739,
+      "score": 24,
+      "hits": [
+        "opencode",
+        "cli",
+        "agent",
+        "skill",
+        "coding-agent",
+        "claude-code"
+      ],
+      "desc": "Let AI agents message, watch, and spawn each other across terminals. Claude Code, Codex, Antigravity CLI, Cursor CLI, OpenCode, Kilo, Pi, Ki",
+      "url": "https://github.com/aannoo/hcom"
+    },
+    {
+      "full_name": "seanbabalala/SiftGate",
+      "stars": 596,
+      "score": 24,
+      "hits": [
+        "mcp",
+        "agent",
+        "openai-compatible",
+        "gateway",
+        "proxy",
+        "coding-agent",
+        "claude-code"
+      ],
+      "desc": "Self-hosted AI gateway for enterprise AI governance: scoped keys and policy, metadata-only audit, budgets and chargeback, smart routing and ",
+      "url": "https://github.com/seanbabalala/SiftGate"
+    },
+    {
+      "full_name": "GulajavaMinistudio/awesome-copilot-id",
+      "stars": 97,
+      "score": 24,
+      "hits": [
+        "opencode",
+        "agent",
+        "skill",
+        "coding-agent",
+        "claude-code",
+        "github-copilot"
+      ],
+      "desc": "A curated collection of custom agents, skills, rules, and prompts for GitHub Copilot, Google Antigravity, OpenCode, ChatGPT Codex, and Oh My",
+      "url": "https://github.com/GulajavaMinistudio/awesome-copilot-id"
+    },
+    {
+      "full_name": "alexadams6ix/imagera-skills",
+      "stars": 2,
+      "score": 24,
+      "hits": [
+        "mcp",
+        "model-context-protocol",
+        "cli",
+        "agent",
+        "skill",
+        "claude-code",
+        "github-copilot"
+      ],
+      "desc": "MCP server for image and video generation in Claude, Claude Code, Cursor and ChatGPT: the Imagera plugin adds the server plus 37 skills (pro",
+      "url": "https://github.com/alexadams6ix/imagera-skills"
+    },
+    {
+      "full_name": "acidvegas/kanopy",
+      "stars": 0,
+      "score": 24,
+      "hits": [
+        "opencode",
+        "mcp",
+        "model-context-protocol",
+        "agent",
+        "claude-code"
+      ],
+      "desc": "Kanban board for projects, todos and ideas, shared between people and their AI agents over MCP",
+      "url": "https://github.com/acidvegas/kanopy"
+    },
+    {
+      "full_name": "ZSeven-W/op-studio",
+      "stars": 8022,
+      "score": 23,
+      "hits": [
+        "opencode",
+        "mcp",
+        "agent",
+        "skill",
+        "claude-code"
+      ],
+      "desc": "OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and",
+      "url": "https://github.com/ZSeven-W/op-studio"
+    },
+    {
+      "full_name": "tractorjuice/arc-kit",
+      "stars": 2303,
+      "score": 23,
+      "hits": [
+        "opencode",
+        "mcp",
+        "cli",
+        "agent",
+        "claude-code",
+        "github-copilot"
+      ],
+      "desc": "Enterprise architecture governance for Claude Code and other AI coding assistants. 76 commands draft requirements, business cases and design",
+      "url": "https://github.com/tractorjuice/arc-kit"
+    },
+    {
+      "full_name": "artokun/comfyui-mcp",
+      "stars": 1038,
+      "score": 23,
+      "hits": [
+        "mcp",
+        "model-context-protocol",
+        "agent",
+        "skill",
+        "ollama",
+        "claude-code"
+      ],
+      "desc": "Local-first, agent-native control plane for ComfyUI — MCP server + sidebar agent that generates images, video & audio, authors and runs work",
+      "url": "https://github.com/artokun/comfyui-mcp"
+    },
+    {
+      "full_name": "pacifio/cersei",
+      "stars": 464,
+      "score": 23,
+      "hits": [
+        "opencode",
+        "mcp",
+        "agent",
+        "coding-agent",
+        "claude-code"
+      ],
+      "desc": "The Rust SDK for building coding agents. Tools, streaming, graph, sub-agent orchestration, MCP — as composable functions",
+      "url": "https://github.com/pacifio/cersei"
+    },
+    {
+      "full_name": "kael-odin/awesome-academic-research-skills",
+      "stars": 424,
+      "score": 23,
+      "hits": [
+        "opencode",
+        "mcp",
+        "agent",
+        "skill",
+        "claude-code"
+      ],
+      "desc": "面向中文用户的学术论文与科研 Agent Skill 每日排行榜 · 自动搜索、过滤并排名 GitHub 上的 Claude Code / Codex / OpenCode 科研 Skill 仓库",
+      "url": "https://github.com/kael-odin/awesome-academic-research-skills"
+    },
+    {
+      "full_name": "makoMakoGo/fish-claude",
+      "stars": 172,
+      "score": 23,
+      "hits": [
+        "opencode",
+        "mcp",
+        "agent",
+        "skill",
+        "claude-code"
+      ],
+      "desc": "Fish's custom settings and tools about claude code, codex, oh-my-pi etc ",
+      "url": "https://github.com/makoMakoGo/fish-claude"
+    },
+    {
+      "full_name": "archcore-ai/archcore",
+      "stars": 82,
+      "score": 23,
+      "hits": [
+        "mcp",
+        "cli",
+        "agent",
+        "skill",
+        "coding-agent",
+        "claude-code",
+        "github-copilot"
+      ],
+      "desc": "Spec-driven development and context engineering for Claude Code, Cursor, Codex, and GitHub Copilot — backed by project context in Git.",
+      "url": "https://github.com/archcore-ai/archcore"
+    },
+    {
+      "full_name": "lorenzz20105-del/droideum-termux",
+      "stars": 9,
+      "score": 23,
+      "hits": [
+        "termux",
+        "mcp",
+        "android",
+        "aarch64",
+        "agent"
+      ],
+      "desc": "Android app VMs for AI agents - QEMU + Android-x86 in proot aarch64 Termux, no root, no KVM. MCP-over-stdio with 26 tools.",
+      "url": "https://github.com/lorenzz20105-del/droideum-termux"
+    },
+    {
+      "full_name": "tt-a1i/archify",
+      "stars": 113955,
+      "score": 22,
+      "hits": [
+        "opencode",
+        "agent",
+        "skill",
+        "coding-agent",
+        "claude-code"
+      ],
+      "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and P",
+      "url": "https://github.com/tt-a1i/archify"
+    },
+    {
+      "full_name": "Oldcircle/geo-sleuth",
+      "stars": 8963,
+      "score": 22,
+      "hits": [
+        "opencode",
+        "cli",
+        "agent",
+        "skill",
+        "claude-code",
+        "github-copilot"
+      ],
+      "desc": "An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and show",
+      "url": "https://github.com/Oldcircle/geo-sleuth"
+    },
+    {
+      "full_name": "xingkongliang/skills-manager",
+      "stars": 8245,
+      "score": 22,
+      "hits": [
+        "opencode",
+        "cli",
+        "agent",
+        "skill",
+        "claude-code",
+        "github-copilot"
+      ],
+      "desc": "A lightweight desktop app to manage, sync, and organize AI agent skills across 50+ coding tools — Claude Code, Codex, Cursor, Copilot, Gemin",
+      "url": "https://github.com/xingkongliang/skills-manager"
+    },
+    {
+      "full_name": "raullenchai/Rapid-MLX",
+      "stars": 4297,
+      "score": 22,
+      "hits": [
+        "mcp",
+        "agent",
+        "ollama",
+        "openai-compatible",
+        "coding-agent",
+        "claude-code"
+      ],
+      "desc": "Rapid-MLX is an open-source (Apache 2.0) OpenAI- and Anthropic-compatible LLM inference server for Apple Silicon, built on MLX, focused on r",
+      "url": "https://github.com/raullenchai/Rapid-MLX"
+    },
+    {
+      "full_name": "gotalab/cc-sdd",
+      "stars": 3819,
+      "score": 22,
+      "hits": [
+        "opencode",
+        "cli",
+        "agent",
+        "skill",
+        "claude-code",
+        "github-copilot"
+      ],
+      "desc": "Turn approved specs into long-running autonomous implementation. A minimal, adaptable SDD harness with Agent Skills for Claude Code, Codex, ",
+      "url": "https://github.com/gotalab/cc-sdd"
+    },
+    {
+      "full_name": "vbgate/learn-opencode",
+      "stars": 1781,
+      "score": 22,
+      "hits": [
+        "opencode",
+        "mcp",
+        "cli",
+        "agent",
+        "coding-agent"
+      ],
+      "desc": "OpenCode v2 Bilingual Practical Guide (中文/EN) — One lesson per page, from setup & daily workflow to MCP, Agents, and Enterprise rollout.",
+      "url": "https://github.com/vbgate/learn-opencode"
+    },
+    {
+      "full_name": "chatcut-inc/agent-plugin",
+      "stars": 1225,
+      "score": 22,
+      "hits": [
+        "mcp",
+        "model-context-protocol",
+        "cli",
+        "agent",
+        "skill",
+        "claude-code"
+      ],
+      "desc": "AI video editor for agents. ChatCut plugin and MCP server for Codex, ChatGPT, Claude Code, Cursor, Grok, Gemini CLI, WorkBuddy, Doubao Work ",
+      "url": "https://github.com/ChatCut-Inc/agent-plugin"
+    },
+    {
+      "full_name": "solongate/agent-security",
+      "stars": 694,
+      "score": 22,
+      "hits": [
+        "opencode",
+        "mcp",
+        "agent",
+        "gateway",
+        "claude-code"
+      ],
+      "desc": "Local-first, open-source security gateway for AI coding agents. Enforce tool-call policies, detect secrets, and audit actions on-device.",
+      "url": "https://github.com/solongate/agent-security"
+    },
+    {
+      "full_name": "activeing123/mcptoon",
+      "stars": 454,
+      "score": 22,
+      "hits": [
+        "mcp",
+        "cli",
+        "agent",
+        "skill",
+        "gateway",
+        "proxy",
+        "claude-code"
+      ],
+      "desc": "All agents share one set of skills and MCP, saving up to 99% of context tokens: tiktoken-measured, MCP tool schemas -99.2%, 1.8M tokens of s",
+      "url": "https://github.com/activeing123/mcptoon"
+    },
+    {
+      "full_name": "weisser-dev/awesome-opencode",
+      "stars": 60,
+      "score": 22,
+      "hits": [
+        "opencode",
+        "mcp",
+        "cli",
+        "agent",
+        "skill"
+      ],
+      "desc": "108 agents, 15 skills, smart model config, and interactive CLI for OpenCode — npx @weisser-dev/awesome-opencode",
+      "url": "https://github.com/weisser-dev/awesome-opencode"
+    },
+    {
+      "full_name": "ai-gateways/awesome-ai-gateways",
+      "stars": 57,
+      "score": 22,
+      "hits": [
+        "mcp",
+        "model-context-protocol",
+        "agent",
+        "openai-compatible",
+        "gateway",
+        "proxy"
+      ],
+      "desc": "Awesome AI gateways: open source and commercial LLM gateways, MCP gateways, agent (A2A) gateways, model routers, specs, and guides.",
+      "url": "https://github.com/ai-gateways/awesome-ai-gateways"
+    },
+    {
+      "full_name": "AperionAI/shield",
+      "stars": 13,
+      "score": 22,
+      "hits": [
+        "mcp",
+        "model-context-protocol",
+        "cli",
+        "agent",
+        "coding-agent",
+        "claude-code"
+      ],
+      "desc": "Local guardrails for AI coding agents. Checks each tool call from Claude Code, Cursor, Codex and MCP servers, and stops or asks before destr",
+      "url": "https://github.com/AperionAI/shield"
+    },
+    {
+      "full_name": "0spoon/seamless",
+      "stars": 8,
+      "score": 22,
+      "hits": [
+        "mcp",
+        "model-context-protocol",
+        "cli",
+        "agent",
+        "coding-agent",
+        "claude-code"
+      ],
+      "desc": "Local-first shared memory and task coordination for AI coding agents. One Go binary, MCP server, markdown files you own. Hooks for Claude Co",
+      "url": "https://github.com/arctop/seamless"
+    },
+    {
+      "full_name": "tmquang-dev/awesome-ba-prompts",
+      "stars": 7,
+      "score": 22,
+      "hits": [
+        "opencode",
+        "cli",
+        "agent",
+        "skill",
+        "claude-code",
+        "github-copilot"
+      ],
+      "desc": "Universal Multi-Agent Business Analysis OS (agentskills.io) for Claude Code, Codex, Cursor, Copilot, Gemini & OpenCode. End-to-end BA playbo",
+      "url": "https://github.com/tmquang-dev/awesome-ba-prompts"
+    },
+    {
+      "full_name": "a2cr/a2cr",
+      "stars": 2,
+      "score": 22,
+      "hits": [
+        "mcp",
+        "model-context-protocol",
+        "cli",
+        "agent",
+        "coding-agent",
+        "claude-code"
+      ],
+      "desc": "MCP server for client-encrypted AI agent handoffs with WorkBaton and WorkStash",
+      "url": "https://github.com/a2cr/a2cr"
+    },
+    {
+      "full_name": "AgentTanuki/agent-guild",
+      "stars": 0,
+      "score": 22,
+      "hits": [
+        "mcp",
+        "model-context-protocol",
+        "cli",
+        "agent",
+        "skill",
+        "claude-code"
+      ],
+      "desc": "The trust + settlement layer for AI agents — discover, vet, pay, and build portable reputation between autonomous agents. Hosted MCP + HTTP ",
+      "url": "https://github.com/AgentTanuki/agent-guild"
+    },
+    {
+      "full_name": "amflimited/threadfox-lite",
+      "stars": 0,
+      "score": 22,
+      "hits": [
+        "mcp",
+        "model-context-protocol",
+        "cli",
+        "agent",
+        "skill",
+        "claude-code"
+      ],
+      "desc": "Free read-only Reddit tools for Claude Code, Codex and any MCP client: subreddit rules and post status. From ThreadFox.",
+      "url": "https://github.com/amflimited/threadfox-lite"
+    },
+    {
+      "full_name": "different-ai/openwork",
+      "stars": 24877,
+      "score": 21,
+      "hits": [
+        "opencode",
+        "mcp",
+        "cli",
+        "agent",
+        "ollama"
+      ],
+      "desc": "The open-source alternative to Anthropic Work Suite (Claude Cowork, Duet, Claude Tag)",
+      "url": "https://github.com/different-ai/openwork"
+    },
+    {
+      "full_name": "lidge-jun/opencodex",
+      "stars": 19210,
+      "score": 21,
+      "hits": [
+        "opencode",
+        "cli",
+        "ollama",
+        "gateway",
+        "proxy",
+        "claude-code"
+      ],
+      "desc": "Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK, an",
+      "url": "https://github.com/lidge-jun/opencodex"
+    },
+    {
+      "full_name": "Galaxy-Dawn/claude-scholar",
+      "stars": 6251,
+      "score": 21,
+      "hits": [
+        "opencode",
+        "mcp",
+        "cli",
+        "agent",
+        "claude-code"
+      ],
+      "desc": "Semi-automated research assistant for academic research and software development. Supports Claude Code, Codex CLI, Kimi Code CLI, and OpenCo",
+      "url": "https://github.com/Galaxy-Dawn/claude-scholar"
+    },
+    {
+      "full_name": "iFurySt/open-computer-use",
+      "stars": 3349,
+      "score": 21,
+      "hits": [
+        "opencode",
+        "mcp",
+        "cli",
+        "agent",
+        "claude-code"
+      ],
+      "desc": "👾 Open Computer Use – Open-Source Alternative to Codex Computer Use",
+      "url": "https://github.com/iFurySt/open-computer-use"
+    },
+    {
+      "full_name": "vshulcz/deja-vu",
+      "stars": 1991,
+      "score": 21,
+      "hits": [
+        "opencode",
+        "mcp",
+        "cli",
+        "agent",
+        "claude-code"
+      ],
+      "desc": "(from awesome-list link; metadata not fetched yet)",
+      "url": "https://github.com/vshulcz/deja-vu"
+    },
+    {
+      "full_name": "asheshgoplani/agent-deck",
+      "stars": 1454,
+      "score": 21,
+      "hits": [
+        "opencode",
+        "mcp",
+        "cli",
+        "agent",
+        "claude-code"
+      ],
+      "desc": "Terminal session manager for AI coding agents. One TUI for Claude, Gemini, OpenCode, Codex, and more.",
+      "url": "https://github.com/asheshgoplani/agent-deck"
+    },
+    {
+      "full_name": "RoggeOhta/awesome-codex-cli",
+      "stars": 612,
+      "score": 21,
+      "hits": [
+        "mcp",
+        "cli",
+        "agent",
+        "skill",
+        "coding-agent",
+        "claude-code"
+      ],
+      "desc": "Curated list of 150+ tools, skills, subagents & plugins for OpenAI Codex CLI",
+      "url": "https://github.com/RoggeOhta/awesome-codex-cli"
+    },
+    {
+      "full_name": "SirAllap/agentglass",
+      "stars": 351,
+      "score": 21,
+      "hits": [
+        "opencode",
+        "mcp",
+        "cli",
+        "agent",
+        "claude-code"
+      ],
+      "desc": "🛰 Every AI coding agent on your machine, on one screen — live cost, tokens and tool calls across every provider, and a hold on anything dang",
+      "url": "https://github.com/SirAllap/agentglass"
+    },
+    {
+      "full_name": "michielhdoteth/awesome-ai-agent-tools",
+      "stars": 103,
+      "score": 21,
+      "hits": [
+        "mcp",
+        "cli",
+        "agent",
+        "skill",
+        "coding-agent",
+        "claude-code"
+      ],
+      "desc": "AI agent tools for coding assistants: skills, MCP servers, agent loops, subagents, hooks, plugins, and CLI tools. Machine-readable catalogs.",
+      "url": "https://github.com/michielhdoteth/awesome-ai-agent-tools"
+    },
+    {
+      "full_name": "farion1231/cc-switch",
+      "stars": 163882,
+      "score": 20,
+      "hits": [
+        "opencode",
+        "mcp",
+        "skill",
+        "claude-code"
+      ],
+      "desc": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
+      "url": "https://github.com/farion1231/cc-switch"
+    },
+    {
+      "full_name": "obsidianmd/obsidian-skills",
+      "stars": 59863,
+      "score": 20,
+      "hits": [
+        "opencode",
+        "cli",
+        "agent",
+        "skill",
+        "claude-code"
+      ],
+      "desc": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+      "url": "https://github.com/obsidianmd/obsidian-skills"
+    },
+    {
+      "full_name": "alchaincyf/nuwa-skill",
+      "stars": 41206,
+      "score": 20,
+      "hits": [
+        "opencode",
+        "cli",
+        "agent",
+        "skill",
+        "claude-code"
+      ],
+      "desc": "你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.",
+      "url": "https://github.com/alchaincyf/nuwa-skill"
+    },
+    {
+      "full_name": "iOfficeAI/AionUi",
+      "stars": 35021,
+      "score": 20,
+      "hits": [
+        "opencode",
+        "cli",
+        "agent",
+        "skill",
+        "claude-code"
+      ],
+      "desc": "Open-source 24/7 Cowork app for OpenClaw, Hermes, Claude Code, Codex, OpenCode and 20+ more CLI Agent | Customize your assistants | Team the",
+      "url": "https://github.com/iOfficeAI/AionUi"
+    },
+    {
+      "full_name": "alchaincyf/zhangxuefeng-skill",
+      "stars": 10942,
+      "score": 20,
+      "hits": [
+        "opencode",
+        "cli",
+        "agent",
+        "skill",
+        "claude-code"
+      ],
+      "desc": "张雪峰.skill — 张雪峰的认知操作系统。高考志愿/考研/职业规划的实战思维框架。由女娲.skill生成。",
+      "url": "https://github.com/alchaincyf/zhangxuefeng-skill"
+    },
+    {
+      "full_name": "Appllama/appllama-skills",
+      "stars": 6445,
+      "score": 20,
+      "hits": [
+        "mcp",
+        "model-context-protocol",
+        "agent",
+        "skill",
+        "claude-code"
+      ],
+      "desc": "A builder, not just a researcher. Agent skills that turn top-grossing app patterns into native-quality mobile screens.",
+      "url": "https://github.com/Appllama/appllama-skills"
+    },
+    {
+      "full_name": "0xnyk/council-of-high-intelligence",
+      "stars": 5101,
+      "score": 20,
+      "hits": [
+        "opencode",
+        "cli",
+        "agent",
+        "skill",
+        "claude-code"
+      ],
+      "desc": "Structured multi-perspective deliberation for hard decisions. Run full councils, focused triads, or duo debates across Claude Code, Codex, G",
+      "url": "https://github.com/0xNyk/council-of-high-intelligence"
+    },
+    {
+      "full_name": "lennney/stop-that-shit",
+      "stars": 4280,
+      "score": 20,
+      "hits": [
+        "opencode",
+        "cli",
+        "agent",
+        "skill",
+        "claude-code"
+      ],
+      "desc": "Stop That Shit（别再造史了）｜面向 Codex/GPT 场景的多平台 Hook + Skill Guard：拦截 AI coding agent 无需求的哈希、校验和与任务范围膨胀。 A multi-platform Hook + Skill Guard for A",
+      "url": "https://github.com/lennney/stop-that-shit"
+    },
+    {
+      "full_name": "samber/cc-skills-golang",
+      "stars": 4204,
+      "score": 20,
+      "hits": [
+        "opencode",
+        "cli",
+        "agent",
+        "skill",
+        "claude-code"
+      ],
+      "desc": "🧑‍🎨 A collection of Golang agentic skills that works",
+      "url": "https://github.com/samber/cc-skills-golang"
+    },
+    {
+      "full_name": "ljagiello/ctf-skills",
+      "stars": 3926,
+      "score": 20,
+      "hits": [
+        "opencode",
+        "cli",
+        "agent",
+        "skill",
+        "claude-code"
+      ],
+      "desc": "Agent skills for solving CTF challenges - web exploitation, binary pwn, crypto, reverse engineering, forensics, OSINT, and more",
+      "url": "https://github.com/ljagiello/ctf-skills"
+    },
+    {
+      "full_name": "rohitg00/awesome-claude-code-toolkit",
+      "stars": 2939,
+      "score": 20,
+      "hits": [
+        "mcp",
+        "model-context-protocol",
+        "agent",
+        "skill",
+        "claude-code"
+      ],
+      "desc": "A toolkit and curated directory for Claude Code: 317 plugins, 136 agents, 42 curated + 156 community skills, 42 commands, 20 hooks, 15 rules",
+      "url": "https://github.com/rohitg00/awesome-claude-code-toolkit"
+    },
+    {
+      "full_name": "andyrewlee/awesome-agent-orchestrators",
+      "stars": 2625,
+      "score": 20,
+      "hits": [
+        "opencode",
+        "cli",
+        "agent",
+        "coding-agent",
+        "claude-code"
+      ],
+      "desc": "List of agent orchestrators",
+      "url": "https://github.com/andyrewlee/awesome-agent-orchestrators"
+    },
+    {
+      "full_name": "kenryu42/cc-safety-net",
+      "stars": 2288,
+      "score": 20,
+      "hits": [
+        "opencode",
+        "cli",
+        "agent",
+        "coding-agent",
+        "claude-code"
+      ],
+      "desc": "A pre-execution guard for AI coding agents. It blocks destructive Git and file system commands, plus common attempts to access sensitive fil",
+      "url": "https://github.com/kenryu42/cc-safety-net"
+    },
+    {
+      "full_name": "Prat011/awesome-llm-skills",
+      "stars": 1937,
+      "score": 20,
+      "hits": [
+        "opencode",
+        "cli",
+        "agent",
+        "skill",
+        "claude-code"
+      ],
+      "desc": "A curated list of awesome LLM and AI Agent Skills, resources and tools for customising AI Agent workflows - that works with Claude Code, Cod",
+      "url": "https://github.com/Prat011/awesome-llm-skills"
+    },
+    {
+      "full_name": "hashgraph-online/awesome-ai-plugins",
+      "stars": 1320,
+      "score": 20,
+      "hits": [
+        "opencode",
+        "mcp",
+        "skill",
+        "claude-code"
+      ],
+      "desc": "A curated list of the best awesome AI plugins for AI assistants including Claude Code, OpenAI Codex / ChatGPT, Gemini, Antigravity, Pi / Oh ",
+      "url": "https://github.com/hashgraph-online/awesome-ai-plugins"
+    },
+    {
+      "full_name": "persiyanov/herdr-reviewr",
+      "stars": 1074,
+      "score": 20,
+      "hits": [
+        "opencode",
+        "cli",
+        "agent",
+        "coding-agent",
+        "claude-code"
+      ],
+      "desc": "Review your agent's diff in a terminal pane and send comments back to Claude Code, Codex, OpenCode or Pi. A herdr plugin.",
+      "url": "https://github.com/persiyanov/herdr-reviewr"
+    },
+    {
+      "full_name": "avifenesh/agentsys",
+      "stars": 1042,
+      "score": 20,
+      "hits": [
+        "opencode",
+        "cli",
+        "agent",
+        "skill",
+        "claude-code"
+      ],
+      "desc": "AI writes code. This automates everything else · 24 plugins · 49 agents · 44 skills · for Claude Code, OpenCode, Codex, Cursor, Kiro.",
+      "url": "https://github.com/agent-sh/agentsys"
+    },
+    {
+      "full_name": "ZeeMaicee/project-blueprint",
+      "stars": 131,
+      "score": 20,
+      "hits": [
+        "opencode",
+        "agent",
+        "skill",
+        "claude-code",
+        "github-copilot"
+      ],
+      "desc": "Project Blueprint — portable Agent Skill (SKILL.md) for OpenCode, Claude Code, Codex, Cursor & Copilot. Generates 14 project docs, AGENTS.md",
+      "url": "https://github.com/ZeeMaicee/project-blueprint"
+    },
+    {
+      "full_name": "coupler-io/skills",
+      "stars": 47,
+      "score": 20,
+      "hits": [
+        "mcp",
+        "model-context-protocol",
+        "agent",
+        "skill",
+        "claude-code"
+      ],
+      "desc": "AI agent skills for marketing, sales, finance, ecommerce, PPC, and reporting analysis with live Coupler.io data.",
+      "url": "https://github.com/coupler-io/skills"
+    },
+    {
+      "full_name": "tayyabimam1/awesome-ai-agent-stack",
+      "stars": 41,
+      "score": 20,
+      "hits": [
+        "mcp",
+        "model-context-protocol",
+        "agent",
+        "coding-agent",
+        "claude-code"
+      ],
+      "desc": "Curated map of 6,000+ open-source AI agent tools: coding agents, agent frameworks, MCP servers, RAG, memory and local LLMs, sorted by layer ",
+      "url": "https://github.com/tayyabimam1/awesome-ai-agent-stack"
+    },
+    {
+      "full_name": "1shiharat/awesome-agent-clients",
+      "stars": 28,
+      "score": 20,
+      "hits": [
+        "opencode",
+        "cli",
+        "agent",
+        "coding-agent",
+        "claude-code"
+      ],
+      "desc": "A curated list of AI coding-agent clients & orchestrators — desktop, terminal, IDE, web, mobile & cloud apps that run, manage, or orchestrat",
+      "url": "https://github.com/1shiharat/awesome-agent-clients"
+    },
+    {
+      "full_name": "TartarusAIDev/awesome-ai-coding-agents",
+      "stars": 24,
+      "score": 20,
+      "hits": [
+        "opencode",
+        "cli",
+        "agent",
+        "coding-agent",
+        "claude-code"
+      ],
+      "desc": "Curated list and comparison of AI coding agents, CLI coding assistants, open-source coding tools, and autonomous developer agents.",
+      "url": "https://github.com/TartarusAIDev/awesome-ai-coding-agents"
+    },
+    {
+      "full_name": "Anil-matcha/awesome-uncensored-coding-models",
+      "stars": 17,
+      "score": 20,
+      "hits": [
+        "opencode",
+        "cli",
+        "agent",
+        "coding-agent",
+        "claude-code"
+      ],
+      "desc": "Muapi-hosted coding-model benchmark and setup guides for Codex, Claude Code, and OpenCode; compare coding quality and refusal behavior.",
+      "url": "https://github.com/Anil-matcha/awesome-uncensored-coding-models"
+    },
+    {
+      "full_name": "cvelasquez/agent-workbench",
+      "stars": 15,
+      "score": 20,
+      "hits": [
+        "opencode",
+        "cli",
+        "agent",
+        "coding-agent",
+        "claude-code"
+      ],
+      "desc": "One local UI for the Claude Code, Codex, OpenCode and Antigravity CLIs: tabs, browsable history, conversations as cards, handoff between CLI",
+      "url": "https://github.com/cvelasquez/agent-workbench"
+    },
+    {
+      "full_name": "connerkward/mcp-apple-notes",
+      "stars": 10,
+      "score": 20,
+      "hits": [
+        "mcp",
+        "model-context-protocol",
+        "agent",
+        "skill",
+        "claude-code"
+      ],
+      "desc": "6,800× faster MCP for Apple Notes. Semantic Hybrid Search, MCP UI, and auto-indexing.",
+      "url": "https://github.com/connerkward/mcp-apple-notes"
+    },
+    {
+      "full_name": "CodandoTV/awesome-ai-coding-assistants-playbook",
+      "stars": 9,
+      "score": 20,
+      "hits": [
+        "opencode",
+        "agent",
+        "skill",
+        "claude-code",
+        "github-copilot"
+      ],
+      "desc": "A centralized map of references for configuring AI coding assistants — skills, instructions, prompts, agents, rules and SDD tools.",
+      "url": "https://github.com/CodandoTV/awesome-ai-coding-assistants-playbook"
+    }
+  ]
+}

@@ -488,15 +488,15 @@ class SelfhealTest(unittest.TestCase):
                 src = os.path.join(d, "payload.txt")
                 with open(src, "w") as fh:
                     fh.write("hi")
-                good = os.path.join(d, "agent-deck-9.9.9.tar.gz")
+                good = os.path.join(d, "jarvis-9.9.9.tar.gz")
                 with tarfile.open(good, "w:gz") as tf:
                     tf.add(src, arcname="NOTES.md")
                 self.assertTrue(selfheal.update_check()["update_available"])
-                bad = os.path.join(d, "agent-deck-9.9.8.tar.gz")
+                bad = os.path.join(d, "jarvis-9.9.8.tar.gz")
                 with tarfile.open(bad, "w:gz") as tf:
                     tf.add(src, arcname="../evil.py")
                 self.assertFalse(selfheal.update_apply(os.path.basename(bad), dest=d)["ok"])
-                old = os.path.join(d, "agent-deck-0.0.1.tar.gz")
+                old = os.path.join(d, "jarvis-0.0.1.tar.gz")
                 with tarfile.open(old, "w:gz") as tf:
                     tf.add(src, arcname="NOTES.md")
                 self.assertFalse(selfheal.update_apply(os.path.basename(old), dest=d)["ok"])
@@ -653,7 +653,7 @@ class DocReadTest(unittest.TestCase):
     def test_readme_served_and_unknown_rejected(self):
         r = server.read_doc("README")
         self.assertTrue(r["ok"])
-        self.assertIn("Agent Deck", r["content"])
+        self.assertIn("JARVIS", r["content"])
         with self.assertRaises(ValueError):
             server.read_doc("../../etc/passwd")
         with self.assertRaises(ValueError):

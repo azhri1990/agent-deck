@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "opencode plugin mcp",
+  "count": 8,
+  "items": [
+    {
+      "repo": "mksglu/context-mode",
+      "stars": 44439,
+      "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in cont",
+      "url": "https://github.com/mksglu/context-mode",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "runkids/skillshare",
+      "stars": 3839,
+      "desc": "📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.",
+      "url": "https://github.com/runkids/skillshare",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "OpenPetsHQ/openpets",
+      "stars": 1475,
+      "desc": "Local first, desktop companion platform with animated pets, plugin SDK and coding-agent integrations.",
+      "url": "https://github.com/OpenPetsHQ/openpets",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "hashgraph-online/hol-guard",
+      "stars": 1183,
+      "desc": "Save up to 70% on your token spend and secure your AI Agent with an open-source antivirus and firewall for AI agents: block risky tools, sec",
+      "url": "https://github.com/hashgraph-online/hol-guard",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "ZaxbyHub/opencode-swarm",
+      "stars": 575,
+      "desc": "  Architect-centric agentic swarm plugin for OpenCode. Hub-and-spoke orchestration with SME consultation, code generation, and QA review.",
+      "url": "https://github.com/ZaxbyHub/opencode-swarm",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "waybarrios/opencode-power-pack",
+      "stars": 567,
+      "desc": "55 rigorous skills for Claude Code, Codex, OpenCode 1 and 2, and Pi: code review, security audit, feature development, frontend design, MCP ",
+      "url": "https://github.com/waybarrios/opencode-power-pack",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "agent-sh/agnix",
+      "stars": 531,
+      "desc": "The missing linter and lsp for AI coding assistants. Validate CLAUDE.md, AGENTS.md, SKILL.md, hooks, MCP. Plugin for all major IDEs included",
+      "url": "https://github.com/agent-sh/agnix",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "wesammustafa/opencode-primer",
+      "stars": 425,
+      "desc": "Master OpenCode, the open-source AI coding agent — setup, agents, skills, plugins, MCP, Zen & headless CI.",
+      "url": "https://github.com/wesammustafa/opencode-primer",
+      "updated": "2026-12-19"
+    }
+  ]
+}

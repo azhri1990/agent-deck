@@ -1,0 +1,158 @@
+{
+  "mined_at": "2026-12-26",
+  "source": "github-search",
+  "query": "mcp server android phone control",
+  "items": [
+    {
+      "name": "danielealbano/android-remote-control-mcp",
+      "url": "https://github.com/danielealbano/android-remote-control-mcp",
+      "stars": 986,
+      "description": "An MCP Server for Android running on the phone, optmized for token usage, supports also files downloads, camera, a privacy mode (to anonymize/pseudononymize your PII) and support various tunnelling (i",
+      "topics": [
+        "android",
+        "android-phone",
+        "mcp",
+        "mcp-server",
+        "mobile",
+        "mobile-control",
+        "mobile-mcp",
+        "mobile-remote"
+      ],
+      "license": "NOASSERTION"
+    },
+    {
+      "name": "Zfinix/another",
+      "url": "https://github.com/Zfinix/another",
+      "stars": 942,
+      "description": "Mirror and control Android phones from your Mac, with an MCP server for AI agents and an another CLI. Built with Tauri and Rust.",
+      "topics": [
+        "adb",
+        "ai-agents",
+        "android",
+        "android-mirroring",
+        "claude-code",
+        "developer-tools",
+        "gemini-cli-extension",
+        "kotlin"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "ssesweb/local-mcp",
+      "url": "https://github.com/ssesweb/local-mcp",
+      "stars": 583,
+      "description": "Control your Windows & Mac PC from Gemini, Muse & Grok. Free Apache-2.0 local MCP server & desktop control PC tools with zero cloud relay and Android phone use from PC.",
+      "topics": [
+        "ai-agents",
+        "android",
+        "chatgpt",
+        "claude-code",
+        "codex",
+        "desktop-automation",
+        "gemini",
+        "grok"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "hridaya423/phonedriver",
+      "url": "https://github.com/hridaya423/phonedriver",
+      "stars": 509,
+      "description": "MCP server and CLI that lets AI agents (Claude Code, Codex, Cursor) see and control Android phones and iPhones. Reads the screen as text. Asks before it pays.",
+      "topics": [
+        "adb",
+        "agentic-ai",
+        "ai-agents",
+        "android",
+        "android-emulator",
+        "claude-code",
+        "codex",
+        "computer-use"
+      ],
+      "license": "AGPL-3.0"
+    },
+    {
+      "name": "minpeter/agent-android",
+      "url": "https://github.com/minpeter/agent-android",
+      "stars": 72,
+      "description": "Let AI agents control a real Android phone from Linux. Read the screen, tap buttons, and type text over USB or Wi-Fi with the CLI or MCP server.",
+      "topics": [],
+      "license": "AGPL-3.0"
+    },
+    {
+      "name": "droiddesk-cloudphone/android-phone-mcp",
+      "url": "https://github.com/droiddesk-cloudphone/android-phone-mcp",
+      "stars": 48,
+      "description": "Self-hosted Android MCP server and companion app for AI agents. Control your own phone over Wi-Fi without ADB at runtime.",
+      "topics": [
+        "ai-agents",
+        "android",
+        "android-automation",
+        "mcp",
+        "mobile-automation",
+        "model-context-protocol",
+        "self-hosted"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "htekdev/phone-mcp-server",
+      "url": "https://github.com/htekdev/phone-mcp-server",
+      "stars": 23,
+      "description": "Turn your Android phone into an MCP server for AI assistants — control SMS, contacts, flashlight, clipboard, and more via Termux",
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "name": "sweetheart-dev/secondphone",
+      "url": "https://github.com/sweetheart-dev/secondphone",
+      "stars": 23,
+      "description": "Let AI agents (Claude Code, Codex, ChatGPT and other MCP clients) see and control a real Android phone: open apps, read the screen, tap, type and reply to notifications. Open-source Android MCP server",
+      "topics": [
+        "accessibility",
+        "ai-agent",
+        "android",
+        "android-automation",
+        "automation",
+        "chatgpt",
+        "claude",
+        "claude-code"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "ldxm666/android-root-mcp",
+      "url": "https://github.com/ldxm666/android-root-mcp",
+      "stars": 10,
+      "description": "MCP server that drives a rooted Android phone from OS-reported controls: semantic perception, a resident native input daemon, and probe-and-remember learning. No OCR, no fabricated labels.",
+      "topics": [
+        "accessibility",
+        "adb",
+        "ai-agent",
+        "android",
+        "automation",
+        "mcp",
+        "python",
+        "reverse-engineering"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "Rudrasamadhiya/expo-mcp-bridge",
+      "url": "https://github.com/Rudrasamadhiya/expo-mcp-bridge",
+      "stars": 10,
+      "description": "MCP server that lets Claude Code, Cursor, Antigravity and other AI agents see and control your Expo / React Native app on a real phone - no more pasting screenshots. Snapshot the screen, tap, type, sc",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "antigravity",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "cursor",
+        "e2e-testing"
+      ],
+      "license": "MIT"
+    }
+  ]
+}

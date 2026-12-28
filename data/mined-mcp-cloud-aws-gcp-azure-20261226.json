@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server aws gcp azure cloud",
+  "count": 8,
+  "items": [
+    {
+      "repo": "budtmo/docker-android",
+      "stars": 16347,
+      "desc": "Android in docker solution with noVNC supported, video recording, mcp server and AI-agent",
+      "url": "https://github.com/budtmo/docker-android",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "patrickchugh/terravision",
+      "stars": 1719,
+      "desc": "Cloud architecture diagrams in both directions: AI prompt or JSON to diagram, diagram to Terraform via MCP server, and Terraform to diagram via CLI or CI/CD. Us",
+      "url": "https://github.com/patrickchugh/terravision",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "floci-io/floci-ui",
+      "stars": 571,
+      "desc": "Any Cloud. Locally. Web console and MCP server for the Floci emulators: AWS, Azure, GCP and OCI.",
+      "url": "https://github.com/floci-io/floci-ui",
+      "updated": "2026-12-21"
+    },
+    {
+      "repo": "andrewmoshu/diagram-mcp-server",
+      "stars": 151,
+      "desc": "An MCP server that seamlessly creates infrastructure diagrams for AWS, Azure, GCP, Kubernetes and more",
+      "url": "https://github.com/andrewmoshu/diagram-mcp-server",
+      "updated": "2026-12-17"
+    },
+    {
+      "repo": "OptimNow/cloud-finops-skills",
+      "stars": 80,
+      "desc": "Cloud FinOps Skill & MCP by OptimNow. FinOps Foundation aligned knowledge for AI agents: cloud cost (AWS/Azure/GCP/OCI), AI inference economics, Kubernetes, dat",
+      "url": "https://github.com/OptimNow/cloud-finops-skills",
+      "updated": "2026-12-14"
+    },
+    {
+      "repo": "carlosmgv02/diagram-ai-generator",
+      "stars": 13,
+      "desc": "AI-powered architecture diagram generator with MCP server integration. Create professional cloud diagrams (AWS, Azure, GCP, K8s) with real provider icons. Works",
+      "url": "https://github.com/carlosmgv02/diagram-ai-generator",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "glassity/focus-mcp",
+      "stars": 12,
+      "desc": "MCP server for FinOps cloud cost analysis using FOCUS billing data. Query AWS, Azure & GCP costs with AI assistants like Claude.",
+      "url": "https://github.com/glassity/focus-mcp",
+      "updated": "2026-10-22"
+    },
+    {
+      "repo": "zopdev/mcp",
+      "stars": 8,
+      "desc": "Official remote MCP server for zopdev. Provision infra, deploy apps, cut cloud cost and control AI spend on AWS, GCP, Azure and Kubernetes from Claude, ChatGPT,",
+      "url": "https://github.com/zopdev/mcp",
+      "updated": "2026-12-17"
+    }
+  ]
+}

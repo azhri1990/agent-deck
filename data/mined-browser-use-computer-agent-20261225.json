@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "browser use computer use agent open source",
+  "count": 8,
+  "items": [
+    {
+      "repo": "netease-youdao/LobsterAI",
+      "stars": 6995,
+      "desc": "Open-source, local-first desktop AI agent powered by DeepSeek Harness (DSH) — native Office editing, browser & computer use, multi-agent, MCP, plugins & schedul",
+      "url": "https://github.com/netease-youdao/LobsterAI",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "pibotspace/PiBot",
+      "stars": 1059,
+      "desc": "Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Windows, Linux) and asks before anything risky, even from your phone. Grou",
+      "url": "https://github.com/pibotspace/PiBot",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "AFK-surf/Comma",
+      "stars": 855,
+      "desc": "Best free & open source super agent. Always-on, proactive, sessionless. Browser, computer use, files, remote control. Compatible with ChatGPT/codex and claude c",
+      "url": "https://github.com/AFK-surf/Comma",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "touri-ai/touri",
+      "stars": 92,
+      "desc": "touri: open-source desktop app for AI agent bots (Codex, Claude, OpenCode) with isolated VMs, browser and computer use.",
+      "url": "https://github.com/touri-ai/touri",
+      "updated": "2026-12-02"
+    },
+    {
+      "repo": "OthmaneBlial/FreeComputerUse",
+      "stars": 77,
+      "desc": "Teach a browser task once and replay it with 0 model calls. Open-source agent on your machine: when a page changes, a model repairs only that step, and you appr",
+      "url": "https://github.com/OthmaneBlial/FreeComputerUse",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "xopcai/xopc",
+      "stars": 46,
+      "desc": "Open-source, local-first personal AI agent for work and life. Governed memory, verifiable task delivery, and live browser & Computer Use with one-click takeover",
+      "url": "https://github.com/xopcai/xopc",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "geekpascal/spinui-web",
+      "stars": 10,
+      "desc": "The open-source coding agent for your terminal and your browser. Describe what you want. SpinUI plans it, writes the code, runs it and shows you the result. Use",
+      "url": "https://github.com/geekpascal/spinui-web",
+      "updated": "2026-12-13"
+    },
+    {
+      "repo": "romanticamaj/awesome-agent-toolkit",
+      "stars": 9,
+      "desc": "Task-indexed list of open-source AI agents and agent infrastructure: coding agents, harnesses, multi-agent orchestration, agent skills, computer/browser use, me",
+      "url": "https://github.com/romanticamaj/awesome-agent-toolkit",
+      "updated": "2026-12-25"
+    }
+  ]
+}

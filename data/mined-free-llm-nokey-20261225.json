@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "free llm api no key openai compatible",
+  "count": 8,
+  "items": [
+    {
+      "repo": "Arthur-Ficial/apfel",
+      "stars": 6681,
+      "desc": "The free AI already on your Mac. CLI tool, OpenAI-compatible server, and interactive chat — all on-device via Apple Intelligence. No API key",
+      "url": "https://github.com/Arthur-Ficial/apfel",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "Manho/Panelize",
+      "stars": 101,
+      "desc": "Compare ChatGPT, Claude, Gemini, Grok, DeepSeek, Kimi, Qwen—plus custom AI sites (Perplexity, Poe) and OpenAI-compatible APIs (Ollama, OpenR",
+      "url": "https://github.com/Manho/Panelize",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "freellms/free-llm-api-keys",
+      "stars": 96,
+      "desc": "Get free LLM API keys — Groq, Gemini, Mistral, Cohere, OpenRouter, NVIDIA NIM, Cloudflare and 17 more providers (23 in total). No credit car",
+      "url": "https://github.com/freellms/free-llm-api-keys",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "piyush-tyagi-13/llm-keypool",
+      "stars": 68,
+      "desc": "Free-tier LLM API key pool with rotation, cooldown handling, and an OpenAI-compatible proxy. Use with Hermes Agent or any OpenAI-compatible ",
+      "url": "https://github.com/piyush-tyagi-13/llm-keypool",
+      "updated": "2026-12-13"
+    },
+    {
+      "repo": "shihabshahrier/freelm",
+      "stars": 41,
+      "desc": "Free LLM API for Python & Node.js: a free-only, lightweight LiteLLM/OpenRouter alternative. One OpenAI-compatible client and local /v1 endpo",
+      "url": "https://github.com/shihabshahrier/freelm",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "V-Groups-Foundations/freetoken",
+      "stars": 22,
+      "desc": "🆓 Free AI tokens by V Groups — pool every free LLM API (Gemini, Groq, OpenRouter, NVIDIA, Cohere, GitHub Models) into one chat, one OpenAI-c",
+      "url": "https://github.com/V-Groups-Foundations/freetoken",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "kowais915/localbrain",
+      "stars": 21,
+      "desc": "A free, private, local AI for any app. One command, OpenAI-compatible, no API key.",
+      "url": "https://github.com/kowais915/localbrain",
+      "updated": "2026-12-19"
+    },
+    {
+      "repo": "xyzs996/free-llm-api",
+      "stars": 18,
+      "desc": "Free LLM API providers list: verified free tier limits, API keys with no credit card, and OpenAI-compatible endpoints for developers.",
+      "url": "https://github.com/xyzs996/free-llm-api",
+      "updated": "2026-12-13"
+    }
+  ]
+}

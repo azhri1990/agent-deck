@@ -1,0 +1,113 @@
+{
+  "mined_at": "2026-12-26",
+  "source": "github-search",
+  "query": "termux ai coding agent",
+  "items": [
+    {
+      "name": "yuga-hashimoto/and-code",
+      "url": "https://github.com/yuga-hashimoto/and-code",
+      "stars": 624,
+      "description": "Native Android GUI for running AI coding agents locally on-device. No terminal or PC required.",
+      "topics": [
+        "ai",
+        "ai-agent",
+        "android",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "coding-agent",
+        "coding-assistant"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "DevCoreXOfficial/core-termux",
+      "url": "https://github.com/DevCoreXOfficial/core-termux",
+      "stars": 547,
+      "description": "Turn Termux into a complete development workstation with AI coding agents, a modern code editor, databases, automation, and developer tools.",
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "name": "heikeyangle-code/pi-android",
+      "url": "https://github.com/heikeyangle-code/pi-android",
+      "stars": 56,
+      "description": "Native Android AI coding agent built on official Pi SDK 1.10 — Dual-System Linux (Ubuntu 24.04 + Native Termux), 120Hz Compose UI, MCP & Virtual TUI | 基于官方 Pi 1.10 SDK 的原生 Android AI Agent：Ubuntu + 原生",
+      "topics": [
+        "ai-agent",
+        "ai-chat",
+        "android",
+        "coding-agent",
+        "developer-tools",
+        "jetpack-compose",
+        "kotlin",
+        "linux"
+      ],
+      "license": "NOASSERTION"
+    },
+    {
+      "name": "apvcode/Termux-Dev",
+      "url": "https://github.com/apvcode/Termux-Dev",
+      "stars": 50,
+      "description": "Ultra-fast terminal AI coding agent & vibe-coding assistant built for Android (Termux), Windows, macOS & Linux. Features dual Plan/Agent modes, multimodal vision, live web server, diagnostics & rollba",
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "name": "yhdmgf/AiVerse",
+      "url": "https://github.com/yhdmgf/AiVerse",
+      "stars": 47,
+      "description": "AiVerse 是运行在 Android 上的通用 AI Coding Agent，把一套完整的 Linux 开发环境装进手机",
+      "topics": [
+        "ai-agent",
+        "aiverse",
+        "alpine-linux",
+        "android",
+        "termux"
+      ],
+      "license": "GPL-3.0"
+    },
+    {
+      "name": "deepcode-lab/deepseek-harness-mobile",
+      "url": "https://github.com/deepcode-lab/deepseek-harness-mobile",
+      "stars": 30,
+      "description": "Android shell for DeepSeek Harness (dsh): embedded Termux runtime snapshot + proot Ubuntu container, WebView UI, SAF directory bridge, layered keep-alive, linker64 exec-reroute + _Unwind_Resume patch,",
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "name": "erfan2255/antigravity-on-android",
+      "url": "https://github.com/erfan2255/antigravity-on-android",
+      "stars": 27,
+      "description": "Run Google Antigravity 2.0 (GUI & CLI) natively on Android devices! Features a visual AI coding canvas, autonomous multi-agent orchestration, 1-click PC chat migration, and full ARM64 support via Tiny",
+      "topics": [
+        "agentic-ai",
+        "ai-ide",
+        "android",
+        "antigravity",
+        "antigravity-ai",
+        "antigravity-android",
+        "antigravity-android-native",
+        "antigravity-ide"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "gurudin/anycoding",
+      "url": "https://github.com/gurudin/anycoding",
+      "stars": 20,
+      "description": "Remote-control Claude Code, Codex, and other AI coding agents from your phone. Stream your terminal AI session to a native Android app —   no USB, no port forwarding, no LAN required.",
+      "topics": [
+        "ai-agent",
+        "ai-coding",
+        "android",
+        "apache-2",
+        "claude-code",
+        "cli",
+        "cloudflared",
+        "codex"
+      ],
+      "license": "Apache-2.0"
+    }
+  ]
+}

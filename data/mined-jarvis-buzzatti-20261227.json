@@ -1,0 +1,17 @@
+{
+  "generated": "2026-12-27",
+  "source": "github.com/AndreaBuzzatti/jarvis",
+  "count": 1,
+  "items": [
+    {
+      "repo": "AndreaBuzzatti/jarvis",
+      "name": "JARVIS MARK II",
+      "url": "https://github.com/AndreaBuzzatti/jarvis",
+      "desc": "Personal AI assistant in Italian (voice, web UI, Telegram, email, Home Assistant; local/self-hosted, Gemini backend).",
+      "stars": 85,
+      "lang": "Python",
+      "updated": "2026-06-10",
+      "tags": ["assistant", "voice", "telegram", "home-assistant", "self-hosted", "agent"]
+    }
+  ]
+}

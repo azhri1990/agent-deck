@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server vector database embedding",
+  "count": 8,
+  "items": [
+    {
+      "repo": "orneryd/NornicDB",
+      "stars": 949,
+      "desc": "Nornicdb is a distributed low-latency, Graph+Vector, Temporal MVCC with all sub-ms HNSW search, graph traversal, and writes. Uses Neo4j Bolt/Cypher and qdrant's",
+      "url": "https://github.com/orneryd/NornicDB",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "lyonzin/knowledge-rag",
+      "stars": 320,
+      "desc": "Local RAG server for Claude Code, Cursor and other MCP clients: hybrid BM25 + vector search with cross-encoder reranking on by default, 13 MCP tools, 33 file ty",
+      "url": "https://github.com/lyonzin/knowledge-rag",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "Sibyl-Labs/Sibyl-Memory",
+      "stars": 200,
+      "desc": "Durable, file-based long-term memory for AI agents. Five-package plugin family: SDK, CLI, MCP server, Hermes adapter, and a LangGraph BaseStore. No vector datab",
+      "url": "https://github.com/Sibyl-Labs/Sibyl-Memory",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "mhalder/qdrant-mcp-server",
+      "stars": 37,
+      "desc": "MCP server for semantic search using local Qdrant vector database and OpenAI embeddings",
+      "url": "https://github.com/mhalder/qdrant-mcp-server",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "NocturnLabs/opencode-personal-knowledge",
+      "stars": 17,
+      "desc": "🧠 Personal knowledge MCP server with vector database for Opencode. Store and retrieve knowledge using semantic search, powered by local embeddings.",
+      "url": "https://github.com/NocturnLabs/opencode-personal-knowledge",
+      "updated": "2026-12-09"
+    },
+    {
+      "repo": "mattwfog/devonsdb",
+      "stars": 3,
+      "desc": "Embedded graph database written from scratch in Rust: stable on-disk format, MVCC concurrent writers, first-class vectors + full-text + geo, plain-English queri",
+      "url": "https://github.com/mattwfog/devonsdb",
+      "updated": "2026-12-15"
+    },
+    {
+      "repo": "neo4j-field/mcp-neo4j-vectordb",
+      "stars": 2,
+      "desc": "MCP server that mimics a pure vector database using Neo4j - vector search, fulltext search, NO graph traversal. Designed to compare Vector RAG vs GraphRAG effec",
+      "url": "https://github.com/neo4j-field/mcp-neo4j-vectordb",
+      "updated": "2026-03-25"
+    },
+    {
+      "repo": "steiner385/qdrant-mcp-server",
+      "stars": 2,
+      "desc": "MCP server for semantic code search using Qdrant vector database and OpenAI embeddings",
+      "url": "https://github.com/steiner385/qdrant-mcp-server",
+      "updated": "2026-05-12"
+    }
+  ]
+}

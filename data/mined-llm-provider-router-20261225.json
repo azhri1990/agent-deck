@@ -1,0 +1,77 @@
+{
+  "generated": "2026-12-25",
+  "query": "llm provider router open source",
+  "count": 10,
+  "items": [
+    {
+      "repo": "arshiaxbt/wireseal",
+      "stars": 3,
+      "desc": "Open-source AI API gateway routing zero-card free providers behind OpenAI, Anthropic, and MCP endpoints with Ed25519 receipts, C2SP Merkle l",
+      "url": "https://github.com/arshiaxbt/wireseal",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "yabaninai/yabanin-core",
+      "stars": 19,
+      "desc": "Self-hosted, open-source AI gateway and control plane. Route requests across model providers, enforce access, budgets and guardrails, and se",
+      "url": "https://github.com/yabaninai/yabanin-core",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "krivera44/portkey-ai",
+      "stars": 241,
+      "desc": "Portkey AI provides an open-source gateway for developers routing LLM requests across providers, with fallbacks and caching built in. Runs o",
+      "url": "https://github.com/krivera44/portkey-ai",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "cregis-dev/apex",
+      "stars": 3,
+      "desc": "Apex is a high-performance, open-source AI Gateway designed for teams. It sits between your applications and LLM providers (OpenAI, Anthropi",
+      "url": "https://github.com/cregis-dev/apex",
+      "updated": "2026-10-16"
+    },
+    {
+      "repo": "cadakerem/agx-cli",
+      "stars": 0,
+      "desc": "Open-source multi-provider autonomous CLI coding agent with smart intent routing (Groq, Gemini, OpenRouter, Nvidia NIM), visual diff preview",
+      "url": "https://github.com/cadakerem/agx-cli",
+      "updated": "2026-11-29"
+    },
+    {
+      "repo": "Blandskron/KronLLM",
+      "stars": 1,
+      "desc": "Open-source, self-hosted LLM gateway for applications and AI agents. Unifies cloud and local models through a universal API with intelligent",
+      "url": "https://github.com/Blandskron/KronLLM",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "NeuralTrust/TrustGate",
+      "stars": 81,
+      "desc": "Open-source AI gateway for LLM and agent traffic — multi-provider routing, guardrails, semantic caching and MCP support. Written in Go.",
+      "url": "https://github.com/NeuralTrust/TrustGate",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "Istiak-ahamed/CinnabarGate",
+      "stars": 0,
+      "desc": "Local-first, open-source OpenAI & Anthropic LLM Gateway with 104 providers, smart routing, failover, AES-256-GCM key vault, SQLite analytics",
+      "url": "https://github.com/Istiak-ahamed/CinnabarGate",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "mokshagnachowdary/GradeEd-AI",
+      "stars": 1,
+      "desc": "An open-source AI-powered Chrome extension for authorized educational workflows, featuring multi-provider LLM orchestration, intelligent mod",
+      "url": "https://github.com/mokshagnachowdary/GradeEd-AI",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "SeasX/SeasAGI",
+      "stars": 149,
+      "desc": "Local LLM API Intelligent Gateway — Open-source client + Server Open Core model, unified management of multiple LLM Provider channels, provi",
+      "url": "https://github.com/SeasX/SeasAGI",
+      "updated": "2026-12-24"
+    }
+  ]
+}

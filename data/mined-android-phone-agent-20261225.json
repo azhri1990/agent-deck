@@ -1,0 +1,35 @@
+{
+  "generated": "2026-12-25",
+  "query": "android phone automation agent llm open source",
+  "count": 4,
+  "items": [
+    {
+      "repo": "AlexanderDetkov/droid",
+      "stars": 130,
+      "desc": "An AI agent that uses the apps on your Android phone for you: it brings together what they hold and gets the task done. A free, open-source ",
+      "url": "https://github.com/AlexanderDetkov/droid",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "Past-da-king/agent",
+      "stars": 70,
+      "desc": "An autonomous, always-on agent on your Android phone. It has its own browser, keeps a wiki memory of you, and hands the heavy jobs to your o",
+      "url": "https://github.com/Past-da-king/agent",
+      "updated": "2026-12-16"
+    },
+    {
+      "repo": "Zer0Rea1/zed-android",
+      "stars": 1,
+      "desc": "Zed — open-source Android AI voice agent that controls your phone by voice in English, Hindi & Urdu. Live voice chat, app automation, remind",
+      "url": "https://github.com/Zer0Rea1/zed-android",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "Eiezerdiakinuyamediasonama/Opendroid",
+      "stars": 0,
+      "desc": "My version of OpenDroid, an open-source AI agent that controls an Android phone in plain language: built from source, safer permissions, man",
+      "url": "https://github.com/Eiezerdiakinuyamediasonama/Opendroid",
+      "updated": "2026-12-15"
+    }
+  ]
+}

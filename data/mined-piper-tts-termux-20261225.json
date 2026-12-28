@@ -1,0 +1,28 @@
+{
+  "generated": "2026-12-25",
+  "query": "piper tts termux android",
+  "count": 3,
+  "items": [
+    {
+      "repo": "TarasZinchenko/Shikel-Assistant",
+      "stars": 0,
+      "desc": "Fully offline, real-time streaming AI voice assistant for mobile (Android/Termux) powered by llama.cpp, Silero/Piper TTS, and refusal-vector",
+      "url": "https://github.com/TarasZinchenko/Shikel-Assistant",
+      "updated": "2026-07-28"
+    },
+    {
+      "repo": "MycroftPhoenix/mycroft-phoenix",
+      "stars": 0,
+      "desc": "Mycroft Phoenix - portage local de Mycroft pour Windows/Mac/Android via Termux, avec assistant vocal de sante mentale (Phoenix), STT Vosk, T",
+      "url": "https://github.com/MycroftPhoenix/mycroft-phoenix",
+      "updated": "2026-08-31"
+    },
+    {
+      "repo": "lucky342789/pocket-oracle",
+      "stars": 0,
+      "desc": "offline-assistant — An offline-first voice assistant that turns an old Android phone into a private AI companion. No cloud APIs, no subscrip",
+      "url": "https://github.com/lucky342789/pocket-oracle",
+      "updated": "2026-08-04"
+    }
+  ]
+}

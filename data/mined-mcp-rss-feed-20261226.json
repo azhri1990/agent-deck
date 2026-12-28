@@ -1,0 +1,116 @@
+{
+  "mined_at": "2026-12-26",
+  "source": "github-search",
+  "query": "rss feed mcp server",
+  "items": [
+    {
+      "name": "chubbyguan/chubbyskills",
+      "url": "https://github.com/chubbyguan/chubbyskills",
+      "stars": 1392,
+      "description": "把中文全渠道内容（抖音 / B站 / 小红书 / 公众号 / X / 播客）采集进个人知识库的 14 个 AI Skill：图文存图、视频转文字稿、字幕优先免 GPU、RSS/YouTube 订阅调度与每日情报简报，附带知识库 MCP server。｜ Ingest Chinese content into your personal knowledge base — image/video ro",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "bilibili",
+        "chinese",
+        "claude-code",
+        "douyin",
+        "knowledge-base",
+        "mcp"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "richarvey/OmniMem",
+      "url": "https://github.com/richarvey/OmniMem",
+      "stars": 112,
+      "description": "Self-hosted semantic memory for AI agents, served over MCP. Persistent sessions, experience scoring, a graveyard for dead ends and skills compiled from what worked, plus knowledge from the RSS feeds y",
+      "topics": [
+        "ai-agents",
+        "ai-memory",
+        "claude",
+        "claude-code",
+        "codex",
+        "docker",
+        "embeddings",
+        "knowledge-base"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "ChengTang1205/signal-brief",
+      "url": "https://github.com/ChengTang1205/signal-brief",
+      "stars": 77,
+      "description": "Signal Brief 信号早报 | Compare Chinese and English coverage of the same story. Open-source Python RSS aggregator with cross-language news deduplication, 120 feeds, market charts and an MCP server. 用 GitH",
+      "topics": [
+        "ai-news",
+        "bilingual",
+        "cloudflare-pages",
+        "cloudflare-workers",
+        "daily-brief",
+        "deduplication",
+        "financial-news",
+        "gemini"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "Eliot5566/paper-radar",
+      "url": "https://github.com/Eliot5566/paper-radar",
+      "stars": 51,
+      "description": "A daily paper radar for you and your coding agent: reads every new arXiv paper, keeps the few that match your plain-English interests, and says why. MCP server + Claude Code/Codex skills, free daily a",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "anthropic",
+        "arxiv",
+        "biorxiv",
+        "claude",
+        "claude-skills",
+        "codex"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "richardwooding/feed-mcp",
+      "url": "https://github.com/richardwooding/feed-mcp",
+      "stars": 43,
+      "description": "MCP Server for RSS, Atom, and JSON Feeds",
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "name": "veithly/rss-mcp",
+      "url": "https://github.com/veithly/rss-mcp",
+      "stars": 34,
+      "description": "This is a Model Context Protocol (MCP) server built with TypeScript. It provides a versatile tool to fetch and parse any standard RSS/Atom feed, and also includes special support for RSSHub feeds. ",
+      "topics": [],
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "imprvhub/mcp-rss-aggregator",
+      "url": "https://github.com/imprvhub/mcp-rss-aggregator",
+      "stars": 27,
+      "description": "Model Context Protocol Server for aggregating RSS feeds in Claude Desktop",
+      "topics": [
+        "ai",
+        "claude",
+        "claude-ai",
+        "claude-desktop",
+        "mcp",
+        "model-context-protocol",
+        "model-context-protocol-server",
+        "rss"
+      ],
+      "license": "MPL-2.0"
+    },
+    {
+      "name": "buhe/mcp_rss",
+      "url": "https://github.com/buhe/mcp_rss",
+      "stars": 27,
+      "description": "MCP RSS is a Model Context Protocol (MCP) server for interacting with RSS feeds.",
+      "topics": [],
+      "license": "MIT"
+    }
+  ]
+}

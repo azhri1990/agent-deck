@@ -1,0 +1,35 @@
+{
+  "generated": "2026-12-26",
+  "query": "self hosted vector database ai agent memory",
+  "count": 4,
+  "items": [
+    {
+      "repo": "MontyGovernance/montycat_python",
+      "stars": 11,
+      "desc": "AI-native NoSQL + vector database with built-in semantic search for RAG, AI agents & LLM memory — the async Python client. Self-hosted Pinecone alternative.",
+      "url": "https://github.com/MontyGovernance/montycat_python",
+      "updated": "2026-11-14"
+    },
+    {
+      "repo": "MontyGovernance/montycat_rust",
+      "stars": 4,
+      "desc": "AI-native NoSQL + vector database with built-in semantic search for RAG, AI agents & LLM memory — the async Rust client. Self-hosted Pinecone alternative.",
+      "url": "https://github.com/MontyGovernance/montycat_rust",
+      "updated": "2026-11-02"
+    },
+    {
+      "repo": "MontyGovernance/montycat_node",
+      "stars": 3,
+      "desc": "AI-native NoSQL + vector database with built-in semantic search for RAG, AI agents & LLM memory — the Node.js & TypeScript client. Self-hosted Pinecone alternat",
+      "url": "https://github.com/MontyGovernance/montycat_node",
+      "updated": "2026-11-02"
+    },
+    {
+      "repo": "SynapCores/synapcores-releases",
+      "stars": 1,
+      "desc": "SynapCores Community Edition: free self-hosted AI database (SQL, vector search, graph, in-database ML, agent memory, MCP). Install: curl -fsSL https://get.synap",
+      "url": "https://github.com/SynapCores/synapcores-releases",
+      "updated": "2026-11-14"
+    }
+  ]
+}

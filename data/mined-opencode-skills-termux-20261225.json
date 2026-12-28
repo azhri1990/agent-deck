@@ -1,0 +1,27 @@
+{
+  "generated": "2026-12-25",
+  "count": 3,
+  "items": [
+    {
+      "repo": "omxreedit/OpenCode-Studio",
+      "stars": 0,
+      "desc": "Obsidian-dark Jetpack Compose Android developer console for local OpenCode CLI, shell workflows, offline agent skills, and a GitHub skills m",
+      "url": "https://github.com/omxreedit/OpenCode-Studio",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "CostSquare99109/costphone",
+      "stars": 0,
+      "desc": "Control remoto del teléfono Android desde Termux para agentes de IA: APK (AccessibilityService) + CLI amctl + skill para OpenCode",
+      "url": "https://github.com/CostSquare99109/costphone",
+      "updated": "2026-10-29"
+    },
+    {
+      "repo": "Gm-aaa/opencode-android-operator-skill",
+      "stars": 0,
+      "desc": "A safety-hardened OpenCode skill and agent for controlling Android apps from a rooted Linux chroot.",
+      "url": "https://github.com/Gm-aaa/opencode-android-operator-skill",
+      "updated": "2026-07-24"
+    }
+  ]
+}

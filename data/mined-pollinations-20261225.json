@@ -1,0 +1,28 @@
+{
+  "generated": "2026-12-25",
+  "query": "pollinations ai api open source",
+  "count": 3,
+  "items": [
+    {
+      "repo": "Mohtisham-cs01/Research_agent",
+      "stars": 0,
+      "desc": "Research agent using open source tools , user can use an api from pollinations ai or use ollama qwen2.5:14b model , duckduckgo for web searc",
+      "url": "https://github.com/Mohtisham-cs01/Research_agent",
+      "updated": "2026-09-06"
+    },
+    {
+      "repo": "krsameer/LogoForgeAI",
+      "stars": 0,
+      "desc": "LogoForgeAI is a fast, fully offline logo generator built with pure HTML5, CSS3, JavaScript, and Canvas. Customize icons, shapes, fonts, col",
+      "url": "https://github.com/krsameer/LogoForgeAI",
+      "updated": "2026-02-15"
+    },
+    {
+      "repo": "himabindu92/text-image-ai",
+      "stars": 0,
+      "desc": "The Text to Image Generator is a React-based web application that allows users to generate AI-powered images simply by entering text prompts",
+      "url": "https://github.com/himabindu92/text-image-ai",
+      "updated": "2025-11-06"
+    }
+  ]
+}

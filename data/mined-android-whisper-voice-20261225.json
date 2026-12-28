@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "android whisper voice assistant local",
+  "count": 8,
+  "items": [
+    {
+      "repo": "lee-b/kobold_assistant",
+      "stars": 163,
+      "desc": "Like ChatGPT's voice conversations with an AI, but entirely offline/private/trade-secret-friendly, using local AI models such as LLama 2 and",
+      "url": "https://github.com/lee-b/kobold_assistant",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "ishangautam7/Talvio",
+      "stars": 66,
+      "desc": "Talk to your computer: dictation into any app, a voice assistant that answers out loud and gets things done, meeting notes, and a phone app ",
+      "url": "https://github.com/ishangautam7/Talvio",
+      "updated": "2026-12-15"
+    },
+    {
+      "repo": "coders-farm-official/domovoi",
+      "stars": 13,
+      "desc": "Self-hosted voice assistant and home server: wake-word rooms, private local AI, music, video and files. Runs offline on Linux, Windows or a ",
+      "url": "https://github.com/coders-farm-official/domovoi",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "michaelbudisch/tablet-assist-for-alexa",
+      "stars": 5,
+      "desc": "Local AI voice assistant for Home Assistant using Android tablets, Amazon Alexa, Whisper, Piper and optional Qwen.",
+      "url": "https://github.com/michaelbudisch/tablet-assist-for-alexa",
+      "updated": "2026-12-02"
+    },
+    {
+      "repo": "brokoskokoli/wendelin",
+      "stars": 3,
+      "desc": "Private voice assistant for Android: local wake word, speech recognition (Whisper, Parakeet) and speech output, your choice of LLM with TEE ",
+      "url": "https://github.com/brokoskokoli/wendelin",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "shivammislankar/jarvis",
+      "stars": 1,
+      "desc": "Private, self-hosted voice & chat assistant: Android (Termux) → your own server (local LLMs, Whisper) → laptop control over WireGuard",
+      "url": "https://github.com/shivammislankar/jarvis",
+      "updated": "2026-11-17"
+    },
+    {
+      "repo": "hunterprom/MEDO-AI-assistant",
+      "stars": 1,
+      "desc": "MEDO — a local-first, bilingual (English/Macedonian) voice + gesture AI desktop assistant. Runs entirely on your own hardware: custom wake w",
+      "url": "https://github.com/hunterprom/MEDO-AI-assistant",
+      "updated": "2026-10-20"
+    },
+    {
+      "repo": "Karlson19/Karl-Duet",
+      "stars": 1,
+      "desc": "Self-hosted 24/7 AI NOC email assistant, VIP auto-ack & personal voice Jarvis (Groq/OpenRouter free tiers, local faster-whisper + Silero VAD",
+      "url": "https://github.com/Karlson19/Karl-Duet",
+      "updated": "2026-12-17"
+    }
+  ]
+}

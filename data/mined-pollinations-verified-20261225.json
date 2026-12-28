@@ -1,0 +1,16 @@
+{
+  "generated": "2026-12-25",
+  "provider": "Pollinations",
+  "endpoint": "https://text.pollinations.ai/openai",
+  "models_endpoint": "https://text.pollinations.ai/openai/models",
+  "auth": "none observed for models endpoint (keyless)",
+  "verified": {
+    "models_endpoint_ok": true,
+    "models_count": 1,
+    "sample": [
+      "openai-fast"
+    ]
+  },
+  "local_config_ref": "opencode provider.omniroute.models.pln/openai-fast (Pollinations GPT-6 Luna keyless)",
+  "note": "Free/no-key OpenAI-compatible route; verify terms/rate limits before production use."
+}

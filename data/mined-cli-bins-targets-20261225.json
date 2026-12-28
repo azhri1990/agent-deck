@@ -1,0 +1,13 @@
+{
+  "generated": "2026-12-25",
+  "kilo": false,
+  "kilocode": false,
+  "opencode": true,
+  "cline": true,
+  "aider": false,
+  "goose": true,
+  "codex": true,
+  "pi": true,
+  "crush": true,
+  "omniroute": true
+}

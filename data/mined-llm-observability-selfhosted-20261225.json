@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "llm observability self hosted open source",
+  "count": 8,
+  "items": [
+    {
+      "repo": "langfuse/langfuse",
+      "stars": 39050,
+      "desc": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every ",
+      "url": "https://github.com/langfuse/langfuse",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "future-agi/future-agi",
+      "stars": 5529,
+      "desc": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Gu",
+      "url": "https://github.com/future-agi/future-agi",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "openlit/openlit",
+      "stars": 3182,
+      "desc": "Open-source intelligence layer for AI ROI: OpenTelemetry-native AI agent & LLM observability with evals, guardrails, prompt management, cost & GPU monitoring. S",
+      "url": "https://github.com/openlit/openlit",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "nudgebee/nudgebee",
+      "stars": 524,
+      "desc": "Open-source agentic ops platform for cloud, SRE, DevOps, support and FinOps teams. AI agents investigate incidents, cut cloud and Kubernetes waste and run appro",
+      "url": "https://github.com/nudgebee/nudgebee",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "ArtificialAnalysis/Tokedex",
+      "stars": 338,
+      "desc": "Open-source LLM gateway and router. Use any model in Claude Code, Codex or your custom agent, routed on Artificial Analysis benchmarks. Self-hosted, with observ",
+      "url": "https://github.com/ArtificialAnalysis/Tokedex",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "Nairgalih2000/langfuse",
+      "stars": 259,
+      "desc": "Langfuse gives engineering teams an open source LLM observability platform for tracing prompts and evaluating model output, with self-hosted and cloud deploymen",
+      "url": "https://github.com/Nairgalih2000/langfuse",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "antgroup/ai-vision",
+      "stars": 106,
+      "desc": "Open-source, self-hosted observability and diagnostics for AI agents. Trace sessions, model usage, and memory with OpenTelemetry.",
+      "url": "https://github.com/antgroup/ai-vision",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "prajeesh-chavan/OpenLLM-Monitor",
+      "stars": 46,
+      "desc": "OpenLLM Monitor is a plug-and-play, real-time observability dashboard for monitoring and debugging LLM API calls across OpenAI, Ollama, OpenRouter, and more. Tr",
+      "url": "https://github.com/prajeesh-chavan/OpenLLM-Monitor",
+      "updated": "2026-12-12"
+    }
+  ]
+}

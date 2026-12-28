@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "local rag server self hosted",
+  "count": 8,
+  "items": [
+    {
+      "repo": "ggozad/haiku.rag",
+      "stars": 692,
+      "desc": "Agentic RAG for local and self-hosted document search: hybrid retrieval, reranking and multimodal RAG on embedded LanceDB, with Docling parsing and an MCP serve",
+      "url": "https://github.com/ggozad/haiku.rag",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "guaardvark/guaardvark",
+      "stars": 430,
+      "desc": "Self-hosted AI studio on your own GPU: chat with your files (RAG), screen and browser agents, coding swarms, LoRA training, an MCP server for Claude Code and Cu",
+      "url": "https://github.com/guaardvark/guaardvark",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "glincker/awesome-selfhosted-ai",
+      "stars": 350,
+      "desc": "Curated list of self-hosted open-source AI: local LLMs, chat UIs, agents, MCP servers, RAG, speech and image generation. Health-checked weekly, dead projects re",
+      "url": "https://github.com/glincker/awesome-selfhosted-ai",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "medhiclb/HelixAI",
+      "stars": 46,
+      "desc": "Open-source, self-hosted AI workspace: local models, chat with your documents, agents, coding, ready-made business tools and fine-tuning, on macOS, Windows, Lin",
+      "url": "https://github.com/medhiclb/HelixAI",
+      "updated": "2026-12-17"
+    },
+    {
+      "repo": "IBazylchuk/paparats-mcp",
+      "stars": 36,
+      "desc": "Self-hosted semantic code search MCP server for Claude Code, Cursor, Codex and Copilot. Indexes many repos locally with tree-sitter AST chunking, a symbol graph",
+      "url": "https://github.com/IBazylchuk/paparats-mcp",
+      "updated": "2026-11-24"
+    },
+    {
+      "repo": "mattv8/ragtime",
+      "stars": 33,
+      "desc": "Self-hosted, OpenAI-compatible RAG API + MCP server that plugs local knowledge into existing LLM clients.",
+      "url": "https://github.com/mattv8/ragtime",
+      "updated": "2026-12-21"
+    },
+    {
+      "repo": "lucaperl/paperless-local-ai",
+      "stars": 23,
+      "desc": "Local OCR, metadata automation and RAG document chat for Paperless-ngx using PaddleOCR and Ollama, designed for CPU-only self-hosted servers",
+      "url": "https://github.com/lucaperl/paperless-local-ai",
+      "updated": "2026-12-11"
+    },
+    {
+      "repo": "zakiego/recall",
+      "stars": 4,
+      "desc": "Self-hosted memory engine for AI agents: versioned facts, local hybrid search, REST API, MCP server and dashboard. Go + SQLite.",
+      "url": "https://github.com/zakiego/recall",
+      "updated": "2026-12-13"
+    }
+  ]
+}

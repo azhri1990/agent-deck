@@ -1,0 +1,62 @@
+{
+  "generated": "2026-12-25",
+  "count": 8,
+  "items": [
+    {
+      "repo": "SLBYaYa/DeviceLoomAI",
+      "stars": 3,
+      "desc": "macOS workbench for debugging iOS simulators, Android emulators, and Android devices. Preview devices live, capture HTTP/HTTPS traffic, insp",
+      "url": "https://github.com/SLBYaYa/DeviceLoomAI",
+      "updated": "2026-12-21"
+    },
+    {
+      "repo": "droidrun/mobilerun",
+      "stars": 10486,
+      "desc": "Open-source mobile automation framework for Android and iOS. Use Python, the CLI, or MCP to control local devices and emulators or automate ",
+      "url": "https://github.com/droidrun/mobilerun",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "radiosilence/koan",
+      "stars": 35,
+      "desc": "A bit-perfect music player and OpenSubsonic server in Rust: desktop, iPhone, iPad and Apple TV apps, plus Android, a terminal UI and the web",
+      "url": "https://github.com/radiosilence/koan",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "edufelip/ashnazg",
+      "stars": 0,
+      "desc": "Native MCP control layer for Android with a persistent UiAutomation agent, real-device CI tests, and headless runtime research.",
+      "url": "https://github.com/edufelip/ashnazg",
+      "updated": "2026-11-16"
+    },
+    {
+      "repo": "rock3r/atc",
+      "stars": 20,
+      "desc": "Daemonless Agent Traffic Control for Android emulators, iOS Simulators, and physical devices — leases, warm-affinity wait queue, snapshots, ",
+      "url": "https://github.com/rock3r/atc",
+      "updated": "2026-11-24"
+    },
+    {
+      "repo": "43aquarius/forgedock",
+      "stars": 0,
+      "desc": "Cross-device Rust MCP runtime & Android Node APK turning ChatGPT, Gemini, or any MCP client into a local, multi-node & mobile agent — Code/G",
+      "url": "https://github.com/43aquarius/forgedock",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "hahaigotitfirst-glitch/termux-remote-ai",
+      "stars": 0,
+      "desc": "A Termux-first MCP server that connects AI assistants to Android. Start with authenticated Termux shell access, background jobs, and filesys",
+      "url": "https://github.com/hahaigotitfirst-glitch/termux-remote-ai",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "tanbro/uiautomator2-mcp-server",
+      "stars": 62,
+      "desc": "A MCP (Model Context Protocol) server that provides tools for controlling and interacting with Android devices using uiautomator2. ",
+      "url": "https://github.com/tanbro/uiautomator2-mcp-server",
+      "updated": "2026-12-21"
+    }
+  ]
+}

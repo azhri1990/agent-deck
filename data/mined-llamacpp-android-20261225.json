@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "llama.cpp android app local llm",
+  "count": 8,
+  "items": [
+    {
+      "repo": "nerve-sparks/iris_android",
+      "stars": 301,
+      "desc": "IRIS is an android app for interfacing with GGUF / llama.cpp models locally.",
+      "url": "https://github.com/nerve-sparks/iris_android",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "woaiys3/android-local-llm-openai-api-server",
+      "stars": 17,
+      "desc": "星部署 StarDeploy —— 安卓本地大模型部署 App：本地 llama.cpp 推理 + OpenAI 兼容 HTTP API（一键在手机本地部署大模型）",
+      "url": "https://github.com/woaiys3/android-local-llm-openai-api-server",
+      "updated": "2026-11-23"
+    },
+    {
+      "repo": "Minhaj401/localhostai",
+      "stars": 15,
+      "desc": "localhost.ai: private local AI across your laptop and Android phone, with a Rust TUI, Flutter app, and memory-aware llama.cpp RPC.",
+      "url": "https://github.com/Minhaj401/localhostai",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "12ziyad/llmobi",
+      "stars": 14,
+      "desc": "AI that never leaves your phone - an app store for local LLMs on Android. llama.cpp + GGUF, fully offline after download.",
+      "url": "https://github.com/12ziyad/llmobi",
+      "updated": "2026-12-06"
+    },
+    {
+      "repo": "SxryxnshS5/onenm_local_llm",
+      "stars": 9,
+      "desc": "onenm_local_llm is a Flutter plugin that simplifies on-device language model inference on Android using llama.cpp. It removes the complexity",
+      "url": "https://github.com/SxryxnshS5/onenm_local_llm",
+      "updated": "2026-07-23"
+    },
+    {
+      "repo": "zekierciyas/narraframe",
+      "stars": 4,
+      "desc": "🎬 Turn any script into a narrated AI video, 100% on your Mac. Local LLM (llama.cpp), Stable Diffusion and neural TTS in a Kotlin Multiplatfo",
+      "url": "https://github.com/zekierciyas/narraframe",
+      "updated": "2026-11-17"
+    },
+    {
+      "repo": "gthgomez/PrismLocal",
+      "stars": 3,
+      "desc": "Open-source Android app for private, on-device GGUF LLM inference via llama.cpp JNI bridge with chat and local RAG.",
+      "url": "https://github.com/gthgomez/PrismLocal",
+      "updated": "2026-11-11"
+    },
+    {
+      "repo": "ziffir12/DeepTechLLM",
+      "stars": 2,
+      "desc": "Private, offline on-device AI chat & local GGUF/llama.cpp LLM app for Android — by DeepTechTR",
+      "url": "https://github.com/ziffir12/DeepTechLLM",
+      "updated": "2026-12-04"
+    }
+  ]
+}

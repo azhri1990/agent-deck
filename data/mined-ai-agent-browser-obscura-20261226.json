@@ -1,0 +1,67 @@
+{
+  "mined_at": "2026-12-26",
+  "source": "web+instagram",
+  "query": "AI agent headless browser CDP puppeteer playwright obscura",
+  "items": [
+    {
+      "name": "h4ckf0r0day/obscura",
+      "full_name": "h4ckf0r0day/obscura",
+      "url": "https://github.com/h4ckf0r0day/obscura",
+      "stars": 16200,
+      "description": "Open-source headless browser engine for AI agents and web scraping. Rust/V8, CDP endpoint for Puppeteer/Playwright, ~30MB memory, instant startup, screenshots/PDF/screencast, stealth transport option. MCP server guide included.",
+      "topics": [
+        "browser",
+        "ai-agents",
+        "headless",
+        "cdp",
+        "puppeteer",
+        "playwright",
+        "rust",
+        "web-scraping",
+        "mcp"
+      ],
+      "license": "Apache-2.0",
+      "source": "instagram+github"
+    },
+    {
+      "name": "lightpanda-io/browser",
+      "full_name": "lightpanda-io/browser",
+      "url": "https://github.com/lightpanda-io/browser",
+      "stars": 0,
+      "description": "Lightweight headless browser for AI agents/automation (reference alternative to Obscura/Chrome).",
+      "topics": [
+        "browser",
+        "headless",
+        "ai-agents"
+      ],
+      "source": "web-context"
+    },
+    {
+      "name": "microsoft/playwright-mcp",
+      "full_name": "microsoft/playwright-mcp",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "stars": 0,
+      "description": "Playwright MCP server for browser automation by AI agents.",
+      "topics": [
+        "mcp",
+        "playwright",
+        "browser",
+        "ai-agents"
+      ],
+      "source": "web-context"
+    },
+    {
+      "name": "browser-use/browser-use",
+      "full_name": "browser-use/browser-use",
+      "url": "https://github.com/browser-use/browser-use",
+      "stars": 0,
+      "description": "Make websites accessible for AI agents; browser automation layer.",
+      "topics": [
+        "browser",
+        "ai-agents",
+        "automation"
+      ],
+      "source": "web-context"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server notification slack discord",
+  "count": 2,
+  "items": [
+    {
+      "repo": "thesammykins/notifyme_mcp",
+      "stars": 0,
+      "desc": "An MCP server for sending notifications via Slack and Discord webhooks.",
+      "url": "https://github.com/thesammykins/notifyme_mcp",
+      "updated": "2025-08-20"
+    },
+    {
+      "repo": "buimanhtoan-it/notify-mcp",
+      "stars": 0,
+      "desc": "Universal AI notification MCP server — send notifications to Slack, Google Chat, and Discord via webhooks",
+      "url": "https://github.com/buimanhtoan-it/notify-mcp",
+      "updated": "2026-04-12"
+    }
+  ]
+}

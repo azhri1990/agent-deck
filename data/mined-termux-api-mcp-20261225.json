@@ -1,0 +1,48 @@
+{
+  "generated": "2026-12-25",
+  "count": 6,
+  "items": [
+    {
+      "repo": "hyhAsma/termux-api-tools-mcp-server",
+      "stars": 12,
+      "desc": "基于Termux-API的部分指令，用于MCP客户端操控Android设备的服务端",
+      "url": "https://github.com/hyhAsma/termux-api-tools-mcp-server",
+      "updated": "2026-08-12"
+    },
+    {
+      "repo": "yToqst/mcpeserver",
+      "stars": 7,
+      "desc": "Minecraft: PE Server | API 2.0.0 | PocketMine MP installer for Termux.",
+      "url": "https://github.com/yToqst/mcpeserver",
+      "updated": "2025-03-19"
+    },
+    {
+      "repo": "yashas-13/termux-mcp-server",
+      "stars": 4,
+      "desc": "MCP server for Termux API",
+      "url": "https://github.com/yashas-13/termux-mcp-server",
+      "updated": "2026-08-31"
+    },
+    {
+      "repo": "Masterofowls/termux-ubuntu-copilot-setup",
+      "stars": 1,
+      "desc": "GitHub Copilot CLI — full setup for Ubuntu proot on Termux (Android ARM64): instructions, MCP servers, skills, tools, Termux API config",
+      "url": "https://github.com/Masterofowls/termux-ubuntu-copilot-setup",
+      "updated": "2026-12-04"
+    },
+    {
+      "repo": "genie-wheely/termux-sms-mcp",
+      "stars": 0,
+      "desc": "MCP server for Android SMS via Termux:API. 5 tools, token-efficient dedup, zero cloud.",
+      "url": "https://github.com/genie-wheely/termux-sms-mcp",
+      "updated": "2026-05-07"
+    },
+    {
+      "repo": "southpenlabs/agent-media",
+      "stars": 0,
+      "desc": "Multi-channel mpv control surface for Termux: MCP server + HTTP/JSON API + mobile-first web UI with PWA + keyboard shortcuts",
+      "url": "https://github.com/southpenlabs/agent-media",
+      "updated": "2026-11-12"
+    }
+  ]
+}

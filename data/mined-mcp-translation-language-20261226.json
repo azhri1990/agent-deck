@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server translation language",
+  "count": 8,
+  "items": [
+    {
+      "repo": "20235106-huynk/rosettex",
+      "stars": 199,
+      "desc": "Translate scientific papers (TeX source or born-digital PDF) into 19+ languages with the paper's own layout - a CLI, MCP server and Agent Skill for AI coding ag",
+      "url": "https://github.com/20235106-huynk/rosettex",
+      "updated": "2026-12-26"
+    },
+    {
+      "repo": "DeepL/deepl-mcp-server",
+      "stars": 125,
+      "desc": "A Model Context Protocol (MCP) server that provides translation capabilities using the DeepL API.",
+      "url": "https://github.com/DeepL/deepl-mcp-server",
+      "updated": "2026-12-15"
+    },
+    {
+      "repo": "ApolloVM/apollovm_dart",
+      "stars": 85,
+      "desc": "Portable multi-language VM: parse, run and translate Dart, Java, Kotlin, Go,   C#, JavaScript, TypeScript, Lua and Python — with on-the-fly Wasm compilation   a",
+      "url": "https://github.com/ApolloVM/apollovm_dart",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "feiskyer/mcp-kubernetes-server",
+      "stars": 20,
+      "desc": "A Model Context Protocol (MCP) server that enables AI assistants to interact with Kubernetes clusters. It serves as a bridge between AI tools (like Claude, Curs",
+      "url": "https://github.com/feiskyer/mcp-kubernetes-server",
+      "updated": "2026-11-22"
+    },
+    {
+      "repo": "fruggr/zendesk-mcp-server",
+      "stars": 17,
+      "desc": "Bring Zendesk deep into your AI assistant: find answers and draft, update and translate Help Center articles, and manage Support tickets end to end: comments, t",
+      "url": "https://github.com/fruggr/zendesk-mcp-server",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "dalisys/i18n-mcp",
+      "stars": 13,
+      "desc": "MCP server for managing i18n translation files. This server enables LLMs to intelligently manage translations, analyze code for hardcoded strings, and maintain ",
+      "url": "https://github.com/dalisys/i18n-mcp",
+      "updated": "2026-11-04"
+    },
+    {
+      "repo": "Cashcoin123/Cashcoin123",
+      "stars": 8,
+      "desc": "# Application card: GitHub Copilot Chat  Learn how to use GitHub Copilot Chat responsibly by understanding its purposes, capabilities, and limitations.  ## What",
+      "url": "https://github.com/Cashcoin123/Cashcoin123",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "Eyalm321/multilingual-dictionary-mcp",
+      "stars": 7,
+      "desc": "MCP server for multilingual dictionary lookups with word relations (synonyms, antonyms, hypernyms, translations, etc.) covering all languages via ConceptNet, Wi",
+      "url": "https://github.com/Eyalm321/multilingual-dictionary-mcp",
+      "updated": "2026-11-08"
+    }
+  ]
+}

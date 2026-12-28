@@ -1,0 +1,13 @@
+{
+  "generated": "2026-12-25",
+  "count": 1,
+  "items": [
+    {
+      "repo": "Thr45hx/hermes-camofox-termux",
+      "stars": 3,
+      "desc": "Wire the Hermes agent's Camofox browser provider to a native Termux Camoufox (no proot/root). Self-healing runit service + boot.",
+      "url": "https://github.com/Thr45hx/hermes-camofox-termux",
+      "updated": "2026-10-30"
+    }
+  ]
+}

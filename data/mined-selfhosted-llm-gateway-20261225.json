@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "self hosted llm api gateway openai compatible",
+  "count": 8,
+  "items": [
+    {
+      "repo": "QuantumNous/new-api",
+      "stars": 54212,
+      "desc": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage track",
+      "url": "https://github.com/QuantumNous/new-api",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "majiayu000/litellm-rs",
+      "stars": 131,
+      "desc": "Self-hosted Rust LLM gateway with OpenAI-compatible APIs, load balancing, failover, and a reusable Rust kernel.",
+      "url": "https://github.com/majiayu000/litellm-rs",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "sina2266/Gozar",
+      "stars": 130,
+      "desc": "Self-hosted, Docker-first OpenAI-compatible LLM gateway with provider routing, fallbacks, API keys, and usage controls.",
+      "url": "https://github.com/sina2266/Gozar",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "liyueyuan123/llm-api-gateway",
+      "stars": 89,
+      "desc": "Self-hosted AI API gateway: OpenAI-compatible reverse proxies + aggregation gateway + tooling on your own VPS",
+      "url": "https://github.com/liyueyuan123/llm-api-gateway",
+      "updated": "2026-12-15"
+    },
+    {
+      "repo": "apimartux7bnm3/api-router-self-hosted",
+      "stars": 84,
+      "desc": "AI API gateway / relay: 307 models behind one OpenAI-compatible key. image2.5 $0.0085/image, Seedance 2.0 Mini $0.01056/sec, LLM from $0.022",
+      "url": "https://github.com/apimartux7bnm3/api-router-self-hosted",
+      "updated": "2026-11-11"
+    },
+    {
+      "repo": "apimartr29/api-relay-self-hosted",
+      "stars": 81,
+      "desc": "AI API gateway / relay: 307 models behind one OpenAI-compatible key. image2.5 $0.0085/image, Seedance 2.0 Mini $0.01056/sec, LLM from $0.022",
+      "url": "https://github.com/apimartr29/api-relay-self-hosted",
+      "updated": "2026-11-10"
+    },
+    {
+      "repo": "apimartat5/llm-api-self-hosted",
+      "stars": 77,
+      "desc": "AI API gateway / relay: 307 models behind one OpenAI-compatible key. image2.5 $0.0085/image, Seedance 2.0 Mini $0.01056/sec, LLM from $0.022",
+      "url": "https://github.com/apimartat5/llm-api-self-hosted",
+      "updated": "2026-11-03"
+    },
+    {
+      "repo": "apimartcmob0klxg/video-api-gateway-self-hosted",
+      "stars": 77,
+      "desc": "AI API gateway / relay: 307 models behind one OpenAI-compatible key. image2.5 $0.0085/image, Seedance 2.0 Mini $0.01056/sec, LLM from $0.022",
+      "url": "https://github.com/apimartcmob0klxg/video-api-gateway-self-hosted",
+      "updated": "2026-11-02"
+    }
+  ]
+}

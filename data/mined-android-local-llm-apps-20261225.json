@@ -1,0 +1,62 @@
+{
+  "generated": "2026-12-25",
+  "count": 8,
+  "items": [
+    {
+      "repo": "seira-bot/seira",
+      "stars": 125,
+      "desc": "Your own team of AI agents in one chat app. Run Claude Code, Codex, Gemini, Cursor, Copilot, and 25+ more engines as bots, with approvals. L",
+      "url": "https://github.com/seira-bot/seira",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "aether-aiagent/aether",
+      "stars": 67,
+      "desc": "Aether — open-source AI agent for Android (Kotlin, Jetpack Compose). Local LLM chat app with bash, file and MCP tools, subagents, offline Al",
+      "url": "https://github.com/aether-aiagent/aether",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "AnshRajput/dhruva-app",
+      "stars": 3,
+      "desc": "Dhruva AI — your AI, your phone, nobody else's business. Open-source on-device AI for Android & iOS: offline chat, characters, vision, image",
+      "url": "https://github.com/AnshRajput/dhruva-app",
+      "updated": "2026-11-10"
+    },
+    {
+      "repo": "gthgomez/PrismLocal",
+      "stars": 3,
+      "desc": "Open-source Android app for private, on-device GGUF LLM inference via llama.cpp JNI bridge with chat and local RAG.",
+      "url": "https://github.com/gthgomez/PrismLocal",
+      "updated": "2026-11-11"
+    },
+    {
+      "repo": "winnifredbalistreri60-prog/murf",
+      "stars": 2,
+      "desc": "MURF — open-source Android app for your own AI agent (Hermes Agent by Nous Research): chat, live agent desktop with control (noVNC), Termux ",
+      "url": "https://github.com/winnifredbalistreri60-prog/murf",
+      "updated": "2026-11-04"
+    },
+    {
+      "repo": "big-damian/aissistant-preview",
+      "stars": 1,
+      "desc": "Local LLM chat app with RAG support for Android and iOS. Privacy-first, offline-capable app powered by local open source Large Language Mode",
+      "url": "https://github.com/big-damian/aissistant-preview",
+      "updated": "2025-10-27"
+    },
+    {
+      "repo": "renyouwumingda/Android-Local-LLM",
+      "stars": 0,
+      "desc": "Run open-source LLMs fully on-device on Android: in-app GGUF download, llama.cpp inference via JNI, streaming chat with multi-session histor",
+      "url": "https://github.com/renyouwumingda/Android-Local-LLM",
+      "updated": "2026-10-21"
+    },
+    {
+      "repo": "natsu-git-hub/open-llm",
+      "stars": 0,
+      "desc": "Private, local-only chat app for open-source LLMs (iOS, Android, Mac). Bring your own OpenAI-compatible key, e.g. DeepInfra with zero data r",
+      "url": "https://github.com/natsu-git-hub/open-llm",
+      "updated": "2026-12-14"
+    }
+  ]
+}

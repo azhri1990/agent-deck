@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "open source llm router",
+  "count": 8,
+  "items": [
+    {
+      "repo": "QuantumNous/new-api",
+      "stars": 54200,
+      "desc": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage track",
+      "url": "https://github.com/QuantumNous/new-api",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "deepset-ai/haystack",
+      "stars": 27326,
+      "desc": "Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agen",
+      "url": "https://github.com/deepset-ai/haystack",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "langwatch/langwatch",
+      "stars": 5099,
+      "desc": "Open-Source Agent Observability & Evals for AI Platform teams. Trace, test, route and govern every agent & coding assistant in the company.",
+      "url": "https://github.com/langwatch/langwatch",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "ulab-uiuc/LLMRouter",
+      "stars": 3139,
+      "desc": "LLMRouter: An Open-Source Library for LLM Routing",
+      "url": "https://github.com/ulab-uiuc/LLMRouter",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "sherwinvishesh/Intelligent-Model-Router",
+      "stars": 1103,
+      "desc": "Stop paying top-model prices for easy prompts. A free, open-source router scores every prompt on your machine and sends it to the cheapest m",
+      "url": "https://github.com/sherwinvishesh/Intelligent-Model-Router",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "freestylefly/wesight",
+      "stars": 989,
+      "desc": "Open-source desktop AI agent workspace with one-click Claude Code, Codex, OpenClaw, Hermes Agent setup and custom LLM model routing.",
+      "url": "https://github.com/freestylefly/wesight",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "eliasbiondo/antirion",
+      "stars": 431,
+      "desc": "🕷️ The fastest open-source AI Gateway and LLM Gateway — one binary with built-in console to route, secure, budget and observe every LLM call",
+      "url": "https://github.com/eliasbiondo/antirion",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "KlaatAI/klaatcode",
+      "stars": 343,
+      "desc": "Open-source AI coding agent for the terminal. Claude Code-grade accuracy with smart model routing — uses the right AI model for each task, c",
+      "url": "https://github.com/KlaatAI/klaatcode",
+      "updated": "2026-12-18"
+    }
+  ]
+}

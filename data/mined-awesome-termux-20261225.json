@@ -1,0 +1,56 @@
+{
+  "generated": "2026-12-25",
+  "query": "awesome termux tools",
+  "count": 7,
+  "items": [
+    {
+      "repo": "may215/awesome-termux-hacking",
+      "stars": 5017,
+      "desc": "⚡️An awesome list of the best Termux hacking tools ",
+      "url": "https://github.com/may215/awesome-termux-hacking",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "Juanhacker051/FOTOSPLOIT-",
+      "stars": 444,
+      "desc": "*FotoSploit*  $ git clone https://github.com/Cesar-Hack-Gray/FotoSploit $ cd FotoSploit $ chmod +x * $ bash install sh $ ./FotoSploit $ show",
+      "url": "https://github.com/Juanhacker051/FOTOSPLOIT-",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "DamnYatin/All-in-one-termux-tools",
+      "stars": 422,
+      "desc": "⚡️An awesome list of the best Termux hacking tools",
+      "url": "https://github.com/DamnYatin/All-in-one-termux-tools",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "pakistanihackergroup/TERMUX-HACKING-",
+      "stars": 51,
+      "desc": "list of the best Termux hacking tools  android osint penetration-testing awesome-list wifi-security hacking-tools termux-hacking",
+      "url": "https://github.com/pakistanihackergroup/TERMUX-HACKING-",
+      "updated": "2026-11-10"
+    },
+    {
+      "repo": "aeewws/awesome-local-ai-android",
+      "stars": 21,
+      "desc": "Curated list of Android-first local AI apps, runtimes, Termux tools, and mobile coding workflows.",
+      "url": "https://github.com/aeewws/awesome-local-ai-android",
+      "updated": "2026-12-04"
+    },
+    {
+      "repo": "Mr-Devendra/Mr.DEVENDRA",
+      "stars": 3,
+      "desc": "This is most powerful and use full tool for every ethical hacker and linux or termux user,after installing this script your termux or linux ",
+      "url": "https://github.com/Mr-Devendra/Mr.DEVENDRA",
+      "updated": "2026-03-15"
+    },
+    {
+      "repo": "Evolving2Code/awesome-mobile-web-dev",
+      "stars": 0,
+      "desc": "🚀 A curated list of awesome tools, workflows, and resources for engineering full-stack web applications entirely on mobile devices (Termux, ",
+      "url": "https://github.com/Evolving2Code/awesome-mobile-web-dev",
+      "updated": "2026-08-23"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "openai compatible tts server self hosted",
+  "count": 8,
+  "items": [
+    {
+      "repo": "devnen/Chatterbox-TTS-Server",
+      "stars": 1547,
+      "desc": "Self-host the powerful Chatterbox TTS model. This server offers a user-friendly Web UI, flexible API endpoints (incl. OpenAI compatible), predefined voices, voi",
+      "url": "https://github.com/devnen/Chatterbox-TTS-Server",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "izwi-ai/izwi",
+      "stars": 518,
+      "desc": "Voice AI that runs on your own machine: speech-to-text, text-to-speech, voice cloning, diarization, and voice chat behind an OpenAI-compatible API. Desktop app,",
+      "url": "https://github.com/izwi-ai/izwi",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "devnen/Dia-TTS-Server",
+      "stars": 356,
+      "desc": "Self-host the powerful Dia TTS model. This server offers a user-friendly Web UI, flexible API endpoints (incl. OpenAI compatible), support for SafeTensors/BF16,",
+      "url": "https://github.com/devnen/Dia-TTS-Server",
+      "updated": "2026-12-12"
+    },
+    {
+      "repo": "agjs/voicebox",
+      "stars": 42,
+      "desc": "Self-hosted, OpenAI-compatible speech server: faster-whisper STT and Piper/Kokoro TTS. A local voice backend for Open WebUI, CLIs, and custom agents.",
+      "url": "https://github.com/agjs/voicebox",
+      "updated": "2026-12-20"
+    },
+    {
+      "repo": "manu69x/tts-server-proxy",
+      "stars": 4,
+      "desc": "Android system TTS engine backed by self-hosted Qwen3-TTS voices on your LAN. OpenAI-compatible, no cloud.",
+      "url": "https://github.com/manu69x/tts-server-proxy",
+      "updated": "2026-12-10"
+    },
+    {
+      "repo": "kobidkunda/MagpieTTS",
+      "stars": 4,
+      "desc": "Self-hosted realtime multilingual text-to-speech API server on NVIDIA Magpie TTS 357M. OpenAI-compatible REST + WebSocket streaming, 12 languages, 5 voices, low",
+      "url": "https://github.com/kobidkunda/MagpieTTS",
+      "updated": "2026-08-18"
+    },
+    {
+      "repo": "amirrouh/inferhost",
+      "stars": 4,
+      "desc": "Self-hosted multi-modal AI server: chat/vision LLMs (Qwen, Llama, Gemma, DeepSeek), text-to-speech (OuteTTS, Qwen3-TTS) and image generation (SDXL, Flux, Z-Imag",
+      "url": "https://github.com/amirrouh/inferhost",
+      "updated": "2026-09-14"
+    },
+    {
+      "repo": "allenguarnes/kokoro-webui",
+      "stars": 2,
+      "desc": "Fast, local TTS server with web UI and OpenAI-compatible API. Real-time streaming, multi-format output, GPU support. Built with FastAPI + Kokoro ONNX. Self-host",
+      "url": "https://github.com/allenguarnes/kokoro-webui",
+      "updated": "2026-11-30"
+    }
+  ]
+}

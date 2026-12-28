@@ -1,0 +1,55 @@
+{
+  "generated": "2026-12-25",
+  "query": "coderabbit",
+  "count": 8,
+  "items": [
+    {
+      "name": "coderabbit",
+      "version": "1.20261221.1",
+      "desc": "CodeRabbit CLI installer",
+      "url": "https://www.npmjs.com/package/coderabbit"
+    },
+    {
+      "name": "@coderabbitai/config",
+      "version": "5.6.1",
+      "desc": "Programmatic (TypeScript) authoring SDK for CodeRabbit configuration.",
+      "url": "https://www.npmjs.com/package/@coderabbitai/config"
+    },
+    {
+      "name": "coderabbitai-mcp",
+      "version": "1.1.1",
+      "desc": "MCP server for interacting with CodeRabbit AI reviews on GitHub pull requests. Enables LLMs to analyze, implement, and resolve CodeRabbit su",
+      "url": "https://www.npmjs.com/package/coderabbitai-mcp"
+    },
+    {
+      "name": "@coderabbitai/carrot-ui",
+      "version": "0.31.0",
+      "desc": "CodeRabbit design system. React components built on Base UI, styled with Tailwind CSS v4.",
+      "url": "https://www.npmjs.com/package/@coderabbitai/carrot-ui"
+    },
+    {
+      "name": "changesets-gitlab",
+      "version": "0.17.2",
+      "desc": "[![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/un-ts/changesets-gitlab/ci.yml?branch=main)](https:",
+      "url": "https://www.npmjs.com/package/changesets-gitlab"
+    },
+    {
+      "name": "@intentsolutionsio/coderabbit-pack",
+      "version": "1.0.2",
+      "desc": "Claude Code skill pack for CodeRabbit - 24 skills covering AI code review and pull requests",
+      "url": "https://www.npmjs.com/package/@intentsolutionsio/coderabbit-pack"
+    },
+    {
+      "name": "pi-coderabbit",
+      "version": "0.1.0",
+      "desc": "Manual Pi slash command for running the official CodeRabbit CLI.",
+      "url": "https://www.npmjs.com/package/pi-coderabbit"
+    },
+    {
+      "name": "pulldemon",
+      "version": "0.31.3",
+      "desc": "Open source AI code review for GitHub pull requests, on your own machine. A self-hosted alternative to CodeRabbit and Greptile.",
+      "url": "https://www.npmjs.com/package/pulldemon"
+    }
+  ]
+}

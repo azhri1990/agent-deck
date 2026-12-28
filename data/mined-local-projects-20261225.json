@@ -1,0 +1,34 @@
+{
+  "generated": "2026-12-25",
+  "count": 7,
+  "items": [
+    {
+      "name": "agent-deck",
+      "entries": 138
+    },
+    {
+      "name": "ai-agents-study",
+      "entries": 17
+    },
+    {
+      "name": "ai-explore",
+      "entries": 6
+    },
+    {
+      "name": "aider-chat-termux-wheels",
+      "entries": 7
+    },
+    {
+      "name": "my-aider-project",
+      "entries": 9
+    },
+    {
+      "name": "opencode-theme-previews",
+      "entries": 2
+    },
+    {
+      "name": "retrieved-subagent-chat",
+      "entries": 6
+    }
+  ]
+}

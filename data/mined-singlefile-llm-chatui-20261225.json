@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "single file llm chat web ui",
+  "count": 8,
+  "items": [
+    {
+      "repo": "JoJoGamer2020/Vibe-AI",
+      "stars": 12,
+      "desc": "A sleek, lightning-fast, single-file web interface for interacting with any standard OpenAI-compatible API endpoint. Offers a perfectly poli",
+      "url": "https://github.com/JoJoGamer2020/Vibe-AI",
+      "updated": "2026-07-27"
+    },
+    {
+      "repo": "tonboy968-afk/LLM-chat-bridge",
+      "stars": 1,
+      "desc": "Single-file LM Studio web UI for LAN sharing — 将本地 LLM 共享到局域网，手机/平板/电脑即开即用，零安装零配置。",
+      "url": "https://github.com/tonboy968-afk/LLM-chat-bridge",
+      "updated": "2026-09-02"
+    },
+    {
+      "repo": "YORROY123/selfhosted-llm-toolkit",
+      "stars": 1,
+      "desc": "Connect a self-hosted OpenAI-compatible LLM (vLLM/LiteLLM/Ollama) to Claude Code, the Pi agent, a single-file web UI, and a terminal chat — ",
+      "url": "https://github.com/YORROY123/selfhosted-llm-toolkit",
+      "updated": "2026-10-10"
+    },
+    {
+      "repo": "Noobkiller89/multimodelo-chat-ui",
+      "stars": 0,
+      "desc": "Single-file web chat UI for the Multimodelo free-LLM gateway.",
+      "url": "https://github.com/Noobkiller89/multimodelo-chat-ui",
+      "updated": "2026-12-03"
+    },
+    {
+      "repo": "soufianeoi/local-ai-playground",
+      "stars": 0,
+      "desc": "Minimal web UI for running local LLMs via Ollama - chat, model switching, system prompts in a single HTML file",
+      "url": "https://github.com/soufianeoi/local-ai-playground",
+      "updated": "2026-08-10"
+    },
+    {
+      "repo": "DpVoliin/lightgate",
+      "stars": 0,
+      "desc": "A single-file, zero-dependency self-hosted LLM chat gateway — OpenAI-compatible endpoint + built-in web chat UI. 轻量自托管 LLM 聊天网关。",
+      "url": "https://github.com/DpVoliin/lightgate",
+      "updated": "2026-09-21"
+    },
+    {
+      "repo": "HaroldCCS/ollalite",
+      "stars": 0,
+      "desc": "Ultralight local UI for Ollama: chat with tools (files, commands, search, web) in a single ~6 MB binary.",
+      "url": "https://github.com/HaroldCCS/ollalite",
+      "updated": "2026-11-12"
+    },
+    {
+      "repo": "ekakit/Model-Deck",
+      "stars": 0,
+      "desc": "A simple, self-contained web UI in a single HTML file to easily manage, pull, test, and chat with multiple local Ollama LLMs.",
+      "url": "https://github.com/ekakit/Model-Deck",
+      "updated": "2025-05-08"
+    }
+  ]
+}

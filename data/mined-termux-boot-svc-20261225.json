@@ -1,0 +1,14 @@
+{
+  "generated": "2026-12-25",
+  "query": "termux boot service automation",
+  "count": 1,
+  "items": [
+    {
+      "repo": "SYNTHTECHLABS/synth-tasker-bridge",
+      "stars": 0,
+      "desc": "Open-source bridge between Tasker, Android broadcasts and local Termux services: allowlisted broadcasts, a Tasker import folder and boot hoo",
+      "url": "https://github.com/SYNTHTECHLABS/synth-tasker-bridge",
+      "updated": "2026-12-19"
+    }
+  ]
+}

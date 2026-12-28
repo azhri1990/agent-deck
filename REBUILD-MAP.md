@@ -1,23 +1,23 @@
-# Agent Deck Rebuild Map (merged from this chat)
+# JARVIS Rebuild Map (merged from this chat)
 
 Generated: 2026-12-22 (Termux/Android)
-Scope: combine/mine/wire findings from Agent Deck + Termux OpenCode + mined social links.
+Scope: combine/mine/wire findings from JARVIS + Termux OpenCode + mined social links.
 
 ## 1) Current live state (evidence)
-- Agent Deck: `v0.4.0` (Python 3.14.10), health ok on `127.0.0.1:8099` (also seen on 8098 earlier).
+- JARVIS: `v0.4.0` (Python 3.14.10), health ok on `127.0.0.1:8099` (also seen on 8098 earlier).
 - API: 68 routes (chat/models/usage/fs/remote/pty/companion/selfheal/backup/restore/oc passthrough/queue/history/logs/metrics/audit/docs/skills/settings).
 - DB (`data/deck.db`): messages=42, queue=3, companion_prefs=59, companion_events=327, audit=818.
 - Android shell: `deck.agent.app` v0.3.0 (300), minSdk 24 target 35, WebView -> configurable server URL (default 127.0.0.1:8099).
-- MCP: `agent-deck-mcp` stdio server exposes 13 `deck_*` tools; OpenCode config registers it as local MCP.
+- MCP: `jarvis-mcp` stdio server exposes 13 `deck_*` tools; OpenCode config registers it as local MCP.
 - Termux OpenCode: v2.6.3 (bd-loser apt bionic), provider `omniroute` 648 models, 20 MCP servers (2 disabled), plugins (background-agents/graphify/termux-notify/opencode-pty-v2/execsa), zenox/execsa configured.
 
 ## 2) System wiring (what connects to what)
 - OpenCode -> OmniRoute: provider base `127.0.0.1:20130/v1`, MCP `127.0.0.1:20128/api/mcp/stream`, plugin `omniroute-live`.
-- OpenCode -> Agent Deck: MCP server `python3 ~/agent-deck/mcp_server.py` (deck_health/models/chat/fs/pty/remote/oc_get).
-- Agent Deck -> OmniRoute: `OMNI_BASE=http://127.0.0.1:20128` (`/v1/models`, `/v1/chat/completions`), read-only usage DB `~/.omniroute/storage.sqlite`.
-- Agent Deck -> Ollama: `http://127.0.0.1:11434` fallback.
-- Agent Deck -> OpenCode local API: `/api/oc/*` proxy using `~/.local/state/opencode/service-stable.json` (password redacted).
-- Agent Deck UI -> API: PWA/WebView; SW network-first for pages, API never cached.
+- OpenCode -> JARVIS: MCP server `python3 ~/jarvis/mcp_server.py` (deck_health/models/chat/fs/pty/remote/oc_get).
+- JARVIS -> OmniRoute: `OMNI_BASE=http://127.0.0.1:20128` (`/v1/models`, `/v1/chat/completions`), read-only usage DB `~/.omniroute/storage.sqlite`.
+- JARVIS -> Ollama: `http://127.0.0.1:11434` fallback.
+- JARVIS -> OpenCode local API: `/api/oc/*` proxy using `~/.local/state/opencode/service-stable.json` (password redacted).
+- JARVIS UI -> API: PWA/WebView; SW network-first for pages, API never cached.
 - Companion -> memory: learns from chat/events into `companion_prefs/events`; gives route hints/advice/briefing.
 - Self-heal -> reliability: probes (omniroute/ollama/db/workspace/disk/network/mobile_resilience/docs), safe remedies, error ledger, bundle self-update.
 
@@ -27,7 +27,7 @@ Scope: combine/mine/wire findings from Agent Deck + Termux OpenCode + mined soci
 - Queue: pending stored in DB; flush retries and saves assistant message on success.
 - PTY: fork+exec local/ssh/mosh; buffer base/offset; idle reaper 1800s; 60s reaper loop.
 - Self-heal: 300s auto loop; mobile reconnect retry/backoff case; safe remedies only.
-- Update: local `agent-deck-x.y.z.tar.gz` in workspace; strict validation; backup overwritten files; restart via re-exec.
+- Update: local `jarvis-x.y.z.tar.gz` in workspace; strict validation; backup overwritten files; restart via re-exec.
 
 ## 4) Security/guardrails (keep this)
 - FS sandbox `safe_under(WORKSPACE)`; MAX_FILE 200k; MAX_BODY 1M.
@@ -66,14 +66,14 @@ Source signals:
 - AI providers/gateways (mined 2026-12-23): OmniRoute upstream is cheaper-inference/OmniRoute (95.7k); litellm (65.5k) is the reference OSS proxy; new-api (54k), Kong (44.5k), Bifrost (10.6k), Portkey (13.5k), langfuse (38.9k) tracing; free-LLM awesome lists (7k/3.4k/1.7k/1.4k) map the keyless provider ecosystem. Full report: data/mined-ai-providers-20261223.md.
 - Broad build sweep (mined 2026-12-23): MCP (official @modelcontextprotocol SDKs; graphify 164k and awesome-mcp-servers 99.5k already on this device), WebView shells (tauri 114k, Pake 64.7k, AgentWeb 9.4k), PWA/offline-first (lighthouse 31k, yjs 23k), local-first (siyuan/logseq/Trilium), self-healing operators (cloudnative-pg), observability (netdata 82k, langfuse 38.9k), sqlite memory (claude-mem 124k). Full report: data/mined-broad-build-20261223.md.
 
-Map to Agent Deck/OpenCode:
-- Agents -> OpenCode 86 agents + zenox roster + Agent Deck agent tab.
-- Skills -> OpenCode 107 skills + 56 vault dirs + Agent Deck skills view.
-- Memory -> Agent Deck companion prefs/events + OpenCode session/instruction memory.
+Map to JARVIS/OpenCode:
+- Agents -> OpenCode 86 agents + zenox roster + JARVIS agent tab.
+- Skills -> OpenCode 107 skills + 56 vault dirs + JARVIS skills view.
+- Memory -> JARVIS companion prefs/events + OpenCode session/instruction memory.
 - Verification -> inspector/local-reviewer/skillspector/check-api-docs/smoke-endpoints/tests.
 - Hooks -> execsa/graphify/termux-notify/background-agents/flowgraph plugin.
 - Security -> risk policy/audit/skillspector/coderabbit/local-secure-triage.
-- Control plane -> Agent Deck UI/CLI/MCP/Android shell.
+- Control plane -> JARVIS UI/CLI/MCP/Android shell.
 - Candidate ideas from V3Code mining (not started): MCP bridge resolving the live endpoint per request; device-approval bootstrap if companion goes remote; companion memory exposed as MCP tools to all agents.
 - Candidate ideas from AI-gateway mining (not started): FreeAPIAI as keyless provider (needs explicit decision - spam-flag reputation); provider routing hints in /api/providers; daily spend guard from OmniRoute aggregates.
 - Candidate ideas from editors/terminals mining (not started): embedded terminal in the Android shell (xterm.js + PTY bridge, use the pty-harness skill); Termux RUN_COMMAND intent integration; reconnect/mobile input patterns from dinotty/termbeam; floating terminal (com.termux.window) in the companion overlay.
@@ -83,7 +83,7 @@ Map to Agent Deck/OpenCode:
 ## 7) Rebuild sequence (safe, evidence-first)
 1. Backup: `cp data/deck.db workspace/deck-backup-manual-$(date +%Y%m%d-%H%M%S).db` and keep workspace backup.
 2. Verify code/docs: `python3 scripts/check-api-docs.py`; `python3 -m py_compile server.py api_routes.py api_companion.py api_selfheal.py api_backup_restore.py companion.py selfheal.py mcp_server.py cli.py metrics.py auth.py static.py`.
-3. Run tests: `python3 -m unittest -q` in `~/agent-deck` (or project test command used by release).
+3. Run tests: `python3 -m unittest -q` in `~/jarvis` (or project test command used by release).
 4. Smoke running server: `python3 scripts/smoke-endpoints.py http://127.0.0.1:8099`.
 5. Fix drift (small PR-sized changes): version sync Android/server, settings bootstrap, probe tuning, MCP dedupe.
 6. Rebuild Android: `cd android && bash build.sh` (debug keystore local); verify APK hash.
@@ -101,11 +101,11 @@ Map to Agent Deck/OpenCode:
 ## 8) APK rebuild (0.4.1) — completed
 - Manifest: `deck.agent.app` v0.4.1 (401), minSdk 24, target 35, launchMode singleTask, configChanges handled.
 - Permissions: INTERNET, ACCESS_NETWORK_STATE.
-- Theme: `Theme.AgentDeck` (Material NoActionBar, dark #0B1220, accent #60D394, status/nav bars matched).
+- Theme: `Theme.JARVIS` (Material NoActionBar, dark #0B1220, accent #60D394, status/nav bars matched).
 - Network: `network_security_config.xml` allows cleartext for local/LAN control plane (localhost/Termux).
 - Icon: redesigned vector (deck grid + connectors + status node).
 - MainActivity rewired:
-  - WebView hardened settings (DOM/storage on, file access off, mixed content compat, UA suffix AgentDeckAPK/0.4.1).
+  - WebView hardened settings (DOM/storage on, file access off, mixed content compat, UA suffix JARVISAPK/0.4.1).
   - Progress bar (top).
   - Offline/error fallback page with Retry/Local default + server start tip.
   - Menu: Reload, Server URL, Copy URL, Open in browser.

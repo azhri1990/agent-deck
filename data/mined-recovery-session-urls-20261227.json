@@ -1,0 +1,810 @@
+{
+  "mine": "mined-recovery-session-urls-20261227",
+  "mined_at": "2026-12-27T10:52:04Z",
+  "origin": "~/recovery_session_dump.json (on-device, sensitive session dump) - SAFE EXTRACT ONLY",
+  "note": "Only public repo/package URLs extracted; no session content, no tokens, no secrets stored. Filtered to JARVIS/Termux/Android-AI relevant and deduped against existing mines.",
+  "total_urls_seen": 718,
+  "total": 160,
+  "items": [
+    {
+      "url": "https://gitlab.com/api/v4/mcp",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/MFDGaming/ubuntu-in-termux",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/termux/termux-tools",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/termux/termux-root-packages",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/mayTermux/myTermux",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/isair/jarvis.git",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/RehanIlyas-dev/JARVIS.git",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/amanimran786/jarvis-ai.git",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/Aryan-0001/Jarvis-AI.git",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/lxsang/jarvis.git",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/jackpal/Android-Terminal-Emulator",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/ConardLi/easy-agent",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://gitlab.com/ai-agents-dev/sandbox-sdk-cloudflare",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://gitlab.com/kindchildwithaxe666/termux-appeitchstyleplu",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://gitlab.com/nixray-z/raytermux-z",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://gitlab.com/thedarkghost/apps/termux-app",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.termux",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/Mintplex-Labs/anything-llm.git",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/md-riaz/omniroute-agent-extension.git",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/slavakurilyak/awesome-ai-agents",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/caramaschiHG/awesome-ai-agents-2026",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/eadmin2/jarvis_ai.git",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/ApodexAI/FrontierAgent.git",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/Mintplex-Labs/anything-llm",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/ApodexAI/FrontierAgent",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/open-free-llm-api/awesome-freellm-apis.git",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/Untrivial-ai/agent-orchestrator",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/agentrq/agentrq",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/vostride/agent-qa",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/truss-agent/truss-harness",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/SheershBhatnagar/AI-Assistant",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/kunjinkao-os/dsh-mobile-gui-agent",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/W8SOJIB/W8Core-Termux-Modedd",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/TermuxLover-dev/OpenCore-For-TERMUX-",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/sm91518162b-ai/sentinel-core-termux",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/xyraofficial/GenAI-TermuxCore",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/codestudiomobile/termux-custom-environment",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/shubham230523/TermuxAiPlus",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/ZeronX986/Pro-Neovim-Python-IDE-Termux-Optimized-",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/MarkusPfundstein/mcp-obsidian",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/nrupala/anyclaw-termux",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/boccorouslan71-svg/anyclaw-hermes-agent",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/DeusData/codebase-memory-mcp",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/LaurieWired/GhidraMCP",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/BeehiveInnovations/pal-mcp-server",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/apify/apify-mcp-server",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/srbhptl39/MCP-SuperAssistant",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/elevenlabs/elevenlabs-mcp",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/Hax4us/TermuxBlack",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/techjarves/termux-hacklab",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/termux/termux-gui",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/termux/termux-float",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/BlackTechX011/Termux-Command-Handbook",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/maazm7d/TermuxHub",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/termux/termux-docker",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/lzhiyong/termux-ndk",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/h4ck3r0/Termux-os",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/ShanSuharban/termux4all",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/its-pointless/gcc_termux",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/iamunixtz/Termux-Hydra",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/termux/termux-exec-package",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/Bhaviktutorials/Termux-Megapackage",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/Bhai4You/Termux-Os",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/2KAbhishek/termux2k",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/Cod3r-Ak/TermuX-Custom",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/termux-pacman/glibc-packages",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/mumumusuc/termux-flutter",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/mayTermux/lampTermux",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/cipherswami/termux-superuser",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/pkgforge-dev/Termux-Packages",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/Anon4You/Termux-Ai",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/eraycc/AutoGLM-TERMUX",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/AbhiTheModder/termux-scripts",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/techjarves/open-claude-code-termux",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/termux-pacman/termux-packages",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/Quasic/termux-home-bin",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/Abdinajibahmed/MadCam---Termux-Hack-Front-camera-by-Sending-link",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/anay-p/mysql-for-termux",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/archelaus/termux-bootstrap",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/termuxvoid/TermuxVoid-Theme",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/0u44/Termux-Hotspot",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/kde-yyds/termux-x11-plasma-installer",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/T-vK/Termux-DeepSpeech",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/Happ1ness-dev/bun-termux",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/TechnicalMujeeb/Termux-speak",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/T-vK/wyoming-satellite-termux",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/athun/termux-github",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/dmdhrumilmistry/Termux-SSH",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/tahmidrayat/termux-key",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/Coffeboi/XMRig-Termux",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/rajbhx/cloudflared-termux",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/The412Banner/NewTermux",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/print-yuhuan/Gemini-CLI-Termux",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.adm",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=smart.voice.command.alexa",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.work.clouddpc",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.google.android.marvin.talkback",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.bard",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.accessibility.voiceaccess",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.muisandroid.muisandroid",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.github.android",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.sd.ai.deep.search.assistant.app",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.googleassistant",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=ceo.jarvis.voice",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=vibe.coding.agentic.ai.vibit.app",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.carrier.carrierwifi",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.KalromSystems.VoiceChatGPT",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=ai.perplexity.app.android",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.overlook.android.fing",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.instabridge.android",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=appmania.launcher.jarvis",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.voice.command.assistant",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.microsoft.rdc.androidx",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.labs.whisk",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.kids.familylink",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.google.android.projection.gearhead",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/myshell-ai/OpenVoice",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/strands-agents/harness-sdk",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/azhri1990/JARVIS-gateway.git",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/azhri1990/Jarvis-mobile.git",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/termux/termux-api.git",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/Hax4us/TermuxBlack.git",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/termux/termux-x11.git",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/adi1090x/termux-desktop.git",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/samsesh/SocialBox-Termux.git",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/termux/termux-boot.git",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/may215/awesome-termux-hacking.git",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/Hax4us/Nethunter-In-Termux.git",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/MasterDevX/Termux-ADB.git",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/termux/termux-styling.git",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/termux/termux-tasker.git",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/4679/oh-my-termux.git",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/termux/termux-widget.git",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/Nidhi-bhamare/jarvis-ai-agent.git",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/inertz/Jarvis.git",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/projectswithdigambar/jarvis_mobile.git",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/SimoneAvogadro/android-reverse-engineering-skill",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/VoltAgent/awesome-claude-code-subagents.git",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/eatenlamp/adbcaptain",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/teamclouday/AndroidMic",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/nellogan/AwakeOnLANMobile",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/MetaCubeX/ClashMetaForAndroid",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/msitarzewski/agency-agents.git",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/LaurieWired/GhidraMCP/releases",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/semgrep/semgrep/tree/develop/cli/src/semgrep/mcp",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/eraycc/AutoGLM-TERMUX/blob/main/README_en.md",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/music-assistant/server",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/music-assistant/support",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/music-assistant/mobile-app",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/music-assistant/voice-support",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/music-assistant/desktop-app",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/music-assistant/home-assistant-addon",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/rxritalin/Music-Assistant-Lovelace-UI",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/music-assistant/frontend",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/alams154/music-assistant-alexa-skill-prototype",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/thirdreality/voice-music-assistant",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    },
+    {
+      "url": "https://github.com/colloqiteam/piSignage-player-for-Android-TV",
+      "source_file": "recovery_session_dump.json",
+      "note": "public URL extracted from recovery session dump; no message content stored"
+    }
+  ]
+}

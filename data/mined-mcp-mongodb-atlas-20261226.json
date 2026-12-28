@@ -1,0 +1,77 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server mongodb atlas",
+  "count": 10,
+  "items": [
+    {
+      "repo": "mongodb-js/mongodb-mcp-server",
+      "stars": 1176,
+      "desc": "A Model Context Protocol server to connect to MongoDB databases and MongoDB Atlas Clusters.",
+      "url": "https://github.com/mongodb-js/mongodb-mcp-server",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "mongodb-developer/mcp-mongodb-atlas",
+      "stars": 14,
+      "desc": "MCP (Model Context Protocol) server for managing MongoDB Atlas projects — create and manage clusters, database users, and network access via MCP tools.",
+      "url": "https://github.com/mongodb-developer/mcp-mongodb-atlas",
+      "updated": "2026-09-02"
+    },
+    {
+      "repo": "montumodi/mongodb-atlas-mcp-server",
+      "stars": 3,
+      "desc": "MCP server for mongodb atlas api. Internally uses mongodb-atlas-api-client",
+      "url": "https://github.com/montumodi/mongodb-atlas-mcp-server",
+      "updated": "2026-07-05"
+    },
+    {
+      "repo": "mongodb-industry-solutions/leafy-bank-capitalmarkets-mcp",
+      "stars": 2,
+      "desc": "A demo showcasing the MongoDB MCP Server and an AI-powered ReAct Agent that processes financial data from MongoDB Atlas through an intuitive interface.",
+      "url": "https://github.com/mongodb-industry-solutions/leafy-bank-capitalmarkets-mcp",
+      "updated": "2026-10-01"
+    },
+    {
+      "repo": "vaibhav4046/PitchCraft-Agent",
+      "stars": 1,
+      "desc": "AI agent that flags ticket-resale scams — Gemini + Google ADK grounded in MongoDB Atlas Vector Search + the MongoDB MCP server. Google Cloud Rapid Agent Hackath",
+      "url": "https://github.com/vaibhav4046/PitchCraft-Agent",
+      "updated": "2026-12-05"
+    },
+    {
+      "repo": "deekshitha-a-20/mongodb-rag-mcp",
+      "stars": 1,
+      "desc": "MCP server for RAG over MongoDB Atlas Vector Search, with local embeddings and no LangChain. TypeScript",
+      "url": "https://github.com/deekshitha-a-20/mongodb-rag-mcp",
+      "updated": "2026-09-14"
+    },
+    {
+      "repo": "neurosynq/parse-stack-next",
+      "stars": 1,
+      "desc": "Ruby SDK for Parse Server with extended features: vector & Atlas Search, agent ACL scopes, GraphQL, MCP, and ORM tooling",
+      "url": "https://github.com/neurosynq/parse-stack-next",
+      "updated": "2026-11-11"
+    },
+    {
+      "repo": "Ravindi373/StudyMate-AI-powered-study-notes",
+      "stars": 1,
+      "desc": "Full-stack AI-powered study notes app - React, Express, MongoDB, and Google Gemini AI for note summaries and quizzes, with a custom MCP server for Claude integr",
+      "url": "https://github.com/Ravindi373/StudyMate-AI-powered-study-notes",
+      "updated": "2026-11-12"
+    },
+    {
+      "repo": "yusufbaykal/MongoDB-Atlas-MCP-Server",
+      "stars": 0,
+      "desc": "",
+      "url": "https://github.com/yusufbaykal/MongoDB-Atlas-MCP-Server",
+      "updated": "2025-07-08"
+    },
+    {
+      "repo": "MatheusNattan365/mongodb-atlas-mcp",
+      "stars": 0,
+      "desc": "🔥 Production-ready MongoDB Atlas MCP server for AI tools like Cursor & Claude Desktop. Features comprehensive CRUD operations, vector search, enterprise backup/",
+      "url": "https://github.com/MatheusNattan365/mongodb-atlas-mcp",
+      "updated": "2025-10-26"
+    }
+  ]
+}

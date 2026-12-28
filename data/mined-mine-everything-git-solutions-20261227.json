@@ -1,0 +1,1222 @@
+{
+  "mine": "mined-mine-everything-git-solutions-20261227",
+  "mined_at": "2026-12-27T10:58:55Z",
+  "origin": "~/mine-everything-2026-12-25/git/git_solutions.json (on-device)",
+  "note": "Git solutions mined from on-device mine-everything-2026-12-25; deduped against existing mines.",
+  "total_source": 309,
+  "total_new": 202,
+  "items": [
+    {
+      "name": "awesome-opencode/awesome-opencode",
+      "url": "https://github.com/awesome-opencode/awesome-opencode",
+      "desc": "A curated list of awesome plugins, themes, agents, projects, and resources for https://opencode.ai",
+      "stars": 11434
+    },
+    {
+      "name": "Trystan-SA/product-engineer-skills",
+      "url": "https://github.com/Trystan-SA/product-engineer-skills",
+      "desc": "Agent skills for product engineers: count the clicks on your happy path, test flows against a UX budget, plan adoption, instrument analytics, and design and rea",
+      "stars": 2091
+    },
+    {
+      "name": "antigem/antigem",
+      "url": "https://github.com/antigem/antigem",
+      "desc": "A mobile IDE wrapping antigravity cli, opencode , codex, claude cli, deepseek harness to provide a full Android coding environment. Features an advanced code ed",
+      "stars": 1094
+    },
+    {
+      "name": "kittors/CliRelay",
+      "url": "https://github.com/kittors/CliRelay",
+      "desc": "Self-hosted AI gateway for coding CLIs — one OpenAI/Claude/Gemini/Codex-compatible endpoint, with a multi-tenant web console, request logs, and spend quotas.",
+      "stars": 1087
+    },
+    {
+      "name": "MyAPIsAI/starhub",
+      "url": "https://github.com/MyAPIsAI/starhub",
+      "desc": "Self-hosted AI API gateway with OpenAI/Claude-compatible endpoints, multi-provider routing, quota management, and a built-in web console.",
+      "stars": 944
+    },
+    {
+      "name": "WenyuChiou/ai-research-skills",
+      "url": "https://github.com/WenyuChiou/ai-research-skills",
+      "desc": "Universal SKILL.md catalog for research workflows: literature review, research design, project memory, manuscript writing, and cross-agent delegation for Claude",
+      "stars": 766
+    },
+    {
+      "name": "itsthecsguy/ratchet",
+      "url": "https://github.com/itsthecsguy/ratchet",
+      "desc": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
+      "stars": 613
+    },
+    {
+      "name": "mxyhi/ok-skills",
+      "url": "https://github.com/mxyhi/ok-skills",
+      "desc": "Curated AI coding agent skills and AGENTS.md playbooks for Codex, Claude Code, Cursor, OpenClaw, and other SKILL.md-compatible tools.",
+      "stars": 521
+    },
+    {
+      "name": "arpitg1304/robotics-agent-skills",
+      "url": "https://github.com/arpitg1304/robotics-agent-skills",
+      "desc": "Agent skills that make AI coding assistants write production-grade robotics software: ROS 2/ROS 1, perception, testing, bringup, security, LeRobot, imitation an",
+      "stars": 486
+    },
+    {
+      "name": "Gyoonus/deoptfuscator",
+      "url": "https://github.com/Gyoonus/deoptfuscator",
+      "desc": "Removes counter-based opaque predicates from Android apps, with a proof for each removal. A Redex pass, a CLI and an MCP server for coding agents.",
+      "stars": 484
+    },
+    {
+      "name": "yolorouter/yolorouter",
+      "url": "https://github.com/yolorouter/yolorouter",
+      "desc": "A self-hosted, OpenAI-compatible LLM gateway with multi-provider failover, key rotation, and a built-in admin console. ",
+      "stars": 455
+    },
+    {
+      "name": "yanstd888/9routerx",
+      "url": "https://github.com/yanstd888/9routerx",
+      "desc": "Self-hosted LLM gateway in one Go binary: 416 providers, 248 free models. Use Claude Code, Cursor, Codex & Cline: auto-failover, token saver, reversible compact",
+      "stars": 418
+    },
+    {
+      "name": "LucieEveille/kiwi-mem",
+      "url": "https://github.com/LucieEveille/kiwi-mem",
+      "desc": "🥝 Self-hosted memory gateway for AI companions — OpenAI-compatible proxy with vector search, memory heat, Dream consolidation and calendar-level summaries · AI ",
+      "stars": 363
+    },
+    {
+      "name": "heyixuan2/bambu-studio-ai",
+      "url": "https://github.com/heyixuan2/bambu-studio-ai",
+      "desc": "Bambu Lab AI (Bambu Studio AI): agent skill for 3D printing on Bambu Lab. Finds models on MakerWorld & Printables, generates or designs them in CAD, checks prin",
+      "stars": 362
+    },
+    {
+      "name": "Jianing1117/jianing-skills",
+      "url": "https://github.com/Jianing1117/jianing-skills",
+      "desc": "Agent skills for Claude Code and Codex: self-reflection, content, slides, WeChat formatting. Copy a folder, done. 加宁的 Skill 合集，能读 SKILL.md 的 Agent 都能装。",
+      "stars": 330
+    },
+    {
+      "name": "O0000-code/paper-search-pro",
+      "url": "https://github.com/O0000-code/paper-search-pro",
+      "desc": "Academic literature discovery as a Skill — Claude Code · Codex · any agent that loads SKILL.md. Five sources · four tiers · single-file Shadcn report.",
+      "stars": 306
+    },
+    {
+      "name": "PatilShreyas/debroid",
+      "url": "https://github.com/PatilShreyas/debroid",
+      "desc": "Autonomous, headless Android debugger designed for AI coding agents. Inspect runtime memory, set breakpoints, and debug live apps.",
+      "stars": 284
+    },
+    {
+      "name": "seb1n/awesome-ai-agent-skills",
+      "url": "https://github.com/seb1n/awesome-ai-agent-skills",
+      "desc": "103 ready-to-use AI agent skills for Claude Code, OpenAI Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, and other Agent Skills-compatible tools. Complete ",
+      "stars": 284
+    },
+    {
+      "name": "dbwls99706/ros2-engineering-skills",
+      "url": "https://github.com/dbwls99706/ros2-engineering-skills",
+      "desc": "Agent skill for production-grade ROS 2 development. Progressive-disclosure SKILL.md covering workspace, nodes, executors, QoS, ros2_control, Nav2, MoveIt 2, rea",
+      "stars": 268
+    },
+    {
+      "name": "TerminalSkills/skills",
+      "url": "https://github.com/TerminalSkills/skills",
+      "desc": "Open-source library of AI agent skills — SKILL.md files for Claude Code, Codex, Gemini CLI, Cursor",
+      "stars": 247
+    },
+    {
+      "name": "tigerless-labs/design-harness",
+      "url": "https://github.com/tigerless-labs/design-harness",
+      "desc": "Feed your agent papers and half-formed ideas — it links them into a system design you can defend. Markdown keeps the record; a visual canvas makes it readable. ",
+      "stars": 237
+    },
+    {
+      "name": "lioisme/hermes-router",
+      "url": "https://github.com/lioisme/hermes-router",
+      "desc": "A self-hosted, OpenAI-compatible multi-provider AI gateway — one Rust binary.",
+      "stars": 230
+    },
+    {
+      "name": "Tencent/SkillHone",
+      "url": "https://github.com/Tencent/SkillHone",
+      "desc": "Continual agent skill evolution through persistent decision history. Whole-skill optimisation (SKILL.md + scripts + references) with every decision landing as a",
+      "stars": 229
+    },
+    {
+      "name": "avenoxai/avenoxskills",
+      "url": "https://github.com/avenoxai/avenoxskills",
+      "desc": "Production agent skills for Claude Code, Cursor, and any SKILL.md harness — Codex fleets, video pipeline, monorepo review bundles, multi-chain explorer.",
+      "stars": 211
+    },
+    {
+      "name": "rajbreno/PocketCode",
+      "url": "https://github.com/rajbreno/PocketCode",
+      "desc": "Run AI coding agents (OpenCode, Claude Code, Gemini CLI) on Android",
+      "stars": 199
+    },
+    {
+      "name": "open-octo/octo-agent",
+      "url": "https://github.com/open-octo/octo-agent",
+      "desc": "Open-source, single-binary, self-hosted AI agent — your models and data stay on your machine. A coding agent on par with Claude Code and a personal assistant li",
+      "stars": 172
+    },
+    {
+      "name": "paulp-o/ask-user-questions-mcp",
+      "url": "https://github.com/paulp-o/ask-user-questions-mcp",
+      "desc": "Better 'AskUserQuestion' - A lightweight MCP server/OpenCode plugin/Agent Skills + CLI interface which allows parallel AI agents ask questions to you. Be the hu",
+      "stars": 150
+    },
+    {
+      "name": "getan/golder",
+      "url": "https://github.com/getan/golder",
+      "desc": "Open-source Go AI coding agent for desktop and terminal: native GUI, split-pane workspace, browser and desktop tools, configurable approvals and sandboxing.",
+      "stars": 150
+    },
+    {
+      "name": "sesori-ai/sesori_apps_monorepo",
+      "url": "https://github.com/sesori-ai/sesori_apps_monorepo",
+      "desc": "One app for the AI coding agents on your computer: get notified the moment Claude Code, Codex, OpenCode, GitHub Copilot, Cursor, Antigravity, Pi, OMP, Hermes, D",
+      "stars": 149
+    },
+    {
+      "name": "jellydn/my-ai-tools",
+      "url": "https://github.com/jellydn/my-ai-tools",
+      "desc": "Comprehensive configuration management for AI coding tools - Replicate my complete setup for Claude Code, OpenCode, Amp, Li, Codex and Claude Code Switch with c",
+      "stars": 133
+    },
+    {
+      "name": "youdotcom-oss/agent-skills",
+      "url": "https://github.com/youdotcom-oss/agent-skills",
+      "desc": "You.com skills and plugins for web search, content extraction, research, finance, and integration discovery, helping AI agents build with up-to-date web context",
+      "stars": 115
+    },
+    {
+      "name": "Inebrio/Routerly",
+      "url": "https://github.com/Inebrio/Routerly",
+      "desc": "Self-hosted LLM gateway that routes requests across AI providers (OpenAI, Anthropic, Gemini, Mistral, Ollama) using intelligent multi-policy scoring — including",
+      "stars": 113
+    },
+    {
+      "name": "appandflow/stim",
+      "url": "https://github.com/appandflow/stim",
+      "desc": "Orchestrate fast builds and devices for coding agents",
+      "stars": 111
+    },
+    {
+      "name": "samucamg/Vero-Hub",
+      "url": "https://github.com/samucamg/Vero-Hub",
+      "desc": "Vero Hub: todas as cotas das suas contas Google, Free e PRO, num só lugar, e modelos compatíveis com OpenAI no chat do Google Antigravity. Programa gratuito par",
+      "stars": 103
+    },
+    {
+      "name": "Hal0ai/hal0",
+      "url": "https://github.com/Hal0ai/hal0",
+      "desc": "Open-source self-hosted home AI inference platform for AMD Strix Halo — multi-backend slots, OpenAI-compatible gateway, Vue 3 + FastAPI + systemd.",
+      "stars": 101
+    },
+    {
+      "name": "monte-carlo-data/mc-agent-toolkit",
+      "url": "https://github.com/monte-carlo-data/mc-agent-toolkit",
+      "desc": "Official Monte Carlo toolkit for AI coding agents. Skills and plugins that bring data and agent observability — monitoring, triaging, troubleshooting, health ch",
+      "stars": 98
+    },
+    {
+      "name": "d-kavinraja/openbridge",
+      "url": "https://github.com/d-kavinraja/openbridge",
+      "desc": "Openbridge - Run OpenCode models in Claude Code directly (including free models) and connected providers via a zero-config local gateway. Features automatic pro",
+      "stars": 96
+    },
+    {
+      "name": "Glen-Web-App/best-memory-plugins",
+      "url": "https://github.com/Glen-Web-App/best-memory-plugins",
+      "desc": "Best Memory Plugins for AI coding agents: Claude Code, Codex, Cursor, OpenCode, Cline and more. Glen, claude-mem, Supermemory, Hindsight, agentmemory, Mem0, Cog",
+      "stars": 95
+    },
+    {
+      "name": "yanstd888/node2mint",
+      "url": "https://github.com/yanstd888/node2mint",
+      "desc": "Self-hosted AI marketplace, token billing engine & OpenAI-compatible Go API gateway with atomic PostgreSQL ledger, escrow commerce, and Stripe/DOKU/QRIS payment",
+      "stars": 92
+    },
+    {
+      "name": "huaweicloud/huaweicloud-devkit",
+      "url": "https://github.com/huaweicloud/huaweicloud-devkit",
+      "desc": " Official Huawei Cloud plugin for AI agents — skills, MCP tools, safety guardrails, and cloud sandbox to help AI agents build, deploy, and operate on Huawei Clo",
+      "stars": 72
+    },
+    {
+      "name": "deivdev/nomacode",
+      "url": "https://github.com/deivdev/nomacode",
+      "desc": "Mobile IDE for Android: run Claude Code, OpenCode and Codex from your phone via Termux.",
+      "stars": 72
+    },
+    {
+      "name": "wangyuchen5110/opencodeplugginprogram",
+      "url": "https://github.com/wangyuchen5110/opencodeplugginprogram",
+      "desc": "Measure the per-step token cost of agent skills. Boilerplate overlap is ignored, the plan keeps the routing sentence, and redundant skills are hidden first. CLI",
+      "stars": 70
+    },
+    {
+      "name": "bd-loser/opencode-bionic",
+      "url": "https://github.com/bd-loser/opencode-bionic",
+      "desc": "Native opencode for Android / Termux (Bionic aarch64). Stable, beta and dev channels, built and published automatically.",
+      "stars": 64
+    },
+    {
+      "name": "Spectra010s/opencode-termux",
+      "url": "https://github.com/Spectra010s/opencode-termux",
+      "desc": "Native Android build of OpenCode for Termux: the terminal coding agent",
+      "stars": 31
+    },
+    {
+      "name": "777genius/universal-agent-plugins",
+      "url": "https://github.com/777genius/universal-agent-plugins",
+      "desc": "Multi-agent CLI: install, update, repair & remove Agent Plugins 1.0 & Agent Skills (1,500+ plugins) across Codex, ChatGPT, Claude Code, Cursor, Gemini CLI, GitH",
+      "stars": 25
+    },
+    {
+      "name": "kirkchinese/harness-forge",
+      "url": "https://github.com/kirkchinese/harness-forge",
+      "desc": "Bring Claude Code, Codex and OpenCode plugins, skills, MCP servers and settings into DeepSeek Harness (DSH). Check compatibility, migrate selectively and undo c",
+      "stars": 23
+    },
+    {
+      "name": "SeyhmusKaya/freellmapi-extended",
+      "url": "https://github.com/SeyhmusKaya/freellmapi-extended",
+      "desc": "Free OpenAI-compatible LLM gateway & aggregator — 150+ free models, 15+ providers, health-aware routing + automatic fallback. Self-hosted, MIT.",
+      "stars": 21
+    },
+    {
+      "name": "ashishsinghbora/Void",
+      "url": "https://github.com/ashishsinghbora/Void",
+      "desc": "VOID (Versatile On-device Intelligent Daemon)is an enterprise-grade, ultra-lightweight local agentic platform designed to run natively inside Android/Termux env",
+      "stars": 16
+    },
+    {
+      "name": "mithun50/ironclaw-termux",
+      "url": "https://github.com/mithun50/ironclaw-termux",
+      "desc": "IronClaw AI Agent Framework for Android — runs in proot Ubuntu on Termux",
+      "stars": 14
+    },
+    {
+      "name": "Nystic-Shadow/Opencode2api",
+      "url": "https://github.com/Nystic-Shadow/Opencode2api",
+      "desc": "OpenCode CLI to OpenAI & Anthropic API. Self-hosted free-tier gateway with CLI fingerprint parity, verified egress and a React 19 control plane.",
+      "stars": 12
+    },
+    {
+      "name": "cosmoxorigin/cosmox-multi-llm",
+      "url": "https://github.com/cosmoxorigin/cosmox-multi-llm",
+      "desc": "Free OpenAI-compatible LLM API gateway: 15 free providers, 103 models, ~1B tokens/month. One key, automatic fallback, self-hosted.",
+      "stars": 10
+    },
+    {
+      "name": "claude-yolo/claude-yolo",
+      "url": "https://github.com/claude-yolo/claude-yolo",
+      "desc": " Run parallel Claude Code agents in tmux with automatic permission approval. Auto-approves Bash, WebFetch, and other tool prompts so agents run unattended. One-",
+      "stars": 10
+    },
+    {
+      "name": "zyvo9/ZYVO-AI",
+      "url": "https://github.com/zyvo9/ZYVO-AI",
+      "desc": "Zyvo AI - AI coding CLI for Android Termux . Native Android, 50 free AI models via random apo zero config. Banglish e kotha bole.the devoloper name is (9MPROFES",
+      "stars": 10
+    },
+    {
+      "name": "sagarxmodder/opencode-unlimited-termux",
+      "url": "https://github.com/sagarxmodder/opencode-unlimited-termux",
+      "desc": "Unlimited free-model usage for opencode on Termux/Android (no root): Cloudflare WARP /64 rotation, automatic model failover, retry plugin and a self-healing gua",
+      "stars": 9
+    },
+    {
+      "name": "danscMax/omniroute-cookie-bridge",
+      "url": "https://github.com/danscMax/omniroute-cookie-bridge",
+      "desc": "Browser extension (MV3) that captures AI web-provider sessions (HttpOnly cookies + bearer tokens) and pushes them into a local OmniRoute proxy. 23 web + 167 API",
+      "stars": 8
+    },
+    {
+      "name": "mayankjain1815-commits/OmniRoute",
+      "url": "https://github.com/mayankjain1815-commits/OmniRoute",
+      "desc": "Unified AI proxy/router: one OpenAI-compatible endpoint across 291 LLM providers, with automatic fallback, quota pooling and cost control.",
+      "stars": 8
+    },
+    {
+      "name": "Bimobudimantoro/Local-LLM-on-your-phone",
+      "url": "https://github.com/Bimobudimantoro/Local-LLM-on-your-phone",
+      "desc": "35B MoE AI agent running fully offline on an iQOO 11. Qwen3.6-35B-A3B + Gemma 4 E4B in Termux via Pi, 9.45 tok/s, 32K context, no cloud API.",
+      "stars": 8
+    },
+    {
+      "name": "artzy/OmniRoute",
+      "url": "https://github.com/artzy/OmniRoute",
+      "desc": "Unified AI proxy/router — one endpoint, multi-provider LLM routing with auto-fallback",
+      "stars": 7
+    },
+    {
+      "name": "Hope2333/opencode-plugins-termux",
+      "url": "https://github.com/Hope2333/opencode-plugins-termux",
+      "desc": "",
+      "stars": 7
+    },
+    {
+      "name": "ProjectZeroDays/FreeAI_AI_Inference_Workstation",
+      "url": "https://github.com/ProjectZeroDays/FreeAI_AI_Inference_Workstation",
+      "desc": "FreeAI: Unified AI Inference Workstation — local LLMs, autonomous agents, full SDLC automation, security tools, and multi-provider routing. One self-hosted stac",
+      "stars": 7
+    },
+    {
+      "name": "F0Rextasy/tokenharbor-bulk-apikey",
+      "url": "https://github.com/F0Rextasy/tokenharbor-bulk-apikey",
+      "desc": "Bulk-create Token Harbor accounts and API keys — OpenAI-compatible free models (DeepSeek, MiMo), proxy-optional one-command CLI, 9Router and OmniRoute connector",
+      "stars": 6
+    },
+    {
+      "name": "gapolli/omniroute-lite",
+      "url": "https://github.com/gapolli/omniroute-lite",
+      "desc": "🚀 A lightweight, zero-cost AI proxy inspired by OmniRoute (https://github.com/diegosouzapw/OmniRoute). Implements full OpenAI v1 specification compatibility wit",
+      "stars": 6
+    },
+    {
+      "name": "raj40870-pixel/CodeEditor-IDE",
+      "url": "https://github.com/raj40870-pixel/CodeEditor-IDE",
+      "desc": "An open-source, Linux-powered Android IDE (aarch64) with 43 live programming languages in v1.43.1, a Termux Linux terminal, SHA-256-verified toolchains, Git & G",
+      "stars": 6
+    },
+    {
+      "name": "papyloking-max/GoldenAgent",
+      "url": "https://github.com/papyloking-max/GoldenAgent",
+      "desc": "AI-powered automation agent for Android – ReAct, MCP, shell/ADB/Shizuku/Termux/SSH, Ollama/OpenAI/Anthropic/Gemini, GitHub integration, vector memory",
+      "stars": 5
+    },
+    {
+      "name": "fbscotta369/Hermes-Agent-On-Android",
+      "url": "https://github.com/fbscotta369/Hermes-Agent-On-Android",
+      "desc": "☤ Hermes Agent for Android (Termux) — Run a Self-Evolving AI Assistant on Your Phone (Rebranded by AIIA-Labs)",
+      "stars": 5
+    },
+    {
+      "name": "koushikch7/arbiter",
+      "url": "https://github.com/koushikch7/arbiter",
+      "desc": "Arbiter — Self-hosted intelligent LLM router & gateway. Aggregates 8 free-tier providers (Gemini, Groq, Cloudflare, Cerebras, OpenRouter, Cohere, HuggingFace, P",
+      "stars": 4
+    },
+    {
+      "name": "baliboyish/opencode-mobile-termux-tutorial",
+      "url": "https://github.com/baliboyish/opencode-mobile-termux-tutorial",
+      "desc": "Run OpenCode server locally on Android via Termux (Ubuntu proot) and connect from OpenCode Mobile — no PC, no root.",
+      "stars": 4
+    },
+    {
+      "name": "Victozee26/opencode-termux-notify",
+      "url": "https://github.com/Victozee26/opencode-termux-notify",
+      "desc": "Opencode plugin for Termux notification ",
+      "stars": 4
+    },
+    {
+      "name": "nastorehub/NasDoor",
+      "url": "https://github.com/nastorehub/NasDoor",
+      "desc": "Self-contained Android AI assistant — NasTech Agent (Python daemon) + Expo 55 app in one APK. No cloud required.",
+      "stars": 4
+    },
+    {
+      "name": "UniverseKing4/Wool",
+      "url": "https://github.com/UniverseKing4/Wool",
+      "desc": "🐑 Ultra-lightweight CLI AI Agent — pure REPL, zero TUI, Linux-native",
+      "stars": 4
+    },
+    {
+      "name": "timchosen/freeaitokens",
+      "url": "https://github.com/timchosen/freeaitokens",
+      "desc": "Up to 7.5 billion free AI tokens a month: one local endpoint and desktop app that routes each request across the free tiers of AI providers. Works with Claude C",
+      "stars": 4
+    },
+    {
+      "name": "jamditis/keyjawn",
+      "url": "https://github.com/jamditis/keyjawn",
+      "desc": "Custom Android keyboard for LLM CLI agents -- terminal keys + image upload for Claude Code and OpenClaw users",
+      "stars": 4
+    },
+    {
+      "name": "Blondieredistributed612/pocket-agent",
+      "url": "https://github.com/Blondieredistributed612/pocket-agent",
+      "desc": "Run tool-calling LLM agents locally on Android devices using Termux and llama.cpp with complete data privacy and no external API reliance.",
+      "stars": 4
+    },
+    {
+      "name": "xiaoran7/Osmat",
+      "url": "https://github.com/xiaoran7/Osmat",
+      "desc": "Self-hosted AI agent workspace for Android, Windows and Web. Phone-use, configurable agent harness, memory, and remote Coding Agent sessions.",
+      "stars": 4
+    },
+    {
+      "name": "andriferdiansyah/dotfiles-hermes",
+      "url": "https://github.com/andriferdiansyah/dotfiles-hermes",
+      "desc": "Hermes Agent dotfiles for Android Termux — config, skills, scripts, runit services. Auto-setup AI assistant on any Termux device.",
+      "stars": 3
+    },
+    {
+      "name": "Abraxas-365/freerouter",
+      "url": "https://github.com/Abraxas-365/freerouter",
+      "desc": "Self-hosted, multi-tenant LLM gateway. Route requests across OpenAI, Anthropic, Google, Mistral, and more through a single API with built-in billing, auth, rate",
+      "stars": 3
+    },
+    {
+      "name": "vishalrath0d/ai-ml-llm-ops",
+      "url": "https://github.com/vishalrath0d/ai-ml-llm-ops",
+      "desc": "A runnable local AI/ML/LLM Ops stack: 10 services (7 built from scratch), a multi-provider LLM gateway, live MLflow model serving fed by a real Feast feature st",
+      "stars": 3
+    },
+    {
+      "name": "nimblegate/nimblegate",
+      "url": "https://github.com/nimblegate/nimblegate",
+      "desc": "Self-hosted git push gateway for AI agents: checks every push on the server, blocks unsafe ones, forwards safe ones, records every decision. Free and open sourc",
+      "stars": 3
+    },
+    {
+      "name": "aspect-study/secure-openrouter-docker",
+      "url": "https://github.com/aspect-study/secure-openrouter-docker",
+      "desc": "A self-hosted, secure API gateway for OpenRouter free-tier LLMs. JWT-authenticated, rate-limited, fully logged, with per-user BYOK keys, usage limits, model pre",
+      "stars": 3
+    },
+    {
+      "name": "SenseiIssei/Sensei",
+      "url": "https://github.com/SenseiIssei/Sensei",
+      "desc": "Self-hosted AI workspace that compresses tool output before it reaches the model. Benchmarks on real coding sessions in the README. Drop-in gateway for Claude C",
+      "stars": 3
+    },
+    {
+      "name": "Heretek-AI/awesome-opencode",
+      "url": "https://github.com/Heretek-AI/awesome-opencode",
+      "desc": "A curated list of awesome plugins, themes, agents, projects, and resources for https://opencode.ai",
+      "stars": 3
+    },
+    {
+      "name": "rifqi1146/9router-kiyoshi",
+      "url": "https://github.com/rifqi1146/9router-kiyoshi",
+      "desc": "Production-grade AI gateway & routing proxy for coding agents (Cline, OpenCode, Codex) — based on 9Router Plinian & OmniRoute",
+      "stars": 3
+    },
+    {
+      "name": "jota-vmgl/claude-code-unlocked",
+      "url": "https://github.com/jota-vmgl/claude-code-unlocked",
+      "desc": "🚀 Run Anthropic's Claude Code CLI with ANY provider (Codex, Qwen, Gemini) using a local OmniRoute proxy. Features automatic fallback to save costs and bypass ra",
+      "stars": 3
+    },
+    {
+      "name": "zengdard/artex-mobile",
+      "url": "https://github.com/zengdard/artex-mobile",
+      "desc": "Unofficial ARTEX mobile: autonomous pentest platform on Android/Termux (PostgreSQL + OpenCode Go relay), also deployable via Docker",
+      "stars": 3
+    },
+    {
+      "name": "Yhoanes/yhoanes.github.io",
+      "url": "https://github.com/Yhoanes/yhoanes.github.io",
+      "desc": "Official Website & Documentation Hub for Yhoanes's 11 Native ARM64 Android Agentic IDEs & Gateways (Antigravity, OpenCode, Claude, Codex, DeepSeek, ZCode, OpenC",
+      "stars": 3
+    },
+    {
+      "name": "jinghan-yu/personalAIstudio",
+      "url": "https://github.com/jinghan-yu/personalAIstudio",
+      "desc": "Mobile-first self-hosted AI Workbench for Antigravity (agy), Codex & Claude Code — iOS PWA push, scheduled patrols & Personal Assistant | 自托管三引擎 AI 科研与个人事务工作台",
+      "stars": 3
+    },
+    {
+      "name": "osamabinlikhon/sheikh-cli-os",
+      "url": "https://github.com/osamabinlikhon/sheikh-cli-os",
+      "desc": "🧠 Privacy-first AI coding assistant for Termux - A local AI coding agent that runs entirely on your Android device",
+      "stars": 3
+    },
+    {
+      "name": "qiuqiu-dot/claude-code-setup",
+      "url": "https://github.com/qiuqiu-dot/claude-code-setup",
+      "desc": "One-click Claude Code + FCC setup for Termux/Android",
+      "stars": 3
+    },
+    {
+      "name": "GeneralKaos666/opencode-android",
+      "url": "https://github.com/GeneralKaos666/opencode-android",
+      "desc": "Native OpenCode builds for Termux — installs as opencode, updates via pkg",
+      "stars": 3
+    },
+    {
+      "name": "tonpoiint/opencode-termux",
+      "url": "https://github.com/tonpoiint/opencode-termux",
+      "desc": "Run OpenCode natively on Android via Termux — no root, no proot, no containers. Bootstrap pins OpenCode versions for reproducible installs; opencode-termux-upda",
+      "stars": 3
+    },
+    {
+      "name": "JDAWosx/termux-native-agent",
+      "url": "https://github.com/JDAWosx/termux-native-agent",
+      "desc": "Termux-Native-Agent (TNA): A lightweight, modular AI agent framework for Android",
+      "stars": 3
+    },
+    {
+      "name": "TheStrongestOfTomorrow/DevBuddy-CLI",
+      "url": "https://github.com/TheStrongestOfTomorrow/DevBuddy-CLI",
+      "desc": "AI dev CLI that runs anywhere — even Termux on your phone. 17 providers (OpenCode Zen/Go, OpenAI, Anthropic, Gemini, DeepSeek, Ollama…), native tool-calling age",
+      "stars": 2
+    },
+    {
+      "name": "akashyt12/lord-stylo-ai",
+      "url": "https://github.com/akashyt12/lord-stylo-ai",
+      "desc": "Lord Stylo AI - AI agent for your terminal: free models, real tools, first-run key setup. Windows + Termux + Linux.",
+      "stars": 2
+    },
+    {
+      "name": "emonbaluahat/pocketcode",
+      "url": "https://github.com/emonbaluahat/pocketcode",
+      "desc": "One-command setup script to run AI coding agents on Android using Termux — no root required. Installs Debian, Node.js, and OpenCode with a colorful interactive ",
+      "stars": 2
+    },
+    {
+      "name": "superman295/OpenPhoneUse-Advanced",
+      "url": "https://github.com/superman295/OpenPhoneUse-Advanced",
+      "desc": "OpenPhoneUse Advanced 1.0 — Autonomous Android AI agent with Termux bridge, universal MCP client/server, coding workspace, GitHub integration, background execut",
+      "stars": 2
+    },
+    {
+      "name": "b3nw/omniroute-slim",
+      "url": "https://github.com/b3nw/omniroute-slim",
+      "desc": "Streamlined AI gateway and intelligent model proxy — route any LLM through one endpoint",
+      "stars": 2
+    },
+    {
+      "name": "bluecc0/firefly-api",
+      "url": "https://github.com/bluecc0/firefly-api",
+      "desc": "Lightweight standalone Adobe Firefly reverse-proxy API (extracted from OmniRoute under MIT License)",
+      "stars": 2
+    },
+    {
+      "name": "imsankz/FreeFlowAI",
+      "url": "https://github.com/imsankz/FreeFlowAI",
+      "desc": "Zero-Config, Self-Healing Free-Tier Maximizer — OpenAI-compatible API proxy that cascades across free-tier inference APIs. ⚠️ Development stopped — see OmniRout",
+      "stars": 2
+    },
+    {
+      "name": "Neo789267/mollama",
+      "url": "https://github.com/Neo789267/mollama",
+      "desc": "mollama is a lightweight Ollama protocol-compatible proxy that converts any OpenAI-compatible remote large model API (DeepSeek, Kimi, OpenAI, Claude, etc.) into",
+      "stars": 2
+    },
+    {
+      "name": "SoonOver/CliTer",
+      "url": "https://github.com/SoonOver/CliTer",
+      "desc": "AI Agent dengan TUI untuk Termux/terminal — Multi-provider proxy, tool calling, self-improvement, autonomous planner",
+      "stars": 2
+    },
+    {
+      "name": "plusmalias/portable-programming-suite",
+      "url": "https://github.com/plusmalias/portable-programming-suite",
+      "desc": "A whole development setup on an Android phone, with Claude Code running on the phone itself: chat with approvals, editor, run, preview, Git/GitHub and a multi-a",
+      "stars": 2
+    },
+    {
+      "name": "holbizmetrics/claude-code-guide",
+      "url": "https://github.com/holbizmetrics/claude-code-guide",
+      "desc": "The Complete Claude Code Guide — comprehensive HTML reference + Android Termux setup script",
+      "stars": 2
+    },
+    {
+      "name": "nemoobc/opencode-android",
+      "url": "https://github.com/nemoobc/opencode-android",
+      "desc": "📱 opencode sebagai aplikasi Android native - tanpa Termux, tanpa root",
+      "stars": 2
+    },
+    {
+      "name": "Mor-Golan/Phone2Claude",
+      "url": "https://github.com/Mor-Golan/Phone2Claude",
+      "desc": "An MCP server that lets Claude Code on your Android phone (Termux) talk live to Claude Code on your PC. Self-hosted message board over a USB adb-reverse tunnel:",
+      "stars": 2
+    },
+    {
+      "name": "LexGridnev/adb-manager-mcp",
+      "url": "https://github.com/LexGridnev/adb-manager-mcp",
+      "desc": "📱 Autonomous Wireless ADB & Model Context Protocol (MCP) Server for Android Termux (QuickJS 3MB RAM + Python) with No-Root Phantom Process Killer Unlocker",
+      "stars": 2
+    },
+    {
+      "name": "pisces19860207/zhengdao",
+      "url": "https://github.com/pisces19860207/zhengdao",
+      "desc": "Native Android AI agent: 抱朴 is a first-party, in-process harness that reads and writes your files, handles images and pages, plans and writes. 玄览 is the browser",
+      "stars": 2
+    },
+    {
+      "name": "Aimovix/Aimovix-AMC",
+      "url": "https://github.com/Aimovix/Aimovix-AMC",
+      "desc": "Autonomous on-device Android AI agent bridging LLMs (Gemini, Claude, OpenAI) with a Termux Linux environment",
+      "stars": 2
+    },
+    {
+      "name": "shivapal12395-droid/opencode-pocket",
+      "url": "https://github.com/shivapal12395-droid/opencode-pocket",
+      "desc": "A fast, mobile-first web client for OpenCode running in Termux. Installable PWA with streaming chat, tool calls and permission approvals.",
+      "stars": 1
+    },
+    {
+      "name": "zuher5/9router-sync",
+      "url": "https://github.com/zuher5/9router-sync",
+      "desc": "Sync 9Router CLI tool configs from Android (Termux) to Windows PC (PowerShell + TUI)",
+      "stars": 1
+    },
+    {
+      "name": "debzroot/debz-ai-apk",
+      "url": "https://github.com/debzroot/debz-ai-apk",
+      "desc": "🤖 DebzAI — asisten AI Android: ngoding + agent otonom + 22 tools langsung di HP (backend lokal proot-mini + opencode, OTA otomatis)",
+      "stars": 1
+    },
+    {
+      "name": "hkbulbul/polyrouter",
+      "url": "https://github.com/hkbulbul/polyrouter",
+      "desc": "PolyRouter is a local AI gateway with an OpenAI-compatible /v1 endpoint that routes AI requests across multiple providers and translates API formats when needed",
+      "stars": 1
+    },
+    {
+      "name": "DEV-TUSHAR-99/tushar-s-agent",
+      "url": "https://github.com/DEV-TUSHAR-99/tushar-s-agent",
+      "desc": "HexStrike AI v6.0 Setup for Android/Termux",
+      "stars": 1
+    },
+    {
+      "name": "pdiaz-commits/aiprivacy-uk",
+      "url": "https://github.com/pdiaz-commits/aiprivacy-uk",
+      "desc": "aiprivacy.uk — Proxy Safe Company + OmniRoute deploy",
+      "stars": 1
+    },
+    {
+      "name": "F0Rextasy/gonka-bulk-apikey",
+      "url": "https://github.com/F0Rextasy/gonka-bulk-apikey",
+      "desc": "Bulk-create Gonka Broker accounts and API keys — OpenAI-compatible inference from proxy.gonkabroker.com, plus a 9Router connector.",
+      "stars": 1
+    },
+    {
+      "name": "F0Rextasy/meganova-bulk-apikey",
+      "url": "https://github.com/F0Rextasy/meganova-bulk-apikey",
+      "desc": "Mint free MegaNova API keys — 550 free messages/day, uncensored open-weight models (Stheno/Euryale/Nevoria/Sapphira/Violet-Lotus), OpenAI-compatible, optional p",
+      "stars": 1
+    },
+    {
+      "name": "siazeyu/opencode-mobile",
+      "url": "https://github.com/siazeyu/opencode-mobile",
+      "desc": "Run OpenCode + OpenChamber on Android with a bundled offline Linux runtime",
+      "stars": 1
+    },
+    {
+      "name": "dhruv-anand-aintech/mobile-agent-termux-workarounds",
+      "url": "https://github.com/dhruv-anand-aintech/mobile-agent-termux-workarounds",
+      "desc": "Android app and Termux scripts for mobile coding agents: Claude Code, Codex, OpenCode, and Cursor Agent.",
+      "stars": 1
+    },
+    {
+      "name": "sneezerray/sly-terminal-ai",
+      "url": "https://github.com/sneezerray/sly-terminal-ai",
+      "desc": "SLY — Terminal AI: a GPLv3 Termux fork with a ChatGPT-style OpenCode mobile interface",
+      "stars": 1
+    },
+    {
+      "name": "Redrock453/opencode-mobile",
+      "url": "https://github.com/Redrock453/opencode-mobile",
+      "desc": "OpenCode - AI coding agent for mobile (Termux). Full source with plugins and extensions.",
+      "stars": 1
+    },
+    {
+      "name": "insetrobin-dotcom/OpenAttach",
+      "url": "https://github.com/insetrobin-dotcom/OpenAttach",
+      "desc": "A plugin that lets you upload photos and files to opencode",
+      "stars": 1
+    },
+    {
+      "name": "nemoobc/mcp-web",
+      "url": "https://github.com/nemoobc/mcp-web",
+      "desc": "Web automation MCP server for Termux: 54 MCP tools (navigate, click, fill, screenshot, console/network debug, multi-tab), stdio + HTTP/SSE, pure Node.js — no Ch",
+      "stars": 1
+    },
+    {
+      "name": "afzlwtu-2/covey",
+      "url": "https://github.com/afzlwtu-2/covey",
+      "desc": "Covey: private, zero-cloud file transfer, remote desktop, terminal, AI coding agents (Claude Code, Codex, Qwen) and sync between Android, Termux and Linux. Opti",
+      "stars": 1
+    },
+    {
+      "name": "hongdp/agent-kit-app",
+      "url": "https://github.com/hongdp/agent-kit-app",
+      "desc": "Android app that runs AI coding agents on the phone without using a terminal. A modified Termux (GPL-3.0).",
+      "stars": 1
+    },
+    {
+      "name": "IamFILINT/pocketdev",
+      "url": "https://github.com/IamFILINT/pocketdev",
+      "desc": "Native Android AI-powered development workstation: terminal, code editor, Git, package manager, and OpenCode agent",
+      "stars": 1
+    },
+    {
+      "name": "mohrix/Rix-Agent",
+      "url": "https://github.com/mohrix/Rix-Agent",
+      "desc": "Unrestricted Rust terminal AI agent — multi-provider (OpenAI/Anthropic/Gemini), MCP tools, skills, jailbreak personas, TUI + web UI. Termux-ready.",
+      "stars": 1
+    },
+    {
+      "name": "arnabpluxury/kyrus-assistant",
+      "url": "https://github.com/arnabpluxury/kyrus-assistant",
+      "desc": "Secure on-device GGUF LLM agent for Android (Termux) — tools-first coding, web research, phone APIs. Open Contribution license.",
+      "stars": 1
+    },
+    {
+      "name": "FoysalAhammad/agent24",
+      "url": "https://github.com/FoysalAhammad/agent24",
+      "desc": "Agent 24 — autonomous AI coding & technical assistant for Android. Chat, plan, run tools, terminal, code editor and device control in one app.",
+      "stars": 1
+    },
+    {
+      "name": "Graywizard888/Claude_code_setup",
+      "url": "https://github.com/Graywizard888/Claude_code_setup",
+      "desc": "A self-contained, one-command line setup for Claude Code on Android Termux",
+      "stars": 1
+    },
+    {
+      "name": "Juanshep1/DARVIS",
+      "url": "https://github.com/Juanshep1/DARVIS",
+      "desc": "D.A.R.V.I.S. — Digital Assistant, Rather Very Intelligent System. Voice AI assistant powered by Ollama Cloud + ElevenLabs. macOS + Android Termux.",
+      "stars": 1
+    },
+    {
+      "name": "ajit-beep/SageOffline",
+      "url": "https://github.com/ajit-beep/SageOffline",
+      "desc": "Offline AI assistant — no internet, no cloud, runs on a phone",
+      "stars": 1
+    },
+    {
+      "name": "Eybad/ai-cli-termux",
+      "url": "https://github.com/Eybad/ai-cli-termux",
+      "desc": "Native AI CLIs (OpenCode, Antigravity, Codex) on Android/Termux without PRoot. Modular manager with glibc overlay and fail-closed integrity.",
+      "stars": 1
+    },
+    {
+      "name": "delusional-png/gemini-neon-termux",
+      "url": "https://github.com/delusional-png/gemini-neon-termux",
+      "desc": "Run an MCP server on Android Termux for Gemini (Neon), Claude, ChatGPT, Cursor & any remote MCP + OAuth 2.1 agent — static ngrok, no root, token-saving & privac",
+      "stars": 1
+    },
+    {
+      "name": "ahmedgbx7-droid/dibs",
+      "url": "https://github.com/ahmedgbx7-droid/dibs",
+      "desc": "Lightweight C++ MCP server that lets AI agents control Termux/Android and Linux: shell, files, jobs, phone features, live extensions.",
+      "stars": 1
+    },
+    {
+      "name": "Victorious93/victorious-framework",
+      "url": "https://github.com/Victorious93/victorious-framework",
+      "desc": "Victorious Framework: the Victorious fleet of Android tools, on-device AI agents, and Linux installers",
+      "stars": 1
+    },
+    {
+      "name": "Ankit-Sahu-AI/Kaiser-AI-Termux-v1",
+      "url": "https://github.com/Ankit-Sahu-AI/Kaiser-AI-Termux-v1",
+      "desc": "A modular, zero-crash autonomous AI agent framework built for Android Termux with multi-provider fallback and persistent memory.",
+      "stars": 1
+    },
+    {
+      "name": "evokermc098-coder/CForge-IDE",
+      "url": "https://github.com/evokermc098-coder/CForge-IDE",
+      "desc": "Standalone zero-root ARM64 C/C++ IDE for Android with bundled Clang 21, LLD, clangd LSP, LLDB 21, CMake 4.5, Ninja, Termux APT client, JGit, desktop shims (coni",
+      "stars": 1
+    },
+    {
+      "name": "kumaran2008/OSS-AGENT",
+      "url": "https://github.com/kumaran2008/OSS-AGENT",
+      "desc": "Autonomous GitHub issue-fixing agent — searches issues, drafts a patch via LLMs (OpenRouter), tests it, gets it reviewed by a separate model, and asks for your ",
+      "stars": 1
+    },
+    {
+      "name": "freejam099-alt/Opencode-Android-",
+      "url": "https://github.com/freejam099-alt/Opencode-Android-",
+      "desc": "OpenCode for Termux/Android + /custom-provider (OpenAI-compatible, fetch model, tool calling). Install: curl -fsSL https://raw.githubusercontent.com/freejam099-",
+      "stars": 0
+    },
+    {
+      "name": "SystemError5251/OPENCODE-LOCAL",
+      "url": "https://github.com/SystemError5251/OPENCODE-LOCAL",
+      "desc": "Fully local, offline AI coding assistant built on OpenCode and llama.cpp. Runs on Termux (Android), Linux and Windows. No cloud, no API keys, no telemetry. Hard",
+      "stars": 0
+    },
+    {
+      "name": "acoplum/burnfuse",
+      "url": "https://github.com/acoplum/burnfuse",
+      "desc": "Local spend circuit-breaker and .env secret redactor proxy for coding agents (Anthropic, OpenAI, Gemini, OmniRoute)",
+      "stars": 0
+    },
+    {
+      "name": "zurdonman/dsh-termux-native-o-android-ai-agent-setup",
+      "url": "https://github.com/zurdonman/dsh-termux-native-o-android-ai-agent-setup",
+      "desc": "Instalar DeepSeek Harness (DSH) en Android con Termux, sin PC ni proot: instalador de un comando, arreglos para Android, modo debug con log compartible y login ",
+      "stars": 0
+    },
+    {
+      "name": "Lheyonk-code/hermes-termux-kit",
+      "url": "https://github.com/Lheyonk-code/hermes-termux-kit",
+      "desc": "One-command Hermes Agent setup for Termux: proot-debian, provider chain, Tor proxy fallback, ai-memory + runsv autostart.",
+      "stars": 0
+    },
+    {
+      "name": "codexbd04/CodexBD-AI",
+      "url": "https://github.com/codexbd04/CodexBD-AI",
+      "desc": "CLI AI coding and automation agent for Android Termux with a fresh launch portal, ASCII AI logo, git-branch shell prompt, and built-in Termux API key setup.",
+      "stars": 0
+    },
+    {
+      "name": "tiyanzxbellas/tiyan-cli",
+      "url": "https://github.com/tiyanzxbellas/tiyan-cli",
+      "desc": "PURU-AI AI Agent CLI untuk Termux — mirror github.com/purujawa06-bot/PURU-AI + binary Android ARM64 + panduan + setup script + .env multi-model",
+      "stars": 0
+    },
+    {
+      "name": "gromek1991-tech/mimo-one-line-install",
+      "url": "https://github.com/gromek1991-tech/mimo-one-line-install",
+      "desc": "One-line install for Xiaomi MiMo Code AI coding agent. Includes Termux/Android setup and full instructions from GitHub.",
+      "stars": 0
+    },
+    {
+      "name": "bschooled/awesome-opencode",
+      "url": "https://github.com/bschooled/awesome-opencode",
+      "desc": "A plugin for Opencode that allows the installation of Awesome Copilot Skills/Plugins/etc from https://github.com/github/awesome-copilot/tree/main",
+      "stars": 0
+    },
+    {
+      "name": "MinatoAka/awesome-opencode",
+      "url": "https://github.com/MinatoAka/awesome-opencode",
+      "desc": "Awesome OpenCode — a curated list of OpenCode plugins and tools for token-efficient everyday coding.",
+      "stars": 0
+    },
+    {
+      "name": "hosamzein/awesome-plugins-for-hermes",
+      "url": "https://github.com/hosamzein/awesome-plugins-for-hermes",
+      "desc": "Awesome Plugins for Hermes Agent (Nous Research) — Modular, extensible plugin & bridge ecosystem connecting Cursor, Codex, Antigravity, Claude, OpenCode, and Ki",
+      "stars": 0
+    },
+    {
+      "name": "hosamzein/awesome-plugins-dsh-harness",
+      "url": "https://github.com/hosamzein/awesome-plugins-dsh-harness",
+      "desc": "Awesome Plugins for DeepSeek Harness (DSH) by Hossam Zein — Extensible plugin & bridge ecosystem connecting Cursor, Codex, Antigravity, Claude, OpenCode, and Ki",
+      "stars": 0
+    },
+    {
+      "name": "devraj-99/termux-app",
+      "url": "https://github.com/devraj-99/termux-app",
+      "desc": "Enhanced Termux with VS Code-style File Manager, GitHub Hub, and AI Agent for Android App Development",
+      "stars": 0
+    },
+    {
+      "name": "wjgong001/termux-ai-toolkit",
+      "url": "https://github.com/wjgong001/termux-ai-toolkit",
+      "desc": "AI toolkit for Termux — real scripts, configs, and docs for running AI agents on Android phones. From zero to a surviving AI: whisper.cpp, voice transcription, ",
+      "stars": 0
+    },
+    {
+      "name": "digivasserver-ai/digivasserver-ai.github.io",
+      "url": "https://github.com/digivasserver-ai/digivasserver-ai.github.io",
+      "desc": "Personal site: evidence-first notes on Android, Termux, proot, AI agents and build systems — every claim tagged VERIFIED, RECORDED or DEFECT",
+      "stars": 0
+    },
+    {
+      "name": "InsaneBadPC/Vega2",
+      "url": "https://github.com/InsaneBadPC/Vega2",
+      "desc": "Vega2 - AI Agent Cockpit VR: stereoskopicky VR box, Termux bridge, hlasovy asistent Vega. Android APK pres GitHub Actions.",
+      "stars": 0
+    },
+    {
+      "name": "TheStrongestOfTomorrow/OnlineAgent-Connector",
+      "url": "https://github.com/TheStrongestOfTomorrow/OnlineAgent-Connector",
+      "desc": "Cross-platform Terminal CLI that hosts a local HTTP+WebSocket server so AI agents can connect via a pairing code. Works on Windows, Linux, macOS, FreeBSD, OpenB",
+      "stars": 0
+    },
+    {
+      "name": "rafixbo/pocketagent",
+      "url": "https://github.com/rafixbo/pocketagent",
+      "desc": "PocketAgent — phone coding agent: any AI API (BYOK), folder workspace with diff approval, in-app CLI, connectors, and GitHub Actions app builds. No Termux, no b",
+      "stars": 0
+    },
+    {
+      "name": "t4cirdll-crypto/OpiumCodeMobile",
+      "url": "https://github.com/t4cirdll-crypto/OpiumCodeMobile",
+      "desc": "OpenCode fork for native Android/Termux support",
+      "stars": 0
+    },
+    {
+      "name": "mahyartdb/AutoZcoder",
+      "url": "https://github.com/mahyartdb/AutoZcoder",
+      "desc": "OpenAI/Anthropic-compatible gateway over Zcode's LLM API — with a native Termux (Android/bionic) build",
+      "stars": 0
+    },
+    {
+      "name": "keithjrvk-commits/termide",
+      "url": "https://github.com/keithjrvk-commits/termide",
+      "desc": "Mobile-first web IDE for Android/Termux: code editor, terminal, Git and AI agents (opencode, codex, claude, antigravity) in one PWA.",
+      "stars": 0
+    },
+    {
+      "name": "Yunnijian/opencode-termux-zh",
+      "url": "https://github.com/Yunnijian/opencode-termux-zh",
+      "desc": "OpenCode for Termux: touch/IME support + zh-CN plugin + one-click install",
+      "stars": 0
+    },
+    {
+      "name": "Excurs1ons/opencode-termux-ime",
+      "url": "https://github.com/Excurs1ons/opencode-termux-ime",
+      "desc": "OpenCode TUI plugin: a button that toggles the Termux soft keyboard via Android input keycombination",
+      "stars": 0
+    },
+    {
+      "name": "arsani-2010/PhoneAgent",
+      "url": "https://github.com/arsani-2010/PhoneAgent",
+      "desc": "Hybrid Android AI Personal Assistant — Kotlin, Termux, Python, Local LLM and OpenRouter",
+      "stars": 0
+    },
+    {
+      "name": "niteshjatav/nh-astra",
+      "url": "https://github.com/niteshjatav/nh-astra",
+      "desc": "Personal AI assistant built and run on an Android phone (Termux, Node.js, Groq): chat, agent mode, and a sample-register tool with typo-tolerant search, voice a",
+      "stars": 0
+    },
+    {
+      "name": "NokiKot777/Fentanyl-VibeCode-On-Android-",
+      "url": "https://github.com/NokiKot777/Fentanyl-VibeCode-On-Android-",
+      "desc": "Console AI coding assistant in a single Python file set. No pip install. Cloud APIs, Ollama, LM Studio and built-in GGUF — runs even on a phone (Termux). Agent ",
+      "stars": 0
+    },
+    {
+      "name": "JamilCPU/phone-mcp",
+      "url": "https://github.com/JamilCPU/phone-mcp",
+      "desc": "MCP server and Termux agent that let AI assistants control an Android phone over Tailscale.",
+      "stars": 0
+    },
+    {
+      "name": "shamratrh-web/opencode-termux-guide",
+      "url": "https://github.com/shamratrh-web/opencode-termux-guide",
+      "desc": "Full guide: run opencode (open-source AI coding agent) natively on Termux/Android - install, update, auth, config, extra keys",
+      "stars": 0
+    },
+    {
+      "name": "JonJonesBR/Jangada",
+      "url": "https://github.com/JonJonesBR/Jangada",
+      "desc": "Run AI coding agents on your Android phone: Claude Code, Codex, OpenCode and more, with chat, terminal, Git and a full Debian. No root.",
+      "stars": 0
+    },
+    {
+      "name": "mirimomekiku/yurlungr",
+      "url": "https://github.com/mirimomekiku/yurlungr",
+      "desc": "Coding agents in your pocket: run Claude Code, Codex, Gemini CLI and 19 more AI coding agents natively on Android, with a built-in Linux runtime, terminal, git ",
+      "stars": 0
+    },
+    {
+      "name": "wzy-20130517-2/Claude-Code-Mobile",
+      "url": "https://github.com/wzy-20130517-2/Claude-Code-Mobile",
+      "desc": "Claude Code Mobile — terminal AI coding agent for Android/Termux",
+      "stars": 0
+    },
+    {
+      "name": "p1m37aradox/SynapseBridge",
+      "url": "https://github.com/p1m37aradox/SynapseBridge",
+      "desc": "Synapse Bridge v0.0.7.0b is a mobile agent framework for Android. Enables the installation of desktop LLMs or custom agent builds to interact through a secure l",
+      "stars": 0
+    },
+    {
+      "name": "Patrick-9936/rikkahub-agent",
+      "url": "https://github.com/Patrick-9936/rikkahub-agent",
+      "desc": "Android LLM agent — fork of RikkaHub 3.3.4: 220 on-device tools, a proot Ubuntu sandbox, Shizuku, phone use, automations and cron, Telegram bot, an AI-driven br",
+      "stars": 0
+    },
+    {
+      "name": "Anas-ZAHOURI/ai-dev-bridge",
+      "url": "https://github.com/Anas-ZAHOURI/ai-dev-bridge",
+      "desc": "Utilisez Claude Code et OpenCode avec votre abonnement GitHub Copilot ou Gemini via un proxy local",
+      "stars": 0
+    },
+    {
+      "name": "YOUSSEFJEDIDI89/wasel-cli",
+      "url": "https://github.com/YOUSSEFJEDIDI89/wasel-cli",
+      "desc": "Wasel — a free-LLM AI agent for your terminal (Termux friendly, zero dependencies). Real agent loop, 11 tools, 9 free providers with automatic failover.",
+      "stars": 0
+    },
+    {
+      "name": "sayan9168/aether-cli",
+      "url": "https://github.com/sayan9168/aether-cli",
+      "desc": "Advanced AI Coding Assistant CLI — multi-provider support (OpenAI, Anthropic, Grok/xAI, Gemini & more), interactive chat, file tools, shell execution. Inspired ",
+      "stars": 0
+    },
+    {
+      "name": "CodewithMayur-dev/CLIMAX",
+      "url": "https://github.com/CodewithMayur-dev/CLIMAX",
+      "desc": "Zero-budget, JARVIS-inspired personal AI assistant running on Android/Termux - 55+ sub-agents, 12+ tool integrations, persistent memory, and a holographic orb U",
+      "stars": 0
+    },
+    {
+      "name": "husein2014-well/termux-ai-coding-agent",
+      "url": "https://github.com/husein2014-well/termux-ai-coding-agent",
+      "desc": "A Termux-first AI coding assistant with OpenAI-compatible providers and optional Hermes Agent handoff",
+      "stars": 0
+    },
+    {
+      "name": "Rohinthan/pocu",
+      "url": "https://github.com/Rohinthan/pocu",
+      "desc": "pocu — Pocket Unix CLI. A lightweight, dependency-free AI coding assistant for the terminal (built for Termux, runs anywhere Node runs). Open a project director",
+      "stars": 0
+    },
+    {
+      "name": "ZAXv3/deepcode",
+      "url": "https://github.com/ZAXv3/deepcode",
+      "desc": "Agentic coding assistant CLI for Termux with BYOP/BYOK/BYOM support",
+      "stars": 0
+    },
+    {
+      "name": "both18007-eng/Claude-Code-Termux-OpenRouter",
+      "url": "https://github.com/both18007-eng/Claude-Code-Termux-OpenRouter",
+      "desc": "Complete guide to Claude Code, OpenRouter API, free models and Termux setup on Android",
+      "stars": 0
+    },
+    {
+      "name": "erahhal/termux-config",
+      "url": "https://github.com/erahhal/termux-config",
+      "desc": "Modular, idempotent Termux setup: base packages, gh auth, termux-vpn-nest (Tailscale via Mullvad), and claude-code-android",
+      "stars": 0
+    },
+    {
+      "name": "hisense-a9/termux-root-bridge",
+      "url": "https://github.com/hisense-a9/termux-root-bridge",
+      "desc": "Run Claude Code on Android (Termux + proot-distro) with every real-root action confirmed inside Claude Code, plus easy logins and one-tap session setup",
+      "stars": 0
+    },
+    {
+      "name": "1048835575/CCMoblie",
+      "url": "https://github.com/1048835575/CCMoblie",
+      "desc": "Unofficial Android app for running Claude Code on your phone: built-in Linux environment (Termux fork), one-tap setup, chat UI, and phone control via ADB/MCP. N",
+      "stars": 0
+    },
+    {
+      "name": "khaclep007/codebase-memory-mcp-termux",
+      "url": "https://github.com/khaclep007/codebase-memory-mcp-termux",
+      "desc": "Codebase Memory MCP for Termux/Android ARM64 — native build and compatibility setup for Claude Code inside proot-distro.",
+      "stars": 0
+    },
+    {
+      "name": "mnbvcxz27/ollama-assistant",
+      "url": "https://github.com/mnbvcxz27/ollama-assistant",
+      "desc": "Local AI Assistant with Ollama LLM, voice I/O, and Hindi/English/Hinglish support - runs on Android via Termux as a PWA",
+      "stars": 0
+    },
+    {
+      "name": "manojxshrestha/SwarmRoute",
+      "url": "https://github.com/manojxshrestha/SwarmRoute",
+      "desc": "Local OpenAI-compatible gateway for OpenCode: free-only auto-routing across 7 providers, smart failover, and OpenRouter multi-key rotation.",
+      "stars": 0
+    },
+    {
+      "name": "Shade555/openbridge",
+      "url": "https://github.com/Shade555/openbridge",
+      "desc": "Openbridge - Run OpenCode models in Claude Code directly (including free models) and connected providers via a zero-config local gateway. Features automatic pro",
+      "stars": 0
+    },
+    {
+      "name": "farisemad3030-sudo/free-llm-router",
+      "url": "https://github.com/farisemad3030-sudo/free-llm-router",
+      "desc": "Multi-provider fallback router, local OpenAI-compatible proxy, Web UI, Antigravity MCP worker pool & OpenCode setup for permanent free-tier LLM APIs",
+      "stars": 0
+    },
+    {
+      "name": "gitricko/modelrelay-old",
+      "url": "https://github.com/gitricko/modelrelay-old",
+      "desc": "Local router that benchmarks free coding models across providers and forwards requests to the best available model. Compatible with Opencode and Openclaw",
+      "stars": 0
+    },
+    {
+      "name": "abhishek-raj/termux-copilot-neovim",
+      "url": "https://github.com/abhishek-raj/termux-copilot-neovim",
+      "desc": "GitHub Copilot CLI in native Termux, with a VS Code-like Neovim/code-server setup to watch its changes",
+      "stars": 0
+    },
+    {
+      "name": "rajukumargi148-oss/AICoderPro2",
+      "url": "https://github.com/rajukumargi148-oss/AICoderPro2",
+      "desc": "AICoderPro is an Android-based AI coding assistant that helps users create, edit, manage, and build Android projects directly from their mobile devices. It supp",
+      "stars": 0
+    },
+    {
+      "name": "Astaticgalvanometerpampasgrass334/astaticgalvanometerpampasgrass334.github.io",
+      "url": "https://github.com/Astaticgalvanometerpampasgrass334/astaticgalvanometerpampasgrass334.github.io",
+      "desc": "Run a full Alpine Linux sandbox and AI coding assistant on Android via PRoot—no root, no Termux, no PC required.",
+      "stars": 0
+    },
+    {
+      "name": "Lmeng486/awesome-termux-mcp",
+      "url": "https://github.com/Lmeng486/awesome-termux-mcp",
+      "desc": "Curated directory of verified MCP servers on Android (Termux/PRoot), with a zero-dependency nano MCP prototype and runtime survival guides.",
+      "stars": 0
+    },
+    {
+      "name": "ErEbusE/opencode-termux",
+      "url": "https://github.com/ErEbusE/opencode-termux",
+      "desc": "Run official Linux arm64 OpenCode v2 natively on Android Termux via glibc direct exec (no root, no proot)",
+      "stars": 0
+    },
+    {
+      "name": "Samarthbeta/openclaw-termux-android-fix",
+      "url": "https://github.com/Samarthbeta/openclaw-termux-android-fix",
+      "desc": "Root-cause analysis and minimal Android/Termux fix for OpenClaw 2026.12.15 sqlite-maintenance self-lock bug (missing boot_id), held main agent DB recovery, and ",
+      "stars": 0
+    },
+    {
+      "name": "jatm80/android-phone-api",
+      "url": "https://github.com/jatm80/android-phone-api",
+      "desc": "Inspired by Termux API,  this is a homelab project that can be integrated with a local OpenClaw agent to allow it to talk, take photos and send SMSs within the ",
+      "stars": 0
+    },
+    {
+      "name": "Roscpy/server-mcp",
+      "url": "https://github.com/Roscpy/server-mcp",
+      "desc": "​Un serveur MCP (Model Context Protocol) ultra-léger et sécurisé écrit en Rust, conçu pour l'administration système sur VPS et Termux avec validation humaine.",
+      "stars": 0
+    },
+    {
+      "name": "MdJahidShah/TermiClaw",
+      "url": "https://github.com/MdJahidShah/TermiClaw",
+      "desc": "A lightweight, modular AI agent framework designed to run inside Android environments using Termux.",
+      "stars": 0
+    },
+    {
+      "name": "song-nguyet/ai-lab-cockpit",
+      "url": "https://github.com/song-nguyet/ai-lab-cockpit",
+      "desc": "One Android cockpit to control Hermes Agent, AI-Scientist-v2, Evolver, OpenHands and Ollama/vLLM from your phone.",
+      "stars": 0
+    },
+    {
+      "name": "Victorious93/droidcommand-AI",
+      "url": "https://github.com/Victorious93/droidcommand-AI",
+      "desc": "Android AI agent hub: JVM-tested tool engine, Forge builds, and fleet IPC to Termux/security companions.",
+      "stars": 0
+    },
+    {
+      "name": "ksimonelli/textbridge",
+      "url": "https://github.com/ksimonelli/textbridge",
+      "desc": "Let your AI agent (Claude, Codex, Gemini, Cursor, any MCP client) read and send your Android texts: SMS and RCS via Google Messages",
+      "stars": 0
+    },
+    {
+      "name": "xthintain/agentdroid",
+      "url": "https://github.com/xthintain/agentdroid",
+      "desc": "Android autonomous coding/ops agent: plugin microkernel, embedded Termux/proot shell, multi-session ReAct loop, SSH client + embedded SSHD, Shizuku/Accessibilit",
+      "stars": 0
+    },
+    {
+      "name": "pkbros/TabletJobServer",
+      "url": "https://github.com/pkbros/TabletJobServer",
+      "desc": "Autonomous Telegram job-alert agent on a recycled ARMv7 Android tablet - paced LinkedIn collector, LLM scam filter, reliable delivery",
+      "stars": 0
+    },
+    {
+      "name": "Mr-Brownn/pocketclaw",
+      "url": "https://github.com/Mr-Brownn/pocketclaw",
+      "desc": "Android-native autonomous agent engine for Termux: LLM tool-calling agent with shell/file/memory/skills/MCP tools and a Telegram control panel",
+      "stars": 0
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "generated": "2026-12-25",
+  "query": "android remote desktop web self hosted open source",
+  "count": 2,
+  "items": [
+    {
+      "repo": "pepedd864/open-remote",
+      "stars": 1171,
+      "desc": "OpenRemote · 开源跨平台远程桌面，支持局域网免账号直连和自托管。 | Cross-platform, open-source remote desktop with account-free LAN pairing and self-hosting.",
+      "url": "https://github.com/pepedd864/open-remote",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "madajiann/InDesk",
+      "stars": 0,
+      "desc": "Lightweight, self-hostable remote desktop for Windows, Android and the web. Clients are open source; bring your own server.",
+      "url": "https://github.com/madajiann/InDesk",
+      "updated": "2026-10-23"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "generated": "2026-12-25",
+  "query": "android ai coding assistant open source app",
+  "count": 4,
+  "items": [
+    {
+      "repo": "Papeliz/Papeliz-App",
+      "stars": 189,
+      "desc": "Papeliz is a Free, Open-Source Markdown Editor for your Personal Knowledge Base, with a built-in AI Assistant and Workflow Templates for Cod",
+      "url": "https://github.com/Papeliz/Papeliz-App",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "Cyd3nt/ChatMate",
+      "stars": 4,
+      "desc": "ChatMate is a free, open-source Android app using GPT-4 API for AI-powered programming-focused conversations. Boasting accurate response for",
+      "url": "https://github.com/Cyd3nt/ChatMate",
+      "updated": "2025-10-21"
+    },
+    {
+      "repo": "neelesh1303/JobPilot",
+      "stars": 2,
+      "desc": "Open-source job-search assistant: daily job feed with AI fit scoring, tailored one-page resumes, HR contacts, a phone inbox + Android app, a",
+      "url": "https://github.com/neelesh1303/JobPilot",
+      "updated": "2026-12-12"
+    },
+    {
+      "repo": "silvioviscuso/CodeAtlas",
+      "stars": 0,
+      "desc": "Mobile App Android & iOS AI-powered Code Review Assistant Founder & Open-Source Maintainer.",
+      "url": "https://github.com/silvioviscuso/CodeAtlas",
+      "updated": "2026-02-06"
+    }
+  ]
+}

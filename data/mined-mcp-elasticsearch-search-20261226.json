@@ -1,0 +1,77 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server elasticsearch search",
+  "count": 10,
+  "items": [
+    {
+      "repo": "xerj-org/xerj",
+      "stars": 28007,
+      "desc": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, ",
+      "url": "https://github.com/xerj-org/xerj",
+      "updated": "2026-12-26"
+    },
+    {
+      "repo": "codelibs/fess",
+      "stars": 1167,
+      "desc": "Open-source, self-hosted enterprise & site search server built on OpenSearch. Crawls web / file / DB / cloud sources, 20+ languages, REST API, and AI/RAG & sema",
+      "url": "https://github.com/codelibs/fess",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "awesimon/elasticsearch-mcp",
+      "stars": 24,
+      "desc": "Elasticsearch MCP server with available features including mappings management, search and indexing, and index management etc.",
+      "url": "https://github.com/awesimon/elasticsearch-mcp",
+      "updated": "2026-11-12"
+    },
+    {
+      "repo": "dengmeiluan/esquerystudio",
+      "stars": 14,
+      "desc": "Elasticsearch query workbench for Spring Boot · ES 6.7–9.x · 54-page console, 18-group MCP (server/host/browser/stdio), @Document mapping auto-register + hosted",
+      "url": "https://github.com/dengmeiluan/esquerystudio",
+      "updated": "2026-12-08"
+    },
+    {
+      "repo": "searchcraft-inc/searchcraft-mcp-server",
+      "stars": 9,
+      "desc": "An MCP Server powered by Searchcraft – the developer-first vertical search engine.",
+      "url": "https://github.com/searchcraft-inc/searchcraft-mcp-server",
+      "updated": "2026-07-05"
+    },
+    {
+      "repo": "axel-avb/mcp-1c-help",
+      "stars": 6,
+      "desc": "MCP-сервер поиска по документации 1С:Предприятие 8.3 (синтаксис, язык запросов, конструкции языка) / MCP server for 1C:Enterprise 8.3 docs search (syntax, query",
+      "url": "https://github.com/axel-avb/mcp-1c-help",
+      "updated": "2026-12-07"
+    },
+    {
+      "repo": "axel-avb/mcp-bsl-search",
+      "stars": 4,
+      "desc": "Read-only MCP server for 1C BSL code search: hybrid BM25 + vector kNN retrieval over methods in Elasticsearch, RRF, dedup, rerank — context for code LLMs. | MCP",
+      "url": "https://github.com/axel-avb/mcp-bsl-search",
+      "updated": "2026-11-16"
+    },
+    {
+      "repo": "FindDataTechnology/fd-cn-report",
+      "stars": 4,
+      "desc": "Chinese financial report MCP server — Shenwan industry AI rule system, outline extraction, AI structured extraction, Elasticsearch store + search.",
+      "url": "https://github.com/FindDataTechnology/fd-cn-report",
+      "updated": "2026-12-19"
+    },
+    {
+      "repo": "jedrazb/elastic-semantic-search-mcp-server",
+      "stars": 3,
+      "desc": "MCP server to search up-to-date elasticsearch docs ",
+      "url": "https://github.com/jedrazb/elastic-semantic-search-mcp-server",
+      "updated": "2025-06-08"
+    },
+    {
+      "repo": "mshegolev/kibana-mcp",
+      "stars": 2,
+      "desc": "MCP server for Kibana / Elasticsearch — log search, aggregations, indices, dashboards",
+      "url": "https://github.com/mshegolev/kibana-mcp",
+      "updated": "2026-11-24"
+    }
+  ]
+}

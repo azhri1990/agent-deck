@@ -1,0 +1,77 @@
+{
+  "generated": "2026-12-25",
+  "query": "llm router openai compatible",
+  "count": 10,
+  "items": [
+    {
+      "name": "@ai-sdk/openai-compatible",
+      "version": "3.0.112",
+      "desc": "OpenAI-compatible provider for the AI SDK — connect Ollama, vLLM, LM Studio, and any OpenAI-compatible API to AI SDK's TypeScript primitives",
+      "date": "2026-12-23",
+      "links": "https://www.npmjs.com/package/@ai-sdk/openai-compatible"
+    },
+    {
+      "name": "@mlc-ai/web-llm",
+      "version": "0.2.89",
+      "desc": "Hardware accelerated language model chats on browsers",
+      "date": "2026-11-17",
+      "links": "https://www.npmjs.com/package/@mlc-ai/web-llm"
+    },
+    {
+      "name": "dsh-llm-openai-completions",
+      "version": "0.5.0",
+      "desc": "OpenAI-completions-compatible transport takeover for custom gateways (vLLM / LM Studio / self-hosted proxies): always role:\"system\", enable_",
+      "date": "2026-12-18",
+      "links": "https://www.npmjs.com/package/dsh-llm-openai-completions"
+    },
+    {
+      "name": "@ubinity/node-llm",
+      "version": "2.3.1",
+      "desc": "One calling contract for OpenAI and OpenAI-compatible servers, Anthropic and Gemini -- by API key or by subscription.",
+      "date": "2026-10-26",
+      "links": "https://www.npmjs.com/package/@ubinity/node-llm"
+    },
+    {
+      "name": "@deepseek-ai/dsh-llm-pi-ai",
+      "version": "0.0.1-rc.1",
+      "desc": "pi-ai-backed DeepSeek adapter for the DeepSeek Harness LLM seam (design-verification twin of dsh-llm-deepseek)",
+      "date": "2026-08-10",
+      "links": "https://www.npmjs.com/package/@deepseek-ai/dsh-llm-pi-ai"
+    },
+    {
+      "name": "@opentelemetry/instrumentation-openai",
+      "version": "0.25.0",
+      "desc": "OpenTelemetry instrumentation for the `openai` OpenAI client library",
+      "date": "2026-12-16",
+      "links": "https://www.npmjs.com/package/@opentelemetry/instrumentation-openai"
+    },
+    {
+      "name": "llm-polyglot",
+      "version": "3.0.0",
+      "desc": "A universal LLM client - provides adapters for various LLM providers to adhere to a universal interface - the openai sdk - allows you to use",
+      "date": "2026-07-10",
+      "links": "https://www.npmjs.com/package/llm-polyglot"
+    },
+    {
+      "name": "@opentelemetry/instrumentation-router",
+      "version": "0.71.0",
+      "desc": "OpenTelemetry instrumentation for `router` http middleware router",
+      "date": "2026-12-16",
+      "links": "https://www.npmjs.com/package/@opentelemetry/instrumentation-router"
+    },
+    {
+      "name": "@earendil-works/pi-ai",
+      "version": "1.11.0",
+      "desc": "Unified LLM API with automatic model discovery and provider configuration",
+      "date": "2026-12-21",
+      "links": "https://www.npmjs.com/package/@earendil-works/pi-ai"
+    },
+    {
+      "name": "@veryfront/ext-llm-openai",
+      "version": "0.1.1293",
+      "desc": "Veryfront first-party extension package for ext-llm-openai",
+      "date": "2026-12-23",
+      "links": "https://www.npmjs.com/package/@veryfront/ext-llm-openai"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server database sql",
+  "count": 8,
+  "items": [
+    {
+      "repo": "t8y2/dbx",
+      "stars": 34651,
+      "desc": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI,",
+      "url": "https://github.com/t8y2/dbx",
+      "updated": "2026-12-26"
+    },
+    {
+      "repo": "bytebase/dbhub",
+      "stars": 4196,
+      "desc": "Token conscious database MCP server for Postgres, MySQL, SQL Server, Oracle, MariaDB, SQLite, ClickHouse, DuckDB, MongoDB",
+      "url": "https://github.com/bytebase/dbhub",
+      "updated": "2026-12-26"
+    },
+    {
+      "repo": "runekaagaard/mcp-alchemy",
+      "stars": 422,
+      "desc": "A MCP (model context protocol) server that gives the LLM access to and knowledge about relational databases like SQLite, Postgresql, MySQL & MariaDB, Oracle, an",
+      "url": "https://github.com/runekaagaard/mcp-alchemy",
+      "updated": "2026-12-07"
+    },
+    {
+      "repo": "RichardHan/mssql_mcp_server",
+      "stars": 407,
+      "desc": "A Model Context Protocol (MCP) server for Microsoft SQL Server that enables secure database interactions through a controlled interface. Allows AI assistants to",
+      "url": "https://github.com/RichardHan/mssql_mcp_server",
+      "updated": "2026-12-14"
+    },
+    {
+      "repo": "dbcodeio/public",
+      "stars": 392,
+      "desc": "The database IDE for VS Code, Cursor, and Windsurf. 80+ databases: Postgres, MySQL, SQL Server, MongoDB, Snowflake, and more. AI queries, ER diagrams, SQL noteb",
+      "url": "https://github.com/dbcodeio/public",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "geek-fun/sqlkit",
+      "stars": 220,
+      "desc": "Agentic SQL client & database GUI for 70+ databases — PostgreSQL, MySQL, SQL Server, Oracle, SQLite, DuckDB, ClickHouse, Cassandra, and more. Built-in AI assist",
+      "url": "https://github.com/geek-fun/sqlkit",
+      "updated": "2026-12-17"
+    },
+    {
+      "repo": "faucetdb/faucet",
+      "stars": 187,
+      "desc": "Faucet is an open-source, single-binary server that turns any SQL database into a secure, governed REST API with role-based access control and native MCP suppor",
+      "url": "https://github.com/faucetdb/faucet",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "iolufemi/Express-REST-API-and-MCP-Server-Framework",
+      "stars": 148,
+      "desc": "Express REST API and MCP Server Framework is a comprehensive development framework for building RESTful APIs and MCP servers with Express.js. It provides a comp",
+      "url": "https://github.com/iolufemi/Express-REST-API-and-MCP-Server-Framework",
+      "updated": "2026-12-21"
+    }
+  ]
+}

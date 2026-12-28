@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "deepseek free api openai compatible",
+  "count": 8,
+  "items": [
+    {
+      "repo": "NIyueeE/ds-free-api",
+      "stars": 890,
+      "desc": "DeepSeek网页端API代理，支持OpenAI与Anthropic兼容接口 | OpenAI & Anthropic compatible API proxy for DeepSeek web",
+      "url": "https://github.com/NIyueeE/ds-free-api",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "ClawLabsAI/free-ai-models",
+      "stars": 334,
+      "desc": "Daily-updated list of free AI models (free LLM APIs), ranked by quality with live status. Plus one OpenAI-compatible endpoint that routes to",
+      "url": "https://github.com/ClawLabsAI/free-ai-models",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "Staks-sor/ai-free",
+      "stars": 233,
+      "desc": "Open-source local AI client and coding agent for DeepSeek, Qwen, ChatGPT and EconomyOS with memory, voice, browser tools, OpenAI/Anthropic-c",
+      "url": "https://github.com/Staks-sor/ai-free",
+      "updated": "2026-12-17"
+    },
+    {
+      "repo": "ss062353-prog/on-device-vision-model",
+      "stars": 201,
+      "desc": "On-device Vision Model - a fully offline, free vision pipeline that gives text-only models (e.g. DeepSeek) image understanding and multiling",
+      "url": "https://github.com/ss062353-prog/on-device-vision-model",
+      "updated": "2026-11-06"
+    },
+    {
+      "repo": "sunsky89757/FreeGPTapi",
+      "stars": 160,
+      "desc": "Free trial credits and examples for UnifyLLM — one OpenAI-compatible API for GPT, Claude, Gemini, Grok, DeepSeek, and more.",
+      "url": "https://github.com/sunsky89757/FreeGPTapi",
+      "updated": "2026-12-19"
+    },
+    {
+      "repo": "bigdata2211it-web/opencode-free-proxy",
+      "stars": 134,
+      "desc": "Proxy server for OpenCode free-tier AI models (DeepSeek, MiniMax, Qwen) via Zen API — OpenAI + Anthropic compatible",
+      "url": "https://github.com/bigdata2211it-web/opencode-free-proxy",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "atharvotech/FreeDeepseekAPI-EN",
+      "stars": 131,
+      "desc": "Local OpenAI-compatible API proxy for DeepSeek Web Chat (Global English Version). Connects DeepSeek to Open WebUI, Claude Code, and OpenAI S",
+      "url": "https://github.com/atharvotech/FreeDeepseekAPI-EN",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "Tsuev/opencode-deepseek",
+      "stars": 114,
+      "desc": "A local OpenAI-compatible bridge to the free DeepSeek web chat, which you can plug into opencode as a regular model provider and use as a fu",
+      "url": "https://github.com/Tsuev/opencode-deepseek",
+      "updated": "2026-12-25"
+    }
+  ]
+}

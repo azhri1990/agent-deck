@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "uiautomator automation android python",
+  "count": 8,
+  "items": [
+    {
+      "repo": "KnifeLemon/Droidline",
+      "stars": 598,
+      "desc": "Android automation from code. Test your apps on real phones, script the tasks you repeat, run a shelf of phones, or let an AI agent use one, from Python, Node.j",
+      "url": "https://github.com/KnifeLemon/Droidline",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "hansalemaos/cyandroemu",
+      "stars": 172,
+      "desc": "Android Automation Framework for Python on emulators (BlissOs, BlueStacks, LDPlayer, Memu, Mumu, Android Studio ...) and rooted devices WITHOUT ADB!",
+      "url": "https://github.com/hansalemaos/cyandroemu",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "caiyuxinghai/alien-booster-auto-claim",
+      "stars": 21,
+      "desc": "外星仔加速器「看广告领时长」自动化：Windows ADB Python 引擎 + Shizuku 手机版（双账号/分身）。荣耀 WIN 实测。",
+      "url": "https://github.com/caiyuxinghai/alien-booster-auto-claim",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "ascript-cn/ascript-mcp",
+      "stars": 11,
+      "desc": "MCP server for Android/iOS/Windows automation — control real devices from Claude, Cursor, and   other AI tool",
+      "url": "https://github.com/ascript-cn/ascript-mcp",
+      "updated": "2026-11-20"
+    },
+    {
+      "repo": "ldxm666/android-root-mcp",
+      "stars": 9,
+      "desc": "MCP server that drives a rooted Android phone from OS-reported controls: semantic perception, a resident native input daemon, and probe-and-remember learning. N",
+      "url": "https://github.com/ldxm666/android-root-mcp",
+      "updated": "2026-12-11"
+    },
+    {
+      "repo": "quueli/adb-device-automation",
+      "stars": 3,
+      "desc": "Android device automation over ADB: cached UI-tree parsing, input emulation, multi-device workers, resume",
+      "url": "https://github.com/quueli/adb-device-automation",
+      "updated": "2026-09-22"
+    },
+    {
+      "repo": "hyusband/droid-agent",
+      "stars": 3,
+      "desc": "Give any AI agent hands on a real Android device — zero install on the phone, zero dependencies, built-in MCP server",
+      "url": "https://github.com/hyusband/droid-agent",
+      "updated": "2026-12-07"
+    },
+    {
+      "repo": "muhrifqie/inceptor-ai",
+      "stars": 3,
+      "desc": "🤖 See & drive any Android emulator or phone over ADB — UI inspector, n8n-style automation canvas, app/activity browser, cross-brand emulator manager, and a 20-t",
+      "url": "https://github.com/muhrifqie/inceptor-ai",
+      "updated": "2026-12-23"
+    }
+  ]
+}

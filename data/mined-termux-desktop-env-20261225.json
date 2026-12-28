@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "termux desktop environment setup",
+  "count": 8,
+  "items": [
+    {
+      "repo": "mageedigi/nethunter-kex",
+      "stars": 19,
+      "desc": "Installation:  Install the NetHunter-Store app from: https://store.nethunter.com/  From the Kali NetHunter Store, install Termux, NetHunter-",
+      "url": "https://github.com/mageedigi/nethunter-kex",
+      "updated": "2026-10-03"
+    },
+    {
+      "repo": "abhay-byte/Linux_Setup",
+      "stars": 15,
+      "desc": "This repository provides shell scripts to automate the setup for:      Arch Linux with the Hyprland compositor.     XFCE desktop environment",
+      "url": "https://github.com/abhay-byte/Linux_Setup",
+      "updated": "2026-11-03"
+    },
+    {
+      "repo": "iamfatinilham/termux-proot-desktop",
+      "stars": 4,
+      "desc": "An automated Termux proot-distro desktop environment setup script",
+      "url": "https://github.com/iamfatinilham/termux-proot-desktop",
+      "updated": "2026-12-03"
+    },
+    {
+      "repo": "Blziko/termuxgui",
+      "stars": 4,
+      "desc": "A simple script launcher for Termux:X11 that simplifies your desktop environment setup on Android.",
+      "url": "https://github.com/Blziko/termuxgui",
+      "updated": "2026-07-30"
+    },
+    {
+      "repo": "zalgonoise/tdesktop",
+      "stars": 2,
+      "desc": "Easily setup a desktop environment in Termux, to have a GUI over VNC.",
+      "url": "https://github.com/zalgonoise/tdesktop",
+      "updated": "2022-02-10"
+    },
+    {
+      "repo": "R8952/termux-setup",
+      "stars": 1,
+      "desc": "Termux Setup with XFCE4 Desktop Environment ",
+      "url": "https://github.com/R8952/termux-setup",
+      "updated": "2024-05-18"
+    },
+    {
+      "repo": "rahul-alt/Termux-x11-desktop-environment-setup",
+      "stars": 1,
+      "desc": "Termux-x11 desktop enviornment installation commands",
+      "url": "https://github.com/rahul-alt/Termux-x11-desktop-environment-setup",
+      "updated": "2024-12-04"
+    },
+    {
+      "repo": "Pakistanimoulvi/termux-arch-desktop-setup",
+      "stars": 0,
+      "desc": "Automated Arch Linux ARM XFCE Desktop Environment installation tailored for rootless Termux PRoot environments with startup and stop scripts",
+      "url": "https://github.com/Pakistanimoulvi/termux-arch-desktop-setup",
+      "updated": "2026-06-13"
+    }
+  ]
+}

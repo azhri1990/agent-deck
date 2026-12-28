@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server kubernetes cluster",
+  "count": 8,
+  "items": [
+    {
+      "repo": "skyhook-io/radar",
+      "stars": 4554,
+      "desc": "The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what's broken, why, and what changed. Issues, Topology, event timeline, Helm",
+      "url": "https://github.com/skyhook-io/radar",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "alexei-led/k8s-mcp-server",
+      "stars": 212,
+      "desc": "K8s-mcp-server is a Model Context Protocol (MCP) server that enables AI assistants like Claude to securely execute Kubernetes commands. It provides a bridge bet",
+      "url": "https://github.com/alexei-led/k8s-mcp-server",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "reza-gholizade/k8s-mcp-server",
+      "stars": 191,
+      "desc": "Manage Your Kubernetes Cluster with k8s mcp-server",
+      "url": "https://github.com/reza-gholizade/k8s-mcp-server",
+      "updated": "2026-12-20"
+    },
+    {
+      "repo": "devantler-tech/ksail",
+      "stars": 168,
+      "desc": "All-in-one Kubernetes SDK: create, manage, and operate clusters across distributions (Kind, K3d, Talos, VCluster) with built-in GitOps, secrets, AI assistant, a",
+      "url": "https://github.com/devantler-tech/ksail",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "silenceper/mcp-k8s",
+      "stars": 152,
+      "desc": "A Kubernetes MCP (Model Control Protocol) server that enables interaction with Kubernetes clusters through MCP tools.",
+      "url": "https://github.com/silenceper/mcp-k8s",
+      "updated": "2026-11-25"
+    },
+    {
+      "repo": "weibaohui/kom",
+      "stars": 150,
+      "desc": "kom 是一个用于 Kubernetes 操作的工具，SDK级的kubectl、client-go的使用封装。并且支持作为管理k8s 的 MCP server。 它提供了一系列功能来管理 Kubernetes 资源，包括创建、更新、删除和获取资源，甚至使用SQL查询k8s资源。这个项目支持多种 Kubernetes 资",
+      "url": "https://github.com/weibaohui/kom",
+      "updated": "2026-11-04"
+    },
+    {
+      "repo": "Azure/aks-mcp",
+      "stars": 149,
+      "desc": "A Model Context Protocol (MCP) server that enables AI assistants to interact with AKS clusters. It serves as a bridge between AI tools (like Claude, Cursor, and",
+      "url": "https://github.com/Azure/aks-mcp",
+      "updated": "2026-12-13"
+    },
+    {
+      "repo": "aliang-one/aliangboard",
+      "stars": 116,
+      "desc": "An open-source, AI-native Kubernetes panel — full multi-cluster management via a Vue 3 + Node gateway, with a built-in Agent workbench and MCP server that lets ",
+      "url": "https://github.com/aliang-one/aliangboard",
+      "updated": "2026-12-12"
+    }
+  ]
+}

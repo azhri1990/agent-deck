@@ -1,0 +1,105 @@
+{
+  "mined_at": "2026-12-26",
+  "source": "github-search",
+  "query": "notion mcp server",
+  "items": [
+    {
+      "name": "makenotion/notion-mcp-server",
+      "url": "https://github.com/makenotion/notion-mcp-server",
+      "stars": 4759,
+      "description": "Official Notion MCP Server",
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "name": "suekou/mcp-notion-server",
+      "url": "https://github.com/suekou/mcp-notion-server",
+      "stars": 925,
+      "description": "A Model Context Protocol server for connecting Notion to MCP-compatible clients",
+      "topics": [
+        "mcp",
+        "model-context-protocol",
+        "notion",
+        "notion-api",
+        "npm",
+        "typescript"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "andylow92/file-system-brain-mcp",
+      "url": "https://github.com/andylow92/file-system-brain-mcp",
+      "stars": 192,
+      "description": "Self-improving, AI-native markdown vault you hand to an AI agent. GitHub-style file tree + Notion editing, exposed to Claude/Cursor via a built-in MCP server (24 tools): semantic & hybrid search, RAG,",
+      "topics": [],
+      "license": null
+    },
+    {
+      "name": "awkoy/notion-mcp-server",
+      "url": "https://github.com/awkoy/notion-mcp-server",
+      "stars": 186,
+      "description": "Notion MCP server with token auth: connect Claude Code, Claude Desktop, Cursor, VS Code and Codex to Notion pages, databases, comments and files. 3 tools, 94% less context than the official server, wo",
+      "topics": [
+        "ai-agents",
+        "anthropic",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "claude-desktop",
+        "codex",
+        "cursor"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "fastestdevalive/qotion",
+      "url": "https://github.com/fastestdevalive/qotion",
+      "stars": 169,
+      "description": "Self-hosted, open-source Notion alternative with databases, live co-editing and a built-in MCP server for AI agents",
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "name": "leafen-org/leafen",
+      "url": "https://github.com/leafen-org/leafen",
+      "stars": 144,
+      "description": "Leafen: Notion, Slack and Google Docs, rebuilt as open source — pages and databases, a messenger, a drive with office editors and an app platform on one self-hosted server, with MCP for AI agents.",
+      "topics": [
+        "ai-agents",
+        "app-platform",
+        "collaboration",
+        "file-sharing",
+        "google-docs-alternative",
+        "knowledge-base",
+        "local-first",
+        "mcp-server"
+      ],
+      "license": "AGPL-3.0"
+    },
+    {
+      "name": "ccabanillas/notion-mcp",
+      "url": "https://github.com/ccabanillas/notion-mcp",
+      "stars": 109,
+      "description": "A Model Context Protocol (MCP) server implementation for Notion integration, providing a standardized interface for interacting with Notion's API.",
+      "topics": [],
+      "license": "MIT"
+    },
+    {
+      "name": "Grey-Iris/easy-notion-mcp",
+      "url": "https://github.com/Grey-Iris/easy-notion-mcp",
+      "stars": 57,
+      "description": "Markdown-first Notion MCP server. ~6-7x fewer response tokens vs official Notion MCP. 43 tools.",
+      "topics": [
+        "ai-agents",
+        "claude",
+        "cursor",
+        "llm-tools",
+        "markdown",
+        "mcp",
+        "mcp-server",
+        "notion"
+      ],
+      "license": "MIT"
+    }
+  ]
+}

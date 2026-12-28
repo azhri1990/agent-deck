@@ -1,0 +1,49 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server observability logs metrics tracing",
+  "count": 6,
+  "items": [
+    {
+      "repo": "LogBrewCo/docs",
+      "stars": 7,
+      "desc": "LogBrew documentation for error tracking, logs, metrics, distributed tracing, product analytics, OpenTelemetry, SDKs, CLI, and the hosted MCP server.",
+      "url": "https://github.com/LogBrewCo/docs",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "LogBrewCo/mcp",
+      "stars": 5,
+      "desc": "Hosted LogBrew MCP server (https://logbrew.co/mcp) for any AI coding agent to debug errors, logs, distributed traces, metrics, and product analytics.",
+      "url": "https://github.com/LogBrewCo/mcp",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "LogBrewCo/cli",
+      "stars": 5,
+      "desc": "LogBrew CLI for developers and AI coding agents: install SDKs, query errors, logs, traces, metrics, and analytics, or run a local MCP server.",
+      "url": "https://github.com/LogBrewCo/cli",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "last9/mcp-go-sdk",
+      "stars": 4,
+      "desc": "Production observability for MCP servers. Traces, metrics, and logs — wired up in two lines.",
+      "url": "https://github.com/last9/mcp-go-sdk",
+      "updated": "2026-10-23"
+    },
+    {
+      "repo": "eKuG/nwdb-mcp",
+      "stars": 0,
+      "desc": "MCP server for NightsWatchDB. Inspect OpenTelemetry and LLM agent traces, search logs, query metrics, and run read-only SQL with context-aware digests.",
+      "url": "https://github.com/eKuG/nwdb-mcp",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "telemetry-machine/agent-skills",
+      "stars": 0,
+      "desc": "Telemetry Machine's plugin for Claude Code, Codex and Cursor: connects your coding agent to Telemetry Machine's MCP server, with skills to instrument apps with ",
+      "url": "https://github.com/telemetry-machine/agent-skills",
+      "updated": "2026-11-07"
+    }
+  ]
+}

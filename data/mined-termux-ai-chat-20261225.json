@@ -1,0 +1,48 @@
+{
+  "generated": "2026-12-25",
+  "count": 6,
+  "items": [
+    {
+      "repo": "aether-aiagent/aether",
+      "stars": 67,
+      "desc": "Aether — open-source AI agent for Android (Kotlin, Jetpack Compose). Local LLM chat app with bash, file and MCP tools, subagents, offline Al",
+      "url": "https://github.com/aether-aiagent/aether",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "ZenithrixStudios/OpenGem",
+      "stars": 0,
+      "desc": "Open-source (GPL-3.0) mobile AI & Linux workstation for Android by Zenithrix Studios. Combines Chat, Terminal, Browser, CLI Agents, local Ge",
+      "url": "https://github.com/ZenithrixStudios/OpenGem",
+      "updated": "2026-12-15"
+    },
+    {
+      "repo": "iamd2epak/Pocketbunty",
+      "stars": 0,
+      "desc": "Local AI coding agent for Android. Build apps on your phone by chatting with any AI provider, powered by OpenCode in Termux. No laptop neede",
+      "url": "https://github.com/iamd2epak/Pocketbunty",
+      "updated": "2026-12-08"
+    },
+    {
+      "repo": "nguyenthanhan12062001/chatbot",
+      "stars": 2,
+      "desc": "Android AI chatbot app — Gemini/OpenAI/Anthropic/OpenRouter/Pollinations/Kilo providers, local AI, memory, Shizuku &amp; Termux integrations",
+      "url": "https://github.com/nguyenthanhan12062001/chatbot",
+      "updated": "2026-11-24"
+    },
+    {
+      "repo": "winnifredbalistreri60-prog/murf",
+      "stars": 2,
+      "desc": "MURF — open-source Android app for your own AI agent (Hermes Agent by Nous Research): chat, live agent desktop with control (noVNC), Termux ",
+      "url": "https://github.com/winnifredbalistreri60-prog/murf",
+      "updated": "2026-11-04"
+    },
+    {
+      "repo": "vcfxxhvvv-creator/thawra-alimia-termux-ai",
+      "stars": 1,
+      "desc": "ثورة علمية - تطبيق AI محلي مع Termux + FFmpegKit | Local AI Chat App with Embedded Termux & FFmpeg",
+      "url": "https://github.com/vcfxxhvvv-creator/thawra-alimia-termux-ai",
+      "updated": "2026-10-11"
+    }
+  ]
+}

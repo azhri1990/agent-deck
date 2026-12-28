@@ -1,0 +1,150 @@
+{
+  "mined_at": "2026-12-26",
+  "source": "github-search",
+  "query": "headless browser AI agent CDP MCP",
+  "items": [
+    {
+      "name": "nhrbuilds/flashbrowse",
+      "url": "https://github.com/nhrbuilds/flashbrowse",
+      "stars": 128,
+      "description": "Token-compressed, AXTree-native headless browser controller and MCP server for AI agents. Sub-100ms CDP automation in pure Rust. Zero Python.",
+      "topics": [
+        "ai-agents",
+        "ax-tree",
+        "browser-automation",
+        "browser-controller",
+        "flashbrowser",
+        "headless-browser",
+        "playwright",
+        "puppeteer"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "nodriver-project/Chromaphore-Browser",
+      "url": "https://github.com/nodriver-project/Chromaphore-Browser",
+      "stars": 20,
+      "description": "Chromium build for AI agents and scrapers: Agent-level CDP commands, stable fingerprint identities, free Windows and Linux (headless server) binaries.",
+      "topics": [
+        "ai-agents",
+        "ai-browser",
+        "anti-fingerprinting",
+        "antidetect",
+        "antidetect-browser",
+        "browser-agent",
+        "browser-automation",
+        "browser-fingerprinting"
+      ],
+      "license": "NOASSERTION"
+    },
+    {
+      "name": "incordai/Inbrowse",
+      "url": "https://github.com/incordai/Inbrowse",
+      "stars": 10,
+      "description": "The headless browser for AI agents and web scraping. Lightweight, stealthy, and built in Rust.",
+      "topics": [
+        "ai-agents",
+        "aiagent",
+        "aiagents",
+        "aiassistant",
+        "aibrowser",
+        "browser-agent",
+        "browser-automation",
+        "browser-automation-workflow"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "terry2010/surfbird",
+      "url": "https://github.com/terry2010/surfbird",
+      "stars": 2,
+      "description": "Kitesurf, self-hosted — unofficial Docker distribution of Cloudflare's headless browser engine for AI agents. CDP + token auth + REST actions (screenshot/pdf/markdown) + MCP tools, all in one containe",
+      "topics": [
+        "ai-agents",
+        "browser-automation",
+        "chrome-devtools-protocol",
+        "cloudflare",
+        "docker",
+        "docker-image",
+        "headless-browser",
+        "kitesurf"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "Sanjay-Ranganathan/colabctl",
+      "url": "https://github.com/Sanjay-Ranganathan/colabctl",
+      "stars": 2,
+      "description": "Headless, scriptable control of a live Google Colab VM — a real GPU for your terminal and AI agents. No browser, no clicks. Built on colab-mcp.",
+      "topics": [
+        "ai-agents",
+        "automation",
+        "cdp",
+        "chromium",
+        "cli",
+        "colab",
+        "cuda",
+        "google-colab"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "interwaveforms/rutter",
+      "url": "https://github.com/interwaveforms/rutter",
+      "stars": 1,
+      "description": "Single-binary headless browser orchestration service for AI agents, written in Rust - real Chromium via CDP, a11y-tree snapshots, typed MCP tools, and a local dashboard with human-in-the-loop approval",
+      "topics": [
+        "accessibility-tree",
+        "ai-agents",
+        "browser-automation",
+        "cdp",
+        "chromium",
+        "electron",
+        "headless-browser",
+        "human-in-the-loop"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "terapeutahumberto-maker/nexo-browser",
+      "url": "https://github.com/terapeutahumberto-maker/nexo-browser",
+      "stars": 0,
+      "description": "The headless browser that stops your AI agent from burning tokens. Stealthy 11 MB Rust binary: MCP server, CLI, and CDP for Puppeteer/Playwright. 12x fewer tokens than Playwright MCP.",
+      "topics": [],
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "wasabihu/blog",
+      "url": "https://github.com/wasabihu/blog",
+      "stars": 0,
+      "description": "Wasabi Engineering Notes — Rust MCP, headless browser & CDP runtimes, reproducible benchmarks, and local-first AI agent systems (中文 / EN)",
+      "topics": [],
+      "license": null
+    },
+    {
+      "name": "LightYagami28/flashbrowse",
+      "url": "https://github.com/LightYagami28/flashbrowse",
+      "stars": 0,
+      "description": "Token-compressed, AXTree-native headless browser and MCP server for AI agents. Sub-100ms CDP automation in pure Rust. Zero Python.",
+      "topics": [],
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "ethandong16/chrome-cdp",
+      "url": "https://github.com/ethandong16/chrome-cdp",
+      "stars": 0,
+      "description": "Control a local Chrome browser from the command line or an AI agent with accessibility snapshots and diffs. The CLI and MCP server use only the Python standard library.",
+      "topics": [
+        "agent-tools",
+        "ai-agents",
+        "browser-automation",
+        "cdp",
+        "chrome",
+        "chrome-devtools-protocol",
+        "devtools",
+        "headless"
+      ],
+      "license": "MIT"
+    }
+  ]
+}

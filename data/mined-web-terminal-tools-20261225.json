@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "browser based terminal websocket",
+  "count": 8,
+  "items": [
+    {
+      "repo": "rramatchandran/big-o-performance-java",
+      "stars": 87,
+      "desc": "# big-o-performance A simple html app to demonstrate performance costs of data structures.  - Clone the project - Navigate to the root of th",
+      "url": "https://github.com/rramatchandran/big-o-performance-java",
+      "updated": "2026-12-14"
+    },
+    {
+      "repo": "mei-rune/web-terminal",
+      "stars": 71,
+      "desc": "A terminal in your browser using go.crypto/ssh and websocket. Based on https://github.com/xtermjs/xterm.js",
+      "url": "https://github.com/mei-rune/web-terminal",
+      "updated": "2026-09-24"
+    },
+    {
+      "repo": "sorgloomer/websocket_terminal",
+      "stars": 50,
+      "desc": "Browser based terminal using xterm.js and a python 3 server",
+      "url": "https://github.com/sorgloomer/websocket_terminal",
+      "updated": "2026-10-30"
+    },
+    {
+      "repo": "zpgu/WebTerminal",
+      "stars": 32,
+      "desc": "Browser based terminal emulator access (SSH/Telnet/TN3270) w/ xterm.js, Spring boot Java backend",
+      "url": "https://github.com/zpgu/WebTerminal",
+      "updated": "2026-08-21"
+    },
+    {
+      "repo": "directgate/directgate",
+      "stars": 26,
+      "desc": "Secure browser-based remote access with ultra-low-latency remote desktop over end-to-end encrypted peer-to-peer connections. No VPN, no port",
+      "url": "https://github.com/directgate/directgate",
+      "updated": "2026-11-04"
+    },
+    {
+      "repo": "AkaraChen/browser-terminal",
+      "stars": 24,
+      "desc": "A local browser-based terminal powered by Rust, PTY forwarding, WebSocket, and Xterm.js.",
+      "url": "https://github.com/AkaraChen/browser-terminal",
+      "updated": "2026-05-13"
+    },
+    {
+      "repo": "hypernewbie/phi",
+      "stars": 10,
+      "desc": "Φ phi — a terminal multiplexer and browser-based control center for AI coding assistants (OpenCode, Claude Code, Antigravity, Pi Coder).",
+      "url": "https://github.com/hypernewbie/phi",
+      "updated": "2026-11-20"
+    },
+    {
+      "repo": "bencz/IronTerm",
+      "stars": 8,
+      "desc": "Browser-based TN3270 and TN5250 terminal emulator",
+      "url": "https://github.com/bencz/IronTerm",
+      "updated": "2026-10-21"
+    }
+  ]
+}

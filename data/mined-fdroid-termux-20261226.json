@@ -1,0 +1,67 @@
+{
+  "mined_at": "2026-12-26",
+  "source": "fdroid-search",
+  "query": "termux",
+  "items": [
+    {
+      "name": "Termux:Styling",
+      "package": "com.termux.styling",
+      "summary": "Customize your Termux terminal",
+      "url": "https://f-droid.org/en/packages/com.termux.styling"
+    },
+    {
+      "name": "Termux:Float",
+      "package": "com.termux.window",
+      "summary": "Use Termux in a floating terminal window",
+      "url": "https://f-droid.org/en/packages/com.termux.window"
+    },
+    {
+      "name": "Termux:Widget",
+      "package": "com.termux.widget",
+      "summary": "Launch Termux commands from the homescreen",
+      "url": "https://f-droid.org/en/packages/com.termux.widget"
+    },
+    {
+      "name": "Termux:API",
+      "package": "com.termux.api",
+      "summary": "Access Android functions from Termux",
+      "url": "https://f-droid.org/en/packages/com.termux.api"
+    },
+    {
+      "name": "Termux:Boot",
+      "package": "com.termux.boot",
+      "summary": "Add-on for Termux allowing programs to be run at boot",
+      "url": "https://f-droid.org/en/packages/com.termux.boot"
+    },
+    {
+      "name": "Termux:Tasker",
+      "package": "com.termux.tasker",
+      "summary": "Tasker plug-in to run Termux scripts from Tasker",
+      "url": "https://f-droid.org/en/packages/com.termux.tasker"
+    },
+    {
+      "name": "OkcAgent",
+      "package": "org.ddosolitary.okcagent",
+      "summary": "Make OpenKeychain available in your Termux shell",
+      "url": "https://f-droid.org/en/packages/org.ddosolitary.okcagent"
+    },
+    {
+      "name": "Termux:GUI",
+      "package": "com.termux.gui",
+      "summary": "A plugin for Termux to use the Android GUI from terminal applications.",
+      "url": "https://f-droid.org/en/packages/com.termux.gui"
+    },
+    {
+      "name": "Termux Hub",
+      "package": "com.maazm7d.termuxhub",
+      "summary": "A lightweight Android app that indexes Termux tools from metadata.",
+      "url": "https://f-droid.org/en/packages/com.maazm7d.termuxhub"
+    },
+    {
+      "name": "Termux Vault: Secure Command Launcher",
+      "package": "org.androidlabs.termuxvault",
+      "summary": "Keep sensitive Termux commands encrypted and run them with one tap after unlock.",
+      "url": "https://f-droid.org/en/packages/org.androidlabs.termuxvault"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server ssh remote terminal",
+  "count": 8,
+  "items": [
+    {
+      "repo": "awizemann/scarf",
+      "stars": 951,
+      "desc": "Native macOS and iOS App for the Hermes AI agent — multi-window, multi-server (local + remote over SSH). Chat, dashboard, sessions, memory, cron, MCP, and more.",
+      "url": "https://github.com/awizemann/scarf",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "raychao-oao/pty-mcp",
+      "stars": 21,
+      "desc": "MCP server for interactive terminal sessions — local shells, SSH, serial ports, and   persistent remote sessions",
+      "url": "https://github.com/raychao-oao/pty-mcp",
+      "updated": "2026-12-04"
+    },
+    {
+      "repo": "npcnpc09/RemoteX",
+      "stars": 15,
+      "desc": "AI-native SSH fleet management — PyQt5 GUI + MCP Server + Mobile Web Terminal + AI Chat",
+      "url": "https://github.com/npcnpc09/RemoteX",
+      "updated": "2026-04-13"
+    },
+    {
+      "repo": "TiM00R/remote-terminal",
+      "stars": 8,
+      "desc": "AI-Powered Remote Linux Server Management via MCP - Let Claude execute commands on your servers",
+      "url": "https://github.com/TiM00R/remote-terminal",
+      "updated": "2026-10-22"
+    },
+    {
+      "repo": "windevase/nubis",
+      "stars": 7,
+      "desc": "Windows SSH / RDP / SFTP remote client with cloud server import (AWS, Tencent, GCP, Azure, OCI) and an embedded Claude Code panel",
+      "url": "https://github.com/windevase/nubis",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "DemOnJR/xConsole",
+      "stars": 4,
+      "desc": "All your servers, on one canvas. A Tauri 2 + React 19 desktop app: a zoomable multi-VPS SSH terminal canvas on a pure-Rust stack (russh), with remote SFTP editi",
+      "url": "https://github.com/DemOnJR/xConsole",
+      "updated": "2026-11-27"
+    },
+    {
+      "repo": "ptbsare/terminal-mcp-server",
+      "stars": 3,
+      "desc": "The Terminal MCP Server is a Model Context Protocol (MCP) server designed to facilitate remote and local command execution, with robust SSH capabilities. It all",
+      "url": "https://github.com/ptbsare/terminal-mcp-server",
+      "updated": "2026-06-03"
+    },
+    {
+      "repo": "oaslananka/ssh-mcp-pro",
+      "stars": 3,
+      "desc": "Secure MCP server for SSH automation with guarded remote commands, host allowlists, strict host-key verification, safe remote profiles, and authenticated stdio/",
+      "url": "https://github.com/oaslananka/ssh-mcp-pro",
+      "updated": "2026-12-20"
+    }
+  ]
+}

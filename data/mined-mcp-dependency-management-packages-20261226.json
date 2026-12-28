@@ -1,0 +1,28 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server dependency management packages",
+  "count": 3,
+  "items": [
+    {
+      "repo": "pinkpixel-dev/npm-helper-mcp",
+      "stars": 8,
+      "desc": "A Model Context Protocol (MCP) server providing tools for NPM package management and dependency updates. Helps LLMs like Claude interact with npm packages, sear",
+      "url": "https://github.com/pinkpixel-dev/npm-helper-mcp",
+      "updated": "2026-03-31"
+    },
+    {
+      "repo": "VarunKesarwani/VarunKesarwani",
+      "stars": 2,
+      "desc": "run Gupta  Senior Technical Lead · Enterprise Solution Architect  C# / .NET · Distributed Systems · Azure · Edge & Cloud Platforms · AI Systems  📍 Chennai, Indi",
+      "url": "https://github.com/VarunKesarwani/VarunKesarwani",
+      "updated": "2026-11-23"
+    },
+    {
+      "repo": "bui21x/package-manager-mcp-server",
+      "stars": 0,
+      "desc": "MCP server for package management capabilities, supporting dependency resolution, version management, and package installation across multiple package managers",
+      "url": "https://github.com/bui21x/package-manager-mcp-server",
+      "updated": "2025-05-11"
+    }
+  ]
+}

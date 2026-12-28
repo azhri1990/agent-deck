@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-25",
+  "query": "llm evaluation framework open source",
+  "count": 8,
+  "items": [
+    {
+      "repo": "openai/evals",
+      "stars": 20004,
+      "desc": "Evals is a framework for evaluating LLMs and LLM systems, and an open-source registry of benchmarks.",
+      "url": "https://github.com/openai/evals",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "evidentlyai/evidently",
+      "stars": 8177,
+      "desc": "Evidently is ​​an open-source ML and LLM observability framework. Evaluate, test, and monitor any AI-powered system or data pipeline. From tabular data to Gen A",
+      "url": "https://github.com/evidentlyai/evidently",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "stanford-crfm/helm",
+      "stars": 2996,
+      "desc": "Holistic Evaluation of Language Models (HELM) is an open source Python framework created by the Center for Research on Foundation Models (CRFM) at Stanford for ",
+      "url": "https://github.com/stanford-crfm/helm",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "Scale3-Labs/langtrace",
+      "stars": 1241,
+      "desc": "Langtrace 🔍 is an open-source,  Open Telemetry based end-to-end observability tool for LLM applications, providing real-time tracing, evaluations and metrics fo",
+      "url": "https://github.com/Scale3-Labs/langtrace",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "wxjiao/ParroT",
+      "stars": 177,
+      "desc": "The ParroT framework to enhance and regulate the Translation Abilities during Chat based on open-sourced LLMs (e.g., LLaMA-7b, Bloomz-7b1-mt) and human written ",
+      "url": "https://github.com/wxjiao/ParroT",
+      "updated": "2026-03-17"
+    },
+    {
+      "repo": "vishwanathakuthota/openvals",
+      "stars": 121,
+      "desc": "Open-source AI model evaluation and benchmarking framework for LLMs (OpenAI, Ollama, Claude, Gemini)",
+      "url": "https://github.com/vishwanathakuthota/openvals",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "ebiose-ai/ebiose",
+      "stars": 110,
+      "desc": "The self-evolving AI factory: an open-source framework that builds, evaluates and evolves AI agents for your task. An Inria spin-off.",
+      "url": "https://github.com/ebiose-ai/ebiose",
+      "updated": "2026-12-10"
+    },
+    {
+      "repo": "Maxugoski/bench-eval",
+      "stars": 43,
+      "desc": "BenchEval is a simple-to-use, open-source LLM evaluation framework, for evaluating large-language model systems. It is similar to Pytest but specialized for uni",
+      "url": "https://github.com/Maxugoski/bench-eval",
+      "updated": "2026-12-25"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "self hosted code execution sandbox python",
+  "count": 8,
+  "items": [
+    {
+      "repo": "vstorm-co/pydantic-deepagents",
+      "stars": 1144,
+      "desc": "Open-source, self-hosted Claude Code - a terminal AI assistant and the Python framework behind it. Tool-calling, sandboxed execution, multi-agent teams, skills,",
+      "url": "https://github.com/vstorm-co/pydantic-deepagents",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "abshkbh/arrakis",
+      "stars": 906,
+      "desc": "A fully customizable and self-hosted sandboxing solution for AI agent code execution and computer use. It features out-of-the-box support for backtracking, a si",
+      "url": "https://github.com/abshkbh/arrakis",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "kivo360/OmoiOS",
+      "stars": 81,
+      "desc": "Turn feature specs into merged PRs with a self-supervising swarm of coding agents — parallel execution, isolated sandboxes, DAG dependencies. Open-source, self-",
+      "url": "https://github.com/kivo360/OmoiOS",
+      "updated": "2026-12-10"
+    },
+    {
+      "repo": "lucasdmarshall/Hirara",
+      "stars": 7,
+      "desc": "Self-hosted toolkit of tools for AI agents & LLMs — web search, PDF, OCR, Office, sandboxed code execution. Python SDK + MCP, no API keys.",
+      "url": "https://github.com/lucasdmarshall/Hirara",
+      "updated": "2026-12-04"
+    },
+    {
+      "repo": "phinaldoo/omlorix-code-execution",
+      "stars": 1,
+      "desc": "Self-hosted gateway for running LLM-generated Python and Bash in isolated Docker sandboxes, with PPTX and LaTeX rendering.",
+      "url": "https://github.com/phinaldoo/omlorix-code-execution",
+      "updated": "2026-09-04"
+    },
+    {
+      "repo": "RoyNativ-AI/pyth-on",
+      "stars": 1,
+      "desc": "Self-hosted Python code execution API with Docker sandboxing. Secure, fast, easy to deploy. Perfect for AI agents that need to run code.",
+      "url": "https://github.com/RoyNativ-AI/pyth-on",
+      "updated": "2026-04-04"
+    },
+    {
+      "repo": "bearalise/sandlocker",
+      "stars": 1,
+      "desc": "Secure, self-hosted code-execution sandboxes in Firecracker microVMs — millisecond snapshot-restore starts, kernel-level isolation, deny-by-default networking, ",
+      "url": "https://github.com/bearalise/sandlocker",
+      "updated": "2026-12-07"
+    },
+    {
+      "repo": "Amz34/ai-data-analyst",
+      "stars": 1,
+      "desc": "Ask your data. Get answers. Self-hosted AI data analyst: upload CSV/Excel, get profiling, cleaning, EDA, interactive dashboards and natural-language answers - s",
+      "url": "https://github.com/Amz34/ai-data-analyst",
+      "updated": "2026-11-08"
+    }
+  ]
+}

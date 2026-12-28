@@ -1,0 +1,62 @@
+{
+  "generated": "2026-12-25",
+  "count": 8,
+  "items": [
+    {
+      "repo": "Johorion/magpie-ima-free-copilot",
+      "stars": 1,
+      "desc": "magpie / OpenCode provider plugin for ima.copilot — 免费模型 + 扫码登录（本地增强版）",
+      "url": "https://github.com/Johorion/magpie-ima-free-copilot",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "eucli-projects/eucli-box-provider-plugins",
+      "stars": 0,
+      "desc": "Official native single-binary Go provider plugins for eucli-box (OpenCode Zen Free, WorkBuddy)",
+      "url": "https://github.com/eucli-projects/eucli-box-provider-plugins",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "anton1615/magpie-argonaut",
+      "stars": 0,
+      "desc": "Argonaut (Argo) free quotas and free Scout accounts as a Magpie provider plugin",
+      "url": "https://github.com/anton1615/magpie-argonaut",
+      "updated": "2026-12-18"
+    },
+    {
+      "repo": "scybwdf/magpie-n33",
+      "stars": 0,
+      "desc": "N33 AI (n33.ai) provider plugin for magpie and OpenCode: automatic browser sign-in, free guest sessions, dynamic models, energy usage, multi",
+      "url": "https://github.com/scybwdf/magpie-n33",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "champeil/hollow",
+      "stars": 4,
+      "desc": "Hollow API provider plugin for Magpie: $500 daily free allowance plus extra balance, remote usage, multi-account rotation",
+      "url": "https://github.com/champeil/hollow",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "champeil/megaseek",
+      "stars": 1,
+      "desc": "MegaSeek provider plugin for Magpie: free daily-token DeepSeek V4.1 Flash, locally counted usage, per-account concurrency and reset-aware ro",
+      "url": "https://github.com/champeil/megaseek",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "leoTang1019/omc-free-tier",
+      "stars": 2,
+      "desc": "Multi-provider free-tier AI plugin for CLIProxyAPI and Oh-My-CPA: WorkBuddy, MiniMax Code, Google AI Studio, SenseNova, ModelScope and OpenC",
+      "url": "https://github.com/leoTang1019/omc-free-tier",
+      "updated": "2026-12-19"
+    },
+    {
+      "repo": "pingmike2/freepi-magpie-plugin",
+      "stars": 11,
+      "desc": "FreePI (freepi.ai) provider plugin for magpie / OpenCode — GitHub device sign-in, free daily credits",
+      "url": "https://github.com/pingmike2/freepi-magpie-plugin",
+      "updated": "2026-12-23"
+    }
+  ]
+}

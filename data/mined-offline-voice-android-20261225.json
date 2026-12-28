@@ -1,0 +1,62 @@
+{
+  "generated": "2026-12-25",
+  "count": 8,
+  "items": [
+    {
+      "repo": "codeWithNitish01/OpenUltron",
+      "stars": 3999,
+      "desc": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything ris",
+      "url": "https://github.com/codeWithNitish01/OpenUltron",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "voicute/onnx-wakeword",
+      "stars": 108,
+      "desc": "Open-source, fully offline voice-control engine — train a custom wake word and custom voice commands (KWS) in 10 languages. ONNX/TFLite mode",
+      "url": "https://github.com/voicute/onnx-wakeword",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "judejulius/jarvis",
+      "stars": 74,
+      "desc": "Jarvis is an open-source Android AI voice assistant that controls your apps hands-free using natural language, offline speech recognition, a",
+      "url": "https://github.com/judejulius/jarvis",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "ishangautam7/Talvio",
+      "stars": 66,
+      "desc": "Talk to your computer: dictation into any app, a voice assistant that answers out loud and gets things done, meeting notes, and a phone app ",
+      "url": "https://github.com/ishangautam7/Talvio",
+      "updated": "2026-12-15"
+    },
+    {
+      "repo": "BigWizard94/aria-voice-assistant",
+      "stars": 5,
+      "desc": "Aria — A free, private, and 100% open-source Android voice assistant. Designed to replace Google Assistant, Aria prioritizes user privacy by",
+      "url": "https://github.com/BigWizard94/aria-voice-assistant",
+      "updated": "2026-11-24"
+    },
+    {
+      "repo": "Allasoneteam/Ttranslator",
+      "stars": 3,
+      "desc": "Free, open-source offline translator and language assistant for Windows, Linux, macOS and Android. A local LLM (e.g. Gemma 4 via llama.cpp) ",
+      "url": "https://github.com/Allasoneteam/Ttranslator",
+      "updated": "2026-12-17"
+    },
+    {
+      "repo": "aryany9/Loki",
+      "stars": 2,
+      "desc": "Open-Source Offline-First Voice Assistant for Android",
+      "url": "https://github.com/aryany9/Loki",
+      "updated": "2026-10-07"
+    },
+    {
+      "repo": "felixthosharon/vyrse",
+      "stars": 2,
+      "desc": "VYRSE: a JARVIS-style AI assistant that runs on your own PC. Voice, PC and phone control, a live workspace, Alexa, offline mode. Free and op",
+      "url": "https://github.com/felixthosharon/vyrse",
+      "updated": "2026-12-20"
+    }
+  ]
+}

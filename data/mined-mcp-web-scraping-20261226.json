@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "mcp server web scraping",
+  "count": 8,
+  "items": [
+    {
+      "repo": "firecrawl/firecrawl-mcp-server",
+      "stars": 8139,
+      "desc": "Official Firecrawl MCP server, the context API for AI agents: search, scrape, and interact with the web, plus parse, crawl, map, Agent and Monitor, from any MCP",
+      "url": "https://github.com/firecrawl/firecrawl-mcp-server",
+      "updated": "2026-12-26"
+    },
+    {
+      "repo": "brightdata/brightdata-mcp",
+      "stars": 2815,
+      "desc": "A powerful Model Context Protocol (MCP) server that provides an all-in-one solution for public web access.",
+      "url": "https://github.com/brightdata/brightdata-mcp",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "0xMassi/webclaw",
+      "stars": 2530,
+      "desc": "Fast, local-first web content extraction for LLMs. Scrape, crawl, extract structured data — all from Rust. CLI, REST API, and MCP server.",
+      "url": "https://github.com/0xMassi/webclaw",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "fastcrw/crw",
+      "stars": 1417,
+      "desc": "Fast, lightweight Firecrawl/Tavily alternative in Rust. Web scraper, crawler & search API with MCP server for AI agents. Drop-in Firecrawl-compatible API (/scra",
+      "url": "https://github.com/fastcrw/crw",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "oss-invisible/playwright_mcp",
+      "stars": 571,
+      "desc": "invisible playwright mcp: Playwright MCP server undetected by anti-bots and captchas: AI agent browses the web on anti-detect stealth Firefox, Python, undetecte",
+      "url": "https://github.com/oss-invisible/playwright_mcp",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "mldsveda/PyScrappy",
+      "stars": 268,
+      "desc": "Adaptive Python web scraping toolkit + MCP server for AI agents. Self-healing selectors that survive site changes, TLS-fingerprint stealth to bypass anti-bot fi",
+      "url": "https://github.com/mldsveda/PyScrappy",
+      "updated": "2026-12-21"
+    },
+    {
+      "repo": "tinyfish-io/agentql-mcp",
+      "stars": 185,
+      "desc": "Model Context Protocol server that integrates AgentQL's data extraction capabilities.",
+      "url": "https://github.com/tinyfish-io/agentql-mcp",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "marcopesani/mcp-server-serper",
+      "stars": 172,
+      "desc": "Serper MCP server: Google Search, Maps, Scholar, News, Images, Shopping and web scraping for Claude, Cursor, VS Code and any AI agent. Stateless Streamable HTTP",
+      "url": "https://github.com/marcopesani/mcp-server-serper",
+      "updated": "2026-12-14"
+    }
+  ]
+}

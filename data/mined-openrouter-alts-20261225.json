@@ -1,0 +1,70 @@
+{
+  "generated": "2026-12-25",
+  "query": "openrouter alternative open source self hosted",
+  "count": 9,
+  "items": [
+    {
+      "repo": "swarmclawai/swarmclaw",
+      "stars": 733,
+      "desc": "Open-source self-hosted AI agent runtime and multi-agent framework for autonomous agent swarms. Agent memory, MCP tools, schedules, delegati",
+      "url": "https://github.com/swarmclawai/swarmclaw",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "aspasskiy/GoGogot",
+      "stars": 231,
+      "desc": "Lightweight self-hosted AI agent. Open-source OpenClaw alternative in Go.",
+      "url": "https://github.com/aspasskiy/GoGogot",
+      "updated": "2026-12-14"
+    },
+    {
+      "repo": "gymcoach-app/gymcoach",
+      "stars": 215,
+      "desc": "Self-hosted workout tracker with an AI coach that knows your training. Bring your own LLM (Claude or any OpenRouter model). Strength + cardi",
+      "url": "https://github.com/gymcoach-app/gymcoach",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "hmody1m/covo",
+      "stars": 28,
+      "desc": "Open-source alternative to Claude Duet: a self-hosted autonomous AI agent that runs tasks end to end — tools, approvals, routines, backgroun",
+      "url": "https://github.com/hmody1m/covo",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "FernandoBolzan/ProRouter",
+      "stars": 3,
+      "desc": "Universal LLM Gateway — Open-source, high-performance self-hosted alternative to OpenRouter. Unified OpenAI-compatible API for routing to Op",
+      "url": "https://github.com/FernandoBolzan/ProRouter",
+      "updated": "2026-07-22"
+    },
+    {
+      "repo": "dineshxr/jobtools",
+      "stars": 2,
+      "desc": "Free, open-source AI job-search suite — AI resume builder, ATS checker, cover letters, resignation letters, interview prep, job board & appl",
+      "url": "https://github.com/dineshxr/jobtools",
+      "updated": "2026-11-29"
+    },
+    {
+      "repo": "unsecretised/vibe-backend",
+      "stars": 1,
+      "desc": "An open source self hosted alternative to openrouter with analytics [Part of a a Vibe coding test]",
+      "url": "https://github.com/unsecretised/vibe-backend",
+      "updated": "2026-07-21"
+    },
+    {
+      "repo": "duketopceo/Argus",
+      "stars": 1,
+      "desc": "Open-source vision-model E2E testing harness — record, replay, heal, assert. BYOK OpenRouter, hard budget caps, self-hosted runner, GitHub P",
+      "url": "https://github.com/duketopceo/Argus",
+      "updated": "2026-11-05"
+    },
+    {
+      "repo": "T3-Venture-Labs-Limited/ohmyugc",
+      "stars": 1,
+      "desc": "Free, open-source UGC video ad maker. Product photos and a script in, AI-actor video ads out, with your own Replicate, fal or OpenRouter key",
+      "url": "https://github.com/T3-Venture-Labs-Limited/ohmyugc",
+      "updated": "2026-12-09"
+    }
+  ]
+}

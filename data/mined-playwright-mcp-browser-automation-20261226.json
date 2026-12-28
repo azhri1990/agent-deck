@@ -1,0 +1,63 @@
+{
+  "generated": "2026-12-26",
+  "query": "playwright mcp server browser automation",
+  "count": 8,
+  "items": [
+    {
+      "repo": "oss-invisible/playwright_mcp",
+      "stars": 571,
+      "desc": "invisible playwright mcp: Playwright MCP server undetected by anti-bots and captchas: AI agent browses the web on anti-detect stealth Firefox, Python, undetecte",
+      "url": "https://github.com/oss-invisible/playwright_mcp",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "redf0x1/camofox-browser",
+      "stars": 472,
+      "desc": "Anti-detection browser server for AI agents — REST API wrapping Camoufox engine with OpenClaw plugin support",
+      "url": "https://github.com/redf0x1/camofox-browser",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "VikashLoomba/MCP-Server-Playwright",
+      "stars": 298,
+      "desc": "MCP server for browser automation using Playwright",
+      "url": "https://github.com/VikashLoomba/MCP-Server-Playwright",
+      "updated": "2026-12-17"
+    },
+    {
+      "repo": "banerjee-xin623/playwright-mcp",
+      "stars": 261,
+      "desc": "Playwright MCP; browser automation server for AI agents; exposes Playwright controls via Model Context Protocol for web navigation, form filling and screenshot ",
+      "url": "https://github.com/banerjee-xin623/playwright-mcp",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "DebugBase/glance",
+      "stars": 159,
+      "desc": "AI-powered browser automation MCP server for Claude Code. Navigate, click, screenshot, test — all from your terminal.",
+      "url": "https://github.com/DebugBase/glance",
+      "updated": "2026-12-19"
+    },
+    {
+      "repo": "TMSSS05/google-flow-browser-mcp",
+      "stars": 140,
+      "desc": "MCP server for controlling Google Flow via browser automation (Playwright + CDP)",
+      "url": "https://github.com/TMSSS05/google-flow-browser-mcp",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "Ying-Kai-Liao/jev-browser",
+      "stars": 140,
+      "desc": "Browser automation where an LLM plans and Jev (Typesafe System One) decides. Library, CLI and MCP server.",
+      "url": "https://github.com/Ying-Kai-Liao/jev-browser",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "nhrbuilds/flashbrowse",
+      "stars": 128,
+      "desc": "Token-compressed, AXTree-native headless browser controller and MCP server for AI agents. Sub-100ms CDP automation in pure Rust. Zero Python.",
+      "url": "https://github.com/nhrbuilds/flashbrowse",
+      "updated": "2026-12-25"
+    }
+  ]
+}

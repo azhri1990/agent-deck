@@ -1,0 +1,62 @@
+{
+  "generated": "2026-12-25",
+  "count": 8,
+  "items": [
+    {
+      "repo": "yuga-hashimoto/and-code",
+      "stars": 606,
+      "desc": "Native Android GUI for running AI coding agents locally on-device. No terminal or PC required.",
+      "url": "https://github.com/yuga-hashimoto/and-code",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "DevCoreXOfficial/core-termux",
+      "stars": 546,
+      "desc": "Turn Termux into a complete development workstation with AI coding agents, a modern code editor, databases, automation, and developer tools.",
+      "url": "https://github.com/DevCoreXOfficial/core-termux",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "heikeyangle-code/pi-android",
+      "stars": 56,
+      "desc": "Native Android AI coding agent built on official Pi SDK 1.10 — Dual-System Linux (Ubuntu 24.04 + Native Termux), 120Hz Compose UI, MCP & Vir",
+      "url": "https://github.com/heikeyangle-code/pi-android",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "apvcode/Termux-Dev",
+      "stars": 50,
+      "desc": "Ultra-fast terminal AI coding agent & vibe-coding assistant built for Android (Termux), Windows, macOS & Linux. Features dual Plan/Agent mod",
+      "url": "https://github.com/apvcode/Termux-Dev",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "yhdmgf/AiVerse",
+      "stars": 47,
+      "desc": "AiVerse 是运行在 Android 上的通用 AI Coding Agent，把一套完整的 Linux 开发环境装进手机",
+      "url": "https://github.com/yhdmgf/AiVerse",
+      "updated": "2026-12-21"
+    },
+    {
+      "repo": "deepcode-lab/deepseek-harness-mobile",
+      "stars": 30,
+      "desc": "Android shell for DeepSeek Harness (dsh): embedded Termux runtime snapshot + proot Ubuntu container, WebView UI, SAF directory bridge, layer",
+      "url": "https://github.com/deepcode-lab/deepseek-harness-mobile",
+      "updated": "2026-12-12"
+    },
+    {
+      "repo": "erfan2255/antigravity-on-android",
+      "stars": 27,
+      "desc": "Run Google Antigravity 2.0 (GUI & CLI) natively on Android devices! Features a visual AI coding canvas, autonomous multi-agent orchestration",
+      "url": "https://github.com/erfan2255/antigravity-on-android",
+      "updated": "2026-12-19"
+    },
+    {
+      "repo": "gurudin/anycoding",
+      "stars": 20,
+      "desc": "Remote-control Claude Code, Codex, and other AI coding agents from your phone. Stream your terminal AI session to a native Android app —   n",
+      "url": "https://github.com/gurudin/anycoding",
+      "updated": "2026-12-09"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "generated": "2026-12-25",
+  "count": 8,
+  "items": [
+    {
+      "repo": "mithun50/openclaw-termux",
+      "stars": 1770,
+      "desc": "Run OpenClaw AI Gateway on Android — standalone Flutter app with built-in terminal, web dashboard, and one-tap setup. Also available as a Te",
+      "url": "https://github.com/mithun50/openclaw-termux",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "efxtv/L3MON",
+      "stars": 782,
+      "desc": "L3MON is a web-based Remote Administration Tool ( android-RAT ) for managing Android devices via a secure Node.js dashboard. Supports real-t",
+      "url": "https://github.com/efxtv/L3MON",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "AbuZar-Ansarii/Clawbot",
+      "stars": 301,
+      "desc": "OpenClaw Android Setup Guide Transform any old Android device into a 24/7 AI agent running locally. This guide provides step-by-step instruc",
+      "url": "https://github.com/AbuZar-Ansarii/Clawbot",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "besoeasy/yantr",
+      "stars": 226,
+      "desc": "Stop renting your apps. Self-host 200+ apps in one command from your browser — zero inbound ports, no VPN, no cloud account. Rootless Podman",
+      "url": "https://github.com/besoeasy/yantr",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "opsonusdh/Termux-TUI",
+      "stars": 42,
+      "desc": "A futuristic Jarvis-style terminal dashboard for Termux. Live stats, one-tap installs, file browser, and Termux API shortcuts. No GUI, no ro",
+      "url": "https://github.com/opsonusdh/Termux-TUI",
+      "updated": "2026-12-14"
+    },
+    {
+      "repo": "411A/V2RayDAR",
+      "stars": 35,
+      "desc": "🛸 Cross-platform V2Ray subscription radar: fetch and verify with sing-box, rank by real download speed, upload capability, and latency, then",
+      "url": "https://github.com/411A/V2RayDAR",
+      "updated": "2026-12-01"
+    },
+    {
+      "repo": "Keytaro2/Termux-Desktop-Awesome",
+      "stars": 24,
+      "desc": "A desktop environment for Termux based on AwesomeWM 😎, designed for Android devices across all performance tiers",
+      "url": "https://github.com/Keytaro2/Termux-Desktop-Awesome",
+      "updated": "2026-12-09"
+    },
+    {
+      "repo": "Keytaro2/Termux-Awesome-Rxyhn",
+      "stars": 21,
+      "desc": "This is an rxyhn vertical setup for Termux.",
+      "url": "https://github.com/Keytaro2/Termux-Awesome-Rxyhn",
+      "updated": "2026-12-03"
+    }
+  ]
+}
