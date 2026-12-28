@@ -1004,6 +1004,7 @@ DOCS_ALLOWED = {
     "MINING-POCKETSTRIKE_AI_20261228": "data/mined-pocketstrike_ai-20261228.json",
     "MINING-PROJECT_GENESIS_20261228": "data/mined-project_genesis-20261228.json",
     "MINING-PROJECT_NAS_20261228": "data/mined-project_nas-20261228.json",
+    "MINING-DEEP_SKILLS_AGENTS_CLAUDE_20261228": "data/mined-deep-skills-agents-claude-20261228.json",
 }
 
 
