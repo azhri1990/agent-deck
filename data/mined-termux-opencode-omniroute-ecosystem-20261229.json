@@ -1,7 +1,7 @@
 {
   "generated": "20261229",
-  "query": "termux-mcp opencode-plugin omniroute termux-ai mcp-android free-llm-api opencode-skills awesome-mcp termux-tools free-openai-api ecosystem mine",
-  "count": 374,
+  "query": "termux-mcp opencode-plugin omniroute termux-ai mcp-android free-llm-api opencode-skills awesome-mcp termux-tools free-openai-api ai-coding-agent-termux claude-code-mcp ecosystem mine",
+  "count": 423,
   "items": [
     {
       "repo": "affaan-m/ECC",
@@ -46,10 +46,24 @@
       "updated": "2026-12-29"
     },
     {
+      "repo": "DayuanJiang/next-ai-draw-io",
+      "stars": 37760,
+      "desc": "Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code.",
+      "url": "https://github.com/DayuanJiang/next-ai-draw-io",
+      "updated": "2026-12-29"
+    },
+    {
       "repo": "OthmanAdi/planning-with-files",
       "stars": 28857,
       "desc": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.",
       "url": "https://github.com/OthmanAdi/planning-with-files",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "google-labs-code/stitch-skills",
+      "stars": 19143,
+      "desc": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "url": "https://github.com/google-labs-code/stitch-skills",
       "updated": "2026-12-29"
     },
     {
@@ -65,6 +79,20 @@
       "desc": "List of Permanent Free LLM APIs  (API Keys)",
       "url": "https://github.com/mnfst/awesome-free-llm-apis",
       "updated": "2026-12-29"
+    },
+    {
+      "repo": "tonhowtf/omniget",
+      "stars": 15132,
+      "desc": "The original OmniGet. Free downloader for YouTube, music and the courses you bought (Hotmart, Udemy, Kiwify), and a local MCP server so Claude Code, Codex and Cursor can use your logged-in accounts, built-in browser and files. Open source, for Windows, macOS and Linux.",
+      "url": "https://github.com/tonhowtf/omniget",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "BeehiveInnovations/pal-mcp-server",
+      "stars": 11937,
+      "desc": "The power of Claude Code / GeminiCLI / CodexCLI + [Gemini / OpenAI / OpenRouter / Azure / Grok / Ollama / Custom Model / All Of The Above] working as one.",
+      "url": "https://github.com/BeehiveInnovations/pal-mcp-server",
+      "updated": "2026-12-28"
     },
     {
       "repo": "mobile-next/mobile-mcp",
@@ -95,11 +123,32 @@
       "updated": "2026-12-29"
     },
     {
+      "repo": "homarr-labs/dashboard-icons",
+      "stars": 9354,
+      "desc": "3,400+ curated icons and logos for dashboards and AI agents. SVG, PNG and WEBP on a free CDN, plus an MCP server for Claude Code, Codex, ChatGPT, Cursor, Hermes and OpenClaw.",
+      "url": "https://github.com/homarr-labs/dashboard-icons",
+      "updated": "2026-12-29"
+    },
+    {
       "repo": "Oldcircle/geo-sleuth",
       "stars": 9172,
       "desc": "An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and shows its work. Works with Claude Code, Codex, Cursor, Gemini CLI, OpenCode and GitHub Copilot.",
       "url": "https://github.com/Oldcircle/geo-sleuth",
       "updated": "2026-12-29"
+    },
+    {
+      "repo": "FlorianBruniaux/claude-code-ultimate-guide",
+      "stars": 7802,
+      "desc": "The most comprehensive Claude Code guide: agentic workflows, hooks, skills, MCP servers, quizzes, and production-ready templates. 430K+ lines.",
+      "url": "https://github.com/FlorianBruniaux/claude-code-ultimate-guide",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "massCodeIO/massCode",
+      "stars": 7145,
+      "desc": "Local-first Markdown developer workspace: code snippets, linked notes, HTTP/GraphQL/WS client, Excalidraw drawings, math notebook, dev tools, BYOK/local AI, and a local MCP server for Claude Code & Cursor.",
+      "url": "https://github.com/massCodeIO/massCode",
+      "updated": "2026-12-28"
     },
     {
       "repo": "open-free-llm-api/awesome-freellm-apis",
@@ -130,6 +179,13 @@
       "updated": "2026-12-28"
     },
     {
+      "repo": "Q00/ouroboros",
+      "stars": 6466,
+      "desc": "Agent OS: the agent gets smarter on its own. We just hold the line: Interview-gated, staged evaluation, budgeted evolution loop. MCP server, 14 runtimes: Claude Code, Codex CLI, Gemini CLI, OpenCode, Copilot, Kiro and more.",
+      "url": "https://github.com/Q00/ouroboros",
+      "updated": "2026-12-29"
+    },
+    {
       "repo": "appcypher/awesome-mcp-servers",
       "stars": 5872,
       "desc": "Awesome MCP Servers - A curated list of Model Context Protocol servers",
@@ -148,6 +204,13 @@
       "stars": 5442,
       "desc": "Extract any website's complete design system with one command. DTCG tokens, semantic+primitive+composite, MCP server for Claude Code/Cursor/Windsurf, multi-platform emitters (iOS SwiftUI, Android Compose, Flutter, WordPress), Tailwind v4, Figma variables, shadcn/ui, CSS health audit, WCAG remediatio",
       "url": "https://github.com/Manavarya09/design-extract",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "Minglink/dsh-infinite-gen-5",
+      "stars": 5437,
+      "desc": "无限五代 IG5 — Full-Auto AI Reverse Engineering Workbench & MCP Server for DeepSeek Harness, Claude Code, Antigravity & Codex (Ghidra + x64dbg + Unicorn + Built-in xdec + Auto-Unpacker)",
+      "url": "https://github.com/Minglink/dsh-infinite-gen-5",
       "updated": "2026-12-29"
     },
     {
@@ -179,6 +242,13 @@
       "updated": "2026-12-28"
     },
     {
+      "repo": "samugit83/redamon",
+      "stars": 3994,
+      "desc": "Open-source, self-hosted AI penetration testing framework: maps your attack surface into a graph, autonomously exploits it from a Kali sandbox with human approval gates, and opens PRs that fix what it finds. MCP both ways: plug in any MCP server as a tool, or drive RedAmon from Claude Code or your o",
+      "url": "https://github.com/samugit83/redamon",
+      "updated": "2026-12-29"
+    },
+    {
       "repo": "Armur-Ai/Pentest-Swarm-AI",
       "stars": 3879,
       "desc": "Open-source AI penetration testing tool — a swarm of autonomous AI hackers that exploit your app's vulnerabilities and prove each one with a working PoC. Free, runs locally (Claude, Gemini, OpenAI-compatible, or Ollama). Web apps + REST/GraphQL APIs.",
@@ -200,10 +270,38 @@
       "updated": "2026-12-29"
     },
     {
+      "repo": "PleasePrompto/notebooklm-mcp",
+      "stars": 3453,
+      "desc": "MCP server for NotebookLM - Let your AI agents (Claude Code, Codex) research documentation directly with grounded, citation-backed answers from Gemini. Persistent auth, library management, cross-client sharing. Zero hallucinations, just your knowledge base.",
+      "url": "https://github.com/PleasePrompto/notebooklm-mcp",
+      "updated": "2026-12-28"
+    },
+    {
+      "repo": "aoci-spec/aoci-code",
+      "stars": 3430,
+      "desc": "A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in Go: a governed repository index of code knowledge that gives Claude Code, Codex, Cursor, and opencode long-term context, memory, and code int",
+      "url": "https://github.com/aoci-spec/aoci-code",
+      "updated": "2026-12-29"
+    },
+    {
       "repo": "TermuxHackz/X-osint",
       "stars": 3012,
       "desc": "This is an Open source intelligent framework ie an osint tool which gathers valid information about a phone number, user's email address, perform VIN Osint, and reverse, perform subdomain enumeration, able to find email from a name, and so much more. Best osint tool for Termux and linux",
       "url": "https://github.com/TermuxHackz/X-osint",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "yctimlin/mcp_excalidraw",
+      "stars": 2788,
+      "desc": "MCP server and Claude Code skill for Excalidraw — programmatic canvas toolkit to create, edit, and export diagrams via AI agents with real-time canvas sync.",
+      "url": "https://github.com/yctimlin/mcp_excalidraw",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "ffroliva/gflow-cli",
+      "stars": 2681,
+      "desc": "gflow (gflow-cli) — Google Flow MCP server and CLI: Veo 3.1 and Omni video and Nano Banana images, text-to-video and image-to-video, from Claude Code, Claude Desktop, Cursor, VS Code, Codex or the terminal. Open source (MIT), on PyPI. 中文文档: README.zh-CN.md. Independent project, not affiliated with G",
+      "url": "https://github.com/ffroliva/gflow-cli",
       "updated": "2026-12-29"
     },
     {
@@ -235,6 +333,13 @@
       "updated": "2026-12-28"
     },
     {
+      "repo": "Nexting-ai/nexting",
+      "stars": 2323,
+      "desc": "Not static workflows. Live agent scheduling. Open-source scheduler, MCP server, and skill for Claude Code, Codex, Cursor, Grok & more — route by live quota, guard file scope, cross-review diffs, and approve from your phone.",
+      "url": "https://github.com/Nexting-ai/nexting",
+      "updated": "2026-12-25"
+    },
+    {
       "repo": "MasterDevX/Termux-ADB",
       "stars": 2212,
       "desc": "Install ADB & FastBoot Tools in Termux!",
@@ -246,6 +351,41 @@
       "stars": 2204,
       "desc": "OAuth authentication plugin for personal coding assistance with ChatGPT Plus/Pro subscriptions - uses OpenAI's official authentication method",
       "url": "https://github.com/numman-ali/opencode-openai-codex-auth",
+      "updated": "2026-12-28"
+    },
+    {
+      "repo": "OpenOSINT/OpenOSINT",
+      "stars": 2156,
+      "desc": "Open-source OSINT agent: 21 public-source tools behind natural-language chat, an MCP server and a Claude Code plugin. Passive by default, no keys to start.",
+      "url": "https://github.com/OpenOSINT/OpenOSINT",
+      "updated": "2026-12-28"
+    },
+    {
+      "repo": "cyberagiinc/DevDocs",
+      "stars": 2112,
+      "desc": "Completely free, private, UI based Tech Documentation MCP server. Designed for coders and software developers in mind. Easily integrate into Cursor, Windsurf, Cline, Roo Code, Claude Desktop App",
+      "url": "https://github.com/cyberagiinc/DevDocs",
+      "updated": "2026-12-28"
+    },
+    {
+      "repo": "vshulcz/deja-vu",
+      "stars": 2049,
+      "desc": "Zero-cloud local memory for Claude Code, Codex, Cursor, OpenCode, Gemini CLI (+50 more). Indexes session logs on disk, local MCP server, sub-ms search.",
+      "url": "https://github.com/vshulcz/deja-vu",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "composio-community/awesome-claude-plugins",
+      "stars": 2040,
+      "desc": "A curated list of Plugins that let you extend Claude Code with custom commands, agents, hooks, and MCP servers through the plugin system.",
+      "url": "https://github.com/composio-community/awesome-claude-plugins",
+      "updated": "2026-12-28"
+    },
+    {
+      "repo": "matlab/matlab-mcp-server",
+      "stars": 2021,
+      "desc": "Run MATLAB® using AI applications with the official MATLAB MCP Server from MathWorks®. This MCP server for MATLAB supports a wide range of coding agents like Claude Code® and Visual Studio® Code.",
+      "url": "https://github.com/matlab/matlab-mcp-server",
       "updated": "2026-12-28"
     },
     {
@@ -284,6 +424,27 @@
       "updated": "2026-12-27"
     },
     {
+      "repo": "timescale/pg-aiguide",
+      "stars": 1900,
+      "desc": "MCP server and Claude plugin for Postgres skills and documentation. Helps AI coding tools generate better PostgreSQL code.",
+      "url": "https://github.com/timescale/pg-aiguide",
+      "updated": "2026-12-28"
+    },
+    {
+      "repo": "awdr74100/figwright",
+      "stars": 1853,
+      "desc": "Free, two-way Figma MCP server. Turn designs into framework-aware code, and push code back to the canvas. Works with Claude Code, Cursor, Codex, and any MCP client.",
+      "url": "https://github.com/awdr74100/figwright",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "HaD0Yun/CozyClay",
+      "stars": 1814,
+      "desc": "The 3D environment made for coding agents. A Three.js editor with a built-in MCP server: tell Claude Code or Codex a scene, adjust it by hand, export the film. CozyClay Desktop (Mac app) is a separate product: questions on Discord.",
+      "url": "https://github.com/HaD0Yun/CozyClay",
+      "updated": "2026-12-29"
+    },
+    {
       "repo": "AnonHackerr/toolss",
       "stars": 1797,
       "desc": "Automatic hacking tools installer for Android [ONLY FOR TERMUX]",
@@ -305,6 +466,13 @@
       "updated": "2026-12-29"
     },
     {
+      "repo": "dansugc/reverse-engineer-marketing",
+      "stars": 1736,
+      "desc": "Paste a link, get the whole marketing machine behind it: paid ads, organic social, SEO, Reddit, founders, funnel — evidence-cited. CLI, MCP server and a local web app that uses your Claude Code or Codex plan.",
+      "url": "https://github.com/dansugc/reverse-engineer-marketing",
+      "updated": "2026-12-29"
+    },
+    {
       "repo": "noob-hackers/grabcam",
       "stars": 1706,
       "desc": "A tool to hack camera from termux for video tutorial visit youtube.com/noobhackers",
@@ -316,6 +484,13 @@
       "stars": 1701,
       "desc": "Supermemory plugin for OpenCode",
       "url": "https://github.com/supermemoryai/opencode-supermemory",
+      "updated": "2026-12-28"
+    },
+    {
+      "repo": "waybarrios/vllm-mlx",
+      "stars": 1693,
+      "desc": "High-performance OpenAI and Anthropic compatible LLM inference server for Apple Silicon. Native MLX, continuous batching, multimodal models, MCP tool calling, and Claude Code support.",
+      "url": "https://github.com/waybarrios/vllm-mlx",
       "updated": "2026-12-28"
     },
     {
@@ -331,6 +506,20 @@
       "desc": "92 free LLM API providers & 570+ free models — free AI API keys with rate limits & no-card options, verified daily. Gemini, Groq, NVIDIA NIM, OpenRouter, DeepSeek, Qwen… + Free-LLM Router: one OpenAI/Anthropic endpoint with failover for Claude Code, Codex, Cursor. JSON feed + Agent Skill.",
       "url": "https://github.com/nejib1/Free-LLM",
       "updated": "2026-12-29"
+    },
+    {
+      "repo": "wilwaldon/Claude-Code-Frontend-Design-Toolkit",
+      "stars": 1493,
+      "desc": "Everything I've found that actually makes Claude Code output better-looking frontends. Skills, plugins, MCP servers, CLAUDE.md tricks",
+      "url": "https://github.com/wilwaldon/Claude-Code-Frontend-Design-Toolkit",
+      "updated": "2026-12-28"
+    },
+    {
+      "repo": "H-mmer/pentest-agents",
+      "stars": 1473,
+      "desc": "Bug bounty agent framework for Claude Code, Codex, Gemini, Cursor, Windsurf, Copilot, and OpenClaw — 48 agents, 26 commands, 19 CLI tools, 2 MCP servers, autonomous hunt loops, exploit chain builder.",
+      "url": "https://github.com/H-mmer/pentest-agents",
+      "updated": "2026-12-28"
     },
     {
       "repo": "griffinmartin/opencode-claude-auth",
@@ -2006,6 +2195,13 @@
       "updated": "2026-12-28"
     },
     {
+      "repo": "Anon4You/Laudacode",
+      "stars": 13,
+      "desc": "Tiny, fast AI coding agent built for Termux on Android — a single ~7 MB Rust binary, no Node.js and no OpenSSL. Also runs on Linux and macOS.",
+      "url": "https://github.com/Anon4You/Laudacode",
+      "updated": "2026-12-26"
+    },
+    {
       "repo": "oscar-haha/omniroute-pi-extension",
       "stars": 13,
       "desc": "",
@@ -2032,6 +2228,20 @@
       "desc": "Never stop coding. Free AI gateway: one endpoint, 231+ providers (50+ free), connect Claude Code, Codex, Cursor, Cline & Copilot to FREE Claude/GPT/Gemini. RTK+Caveman stacked compression saves 15-95% tokens, smart auto-fallback, MCP/A2A, multimodal APIs, Desktop/PWA.",
       "url": "https://github.com/NFTHiKe/OmniRoute",
       "updated": "2026-12-23"
+    },
+    {
+      "repo": "Yerensoncasares/termux-dev-station",
+      "stars": 12,
+      "desc": "🚀 100% Native Android Dev Station in Termux (No PRoot). Accelerated XFCE4 via VirGL + Vulkan (Mali/Adreno), Godot 4 native Android export, Code-OSS, local AI with Shell-Agent & Ollama, offline docs with Kiwix & Node-RED.",
+      "url": "https://github.com/Yerensoncasares/termux-dev-station",
+      "updated": "2026-12-01"
+    },
+    {
+      "repo": "hongdp/termux-agent-kit",
+      "stars": 11,
+      "desc": "Run AI coding agents (Claude Code, Antigravity CLI) natively in Termux on Android and let them operate the phone over local adb. No root, no proot.",
+      "url": "https://github.com/hongdp/termux-agent-kit",
+      "updated": "2026-11-30"
     },
     {
       "repo": "illlyy/Sillage",
@@ -2095,6 +2305,13 @@
       "desc": "Open-source Claude Code / Cowork-style desktop coding agent with OmniRoute baked in — free AI models, zero setup.",
       "url": "https://github.com/VedSoni-dev/omniwork",
       "updated": "2026-11-13"
+    },
+    {
+      "repo": "Alex72-py/termux-elite",
+      "stars": 8,
+      "desc": "Playbooks that teach AI coding agents to fix Termux and Android failures: pip and npm native builds, proot, signal 9 kills, storage, SSH, git. Works with Claude Code, Codex, Gemini CLI, Cursor, OpenCode.",
+      "url": "https://github.com/Alex72-py/termux-elite",
+      "updated": "2026-12-25"
     },
     {
       "repo": "artzy/OmniRoute",
@@ -2237,11 +2454,32 @@
       "updated": "2026-12-05"
     },
     {
+      "repo": "Kaiser0733/rivet",
+      "stars": 6,
+      "desc": "Rivet — Android-native AI coding agent. Code with AI on your phone or tablet: read, edit, and run projects. No laptop, no Termux needed. Bring your own model — OpenAI, Anthropic, Gemini, OpenRouter.",
+      "url": "https://github.com/Kaiser0733/rivet",
+      "updated": "2026-12-20"
+    },
+    {
+      "repo": "parkjangwon/dream-code",
+      "stars": 6,
+      "desc": "Termux-first AI Coding Agent. Even while you sleep, your dreams keep building.",
+      "url": "https://github.com/parkjangwon/dream-code",
+      "updated": "2026-11-11"
+    },
+    {
       "repo": "PhoenixHairpin/chroot-mcp-safe",
       "stars": 6,
       "desc": "Android Termux chroot management script",
       "url": "https://github.com/PhoenixHairpin/chroot-mcp-safe",
       "updated": "2026-11-02"
+    },
+    {
+      "repo": "superman-enamy/opencode-termux-installer",
+      "stars": 6,
+      "desc": "One-line install OpenCode AI coding agent on Android Termux",
+      "url": "https://github.com/superman-enamy/opencode-termux-installer",
+      "updated": "2026-12-24"
     },
     {
       "repo": "techtonic2025/Claude-Code_OmniRoute-Usb",
@@ -2391,6 +2629,13 @@
       "updated": "2026-12-05"
     },
     {
+      "repo": "anoscranel/Android-Native-Termux-Agents",
+      "stars": 4,
+      "desc": "Run 18 AI coding-harness CLIs natively on Android Termux — no proot. One-command installers, device-verified.",
+      "url": "https://github.com/anoscranel/Android-Native-Termux-Agents",
+      "updated": "2026-12-23"
+    },
+    {
       "repo": "cafeagrocostos-dev/npm-install--g-omniroute-omniroute",
       "stars": 4,
       "desc": "",
@@ -2431,6 +2676,13 @@
       "desc": "One-command launcher for OmniRoute + Claude Code on Termux/Android",
       "url": "https://github.com/jsvenegas88/OmniRouteTermuntu",
       "updated": "2026-10-12"
+    },
+    {
+      "repo": "kumarjayaranga/agent-pepa-mobile",
+      "stars": 4,
+      "desc": "AI agent that lives in your Android phone and makes it smarter: sees the screen, taps, types and talks. No root. Termux + Shizuku + Claude Code, with a Code Lyoko style control room.",
+      "url": "https://github.com/kumarjayaranga/agent-pepa-mobile",
+      "updated": "2026-12-18"
     },
     {
       "repo": "nguyenngohuythinh/OpenClaw-OmniRoute-Bridge",
@@ -2503,6 +2755,13 @@
       "updated": "2026-12-19"
     },
     {
+      "repo": "alpha-1-design/Nexus",
+      "stars": 3,
+      "desc": "Nexus is a self-hosted, autonomous AI coding agent designed as an AI Operating System for power users. Built for Termux and Linux, it provides a high-fidelity, sci-fi inspired CLI experience with real-time multi-agent orchestration",
+      "url": "https://github.com/alpha-1-design/Nexus",
+      "updated": "2026-08-26"
+    },
+    {
       "repo": "belacorc/termux-mcp-bridge",
       "stars": 3,
       "desc": "Give your AI assistant hands on your Android phone: a zero-dependency MCP server for Termux with auto-tunnel, watchdog and ntfy link discovery.",
@@ -2515,6 +2774,13 @@
       "desc": "手机远程控制 Windows — 让 Termux Hermes 通过 MCP 协议操控 Windows 的 CLI/GUI/浏览器/键鼠/USB/注册表，92 工具，全离线",
       "url": "https://github.com/Chaiyuhao/win-commander",
       "updated": "2026-10-29"
+    },
+    {
+      "repo": "iamzulx/kimchi-termux",
+      "stars": 3,
+      "desc": "Kimchi Coding Agent rebuilt for Termux/Android — autonomous AI coding agent, no Bun binary needed, runs on Node.js ESM",
+      "url": "https://github.com/iamzulx/kimchi-termux",
+      "updated": "2026-10-07"
     },
     {
       "repo": "KrypticKode007/Golden-Agent",
@@ -2536,6 +2802,41 @@
       "desc": "",
       "url": "https://github.com/nelvinzfx/termux-mcp-shell",
       "updated": "2026-08-18"
+    },
+    {
+      "repo": "osamabinlikhon/sheikh-cli-os",
+      "stars": 3,
+      "desc": "🧠 Privacy-first AI coding assistant for Termux - A local AI coding agent that runs entirely on your Android device",
+      "url": "https://github.com/osamabinlikhon/sheikh-cli-os",
+      "updated": "2026-08-17"
+    },
+    {
+      "repo": "raine-x/CodeForge",
+      "stars": 3,
+      "desc": "CodeForge — 基于 Termux 的轻量 Web AI Agent IDE，可以在安卓手机上提供 AI 编程、文件管理和终端，无需安装本地编辑器。  CodeForge— A lightweight Web AI Agent IDE for Android phone. Code with AI, manage files, and run terminals from your phone browser. No local IDE needed.",
+      "url": "https://github.com/raine-x/CodeForge",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "rikych-hue/claude-code-android",
+      "stars": 3,
+      "desc": "Run Claude Code on Android as a 24/7 AI agent server. No VPS needed — Ubuntu + Termux + ARM64. Bonus: DeepSeek API support.",
+      "url": "https://github.com/rikych-hue/claude-code-android",
+      "updated": "2026-10-02"
+    },
+    {
+      "repo": "senpai-101/Ghost-Coder",
+      "stars": 3,
+      "desc": "Generative Heuristic Orchestration Shell Terminal A free, provider-agnostic Claude Code clone built for Termux. 21 AI providers. Auto-failover. Full agentic loop. Zero cost.",
+      "url": "https://github.com/senpai-101/Ghost-Coder",
+      "updated": "2026-06-08"
+    },
+    {
+      "repo": "xnylh502/AndroidAssistant",
+      "stars": 3,
+      "desc": "On-device AI coding agent for Android: chat with an LLM that reads/edits files, runs real Termux shell commands, and manages a coding environment. Kotlin + Jetpack Compose. Bring your own API key.",
+      "url": "https://github.com/xnylh502/AndroidAssistant",
+      "updated": "2026-11-10"
     },
     {
       "repo": "AAzzAAzzAAzzAA/tavo-any-mcp",
@@ -2587,6 +2888,20 @@
       "updated": "2026-11-05"
     },
     {
+      "repo": "iroennys-admin/termux-ai-agent",
+      "stars": 2,
+      "desc": "🤖 AI Coding Agent for Termux - Multi-provider (NVIDIA, OpenRouter, Grok, Mistral) with Cuba proxy support",
+      "url": "https://github.com/iroennys-admin/termux-ai-agent",
+      "updated": "2026-09-01"
+    },
+    {
+      "repo": "langitpro163-jpg/skycode-termux-ai-agent",
+      "stars": 2,
+      "desc": "Sky Code - AI Agent for Termux Live Streaming & Coding Automation",
+      "url": "https://github.com/langitpro163-jpg/skycode-termux-ai-agent",
+      "updated": "2026-05-17"
+    },
+    {
       "repo": "LexGridnev/adb-manager-mcp",
       "stars": 2,
       "desc": "📱 Autonomous Wireless ADB & Model Context Protocol (MCP) Server for Android Termux (QuickJS 3MB RAM + Python) with No-Root Phantom Process Killer Unlocker",
@@ -2599,6 +2914,27 @@
       "desc": "",
       "url": "https://github.com/linhanhan227/termux-mcp",
       "updated": "2026-06-02"
+    },
+    {
+      "repo": "Monggosu/si-babu",
+      "stars": 2,
+      "desc": "AI Agent modular untuk Termux & Linux — chat, browsing, code generation, multi-agent crew, long-term memory. Built with Node.js | Modular AI Agent for Termux & Linux with multi-provider support.",
+      "url": "https://github.com/Monggosu/si-babu",
+      "updated": "2026-06-20"
+    },
+    {
+      "repo": "radenz06/denzyxai",
+      "stars": 2,
+      "desc": "denzyx AI — AI agent coding TUI untuk Termux + webdenz owner panel",
+      "url": "https://github.com/radenz06/denzyxai",
+      "updated": "2026-10-15"
+    },
+    {
+      "repo": "samperez10/bastion",
+      "stars": 2,
+      "desc": "A persistent command center for AI coding agents in Termux.",
+      "url": "https://github.com/samperez10/bastion",
+      "updated": "2026-10-04"
     },
     {
       "repo": "SoundsguyZA/android-mcp-server",
@@ -2620,6 +2956,13 @@
       "desc": "Termux AI Agent — DeepSeek V4 Flash + termux-mcp. One command to control your Android phone via AI.",
       "url": "https://github.com/tundefund0-gif/termux-ai-agent",
       "updated": "2026-11-04"
+    },
+    {
+      "repo": "w8bdcr-official/W8BDCR-Hermes-Own",
+      "stars": 2,
+      "desc": "Hermes AI agent installer for Termux - own W8BDCR code",
+      "url": "https://github.com/w8bdcr-official/W8BDCR-Hermes-Own",
+      "updated": "2026-12-08"
     }
   ]
 }
