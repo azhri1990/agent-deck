@@ -1,7 +1,7 @@
 {
   "generated": "20261229",
-  "query": "termux-mcp opencode-plugin omniroute termux-ai mcp-android free-llm-api opencode-skills awesome-mcp termux-tools free-openai-api ai-coding-agent-termux claude-code-mcp termux-automation awesome-ai-free opencode-agent-skills llm-gateway mcp-tools-collection termux-pkg-ai mcp-free ollama-termux ai-assistant-android ecosystem mine",
-  "count": 653,
+  "query": "termux-mcp opencode-plugin omniroute termux-ai mcp-android free-llm-api opencode-skills awesome-mcp termux-tools free-openai-api ai-coding-agent-termux claude-code-mcp termux-automation awesome-ai-free opencode-agent-skills llm-gateway mcp-tools-collection termux-pkg-ai mcp-free ollama-termux ai-assistant-android local-llm-android agent-termux ecosystem mine",
+  "count": 696,
   "items": [
     {
       "repo": "affaan-m/ECC",
@@ -466,6 +466,13 @@
       "updated": "2026-12-25"
     },
     {
+      "repo": "skalesapp/skales",
+      "stars": 2261,
+      "desc": "Personal AI agent harness for macOS, Windows, Linux, Android & iOS. New: Skales Scout, lasting AI agents that keep working on your desk, each optionally in its own virtual machine. Chat, coding (Skales Code), Flow, automations, computer use, browser, voice, MCP, local LLMs (Ollama). BYOK, 26 provide",
+      "url": "https://github.com/skalesapp/skales",
+      "updated": "2026-12-28"
+    },
+    {
       "repo": "MasterDevX/Termux-ADB",
       "stars": 2212,
       "desc": "Install ADB & FastBoot Tools in Termux!",
@@ -697,6 +704,13 @@
       "updated": "2026-12-28"
     },
     {
+      "repo": "JMAN730/opendroid",
+      "stars": 1387,
+      "desc": "Your Open Autonomous Android Agent — A production-ready, self-planning AI assistant powered by local/remote LLMs and accessibility-driven screen automation.",
+      "url": "https://github.com/JMAN730/opendroid",
+      "updated": "2026-12-29"
+    },
+    {
       "repo": "TargetZero1/paperbat",
       "stars": 1382,
       "desc": "Free, offline PDF editor built in pure Rust. 6.3 MB desktop app (Tauri + Leptos WASM), 36-command CLI, and 23-tool sandboxed MCP server.",
@@ -921,6 +935,13 @@
       "updated": "2026-12-26"
     },
     {
+      "repo": "memex-lab/memex",
+      "stars": 895,
+      "desc": "Open-source, local-first AI journal app for iOS and Android. Capture text, photos, and voice — AI agents organize them into timeline cards and insights. Your data stays on your device. Bring your own LLM (OpenAI, Claude, Gemini, Ollama, and more).",
+      "url": "https://github.com/memex-lab/memex",
+      "updated": "2026-12-29"
+    },
+    {
       "repo": "NIyueeE/ds-free-api",
       "stars": 892,
       "desc": "DeepSeek网页端API代理，支持OpenAI与Anthropic兼容接口 | OpenAI & Anthropic compatible API proxy for DeepSeek web",
@@ -940,6 +961,13 @@
       "desc": "OpenCode plugin for desktop notifications and sounds on permission, completion, and error events.",
       "url": "https://github.com/mohak34/opencode-notifier",
       "updated": "2026-12-28"
+    },
+    {
+      "repo": "Pangu-Immortal/MagicWX",
+      "stars": 873,
+      "desc": "Android 17 local LLM prototype with Jetpack Compose and ONNX Runtime for offline AI inference experiments.",
+      "url": "https://github.com/Pangu-Immortal/MagicWX",
+      "updated": "2026-12-26"
     },
     {
       "repo": "TechnicalMujeeb/Termux-Lazyscript",
@@ -1075,6 +1103,13 @@
       "updated": "2026-12-27"
     },
     {
+      "repo": "instavm/clickclickclick",
+      "stars": 720,
+      "desc": "Autonomous Android and computer use using any LLM (local or remote)",
+      "url": "https://github.com/instavm/clickclickclick",
+      "updated": "2026-12-25"
+    },
+    {
       "repo": "genomoncology/biomcp",
       "stars": 712,
       "desc": "Free biomedical MCP server and command line tool. Search PubMed, ClinicalTrials.gov, ClinVar, openFDA and more from Claude, ChatGPT or any AI agent.",
@@ -1115,6 +1150,13 @@
       "desc": "Facebook BruteForce [ By Tor ] Tool For Termux.",
       "url": "https://github.com/th3unkn0n/facebash-termux",
       "updated": "2026-12-25"
+    },
+    {
+      "repo": "NightMean/OlliteRT",
+      "stars": 693,
+      "desc": "Turn your Android phone into an OpenAI-compatible LLM inference server - Fully local, private and Open Source",
+      "url": "https://github.com/NightMean/OlliteRT",
+      "updated": "2026-12-28"
     },
     {
       "repo": "barry-ran/QuickDesk",
@@ -1271,6 +1313,13 @@
       "updated": "2026-12-28"
     },
     {
+      "repo": "dineshsoudagar/local-llms-on-android",
+      "stars": 554,
+      "desc": "Run local LLMs (Gemma 4, Qwen, Llama) on Android: offline private chat, photo and PDF Q&A, offline translator, on-device image generation. LiteRT, ONNX Runtime, GGUF.",
+      "url": "https://github.com/dineshsoudagar/local-llms-on-android",
+      "updated": "2026-12-29"
+    },
+    {
       "repo": "DevCoreXOfficial/core-termux",
       "stars": 547,
       "desc": "Turn Termux into a complete development workstation with AI coding agents, a modern code editor, databases, automation, and developer tools.",
@@ -1290,6 +1339,13 @@
       "desc": "Cloud iOS simulators, Android emulators, browsers and Macs for coding agents: CLI, hosted MCP server and agent skills",
       "url": "https://github.com/RevylAI/revyl-cli",
       "updated": "2026-12-24"
+    },
+    {
+      "repo": "oriveo/oriveo",
+      "stars": 523,
+      "desc": "Open-source, bring-your-own-key (BYOK) multi-model AI chat client for iOS, Android and the web. One LLM client for OpenAI, Anthropic, Google Gemini, OpenRouter, DeepSeek and ten more providers, plus any OpenAI-, Anthropic- or Gemini-compatible endpoint — Ollama, LM Studio, llama.cpp, vLLM. Local-fir",
+      "url": "https://github.com/oriveo/oriveo",
+      "updated": "2026-12-25"
     },
     {
       "repo": "different-ai/opencode-scheduler",
@@ -1324,6 +1380,13 @@
       "stars": 505,
       "desc": "搜集免费的LLM（大语言模型）API（GPT、Claude、BingCopilot、Llama、Gemini）",
       "url": "https://github.com/kkkunny/free-llm-collect",
+      "updated": "2026-12-26"
+    },
+    {
+      "repo": "Desert-Ant-Labs/desert-ant-core",
+      "stars": 493,
+      "desc": "On-device AI SDKs for Apple, Android, Linux, Windows, and the web. Specialized models and local LLMs that run offline in Swift, Kotlin, and JavaScript on Ant Kernels, Core ML, WebGPU, and WebAssembly.",
+      "url": "https://github.com/Desert-Ant-Labs/desert-ant-core",
       "updated": "2026-12-26"
     },
     {
@@ -2349,6 +2412,13 @@
       "updated": "2026-12-08"
     },
     {
+      "repo": "fypklanfanqie/local-llm-with-character-setting-Arknights",
+      "stars": 109,
+      "desc": "一款运行在安卓设备上的 LLM 对话助手应用。你可以自行下载并管理模型，自由定制角色人设，并随时在本地推理（部分机型支持 GPU/NPU 加速）与云端模型之间切换。同时内置 TTS 语音合成功能，让对话更加鲜活。 An Android LLM chat assistant that lets you download and manage your own models. Customize character personas, and switch seamlessly between on-device inference (with GPU/NPU acceleration on su",
+      "url": "https://github.com/fypklanfanqie/local-llm-with-character-setting-Arknights",
+      "updated": "2026-12-12"
+    },
+    {
       "repo": "wuyhong715/rikkahub-agent-pure",
       "stars": 104,
       "desc": "RikkaHub Agent · Pure — an Android AI agent that survives long runs. Independent hardening pass on the rikkahub on-device agent: usage ledger & budgets, on-demand tools, expert sub-agents, cold memory, chained workflows. Kotlin/Compose, Shizuku/Termux/MCP. QQ group 1030362371.",
@@ -2496,6 +2566,13 @@
       "updated": "2026-12-14"
     },
     {
+      "repo": "yazinsai/localgpt",
+      "stars": 69,
+      "desc": "Chat with your own LLM on iOS and Android. Run Ollama, llama.cpp, LM Studio or vLLM on your computer and connect by QR code or server URL.",
+      "url": "https://github.com/yazinsai/localgpt",
+      "updated": "2026-12-28"
+    },
+    {
       "repo": "MaestroAI-Company/opera",
       "stars": 66,
       "desc": "Open-source private AI assistant for Android, Windows, macOS and Linux. Runs on your own hardware with on-device models, Google AI Core or Ollama. No server, no tracking.",
@@ -2566,6 +2643,13 @@
       "updated": "2026-12-28"
     },
     {
+      "repo": "YashBhadange2006/TinyAI",
+      "stars": 57,
+      "desc": "On-device AI assistant for Android built with Kotlin, featuring local LLM inference, offline AI capabilities, and edge AI experimentation.",
+      "url": "https://github.com/YashBhadange2006/TinyAI",
+      "updated": "2026-12-28"
+    },
+    {
       "repo": "sendaifun/awesome-solana-mcp-servers",
       "stars": 56,
       "desc": "",
@@ -2615,6 +2699,27 @@
       "updated": "2026-11-09"
     },
     {
+      "repo": "sebytzr16/OnDevice-LLM",
+      "stars": 51,
+      "desc": "Private, offline AI for Android and Windows: run local LLMs (Gemma 4, Qwen, Ternary Bonsai, any GGUF) with llama.cpp on CUDA or Vulkan, create images and videos on your own GPU, talk hands-free with on-device voice, run parallel agents, cite web research, pair phone and PC, serve an OpenAI-compatibl",
+      "url": "https://github.com/sebytzr16/OnDevice-LLM",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "AAAelina/rikkahub-agent-ProMax",
+      "stars": 50,
+      "desc": "RikkaHub Agent  Promax - on-device Android LLM agent (local fork/upload)",
+      "url": "https://github.com/AAAelina/rikkahub-agent-ProMax",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "zmxhot/InstantCaption",
+      "stars": 50,
+      "desc": "Free offline AI translator for Android: low-latency speech translation, live captions and floating subtitles powered by local LLMs. 免费离线 AI 同声传译 · 本地大模型 · 低延迟字幕。NPU integration in source; public APK uses CPU models.",
+      "url": "https://github.com/zmxhot/InstantCaption",
+      "updated": "2026-12-28"
+    },
+    {
       "repo": "clawpai/mi-paiai",
       "stars": 48,
       "desc": "Open-source multi-speaker AI gateway for Xiaomi XiaoAI speakers (any OpenAI-compatible LLM, Web UI, voice model switching, multi-arch Docker) | 开源小爱音箱多设备大模型网关",
@@ -2643,6 +2748,13 @@
       "updated": "2026-12-01"
     },
     {
+      "repo": "AprileNunzio/Nuxiva",
+      "stars": 42,
+      "desc": "Self-hosted, local-first, Jarvis-inspired AI assistant for home & work on Linux. Offline voice, computer vision, Ollama local LLMs, autonomous multi-agent workflows, Home Assistant automation, MCP server, 3D studio & zero-trust sandbox — built with a 93-crate Rust core, Python/FastAPI, React & Andro",
+      "url": "https://github.com/AprileNunzio/Nuxiva",
+      "updated": "2026-12-28"
+    },
+    {
       "repo": "HIDORAKAI002/ai-workspace-archive",
       "stars": 42,
       "desc": "A massive, self-updating local archive of AI tools — 11,000+ agent skills, 240+ MCP servers, 2,200+ IDE rules (Cursor/Cline), and 30+ system prompt collections. One repo to rule them all.",
@@ -2655,6 +2767,13 @@
       "desc": "OmniRoute extension for Pi Coding Agent, OMP, and Prime Agent with model sync and OpenAI-compatible routing.",
       "url": "https://github.com/md-riaz/omniroute-agent-extension",
       "updated": "2026-12-28"
+    },
+    {
+      "repo": "NickMonrad/kernel-ai-assistant",
+      "stars": 40,
+      "desc": "Jandal AI — Local-first Android AI assistant with on-device LLM inference, semantic memory, and extensible skill framework",
+      "url": "https://github.com/NickMonrad/kernel-ai-assistant",
+      "updated": "2026-12-23"
     },
     {
       "repo": "toolprint/awesome-mcp-personas",
@@ -2671,6 +2790,13 @@
       "updated": "2026-12-27"
     },
     {
+      "repo": "Cyclenerd/android-llm-server",
+      "stars": 37,
+      "desc": "🔥 Local LLM Server for Android (Google Gemma 4, LiteRT, OpenAI API)",
+      "url": "https://github.com/Cyclenerd/android-llm-server",
+      "updated": "2026-12-13"
+    },
+    {
       "repo": "Thanksgiver233/dsh-mobile",
       "stars": 37,
       "desc": "DeepSeek Harness Mobile 是 DeepSeek Harness 的 Android 原生应用，将原本仅支持 PC 浏览器的 AI Agent 框架完整迁移至移动端。采用 Kotlin + Jetpack Compose 开发，内置 Node.js ARM64 二进制和 dsh CLI，实现零依赖安装——下载 APK 即可运行，无需 Root、Termux 或额外环境配置。应用覆盖网页端全部核心功能：多会话管理、流式对话、插件市场、模型设置等，并针对竖屏触控体验深度优化。技术上采用 MVVM 架构、Dagger Hilt 依赖注入、Room 本地数据库，后台 Foregro",
@@ -2678,11 +2804,25 @@
       "updated": "2026-12-28"
     },
     {
+      "repo": "NosytLabs/openclaw-droid",
+      "stars": 36,
+      "desc": "🤖 OpenClaw AI Gateway for Android. Run local LLMs on your mobile device with optimized inference and voice integration.",
+      "url": "https://github.com/NosytLabs/openclaw-droid",
+      "updated": "2026-11-19"
+    },
+    {
       "repo": "ashfordeOU/grasp",
       "stars": 35,
       "desc": "GRASP — Code architecture visualizer + 150-tool MCP server. Dependency graphs, security scanning, multimodal knowledge graph, ORM tracking, git change impact, graph schema v3. Works with GitHub, GitLab & local dirs. 35 languages. Zero data collection.",
       "url": "https://github.com/ashfordeOU/grasp",
       "updated": "2026-12-11"
+    },
+    {
+      "repo": "UnlikeOtherAI/AppReveal",
+      "stars": 35,
+      "desc": "Debug-only in-app MCP server for iOS/macOS/Android/Flutter/ReactNative. Gives LLM agents Playwright-like control over native apps — UI, state, navigation, and diagnostics over the local network.",
+      "url": "https://github.com/UnlikeOtherAI/AppReveal",
+      "updated": "2026-12-01"
     },
     {
       "repo": "danielrosehill/Awesome-AI-Evaluations-Tools",
@@ -2706,6 +2846,13 @@
       "updated": "2026-12-29"
     },
     {
+      "repo": "120L021602/AnyVolunteer",
+      "stars": 33,
+      "desc": "An Android application that provides a secure AI assistant with automatic privacy protection. Features include multi-model LLM support, intelligent face detection and obfuscation, local data desensitization, and comprehensive user management. Built with OpenCV for computer vision and SQLite for loca",
+      "url": "https://github.com/120L021602/AnyVolunteer",
+      "updated": "2025-10-04"
+    },
+    {
       "repo": "AIwithhassan/free-claude-code-omniroute-cheatsheet",
       "stars": 32,
       "desc": "Run Claude Code for $0 with OmniRoute and free models, then give it real-world skills with SenseNova Skills: deep research, data analysis and infographics. Setup, config and all prompts from the video.",
@@ -2727,11 +2874,25 @@
       "updated": "2026-12-28"
     },
     {
+      "repo": "NativoML/AAOSP",
+      "stars": 30,
+      "desc": "[Archived] AAOSP, predecessor to JibarOS. Early experiment in OS-level on-device AI (MCP + local LLM on Android 15). See JibarOS for the active project.",
+      "url": "https://github.com/NativoML/AAOSP",
+      "updated": "2026-12-27"
+    },
+    {
       "repo": "opsonusdh/Termux-AI",
       "stars": 30,
       "desc": "Agentic AI in Termux using various api key. A non-prebuilt harness that you can break into. Customize your harness as you want. Endless possibilities.",
       "url": "https://github.com/opsonusdh/Termux-AI",
       "updated": "2026-12-19"
+    },
+    {
+      "repo": "knooob/pocket-llm-server-android",
+      "stars": 29,
+      "desc": "Turn your Android phone into an offline OpenAI-compatible local server. Expose on-device LLMs (like Gemma) to your local network via a HTTP API.",
+      "url": "https://github.com/knooob/pocket-llm-server-android",
+      "updated": "2026-11-26"
     },
     {
       "repo": "arjunprabhulal/adk-advanced",
@@ -2790,6 +2951,13 @@
       "updated": "2026-12-06"
     },
     {
+      "repo": "ionic-team/capacitor-local-llm",
+      "stars": 26,
+      "desc": "A Capacitor plugin for running on-device LLMs, with support for text generation, image generation, and session management on iOS and Android.",
+      "url": "https://github.com/ionic-team/capacitor-local-llm",
+      "updated": "2026-11-20"
+    },
+    {
       "repo": "salviz/termux-browser-pilot",
       "stars": 26,
       "desc": "Termux Browser Pilot — Firefox/Chromium automation for Android/Termux with CDP, MCP server, and accessibility-first design.",
@@ -2839,11 +3007,25 @@
       "updated": "2026-12-24"
     },
     {
+      "repo": "Helldez/JarvisQ",
+      "stars": 24,
+      "desc": "Private on-device voice assistant — STT, LLM, TTS fully local. Android + desktop from one core, built on Tether QVAC SDK.",
+      "url": "https://github.com/Helldez/JarvisQ",
+      "updated": "2026-12-05"
+    },
+    {
       "repo": "Kilo-Org/kilo-dev-mcp-server",
       "stars": 24,
       "desc": "A collection of MCP tools used to speed up local development for Kilo Code",
       "url": "https://github.com/Kilo-Org/kilo-dev-mcp-server",
       "updated": "2026-09-18"
+    },
+    {
+      "repo": "tk85457/LocalMind",
+      "stars": 24,
+      "desc": "Run powerful AI models entirely on your Android device. 100% offline, private, no API keys. Built with Kotlin, Jetpack Compose, Material 3, and llama.cpp. Download GGUF models from Hugging Face. On-device LLM inference for Android.",
+      "url": "https://github.com/tk85457/LocalMind",
+      "updated": "2026-12-28"
     },
     {
       "repo": "htekdev/phone-mcp-server",
@@ -2874,11 +3056,25 @@
       "updated": "2026-12-29"
     },
     {
+      "repo": "Aban3049/DeepSeekR1",
+      "stars": 22,
+      "desc": "Kotlin Multiplatform project for Android, iOS, and Desktop demonstrating local AI chat with DeepSeek R1 (LLaMA). Run on-device LLMs seamlessly across platforms. 🚀",
+      "url": "https://github.com/Aban3049/DeepSeekR1",
+      "updated": "2026-11-03"
+    },
+    {
       "repo": "aehrc/mcp-fhir-tools",
       "stars": 21,
       "desc": "A collection of tools for working with FHIR data, designed to be used with Large Language Models via the Model Context Protocol.",
       "url": "https://github.com/aehrc/mcp-fhir-tools",
       "updated": "2026-10-16"
+    },
+    {
+      "repo": "PrinceBad/Local-LLM-AI",
+      "stars": 21,
+      "desc": "A premium, high-performance offline Android application for running Large Language Models (LLMs) entirely on-device, powered by Google AI Edge LiteRT and Jetpack Compose.",
+      "url": "https://github.com/PrinceBad/Local-LLM-AI",
+      "updated": "2026-12-16"
     },
     {
       "repo": "Resolutefemi/Renance-devtools-web",
@@ -3840,6 +4036,13 @@
       "updated": "2026-12-14"
     },
     {
+      "repo": "chaursia/OpenMobile",
+      "stars": 4,
+      "desc": "Openclaw For Mobile. Python-based autonomous agent framework for Termux (Android).",
+      "url": "https://github.com/chaursia/OpenMobile",
+      "updated": "2026-03-28"
+    },
+    {
       "repo": "devararishivian/opencode-omniroute",
       "stars": 4,
       "desc": "Fast, clean OpenCode V2 plugin for OmniRoute: chat-only filtering, smart effort-tier folding, accurate pricing, and REST web tools.",
@@ -3894,6 +4097,13 @@
       "desc": "Guía paso a paso en español para instalar, configurar y optimizar OpenCode junto a OmniRoute: compresión de tokens con Caveman/RTK, configuración visual de proveedores gratuitos y de pago, combos con fallback y memoria de código.",
       "url": "https://github.com/PabloZJ/guia-opencode-omniroute",
       "updated": "2026-11-05"
+    },
+    {
+      "repo": "pentrestion/redmythos-claw",
+      "stars": 4,
+      "desc": "The ultimate autonomous AI agent framework for Termux, powered by Google Gemini. Features a high-autonomy reasoning loop and dynamic tool loading.",
+      "url": "https://github.com/pentrestion/redmythos-claw",
+      "updated": "2026-10-21"
     },
     {
       "repo": "Red-exe-Engineer/MCPE-Termux-Proxy",
@@ -4006,6 +4216,13 @@
       "desc": "Kimchi Coding Agent rebuilt for Termux/Android — autonomous AI coding agent, no Bun binary needed, runs on Node.js ESM",
       "url": "https://github.com/iamzulx/kimchi-termux",
       "updated": "2026-10-07"
+    },
+    {
+      "repo": "JDAWosx/termux-native-agent",
+      "stars": 3,
+      "desc": "Termux-Native-Agent (TNA): A lightweight, modular AI agent framework for Android",
+      "url": "https://github.com/JDAWosx/termux-native-agent",
+      "updated": "2026-10-21"
     },
     {
       "repo": "KintCark/Comfyui-Android-Install-Termux-Simplified",
@@ -4141,6 +4358,13 @@
       "updated": "2026-05-25"
     },
     {
+      "repo": "ck9405051-bot/Termux-Jarvis-AI",
+      "stars": 2,
+      "desc": "Elite AI Agent Framework for Termux with Advanced Lock/Unlock Architecture.",
+      "url": "https://github.com/ck9405051-bot/Termux-Jarvis-AI",
+      "updated": "2026-11-26"
+    },
+    {
       "repo": "codyandersan/TermuxAgent",
       "stars": 2,
       "desc": "An ambitious coding and phone automation assistant for Android. Supercharged with Shizuku and Termux.",
@@ -4239,6 +4463,13 @@
       "updated": "2026-08-25"
     },
     {
+      "repo": "timecounselorrouter/blackeye-for-windows-cmd",
+      "stars": 2,
+      "desc": "Blackeye is a credential harvesting framework used in phishing attacks. It operates by generating spoofed login pages to capture user input—including credentials, IP addresses, and User-Agent data—and saving them locally. While originally developed for Linux and Android (via Termux), this version ha",
+      "url": "https://github.com/timecounselorrouter/blackeye-for-windows-cmd",
+      "updated": "2026-10-30"
+    },
+    {
       "repo": "trident-ai-dev/phone-control-mcp",
       "stars": 2,
       "desc": "Accessibility-first Android phone control via MCP, with a Termux runtime, Trident companion, and configurable vision providers. Termux runtime, Trident companion, and configurable vision providers.",
@@ -4288,11 +4519,25 @@
       "updated": "2026-12-28"
     },
     {
+      "repo": "Ankit-Sahu-AI/Kaiser-AI-Termux-v1",
+      "stars": 1,
+      "desc": "A modular, zero-crash autonomous AI agent framework built for Android Termux with multi-provider fallback and persistent memory.",
+      "url": "https://github.com/Ankit-Sahu-AI/Kaiser-AI-Termux-v1",
+      "updated": "2026-12-19"
+    },
+    {
       "repo": "emoair/qwen-code-termux-air",
       "stars": 1,
       "desc": "Qwen Code for Termux on Android arm64. Offline npm packages, native PTY, optional session import and local upgrades. 基于 QwenLM/qwen-code，接续 DioNanos 的 Termux 移植工作。",
       "url": "https://github.com/emoair/qwen-code-termux-air",
       "updated": "2026-12-16"
+    },
+    {
+      "repo": "Juanshep1/GAMBA",
+      "stars": 1,
+      "desc": "Lightweight mobile-first multi-agent framework. Runs on Android (Termux), iOS, and desktop.",
+      "url": "https://github.com/Juanshep1/GAMBA",
+      "updated": "2026-11-15"
     },
     {
       "repo": "Kangditandin/termux-mcp",
@@ -4309,11 +4554,32 @@
       "updated": "2026-10-07"
     },
     {
+      "repo": "RengokuSensei/advanced-analysis",
+      "stars": 1,
+      "desc": "Environment-aware, domain-compiling multi-agent reasoning framework for Linux, Windows, Android (Termux), Web, and Cloud.",
+      "url": "https://github.com/RengokuSensei/advanced-analysis",
+      "updated": "2026-12-27"
+    },
+    {
+      "repo": "shayan1388alt/SHAYANour",
+      "stars": 1,
+      "desc": "SHAYANuor - Autonomous Digital Agent Framework. Born in Termux. Made by Shayan.",
+      "url": "https://github.com/shayan1388alt/SHAYANour",
+      "updated": "2026-05-03"
+    },
+    {
       "repo": "SRSS-26/awesome-free-ai-tools",
       "stars": 1,
       "desc": "Curated, link-checked list of free and low-cost AI tols, Claude skills, MCP servers and free AI APIs - wth notes on availability in Bangladesh.",
       "url": "https://github.com/SRSS-26/awesome-free-ai-tools",
       "updated": "2026-12-07"
+    },
+    {
+      "repo": "uno-km/amv-aichain",
+      "stars": 1,
+      "desc": "Sovereign Zero-Dependency AI Chaining & Multimodal Autonomous Agent Framework for Android Termux, Edge & Node.js",
+      "url": "https://github.com/uno-km/amv-aichain",
+      "updated": "2026-11-23"
     },
     {
       "repo": "111111qq11qqq/kimi-termux-installer",
@@ -4449,6 +4715,27 @@
       "updated": "2026-12-26"
     },
     {
+      "repo": "leonfesjuk/Avocado_cli",
+      "stars": 0,
+      "desc": "A zero-bloat, highly portable LLM agent framework with custom expert support, optimized to run seamlessly on low-resource environments including Android (Termux).",
+      "url": "https://github.com/leonfesjuk/Avocado_cli",
+      "updated": "2026-11-10"
+    },
+    {
+      "repo": "MBanucu/termux-setup-framework",
+      "stars": 0,
+      "desc": "Shared Android setup flow for Termux agents (opencode, Freebuff)",
+      "url": "https://github.com/MBanucu/termux-setup-framework",
+      "updated": "2026-12-01"
+    },
+    {
+      "repo": "MdJahidShah/TermiClaw",
+      "stars": 0,
+      "desc": "A lightweight, modular AI agent framework designed to run inside Android environments using Termux.",
+      "url": "https://github.com/MdJahidShah/TermiClaw",
+      "updated": "2026-04-12"
+    },
+    {
       "repo": "mhsupto7860/awesome-free-ai-tools",
       "stars": 0,
       "desc": "A curated directory of useful AI tools, free tiers, and open-source alternatives—organized by use case and maintained with community review.",
@@ -4568,11 +4855,25 @@
       "updated": "2026-08-19"
     },
     {
+      "repo": "utopiagovedu-ui/MC-Termux-Agent",
+      "stars": 0,
+      "desc": "A Minecraft Bedrock × Termux AI Agent Framework",
+      "url": "https://github.com/utopiagovedu-ui/MC-Termux-Agent",
+      "updated": "2026-07-11"
+    },
+    {
       "repo": "xyvara/awesome-free-ai-tools",
       "stars": 0,
       "desc": "A curated index of high-quality free AI tools for video, voice, image, automation and productivity, maintained by Xyvara Labs.",
       "url": "https://github.com/xyvara/awesome-free-ai-tools",
       "updated": "2026-12-27"
+    },
+    {
+      "repo": "zeroday31337x/zdxSwarmAgents",
+      "stars": 0,
+      "desc": "Multi Agent Framework for Termux and Android. Launches ollama server for you and then dispatched up to 3 agents at a time all using the same model that you load in ollama. if jobs are sent at the same time the queue just cycles agents jobs one at a time.",
+      "url": "https://github.com/zeroday31337x/zdxSwarmAgents",
+      "updated": "2026-09-18"
     }
   ]
 }
