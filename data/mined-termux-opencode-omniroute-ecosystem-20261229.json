@@ -1,7 +1,7 @@
 {
   "generated": "20261229",
-  "query": "termux-mcp opencode-plugin omniroute termux-ai mcp-android free-llm-api opencode-skills awesome-mcp termux-tools free-openai-api ai-coding-agent-termux claude-code-mcp termux-automation awesome-ai-free ecosystem mine",
-  "count": 477,
+  "query": "termux-mcp opencode-plugin omniroute termux-ai mcp-android free-llm-api opencode-skills awesome-mcp termux-tools free-openai-api ai-coding-agent-termux claude-code-mcp termux-automation awesome-ai-free opencode-agent-skills ecosystem mine",
+  "count": 486,
   "items": [
     {
       "repo": "affaan-m/ECC",
@@ -1145,6 +1145,13 @@
       "updated": "2026-12-13"
     },
     {
+      "repo": "samsantosb/ship-it",
+      "stars": 364,
+      "desc": "ship-it - an idea-to-merged-PR delivery pipeline for any coding agent (Claude Code, Kiro, opencode, Codex, Gemini CLI, Cursor...): 7 skills, 6 shared contracts.",
+      "url": "https://github.com/samsantosb/ship-it",
+      "updated": "2026-12-29"
+    },
+    {
       "repo": "mvalentsev/awesome-free-ai-coding",
       "stars": 354,
       "desc": "📡 Legal free LLM APIs & coding agents — self-updating, probe-verified twice a week. Free tiers, no-card trials, free models.",
@@ -1166,6 +1173,20 @@
       "updated": "2026-12-29"
     },
     {
+      "repo": "drost-ai/tinker-ai-skill",
+      "stars": 342,
+      "desc": "Agent Skill for fine-tuning an agentic model on your own Claude Code sessions with Tinker. Works in Claude Code, Codex and OpenCode.",
+      "url": "https://github.com/drost-ai/tinker-ai-skill",
+      "updated": "2026-12-27"
+    },
+    {
+      "repo": "0xS4N4TG/papercut-explainer",
+      "stars": 339,
+      "desc": "Short vertical cut-paper explainer reels, made by your coding agent. Nine Agent Skills plus a Remotion library. Works with Claude Code, OpenCode, Codex, Gemini CLI, Cursor, Copilot and more.",
+      "url": "https://github.com/0xS4N4TG/papercut-explainer",
+      "updated": "2026-12-29"
+    },
+    {
       "repo": "varun29ankuS/shodh-memory",
       "stars": 339,
       "desc": "Local, LLM-free memory for AI agents. A single offline Rust binary — deterministic and auditable — that learns from use, forgets the irrelevant, and strengthens what matters. No cloud, no API keys.",
@@ -1178,6 +1199,20 @@
       "desc": "Droidance: 将你的普通安卓手机变成 AI 手机。 Autonomous on-device Android AI agent powered by pure vision. Runs 100% natively on a background virtual display—no root, no PC, no Accessibility Service, and no Termux/Linux sandbox needed. Just pair once via Wireless Debugging, add your API key, and go.",
       "url": "https://github.com/ybblab/Droidance",
       "updated": "2026-12-29"
+    },
+    {
+      "repo": "omagents/omagents",
+      "stars": 330,
+      "desc": "Agent toolkit for OpenCode, Codex, Pi, and DeepSeek Harness: 34 skills, MCP, durable background subagents",
+      "url": "https://github.com/omagents/omagents",
+      "updated": "2026-12-27"
+    },
+    {
+      "repo": "nurettincoban/ai-prd-workflow",
+      "stars": 323,
+      "desc": "RFC-driven development for AI coding agents: idea or existing codebase → verified PRD → features → rules → sequenced RFCs → reviewed code. Agent Skills for Claude Code, Codex, Copilot, Cursor, Gemini CLI, OpenCode, Devin.",
+      "url": "https://github.com/nurettincoban/ai-prd-workflow",
+      "updated": "2026-12-28"
     },
     {
       "repo": "AbuZar-Ansarii/Hermes-Agent-On-Android",
@@ -1194,11 +1229,25 @@
       "updated": "2026-12-28"
     },
     {
+      "repo": "EL4CTEO/roblox-skills",
+      "stars": 316,
+      "desc": "23 Agent Skills that keep AI-written Roblox code current, secure and correct. Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Copilot and more.",
+      "url": "https://github.com/EL4CTEO/roblox-skills",
+      "updated": "2026-12-29"
+    },
+    {
       "repo": "zenobi-us/opencode-skillful",
       "stars": 314,
       "desc": "OpenCode Skills Plugin - Allow your opencode agents to lazy load prompts on demand.",
       "url": "https://github.com/zenobi-us/opencode-skillful",
       "updated": "2026-12-04"
+    },
+    {
+      "repo": "Meet-Miyani/compose-skill",
+      "stars": 313,
+      "desc": "Compose Skill (Compose Kit): agent skills for Jetpack Compose & Compose Multiplatform. Makes Claude Code, Codex, Cursor, Copilot, Gemini CLI and OpenCode write better Compose: MVI, Koin, Navigation 3, Ktor, Room. Tested blind on 5 models in 120 agentic runs.",
+      "url": "https://github.com/Meet-Miyani/compose-skill",
+      "updated": "2026-12-29"
     },
     {
       "repo": "Hotakus/opencode-visual-cache",
@@ -1213,6 +1262,13 @@
       "desc": "Android workstation with native multi-window desktops, X11/Wayland, Termux and MCP automation. Run Linux with Shroot without root or Shizuku, including systemd, Docker and Podman. Package a distribution as an independent Android app (Linux Capsule). Android 14+; managed Desktop 15+.",
       "url": "https://github.com/mekhontsev/magicdesk",
       "updated": "2026-12-29"
+    },
+    {
+      "repo": "zrt-ai-lab/opencode-skills",
+      "stars": 307,
+      "desc": "OpenCode/Claude Code 技能库 。特色技能：视频生成、图片生成、AI Agent 互联、智能问数等等各场景，持续开发更新中",
+      "url": "https://github.com/zrt-ai-lab/opencode-skills",
+      "updated": "2026-12-27"
     },
     {
       "repo": "AbuZar-Ansarii/Clawbot",
@@ -1255,6 +1311,13 @@
       "desc": "A collection of MCP servers",
       "url": "https://github.com/PipedreamHQ/awesome-mcp-servers",
       "updated": "2026-12-23"
+    },
+    {
+      "repo": "tlehman/litprog-skill",
+      "stars": 286,
+      "desc": "Literate programming skill for agent harnesses like Claude Code, OpenCode and Hermes Agent",
+      "url": "https://github.com/tlehman/litprog-skill",
+      "updated": "2026-12-27"
     },
     {
       "repo": "joshuadavidthomas/opencode-beads",
