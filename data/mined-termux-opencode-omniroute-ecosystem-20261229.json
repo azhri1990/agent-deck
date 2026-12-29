@@ -1,7 +1,7 @@
 {
   "generated": "20261229",
-  "query": "termux-mcp opencode-plugin omniroute ecosystem mine",
-  "count": 180,
+  "query": "termux-mcp opencode-plugin omniroute termux-ai mcp-android ecosystem mine",
+  "count": 232,
   "items": [
     {
       "repo": "cheaper-inference/OmniRoute",
@@ -25,10 +25,31 @@
       "updated": "2026-12-29"
     },
     {
+      "repo": "budtmo/docker-android",
+      "stars": 16356,
+      "desc": "Android in docker solution with noVNC supported, video recording, mcp server and AI-agent",
+      "url": "https://github.com/budtmo/docker-android",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "mobile-next/mobile-mcp",
+      "stars": 11669,
+      "desc": "Mobile MCP: let AI agents drive your iOS and Android apps. MCP server for simulators, emulators and real devices. Works with Claude Code, Codex, Cursor and any MCP client.",
+      "url": "https://github.com/mobile-next/mobile-mcp",
+      "updated": "2026-12-29"
+    },
+    {
       "repo": "awesome-opencode/awesome-opencode",
       "stars": 11479,
       "desc": "A curated list of awesome plugins, themes, agents, projects, and resources for https://opencode.ai",
       "url": "https://github.com/awesome-opencode/awesome-opencode",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "qybaihe/bla",
+      "stars": 9395,
+      "desc": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).",
+      "url": "https://github.com/qybaihe/bla",
       "updated": "2026-12-29"
     },
     {
@@ -37,6 +58,13 @@
       "desc": "👨‍🚀 Turn API specifications into production-ready SDKs, validators, mocks, and more. 20+ plugins. Millions of weekly npm downloads. Used by Vercel, OpenCode, PayPal, AWS, Autodesk, and many more.",
       "url": "https://github.com/hey-api/hey-api",
       "updated": "2026-12-28"
+    },
+    {
+      "repo": "Manavarya09/design-extract",
+      "stars": 5442,
+      "desc": "Extract any website's complete design system with one command. DTCG tokens, semantic+primitive+composite, MCP server for Claude Code/Cursor/Windsurf, multi-platform emitters (iOS SwiftUI, Android Compose, Flutter, WordPress), Tailwind v4, Figma variables, shadcn/ui, CSS health audit, WCAG remediatio",
+      "url": "https://github.com/Manavarya09/design-extract",
+      "updated": "2026-12-29"
     },
     {
       "repo": "Tarquinen/opencode-dynamic-context-pruning",
@@ -67,6 +95,13 @@
       "updated": "2026-12-28"
     },
     {
+      "repo": "21stware/bowel",
+      "stars": 1767,
+      "desc": "Native mihomo (Clash Meta) client for macOS, Windows, Linux & Android: GPU-rendered Go UI, no Electron or WebView. Rules, TUN, gateway mode, CLI/TUI and a built-in MCP server.",
+      "url": "https://github.com/21stware/bowel",
+      "updated": "2026-12-29"
+    },
+    {
       "repo": "supermemoryai/opencode-supermemory",
       "stars": 1701,
       "desc": "Supermemory plugin for OpenCode",
@@ -79,6 +114,13 @@
       "desc": "OpenCode 2 plugin that uses your existing Claude Code credentials — no separate login needed.",
       "url": "https://github.com/griffinmartin/opencode-claude-auth",
       "updated": "2026-12-28"
+    },
+    {
+      "repo": "HyunSeob/droidpod",
+      "stars": 1099,
+      "desc": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
+      "url": "https://github.com/HyunSeob/droidpod",
+      "updated": "2026-12-29"
     },
     {
       "repo": "persiyanov/herdr-reviewr",
@@ -95,6 +137,34 @@
       "updated": "2026-12-29"
     },
     {
+      "repo": "danielealbano/android-remote-control-mcp",
+      "stars": 999,
+      "desc": "An MCP Server for Android running on the phone, optmized for token usage, supports also files downloads, camera, a privacy mode (to anonymize/pseudononymize your PII) and support various tunnelling (included a free E2E HTTPS tunnel out of the box in addition to cloudflare and ngrok).",
+      "url": "https://github.com/danielealbano/android-remote-control-mcp",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "CursorTouch/Android-MCP",
+      "stars": 964,
+      "desc": "MCP Server for interacting with Android Devices.",
+      "url": "https://github.com/CursorTouch/Android-MCP",
+      "updated": "2026-12-28"
+    },
+    {
+      "repo": "JetBrains/mcp-jetbrains",
+      "stars": 963,
+      "desc": "A model context protocol server to work with JetBrains IDEs: IntelliJ, PyCharm, WebStorm, etc. Also, works with Android Studio",
+      "url": "https://github.com/JetBrains/mcp-jetbrains",
+      "updated": "2026-12-27"
+    },
+    {
+      "repo": "Zfinix/another",
+      "stars": 947,
+      "desc": "Mirror and control Android phones from your Mac, with an MCP server for AI agents and an another CLI. Built with Tauri and Rust.",
+      "url": "https://github.com/Zfinix/another",
+      "updated": "2026-12-28"
+    },
+    {
       "repo": "hg552/magpie-armor",
       "stars": 903,
       "desc": "Armor: prompt-hardening, refusal retry and optional best-of-N provider plugin for magpie / OpenCode",
@@ -107,6 +177,13 @@
       "desc": "OpenCode plugin for desktop notifications and sounds on permission, completion, and error events.",
       "url": "https://github.com/mohak34/opencode-notifier",
       "updated": "2026-12-28"
+    },
+    {
+      "repo": "minhalvp/android-mcp-server",
+      "stars": 828,
+      "desc": "An MCP server that provides control over Android devices via adb",
+      "url": "https://github.com/minhalvp/android-mcp-server",
+      "updated": "2026-12-27"
     },
     {
       "repo": "RyensX/OpenCodex",
@@ -123,11 +200,32 @@
       "updated": "2026-12-26"
     },
     {
+      "repo": "zinja-coder/apktool-mcp-server",
+      "stars": 727,
+      "desc": "A MCP Server for APK Tool (Part of Android Reverse Engineering MCP Suites)",
+      "url": "https://github.com/zinja-coder/apktool-mcp-server",
+      "updated": "2026-12-27"
+    },
+    {
+      "repo": "Soodok/Deepseek-Harness-Local-Android",
+      "stars": 649,
+      "desc": "Run the DeepSeek Harness AI agent natively on Android — no root, no Termux, extension center included | 手机本地运行 DeepSeek Agent，免 Root 免 Termux",
+      "url": "https://github.com/Soodok/Deepseek-Harness-Local-Android",
+      "updated": "2026-12-29"
+    },
+    {
       "repo": "ianjwhite99/opencode-with-claude",
       "stars": 636,
       "desc": "OpenCode plugin to use your Claude Max/Pro subscription with OpenCode via Meridian",
       "url": "https://github.com/ianjwhite99/opencode-with-claude",
       "updated": "2026-12-19"
+    },
+    {
+      "repo": "ssesweb/local-mcp",
+      "stars": 628,
+      "desc": "Control your Windows & Mac PC from Gemini, Muse & Grok. Free Apache-2.0 local MCP server & desktop control PC tools with zero cloud relay and Android phone use from PC.",
+      "url": "https://github.com/ssesweb/local-mcp",
+      "updated": "2026-12-29"
     },
     {
       "repo": "different-ai/opencode-browser",
@@ -151,11 +249,25 @@
       "updated": "2026-12-29"
     },
     {
+      "repo": "DevCoreXOfficial/core-termux",
+      "stars": 547,
+      "desc": "Turn Termux into a complete development workstation with AI coding agents, a modern code editor, databases, automation, and developer tools.",
+      "url": "https://github.com/DevCoreXOfficial/core-termux",
+      "updated": "2026-12-25"
+    },
+    {
       "repo": "prevalentWare/opencode-goal-plugin",
       "stars": 535,
       "desc": "OpenCode goal plugin for Codex-style goal mode, /goal slash commands, persistent objectives, and AI coding agent focus.",
       "url": "https://github.com/prevalentWare/opencode-goal-plugin",
       "updated": "2026-12-26"
+    },
+    {
+      "repo": "RevylAI/revyl-cli",
+      "stars": 528,
+      "desc": "Cloud iOS simulators, Android emulators, browsers and Macs for coding agents: CLI, hosted MCP server and agent skills",
+      "url": "https://github.com/RevylAI/revyl-cli",
+      "updated": "2026-12-24"
     },
     {
       "repo": "different-ai/opencode-scheduler",
@@ -165,11 +277,25 @@
       "updated": "2026-12-29"
     },
     {
+      "repo": "hridaya423/phonedriver",
+      "stars": 514,
+      "desc": "MCP server and CLI that lets AI agents (Claude Code, Codex, Cursor) see and control Android phones and iPhones. Reads the screen as text. Asks before it pays.",
+      "url": "https://github.com/hridaya423/phonedriver",
+      "updated": "2026-12-28"
+    },
+    {
       "repo": "vtemian/micode",
       "stars": 513,
       "desc": "RPI OpenCode Plugin",
       "url": "https://github.com/vtemian/micode",
       "updated": "2026-12-04"
+    },
+    {
+      "repo": "Gyoonus/deoptfuscator",
+      "stars": 488,
+      "desc": "Removes counter-based opaque predicates from Android apps, with a proof for each removal. A Redex pass, a CLI and an MCP server for coding agents.",
+      "url": "https://github.com/Gyoonus/deoptfuscator",
+      "updated": "2026-12-27"
     },
     {
       "repo": "FishBottle7/opencode2dsh",
@@ -186,11 +312,32 @@
       "updated": "2026-12-19"
     },
     {
+      "repo": "AlexGladkov/claude-in-mobile",
+      "stars": 389,
+      "desc": "MCP server for mobile and desktop automation — Android (via ADB), iOS Simulator (via simctl), and Desktop (Compose Multiplatform). Like Claude in Chrome but for mobile devices and desktop apps",
+      "url": "https://github.com/AlexGladkov/claude-in-mobile",
+      "updated": "2026-12-25"
+    },
+    {
       "repo": "franlol/opencode-md-table-formatter",
       "stars": 382,
       "desc": "Markdown table formatter plugin for OpenCode with concealment mode support.",
       "url": "https://github.com/franlol/opencode-md-table-formatter",
       "updated": "2026-12-13"
+    },
+    {
+      "repo": "ybblab/Droidance",
+      "stars": 336,
+      "desc": "Droidance: 将你的普通安卓手机变成 AI 手机。 Autonomous on-device Android AI agent powered by pure vision. Runs 100% natively on a background virtual display—no root, no PC, no Accessibility Service, and no Termux/Linux sandbox needed. Just pair once via Wireless Debugging, add your API key, and go.",
+      "url": "https://github.com/ybblab/Droidance",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "AbuZar-Ansarii/Hermes-Agent-On-Android",
+      "stars": 322,
+      "desc": "Run Hermes Agent - a self-evolving AI assistant - on any Android device using Termux. One-line installation.",
+      "url": "https://github.com/AbuZar-Ansarii/Hermes-Agent-On-Android",
+      "updated": "2026-12-29"
     },
     {
       "repo": "zenobi-us/opencode-skillful",
@@ -214,6 +361,13 @@
       "updated": "2026-12-29"
     },
     {
+      "repo": "AbuZar-Ansarii/Clawbot",
+      "stars": 302,
+      "desc": "OpenClaw Android Setup Guide Transform any old Android device into a 24/7 AI agent running locally. This guide provides step-by-step instructions for installing and running OpenClaw on Android using Termux and Ubuntu (proot), no PC or cloud server required. What You'll Get  Fully local AI agent runn",
+      "url": "https://github.com/AbuZar-Ansarii/Clawbot",
+      "updated": "2026-12-28"
+    },
+    {
       "repo": "joshuadavidthomas/opencode-agent-skills",
       "stars": 301,
       "desc": "An OpenCode plugin that provides tools for using agent skills",
@@ -233,6 +387,13 @@
       "desc": "Session-scoped /goal workflow for OpenCode with fail-closed persistence and an independent completion verifier. Maintenance mode: OpenCode 2.2.1+ ships a built-in /goal.",
       "url": "https://github.com/william-ricchiuti/OpenCode-goal-plugin",
       "updated": "2026-12-15"
+    },
+    {
+      "repo": "RinNguyens/vnlogos",
+      "stars": 292,
+      "desc": "Vietnam logo and icon library: Vietnamese bank and brand logos, dishes and line icons of its provinces, plus tech and Web3 logos. SVG and PNG, React, Vue, Svelte, Swift, Android, Python, CLI and MCP server.",
+      "url": "https://github.com/RinNguyens/vnlogos",
+      "updated": "2026-12-29"
     },
     {
       "repo": "joshuadavidthomas/opencode-beads",
@@ -268,6 +429,27 @@
       "desc": "An OpenCode plugin that provides LLM cited web search.",
       "url": "https://github.com/ghoulr/opencode-websearch-cited",
       "updated": "2026-12-08"
+    },
+    {
+      "repo": "skydoves/android-skills-mcp",
+      "stars": 231,
+      "desc": "An MCP server and CLI packager for official Android skills.",
+      "url": "https://github.com/skydoves/android-skills-mcp",
+      "updated": "2026-12-21"
+    },
+    {
+      "repo": "gitemre/device-hub-pro",
+      "stars": 224,
+      "desc": "Android and iOS devices, side by side on your Mac. Mirror, control, Split View, and built-in MCP server for AI agents. Free and open source.",
+      "url": "https://github.com/gitemre/device-hub-pro",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "1013503897/jadx-headless-mcp",
+      "stars": 220,
+      "desc": "Headless MCP server for Android APK static analysis, built directly on jadx-core. No JADX GUI required.",
+      "url": "https://github.com/1013503897/jadx-headless-mcp",
+      "updated": "2026-12-29"
     },
     {
       "repo": "ndycode/oc-codex-multi-auth",
@@ -319,11 +501,25 @@
       "updated": "2026-12-24"
     },
     {
+      "repo": "eraycc/AutoGLM-TERMUX",
+      "stars": 202,
+      "desc": "Quickly deploy Open-AutoGLM agent on Android phone using Termux. Support AI voice recognition and enable automated operation of your phone without Root or PC!",
+      "url": "https://github.com/eraycc/AutoGLM-TERMUX",
+      "updated": "2026-11-17"
+    },
+    {
       "repo": "greenpolo/cc-multi-cli-plugin",
       "stars": 201,
       "desc": "Claude Code plugin: use ChatGPT (Codex), Cursor, OpenCode Zen, and Antigravity models inside one Claude Code session. Switch with /model, delegate to named native workers, keep each provider's own login and permissions.",
       "url": "https://github.com/greenpolo/cc-multi-cli-plugin",
       "updated": "2026-12-21"
+    },
+    {
+      "repo": "tiwe0/runidbg",
+      "stars": 199,
+      "desc": "High-performance Android ARM64 .so emulator, zero-copy binary tracer, QuickJS engine, async multi-core RPC & MCP server in pure Rust",
+      "url": "https://github.com/tiwe0/runidbg",
+      "updated": "2026-12-29"
     },
     {
       "repo": "IgorWarzocha/Opencode-Context-Analysis-Plugin",
@@ -338,6 +534,13 @@
       "desc": "opencode plugin for rtk (rust token killer)",
       "url": "https://github.com/martinstannard/openrtk",
       "updated": "2026-12-21"
+    },
+    {
+      "repo": "1-3-7/disrobe",
+      "stars": 186,
+      "desc": "Static decompiler, deobfuscator, and unpacker for reverse engineering and malware analysis: Python decompiler (3.8-3.15), PyInstaller extractor, PyArmor unpacker, JavaScript deobfuscator (obfuscator.io, JS-Confuser, webpack), Android APK and Java decompiler, .NET deobfuscator, UPX unpacker, Lua, PHP",
+      "url": "https://github.com/1-3-7/disrobe",
+      "updated": "2026-12-28"
     },
     {
       "repo": "aerovato/magic-compact",
@@ -366,6 +569,13 @@
       "desc": "Stop hitting Claude limits. Leverage AWS Kiro 550+ free requests with this multi-account rotation plugin for OpenCode",
       "url": "https://github.com/tickernelz/opencode-kiro-auth",
       "updated": "2026-12-17"
+    },
+    {
+      "repo": "ateymoori/oh-my-android",
+      "stars": 175,
+      "desc": "Free ADB GUI and Android Emulator control panel for macOS. One click for dark mode, font scale, RTL and pseudo-locales, TalkBack, layout bounds, network speed and GPS: no adb commands. Layout Inspector in dp for any app (Compose and Views) with Figma overlay and TalkBack-order audit. Plus an MCP ser",
+      "url": "https://github.com/ateymoori/oh-my-android",
+      "updated": "2026-12-28"
     },
     {
       "repo": "Tarquinen/oc-tps",
@@ -424,6 +634,20 @@
       "updated": "2026-12-28"
     },
     {
+      "repo": "henrikekblad/rave",
+      "stars": 169,
+      "desc": "All your email, chats, files and notes in one place, on your own server. Blazingly fast webmail with Gmail-like instant search and every account in one inbox, chat with WhatsApp, Signal, Slack and more via Matrix, calendar, contacts, task boards, files with office editors, notes, and MCP for AI agen",
+      "url": "https://github.com/henrikekblad/rave",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "JuanCF/scrcpy-mcp",
+      "stars": 166,
+      "desc": "MCP server for Android device control via ADB and scrcpy — gives AI agents vision and control over Android devices",
+      "url": "https://github.com/JuanCF/scrcpy-mcp",
+      "updated": "2026-12-28"
+    },
+    {
       "repo": "titisseptian-SS/omniroute-explorer",
       "stars": 165,
       "desc": "OmniRoute Explorer: Lightweight, Open-Access Routing Tool",
@@ -466,6 +690,13 @@
       "updated": "2026-12-22"
     },
     {
+      "repo": "2218164692/Frida-GUI-Helper",
+      "stars": 154,
+      "desc": "Lightweight Tauri 2 + Rust + Vue 3 Frida workbench (~2.7 MB) for Android, jailbroken iOS, Remote/Token & Gadget, with a built-in 32-tool MCP Server. 轻量 Frida 桌面工作台，支持安卓 / 越狱 iOS / 远程鉴权 / Gadget 模式，内置 32 工具 MCP 服务与 AI Agent 协同注入、加固探测与 RPC/Eval",
+      "url": "https://github.com/2218164692/Frida-GUI-Helper",
+      "updated": "2026-12-29"
+    },
+    {
       "repo": "ApplauseLab/opencode-plugin-simple-memory",
       "stars": 154,
       "desc": "A persistent memory plugin for OpenCode that enables the AI assistant to remember context across sessions",
@@ -478,6 +709,41 @@
       "desc": "Academic research plugin for Claude Code with literature reviews, systematic reviews, peer review and citation checking. Every citation is verified against OpenAlex, arXiv and Europe PMC. Also works in Gemini CLI, Codex and OpenCode.",
       "url": "https://github.com/poemswe/co-researcher",
       "updated": "2026-12-25"
+    },
+    {
+      "repo": "vectora-foundry/native-devtools-mcp",
+      "stars": 144,
+      "desc": "MCP server for computer use & browser automation  - screenshot, OCR, click, type, find_text, Chrome/Electron CDP, template matching. macOS, Windows & Android. Works with Claude, Cursor, and any MCP client.",
+      "url": "https://github.com/vectora-foundry/native-devtools-mcp",
+      "updated": "2026-12-26"
+    },
+    {
+      "repo": "FuzzySecurity/kahlo-mcp",
+      "stars": 142,
+      "desc": "A Frida MCP server to enable autonomous AI assistance for Android instrumentation",
+      "url": "https://github.com/FuzzySecurity/kahlo-mcp",
+      "updated": "2026-12-17"
+    },
+    {
+      "repo": "INotSleep/Detour",
+      "stars": 135,
+      "desc": "Open-source SSH client and Termius alternative for desktop and mobile (iOS, Android beta). Sync hosts and credentials through Git or shared folders, end-to-end encrypted for you or your team. Includes SFTP and a desktop MCP server.",
+      "url": "https://github.com/INotSleep/Detour",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "shany9200/Three",
+      "stars": 132,
+      "desc": "A self-extending AI agent that runs anywhere Termux runs. Writes its own capabilities, remembers across sessions.",
+      "url": "https://github.com/shany9200/Three",
+      "updated": "2026-11-24"
+    },
+    {
+      "repo": "iyeoh88-svg/openclaw-android",
+      "stars": 129,
+      "desc": "🦞 Automated installer for OpenClaw AI agent system on Android via Termux",
+      "url": "https://github.com/iyeoh88-svg/openclaw-android",
+      "updated": "2026-12-22"
     },
     {
       "repo": "26zl/cybersec-toolkit",
@@ -522,6 +788,27 @@
       "updated": "2026-12-28"
     },
     {
+      "repo": "AbuZar-Ansarii/OpenClaw-Ollama",
+      "stars": 69,
+      "desc": "OpenClaw with Ollama is a lightweight, high-performance integration designed to run sophisticated AI agents locally on Android devices. By leveraging the power of Termux and the flexibility of Ollama, this project enables a completely private, free, and offline-capable AI workstation in your pocket.",
+      "url": "https://github.com/AbuZar-Ansarii/OpenClaw-Ollama",
+      "updated": "2026-12-14"
+    },
+    {
+      "repo": "levilyf/droidclaw",
+      "stars": 64,
+      "desc": "AI agent for Android. Runs in Termux. Controls your phone via natural language.",
+      "url": "https://github.com/levilyf/droidclaw",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "chr243/Verdroid",
+      "stars": 57,
+      "desc": "On-device AI agent for Android, tuned for free OpenRouter/Kilo models with automatic model/key fallback and rate-limit recovery. Tools: web search/fetch over HTTP, bash/Python in Termux (optional headless Chromium + Selenium), Shizuku/rish shell, Accessibility, ebook translation, Documents/Verdroid,",
+      "url": "https://github.com/chr243/Verdroid",
+      "updated": "2026-12-26"
+    },
+    {
       "repo": "heikeyangle-code/pi-android",
       "stars": 57,
       "desc": "Native Android AI coding agent built on official Pi SDK 1.10 — Dual-System Linux (Ubuntu 24.04 + Native Termux), 120Hz Compose UI, MCP & Virtual TUI | 基于官方 Pi 1.10 SDK 的原生 Android AI Agent：Ubuntu + 原生 Termux 双系统与完整上游生态",
@@ -543,10 +830,24 @@
       "updated": "2026-12-13"
     },
     {
+      "repo": "apvcode/Termux-Dev",
+      "stars": 51,
+      "desc": "Ultra-fast terminal AI coding agent & vibe-coding assistant built for Android (Termux), Windows, macOS & Linux. Features dual Plan/Agent modes, multimodal vision, live web server, diagnostics & rollback.",
+      "url": "https://github.com/apvcode/Termux-Dev",
+      "updated": "2026-12-28"
+    },
+    {
       "repo": "md-riaz/omniroute-agent-extension",
       "stars": 40,
       "desc": "OmniRoute extension for Pi Coding Agent, OMP, and Prime Agent with model sync and OpenAI-compatible routing.",
       "url": "https://github.com/md-riaz/omniroute-agent-extension",
+      "updated": "2026-12-28"
+    },
+    {
+      "repo": "Thanksgiver233/dsh-mobile",
+      "stars": 37,
+      "desc": "DeepSeek Harness Mobile 是 DeepSeek Harness 的 Android 原生应用，将原本仅支持 PC 浏览器的 AI Agent 框架完整迁移至移动端。采用 Kotlin + Jetpack Compose 开发，内置 Node.js ARM64 二进制和 dsh CLI，实现零依赖安装——下载 APK 即可运行，无需 Root、Termux 或额外环境配置。应用覆盖网页端全部核心功能：多会话管理、流式对话、插件市场、模型设置等，并针对竖屏触控体验深度优化。技术上采用 MVVM 架构、Dagger Hilt 依赖注入、Room 本地数据库，后台 Foregro",
+      "url": "https://github.com/Thanksgiver233/dsh-mobile",
       "updated": "2026-12-28"
     },
     {
@@ -564,11 +865,39 @@
       "updated": "2026-12-14"
     },
     {
+      "repo": "deepcode-lab/deepseek-harness-mobile",
+      "stars": 30,
+      "desc": "Android shell for DeepSeek Harness (dsh): embedded Termux runtime snapshot + proot Ubuntu container, WebView UI, SAF directory bridge, layered keep-alive, linker64 exec-reroute + _Unwind_Resume patch, manifest-driven runtime updates. One APK = a local AI coding agent that executes real bash.",
+      "url": "https://github.com/deepcode-lab/deepseek-harness-mobile",
+      "updated": "2026-12-12"
+    },
+    {
       "repo": "Godde3s/omnirouter",
       "stars": 30,
       "desc": "🌐 One router for every model — GLM + Qwen + DeepSeek + custom APIs behind one OpenAI/Anthropic-compatible key. وب‌تو-API با کیفیت واقعی",
       "url": "https://github.com/Godde3s/omnirouter",
       "updated": "2026-12-28"
+    },
+    {
+      "repo": "opsonusdh/Termux-AI",
+      "stars": 30,
+      "desc": "Agentic AI in Termux using various api key. A non-prebuilt harness that you can break into. Customize your harness as you want. Endless possibilities.",
+      "url": "https://github.com/opsonusdh/Termux-AI",
+      "updated": "2026-12-19"
+    },
+    {
+      "repo": "erfan2255/antigravity-on-android",
+      "stars": 27,
+      "desc": "Run Google Antigravity 2.0 (GUI & CLI) natively on Android devices! Features a visual AI coding canvas, autonomous multi-agent orchestration, 1-click PC chat migration, and full ARM64 support via Tiny Container & Termux.",
+      "url": "https://github.com/erfan2255/antigravity-on-android",
+      "updated": "2026-12-19"
+    },
+    {
+      "repo": "niyazmft/droid-ai-toolkit",
+      "stars": 27,
+      "desc": "High-performance toolkit for running AI tools (OpenClaw, Pi Agent, n8n, Ollama, Hermes) natively on Android via Termux.",
+      "url": "https://github.com/niyazmft/droid-ai-toolkit",
+      "updated": "2026-12-10"
     },
     {
       "repo": "converssionc-arch/312",
@@ -606,6 +935,13 @@
       "updated": "2026-12-23"
     },
     {
+      "repo": "catamsp/hermes-proot-termux",
+      "stars": 19,
+      "desc": "Hermes ai agent in proot-distro ubuntu",
+      "url": "https://github.com/catamsp/hermes-proot-termux",
+      "updated": "2026-10-27"
+    },
+    {
       "repo": "Moirania/DevCodex",
       "stars": 19,
       "desc": "DevCodex — Android 原生 AI Agent：多 LLM 提供商（OpenAI 兼容 / Anthropic / Ollama）· Termux/PRoot Linux 沙箱 · 56 种工具调用 · MCP · 深度思考 · Jetpack Compose M3",
@@ -620,6 +956,13 @@
       "updated": "2026-12-22"
     },
     {
+      "repo": "ExTV/termux-bubble",
+      "stars": 17,
+      "desc": "⚡ A floating, agentic DeepSeek AI assistant that overlays every app on Android — clipboard quick-actions + a chat that can run shell commands on your device. Pure Termux + Termux:GUI bash.",
+      "url": "https://github.com/ExTV/termux-bubble",
+      "updated": "2026-12-22"
+    },
+    {
       "repo": "xlisp/termux-mcp-server",
       "stars": 17,
       "desc": "termux mcp server",
@@ -627,11 +970,32 @@
       "updated": "2026-11-11"
     },
     {
+      "repo": "loak7993-code/termagent",
+      "stars": 16,
+      "desc": "A tiny terminal AI coding agent for Termux (Android). Like opencode/codex/claude-code, but Python. Free OpenCode Zen models, no auth needed.",
+      "url": "https://github.com/loak7993-code/termagent",
+      "updated": "2026-12-27"
+    },
+    {
       "repo": "RafaelBatistaDev/Claude_Code-free-ominiroute",
       "stars": 15,
       "desc": "Claude Code free OmniRoute",
       "url": "https://github.com/RafaelBatistaDev/Claude_Code-free-ominiroute",
       "updated": "2026-12-24"
+    },
+    {
+      "repo": "aixtin/nyral",
+      "stars": 14,
+      "desc": "An open-source personal AI agent that lives on your Android phone. Long-term memory, a diary it writes itself, SSH remote ops, 25+ built-in tools behind one unified terminal, Termux, and a browser the agent drives itself. No account, bring your own model key.",
+      "url": "https://github.com/aixtin/nyral",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "mithun50/ironclaw-termux",
+      "stars": 14,
+      "desc": "IronClaw AI Agent Framework for Android — runs in proot Ubuntu on Termux",
+      "url": "https://github.com/mithun50/ironclaw-termux",
+      "updated": "2026-12-12"
     },
     {
       "repo": "mrliumdfkk/OmniRoute-Android",
