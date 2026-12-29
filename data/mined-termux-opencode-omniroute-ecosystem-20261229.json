@@ -1,7 +1,7 @@
 {
   "generated": "20261229",
-  "query": "termux-mcp opencode-plugin omniroute termux-ai mcp-android free-llm-api opencode-skills awesome-mcp termux-tools free-openai-api ai-coding-agent-termux claude-code-mcp ecosystem mine",
-  "count": 423,
+  "query": "termux-mcp opencode-plugin omniroute termux-ai mcp-android free-llm-api opencode-skills awesome-mcp termux-tools free-openai-api ai-coding-agent-termux claude-code-mcp termux-automation awesome-ai-free ecosystem mine",
+  "count": 477,
   "items": [
     {
       "repo": "affaan-m/ECC",
@@ -1593,6 +1593,13 @@
       "updated": "2026-12-27"
     },
     {
+      "repo": "nerodtm/ReconCobra---Complete-Automated-Pentest-Framework-For-Information-Gathering",
+      "stars": 172,
+      "desc": "ReconCobra Reconcobra is Foot printing software for Ultimate Information Gathering Kali, Parrot OS, Black Arch, Termux, Android Led TV  Interface Software have 82 Options with full automation with powerful information gathering capability  Brief Introduction ReconCobra is useful in Banks, Private Or",
+      "url": "https://github.com/nerodtm/ReconCobra---Complete-Automated-Pentest-Framework-For-Information-Gathering",
+      "updated": "2026-12-28"
+    },
+    {
       "repo": "12errh/zen-proxy",
       "stars": 171,
       "desc": "Use OpenCode Zen's free models in any coding agent. OpenAI + Anthropic compatible, so Claude Code works too. No account, no API key.",
@@ -1880,11 +1887,25 @@
       "updated": "2026-12-28"
     },
     {
+      "repo": "Resolutefemi/devtools-cli",
+      "stars": 77,
+      "desc": "A production-ready CLI utility with 100+ tools for zipping, video/audio editing, network scanning, Git automation, and Android/Termux control.",
+      "url": "https://github.com/Resolutefemi/devtools-cli",
+      "updated": "2026-12-26"
+    },
+    {
       "repo": "PhoenixHairpin/mcp-termux",
       "stars": 73,
       "desc": "MCP RE v7.0 — Android逆向工程一体化MCP服务器 | 73个工具 | stackplz eBPF + paradise内存 + radare2静态分析 | ARM64 Root",
       "url": "https://github.com/PhoenixHairpin/mcp-termux",
       "updated": "2026-12-25"
+    },
+    {
+      "repo": "AbirHasan2005/Deskify",
+      "stars": 72,
+      "desc": "Deskify is an alternative of Andronix App. Get Linux Distributions in Android's Termux App. Also you will get Desktop environments using VNC Viewer. It is an automation. Links from AndronixApp.",
+      "url": "https://github.com/AbirHasan2005/Deskify",
+      "updated": "2026-10-24"
     },
     {
       "repo": "aether-aiagent/aether",
@@ -1964,6 +1985,13 @@
       "updated": "2026-12-28"
     },
     {
+      "repo": "Outer-Void/termux-background",
+      "stars": 44,
+      "desc": "Android/Termux background-execution tooling for reliable long-running development and automation workflows.",
+      "url": "https://github.com/Outer-Void/termux-background",
+      "updated": "2026-12-21"
+    },
+    {
       "repo": "md-riaz/omniroute-agent-extension",
       "stars": 40,
       "desc": "OmniRoute extension for Pi Coding Agent, OMP, and Prime Agent with model sync and OpenAI-compatible routing.",
@@ -1976,6 +2004,13 @@
       "desc": "DeepSeek Harness Mobile 是 DeepSeek Harness 的 Android 原生应用，将原本仅支持 PC 浏览器的 AI Agent 框架完整迁移至移动端。采用 Kotlin + Jetpack Compose 开发，内置 Node.js ARM64 二进制和 dsh CLI，实现零依赖安装——下载 APK 即可运行，无需 Root、Termux 或额外环境配置。应用覆盖网页端全部核心功能：多会话管理、流式对话、插件市场、模型设置等，并针对竖屏触控体验深度优化。技术上采用 MVVM 架构、Dagger Hilt 依赖注入、Room 本地数据库，后台 Foregro",
       "url": "https://github.com/Thanksgiver233/dsh-mobile",
       "updated": "2026-12-28"
+    },
+    {
+      "repo": "mdruhulkuddus/awesome-free-ai-tools",
+      "stars": 34,
+      "desc": "A curated list of genuinely free AI tools — real free tiers, open-source projects, and freemium plans that are actually usable. 290+ tools across 46+ categories.",
+      "url": "https://github.com/mdruhulkuddus/awesome-free-ai-tools",
+      "updated": "2026-12-22"
     },
     {
       "repo": "Open-Ultron/OpenUltron",
@@ -2020,6 +2055,13 @@
       "updated": "2026-10-07"
     },
     {
+      "repo": "Mohd-Mursaleen/android-automation-agent",
+      "stars": 28,
+      "desc": "Termux friendly Android Automation skill for you Openclaw",
+      "url": "https://github.com/Mohd-Mursaleen/android-automation-agent",
+      "updated": "2026-12-19"
+    },
+    {
       "repo": "erfan2255/antigravity-on-android",
       "stars": 27,
       "desc": "Run Google Antigravity 2.0 (GUI & CLI) natively on Android devices! Features a visual AI coding canvas, autonomous multi-agent orchestration, 1-click PC chat migration, and full ARM64 support via Tiny Container & Termux.",
@@ -2032,6 +2074,13 @@
       "desc": "High-performance toolkit for running AI tools (OpenClaw, Pi Agent, n8n, Ollama, Hermes) natively on Android via Termux.",
       "url": "https://github.com/niyazmft/droid-ai-toolkit",
       "updated": "2026-12-10"
+    },
+    {
+      "repo": "zimiaonei/lynkco-shizuku-auto",
+      "stars": 27,
+      "desc": "Lynk & Co daily sign-in & post share automation (Android Shizuku APK + Python/Termux)",
+      "url": "https://github.com/zimiaonei/lynkco-shizuku-auto",
+      "updated": "2026-12-29"
     },
     {
       "repo": "converssionc-arch/312",
@@ -2074,6 +2123,13 @@
       "desc": "A curated list of healthcare MCP servers for FHIR, clinical decision support, revenue cycle, and HIPAA-compliant AI workflows",
       "url": "https://github.com/rdmgator12/awesome-healthcare-mcp-servers",
       "updated": "2026-12-23"
+    },
+    {
+      "repo": "Resolutefemi/Renance-devtools-web",
+      "stars": 21,
+      "desc": "A production-ready CLI utility with 100+ tools for zipping, video/audio editing, network scanning, Git automation, and Android/Termux control.",
+      "url": "https://github.com/Resolutefemi/Renance-devtools-web",
+      "updated": "2026-12-24"
     },
     {
       "repo": "krshforever/bwb-browser",
@@ -2146,6 +2202,13 @@
       "updated": "2026-12-23"
     },
     {
+      "repo": "kantrveysel/Termux-VSBridge",
+      "stars": 16,
+      "desc": "Run Python, C++, Java, and Rust files on your Android device via Termux, directly from VS Code. Remote execution made easy with SSH and automation.",
+      "url": "https://github.com/kantrveysel/Termux-VSBridge",
+      "updated": "2026-07-22"
+    },
+    {
       "repo": "loak7993-code/termagent",
       "stars": 16,
       "desc": "A tiny terminal AI coding agent for Termux (Android). Like opencode/codex/claude-code, but Python. Free OpenCode Zen models, no auth needed.",
@@ -2200,6 +2263,13 @@
       "desc": "Tiny, fast AI coding agent built for Termux on Android — a single ~7 MB Rust binary, no Node.js and no OpenSSL. Also runs on Linux and macOS.",
       "url": "https://github.com/Anon4You/Laudacode",
       "updated": "2026-12-26"
+    },
+    {
+      "repo": "iamrahul-git/Termux-Script-Implementation-Guide",
+      "stars": 13,
+      "desc": "Termux Scripting Guide 2026 📱 | Master Android Automation & Hacks 🚀",
+      "url": "https://github.com/iamrahul-git/Termux-Script-Implementation-Guide",
+      "updated": "2026-12-20"
     },
     {
       "repo": "oscar-haha/omniroute-pi-extension",
@@ -2272,6 +2342,20 @@
       "updated": "2026-12-27"
     },
     {
+      "repo": "gounthar/termux-jenkins-automation",
+      "stars": 10,
+      "desc": "Ansible automation for installing Jenkins on Android phones with Termux - CloudNord talk takeaway",
+      "url": "https://github.com/gounthar/termux-jenkins-automation",
+      "updated": "2026-05-27"
+    },
+    {
+      "repo": "hlecuanda/termux-api-scripts",
+      "stars": 10,
+      "desc": "Scripts for task automation on android phones using Termux and the termux-api package. Mostly written in Python 3 and zsh",
+      "url": "https://github.com/hlecuanda/termux-api-scripts",
+      "updated": "2026-09-15"
+    },
+    {
       "repo": "liudasheng/omniroute-rust",
       "stars": 10,
       "desc": "Full Rust rewrite of the OmniRoute AI gateway: OpenAI-compatible endpoint, multi-provider routing, quota-aware fallback, SSE streaming translation",
@@ -2286,6 +2370,20 @@
       "updated": "2026-12-12"
     },
     {
+      "repo": "pjy010218/termux-agent-browser",
+      "stars": 10,
+      "desc": "Browser automation toolkit for AI agents running in Termux on Android",
+      "url": "https://github.com/pjy010218/termux-agent-browser",
+      "updated": "2026-11-20"
+    },
+    {
+      "repo": "bilalsyr/awesome-free-ai-tools",
+      "stars": 9,
+      "desc": "A curated list of awesome free AI tools",
+      "url": "https://github.com/bilalsyr/awesome-free-ai-tools",
+      "updated": "2026-12-25"
+    },
+    {
       "repo": "localaivn/esp32-c6-omniroute",
       "stars": 9,
       "desc": "Dashboard to monitoring OmniRoute's usage on ESP32-C6 with 2.0TFT screen",
@@ -2298,6 +2396,13 @@
       "desc": "Android app VMs for AI agents - QEMU + Android-x86 in proot aarch64 Termux, no root, no KVM. MCP-over-stdio with 26 tools.",
       "url": "https://github.com/lorenzz20105-del/droideum-termux",
       "updated": "2026-12-11"
+    },
+    {
+      "repo": "uno-km/amv-playwright",
+      "stars": 9,
+      "desc": "\"The definitive, production-grade Playwright & Chromium automation toolkit for Android Termux. Zero root, anti-bot stealth, and crash-resilient.\"",
+      "url": "https://github.com/uno-km/amv-playwright",
+      "updated": "2026-12-26"
     },
     {
       "repo": "VedSoni-dev/omniwork",
@@ -2342,11 +2447,32 @@
       "updated": "2026-12-17"
     },
     {
+      "repo": "takafu/webdroid",
+      "stars": 8,
+      "desc": "Termux-controllable Android browser automation app with HTTP API for desktop mode browsing and JavaScript execution",
+      "url": "https://github.com/takafu/webdroid",
+      "updated": "2026-12-07"
+    },
+    {
       "repo": "101xAnshu/OmniRoute",
       "stars": 7,
       "desc": "OpenRouter-style AI gateway platform built with Bun, Express, Next.js, Prisma/PostgreSQL, Redis, BullMQ, and TanStack Query.",
       "url": "https://github.com/101xAnshu/OmniRoute",
       "updated": "2026-10-30"
+    },
+    {
+      "repo": "aMiscreant/TermuxTube",
+      "stars": 7,
+      "desc": "Automate YouTube video and Shorts uploads directly from your Android phone using Termux. Includes AI-generated titles, description handling, tag assignment, and OAuth-authenticated uploading via the YouTube Data API. Optimized for mobile creators, content farms, and automation fans.",
+      "url": "https://github.com/aMiscreant/TermuxTube",
+      "updated": "2026-12-12"
+    },
+    {
+      "repo": "AnandhuArjunan/Android-Automation-Termux-Shizuku-Rish",
+      "stars": 7,
+      "desc": "A java application to automate the android using adb via shizuku rish",
+      "url": "https://github.com/AnandhuArjunan/Android-Automation-Termux-Shizuku-Rish",
+      "updated": "2026-12-13"
     },
     {
       "repo": "Banajitpathak/omniroute_installer",
@@ -2433,6 +2559,20 @@
       "updated": "2026-08-17"
     },
     {
+      "repo": "anuragdevon/virtual-car-automation",
+      "stars": 6,
+      "desc": "Using termux, shell scripting and python sockets communication to create a real-time simulation of car networking inside android-mobiles",
+      "url": "https://github.com/anuragdevon/virtual-car-automation",
+      "updated": "2026-07-24"
+    },
+    {
+      "repo": "bluelight773/traktarr",
+      "stars": 6,
+      "desc": "A lightweight, Trakt-based media automation solution designed to run on Android through Termux. Think of it as a minimalist alternative to Sonarr/Radarr that works directly with your Trakt.tv collection.",
+      "url": "https://github.com/bluelight773/traktarr",
+      "updated": "2025-12-06"
+    },
+    {
       "repo": "elvinlab/agentic-dev-setup",
       "stars": 6,
       "desc": "Multi-agent dev environment: Claude Code thinks, cheaper models type. herdr + OpenCode + OmniRoute + Ollama + Engram.",
@@ -2452,6 +2592,20 @@
       "desc": "🚀 A lightweight, zero-cost AI proxy inspired by OmniRoute (https://github.com/diegosouzapw/OmniRoute). Implements full OpenAI v1 specification compatibility with automatic resilient fallbacks for IDE extensions like Continue, Cline, and Cursor.",
       "url": "https://github.com/gapolli/omniroute-lite",
       "updated": "2026-12-05"
+    },
+    {
+      "repo": "Gustyx-Power/Xtra-AndroidROM-Toolkit",
+      "stars": 6,
+      "desc": "ROM Toolkit is a lightweight, cross-platform tool for unpacking and repacking payload.bin files from Android ROMs. Designed for use on Termux (Android), Linux, and Windows. Includes automation scripts, dependency management, and credit to original payload dumper authors.",
+      "url": "https://github.com/Gustyx-Power/Xtra-AndroidROM-Toolkit",
+      "updated": "2026-07-11"
+    },
+    {
+      "repo": "hdl/Termux-packages",
+      "stars": 6,
+      "desc": "Electronic design automation (EDA) package recipes for Termux (Android)",
+      "url": "https://github.com/hdl/Termux-packages",
+      "updated": "2024-04-16"
     },
     {
       "repo": "Kaiser0733/rivet",
@@ -2487,6 +2641,13 @@
       "desc": "",
       "url": "https://github.com/techtonic2025/Claude-Code_OmniRoute-Usb",
       "updated": "2026-10-20"
+    },
+    {
+      "repo": "tmrisdaone/hermes-skills",
+      "stars": 6,
+      "desc": "🚀 The ultimate powerhouse of Termux-specific AI skills. High-performance GPU acceleration (Zink), Android device automation, and advanced deployment workflows for the autonomous age. Built for speed, built for Android. ⚡",
+      "url": "https://github.com/tmrisdaone/hermes-skills",
+      "updated": "2026-10-13"
     },
     {
       "repo": "xyluxx/token-saving-blueprints",
@@ -2608,6 +2769,13 @@
       "updated": "2026-12-21"
     },
     {
+      "repo": "AARENKAY/ffmpeg-termux-tools",
+      "stars": 4,
+      "desc": "FFmpeg automation scripts for Android Termux — easy to use, non-coder friendly",
+      "url": "https://github.com/AARENKAY/ffmpeg-termux-tools",
+      "updated": "2026-11-06"
+    },
+    {
       "repo": "AbuZar-Ansarii/Termux-MCP",
       "stars": 4,
       "desc": "Control your phone via Termux MCP Sever with any AI",
@@ -2720,6 +2888,13 @@
       "updated": "2026-12-15"
     },
     {
+      "repo": "Vaizer0/zero-termux",
+      "stars": 4,
+      "desc": "Unified Termux ecosystem for Android developers: a modular bash CLI, AI and developer tools, automation, and a signed APT package repository.",
+      "url": "https://github.com/Vaizer0/zero-termux",
+      "updated": "2026-09-18"
+    },
+    {
       "repo": "wujie272/termux-mcp",
       "stars": 4,
       "desc": "Android MCP Server — control your Android phone from AI via Model Context Protocol",
@@ -2797,6 +2972,13 @@
       "updated": "2026-10-27"
     },
     {
+      "repo": "marx161-cmd/Cybersyn",
+      "stars": 3,
+      "desc": "Android-native, system-signed automation brain — trigger/action engine with logcat context source, Termux scripting, MQTT relay, and root-level device control. Forked from OpenTasker.",
+      "url": "https://github.com/marx161-cmd/Cybersyn",
+      "updated": "2026-11-26"
+    },
+    {
       "repo": "nelvinzfx/termux-mcp-shell",
       "stars": 3,
       "desc": "",
@@ -2832,11 +3014,25 @@
       "updated": "2026-06-08"
     },
     {
+      "repo": "SHalimoosavi/SYJ-TalentFlow-Cli",
+      "stars": 3,
+      "desc": "SYJ TalentFlow CLI is an open-source AI-powered recruitment automation toolkit that intelligently parses resumes, matches candidates to job descriptions, generates interview questions, creates recruiter email templates, and produces professional hiring reports. Built with Node.js, it runs on Windows",
+      "url": "https://github.com/SHalimoosavi/SYJ-TalentFlow-Cli",
+      "updated": "2026-12-12"
+    },
+    {
       "repo": "xnylh502/AndroidAssistant",
       "stars": 3,
       "desc": "On-device AI coding agent for Android: chat with an LLM that reads/edits files, runs real Termux shell commands, and manages a coding environment. Kotlin + Jetpack Compose. Bring your own API key.",
       "url": "https://github.com/xnylh502/AndroidAssistant",
       "updated": "2026-11-10"
+    },
+    {
+      "repo": "zimiaonei/android-termux-uiauto-guide",
+      "stars": 3,
+      "desc": "Non-root Android pure UI-tree automation & Termux loopback ADB offline scheduling framework with CLI guide and AI prompt library",
+      "url": "https://github.com/zimiaonei/android-termux-uiauto-guide",
+      "updated": "2026-12-04"
     },
     {
       "repo": "AAzzAAzzAAzzAA/tavo-any-mcp",
@@ -2872,6 +3068,13 @@
       "desc": "Windows Android Studio development environment based on Termux sandbox - MCP integrations for APK building",
       "url": "https://github.com/bochang999/windows-code-mode",
       "updated": "2026-05-25"
+    },
+    {
+      "repo": "codyandersan/TermuxAgent",
+      "stars": 2,
+      "desc": "An ambitious coding and phone automation assistant for Android. Supercharged with Shizuku and Termux.",
+      "url": "https://github.com/codyandersan/TermuxAgent",
+      "updated": "2026-10-22"
     },
     {
       "repo": "delusional-png/gemini-neon-termux",
@@ -2963,6 +3166,181 @@
       "desc": "Hermes AI agent installer for Termux - own W8BDCR code",
       "url": "https://github.com/w8bdcr-official/W8BDCR-Hermes-Own",
       "updated": "2026-12-08"
+    },
+    {
+      "repo": "Ahmed-ctrl-bug/awesome-free-ai-tools-for-freelancers",
+      "stars": 1,
+      "desc": "A curated list of free AI tools for freelancers and creators",
+      "url": "https://github.com/Ahmed-ctrl-bug/awesome-free-ai-tools-for-freelancers",
+      "updated": "2026-10-19"
+    },
+    {
+      "repo": "Aiblogfirst/awesome-free-ai-social-media-tools",
+      "stars": 1,
+      "desc": "A curated list of free-tier AI tools for social media automation, video generation, and content creation (2026 Edition).",
+      "url": "https://github.com/Aiblogfirst/awesome-free-ai-social-media-tools",
+      "updated": "2026-01-28"
+    },
+    {
+      "repo": "amardeeplakshkar/awesome-free-ai-tools",
+      "stars": 1,
+      "desc": "Free AI tools: 67 free AI tools that are not chatbots - AI image, video, audio, writing and study tools with a genuine free plan and no credit card, entries verified before listing.",
+      "url": "https://github.com/amardeeplakshkar/awesome-free-ai-tools",
+      "updated": "2026-12-28"
+    },
+    {
+      "repo": "mytoolster/awesome-free-ai-tools",
+      "stars": 1,
+      "desc": "A curated list of free AI tools and APIs — no credit card required",
+      "url": "https://github.com/mytoolster/awesome-free-ai-tools",
+      "updated": "2026-10-07"
+    },
+    {
+      "repo": "SRSS-26/awesome-free-ai-tools",
+      "stars": 1,
+      "desc": "Curated, link-checked list of free and low-cost AI tols, Claude skills, MCP servers and free AI APIs - wth notes on availability in Bangladesh.",
+      "url": "https://github.com/SRSS-26/awesome-free-ai-tools",
+      "updated": "2026-12-07"
+    },
+    {
+      "repo": "alsaid20/awesome-free-ai-tools",
+      "stars": 0,
+      "desc": "A curated list of free AI tools for creators and founders",
+      "url": "https://github.com/alsaid20/awesome-free-ai-tools",
+      "updated": "2026-06-14"
+    },
+    {
+      "repo": "dailyoffs/awesome-free-ai-tools",
+      "stars": 0,
+      "desc": "A practical list of free AI tools, what their free plans really include, and how to check limits before you upgrade.",
+      "url": "https://github.com/dailyoffs/awesome-free-ai-tools",
+      "updated": "2026-12-26"
+    },
+    {
+      "repo": "duyanh136/awesome-free-ai-coding-tools",
+      "stars": 0,
+      "desc": "🚀 Curated list of 100% Free & Ad-supported AI Coding Agents & Copilot Alternatives (Freebuff, Cline, Roo Code, Windsurf). 0 USD inference & theme rewards!",
+      "url": "https://github.com/duyanh136/awesome-free-ai-coding-tools",
+      "updated": "2026-11-06"
+    },
+    {
+      "repo": "feyroozecode/awesome-ai-free-tools",
+      "stars": 0,
+      "desc": "Awesome Free Ai Tools",
+      "url": "https://github.com/feyroozecode/awesome-ai-free-tools",
+      "updated": "2026-04-26"
+    },
+    {
+      "repo": "freeaitoolsstation/awesome-free-ai-tools",
+      "stars": 0,
+      "desc": "A curated list of free online AI, image, PDF and productivity tools — no sign-up. By Free AI Tools Station.",
+      "url": "https://github.com/freeaitoolsstation/awesome-free-ai-tools",
+      "updated": "2026-12-12"
+    },
+    {
+      "repo": "GagnDeep/awesome-best-ai-tools-for-freelancers-2026",
+      "stars": 0,
+      "desc": "",
+      "url": "https://github.com/GagnDeep/awesome-best-ai-tools-for-freelancers-2026",
+      "updated": "2026-03-29"
+    },
+    {
+      "repo": "hlm428/awesome-free-ai-tools",
+      "stars": 0,
+      "desc": "Curated directory of free AI tools for making money. 50+ tools, 12 guides, 100+ prompts.",
+      "url": "https://github.com/hlm428/awesome-free-ai-tools",
+      "updated": "2026-06-22"
+    },
+    {
+      "repo": "Jr-fernando/awesome-300-free-ai-tools-veo-3-telegram-bots-2027",
+      "stars": 0,
+      "desc": "Awesome 300+ Free AI Tools, Google Veo 3.1 4K Compilers & 24/7 Telegram Bots Master Directory (2027)",
+      "url": "https://github.com/Jr-fernando/awesome-300-free-ai-tools-veo-3-telegram-bots-2027",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "klxing042-pixel/awesome-free-ai-tools",
+      "stars": 0,
+      "desc": "Screened free AI tools and credits, verified before use",
+      "url": "https://github.com/klxing042-pixel/awesome-free-ai-tools",
+      "updated": "2026-12-26"
+    },
+    {
+      "repo": "mhsupto7860/awesome-free-ai-tools",
+      "stars": 0,
+      "desc": "A curated directory of useful AI tools, free tiers, and open-source alternatives—organized by use case and maintained with community review.",
+      "url": "https://github.com/mhsupto7860/awesome-free-ai-tools",
+      "updated": "2026-12-13"
+    },
+    {
+      "repo": "minohodashyand/Awesome-Free-AI-Tools-and-Templates",
+      "stars": 0,
+      "desc": "​A curated list of next-gen free AI tools, prompts, and digital assets for creators and entrepreneurs.",
+      "url": "https://github.com/minohodashyand/Awesome-Free-AI-Tools-and-Templates",
+      "updated": "2026-05-28"
+    },
+    {
+      "repo": "NexForge-AI/awesome-free-online-tools",
+      "stars": 0,
+      "desc": "A curated list of free, no-signup-required online tools — PDF editors, calculators, image tools, SEO checkers, generators & more. Contributions welcome!",
+      "url": "https://github.com/NexForge-AI/awesome-free-online-tools",
+      "updated": "2026-09-07"
+    },
+    {
+      "repo": "nexusguardus/awesome-free-ai-tools",
+      "stars": 0,
+      "desc": "",
+      "url": "https://github.com/nexusguardus/awesome-free-ai-tools",
+      "updated": "2026-05-16"
+    },
+    {
+      "repo": "nitesh-patel-01/awesome-free-ai-tools",
+      "stars": 0,
+      "desc": "Awesome Free AI Tools - 30 free AI tools for chat, writing, images, video, audio, coding and research. Free tiers only.",
+      "url": "https://github.com/nitesh-patel-01/awesome-free-ai-tools",
+      "updated": "2026-11-06"
+    },
+    {
+      "repo": "raajmythrika-gif/awesome-free-ai-tools",
+      "stars": 0,
+      "desc": "",
+      "url": "https://github.com/raajmythrika-gif/awesome-free-ai-tools",
+      "updated": "2026-12-06"
+    },
+    {
+      "repo": "rudiazhari69/awesome-free-ai-tools",
+      "stars": 0,
+      "desc": "Curated directory of AI tools with a real free tier — free limits stated where verified, no trials, no affiliate links.",
+      "url": "https://github.com/rudiazhari69/awesome-free-ai-tools",
+      "updated": "2026-11-16"
+    },
+    {
+      "repo": "Suraj708900/awesome-free-ai-apis-and-open-source-tools",
+      "stars": 0,
+      "desc": "Curated list of 56 free AI & dev APIs (limits from official pricing pages) and 116 open-source AI tools (GitHub API data), by AIUseFlow",
+      "url": "https://github.com/Suraj708900/awesome-free-ai-apis-and-open-source-tools",
+      "updated": "2026-10-17"
+    },
+    {
+      "repo": "thirstyeggplant/awesome-free-ai-tools",
+      "stars": 0,
+      "desc": "AI tools you can use without paying: chat assistants, image, video and sound makers, writing and coding helpers, models to run on your own computer, and free courses.",
+      "url": "https://github.com/thirstyeggplant/awesome-free-ai-tools",
+      "updated": "2026-12-05"
+    },
+    {
+      "repo": "tioraicom/awesome-free-ai-tools",
+      "stars": 0,
+      "desc": "A curated list of useful free, freemium, and open-source AI tools.",
+      "url": "https://github.com/tioraicom/awesome-free-ai-tools",
+      "updated": "2026-08-19"
+    },
+    {
+      "repo": "xyvara/awesome-free-ai-tools",
+      "stars": 0,
+      "desc": "A curated index of high-quality free AI tools for video, voice, image, automation and productivity, maintained by Xyvara Labs.",
+      "url": "https://github.com/xyvara/awesome-free-ai-tools",
+      "updated": "2026-12-27"
     }
   ]
 }
