@@ -1,7 +1,7 @@
 {
   "generated": "20261229",
-  "query": "termux-mcp opencode-plugin omniroute termux-ai mcp-android free-llm-api opencode-skills awesome-mcp termux-tools free-openai-api ai-coding-agent-termux claude-code-mcp termux-automation awesome-ai-free opencode-agent-skills llm-gateway mcp-tools-collection ecosystem mine",
-  "count": 546,
+  "query": "termux-mcp opencode-plugin omniroute termux-ai mcp-android free-llm-api opencode-skills awesome-mcp termux-tools free-openai-api ai-coding-agent-termux claude-code-mcp termux-automation awesome-ai-free opencode-agent-skills llm-gateway mcp-tools-collection termux-pkg-ai mcp-free ecosystem mine",
+  "count": 598,
   "items": [
     {
       "repo": "affaan-m/ECC",
@@ -137,6 +137,13 @@
       "updated": "2026-12-29"
     },
     {
+      "repo": "mutonby/openshorts",
+      "stars": 10955,
+      "desc": "Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU speed from $12/mo. MCP server and API for AI agents.",
+      "url": "https://github.com/mutonby/openshorts",
+      "updated": "2026-12-29"
+    },
+    {
       "repo": "maximhq/bifrost",
       "stars": 10731,
       "desc": "Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compatible API for 10,000+ models, with failover, load balancing, semantic caching, virtual keys, budgets and MCP Code Mode. Works with any SDK or agent and adds under 200µs of overhead",
@@ -148,6 +155,13 @@
       "stars": 10138,
       "desc": "Gentle-AI configures the AI coding agents you already use: Claude Code, Cursor, OpenCode, Codex, Pi, and more. Choose persistent memory, Organic-Driven Development, curated skills, MCP servers, personas, and optional bounded review. Open source, no agent lock-in.",
       "url": "https://github.com/Gentleman-Programming/gentle-ai",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "irinabuht12-oss/google-ads-meta-ads-mcp",
+      "stars": 9883,
+      "desc": "Google Ads MCP server + Meta Ads MCP (Facebook Ads MCP) + Google Analytics MCP (GA4) + Search Console in one hosted remote MCP for Claude, ChatGPT, Cursor & n8n: OAuth login, no API keys, approval-gated writes, 7-day free trial. By Ryze AI.",
+      "url": "https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp",
       "updated": "2026-12-29"
     },
     {
@@ -169,6 +183,13 @@
       "stars": 9172,
       "desc": "An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and shows its work. Works with Claude Code, Codex, Cursor, Gemini CLI, OpenCode and GitHub Copilot.",
       "url": "https://github.com/Oldcircle/geo-sleuth",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "idosal/git-mcp",
+      "stars": 8591,
+      "desc": "Put an end to code hallucinations! GitMCP is a free, open-source, remote MCP server for any GitHub project",
+      "url": "https://github.com/idosal/git-mcp",
       "updated": "2026-12-29"
     },
     {
@@ -263,6 +284,13 @@
       "updated": "2026-12-29"
     },
     {
+      "repo": "atilaahmettaner/tradingmcp",
+      "stars": 5437,
+      "desc": "MCP server for market analysis in AI assistants: quotes, options, smart-money analysis, walk-forward backtests and news sentiment for stocks, crypto, FX and metals. 13 tools. Self-host free, or use the hosted version, TradingMCP.",
+      "url": "https://github.com/atilaahmettaner/tradingmcp",
+      "updated": "2026-12-28"
+    },
+    {
       "repo": "Minglink/dsh-infinite-gen-5",
       "stars": 5437,
       "desc": "无限五代 IG5 — Full-Auto AI Reverse Engineering Workbench & MCP Server for DeepSeek Harness, Claude Code, Antigravity & Codex (Ghidra + x64dbg + Unicorn + Built-in xdec + Auto-Unpacker)",
@@ -291,6 +319,20 @@
       "updated": "2026-12-29"
     },
     {
+      "repo": "hi-godot/godot-ai",
+      "stars": 4428,
+      "desc": "Production-grade MCP server and AI tools for the Godot engine. A Snap to install. Totally free and fun.",
+      "url": "https://github.com/hi-godot/godot-ai",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "strelov1/freehire",
+      "stars": 4264,
+      "desc": "Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension.",
+      "url": "https://github.com/strelov1/freehire",
+      "updated": "2026-12-29"
+    },
+    {
       "repo": "gnekt/My-Brain-Is-Full-Crew",
       "stars": 3999,
       "desc": "Built by a PhD who couldn't make any other second brain stick. You dump thoughts in chat and 8 AI agents + 14 skills organize your vault, links, meetings, email and deadlines on Claude Code, Codex CLI, Antigravity CLI and OpenCode, in any language.",
@@ -302,6 +344,13 @@
       "stars": 3994,
       "desc": "Open-source, self-hosted AI penetration testing framework: maps your attack surface into a graph, autonomously exploits it from a Kali sandbox with human approval gates, and opens PRs that fix what it finds. MCP both ways: plug in any MCP server as a tool, or drive RedAmon from Claude Code or your o",
       "url": "https://github.com/samugit83/redamon",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "neka-nat/freecad-mcp",
+      "stars": 3925,
+      "desc": "FreeCAD MCP(Model Context Protocol) server",
+      "url": "https://github.com/neka-nat/freecad-mcp",
       "updated": "2026-12-29"
     },
     {
@@ -368,6 +417,13 @@
       "updated": "2026-12-29"
     },
     {
+      "repo": "LingCore/WinShun",
+      "stars": 2669,
+      "desc": "Win顺：免费开源的 Windows 快速搜索启动器。双击 Ctrl，拼音秒搜文件、全文搜索 Word/Excel/PDF、剪贴板历史（代替 Win+V）、对话框搜索、任务栏搜索、插件、AI 助手 MCP。Free Windows search launcher: pinyin file search, full-text search, clipboard history, MCP server. Everything/Listary alternative.",
+      "url": "https://github.com/LingCore/WinShun",
+      "updated": "2026-12-29"
+    },
+    {
       "repo": "theJayTea/WritingTools",
       "stars": 2586,
       "desc": "The world's smartest system-wide grammar assistant; a better version of the Apple Intelligence Writing Tools. Works on Windows, Linux, & macOS, with the free Gemini API, local LLMs, & more.",
@@ -431,6 +487,13 @@
       "updated": "2026-12-28"
     },
     {
+      "repo": "zhitongblog/solomd",
+      "stars": 2055,
+      "desc": "Free open-source Typora & Obsidian alternative (~15 MB, Tauri/Rust). Pure WYSIWYG, whole-note mindmap, tldraw/Excalidraw whiteboards, 5-platform E2EE sync, 9-format export, local AI & 16-tool MCP server.",
+      "url": "https://github.com/zhitongblog/solomd",
+      "updated": "2026-12-29"
+    },
+    {
       "repo": "vshulcz/deja-vu",
       "stars": 2049,
       "desc": "Zero-cloud local memory for Claude Code, Codex, Cursor, OpenCode, Gemini CLI (+50 more). Indexes session logs on disk, local MCP server, sub-ms search.",
@@ -470,6 +533,13 @@
       "stars": 1963,
       "desc": "hacking-tool termux-tools termux noob-friendly instagram-bot bruteforce-password-cracker wordlist-technique",
       "url": "https://github.com/Hackertrackersj/Instabruteforce",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "rustyardorg/rustyard",
+      "stars": 1948,
+      "desc": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+      "url": "https://github.com/rustyardorg/rustyard",
       "updated": "2026-12-29"
     },
     {
@@ -520,6 +590,13 @@
       "desc": "Gemini auth plugin for opencode",
       "url": "https://github.com/jenslys/opencode-gemini-auth",
       "updated": "2026-12-28"
+    },
+    {
+      "repo": "mithun50/openclaw-termux",
+      "stars": 1775,
+      "desc": "Run OpenClaw AI Gateway on Android — standalone Flutter app with built-in terminal, web dashboard, and one-tap setup. Also available as a Termux CLI package.",
+      "url": "https://github.com/mithun50/openclaw-termux",
+      "updated": "2026-12-29"
     },
     {
       "repo": "21stware/bowel",
@@ -599,6 +676,27 @@
       "updated": "2026-12-28"
     },
     {
+      "repo": "INSANE0777/Awwwards-mcp",
+      "stars": 1444,
+      "desc": "Free, open-source MCP server that gives AI coding agents (Claude Code, Codex, Cursor, OpenCode, ZCode…) design inspiration from award-winning websites - search with real screenshots, pull design DNA, capture and record live sites. A Mobbin alternative. No API key.",
+      "url": "https://github.com/INSANE0777/Awwwards-mcp",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "pipeboard-co/meta-ads-mcp",
+      "stars": 1419,
+      "desc": "Meta Ads (Facebook/Instagram) MCP server for Claude, ChatGPT, Perplexity & Cursor — the Meta node of Pipeboard’s 5-platform family (+ Google, TikTok, Snap, Reddit). Hosted remote MCP, badged Meta Business Partner, free plan — no self-hosting required.",
+      "url": "https://github.com/pipeboard-co/meta-ads-mcp",
+      "updated": "2026-12-28"
+    },
+    {
+      "repo": "TargetZero1/paperbat",
+      "stars": 1382,
+      "desc": "Free, offline PDF editor built in pure Rust. 6.3 MB desktop app (Tauri + Leptos WASM), 36-command CLI, and 23-tool sandboxed MCP server.",
+      "url": "https://github.com/TargetZero1/paperbat",
+      "updated": "2026-12-29"
+    },
+    {
       "repo": "griffinmartin/opencode-claude-auth",
       "stars": 1332,
       "desc": "OpenCode 2 plugin that uses your existing Claude Code credentials — no separate login needed.",
@@ -613,10 +711,24 @@
       "updated": "2026-12-29"
     },
     {
+      "repo": "codingstella/Lightswind-UI-Library",
+      "stars": 1304,
+      "desc": "Animated React and Tailwind CSS components, blocks and templates. 340+ components (210+ free, MIT): 3D, WebGL backgrounds, text effects, cursors and liquid glass. Install as source code with the CLI, or through the MCP server in Claude, Cursor and Copilot.",
+      "url": "https://github.com/codingstella/Lightswind-UI-Library",
+      "updated": "2026-12-28"
+    },
+    {
       "repo": "jaw9c/awesome-remote-mcp-servers",
       "stars": 1274,
       "desc": "Remote MCP Servers",
       "url": "https://github.com/jaw9c/awesome-remote-mcp-servers",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "hridaya423/kelvin",
+      "stars": 1272,
+      "desc": "PCB design, reimagined. A free, open-source PCB design tool in Rust that opens and saves KiCad 10 projects, with an MCP server for AI agents.",
+      "url": "https://github.com/hridaya423/kelvin",
       "updated": "2026-12-29"
     },
     {
@@ -659,6 +771,13 @@
       "stars": 1150,
       "desc": "AI-powered travel hacking and search with cash, points, miles, and award flights. Drop-in skills and MCP servers for Claude, Codex, and OpenCode.",
       "url": "https://github.com/borski/travel-hacking-toolkit",
+      "updated": "2026-12-28"
+    },
+    {
+      "repo": "marc-shade/world-intel-mcp",
+      "stars": 1133,
+      "desc": "160-tool MCP server for real-time global intelligence from free public APIs: markets, liquidity, prediction markets, SEC filings, conflict, military, aircraft-cohort early warning, migration and border flows, cyber, climate, news and more. Dated observation history, 29 research prompts, cited briefs",
+      "url": "https://github.com/marc-shade/world-intel-mcp",
       "updated": "2026-12-28"
     },
     {
@@ -767,6 +886,20 @@
       "updated": "2026-12-29"
     },
     {
+      "repo": "dondai1234/master-fetch",
+      "stars": 912,
+      "desc": "MCP server for web fetching with Cloudflare bypass, Trafilatura extraction, and smart routing. Free, self-hosted, no API keys.",
+      "url": "https://github.com/dondai1234/master-fetch",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "arwidcool/BetterSPICE",
+      "stars": 908,
+      "desc": "Free, open-source circuit simulator that runs while you draw. Wires show their voltage live, and full SPICE analyses match ngspice. Windows, macOS, Linux and the browser. KiCad, EasyEDA and LTspice import, MCP server for AI agents.",
+      "url": "https://github.com/arwidcool/BetterSPICE",
+      "updated": "2026-12-29"
+    },
+    {
       "repo": "hg552/magpie-armor",
       "stars": 903,
       "desc": "Armor: prompt-hardening, refusal retry and optional best-of-N provider plugin for magpie / OpenCode",
@@ -809,6 +942,13 @@
       "updated": "2026-12-25"
     },
     {
+      "repo": "morajabi/poo",
+      "stars": 836,
+      "desc": "💩 Find and safely free the disk space your dev work eats: builds, caches, simulators and agent worktrees. macOS menu bar app, CLI and MCP server.",
+      "url": "https://github.com/morajabi/poo",
+      "updated": "2026-12-29"
+    },
+    {
       "repo": "Mr-G0b3y/GbyFB",
       "stars": 836,
       "desc": "Tools termux hack facebook",
@@ -820,6 +960,13 @@
       "stars": 833,
       "desc": "Verbalized Sampling, a training-free prompting strategy to mitigate mode collapse in LLMs by requesting responses with probabilities. Achieves 2-3x diversity improvement while maintaining quality. Model-agnostic framework with CLI/API for creative writing, synthetic data generation, and dialogue sim",
       "url": "https://github.com/CHATS-lab/verbalized-sampling",
+      "updated": "2026-12-28"
+    },
+    {
+      "repo": "erickochen/purple",
+      "stars": 831,
+      "desc": "Free, open-source terminal SSH manager and SSH config editor for macOS and Linux. Syncs ~/.ssh/config with 18 cloud providers, monitors SSH tunnels, manages Docker and Podman containers over SSH and has an MCP server for AI agents. Single Rust binary, MIT licensed.",
+      "url": "https://github.com/erickochen/purple",
       "updated": "2026-12-28"
     },
     {
@@ -856,6 +1003,13 @@
       "desc": "Vui Nano — a small, context-aware text-to-speech model trained on real conversations. 219M active params (305M total), Apache 2.0, voice cloning, streaming, runs on CPU (dependency-free C build). Ships with a full real-time voice assistant: WebRTC, ASR, local LLM, OpenAI Realtime API compatible.",
       "url": "https://github.com/fluxions-ai/vui",
       "updated": "2026-12-29"
+    },
+    {
+      "repo": "msrbuilds/elementor-mcp",
+      "stars": 787,
+      "desc": "WordPress MCP server with 249 Free tools and 606 total with Pro for building pages, managing content, and operating your site. Availability depends on installed integrations and enabled tools.",
+      "url": "https://github.com/msrbuilds/elementor-mcp",
+      "updated": "2026-12-28"
     },
     {
       "repo": "RyensX/OpenCodex",
@@ -907,6 +1061,13 @@
       "updated": "2026-12-27"
     },
     {
+      "repo": "genomoncology/biomcp",
+      "stars": 712,
+      "desc": "Free biomedical MCP server and command line tool. Search PubMed, ClinicalTrials.gov, ClinVar, openFDA and more from Claude, ChatGPT or any AI agent.",
+      "url": "https://github.com/genomoncology/biomcp",
+      "updated": "2026-12-28"
+    },
+    {
       "repo": "VaimpierOfficial/Vaim-sms",
       "stars": 706,
       "desc": "THIS TOOL IS FOR DDOS ATTACK ON PHONE NUMBER YOU CAN USE THIS TOOL ON YOUR KALI LINUX OR TERMUX ALSO IF IS NOT WORK THEN PLEASE CONTACT ME IN \"VAIMPIER RITIK\" YOUTUBE CHANNEL THANKYOU FOR COMING HERE ......",
@@ -942,6 +1103,13 @@
       "updated": "2026-12-25"
     },
     {
+      "repo": "barry-ran/QuickDesk",
+      "stars": 688,
+      "desc": "QuickDesk is the first AI-native remote desktop — an open-source, free application with a built-in MCP (Model Context Protocol) Server that lets any AI agent see and control remote computers.",
+      "url": "https://github.com/barry-ran/QuickDesk",
+      "updated": "2026-12-28"
+    },
+    {
       "repo": "kwakseongjae/oh-my-design",
       "stars": 686,
       "desc": "Give your AI coding agent a design system. One command installs 500+ quality-graded company DESIGN.md references + skills into Claude Code, Codex, Cursor, and OpenCode. Free, MIT, zero AI calls.",
@@ -974,6 +1142,13 @@
       "stars": 649,
       "desc": "Run the DeepSeek Harness AI agent natively on Android — no root, no Termux, extension center included | 手机本地运行 DeepSeek Agent，免 Root 免 Termux",
       "url": "https://github.com/Soodok/Deepseek-Harness-Local-Android",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "mirli-ai/soundbox",
+      "stars": 648,
+      "desc": "Free, open-source alternative to ElevenLabs and Suno: AI sound effects, music with lyrics, text-to-speech and voice cloning from open-weight models. Desktop app for Windows, macOS and Linux, an HTTP API, and a 49-tool MCP server with skills for Claude Code.",
+      "url": "https://github.com/mirli-ai/soundbox",
       "updated": "2026-12-29"
     },
     {
@@ -1164,6 +1339,13 @@
       "desc": "Portkey AI provides an open-source gateway for developers routing LLM requests across providers, with fallbacks and caching built in. Runs on Windows and Linux for multi-model app backends.",
       "url": "https://github.com/krivera44/portkey-ai",
       "updated": "2026-12-29"
+    },
+    {
+      "repo": "Juanhacker051/FOTOSPLOIT-",
+      "stars": 444,
+      "desc": "*FotoSploit*  $ git clone https://github.com/Cesar-Hack-Gray/FotoSploit $ cd FotoSploit $ chmod +x * $ bash install sh $ ./FotoSploit $ show options  =================================================  *instalar metasploit no termux(Facilmente)*  comandos para instalar metasploit no termux   1:   apt",
+      "url": "https://github.com/Juanhacker051/FOTOSPLOIT-",
+      "updated": "2026-12-25"
     },
     {
       "repo": "kael-odin/awesome-academic-research-skills",
@@ -2650,6 +2832,13 @@
       "updated": "2026-12-22"
     },
     {
+      "repo": "ivam3/termux-oracle",
+      "stars": 17,
+      "desc": "The Knowledge Hub of Ivam3 by Cinderella with the entire i-HakLab and Termux-Packages ecosystem. Designed to enable AI assistants to understand, consult, and explain the Linux ecosystem on the Android operating system over Termux.",
+      "url": "https://github.com/ivam3/termux-oracle",
+      "updated": "2026-12-12"
+    },
+    {
       "repo": "Nam0101/android-mcp-toolkit",
       "stars": 17,
       "desc": "A growing collection of MCP tools for Android Development. Currently features a deterministic Figma-SVG-to-Android-XML converter, with plans for Gradle analysis, Resource management, and ADB integration tools.",
@@ -2865,6 +3054,13 @@
       "desc": "A curated list of awesome free AI tools",
       "url": "https://github.com/bilalsyr/awesome-free-ai-tools",
       "updated": "2026-12-25"
+    },
+    {
+      "repo": "codedwithlikhon/Super-Gemini",
+      "stars": 9,
+      "desc": "Super-Gemini is a local-first, agentic AI system designed to run on Termux combines powerful terminal emulation with an extensive Linux package collection. Android and act as a universal developer + productivity agent.",
+      "url": "https://github.com/codedwithlikhon/Super-Gemini",
+      "updated": "2026-09-13"
     },
     {
       "repo": "localaivn/esp32-c6-omniroute",
@@ -3224,6 +3420,13 @@
       "updated": "2026-12-28"
     },
     {
+      "repo": "SHalimoosavi/SYJ-SCHOLAR-AI",
+      "stars": 5,
+      "desc": "SYJ Scholar AI transforms any PDF into a complete study package — summaries, notes, flashcards, quizzes, and exam prep — all powered by free, open-source AI running entirely on your Android phone through Termux.",
+      "url": "https://github.com/SHalimoosavi/SYJ-SCHOLAR-AI",
+      "updated": "2026-12-12"
+    },
+    {
       "repo": "shipking-ai/omniharness",
       "stars": 5,
       "desc": "Local-first agent harness for OmniRoute and any model: Go + npm terminal UIs, modes, web and desktop.",
@@ -3441,6 +3644,13 @@
       "updated": "2026-10-07"
     },
     {
+      "repo": "KintCark/Comfyui-Android-Install-Termux-Simplified",
+      "stars": 3,
+      "desc": "I simplify the process of installing comfyui on android caus most people only use native ai or don't want to wait almost an hour to install it on termix like myself over the years I've cluttered the main comfyui install guide so this one is for fast quick up and running version most packages are inc",
+      "url": "https://github.com/KintCark/Comfyui-Android-Install-Termux-Simplified",
+      "updated": "2026-07-23"
+    },
+    {
       "repo": "KrypticKode007/Golden-Agent",
       "stars": 3,
       "desc": "Autonomous multi-agent DAG orchestration platform, hybrid AST RAG engine, and autonomic self-healing cognitive runtime. Features tiered local/cloud LLM routing, MCP tool hub, sandboxed execution, HITL guardrails, FastAPI REST/SSE gateway, and visual monitoring for Linux, Termux, and enterprise cloud",
@@ -3460,6 +3670,13 @@
       "desc": "Android-native, system-signed automation brain — trigger/action engine with logcat context source, Termux scripting, MQTT relay, and root-level device control. Forked from OpenTasker.",
       "url": "https://github.com/marx161-cmd/Cybersyn",
       "updated": "2026-11-26"
+    },
+    {
+      "repo": "nastechai/app",
+      "stars": 3,
+      "desc": "Run OpenClaw AI Gateway on Android — standalone Flutter app with built-in terminal, web dashboard, and one-tap setup. Also available as a Termux CLI package.",
+      "url": "https://github.com/nastechai/app",
+      "updated": "2026-11-09"
     },
     {
       "repo": "nelvinzfx/termux-mcp-shell",
@@ -3588,6 +3805,13 @@
       "updated": "2026-05-17"
     },
     {
+      "repo": "LemonStudio-hub/exo-termux",
+      "stars": 2,
+      "desc": "Run Exo AI cluster on Termux (Android) – prebuilt .deb packages and deployment guide",
+      "url": "https://github.com/LemonStudio-hub/exo-termux",
+      "updated": "2026-11-01"
+    },
+    {
       "repo": "LexGridnev/adb-manager-mcp",
       "stars": 2,
       "desc": "📱 Autonomous Wireless ADB & Model Context Protocol (MCP) Server for Android Termux (QuickJS 3MB RAM + Python) with No-Root Phantom Process Killer Unlocker",
@@ -3658,6 +3882,13 @@
       "updated": "2026-10-19"
     },
     {
+      "repo": "ahmetcira7675-rgb/termux-repo",
+      "stars": 1,
+      "desc": "termux ai package repo",
+      "url": "https://github.com/ahmetcira7675-rgb/termux-repo",
+      "updated": "2026-07-26"
+    },
+    {
       "repo": "Aiblogfirst/awesome-free-ai-social-media-tools",
       "stars": 1,
       "desc": "A curated list of free-tier AI tools for social media automation, video generation, and content creation (2026 Edition).",
@@ -3670,6 +3901,20 @@
       "desc": "Free AI tools: 67 free AI tools that are not chatbots - AI image, video, audio, writing and study tools with a genuine free plan and no credit card, entries verified before listing.",
       "url": "https://github.com/amardeeplakshkar/awesome-free-ai-tools",
       "updated": "2026-12-28"
+    },
+    {
+      "repo": "emoair/qwen-code-termux-air",
+      "stars": 1,
+      "desc": "Qwen Code for Termux on Android arm64. Offline npm packages, native PTY, optional session import and local upgrades. 基于 QwenLM/qwen-code，接续 DioNanos 的 Termux 移植工作。",
+      "url": "https://github.com/emoair/qwen-code-termux-air",
+      "updated": "2026-12-16"
+    },
+    {
+      "repo": "Kangditandin/termux-mcp",
+      "stars": 1,
+      "desc": "Termux MCP server for Android - let AI agents control your phone via shell commands, file I/O and package management. 安卓 Termux 的 MCP 插件，实现安卓端 AI Agent 对手机的掌控，readme 附提权教程",
+      "url": "https://github.com/Kangditandin/termux-mcp",
+      "updated": "2026-10-19"
     },
     {
       "repo": "mytoolster/awesome-free-ai-tools",
@@ -3686,6 +3931,27 @@
       "updated": "2026-12-07"
     },
     {
+      "repo": "111111qq11qqq/kimi-termux-installer",
+      "stars": 0,
+      "desc": "One-click Kimi CLI (Moonshot AI) installer for Android/Termux, driven from a PC over ADB. Auto-patches tree-sitter grammars, compiles 150+ packages from source. Tested on Huawei P40 Pro → kimi 1.49.0",
+      "url": "https://github.com/111111qq11qqq/kimi-termux-installer",
+      "updated": "2026-07-19"
+    },
+    {
+      "repo": "A-R-BACKUP/AIMakersKit-DriverPackage-Termux-port",
+      "stars": 0,
+      "desc": "",
+      "url": "https://github.com/A-R-BACKUP/AIMakersKit-DriverPackage-Termux-port",
+      "updated": "2025-02-21"
+    },
+    {
+      "repo": "alaminboss22/AI-STUDIO-APP-BUILDER",
+      "stars": 0,
+      "desc": "Build Android APK & AAB on Android using Termux! A powerful Termux Android APK Builder for mobile app development, Gradle builds, Android SDK, WebView apps, APK signing, and release packaging. No PC required—build Android apps directly from your phone.",
+      "url": "https://github.com/alaminboss22/AI-STUDIO-APP-BUILDER",
+      "updated": "2026-12-05"
+    },
+    {
       "repo": "alsaid20/awesome-free-ai-tools",
       "stars": 0,
       "desc": "A curated list of free AI tools for creators and founders",
@@ -3700,11 +3966,46 @@
       "updated": "2026-12-26"
     },
     {
+      "repo": "DamnSit/Reconinstall",
+      "stars": 0,
+      "desc": "Official AI CLIs (Claude Code, Codex, Gemini, Qwen, and the next ones) on native Termux — environment reconnaissance, official packages, platform-binary bridges, verified installs with rollback.",
+      "url": "https://github.com/DamnSit/Reconinstall",
+      "updated": "2026-12-21"
+    },
+    {
+      "repo": "daoischain-bot/nekorouter",
+      "stars": 0,
+      "desc": "An AI gateway built to run natively on Android through Termux. Powered by Rust and packaged as a single aarch64 Android binary, with API key management and automatic rotation, multi-model routing with fallback, and a mobile-friendly dashboard.",
+      "url": "https://github.com/daoischain-bot/nekorouter",
+      "updated": "2026-12-18"
+    },
+    {
+      "repo": "davealone69-gif/termux-complete-setup",
+      "stars": 0,
+      "desc": "Complete Termux bootstrap & setup for Android – essential packages, Git/GitHub, Node.js, Python, development tools, and optional OmniRoute AI gateway",
+      "url": "https://github.com/davealone69-gif/termux-complete-setup",
+      "updated": "2026-09-21"
+    },
+    {
+      "repo": "davealone69-gif/termux-full-setup",
+      "stars": 0,
+      "desc": "Complete one-command Termux setup for Android: packages, GitHub/SSH, storage, Node/Python, optional OmniRoute AI gateway, aliases & boot scripts.",
+      "url": "https://github.com/davealone69-gif/termux-full-setup",
+      "updated": "2026-09-21"
+    },
+    {
       "repo": "duyanh136/awesome-free-ai-coding-tools",
       "stars": 0,
       "desc": "🚀 Curated list of 100% Free & Ad-supported AI Coding Agents & Copilot Alternatives (Freebuff, Cline, Roo Code, Windsurf). 0 USD inference & theme rewards!",
       "url": "https://github.com/duyanh136/awesome-free-ai-coding-tools",
       "updated": "2026-11-06"
+    },
+    {
+      "repo": "Fatalerorr69/starcore-v12-ai-package",
+      "stars": 0,
+      "desc": "STARCORE v12 - Kompletní GitHub Orchestrator • Android Termux • AI Analýza • Multi-Repo Sync",
+      "url": "https://github.com/Fatalerorr69/starcore-v12-ai-package",
+      "updated": "2026-08-29"
     },
     {
       "repo": "feyroozecode/awesome-ai-free-tools",
@@ -3728,11 +4029,25 @@
       "updated": "2026-03-29"
     },
     {
+      "repo": "Haiz14/termux-ai-ml",
+      "stars": 0,
+      "desc": "Information about installing various popular AI, ML packages on termux",
+      "url": "https://github.com/Haiz14/termux-ai-ml",
+      "updated": "2025-02-21"
+    },
+    {
       "repo": "hlm428/awesome-free-ai-tools",
       "stars": 0,
       "desc": "Curated directory of free AI tools for making money. 50+ tools, 12 guides, 100+ prompts.",
       "url": "https://github.com/hlm428/awesome-free-ai-tools",
       "updated": "2026-06-22"
+    },
+    {
+      "repo": "jedisecX/jedisec-termux-bootstrap",
+      "stars": 0,
+      "desc": "JediSec Termux Bootstrap v3 — Android/Termux-only environment installer. Phone-sane packages. AI category without ollama/chromadb.",
+      "url": "https://github.com/jedisecX/jedisec-termux-bootstrap",
+      "updated": "2026-09-27"
     },
     {
       "repo": "Jr-fernando/awesome-300-free-ai-tools-veo-3-telegram-bots-2027",
@@ -3763,6 +4078,13 @@
       "updated": "2026-05-28"
     },
     {
+      "repo": "mixailneAI/mixailneAI-TUR-Termux",
+      "stars": 0,
+      "desc": "Personal Termux repo by mixailneAI. A place for my own packages, built the way I want.",
+      "url": "https://github.com/mixailneAI/mixailneAI-TUR-Termux",
+      "updated": "2026-10-24"
+    },
+    {
       "repo": "NexForge-AI/awesome-free-online-tools",
       "stars": 0,
       "desc": "A curated list of free, no-signup-required online tools — PDF editors, calculators, image tools, SEO checkers, generators & more. Contributions welcome!",
@@ -3777,11 +4099,25 @@
       "updated": "2026-05-16"
     },
     {
+      "repo": "ngewa/termux-ai-tools",
+      "stars": 0,
+      "desc": "Installer, updater, and DEBIAN packaging scripts for OpenCode and Antigravity CLI (agy) in Termux",
+      "url": "https://github.com/ngewa/termux-ai-tools",
+      "updated": "2026-11-11"
+    },
+    {
       "repo": "nitesh-patel-01/awesome-free-ai-tools",
       "stars": 0,
       "desc": "Awesome Free AI Tools - 30 free AI tools for chat, writing, images, video, audio, coding and research. Free tiers only.",
       "url": "https://github.com/nitesh-patel-01/awesome-free-ai-tools",
       "updated": "2026-11-06"
+    },
+    {
+      "repo": "plangiyasmin-ai/termux-package-store",
+      "stars": 0,
+      "desc": "A simple Python-based package manager for Termux with categories and easy install.",
+      "url": "https://github.com/plangiyasmin-ai/termux-package-store",
+      "updated": "2025-11-06"
     },
     {
       "repo": "raajmythrika-gif/awesome-free-ai-tools",
@@ -3798,6 +4134,13 @@
       "updated": "2026-11-16"
     },
     {
+      "repo": "sp5394025-code/JarvisTamilAI",
+      "stars": 0,
+      "desc": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
+      "url": "https://github.com/sp5394025-code/JarvisTamilAI",
+      "updated": "2026-12-07"
+    },
+    {
       "repo": "Suraj708900/awesome-free-ai-apis-and-open-source-tools",
       "stars": 0,
       "desc": "Curated list of 56 free AI & dev APIs (limits from official pricing pages) and 116 open-source AI tools (GitHub API data), by AIUseFlow",
@@ -3805,11 +4148,32 @@
       "updated": "2026-10-17"
     },
     {
+      "repo": "theonlyshibair-ai/termux-for-noobs",
+      "stars": 0,
+      "desc": "Auto Installing needed packages for termux just with 3 clicks",
+      "url": "https://github.com/theonlyshibair-ai/termux-for-noobs",
+      "updated": "2025-08-22"
+    },
+    {
+      "repo": "TheStrongestOfTomorrow/OnlineAgent-Connector",
+      "stars": 0,
+      "desc": "Cross-platform Terminal CLI that hosts a local HTTP+WebSocket server so AI agents can connect via a pairing code. Works on Windows, Linux, macOS, FreeBSD, OpenBSD, and Android (Termux). Published as an npm package via GitHub Packages.",
+      "url": "https://github.com/TheStrongestOfTomorrow/OnlineAgent-Connector",
+      "updated": "2026-06-25"
+    },
+    {
       "repo": "thirstyeggplant/awesome-free-ai-tools",
       "stars": 0,
       "desc": "AI tools you can use without paying: chat assistants, image, video and sound makers, writing and coding helpers, models to run on your own computer, and free courses.",
       "url": "https://github.com/thirstyeggplant/awesome-free-ai-tools",
       "updated": "2026-12-05"
+    },
+    {
+      "repo": "timerloggedout-spec/ugreen-nas-skills",
+      "stars": 0,
+      "desc": "C12 - UGREEN Hackathon 2026 (Build AI NAS Skills on UGOS): entry identity home - R1 package sources (proposal + SKILL.md) and entry records. Identity home of the Termux Fleet UgreenSkills specialist app. Submission deliverables (PDF + ZIP) are cut from sources here; nothing is submitted from this re",
+      "url": "https://github.com/timerloggedout-spec/ugreen-nas-skills",
+      "updated": "2026-11-03"
     },
     {
       "repo": "tioraicom/awesome-free-ai-tools",
