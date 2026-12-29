@@ -1,13 +1,20 @@
 {
   "generated": "20261229",
-  "query": "termux-mcp opencode-plugin omniroute termux-ai mcp-android free-llm-api opencode-skills ecosystem mine",
-  "count": 288,
+  "query": "termux-mcp opencode-plugin omniroute termux-ai mcp-android free-llm-api opencode-skills awesome-mcp termux-tools ecosystem mine",
+  "count": 348,
   "items": [
     {
       "repo": "affaan-m/ECC",
       "stars": 331333,
       "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "url": "https://github.com/affaan-m/ECC",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "punkpeye/awesome-mcp-servers",
+      "stars": 99707,
+      "desc": "A collection of MCP servers.",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
       "updated": "2026-12-29"
     },
     {
@@ -95,6 +102,27 @@
       "updated": "2026-12-29"
     },
     {
+      "repo": "punkpeye/awesome-remote-mcp-servers",
+      "stars": 7034,
+      "desc": "A collection of remote MCP servers.",
+      "url": "https://github.com/punkpeye/awesome-remote-mcp-servers",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "mishakorzik/AllHackingTools",
+      "stars": 6735,
+      "desc": "All-in-One Hacking Tools For Hackers! And more hacking tools! For termux.",
+      "url": "https://github.com/mishakorzik/AllHackingTools",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "appcypher/awesome-mcp-servers",
+      "stars": 5872,
+      "desc": "Awesome MCP Servers - A curated list of Model Context Protocol servers",
+      "url": "https://github.com/appcypher/awesome-mcp-servers",
+      "updated": "2026-12-29"
+    },
+    {
       "repo": "hey-api/hey-api",
       "stars": 5664,
       "desc": "👨‍🚀 Turn API specifications into production-ready SDKs, validators, mocks, and more. 20+ plugins. Millions of weekly npm downloads. Used by Vercel, OpenCode, PayPal, AWS, Autodesk, and many more.",
@@ -109,10 +137,24 @@
       "updated": "2026-12-29"
     },
     {
+      "repo": "may215/awesome-termux-hacking",
+      "stars": 5021,
+      "desc": "⚡️An awesome list of the best Termux hacking tools",
+      "url": "https://github.com/may215/awesome-termux-hacking",
+      "updated": "2026-12-28"
+    },
+    {
       "repo": "Tarquinen/opencode-dynamic-context-pruning",
       "stars": 4643,
       "desc": "Dynamic context pruning plugin for OpenCode - intelligently manages conversation context to optimize token usage",
       "url": "https://github.com/Tarquinen/opencode-dynamic-context-pruning",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "wong2/awesome-mcp-servers",
+      "stars": 4438,
+      "desc": "A curated list of Model Context Protocol (MCP) servers",
+      "url": "https://github.com/wong2/awesome-mcp-servers",
       "updated": "2026-12-29"
     },
     {
@@ -130,6 +172,20 @@
       "updated": "2026-12-28"
     },
     {
+      "repo": "Gameye98/Lazymux",
+      "stars": 3810,
+      "desc": "termux tool installer",
+      "url": "https://github.com/Gameye98/Lazymux",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "TermuxHackz/X-osint",
+      "stars": 3012,
+      "desc": "This is an Open source intelligent framework ie an osint tool which gathers valid information about a phone number, user's email address, perform VIN Osint, and reverse, perform subdomain enumeration, able to find email from a name, and so much more. Best osint tool for Termux and linux",
+      "url": "https://github.com/TermuxHackz/X-osint",
+      "updated": "2026-12-29"
+    },
+    {
       "repo": "theJayTea/WritingTools",
       "stars": 2586,
       "desc": "The world's smartest system-wide grammar assistant; a better version of the Apple Intelligence Writing Tools. Works on Windows, Linux, & macOS, with the free Gemini API, local LLMs, & more.",
@@ -137,10 +193,31 @@
       "updated": "2026-12-28"
     },
     {
+      "repo": "noob-hackers/hacklock",
+      "stars": 2578,
+      "desc": "Hack Android Pattern From Termux With This Tool",
+      "url": "https://github.com/noob-hackers/hacklock",
+      "updated": "2026-12-28"
+    },
+    {
+      "repo": "Hax4us/TermuxBlack",
+      "stars": 2509,
+      "desc": "Termux repository for hacking tools and packages",
+      "url": "https://github.com/Hax4us/TermuxBlack",
+      "updated": "2026-12-29"
+    },
+    {
       "repo": "codejunkie99/agentic-stack",
       "stars": 2333,
       "desc": "One brain, many harnesses. Portable .agent/ folder (memory + skills + protocols) that plugs into Claude Code, Cursor, Windsurf, OpenCode, OpenClaw, Hermes, or DIY Python — and keeps its knowledge when you switch.",
       "url": "https://github.com/codejunkie99/agentic-stack",
+      "updated": "2026-12-28"
+    },
+    {
+      "repo": "MasterDevX/Termux-ADB",
+      "stars": 2212,
+      "desc": "Install ADB & FastBoot Tools in Termux!",
+      "url": "https://github.com/MasterDevX/Termux-ADB",
       "updated": "2026-12-28"
     },
     {
@@ -158,10 +235,38 @@
       "updated": "2026-12-28"
     },
     {
+      "repo": "evildevill/instahack",
+      "stars": 1981,
+      "desc": "instahack is a bash & python based script which is officially made to test password strength of Instagram account from termux and kali  with bruteforce attack and. it based on tor This tool works on both rooted Android device and Non-rooted Android device. Best Tool For Instagram Bruteforce hacking ",
+      "url": "https://github.com/evildevill/instahack",
+      "updated": "2026-12-28"
+    },
+    {
+      "repo": "Hackertrackersj/Instabruteforce",
+      "stars": 1963,
+      "desc": "hacking-tool termux-tools termux noob-friendly instagram-bot bruteforce-password-cracker wordlist-technique",
+      "url": "https://github.com/Hackertrackersj/Instabruteforce",
+      "updated": "2026-12-29"
+    },
+    {
       "repo": "NeoLabHQ/context-engineering-kit",
       "stars": 1916,
       "desc": "Hand-crafted Claude Code Skills focused on improving agent results quality. Compatible with OpenCode, Cursor, Antigravity, Gemini CLI, and others. Includes CodeRabbit open-source alternative.",
       "url": "https://github.com/NeoLabHQ/context-engineering-kit",
+      "updated": "2026-12-28"
+    },
+    {
+      "repo": "jaykali/hackerpro",
+      "stars": 1903,
+      "desc": "All in One Hacking Tool for Linux & Android (Termux). Make your linux environment into a Hacking Machine. Hackers are welcome in our blog",
+      "url": "https://github.com/jaykali/hackerpro",
+      "updated": "2026-12-27"
+    },
+    {
+      "repo": "AnonHackerr/toolss",
+      "stars": 1797,
+      "desc": "Automatic hacking tools installer for Android [ONLY FOR TERMUX]",
+      "url": "https://github.com/AnonHackerr/toolss",
       "updated": "2026-12-28"
     },
     {
@@ -179,11 +284,25 @@
       "updated": "2026-12-29"
     },
     {
+      "repo": "noob-hackers/grabcam",
+      "stars": 1706,
+      "desc": "A tool to hack camera from termux for video tutorial visit youtube.com/noobhackers",
+      "url": "https://github.com/noob-hackers/grabcam",
+      "updated": "2026-12-29"
+    },
+    {
       "repo": "supermemoryai/opencode-supermemory",
       "stars": 1701,
       "desc": "Supermemory plugin for OpenCode",
       "url": "https://github.com/supermemoryai/opencode-supermemory",
       "updated": "2026-12-28"
+    },
+    {
+      "repo": "TensorBlock/awesome-mcp-servers",
+      "stars": 1545,
+      "desc": "Community-curated MCP server index with project profiles, install-config previews, and a public API. Maintained by TensorBlock.",
+      "url": "https://github.com/TensorBlock/awesome-mcp-servers",
+      "updated": "2026-12-29"
     },
     {
       "repo": "nejib1/Free-LLM",
@@ -204,6 +323,13 @@
       "stars": 1312,
       "desc": "A personal context store for AI agents and assistants—reuse your existing coding agent CLI (Codex/Claude/OpenCode) with built‑in Skills/tools and a desktop GUI to capture, search, and reuse project knowledge across agents and repos.",
       "url": "https://github.com/0xranx/OpenContext",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "jaw9c/awesome-remote-mcp-servers",
+      "stars": 1274,
+      "desc": "Remote MCP Servers",
+      "url": "https://github.com/jaw9c/awesome-remote-mcp-servers",
       "updated": "2026-12-29"
     },
     {
@@ -242,6 +368,20 @@
       "updated": "2026-12-28"
     },
     {
+      "repo": "noob-hackers/lazybee",
+      "stars": 1121,
+      "desc": "Create Best Wordlist From Python Tool In Termux",
+      "url": "https://github.com/noob-hackers/lazybee",
+      "updated": "2026-12-28"
+    },
+    {
+      "repo": "YuzeHao2023/Awesome-MCP-Servers",
+      "stars": 1104,
+      "desc": "A curated list of Model Context Protocol (MCP) servers",
+      "url": "https://github.com/YuzeHao2023/Awesome-MCP-Servers",
+      "updated": "2026-12-27"
+    },
+    {
       "repo": "HyunSeob/droidpod",
       "stars": 1099,
       "desc": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
@@ -256,11 +396,32 @@
       "updated": "2026-12-28"
     },
     {
+      "repo": "Sagargupta16/awesome-mcp-servers",
+      "stars": 1079,
+      "desc": "A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources",
+      "url": "https://github.com/Sagargupta16/awesome-mcp-servers",
+      "updated": "2026-12-29"
+    },
+    {
       "repo": "agent-sh/agentsys",
       "stars": 1045,
       "desc": "AI writes code. This automates everything else · 24 plugins · 49 agents · 44 skills · for Claude Code, OpenCode, Codex, Cursor, Kiro.",
       "url": "https://github.com/agent-sh/agentsys",
       "updated": "2026-12-29"
+    },
+    {
+      "repo": "jackind424/onex",
+      "stars": 1040,
+      "desc": "onex is a hacking tool installer and package manager for hackers. Onex is a library of all hacking tools for Termux and other Linux distributions. onex can install any third party tool or any hacking tool for you. https://github.com/jackind424/onex",
+      "url": "https://github.com/jackind424/onex",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "rohitg00/awesome-devops-mcp-servers",
+      "stars": 1034,
+      "desc": "A curated list of awesome MCP servers focused on DevOps tools and capabilities.",
+      "url": "https://github.com/rohitg00/awesome-devops-mcp-servers",
+      "updated": "2026-12-18"
     },
     {
       "repo": "danielealbano/android-remote-control-mcp",
@@ -274,6 +435,13 @@
       "stars": 979,
       "desc": "LLM 逆向工程接口管理 | 通过标准 OpenAI API 访问 ChatGPT / gpt4free / Bard / Claude / HuggingChat / 通义千问 等 AI 的破解版 || ChatGPT reverse engineering API management | Access all reverse engineered LLM libs by standard OpenAI API format  || 免费 ChatGPT Free GPT LLM API | 逆向工程 转 OpenAI API | converts all llm libs to Open",
       "url": "https://github.com/RockChinQ/free-one-api",
+      "updated": "2026-12-28"
+    },
+    {
+      "repo": "termux/termux-tools",
+      "stars": 965,
+      "desc": "Scripts and small programs that are packaged into termux's termux-tools package",
+      "url": "https://github.com/termux/termux-tools",
       "updated": "2026-12-28"
     },
     {
@@ -305,6 +473,13 @@
       "updated": "2026-12-29"
     },
     {
+      "repo": "dAYOShACKER505/AXOM-FB-HACK",
+      "stars": 899,
+      "desc": "facebook hacking tool for termux or linux 2020",
+      "url": "https://github.com/dAYOShACKER505/AXOM-FB-HACK",
+      "updated": "2026-12-26"
+    },
+    {
       "repo": "sno-ai/agent-skills",
       "stars": 892,
       "desc": "Agent skills for Claude Code, Codex, Antigravity, Grok, OpenCode and Hermes: review by another vendor's AI, a handover before a usage limit stops the work, less code, and \"done\" proven by a real run.",
@@ -316,6 +491,20 @@
       "stars": 875,
       "desc": "OpenCode plugin for desktop notifications and sounds on permission, completion, and error events.",
       "url": "https://github.com/mohak34/opencode-notifier",
+      "updated": "2026-12-28"
+    },
+    {
+      "repo": "TechnicalMujeeb/Termux-Lazyscript",
+      "stars": 872,
+      "desc": "This tool for Termux Beginner users .",
+      "url": "https://github.com/TechnicalMujeeb/Termux-Lazyscript",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "Mr-G0b3y/GbyFB",
+      "stars": 836,
+      "desc": "Tools termux hack facebook",
+      "url": "https://github.com/Mr-G0b3y/GbyFB",
       "updated": "2026-12-28"
     },
     {
@@ -331,6 +520,13 @@
       "desc": "An MCP server that provides control over Android devices via adb",
       "url": "https://github.com/minhalvp/android-mcp-server",
       "updated": "2026-12-27"
+    },
+    {
+      "repo": "hackingmastert56/Venom-Tools-Installer",
+      "stars": 821,
+      "desc": "Venom-Tool-Installer is a Kali Linux hacking tools installer for Termux and linux system. Venom-Tool-Installer was developed for Termux and linux based systems. Using Venom-Tool-Installer, you can install almost 370+ hacking tools in Termux (android) and other Linux based distributions. Now Venom-To",
+      "url": "https://github.com/hackingmastert56/Venom-Tools-Installer",
+      "updated": "2026-12-25"
     },
     {
       "repo": "ReflexioAI/claude-smart",
@@ -361,6 +557,13 @@
       "updated": "2026-12-28"
     },
     {
+      "repo": "landy22granatt/Kumpulan-Script-Termux",
+      "stars": 779,
+      "desc": "Ok, Langsung Saja Ke Materi. Sesuai Judul, Disini Saya Akan Memberikan Kumpulan Script Termux Yang Masih Work. Karena, Jarang Sekali Saat Ini Mendapatkan Script Yang Benar-Benar Work.  ✓BOT KOMEN DAN LIKE INSTAGRAM $ pkg update $ pkg upgrade $ pkg install python2 $ pkg install ruby $ gem install lol",
+      "url": "https://github.com/landy22granatt/Kumpulan-Script-Termux",
+      "updated": "2026-12-24"
+    },
+    {
       "repo": "for-the-zero/Free-LLM-Collection",
       "stars": 772,
       "desc": "免费大模型API合集 / Free LLM api Collection",
@@ -389,6 +592,41 @@
       "updated": "2026-12-27"
     },
     {
+      "repo": "VaimpierOfficial/Vaim-sms",
+      "stars": 706,
+      "desc": "THIS TOOL IS FOR DDOS ATTACK ON PHONE NUMBER YOU CAN USE THIS TOOL ON YOUR KALI LINUX OR TERMUX ALSO IF IS NOT WORK THEN PLEASE CONTACT ME IN \"VAIMPIER RITIK\" YOUTUBE CHANNEL THANKYOU FOR COMING HERE ......",
+      "url": "https://github.com/VaimpierOfficial/Vaim-sms",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "0n1cOn3/FluxER",
+      "stars": 703,
+      "desc": "FluxER - The bash script which installs and runs the Fluxion tool inside Termux. The wireless security auditing tool used to perform WPA/WPA2 auditing and MITM auditing.",
+      "url": "https://github.com/0n1cOn3/FluxER",
+      "updated": "2026-12-26"
+    },
+    {
+      "repo": "GManOfficial/Termux_HackingLab_Setup",
+      "stars": 700,
+      "desc": "Set Up Your Termux For Hacking in Android. A Single Tool To Perform Every Task. Also Solve Termux related basic errors.",
+      "url": "https://github.com/GManOfficial/Termux_HackingLab_Setup",
+      "updated": "2026-12-27"
+    },
+    {
+      "repo": "rendiix/termux-adb-fastboot",
+      "stars": 698,
+      "desc": "android adb-fastboot tools for termux",
+      "url": "https://github.com/rendiix/termux-adb-fastboot",
+      "updated": "2026-12-28"
+    },
+    {
+      "repo": "th3unkn0n/facebash-termux",
+      "stars": 694,
+      "desc": "Facebook BruteForce [ By Tor ] Tool For Termux.",
+      "url": "https://github.com/th3unkn0n/facebash-termux",
+      "updated": "2026-12-25"
+    },
+    {
       "repo": "kwakseongjae/oh-my-design",
       "stars": 686,
       "desc": "Give your AI coding agent a design system. One command installs 500+ quality-graded company DESIGN.md references + skills into Claude Code, Codex, Cursor, and OpenCode. Free, MIT, zero AI calls.",
@@ -401,6 +639,20 @@
       "desc": "Community-driven AI agent skills for Claude Code, OpenCode, and other AI assistants. Curated patterns and community contributions.",
       "url": "https://github.com/Gentleman-Programming/Gentleman-Skills",
       "updated": "2026-12-18"
+    },
+    {
+      "repo": "ivam3/i-Haklab",
+      "stars": 675,
+      "desc": "i-Haklab is a hacking laboratory for Termux that contains open source tools for pentesting, scan/find vulnerabilities, explotation and post-explotation recommended by Ivam3 with automation hacking commands and many guides and tutorials to learn use it.",
+      "url": "https://github.com/ivam3/i-Haklab",
+      "updated": "2026-12-26"
+    },
+    {
+      "repo": "noob-hackers/spamx",
+      "stars": 670,
+      "desc": "All In 1 Spam Tool For Termux Users Subscribe Us (Noob Hackers) some shit heads are trying to abuse this script so don't worry about them ...let them hallucinate ...but you are free to use this script",
+      "url": "https://github.com/noob-hackers/spamx",
+      "updated": "2026-12-20"
     },
     {
       "repo": "Soodok/Deepseek-Harness-Local-Android",
@@ -424,6 +676,13 @@
       "updated": "2026-12-19"
     },
     {
+      "repo": "thakur2309/PEGASUS-PRO",
+      "stars": 632,
+      "desc": "PEGASUS-PRO is a Python-based Android device management and security audit tool built on ADB. Manage, monitor and audit your own devices over USB or Wi-Fi from Linux, Windows, macOS or Termux, using an interactive color-coded terminal menu.",
+      "url": "https://github.com/thakur2309/PEGASUS-PRO",
+      "updated": "2026-12-27"
+    },
+    {
       "repo": "ssesweb/local-mcp",
       "stars": 628,
       "desc": "Control your Windows & Mac PC from Gemini, Muse & Grok. Free Apache-2.0 local MCP server & desktop control PC tools with zero cloud relay and Android phone use from PC.",
@@ -438,11 +697,39 @@
       "updated": "2026-12-28"
     },
     {
+      "repo": "demcp/awesome-web3-mcp-servers",
+      "stars": 618,
+      "desc": "DeMCP is the first Decentralized MCP network, offering SSE proxies for MCP services and mainstream LLMs, tackling trust and security with TEE and blockchain.",
+      "url": "https://github.com/demcp/awesome-web3-mcp-servers",
+      "updated": "2026-12-16"
+    },
+    {
       "repo": "shekohex/opencode-pty",
       "stars": 618,
       "desc": "OpenCode plugin for interactive PTY management - run background processes, send input, read output with regex filtering",
       "url": "https://github.com/shekohex/opencode-pty",
       "updated": "2026-12-28"
+    },
+    {
+      "repo": "Taoviqinvicible/Tools-termux",
+      "stars": 616,
+      "desc": "1.[Script Termux] -Cmatrix *apt-get update *apt-get upgrade *apt-get install nmap *apt-get install python *apt-get install list *apt-get install cmatrix *cmatrix  [1/11 18.28] ‪+62 821-2770-8489‬: ✓Mempercantik Termux $ pkg update && pkg upgrade $ pkg install ruby cowsay toilet figlet $ pkg install ",
+      "url": "https://github.com/Taoviqinvicible/Tools-termux",
+      "updated": "2026-12-27"
+    },
+    {
+      "repo": "lunnar211/HackFacebokpass",
+      "stars": 604,
+      "desc": "Hacking facebook by termux.This tool is cooded by TecnicalDipesh. You can dump any facebok id and password.",
+      "url": "https://github.com/lunnar211/HackFacebokpass",
+      "updated": "2026-12-12"
+    },
+    {
+      "repo": "soxoj/awesome-osint-mcp-servers",
+      "stars": 592,
+      "desc": "🔌 A curated list of OSINT MCP servers. Pull requests are welcomed!",
+      "url": "https://github.com/soxoj/awesome-osint-mcp-servers",
+      "updated": "2026-12-29"
     },
     {
       "repo": "ZaxbyHub/opencode-swarm",
@@ -711,6 +998,13 @@
       "updated": "2026-12-29"
     },
     {
+      "repo": "PipedreamHQ/awesome-mcp-servers",
+      "stars": 286,
+      "desc": "A collection of MCP servers",
+      "url": "https://github.com/PipedreamHQ/awesome-mcp-servers",
+      "updated": "2026-12-23"
+    },
+    {
       "repo": "joshuadavidthomas/opencode-beads",
       "stars": 270,
       "desc": "An OpenCode plugin for the beads issue tracker",
@@ -807,6 +1101,13 @@
       "desc": "A continuously-verified dataset of free-tier & trial-credit LLM APIs for developers. Every entry dated, sourced to the provider's own docs, and machine-readable. No hype, no dead links.",
       "url": "https://github.com/pacocartones/free-llm-api-hub",
       "updated": "2026-12-28"
+    },
+    {
+      "repo": "mcpHQ/awesome-mcp-servers",
+      "stars": 227,
+      "desc": "A curated catalog of Model Context Protocol (MCP) servers for discovering and integrating AI tools, data sources, and services. Explore MCP servers across databases, developer tools, web automation, cloud infrastructure, productivity, AI agents, analytics, and more.",
+      "url": "https://github.com/mcpHQ/awesome-mcp-servers",
+      "updated": "2026-12-29"
     },
     {
       "repo": "gitemre/device-hub-pro",
@@ -1103,6 +1404,20 @@
       "updated": "2026-12-25"
     },
     {
+      "repo": "badkk/awesome-crypto-mcp-servers",
+      "stars": 147,
+      "desc": "A collection of crypto MCP servers.",
+      "url": "https://github.com/badkk/awesome-crypto-mcp-servers",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "ever-works/awesome-mcp-servers",
+      "stars": 144,
+      "desc": "A curated list of the best MCP Servers, featuring top solutions, libraries, tools, and more. - https://mcpserver.ever.works",
+      "url": "https://github.com/ever-works/awesome-mcp-servers",
+      "updated": "2026-12-27"
+    },
+    {
       "repo": "vectora-foundry/native-devtools-mcp",
       "stars": 144,
       "desc": "MCP server for computer use & browser automation  - screenshot, OCR, click, type, find_text, Chrome/Electron CDP, template matching. macOS, Windows & Android. Works with Claude, Cursor, and any MCP client.",
@@ -1152,11 +1467,39 @@
       "updated": "2026-12-25"
     },
     {
+      "repo": "AIAnytime/Awesome-MCP-Servers",
+      "stars": 111,
+      "desc": "A curated directory of Model Context Protocol (MCP) servers, plus runnable reference implementations in Python.",
+      "url": "https://github.com/AIAnytime/Awesome-MCP-Servers",
+      "updated": "2026-12-28"
+    },
+    {
       "repo": "wuyhong715/rikkahub-agent-pure",
       "stars": 104,
       "desc": "RikkaHub Agent · Pure — an Android AI agent that survives long runs. Independent hardening pass on the rikkahub on-device agent: usage ledger & budgets, on-demand tools, expert sub-agents, cold memory, chained workflows. Kotlin/Compose, Shizuku/Termux/MCP. QQ group 1030362371.",
       "url": "https://github.com/wuyhong715/rikkahub-agent-pure",
       "updated": "2026-12-23"
+    },
+    {
+      "repo": "WagnerAgent/awesome-mcp-servers-devops",
+      "stars": 102,
+      "desc": "A curated, DevOps-focused list of Model Context Protocol (MCP) servers—covering source control, IaC, Kubernetes, CI/CD, cloud, observability, security, and collaboration—with a bias toward maintained, production-ready integrations.",
+      "url": "https://github.com/WagnerAgent/awesome-mcp-servers-devops",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "sylviangth/awesome-remote-mcp-servers",
+      "stars": 94,
+      "desc": "A curated list of Hosted & Managed Model Context Protocol (MCP) Servers accessible via a simple URL endpoint.",
+      "url": "https://github.com/sylviangth/awesome-remote-mcp-servers",
+      "updated": "2026-12-28"
+    },
+    {
+      "repo": "win4r/Awesome-Claude-MCP-Servers",
+      "stars": 93,
+      "desc": "A curated list of Model Context Protocol (MCP) servers optimized for Claude AI assistants.",
+      "url": "https://github.com/win4r/Awesome-Claude-MCP-Servers",
+      "updated": "2026-12-21"
     },
     {
       "repo": "47thtechcorner/RayCodes_OmniRoute-Explorer",
@@ -1180,6 +1523,13 @@
       "updated": "2026-12-28"
     },
     {
+      "repo": "sunanhe/awesome-medical-mcp-servers",
+      "stars": 70,
+      "desc": "A collection of Medical MCP servers.",
+      "url": "https://github.com/sunanhe/awesome-medical-mcp-servers",
+      "updated": "2026-10-26"
+    },
+    {
       "repo": "AbuZar-Ansarii/OpenClaw-Ollama",
       "stars": 69,
       "desc": "OpenClaw with Ollama is a lightweight, high-performance integration designed to run sophisticated AI agents locally on Android devices. By leveraging the power of Termux and the flexibility of Ollama, this project enables a completely private, free, and offline-capable AI workstation in your pocket.",
@@ -1192,6 +1542,13 @@
       "desc": "AI agent for Android. Runs in Termux. Controls your phone via natural language.",
       "url": "https://github.com/levilyf/droidclaw",
       "updated": "2026-12-25"
+    },
+    {
+      "repo": "mctrinh/awesome-mcp-servers",
+      "stars": 61,
+      "desc": "A curated list of excellent Model Context Protocol (MCP) servers.",
+      "url": "https://github.com/mctrinh/awesome-mcp-servers",
+      "updated": "2026-12-22"
     },
     {
       "repo": "chr243/Verdroid",
@@ -1213,6 +1570,13 @@
       "desc": "全平台群聊 AI Agent，自托管单二进制，Windows、macOS、Linux、Termux、Docker 一键部署，QQ、Telegram、微信、iMessage 同时接入；长期记忆、识图、点歌、解析链接、联网搜索、浏览器操作，支持 Skills、MCP、插件，调度本地编码代理，兼容 OpenAI、Gemini、Anthropic，自带 WebUI，数据全留本地。",
       "url": "https://github.com/SuInk/Diana",
       "updated": "2026-12-28"
+    },
+    {
+      "repo": "sendaifun/awesome-solana-mcp-servers",
+      "stars": 56,
+      "desc": "",
+      "url": "https://github.com/sendaifun/awesome-solana-mcp-servers",
+      "updated": "2026-11-29"
     },
     {
       "repo": "termuxgpt/termux-mcp",
@@ -1278,6 +1642,13 @@
       "updated": "2026-12-19"
     },
     {
+      "repo": "hireblackout/awesome-mcp-servers",
+      "stars": 28,
+      "desc": "Comprehensive curated list of top MCP (Model Context Protocol) servers for AI development. Includes rankings from GitHub downloads, Reddit consensus, and real developer usage patterns.",
+      "url": "https://github.com/hireblackout/awesome-mcp-servers",
+      "updated": "2026-10-07"
+    },
+    {
       "repo": "erfan2255/antigravity-on-android",
       "stars": 27,
       "desc": "Run Google Antigravity 2.0 (GUI & CLI) natively on Android devices! Features a visual AI coding canvas, autonomous multi-agent orchestration, 1-click PC chat migration, and full ARM64 support via Tiny Container & Termux.",
@@ -1306,6 +1677,20 @@
       "updated": "2026-12-21"
     },
     {
+      "repo": "habitoai/awesome-mcp-servers",
+      "stars": 25,
+      "desc": "A curated list of Model Context Protocol (MCP) servers and tools. Discover and explore various MCP implementations that enable AI models to connect with external data sources and tools.",
+      "url": "https://github.com/habitoai/awesome-mcp-servers",
+      "updated": "2026-12-14"
+    },
+    {
+      "repo": "serpvault/awesome-mcp-servers",
+      "stars": 25,
+      "desc": "Awesome MCP Servers for ... everything",
+      "url": "https://github.com/serpvault/awesome-mcp-servers",
+      "updated": "2026-12-24"
+    },
+    {
       "repo": "htekdev/phone-mcp-server",
       "stars": 23,
       "desc": "Turn your Android phone into an MCP server for AI assistants — control SMS, contacts, flashlight, clipboard, and more via Termux",
@@ -1313,11 +1698,25 @@
       "updated": "2026-12-11"
     },
     {
+      "repo": "rdmgator12/awesome-healthcare-mcp-servers",
+      "stars": 23,
+      "desc": "A curated list of healthcare MCP servers for FHIR, clinical decision support, revenue cycle, and HIPAA-compliant AI workflows",
+      "url": "https://github.com/rdmgator12/awesome-healthcare-mcp-servers",
+      "updated": "2026-12-23"
+    },
+    {
       "repo": "krshforever/bwb-browser",
       "stars": 20,
       "desc": "Browser Without Bloat — 30KB MCP browser automation server. Raw CDP, zero bloat, works on any platform (Termux, Linux, macOS, Windows). The only MCP browser with live console/network event capture.",
       "url": "https://github.com/krshforever/bwb-browser",
       "updated": "2026-12-09"
+    },
+    {
+      "repo": "SherzodKhaydarov/punkpeye_awesome-mcp-servers",
+      "stars": 20,
+      "desc": "Mirror of https://github.com/punkpeye/awesome-mcp-servers",
+      "url": "https://github.com/SherzodKhaydarov/punkpeye_awesome-mcp-servers",
+      "updated": "2026-12-06"
     },
     {
       "repo": "TecnicalBot/termux-mcp",
@@ -1338,6 +1737,13 @@
       "stars": 19,
       "desc": "DevCodex — Android 原生 AI Agent：多 LLM 提供商（OpenAI 兼容 / Anthropic / Ollama）· Termux/PRoot Linux 沙箱 · 56 种工具调用 · MCP · 深度思考 · Jetpack Compose M3",
       "url": "https://github.com/Moirania/DevCodex",
+      "updated": "2026-12-27"
+    },
+    {
+      "repo": "VipinMI2024/awesome-mcp-servers",
+      "stars": 19,
+      "desc": "A curated list of MCP servers for sales automation, LinkedIn outreach, lead generation, and B2B growth",
+      "url": "https://github.com/VipinMI2024/awesome-mcp-servers",
       "updated": "2026-12-27"
     },
     {
@@ -1362,11 +1768,25 @@
       "updated": "2026-11-11"
     },
     {
+      "repo": "bgizdov/awesome-mcp-servers",
+      "stars": 16,
+      "desc": "This awesome list is automatically generated and regularly updated to ensure you have access to the latest and most comprehensive collection of MCP servers available.",
+      "url": "https://github.com/bgizdov/awesome-mcp-servers",
+      "updated": "2026-12-23"
+    },
+    {
       "repo": "loak7993-code/termagent",
       "stars": 16,
       "desc": "A tiny terminal AI coding agent for Termux (Android). Like opencode/codex/claude-code, but Python. Free OpenCode Zen models, no auth needed.",
       "url": "https://github.com/loak7993-code/termagent",
       "updated": "2026-12-27"
+    },
+    {
+      "repo": "bhavyshekhaliya/awesome-public-mcp-servers",
+      "stars": 15,
+      "desc": "A curated list of publicly accessible Model Context Protocol (MCP) servers that anyone can connect to and explore.",
+      "url": "https://github.com/bhavyshekhaliya/awesome-public-mcp-servers",
+      "updated": "2026-12-08"
     },
     {
       "repo": "RafaelBatistaDev/Claude_Code-free-ominiroute",
