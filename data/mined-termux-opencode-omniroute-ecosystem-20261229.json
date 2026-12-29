@@ -1,7 +1,7 @@
 {
   "generated": "20261229",
-  "query": "termux-mcp opencode-plugin omniroute termux-ai mcp-android free-llm-api opencode-skills awesome-mcp termux-tools free-openai-api ai-coding-agent-termux claude-code-mcp termux-automation awesome-ai-free opencode-agent-skills llm-gateway mcp-tools-collection termux-pkg-ai mcp-free ecosystem mine",
-  "count": 598,
+  "query": "termux-mcp opencode-plugin omniroute termux-ai mcp-android free-llm-api opencode-skills awesome-mcp termux-tools free-openai-api ai-coding-agent-termux claude-code-mcp termux-automation awesome-ai-free opencode-agent-skills llm-gateway mcp-tools-collection termux-pkg-ai mcp-free ollama-termux ai-assistant-android ecosystem mine",
+  "count": 653,
   "items": [
     {
       "repo": "affaan-m/ECC",
@@ -253,6 +253,13 @@
       "stars": 6466,
       "desc": "Agent OS: the agent gets smarter on its own. We just hold the line: Interview-gated, staged evaluation, budgeted evolution loop. MCP server, 14 runtimes: Claude Code, Codex CLI, Gemini CLI, OpenCode, Copilot, Kiro and more.",
       "url": "https://github.com/Q00/ouroboros",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "codeWithNitish01/OpenUltron",
+      "stars": 6016,
+      "desc": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Stanford's OpenJarvis.",
+      "url": "https://github.com/codeWithNitish01/OpenUltron",
       "updated": "2026-12-29"
     },
     {
@@ -1033,6 +1040,13 @@
       "updated": "2026-12-28"
     },
     {
+      "repo": "ghorbelhamdi/buddy-android",
+      "stars": 774,
+      "desc": "Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Hermes, Gemini (Antigravity CLI) or Grok use your phone for you: read the screen, tap, type. On your own plan or a model on the phone. Open source, no root, no PC.",
+      "url": "https://github.com/ghorbelhamdi/buddy-android",
+      "updated": "2026-12-29"
+    },
+    {
       "repo": "for-the-zero/Free-LLM-Collection",
       "stars": 772,
       "desc": "免费大模型API合集 / Free LLM api Collection",
@@ -1338,6 +1352,20 @@
       "stars": 487,
       "desc": "Portkey AI provides an open-source gateway for developers routing LLM requests across providers, with fallbacks and caching built in. Runs on Windows and Linux for multi-model app backends.",
       "url": "https://github.com/krivera44/portkey-ai",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "sunshine0523/OllamaServer",
+      "stars": 483,
+      "desc": "No need for Termux, you can start the Ollama service with one click on an Android device. 无需Termux，在安卓设备上一键启动Ollama服务。",
+      "url": "https://github.com/sunshine0523/OllamaServer",
+      "updated": "2026-12-28"
+    },
+    {
+      "repo": "LingyiChen-AI/huiyi",
+      "stars": 473,
+      "desc": "HuiYi (会译) — Free open-source offline AI meeting assistant for macOS, Windows & Android. Driver-free capture, live bilingual captions, speaker diarization, AI notes & Q&A, speak-back interpreting & free E2EE sync.",
+      "url": "https://github.com/LingyiChen-AI/huiyi",
       "updated": "2026-12-29"
     },
     {
@@ -1726,6 +1754,13 @@
       "updated": "2026-12-28"
     },
     {
+      "repo": "ggfto/DroidDeck",
+      "stars": 231,
+      "desc": "Turn an Android phone into a Stream Deck for your PC. Free & open source: hotkeys, macros, per-app mixer, trackpad, dictation, webcam, live monitors, Discord, OBS, Spotify, Twitch, YouTube, Home Assistant, Tuya and AI tools. Flutter + .NET 10.",
+      "url": "https://github.com/ggfto/DroidDeck",
+      "updated": "2026-12-29"
+    },
+    {
       "repo": "skydoves/android-skills-mcp",
       "stars": 231,
       "desc": "An MCP server and CLI packager for official Android skills.",
@@ -2048,6 +2083,13 @@
       "updated": "2026-12-14"
     },
     {
+      "repo": "alexandrosnt/Reach",
+      "stars": 163,
+      "desc": "A modern, cross-platform SSH client and remote server management tool. Tabbed terminals, SFTP file browser, port forwarding, system monitoring, AI assistant, encrypted vault, Ansible & OpenTofu automation, serial console. Free and open-source PuTTY/MobaXterm/Termius alternative for Windows, macOS, L",
+      "url": "https://github.com/alexandrosnt/Reach",
+      "updated": "2026-12-29"
+    },
+    {
       "repo": "leepokai/jev-guard",
       "stars": 163,
       "desc": "Auto mode for every coding agent, built on Jev: risk-scores every tool call with session context (deny / ask / allow), flags prompt injection in results, checks skills and plugins. Claude Code, Codex, Copilot, Gemini, Cursor, pi, OpenCode, ACP.",
@@ -2251,6 +2293,13 @@
       "updated": "2026-12-09"
     },
     {
+      "repo": "zero2005x/RokidAIAssistant",
+      "stars": 117,
+      "desc": "Your smart companion for Rokid Glasses. An open-source Android AI assistant featuring voice control and intelligent query processing.",
+      "url": "https://github.com/zero2005x/RokidAIAssistant",
+      "updated": "2026-12-27"
+    },
+    {
       "repo": "AbuZar-Ansarii/PocketStrike-AI",
       "stars": 116,
       "desc": "Turn Android Termux into an autonomous AI agent and security orchestrator. Powered by a local ReAct framework with 50 system tools and MCP support, a background task   │ scheduler, on-device ADB controls, and a unified Web UI & Telegram Bot.",
@@ -2321,6 +2370,13 @@
       "updated": "2026-11-20"
     },
     {
+      "repo": "ankurCES/project_mythara",
+      "stars": 94,
+      "desc": "M.Y.T.H.A.R.A — Mind Yoked Tonal Haptic Adaptive Resonant Assistant. Open-source agentic AI Android OS layer. Local-first, private-by-construction, BYO-model alternative to Android 17 / Aluminium OS Gemini-everywhere.",
+      "url": "https://github.com/ankurCES/project_mythara",
+      "updated": "2026-12-07"
+    },
+    {
       "repo": "sylviangth/awesome-remote-mcp-servers",
       "stars": 94,
       "desc": "A curated list of Hosted & Managed Model Context Protocol (MCP) Servers accessible via a simple URL endpoint.",
@@ -2335,6 +2391,20 @@
       "updated": "2026-12-21"
     },
     {
+      "repo": "judejulius/jarvis",
+      "stars": 92,
+      "desc": "Jarvis is an open-source Android AI voice assistant that controls your apps hands-free using natural language, offline speech recognition, and cloud or local LLMs.",
+      "url": "https://github.com/judejulius/jarvis",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "Anon4You/ollama-in-termux",
+      "stars": 90,
+      "desc": "Simple script to install Ollama in Termux.",
+      "url": "https://github.com/Anon4You/ollama-in-termux",
+      "updated": "2026-12-27"
+    },
+    {
       "repo": "47thtechcorner/RayCodes_OmniRoute-Explorer",
       "stars": 89,
       "desc": "A lightweight dashboard and reporting tool powered by OmniRoute - The Free AI Gateway",
@@ -2347,6 +2417,13 @@
       "desc": "Open-source gateway for reliable image, video and LLM jobs. | 面向可靠图片、视频和 LLM 任务的开源网关。",
       "url": "https://github.com/Reality-JH/FailoverAI",
       "updated": "2026-12-08"
+    },
+    {
+      "repo": "souravanand001/ai-assistant-android",
+      "stars": 87,
+      "desc": "An open-source Android AI voice assistant built with Kotlin, Jetpack Compose, and on-device ML (BERT + TFLite, MediaPipe, ML Kit).",
+      "url": "https://github.com/souravanand001/ai-assistant-android",
+      "updated": "2026-12-28"
     },
     {
       "repo": "Tuskira/ai-agent-gateway",
@@ -2391,6 +2468,13 @@
       "updated": "2026-10-24"
     },
     {
+      "repo": "h4lo-void/bageo-call",
+      "stars": 71,
+      "desc": "AI phone assistant for your real phone number: Gemini Live answers and makes calls through a spare rooted Android phone (Pixel) with your own SIM. Call screening, spam/scam call stalling, transcripts, summaries. Self-hosted, open source. 八哥 AI 接電話／代打電話",
+      "url": "https://github.com/h4lo-void/bageo-call",
+      "updated": "2026-12-24"
+    },
+    {
       "repo": "aether-aiagent/aether",
       "stars": 70,
       "desc": "Aether — open-source AI agent for Android (Kotlin, Jetpack Compose). Local LLM chat app with bash, file and MCP tools, subagents, offline Alpine/Proot runtime, Termux and Shizuku support. Signed APK releases. ИИ-агент на телефон: нейросеть на Android с инструментами.",
@@ -2410,6 +2494,20 @@
       "desc": "OpenClaw with Ollama is a lightweight, high-performance integration designed to run sophisticated AI agents locally on Android devices. By leveraging the power of Termux and the flexibility of Ollama, this project enables a completely private, free, and offline-capable AI workstation in your pocket.",
       "url": "https://github.com/AbuZar-Ansarii/OpenClaw-Ollama",
       "updated": "2026-12-14"
+    },
+    {
+      "repo": "MaestroAI-Company/opera",
+      "stars": 66,
+      "desc": "Open-source private AI assistant for Android, Windows, macOS and Linux. Runs on your own hardware with on-device models, Google AI Core or Ollama. No server, no tracking.",
+      "url": "https://github.com/MaestroAI-Company/opera",
+      "updated": "2026-12-21"
+    },
+    {
+      "repo": "sannabotdev/sannabotapp",
+      "stars": 65,
+      "desc": "Open-source voice-first AI assistant for Android that actually controls your phone.",
+      "url": "https://github.com/sannabotdev/sannabotapp",
+      "updated": "2026-12-25"
     },
     {
       "repo": "varium-ai/bosapi",
@@ -2475,6 +2573,13 @@
       "updated": "2026-11-29"
     },
     {
+      "repo": "ManuXD32/Termux-doomsday-LLM",
+      "stars": 55,
+      "desc": "Script to install and use ollama and open webui from termux",
+      "url": "https://github.com/ManuXD32/Termux-doomsday-LLM",
+      "updated": "2026-12-26"
+    },
+    {
       "repo": "termuxgpt/termux-mcp",
       "stars": 54,
       "desc": "Powerful MCP server for Termux — let AI agents run shell commands on your Android device in real time.",
@@ -2517,6 +2622,13 @@
       "updated": "2026-12-29"
     },
     {
+      "repo": "Dev-ing-ing/ollama-termux",
+      "stars": 46,
+      "desc": "Script for installing ollama",
+      "url": "https://github.com/Dev-ing-ing/ollama-termux",
+      "updated": "2026-10-24"
+    },
+    {
       "repo": "Outer-Void/termux-background",
       "stars": 44,
       "desc": "Android/Termux background-execution tooling for reliable long-running development and automation workflows.",
@@ -2550,6 +2662,13 @@
       "desc": "A curated collection of persona-based mcp server & tool groupings.",
       "url": "https://github.com/toolprint/awesome-mcp-personas",
       "updated": "2026-08-20"
+    },
+    {
+      "repo": "Anon4You/AndroMate",
+      "stars": 37,
+      "desc": "A voice-controlled AI assistant for Termux on Android, with support for Ollama, OpenAI, OpenRouter and OpenGateway.",
+      "url": "https://github.com/Anon4You/AndroMate",
+      "updated": "2026-12-27"
     },
     {
       "repo": "Thanksgiver233/dsh-mobile",
@@ -2685,6 +2804,20 @@
       "updated": "2026-12-14"
     },
     {
+      "repo": "MadeAgents/TopoClaw",
+      "stars": 25,
+      "desc": "TopoClaw: open-source cross-device AI agent for Android and Windows GUI automation, mobile-use, computer-use, social collaboration, proactive assistant  你的全场景 AI 数字助手 -- 跨设备执行、社交协作、主动感知推进",
+      "url": "https://github.com/MadeAgents/TopoClaw",
+      "updated": "2026-12-24"
+    },
+    {
+      "repo": "OpenChatRun/OpenChat",
+      "stars": 25,
+      "desc": "Open-source live chat and customer support in your own Cloudflare account: website widget, team inbox, WhatsApp, Messenger, Instagram, AI assistant, and iPhone and Android apps.",
+      "url": "https://github.com/OpenChatRun/OpenChat",
+      "updated": "2026-12-28"
+    },
+    {
       "repo": "pascalwhoop/medical-mcps",
       "stars": 25,
       "desc": "A collection of MCP tools for AI agents to interact with major biomedical databases",
@@ -2725,6 +2858,20 @@
       "desc": "A curated list of healthcare MCP servers for FHIR, clinical decision support, revenue cycle, and HIPAA-compliant AI workflows",
       "url": "https://github.com/rdmgator12/awesome-healthcare-mcp-servers",
       "updated": "2026-12-23"
+    },
+    {
+      "repo": "smartworldarafath/Local-AI",
+      "stars": 23,
+      "desc": "An open-source, on-device AI assistant for Android. Chat with GPT, Claude, Gemini or your own local models, keep long-term memory on your phone, and let the AI use real tools. No account, no tracking, no telemetry. Built with Kotlin and Material 3 Expressive.",
+      "url": "https://github.com/smartworldarafath/Local-AI",
+      "updated": "2026-12-28"
+    },
+    {
+      "repo": "sweetheart-dev/secondphone",
+      "stars": 23,
+      "desc": "Let an AI assistant (Claude Code, Codex, ChatGPT or another MCP client) see and control an arm64 phone running Android 8.0 or newer. Open apps, read the screen, tap, type, transfer files and reply to notifications. Open-source Android MCP server with one-command USB setup. No root, no PC left runnin",
+      "url": "https://github.com/sweetheart-dev/secondphone",
+      "updated": "2026-12-29"
     },
     {
       "repo": "aehrc/mcp-fhir-tools",
@@ -2811,11 +2958,25 @@
       "updated": "2026-12-27"
     },
     {
+      "repo": "zjw1918/WeiAssist",
+      "stars": 19,
+      "desc": "Open-source AI assistant that operates your Android phone for you, built on Pi · 小维助手",
+      "url": "https://github.com/zjw1918/WeiAssist",
+      "updated": "2026-12-29"
+    },
+    {
       "repo": "azam123/awesome-ai-engineer",
       "stars": 18,
       "desc": "A curated collection of free resources, roadmaps, books, courses, YouTube channels, projects, research papers, and tools to become an AI Engineer—from Python and Machine Learning to Generative AI, RAG, AI Agents, MCP, LangChain, LangGraph, and MLOps.",
       "url": "https://github.com/azam123/awesome-ai-engineer",
       "updated": "2026-10-12"
+    },
+    {
+      "repo": "lpnovi/Orbit-Assistant",
+      "stars": 18,
+      "desc": "Free, open-source Android AI assistant: Side-button overlay, screen context you control, device actions, Routines, and deep customization.",
+      "url": "https://github.com/lpnovi/Orbit-Assistant",
+      "updated": "2026-12-28"
     },
     {
       "repo": "zoispag/omniroute-tray",
@@ -2888,11 +3049,32 @@
       "updated": "2026-12-08"
     },
     {
+      "repo": "DioNanos/ollama-termux",
+      "stars": 15,
+      "desc": "[EOL] Optimized Ollama fork for Termux on Android ARM64, with prebuilt release assets, mobile runtime tuning, and coding-agent launcher integration.",
+      "url": "https://github.com/DioNanos/ollama-termux",
+      "updated": "2026-11-29"
+    },
+    {
+      "repo": "itsdestin/youcoded",
+      "stars": 15,
+      "desc": "A fully customizable AI assistant and open-source everything app. Any AI model — Claude, ChatGPT, hundreds more, or free on your own computer. Windows, macOS, Linux, Android.",
+      "url": "https://github.com/itsdestin/youcoded",
+      "updated": "2026-11-17"
+    },
+    {
       "repo": "jenasuraj/Ai_agents",
       "stars": 15,
       "desc": "This is a repository of collection of many agents build on top of Langchain , Langgraph, MCP and so many amazing tools",
       "url": "https://github.com/jenasuraj/Ai_agents",
       "updated": "2026-08-29"
+    },
+    {
+      "repo": "petepiet/iDictate",
+      "stars": 15,
+      "desc": "Open-source voice dictation & AI assistant for Android phone + Wear OS (transcription via OpenAI, analysis via Claude)",
+      "url": "https://github.com/petepiet/iDictate",
+      "updated": "2026-12-13"
     },
     {
       "repo": "RafaelBatistaDev/Claude_Code-free-ominiroute",
@@ -2909,6 +3091,13 @@
       "updated": "2026-12-25"
     },
     {
+      "repo": "Honkonx/termux-ai-stack",
+      "stars": 14,
+      "desc": "Scripts bash para convertir tu Android en servidor de desarrollo. n8n · Claude Code · Ollama · EAS CLI. Sin root. Termux ARM64.",
+      "url": "https://github.com/Honkonx/termux-ai-stack",
+      "updated": "2026-08-31"
+    },
+    {
       "repo": "mithun50/ironclaw-termux",
       "stars": 14,
       "desc": "IronClaw AI Agent Framework for Android — runs in proot Ubuntu on Termux",
@@ -2921,6 +3110,13 @@
       "desc": "OmniRoute Android app — runs the OmniRoute AI gateway inside a proot sandbox on Android, with WebView dashboard, rootfs import/versioning and OAuth authorization flows.",
       "url": "https://github.com/mrliumdfkk/OmniRoute-Android",
       "updated": "2026-12-21"
+    },
+    {
+      "repo": "OpenAppCapabilityProtocol/hark",
+      "stars": 14,
+      "desc": "Open-source voice assistant built on OACP — discovers and controls Android apps using on-device AI",
+      "url": "https://github.com/OpenAppCapabilityProtocol/hark",
+      "updated": "2026-12-24"
     },
     {
       "repo": "projectsaibg/omniroute-claude-plugin",
@@ -2944,6 +3140,13 @@
       "updated": "2026-12-20"
     },
     {
+      "repo": "Loo1015/VitaBridge",
+      "stars": 13,
+      "desc": "Open-source Android wearable & smart-scale companion with a remote MCP Server for AI assistants. | 开源穿戴与体脂秤伴侣，自带远程 MCP，把健康数据接入 AI 助理。",
+      "url": "https://github.com/Loo1015/VitaBridge",
+      "updated": "2026-12-26"
+    },
+    {
       "repo": "oscar-haha/omniroute-pi-extension",
       "stars": 13,
       "desc": "",
@@ -2965,6 +3168,13 @@
       "updated": "2026-08-12"
     },
     {
+      "repo": "IT-Shelter-Labs/shelter",
+      "stars": 12,
+      "desc": "Open-source voice assistant for Windows, Linux and Android. Local and cloud AI, customizable characters, and game integrations.",
+      "url": "https://github.com/IT-Shelter-Labs/shelter",
+      "updated": "2026-12-19"
+    },
+    {
       "repo": "NFTHiKe/OmniRoute",
       "stars": 12,
       "desc": "Never stop coding. Free AI gateway: one endpoint, 231+ providers (50+ free), connect Claude Code, Codex, Cursor, Cline & Copilot to FREE Claude/GPT/Gemini. RTK+Caveman stacked compression saves 15-95% tokens, smart auto-fallback, MCP/A2A, multimodal APIs, Desktop/PWA.",
@@ -2977,6 +3187,13 @@
       "desc": "🚀 100% Native Android Dev Station in Termux (No PRoot). Accelerated XFCE4 via VirGL + Vulkan (Mali/Adreno), Godot 4 native Android export, Code-OSS, local AI with Shell-Agent & Ollama, offline docs with Kiwix & Node-RED.",
       "url": "https://github.com/Yerensoncasares/termux-dev-station",
       "updated": "2026-12-01"
+    },
+    {
+      "repo": "Devanshupardeshi/DeVA",
+      "stars": 11,
+      "desc": "AI voice assistant that actually controls your Android phone - Open Source",
+      "url": "https://github.com/Devanshupardeshi/DeVA",
+      "updated": "2026-12-07"
     },
     {
       "repo": "hongdp/termux-agent-kit",
@@ -3049,6 +3266,20 @@
       "updated": "2026-11-20"
     },
     {
+      "repo": "Sidharth-e/MOMOS",
+      "stars": 10,
+      "desc": "Run lightweight AI models locally on your Android phone using Termux and Ollama. One command to install, no root needed, runs completely offline.",
+      "url": "https://github.com/Sidharth-e/MOMOS",
+      "updated": "2026-11-05"
+    },
+    {
+      "repo": "yerdaulet-damir/netflix-clone-app",
+      "stars": 10,
+      "desc": "🎬 Open-source Netflix clone app built with React Native + Expo — runs on iOS, Android & Web from one TypeScript codebase, with an OpenAI-powered AI movie recommendation assistant. Beginner-friendly learning project.",
+      "url": "https://github.com/yerdaulet-damir/netflix-clone-app",
+      "updated": "2026-12-22"
+    },
+    {
       "repo": "bilalsyr/awesome-free-ai-tools",
       "stars": 9,
       "desc": "A curated list of awesome free AI tools",
@@ -3077,11 +3308,25 @@
       "updated": "2026-12-11"
     },
     {
+      "repo": "qnixsynapse/SMARTBOT",
+      "stars": 9,
+      "desc": "An open source AI chatbot and virtual assistant for Android Made using Program-ab java library from google and alicebot",
+      "url": "https://github.com/qnixsynapse/SMARTBOT",
+      "updated": "2025-03-03"
+    },
+    {
       "repo": "uno-km/amv-playwright",
       "stars": 9,
       "desc": "\"The definitive, production-grade Playwright & Chromium automation toolkit for Android Termux. Zero root, anti-bot stealth, and crash-resilient.\"",
       "url": "https://github.com/uno-km/amv-playwright",
       "updated": "2026-12-26"
+    },
+    {
+      "repo": "VarsshanCoder/JARVIS-OS-Agentic-AI-Assistant-for-Android",
+      "stars": 9,
+      "desc": "🤖 Open-source Android AI Assistant powered by Kotlin, FastAPI, CrewAI & Agentic AI with voice interaction, Android automation, and tool calling.",
+      "url": "https://github.com/VarsshanCoder/JARVIS-OS-Agentic-AI-Assistant-for-Android",
+      "updated": "2026-12-16"
     },
     {
       "repo": "VedSoni-dev/omniwork",
@@ -3112,6 +3357,13 @@
       "updated": "2026-11-03"
     },
     {
+      "repo": "ETF-Devb/Mobile-Workstation-Pro",
+      "stars": 8,
+      "desc": "The ultimate guide to turning your Android device into a powerful Ubuntu Linux workstation with local AI (Ollama) support. Optimized for Termux & Udroid. 🐧 Created by Exploring The Future.",
+      "url": "https://github.com/ETF-Devb/Mobile-Workstation-Pro",
+      "updated": "2026-11-13"
+    },
+    {
       "repo": "famclaw/famclaw",
       "stars": 8,
       "desc": "Self-hosted family AI gateway with parental controls. Runs on Linux, macOS, and Android (Termux) — Raspberry Pi, mini PC, old laptop, homelab server, even a phone. Telegram, Discord, web. Privacy-first, works with any LLM (local or cloud), OPA content filtering, MCP skill scanning.",
@@ -3119,10 +3371,31 @@
       "updated": "2026-12-23"
     },
     {
+      "repo": "fazakis/magicphone",
+      "stars": 8,
+      "desc": "Your phone. Your say. An open-source Android AI assistant.",
+      "url": "https://github.com/fazakis/magicphone",
+      "updated": "2026-12-22"
+    },
+    {
+      "repo": "JediRhymeTrix/llamux",
+      "stars": 8,
+      "desc": "Build & install Ollama with Vulkan GPU acceleration on Android/Termux. Automated patching, compilation, and deployment — one command.",
+      "url": "https://github.com/JediRhymeTrix/llamux",
+      "updated": "2026-11-02"
+    },
+    {
       "repo": "mayankjain1815-commits/OmniRoute",
       "stars": 8,
       "desc": "Unified AI proxy/router: one OpenAI-compatible endpoint across 291 LLM providers, with automatic fallback, quota pooling and cost control.",
       "url": "https://github.com/mayankjain1815-commits/OmniRoute",
+      "updated": "2026-12-17"
+    },
+    {
+      "repo": "Mr-Dark-debug/sms-ai-agent",
+      "stars": 8,
+      "desc": "AI SMS Auto-Responder for Android. Turn your Android device into an autonomous AI communication hub. A Python-based SMS auto-responder running natively on Termux, powered by LLMs (OpenRouter/Ollama) with a sleek Web & Terminal UI.",
+      "url": "https://github.com/Mr-Dark-debug/sms-ai-agent",
       "updated": "2026-12-17"
     },
     {
@@ -3203,6 +3476,13 @@
       "updated": "2026-10-31"
     },
     {
+      "repo": "ItzPhantomm/FluentFlow",
+      "stars": 7,
+      "desc": "Open-source Android AI voice dictation (Wispr Flow alternative) & Flow assistant: live voice-reactive pill, Termux Voice Keyboard, Accessibility guard, Rust core, whisper.cpp, Whisper Turbo, live model picker, reasoning viewer, Markdown chat & Material You",
+      "url": "https://github.com/ItzPhantomm/FluentFlow",
+      "updated": "2026-12-23"
+    },
+    {
       "repo": "JasonLandbridge/pi-omniroute-sync",
       "stars": 7,
       "desc": "Connect Pi Coding Agent and Oh My Pi to OmniRoute: automatic model discovery and sync, unified routing, prompt-cache affinity, usage quotas, and cost analytics.",
@@ -3210,11 +3490,39 @@
       "updated": "2026-12-01"
     },
     {
+      "repo": "lekhanpro/termux-ai-stack",
+      "stars": 7,
+      "desc": "📱 Full AI development environment on Android. Ollama + Vector DB + API Server. One command. No root.",
+      "url": "https://github.com/lekhanpro/termux-ai-stack",
+      "updated": "2026-10-27"
+    },
+    {
       "repo": "OmniDimen/OmniRouter",
       "stars": 7,
       "desc": "大模型智能路由器",
       "url": "https://github.com/OmniDimen/OmniRouter",
       "updated": "2026-12-14"
+    },
+    {
+      "repo": "rompelhd/TermInA",
+      "stars": 7,
+      "desc": "Automated tool for installing and running Ollama on Linux and Termux, with support for both local and remote usage. It includes a Python script that acts as a wrapper to send prompts to models (such as Phi-3) through the Ollama API with real-time streaming output. The tool is specifically designed f",
+      "url": "https://github.com/rompelhd/TermInA",
+      "updated": "2026-08-08"
+    },
+    {
+      "repo": "sachin8842/Andro-llama-turbo",
+      "stars": 7,
+      "desc": "Turn your Android phone into an AI powerhouse. Optimized Ollama + Termux setup for running Dolphin, Qwen, and Phi-4 locally with Turbo shortcuts. /One-click installer for Ollama on Android. Turbo-optimized for 6GB RAM devices with uncensored Dolphin models.",
+      "url": "https://github.com/sachin8842/Andro-llama-turbo",
+      "updated": "2026-12-28"
+    },
+    {
+      "repo": "shreeharsh-patil/On-Device-LLM",
+      "stars": 7,
+      "desc": "A privacy-first Android AI assistant powered by Qwen, Dolphin, and other open-source LLMs. Run AI entirely offline with llama.cpp and LiteRT, multimodal vision, local chat history, and optimized on-device inference. No cloud. No compromises.",
+      "url": "https://github.com/shreeharsh-patil/On-Device-LLM",
+      "updated": "2026-12-25"
     },
     {
       "repo": "x0root/claude_droid",
@@ -3287,11 +3595,25 @@
       "updated": "2024-04-16"
     },
     {
+      "repo": "indocoding-ID/ollama-termux",
+      "stars": 6,
+      "desc": "install ollama di termux mobile",
+      "url": "https://github.com/indocoding-ID/ollama-termux",
+      "updated": "2025-08-30"
+    },
+    {
       "repo": "Kaiser0733/rivet",
       "stars": 6,
       "desc": "Rivet — Android-native AI coding agent. Code with AI on your phone or tablet: read, edit, and run projects. No laptop, no Termux needed. Bring your own model — OpenAI, Anthropic, Gemini, OpenRouter.",
       "url": "https://github.com/Kaiser0733/rivet",
       "updated": "2026-12-20"
+    },
+    {
+      "repo": "Luillycarp/whatsapp-agent-termux",
+      "stars": 6,
+      "desc": "WhatsApp AI Agent for Termux/Android — Baileys + BullMQ (DurableTask) + Mastra + Ollama/Groq. Trigger.dev-like durability without Docker.",
+      "url": "https://github.com/Luillycarp/whatsapp-agent-termux",
+      "updated": "2026-11-11"
     },
     {
       "repo": "parkjangwon/dream-code",
@@ -3313,6 +3635,13 @@
       "desc": "One-line install OpenCode AI coding agent on Android Termux",
       "url": "https://github.com/superman-enamy/opencode-termux-installer",
       "updated": "2026-12-24"
+    },
+    {
+      "repo": "sylhetyhackvenger/Omnix-Ai",
+      "stars": 6,
+      "desc": "Omnix-Ai is a singular Python file that turns any rooted-or-not Android phone running Termux into an autonomous AI agent. There is no cloud, no API key, no telemetry — every token is generated locally by Ollama, every tool runs on your device, every file stays on your disk.",
+      "url": "https://github.com/sylhetyhackvenger/Omnix-Ai",
+      "updated": "2026-12-21"
     },
     {
       "repo": "techtonic2025/Claude-Code_OmniRoute-Usb",
@@ -3390,6 +3719,13 @@
       "desc": "OpenCode plugin for OmniRoute AI Gateway — personal fork with release pipeline",
       "url": "https://github.com/mrmm/opencode-omniroute-plugin",
       "updated": "2026-12-20"
+    },
+    {
+      "repo": "mystry112000/termux-android-setup",
+      "stars": 5,
+      "desc": "Complete Termux setup for Android - OpenCode, Ollama, AI models, and dev tools",
+      "url": "https://github.com/mystry112000/termux-android-setup",
+      "updated": "2026-12-13"
     },
     {
       "repo": "NStambovsky/OmniRoute",
@@ -3495,6 +3831,13 @@
       "desc": "",
       "url": "https://github.com/cafeagrocostos-dev/npm-install--g-omniroute-omniroute",
       "updated": "2026-11-29"
+    },
+    {
+      "repo": "cameleonnbss/WormGPT-with-an-interface",
+      "stars": 4,
+      "desc": "Self-hosted local AI chatbot powered by Gemma 4 (7.5B). One-command install on Windows, Linux, macOS & Termux. Features streaming responses, GPU auto-detection, editable system prompt, chat history export, and a modern dark web UI. Runs 100% offline via Ollama or llama.cpp —",
+      "url": "https://github.com/cameleonnbss/WormGPT-with-an-interface",
+      "updated": "2026-12-14"
     },
     {
       "repo": "devararishivian/opencode-omniroute",
@@ -3616,11 +3959,32 @@
       "updated": "2026-12-19"
     },
     {
+      "repo": "acmsz/Ollama_for_Termux",
+      "stars": 3,
+      "desc": "Ollama for Termux is a Bash script that can help you install Ollama on Termux. | Ollama for Termux 是一个Bash脚本，它可以帮助您在 Termux 上安装 Ollama。",
+      "url": "https://github.com/acmsz/Ollama_for_Termux",
+      "updated": "2025-05-01"
+    },
+    {
+      "repo": "adegard/shell-agent",
+      "stars": 3,
+      "desc": "shell-agent on Termux. Opencode-style workflow powered by Ollama.",
+      "url": "https://github.com/adegard/shell-agent",
+      "updated": "2026-10-29"
+    },
+    {
       "repo": "alpha-1-design/Nexus",
       "stars": 3,
       "desc": "Nexus is a self-hosted, autonomous AI coding agent designed as an AI Operating System for power users. Built for Termux and Linux, it provides a high-fidelity, sci-fi inspired CLI experience with real-time multi-agent orchestration",
       "url": "https://github.com/alpha-1-design/Nexus",
       "updated": "2026-08-26"
+    },
+    {
+      "repo": "Amitgajare2/LLMs-on-Mobile",
+      "stars": 3,
+      "desc": "This guide explains everything step by step to run Ollama AI models on an Android phone using Termux. It is written for absolute beginners, even if you have never used Linux or terminal before. Just follow the commands exactly as written.",
+      "url": "https://github.com/Amitgajare2/LLMs-on-Mobile",
+      "updated": "2026-07-04"
     },
     {
       "repo": "belacorc/termux-mcp-bridge",
@@ -3670,6 +4034,13 @@
       "desc": "Android-native, system-signed automation brain — trigger/action engine with logcat context source, Termux scripting, MQTT relay, and root-level device control. Forked from OpenTasker.",
       "url": "https://github.com/marx161-cmd/Cybersyn",
       "updated": "2026-11-26"
+    },
+    {
+      "repo": "muzammilsoft/Allama",
+      "stars": 3,
+      "desc": "واجهة استخدام Ollama ملائمة للهاتف في Termux، مع دعم نماذج قابلة للتكييف من خلالها يمكنك بناء AI Agents خاصة بك.",
+      "url": "https://github.com/muzammilsoft/Allama",
+      "updated": "2026-09-16"
     },
     {
       "repo": "nastechai/app",
@@ -3826,11 +4197,25 @@
       "updated": "2026-06-02"
     },
     {
+      "repo": "Linwe-e/Local-AI-Chat-on-Android",
+      "stars": 2,
+      "desc": "Proof-of-concept : Running a local LLM (Gemma 3) with Streamlit interface entirely on Android using Termux and Ollama",
+      "url": "https://github.com/Linwe-e/Local-AI-Chat-on-Android",
+      "updated": "2026-08-17"
+    },
+    {
       "repo": "Monggosu/si-babu",
       "stars": 2,
       "desc": "AI Agent modular untuk Termux & Linux — chat, browsing, code generation, multi-agent crew, long-term memory. Built with Node.js | Modular AI Agent for Termux & Linux with multi-provider support.",
       "url": "https://github.com/Monggosu/si-babu",
       "updated": "2026-06-20"
+    },
+    {
+      "repo": "naemazam/mobile-claude-code-ollama-termux-vscode",
+      "stars": 2,
+      "desc": "Set up Claude Code on mobile with Ollama in Termux and VS Code (code-server) for local AI-assisted coding.",
+      "url": "https://github.com/naemazam/mobile-claude-code-ollama-termux-vscode",
+      "updated": "2026-12-09"
     },
     {
       "repo": "radenz06/denzyxai",
