@@ -999,6 +999,7 @@ DOCS_ALLOWED = {
     "MINING-PROJECT_NAS_20261228": "data/mined-project_nas-20261228.json",
     "MINING-DEEP_SKILLS_AGENTS_CLAUDE_20261228": "data/mined-deep-skills-agents-claude-20261228.json",
     "MINING-TERMUX_OPENCODE_OMNIROUTE_ECOSYSTEM_20261229": "data/mined-termux-opencode-omniroute-ecosystem-20261229.json",
+    "MINING-OMNIROUTE_PROVIDER_CATALOG_20261229": "data/mined-omniroute-provider-catalog-20261229.json",
 }
 
 

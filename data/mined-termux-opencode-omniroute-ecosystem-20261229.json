@@ -1,8 +1,15 @@
 {
   "generated": "20261229",
-  "query": "termux-mcp opencode-plugin omniroute termux-ai mcp-android ecosystem mine",
-  "count": 232,
+  "query": "termux-mcp opencode-plugin omniroute termux-ai mcp-android free-llm-api opencode-skills ecosystem mine",
+  "count": 288,
   "items": [
+    {
+      "repo": "affaan-m/ECC",
+      "stars": 331333,
+      "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "url": "https://github.com/affaan-m/ECC",
+      "updated": "2026-12-29"
+    },
     {
       "repo": "cheaper-inference/OmniRoute",
       "stars": 97501,
@@ -25,10 +32,24 @@
       "updated": "2026-12-29"
     },
     {
+      "repo": "OthmanAdi/planning-with-files",
+      "stars": 28857,
+      "desc": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.",
+      "url": "https://github.com/OthmanAdi/planning-with-files",
+      "updated": "2026-12-29"
+    },
+    {
       "repo": "budtmo/docker-android",
       "stars": 16356,
       "desc": "Android in docker solution with noVNC supported, video recording, mcp server and AI-agent",
       "url": "https://github.com/budtmo/docker-android",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "mnfst/awesome-free-llm-apis",
+      "stars": 16011,
+      "desc": "List of Permanent Free LLM APIs  (API Keys)",
+      "url": "https://github.com/mnfst/awesome-free-llm-apis",
       "updated": "2026-12-29"
     },
     {
@@ -46,10 +67,31 @@
       "updated": "2026-12-29"
     },
     {
+      "repo": "Gentleman-Programming/gentle-ai",
+      "stars": 10138,
+      "desc": "Gentle-AI configures the AI coding agents you already use: Claude Code, Cursor, OpenCode, Codex, Pi, and more. Choose persistent memory, Organic-Driven Development, curated skills, MCP servers, personas, and optional bounded review. Open source, no agent lock-in.",
+      "url": "https://github.com/Gentleman-Programming/gentle-ai",
+      "updated": "2026-12-29"
+    },
+    {
       "repo": "qybaihe/bla",
       "stars": 9395,
       "desc": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).",
       "url": "https://github.com/qybaihe/bla",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "Oldcircle/geo-sleuth",
+      "stars": 9172,
+      "desc": "An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and shows its work. Works with Claude Code, Codex, Cursor, Gemini CLI, OpenCode and GitHub Copilot.",
+      "url": "https://github.com/Oldcircle/geo-sleuth",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "open-free-llm-api/awesome-freellm-apis",
+      "stars": 7121,
+      "desc": "250+ free LLM APIs & free API keys from 21 providers — synced daily, probed every 3 days, manually reviewed. Real rate limits, credit-card status & OpenAI-compatible endpoints for Gemini, NVIDIA NIM, Groq, OpenRouter. One-click setup for Claude Code, Cursor, Codex & OpenCode.",
+      "url": "https://github.com/open-free-llm-api/awesome-freellm-apis",
       "updated": "2026-12-29"
     },
     {
@@ -74,6 +116,34 @@
       "updated": "2026-12-29"
     },
     {
+      "repo": "gnekt/My-Brain-Is-Full-Crew",
+      "stars": 3999,
+      "desc": "Built by a PhD who couldn't make any other second brain stick. You dump thoughts in chat and 8 AI agents + 14 skills organize your vault, links, meetings, email and deadlines on Claude Code, Codex CLI, Antigravity CLI and OpenCode, in any language.",
+      "url": "https://github.com/gnekt/My-Brain-Is-Full-Crew",
+      "updated": "2026-12-28"
+    },
+    {
+      "repo": "gotalab/cc-sdd",
+      "stars": 3824,
+      "desc": "Turn approved specs into long-running autonomous implementation. A minimal, adaptable SDD harness with Agent Skills for Claude Code, Codex, Cursor, Copilot, Windsurf, OpenCode, Gemini CLI, and Antigravity.",
+      "url": "https://github.com/gotalab/cc-sdd",
+      "updated": "2026-12-28"
+    },
+    {
+      "repo": "theJayTea/WritingTools",
+      "stars": 2586,
+      "desc": "The world's smartest system-wide grammar assistant; a better version of the Apple Intelligence Writing Tools. Works on Windows, Linux, & macOS, with the free Gemini API, local LLMs, & more.",
+      "url": "https://github.com/theJayTea/WritingTools",
+      "updated": "2026-12-28"
+    },
+    {
+      "repo": "codejunkie99/agentic-stack",
+      "stars": 2333,
+      "desc": "One brain, many harnesses. Portable .agent/ folder (memory + skills + protocols) that plugs into Claude Code, Cursor, Windsurf, OpenCode, OpenClaw, Hermes, or DIY Python — and keeps its knowledge when you switch.",
+      "url": "https://github.com/codejunkie99/agentic-stack",
+      "updated": "2026-12-28"
+    },
+    {
       "repo": "numman-ali/opencode-openai-codex-auth",
       "stars": 2204,
       "desc": "OAuth authentication plugin for personal coding assistance with ChatGPT Plus/Pro subscriptions - uses OpenAI's official authentication method",
@@ -85,6 +155,13 @@
       "stars": 1988,
       "desc": "OpenCode plugin that gives coding agents persistent memory using local vector database",
       "url": "https://github.com/tickernelz/opencode-mem",
+      "updated": "2026-12-28"
+    },
+    {
+      "repo": "NeoLabHQ/context-engineering-kit",
+      "stars": 1916,
+      "desc": "Hand-crafted Claude Code Skills focused on improving agent results quality. Compatible with OpenCode, Cursor, Antigravity, Gemini CLI, and others. Includes CodeRabbit open-source alternative.",
+      "url": "https://github.com/NeoLabHQ/context-engineering-kit",
       "updated": "2026-12-28"
     },
     {
@@ -109,10 +186,59 @@
       "updated": "2026-12-28"
     },
     {
+      "repo": "nejib1/Free-LLM",
+      "stars": 1494,
+      "desc": "92 free LLM API providers & 570+ free models — free AI API keys with rate limits & no-card options, verified daily. Gemini, Groq, NVIDIA NIM, OpenRouter, DeepSeek, Qwen… + Free-LLM Router: one OpenAI/Anthropic endpoint with failover for Claude Code, Codex, Cursor. JSON feed + Agent Skill.",
+      "url": "https://github.com/nejib1/Free-LLM",
+      "updated": "2026-12-29"
+    },
+    {
       "repo": "griffinmartin/opencode-claude-auth",
       "stars": 1332,
       "desc": "OpenCode 2 plugin that uses your existing Claude Code credentials — no separate login needed.",
       "url": "https://github.com/griffinmartin/opencode-claude-auth",
+      "updated": "2026-12-28"
+    },
+    {
+      "repo": "0xranx/OpenContext",
+      "stars": 1312,
+      "desc": "A personal context store for AI agents and assistants—reuse your existing coding agent CLI (Codex/Claude/OpenCode) with built‑in Skills/tools and a desktop GUI to capture, search, and reuse project knowledge across agents and repos.",
+      "url": "https://github.com/0xranx/OpenContext",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "Anionex/agent-vision-toolkit",
+      "stars": 1271,
+      "desc": "为纯文本模型\"看图“设计更好的视觉工具箱和技能，支持多图理解，图片问答，前端UI还原、GUI 自动化等，并可选无缝接入多个主流agent，直接识别粘贴图片｜ A vision toolkit and skill designed for text-only llms — image Q&A, long-screenshot OCR, frontend UI restoration, and GUI automation, with optional seamless integration for Codex, Claude Code, Pi, Oh My Pi, and OpenCode",
+      "url": "https://github.com/Anionex/agent-vision-toolkit",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "NyxTides/ppt-image-first",
+      "stars": 1259,
+      "desc": "PPT image-first skill for Codex/Claude Code/Opencode CLI",
+      "url": "https://github.com/NyxTides/ppt-image-first",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "gotempsh/temps",
+      "stars": 1223,
+      "desc": "AI-native open-source alternative to Vercel + Sentry + PostHog + Pingdom + Resend + E2B. 440+ CLI operations with drop-in skills for Claude Code, Codex & OpenCode — deployments, analytics, session replay, error tracking, OpenTelemetry, email, sandboxes & AI gateway in one self-hosted Rust binary.",
+      "url": "https://github.com/gotempsh/temps",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "ShaikhWarsi/free-ai-tools",
+      "stars": 1166,
+      "desc": "Curated list of free and low cost AI tools, LLM APIs, IDEs, agents, and infrastructure for building real AI apps",
+      "url": "https://github.com/ShaikhWarsi/free-ai-tools",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "borski/travel-hacking-toolkit",
+      "stars": 1150,
+      "desc": "AI-powered travel hacking and search with cash, points, miles, and award flights. Drop-in skills and MCP servers for Claude, Codex, and OpenCode.",
+      "url": "https://github.com/borski/travel-hacking-toolkit",
       "updated": "2026-12-28"
     },
     {
@@ -144,6 +270,13 @@
       "updated": "2026-12-29"
     },
     {
+      "repo": "RockChinQ/free-one-api",
+      "stars": 979,
+      "desc": "LLM 逆向工程接口管理 | 通过标准 OpenAI API 访问 ChatGPT / gpt4free / Bard / Claude / HuggingChat / 通义千问 等 AI 的破解版 || ChatGPT reverse engineering API management | Access all reverse engineered LLM libs by standard OpenAI API format  || 免费 ChatGPT Free GPT LLM API | 逆向工程 转 OpenAI API | converts all llm libs to Open",
+      "url": "https://github.com/RockChinQ/free-one-api",
+      "updated": "2026-12-28"
+    },
+    {
       "repo": "CursorTouch/Android-MCP",
       "stars": 964,
       "desc": "MCP Server for interacting with Android Devices.",
@@ -172,10 +305,24 @@
       "updated": "2026-12-29"
     },
     {
+      "repo": "sno-ai/agent-skills",
+      "stars": 892,
+      "desc": "Agent skills for Claude Code, Codex, Antigravity, Grok, OpenCode and Hermes: review by another vendor's AI, a handover before a usage limit stops the work, less code, and \"done\" proven by a real run.",
+      "url": "https://github.com/sno-ai/agent-skills",
+      "updated": "2026-12-28"
+    },
+    {
       "repo": "mohak34/opencode-notifier",
       "stars": 875,
       "desc": "OpenCode plugin for desktop notifications and sounds on permission, completion, and error events.",
       "url": "https://github.com/mohak34/opencode-notifier",
+      "updated": "2026-12-28"
+    },
+    {
+      "repo": "CHATS-lab/verbalized-sampling",
+      "stars": 833,
+      "desc": "Verbalized Sampling, a training-free prompting strategy to mitigate mode collapse in LLMs by requesting responses with probabilities. Achieves 2-3x diversity improvement while maintaining quality. Model-agnostic framework with CLI/API for creative writing, synthetic data generation, and dialogue sim",
+      "url": "https://github.com/CHATS-lab/verbalized-sampling",
       "updated": "2026-12-28"
     },
     {
@@ -186,11 +333,46 @@
       "updated": "2026-12-27"
     },
     {
+      "repo": "ReflexioAI/claude-smart",
+      "stars": 809,
+      "desc": "Turns corrections into Preferences, Project-specific skills, and Shared skills for Claude Code, Codex, and OpenCode.",
+      "url": "https://github.com/ReflexioAI/claude-smart",
+      "updated": "2026-12-28"
+    },
+    {
+      "repo": "calmrocks/ai-engineer-notebooks",
+      "stars": 803,
+      "desc": "Free, hands-on course in taking LLM apps to production, in Python notebooks. Covers evals, LLMOps, RAG, AI agents, tool calling, MCP, prompt injection and model serving, from raw APIs without LangChain. Runs in Google Colab on a free API key.",
+      "url": "https://github.com/calmrocks/ai-engineer-notebooks",
+      "updated": "2026-12-28"
+    },
+    {
+      "repo": "fluxions-ai/vui",
+      "stars": 796,
+      "desc": "Vui Nano — a small, context-aware text-to-speech model trained on real conversations. 219M active params (305M total), Apache 2.0, voice cloning, streaming, runs on CPU (dependency-free C build). Ships with a full real-time voice assistant: WebRTC, ASR, local LLM, OpenAI Realtime API compatible.",
+      "url": "https://github.com/fluxions-ai/vui",
+      "updated": "2026-12-29"
+    },
+    {
       "repo": "RyensX/OpenCodex",
       "stars": 784,
       "desc": "OpenCodex is a plugin for Codex (ChatGPT) that lets you access Codex directly from a web browser. It also includes built-in enhancements that improve the Codex experience and make it easier to code with AI wherever you are.",
       "url": "https://github.com/RyensX/OpenCodex",
       "updated": "2026-12-28"
+    },
+    {
+      "repo": "for-the-zero/Free-LLM-Collection",
+      "stars": 772,
+      "desc": "免费大模型API合集 / Free LLM api Collection",
+      "url": "https://github.com/for-the-zero/Free-LLM-Collection",
+      "updated": "2026-12-28"
+    },
+    {
+      "repo": "minhnv0807/ai-business-skills",
+      "stars": 771,
+      "desc": "138 bilingual AI marketing skills (69 VN + 69 Global) for Claude Code, OpenCode, Codex, VS Code. Four role SOP packs — content, design, performance, leader ops — plus strategy, personal brand, AI avatar, dropshipping, design master, knowledge library. 4 regions (US/EU/SEA/LATAM) + Vietnam 2025-2026.",
+      "url": "https://github.com/minhnv0807/ai-business-skills",
+      "updated": "2026-12-29"
     },
     {
       "repo": "gmickel/flow-next",
@@ -207,11 +389,32 @@
       "updated": "2026-12-27"
     },
     {
+      "repo": "kwakseongjae/oh-my-design",
+      "stars": 686,
+      "desc": "Give your AI coding agent a design system. One command installs 500+ quality-graded company DESIGN.md references + skills into Claude Code, Codex, Cursor, and OpenCode. Free, MIT, zero AI calls.",
+      "url": "https://github.com/kwakseongjae/oh-my-design",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "Gentleman-Programming/Gentleman-Skills",
+      "stars": 684,
+      "desc": "Community-driven AI agent skills for Claude Code, OpenCode, and other AI assistants. Curated patterns and community contributions.",
+      "url": "https://github.com/Gentleman-Programming/Gentleman-Skills",
+      "updated": "2026-12-18"
+    },
+    {
       "repo": "Soodok/Deepseek-Harness-Local-Android",
       "stars": 649,
       "desc": "Run the DeepSeek Harness AI agent natively on Android — no root, no Termux, extension center included | 手机本地运行 DeepSeek Agent，免 Root 免 Termux",
       "url": "https://github.com/Soodok/Deepseek-Harness-Local-Android",
       "updated": "2026-12-29"
+    },
+    {
+      "repo": "codexstar69/bug-hunter",
+      "stars": 641,
+      "desc": "Adversarial AI bug hunter with auto-fix skill for Claude Code, Cursor, Codex CLI, GitHub Copilot CLI, Kiro CLI, Opencode, Pi Coding Agent, and more. Multi-agent pipeline finds security vulnerabilities, logic errors, and runtime bugs — then fixes them autonomously on a safe branch.",
+      "url": "https://github.com/codexstar69/bug-hunter",
+      "updated": "2026-12-28"
     },
     {
       "repo": "ianjwhite99/opencode-with-claude",
@@ -247,6 +450,27 @@
       "desc": "Architect-centric agentic swarm plugin for OpenCode. Hub-and-spoke orchestration with SME consultation, code generation, and QA review.",
       "url": "https://github.com/ZaxbyHub/opencode-swarm",
       "updated": "2026-12-29"
+    },
+    {
+      "repo": "KhairallahA/awesome-free-ai",
+      "stars": 571,
+      "desc": "Curated factory of every free AI service: 142 verified free services, 94 free LLM APIs & 110 model endpoints that cost $0",
+      "url": "https://github.com/KhairallahA/awesome-free-ai",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "sunchaokun/PPT-Design-Skill",
+      "stars": 569,
+      "desc": "Precision PPT design skill for OpenCode/Claude Code/Codex, with 40,000+ styles, pixel-perfect Build Mode control, AI image generation, and fully editable PPTX. 面向专业演示设计场景，帮助用户从需求分析、视觉方向选择到原生可编辑 PPTX 交付，打造高质量、可持续修改的演示文稿。",
+      "url": "https://github.com/sunchaokun/PPT-Design-Skill",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "waybarrios/opencode-power-pack",
+      "stars": 568,
+      "desc": "55 rigorous skills for Claude Code, Codex, OpenCode 1 and 2, and Pi: code review, security audit, feature development, frontend design, MCP tools, Hugging Face ML/training, and more.",
+      "url": "https://github.com/waybarrios/opencode-power-pack",
+      "updated": "2026-12-28"
     },
     {
       "repo": "DevCoreXOfficial/core-termux",
@@ -291,11 +515,46 @@
       "updated": "2026-12-04"
     },
     {
+      "repo": "luchasarie/bro-skill",
+      "stars": 512,
+      "desc": "🤙 /bro — re-explains the last answer in plain language, for when the reply made you go 'bro what'. One-file skill for Hermes, Claude Code, Codex, and opencode.",
+      "url": "https://github.com/luchasarie/bro-skill",
+      "updated": "2026-12-27"
+    },
+    {
+      "repo": "kkkunny/free-llm-collect",
+      "stars": 505,
+      "desc": "搜集免费的LLM（大语言模型）API（GPT、Claude、BingCopilot、Llama、Gemini）",
+      "url": "https://github.com/kkkunny/free-llm-collect",
+      "updated": "2026-12-26"
+    },
+    {
+      "repo": "kelano86/what-if-animation",
+      "stars": 491,
+      "desc": "A free skill for Claude Code and OpenCode (runs on a free model): one topic line in, a finished 15-25 s What If animated episode out. Every frame drawn in code (SVG + Remotion); voice and sound from ElevenLabs.",
+      "url": "https://github.com/kelano86/what-if-animation",
+      "updated": "2026-12-28"
+    },
+    {
+      "repo": "malhashemi/opencode-skills",
+      "stars": 490,
+      "desc": "",
+      "url": "https://github.com/malhashemi/opencode-skills",
+      "updated": "2026-12-09"
+    },
+    {
       "repo": "Gyoonus/deoptfuscator",
       "stars": 488,
       "desc": "Removes counter-based opaque predicates from Android apps, with a proof for each removal. A Redex pass, a CLI and an MCP server for coding agents.",
       "url": "https://github.com/Gyoonus/deoptfuscator",
       "updated": "2026-12-27"
+    },
+    {
+      "repo": "kael-odin/awesome-academic-research-skills",
+      "stars": 439,
+      "desc": "面向中文用户的学术论文与科研 Agent Skill 每日排行榜 · 自动搜索、过滤并排名 GitHub 上的 Claude Code / Codex / OpenCode 科研 Skill 仓库",
+      "url": "https://github.com/kael-odin/awesome-academic-research-skills",
+      "updated": "2026-12-29"
     },
     {
       "repo": "FishBottle7/opencode2dsh",
@@ -305,11 +564,32 @@
       "updated": "2026-12-28"
     },
     {
+      "repo": "jerrywu001/cc-sessions-viewer",
+      "stars": 426,
+      "desc": "support cc/codex/grok build/kimicode/pi/antigravity cli/opencode sessions viewer, skills manage, token usage statistics, global search, resume, and export to html",
+      "url": "https://github.com/jerrywu001/cc-sessions-viewer",
+      "updated": "2026-12-25"
+    },
+    {
+      "repo": "thoughtbot/top_secret",
+      "stars": 425,
+      "desc": "Filter sensitive information from free text before sending it to external services or APIs, such as chatbots and LLMs.",
+      "url": "https://github.com/thoughtbot/top_secret",
+      "updated": "2026-12-13"
+    },
+    {
       "repo": "wesammustafa/opencode-primer",
       "stars": 425,
       "desc": "Master OpenCode, the open-source AI coding agent — setup, agents, skills, plugins, MCP, Zen & headless CI.",
       "url": "https://github.com/wesammustafa/opencode-primer",
       "updated": "2026-12-19"
+    },
+    {
+      "repo": "goul4rt/lgpd-skills",
+      "stars": 415,
+      "desc": "Agent Skills de conformidade LGPD (Lei 13.709/2018), resoluções ANPD e ECA Digital (Lei 15.211/2025) — instaláveis em Claude Code, Codex, Gemini CLI, Cursor e OpenCode. 1 maestro (lgpd-audit) + 18 sub-skills.",
+      "url": "https://github.com/goul4rt/lgpd-skills",
+      "updated": "2026-12-29"
     },
     {
       "repo": "AlexGladkov/claude-in-mobile",
@@ -326,6 +606,34 @@
       "updated": "2026-12-13"
     },
     {
+      "repo": "mvalentsev/awesome-free-ai-coding",
+      "stars": 354,
+      "desc": "📡 Legal free LLM APIs & coding agents — self-updating, probe-verified twice a week. Free tiers, no-card trials, free models.",
+      "url": "https://github.com/mvalentsev/awesome-free-ai-coding",
+      "updated": "2026-12-28"
+    },
+    {
+      "repo": "mfoud444/ollamafreeapi",
+      "stars": 346,
+      "desc": "OllamaFreeAPI: Free Distributed API for Ollama LLMs  Public gateway to our managed Ollama servers with: - Zero-configuration access to 50+ models - Auto load-balanced across global nodes - Free tier with no API keys required - Built on ollama-python",
+      "url": "https://github.com/mfoud444/ollamafreeapi",
+      "updated": "2026-12-28"
+    },
+    {
+      "repo": "ClawLabsAI/free-ai-models",
+      "stars": 345,
+      "desc": "Daily-updated list of free AI models (free LLM APIs), ranked by quality with live status. Plus one OpenAI-compatible endpoint that routes to the best one.",
+      "url": "https://github.com/ClawLabsAI/free-ai-models",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "varun29ankuS/shodh-memory",
+      "stars": 339,
+      "desc": "Local, LLM-free memory for AI agents. A single offline Rust binary — deterministic and auditable — that learns from use, forgets the irrelevant, and strengthens what matters. No cloud, no API keys.",
+      "url": "https://github.com/varun29ankuS/shodh-memory",
+      "updated": "2026-12-29"
+    },
+    {
       "repo": "ybblab/Droidance",
       "stars": 336,
       "desc": "Droidance: 将你的普通安卓手机变成 AI 手机。 Autonomous on-device Android AI agent powered by pure vision. Runs 100% natively on a background virtual display—no root, no PC, no Accessibility Service, and no Termux/Linux sandbox needed. Just pair once via Wireless Debugging, add your API key, and go.",
@@ -338,6 +646,13 @@
       "desc": "Run Hermes Agent - a self-evolving AI assistant - on any Android device using Termux. One-line installation.",
       "url": "https://github.com/AbuZar-Ansarii/Hermes-Agent-On-Android",
       "updated": "2026-12-29"
+    },
+    {
+      "repo": "guihuashaoxiang/FreeLLM-API-KeyHub",
+      "stars": 318,
+      "desc": "🇨🇳 持续更新的国内免费大语言模型（LLM）API 资源与接入指南汇总（涵盖阿里百炼、智谱等平台）。助力开发者低成本调用 AI 能力。欢迎提交 Issue 与 PR 共建！ | A curated list of free Large Language Model (LLM) APIs and providers in China.",
+      "url": "https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub",
+      "updated": "2026-12-28"
     },
     {
       "repo": "zenobi-us/opencode-skillful",
@@ -403,6 +718,27 @@
       "updated": "2026-12-25"
     },
     {
+      "repo": "amardeeplakshkar/awesome-free-llm-apis",
+      "stars": 259,
+      "desc": "Best free LLM APIs: 61 permanently free providers with rate limits, OpenAI compatibility, SDKs, speed tiers and free model lists. No trial credits and no credit card required.",
+      "url": "https://github.com/amardeeplakshkar/awesome-free-llm-apis",
+      "updated": "2026-12-28"
+    },
+    {
+      "repo": "SuYxh/chatgpt-web-sea",
+      "stars": 259,
+      "desc": "基于 chatgpt-web 兼容 LLM Red Team 项目下所有的 free-api 以及 one-api 或 new-api提供的接口和 key",
+      "url": "https://github.com/SuYxh/chatgpt-web-sea",
+      "updated": "2026-12-13"
+    },
+    {
+      "repo": "abbosaliboev/free-ai-bible",
+      "stars": 258,
+      "desc": "🧠 The Ultimate Directory of Free AI APIs & Tools for Developers 2026 — Free LLM APIs, Image Generation, Model Hosting, Local AI. No credit card. No paywall. 700+ resources.",
+      "url": "https://github.com/abbosaliboev/free-ai-bible",
+      "updated": "2026-12-28"
+    },
+    {
       "repo": "DaydayupV/claude-foreman",
       "stars": 256,
       "desc": "A Claude Code plugin that makes Claude Code the foreman: it plans and reviews, and hands coding work to Codex, opencode, pi and other CLI agents.",
@@ -431,11 +767,46 @@
       "updated": "2026-12-08"
     },
     {
+      "repo": "jtig37/free-llm-api-resources",
+      "stars": 248,
+      "desc": "A list of free LLM inference resources accessible via API.",
+      "url": "https://github.com/jtig37/free-llm-api-resources",
+      "updated": "2026-12-27"
+    },
+    {
+      "repo": "peter123023/awesome-free-llm-api",
+      "stars": 248,
+      "desc": "免费大模型 API 导航 · 只收录能通过 API Key 和 endpoint 调用的永久免费 / 限时免费接口｜A curated list of free LLM APIs — permanently free tiers and limited-time free models, all callable via API key and endpoint. Channel-first, with a model index for DeepSeek, GLM, Qwen and more",
+      "url": "https://github.com/peter123023/awesome-free-llm-api",
+      "updated": "2026-12-26"
+    },
+    {
+      "repo": "AIPMAndy/FreeToken",
+      "stars": 245,
+      "desc": "免费 AI API 额度大全（定期复核）：Gemini、OpenRouter、Groq、DeepSeek、硅基流动等免费 Token 申请入口与限额｜Free LLM API keys & credits 2026 ｜ 微信 AIPMAndy · 官网 https://metaver.vip/",
+      "url": "https://github.com/AIPMAndy/FreeToken",
+      "updated": "2026-12-28"
+    },
+    {
       "repo": "skydoves/android-skills-mcp",
       "stars": 231,
       "desc": "An MCP server and CLI packager for official Android skills.",
       "url": "https://github.com/skydoves/android-skills-mcp",
       "updated": "2026-12-21"
+    },
+    {
+      "repo": "laziobird/openclaw-rpa",
+      "stars": 230,
+      "desc": "AI Record browser, Excel, Word & API actions once — replay runs as a standalone script, no LLM needed. Faster, cheaper, and free from hallucinations vs. AI. 录制浏览器、Excel、Word、API 操作，AI 回放生成 RPA 脚本—无需调用大模型，比 AI 更快、更省钱、不怕幻觉",
+      "url": "https://github.com/laziobird/openclaw-rpa",
+      "updated": "2026-12-14"
+    },
+    {
+      "repo": "pacocartones/free-llm-api-hub",
+      "stars": 230,
+      "desc": "A continuously-verified dataset of free-tier & trial-credit LLM APIs for developers. Every entry dated, sourced to the provider's own docs, and machine-readable. No hype, no dead links.",
+      "url": "https://github.com/pacocartones/free-llm-api-hub",
+      "updated": "2026-12-28"
     },
     {
       "repo": "gitemre/device-hub-pro",
@@ -459,6 +830,13 @@
       "updated": "2026-12-26"
     },
     {
+      "repo": "MrFadiAi/free-llm-gateway",
+      "stars": 217,
+      "desc": "Unified OpenAI-compatible API gateway aggregating 14+ free LLM providers with automatic fallback routing, rate limit tracking, and web dashboard",
+      "url": "https://github.com/MrFadiAi/free-llm-gateway",
+      "updated": "2026-12-28"
+    },
+    {
       "repo": "Cassette-Editor/oh-my-cassette",
       "stars": 211,
       "desc": "你的随身 AI 剪辑搭档 | Pocket AI co-editor for video montage — AI video editing plugin & MCP server for Claude Code, Codex, Hermes & OpenCode",
@@ -471,6 +849,13 @@
       "desc": "A persistent memory plugin for OpenCode with cognitive psychology-based memory management",
       "url": "https://github.com/rizal72/true-mem",
       "updated": "2026-12-02"
+    },
+    {
+      "repo": "sweetcornna/free-search-mcp",
+      "stars": 210,
+      "desc": "Local-first, no-API-key MCP server for web search, fetch, and document reading. Multi-engine (DuckDuckGo, Mojeek, Startpage), smart Playwright fallback, FTS5 cache, LLM-tuned output.",
+      "url": "https://github.com/sweetcornna/free-search-mcp",
+      "updated": "2026-12-25"
     },
     {
       "repo": "R44VC0RP/opencode.cafe",
@@ -534,6 +919,13 @@
       "desc": "opencode plugin for rtk (rust token killer)",
       "url": "https://github.com/martinstannard/openrtk",
       "updated": "2026-12-21"
+    },
+    {
+      "repo": "ading2210/vercel-llm-api",
+      "stars": 190,
+      "desc": "A reverse engineered Python API wrapper for the Vercel AI Playground, which provides free access to many large language models without needing an account.",
+      "url": "https://github.com/ading2210/vercel-llm-api",
+      "updated": "2026-12-13"
     },
     {
       "repo": "1-3-7/disrobe",

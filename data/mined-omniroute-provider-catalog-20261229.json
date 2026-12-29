@@ -1,0 +1,4098 @@
+{
+  "generated": "20261229",
+  "source": "omniroute providers available (local catalog)",
+  "count": 486,
+  "categories": {
+    "api-key": 343,
+    "audio-only": 13,
+    "cloud-agent": 3,
+    "local": 21,
+    "noauth": 11,
+    "oauth": 36,
+    "search": 23,
+    "system": 1,
+    "upstream-proxy": 2,
+    "web-cookie": 33
+  },
+  "items": [
+    {
+      "id": "beatapi",
+      "category": "api-key",
+      "name": "BeatAPI",
+      "alias": "beatapi",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "bf16",
+      "category": "api-key",
+      "name": "bf16.ai",
+      "alias": "bf16",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "bharatcode",
+      "category": "api-key",
+      "name": "BharatCode",
+      "alias": "bharatcode",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "meldport",
+      "category": "api-key",
+      "name": "Meldport",
+      "alias": "meldport",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "lucidity",
+      "category": "api-key",
+      "name": "Lucidity Composite",
+      "alias": "lucidity",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "cherryin",
+      "category": "api-key",
+      "name": "CherryIN",
+      "alias": "cherryin",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "neosantara",
+      "category": "api-key",
+      "name": "Neosantara",
+      "alias": "neosantara",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "amazon-nova",
+      "category": "api-key",
+      "name": "Amazon Nova",
+      "alias": "amazon-nova",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "shengsuanyun",
+      "category": "api-key",
+      "name": "Shengsuanyun",
+      "alias": "shengsuanyun",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "ocr-space",
+      "category": "api-key",
+      "name": "OCR.space",
+      "alias": "ocr-space",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "llamaparse",
+      "category": "api-key",
+      "name": "LlamaParse",
+      "alias": "llamaparse",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "datalab",
+      "category": "api-key",
+      "name": "Datalab",
+      "alias": "datalab",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "unstructured",
+      "category": "api-key",
+      "name": "Unstructured",
+      "alias": "unstructured",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "nutrient",
+      "category": "api-key",
+      "name": "Nutrient",
+      "alias": "nutrient",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "inferbase",
+      "category": "api-key",
+      "name": "Inferbase",
+      "alias": "inferbase",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "jamaibase",
+      "category": "api-key",
+      "name": "JamAI Base",
+      "alias": "jamaibase",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "cheapllm-shop",
+      "category": "api-key",
+      "name": "CheapLLM.shop",
+      "alias": "cheapllm-shop",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "gizmo",
+      "category": "api-key",
+      "name": "Gizmo",
+      "alias": "gizmo",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "kiosapi",
+      "category": "api-key",
+      "name": "Kiosapi",
+      "alias": "kiosapi",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "plugsky",
+      "category": "api-key",
+      "name": "Plugsky",
+      "alias": "plugsky",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "septor",
+      "category": "api-key",
+      "name": "Septor Labs",
+      "alias": "septor",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "synap",
+      "category": "api-key",
+      "name": "Synap402",
+      "alias": "synap",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "bee-heossi",
+      "category": "api-key",
+      "name": "Bee by HEOSSI",
+      "alias": "bee-heossi",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "miapi",
+      "category": "api-key",
+      "name": "MIAPI",
+      "alias": "miapi",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "simplellm",
+      "category": "api-key",
+      "name": "SimpleLLM",
+      "alias": "simplellm",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "aihubmix",
+      "category": "api-key",
+      "name": "AIHubMix",
+      "alias": "aihubmix",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "infron",
+      "category": "api-key",
+      "name": "Infron",
+      "alias": "infron",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "zro",
+      "category": "api-key",
+      "name": "Zro by MoonMath",
+      "alias": "zro",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "merkium",
+      "category": "api-key",
+      "name": "Merkium",
+      "alias": "merkium",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "gonka-broker",
+      "category": "api-key",
+      "name": "Gonka Broker",
+      "alias": "gonka-broker",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "moark",
+      "category": "api-key",
+      "name": "Moark",
+      "alias": "moark",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "munito",
+      "category": "api-key",
+      "name": "Munito",
+      "alias": "munito",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "experiential-labs",
+      "category": "api-key",
+      "name": "Experiential Labs",
+      "alias": "experiential-labs",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "scaledown",
+      "category": "api-key",
+      "name": "ScaleDown",
+      "alias": "scaledown",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "empiriolabs",
+      "category": "api-key",
+      "name": "EmpirioLabs AI",
+      "alias": "empiriolabs",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "azure-openai",
+      "category": "api-key",
+      "name": "Azure OpenAI",
+      "alias": "azure",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "azure-ai",
+      "category": "api-key",
+      "name": "Azure AI Foundry",
+      "alias": "azure-ai",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "bedrock",
+      "category": "api-key",
+      "name": "Amazon Bedrock",
+      "alias": "bedrock",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "watsonx",
+      "category": "api-key",
+      "name": "IBM watsonx.ai Gateway",
+      "alias": "watsonx",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "oci",
+      "category": "api-key",
+      "name": "OCI Generative AI",
+      "alias": "oci",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "sap",
+      "category": "api-key",
+      "name": "SAP Generative AI Hub",
+      "alias": "sap",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "modal",
+      "category": "api-key",
+      "name": "Modal",
+      "alias": "mdl",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "vertex",
+      "category": "api-key",
+      "name": "Vertex AI",
+      "alias": "vertex",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "vertex-partner",
+      "category": "api-key",
+      "name": "Vertex AI Partners",
+      "alias": "vp",
+      "flags": []
+    },
+    {
+      "id": "cloudflare-ai",
+      "category": "api-key",
+      "name": "Cloudflare Workers AI",
+      "alias": "cf",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "scaleway",
+      "category": "api-key",
+      "name": "Scaleway AI",
+      "alias": "scw",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "ovhcloud",
+      "category": "api-key",
+      "name": "OVHcloud AI",
+      "alias": "ovh",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "heroku",
+      "category": "api-key",
+      "name": "Heroku AI",
+      "alias": "heroku",
+      "flags": []
+    },
+    {
+      "id": "databricks",
+      "category": "api-key",
+      "name": "Databricks",
+      "alias": "databricks",
+      "flags": []
+    },
+    {
+      "id": "datarobot",
+      "category": "api-key",
+      "name": "DataRobot",
+      "alias": "datarobot",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "clarifai",
+      "category": "api-key",
+      "name": "Clarifai",
+      "alias": "clarifai",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "snowflake",
+      "category": "api-key",
+      "name": "Snowflake Cortex",
+      "alias": "snowflake",
+      "flags": []
+    },
+    {
+      "id": "flexai",
+      "category": "api-key",
+      "name": "FlexAI",
+      "alias": "flexai",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "openai",
+      "category": "api-key",
+      "name": "OpenAI",
+      "alias": "openai",
+      "flags": []
+    },
+    {
+      "id": "reka",
+      "category": "api-key",
+      "name": "Reka",
+      "alias": "reka",
+      "flags": []
+    },
+    {
+      "id": "pioneer",
+      "category": "api-key",
+      "name": "Pioneer AI",
+      "alias": "pn",
+      "flags": []
+    },
+    {
+      "id": "uc-direct",
+      "category": "api-key",
+      "name": "UC Direct (uncensored.com)",
+      "alias": "ucd",
+      "flags": []
+    },
+    {
+      "id": "anthropic",
+      "category": "api-key",
+      "name": "Anthropic",
+      "alias": "anthropic",
+      "flags": []
+    },
+    {
+      "id": "gemini",
+      "category": "api-key",
+      "name": "Gemini (Google AI Studio)",
+      "alias": "gemini",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "groq",
+      "category": "api-key",
+      "name": "Groq",
+      "alias": "groq",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "blackbox",
+      "category": "api-key",
+      "name": "Blackbox AI",
+      "alias": "bb",
+      "flags": []
+    },
+    {
+      "id": "xai",
+      "category": "api-key",
+      "name": "xAI (Grok)",
+      "alias": "xai",
+      "flags": []
+    },
+    {
+      "id": "mistral",
+      "category": "api-key",
+      "name": "Mistral",
+      "alias": "mistral",
+      "flags": []
+    },
+    {
+      "id": "perplexity",
+      "category": "api-key",
+      "name": "Perplexity",
+      "alias": "pplx",
+      "flags": []
+    },
+    {
+      "id": "perplexity-agent",
+      "category": "api-key",
+      "name": "Perplexity Agent",
+      "alias": "pplx-agent",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "cohere",
+      "category": "api-key",
+      "name": "Cohere",
+      "alias": "cohere",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "meta-llama",
+      "category": "api-key",
+      "name": "Meta Llama API",
+      "alias": "meta",
+      "flags": []
+    },
+    {
+      "id": "morph",
+      "category": "api-key",
+      "name": "Morph",
+      "alias": "morph",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "galadriel",
+      "category": "api-key",
+      "name": "Galadriel",
+      "alias": "galadriel",
+      "flags": []
+    },
+    {
+      "id": "ai21",
+      "category": "api-key",
+      "name": "AI21 Labs",
+      "alias": "ai21",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "venice",
+      "category": "api-key",
+      "name": "Venice.ai",
+      "alias": "venice",
+      "flags": []
+    },
+    {
+      "id": "codestral",
+      "category": "api-key",
+      "name": "Codestral",
+      "alias": "codestral",
+      "flags": []
+    },
+    {
+      "id": "upstage",
+      "category": "api-key",
+      "name": "Upstage",
+      "alias": "upstage",
+      "flags": []
+    },
+    {
+      "id": "maritalk",
+      "category": "api-key",
+      "name": "Maritalk",
+      "alias": "maritalk",
+      "flags": []
+    },
+    {
+      "id": "nous-research",
+      "category": "api-key",
+      "name": "Nous Research",
+      "alias": "nous",
+      "flags": []
+    },
+    {
+      "id": "arcee-ai",
+      "category": "api-key",
+      "name": "Arcee AI",
+      "alias": "arcee",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "liquid",
+      "category": "api-key",
+      "name": "Liquid AI",
+      "alias": "liquid",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "inception",
+      "category": "api-key",
+      "name": "Inception",
+      "alias": "inception",
+      "flags": []
+    },
+    {
+      "id": "writer",
+      "category": "api-key",
+      "name": "Writer",
+      "alias": "writer",
+      "flags": []
+    },
+    {
+      "id": "martllm",
+      "category": "api-key",
+      "name": "MartLLM",
+      "alias": "mll",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "dothoosh",
+      "category": "api-key",
+      "name": "DotHoosh",
+      "alias": "dh",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "uncloseai",
+      "category": "api-key",
+      "name": "UncloseAI",
+      "alias": "unc",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "oneminai",
+      "category": "api-key",
+      "name": "1min.AI",
+      "alias": "1min",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "cheaperinference",
+      "category": "api-key",
+      "name": "Cheaper Inference",
+      "alias": "cinf",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "charm-hyper",
+      "category": "api-key",
+      "name": "Charm Hyper",
+      "alias": "charm-hyper",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "agentrouter",
+      "category": "api-key",
+      "name": "AgentRouter",
+      "alias": "agentrouter",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "unorouter",
+      "category": "api-key",
+      "name": "UnoRouter",
+      "alias": "unorouter",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "ttoken",
+      "category": "api-key",
+      "name": "TTOken",
+      "alias": "ttoken",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "lunomi",
+      "category": "api-key",
+      "name": "Lunomi",
+      "alias": "lunomi",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "command-code",
+      "category": "api-key",
+      "name": "Command Code",
+      "alias": "cmd",
+      "flags": []
+    },
+    {
+      "id": "openrouter",
+      "category": "api-key",
+      "name": "OpenRouter",
+      "alias": "openrouter",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "fal-openrouter",
+      "category": "api-key",
+      "name": "fal.ai (OpenRouter router)",
+      "alias": "",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "opper",
+      "category": "api-key",
+      "name": "Opper",
+      "alias": "opper",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "requesty",
+      "category": "api-key",
+      "name": "Requesty",
+      "alias": "requesty",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "zylo-api",
+      "category": "api-key",
+      "name": "Zylo API",
+      "alias": "zylo",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "cloudgpu",
+      "category": "api-key",
+      "name": "CloudGPU",
+      "alias": "cgpu",
+      "flags": []
+    },
+    {
+      "id": "fastrouter",
+      "category": "api-key",
+      "name": "FastRouter",
+      "alias": "fastrouter",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "anyapi",
+      "category": "api-key",
+      "name": "AnyAPI AI",
+      "alias": "anyapi",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "electronhub",
+      "category": "api-key",
+      "name": "Electron Hub",
+      "alias": "electronhub",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "llmgateway",
+      "category": "api-key",
+      "name": "LLM Gateway",
+      "alias": "llmgateway",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "lyceum",
+      "category": "api-key",
+      "name": "Lyceum",
+      "alias": "lyceum",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "llm-kiwi",
+      "category": "api-key",
+      "name": "LLM.Kiwi",
+      "alias": "llmkiwi",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "literouter",
+      "category": "api-key",
+      "name": "LiteRouter",
+      "alias": "literouter",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "greenpt",
+      "category": "api-key",
+      "name": "GreenPT",
+      "alias": "greenpt",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "eurouter",
+      "category": "api-key",
+      "name": "EURouter",
+      "alias": "eurouter",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "y-api",
+      "category": "api-key",
+      "name": "Y-API",
+      "alias": "y-api",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "mnn-ai",
+      "category": "api-key",
+      "name": "MNN AI",
+      "alias": "mnn-ai",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "meganova-ai",
+      "category": "api-key",
+      "name": "MegaNova AI",
+      "alias": "meganova-ai",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "mixlayer",
+      "category": "api-key",
+      "name": "Mixlayer",
+      "alias": "mixlayer",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "speka",
+      "category": "api-key",
+      "name": "Speka AI",
+      "alias": "speka",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "tokenreply",
+      "category": "api-key",
+      "name": "TokenReply",
+      "alias": "tokenreply",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "yolo-auto",
+      "category": "api-key",
+      "name": "Yolo-Auto",
+      "alias": "yolo-auto",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "dxnt",
+      "category": "api-key",
+      "name": "DXNT / DX Token",
+      "alias": "dxnt",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "cloudcode-one",
+      "category": "api-key",
+      "name": "CloudCode.ONE",
+      "alias": "cloudcode-one",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "ofoxai",
+      "category": "api-key",
+      "name": "OfoxAI",
+      "alias": "ofoxai",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "zerolimitai",
+      "category": "api-key",
+      "name": "ZeroLimitAI",
+      "alias": "zerolimitai",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "chatanywhere",
+      "category": "api-key",
+      "name": "ChatAnywhere",
+      "alias": "chatanywhere",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "helyxai",
+      "category": "api-key",
+      "name": "Helyx AI",
+      "alias": "helyxai",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "auriko",
+      "category": "api-key",
+      "name": "Auriko",
+      "alias": "auriko",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "poixe-ai",
+      "category": "api-key",
+      "name": "Poixe AI",
+      "alias": "poixe-ai",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "naga-ai",
+      "category": "api-key",
+      "name": "Naga AI",
+      "alias": "naga-ai",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "chat-oripe",
+      "category": "api-key",
+      "name": "Chat Oripe",
+      "alias": "chat-oripe",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "freeinference",
+      "category": "api-key",
+      "name": "FreeInference",
+      "alias": "freeinference",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "free-ai",
+      "category": "api-key",
+      "name": "Free.ai",
+      "alias": "free-ai",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "dgrid",
+      "category": "api-key",
+      "name": "DGrid",
+      "alias": "dgrid",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "qiniu",
+      "category": "api-key",
+      "name": "Qiniu",
+      "alias": "qiniu",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "orcarouter",
+      "category": "api-key",
+      "name": "OrcaRouter",
+      "alias": "orcarouter",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "nodecode",
+      "category": "api-key",
+      "name": "Nodecode",
+      "alias": "nodecode",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "api-airforce",
+      "category": "api-key",
+      "name": "Api.airforce",
+      "alias": "af",
+      "flags": []
+    },
+    {
+      "id": "crof",
+      "category": "api-key",
+      "name": "CrofAI",
+      "alias": "crof",
+      "flags": []
+    },
+    {
+      "id": "bazaarlink",
+      "category": "api-key",
+      "name": "BazaarLink",
+      "alias": "bzl",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "synthetic",
+      "category": "api-key",
+      "name": "Synthetic",
+      "alias": "synthetic",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "kilo-gateway",
+      "category": "api-key",
+      "name": "Kilo Gateway",
+      "alias": "kg",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "wafer",
+      "category": "api-key",
+      "name": "Wafer AI",
+      "alias": "wafer",
+      "flags": []
+    },
+    {
+      "id": "opencode-zen",
+      "category": "api-key",
+      "name": "OpenCode Zen",
+      "alias": "opencode-zen",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "opencode-go",
+      "category": "api-key",
+      "name": "OpenCode Go",
+      "alias": "opencode-go",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "dahl",
+      "category": "api-key",
+      "name": "Dahl",
+      "alias": "dahl",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "freetheai",
+      "category": "api-key",
+      "name": "FreeTheAi",
+      "alias": "fta",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "g4f-groq",
+      "category": "api-key",
+      "name": "g4f.space — Groq",
+      "alias": "g4fgroq",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "g4f-gemini",
+      "category": "api-key",
+      "name": "g4f.space — Gemini",
+      "alias": "g4fgem",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "g4f-pollinations",
+      "category": "api-key",
+      "name": "g4f.space — Pollinations",
+      "alias": "g4fpol",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "g4f-ollama",
+      "category": "api-key",
+      "name": "g4f.space — Ollama",
+      "alias": "g4foll",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "g4f-nvidia",
+      "category": "api-key",
+      "name": "g4f.space — NVIDIA",
+      "alias": "g4fnv",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "vercel-ai-gateway",
+      "category": "api-key",
+      "name": "Vercel AI Gateway",
+      "alias": "vag",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "llm7",
+      "category": "api-key",
+      "name": "LLM7.io",
+      "alias": "llm7",
+      "flags": []
+    },
+    {
+      "id": "llamagate",
+      "category": "api-key",
+      "name": "LlamaGate",
+      "alias": "llamagate",
+      "flags": []
+    },
+    {
+      "id": "gitlawb",
+      "category": "api-key",
+      "name": "Gitlawb Opengateway (MiMo)",
+      "alias": "glb",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "gitlawb-gmi",
+      "category": "api-key",
+      "name": "Gitlawb Opengateway (GMI Cloud) alias:glb-gmi, deprecated",
+      "alias": "glb-gmi",
+      "flags": []
+    },
+    {
+      "id": "nanogpt",
+      "category": "api-key",
+      "name": "NanoGPT",
+      "alias": "nanogpt",
+      "flags": []
+    },
+    {
+      "id": "lunaroute",
+      "category": "api-key",
+      "name": "LunaRoute",
+      "alias": "lr",
+      "flags": []
+    },
+    {
+      "id": "nan",
+      "category": "api-key",
+      "name": "NaN.Builders",
+      "alias": "nan",
+      "flags": []
+    },
+    {
+      "id": "aimlapi",
+      "category": "api-key",
+      "name": "AI/ML API",
+      "alias": "aiml",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "novita",
+      "category": "api-key",
+      "name": "Novita AI",
+      "alias": "novita",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "piapi",
+      "category": "api-key",
+      "name": "PiAPI",
+      "alias": "pi",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "getgoapi",
+      "category": "api-key",
+      "name": "GoAPI",
+      "alias": "ggo",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "laozhang",
+      "category": "api-key",
+      "name": "LaoZhang AI",
+      "alias": "lz",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "thebai",
+      "category": "api-key",
+      "name": "TheB.AI",
+      "alias": "thebai",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "bai",
+      "category": "api-key",
+      "name": "b.ai",
+      "alias": "bai",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "fenayai",
+      "category": "api-key",
+      "name": "FenayAI",
+      "alias": "fenayai",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "empower",
+      "category": "api-key",
+      "name": "Empower",
+      "alias": "empower",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "poe",
+      "category": "api-key",
+      "name": "Poe",
+      "alias": "poe",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "chutes",
+      "category": "api-key",
+      "name": "Chutes.ai",
+      "alias": "chutes",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "factory",
+      "category": "api-key",
+      "name": "Factory",
+      "alias": "factory",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "bluesminds",
+      "category": "api-key",
+      "name": "BluesMinds",
+      "alias": "bm",
+      "flags": []
+    },
+    {
+      "id": "freemodel-dev",
+      "category": "api-key",
+      "name": "FreeModel.dev",
+      "alias": "fmd",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "freeaiapikey",
+      "category": "api-key",
+      "name": "FreeAIAPIKey",
+      "alias": "faik",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "zenmux",
+      "category": "api-key",
+      "name": "ZenMux",
+      "alias": "zm",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "openadapter",
+      "category": "api-key",
+      "name": "OpenAdapter",
+      "alias": "oad",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "dit",
+      "category": "api-key",
+      "name": "DIT.ai",
+      "alias": "dai",
+      "flags": []
+    },
+    {
+      "id": "tokenrouter",
+      "category": "api-key",
+      "name": "TokenRouter",
+      "alias": "trk",
+      "flags": []
+    },
+    {
+      "id": "token-kiosk",
+      "category": "api-key",
+      "name": "Token Kiosk",
+      "alias": "tk",
+      "flags": []
+    },
+    {
+      "id": "sumopod",
+      "category": "api-key",
+      "name": "SumoPod",
+      "alias": "sumopod",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "x5lab",
+      "category": "api-key",
+      "name": "X5Lab",
+      "alias": "x5lab",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "chenzk",
+      "category": "api-key",
+      "name": "Chenzk API",
+      "alias": "chenzk",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "kenari",
+      "category": "api-key",
+      "name": "Kenari",
+      "alias": "kenari",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "tokenmarket",
+      "category": "api-key",
+      "name": "Token Market",
+      "alias": "tokenmarket",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "tokenharbor",
+      "category": "api-key",
+      "name": "Token Harbor",
+      "alias": "tokenharbor",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "jembatanai",
+      "category": "api-key",
+      "name": "JembatanAI",
+      "alias": "jai",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "aigrow",
+      "category": "api-key",
+      "name": "AIGROW",
+      "alias": "aigrow",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "dagon",
+      "category": "api-key",
+      "name": "Dagon Inference",
+      "alias": "dagon",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "navy",
+      "category": "api-key",
+      "name": "NavyAI",
+      "alias": "navy",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "ainative",
+      "category": "api-key",
+      "name": "AINative Studio",
+      "alias": "ainative",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "aion",
+      "category": "api-key",
+      "name": "Aion Labs",
+      "alias": "aion",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "routeway",
+      "category": "api-key",
+      "name": "Routeway",
+      "alias": "routeway",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "nara",
+      "category": "api-key",
+      "name": "NaraRouter",
+      "alias": "nara",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "xkiro",
+      "category": "api-key",
+      "name": "xKiro",
+      "alias": "xkiro",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "regolo",
+      "category": "api-key",
+      "name": "Regolo AI",
+      "alias": "regolo",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "naga-ac",
+      "category": "api-key",
+      "name": "Naga.ac",
+      "alias": "naga",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "void-ai",
+      "category": "api-key",
+      "name": "Void AI",
+      "alias": "void-ai",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "helixmind",
+      "category": "api-key",
+      "name": "HelixMind",
+      "alias": "helixmind",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "tabitoken",
+      "category": "api-key",
+      "name": "TabiToken",
+      "alias": "tabitoken",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "seekai",
+      "category": "api-key",
+      "name": "SeekAi",
+      "alias": "ska",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "demonroute",
+      "category": "api-key",
+      "name": "Demon Route",
+      "alias": "demonroute",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "daoxe",
+      "category": "api-key",
+      "name": "DaoXE",
+      "alias": "daoxe",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "gisoo",
+      "category": "api-key",
+      "name": "Gisoo",
+      "alias": "gisoo",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "atlascloud",
+      "category": "api-key",
+      "name": "Atlas Cloud",
+      "alias": "ac",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "llmtr",
+      "category": "api-key",
+      "name": "LLMTR",
+      "alias": "lt",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "iteracompute",
+      "category": "api-key",
+      "name": "IteraCompute",
+      "alias": "ic",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "modapi",
+      "category": "api-key",
+      "name": "ModAPI",
+      "alias": "modapi",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "together",
+      "category": "api-key",
+      "name": "Together AI",
+      "alias": "together",
+      "flags": []
+    },
+    {
+      "id": "openvecta",
+      "category": "api-key",
+      "name": "OpenVecta",
+      "alias": "openvecta",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "openference-api",
+      "category": "api-key",
+      "name": "Openference API",
+      "alias": "ofa",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "poolside",
+      "category": "api-key",
+      "name": "Poolside",
+      "alias": "poolside",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "fireworks",
+      "category": "api-key",
+      "name": "Fireworks AI",
+      "alias": "fireworks",
+      "flags": []
+    },
+    {
+      "id": "cerebras",
+      "category": "api-key",
+      "name": "Cerebras",
+      "alias": "cerebras",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "nvidia",
+      "category": "api-key",
+      "name": "NVIDIA NIM",
+      "alias": "nvidia",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "nebius",
+      "category": "api-key",
+      "name": "Nebius AI",
+      "alias": "nebius",
+      "flags": []
+    },
+    {
+      "id": "nube",
+      "category": "api-key",
+      "name": "Nube.sh",
+      "alias": "nube",
+      "flags": []
+    },
+    {
+      "id": "siliconflow",
+      "category": "api-key",
+      "name": "SiliconFlow",
+      "alias": "siliconflow",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "hyperbolic",
+      "category": "api-key",
+      "name": "Hyperbolic",
+      "alias": "hyp",
+      "flags": []
+    },
+    {
+      "id": "paraloncloud",
+      "category": "api-key",
+      "name": "ParalonCloud",
+      "alias": "paralon",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "ollama-cloud",
+      "category": "api-key",
+      "name": "Ollama Cloud",
+      "alias": "ollamacloud",
+      "flags": []
+    },
+    {
+      "id": "huggingface",
+      "category": "api-key",
+      "name": "HuggingFace",
+      "alias": "hf",
+      "flags": []
+    },
+    {
+      "id": "deepinfra",
+      "category": "api-key",
+      "name": "DeepInfra",
+      "alias": "deepinfra",
+      "flags": []
+    },
+    {
+      "id": "lambda-ai",
+      "category": "api-key",
+      "name": "Lambda AI",
+      "alias": "lambda",
+      "flags": []
+    },
+    {
+      "id": "runcrate",
+      "category": "api-key",
+      "name": "Runcrate",
+      "alias": "runcrate",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "pareto",
+      "category": "api-key",
+      "name": "Pareto Inference",
+      "alias": "pareto",
+      "flags": []
+    },
+    {
+      "id": "sambanova",
+      "category": "api-key",
+      "name": "SambaNova",
+      "alias": "samba",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "nscale",
+      "category": "api-key",
+      "name": "nScale",
+      "alias": "nscale",
+      "flags": []
+    },
+    {
+      "id": "baseten",
+      "category": "api-key",
+      "name": "Baseten",
+      "alias": "baseten",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "publicai",
+      "category": "api-key",
+      "name": "PublicAI",
+      "alias": "publicai",
+      "flags": []
+    },
+    {
+      "id": "featherless-ai",
+      "category": "api-key",
+      "name": "Featherless AI",
+      "alias": "featherless",
+      "flags": []
+    },
+    {
+      "id": "friendliai",
+      "category": "api-key",
+      "name": "FriendliAI",
+      "alias": "friendli",
+      "flags": []
+    },
+    {
+      "id": "wandb",
+      "category": "api-key",
+      "name": "CoreWeave Serverless Inference alias:wandb",
+      "alias": "wandb",
+      "flags": []
+    },
+    {
+      "id": "inference-net",
+      "category": "api-key",
+      "name": "Inference.net",
+      "alias": "inet",
+      "flags": []
+    },
+    {
+      "id": "replicate",
+      "category": "api-key",
+      "name": "Replicate",
+      "alias": "replicate",
+      "flags": []
+    },
+    {
+      "id": "cerebrium",
+      "category": "api-key",
+      "name": "Cerebrium",
+      "alias": "cerebrium",
+      "flags": []
+    },
+    {
+      "id": "hetzner",
+      "category": "api-key",
+      "name": "Hetzner Inference API",
+      "alias": "hetzner",
+      "flags": []
+    },
+    {
+      "id": "grokified",
+      "category": "api-key",
+      "name": "Grokified",
+      "alias": "grokified",
+      "flags": []
+    },
+    {
+      "id": "predibase",
+      "category": "api-key",
+      "name": "Predibase",
+      "alias": "predibase",
+      "flags": []
+    },
+    {
+      "id": "bytez",
+      "category": "api-key",
+      "name": "Bytez",
+      "alias": "bytez",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "monsterapi",
+      "category": "api-key",
+      "name": "MonsterAPI",
+      "alias": "monster",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "modelscope",
+      "category": "api-key",
+      "name": "ModelScope",
+      "alias": "ms",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "byteplus",
+      "category": "api-key",
+      "name": "BytePlus ModelArk",
+      "alias": "bpm",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "digitalocean",
+      "category": "api-key",
+      "name": "DigitalOcean",
+      "alias": "digitalocean",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "obscurify",
+      "category": "api-key",
+      "name": "Obscurify.ai",
+      "alias": "obscurify",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "crazyrouter",
+      "category": "api-key",
+      "name": "Crazyrouter",
+      "alias": "crazyrouter",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "dreamprompting",
+      "category": "api-key",
+      "name": "DreamPrompting",
+      "alias": "dreamprompting",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "rewind",
+      "category": "api-key",
+      "name": "Rewind.ai",
+      "alias": "rewind",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "siliconflow-cn",
+      "category": "api-key",
+      "name": "SiliconFlow (China)",
+      "alias": "siliconflow-cn",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "netwrck",
+      "category": "api-key",
+      "name": "Netwrck",
+      "alias": "netwrck",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "amux",
+      "category": "api-key",
+      "name": "Amux",
+      "alias": "amux",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "apimart",
+      "category": "api-key",
+      "name": "APIMart",
+      "alias": "apimart",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "ifm",
+      "category": "api-key",
+      "name": "IFM (MBZUAI)",
+      "alias": "ifm",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "ospreyai",
+      "category": "api-key",
+      "name": "OspreyAI",
+      "alias": "ospreyai",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "refuseless",
+      "category": "api-key",
+      "name": "Refuseless",
+      "alias": "refuseless",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "cubence",
+      "category": "api-key",
+      "name": "Cubence",
+      "alias": "cubence",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "fenno",
+      "category": "api-key",
+      "name": "Fenno",
+      "alias": "fenno",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "packycode",
+      "category": "api-key",
+      "name": "PackyCode",
+      "alias": "packycode",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "closeai-proxy",
+      "category": "api-key",
+      "name": "CloseAI Proxy",
+      "alias": "closeai-proxy",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "dmxapi",
+      "category": "api-key",
+      "name": "DMXAPI",
+      "alias": "dmxapi",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "teamorouter",
+      "category": "api-key",
+      "name": "TeamoRouter",
+      "alias": "teamorouter",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "uncensored-chat",
+      "category": "api-key",
+      "name": "Uncensored Chat",
+      "alias": "uncensored-chat",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "lightning-ai",
+      "category": "api-key",
+      "name": "Lightning AI",
+      "alias": "lightning-ai",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "apito",
+      "category": "api-key",
+      "name": "Apito",
+      "alias": "apito",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "88api",
+      "category": "api-key",
+      "name": "88API",
+      "alias": "88api",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "aicodewith",
+      "category": "api-key",
+      "name": "AI Code With",
+      "alias": "aicodewith",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "aigocode",
+      "category": "api-key",
+      "name": "AIGoCode",
+      "alias": "aigocode",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "aigc2d",
+      "category": "api-key",
+      "name": "AIGC2D",
+      "alias": "aigc2d",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "aicoming-top",
+      "category": "api-key",
+      "name": "AIComing",
+      "alias": "aicoming-top",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "alltokens",
+      "category": "api-key",
+      "name": "AllTokens",
+      "alias": "alltokens",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "qianfan",
+      "category": "api-key",
+      "name": "Baidu Qianfan",
+      "alias": "qianfan",
+      "flags": []
+    },
+    {
+      "id": "glm",
+      "category": "api-key",
+      "name": "GLM Coding",
+      "alias": "glm",
+      "flags": []
+    },
+    {
+      "id": "glm-cn",
+      "category": "api-key",
+      "name": "GLM Coding (China)",
+      "alias": "glmcn",
+      "flags": []
+    },
+    {
+      "id": "bigmodel",
+      "category": "api-key",
+      "name": "BigModel.cn (Zhipu)",
+      "alias": "bigmodel",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "glmt",
+      "category": "api-key",
+      "name": "GLM Thinking",
+      "alias": "glmt",
+      "flags": []
+    },
+    {
+      "id": "bailian-coding-plan",
+      "category": "api-key",
+      "name": "Alibaba Token Plan",
+      "alias": "bcp",
+      "flags": []
+    },
+    {
+      "id": "qwen-cloud",
+      "category": "api-key",
+      "name": "Qwen Cloud",
+      "alias": "qwc",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "qwen-cloud-token-plan",
+      "category": "api-key",
+      "name": "Qwen Cloud Token Plan",
+      "alias": "qct",
+      "flags": []
+    },
+    {
+      "id": "kimi",
+      "category": "api-key",
+      "name": "Kimi",
+      "alias": "kimi",
+      "flags": []
+    },
+    {
+      "id": "kimi-coding-apikey",
+      "category": "api-key",
+      "name": "Kimi Code API Key",
+      "alias": "kmca",
+      "flags": []
+    },
+    {
+      "id": "minimax",
+      "category": "api-key",
+      "name": "Minimax Coding",
+      "alias": "minimax",
+      "flags": []
+    },
+    {
+      "id": "minimax-cn",
+      "category": "api-key",
+      "name": "Minimax (China)",
+      "alias": "minimax-cn",
+      "flags": []
+    },
+    {
+      "id": "deepseek",
+      "category": "api-key",
+      "name": "DeepSeek",
+      "alias": "ds",
+      "flags": []
+    },
+    {
+      "id": "zai",
+      "category": "api-key",
+      "name": "Z.AI",
+      "alias": "zai",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "alibaba",
+      "category": "api-key",
+      "name": "Alibaba Cloud Model Studio",
+      "alias": "ali",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "alibaba-cn",
+      "category": "api-key",
+      "name": "Alibaba (China)",
+      "alias": "ali-cn",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "longcat",
+      "category": "api-key",
+      "name": "LongCat AI",
+      "alias": "lc",
+      "flags": []
+    },
+    {
+      "id": "volcengine",
+      "category": "api-key",
+      "name": "Volcengine",
+      "alias": "volcengine",
+      "flags": []
+    },
+    {
+      "id": "volcengine-agent-plan",
+      "category": "api-key",
+      "name": "Volcengine Ark Agent Plan",
+      "alias": "veap",
+      "flags": []
+    },
+    {
+      "id": "volcengine-coding-plan",
+      "category": "api-key",
+      "name": "Volcengine Ark Coding Plan",
+      "alias": "vecp",
+      "flags": []
+    },
+    {
+      "id": "gigachat",
+      "category": "api-key",
+      "name": "GigaChat (Sber)",
+      "alias": "gigachat",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "xiaomi-mimo",
+      "category": "api-key",
+      "name": "Xiaomi MiMo",
+      "alias": "mimo",
+      "flags": []
+    },
+    {
+      "id": "xiaomi-mimo-token-plan",
+      "category": "api-key",
+      "name": "Xiaomi MiMo Token Plan",
+      "alias": "mimotp",
+      "flags": []
+    },
+    {
+      "id": "baidu",
+      "category": "api-key",
+      "name": "Baidu (ERNIE)",
+      "alias": "baidu",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "tencent",
+      "category": "api-key",
+      "name": "Tencent Hunyuan",
+      "alias": "tencent",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "iflytek",
+      "category": "api-key",
+      "name": "iFlytek Spark",
+      "alias": "iflytek",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "baichuan",
+      "category": "api-key",
+      "name": "Baichuan",
+      "alias": "baichuan",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "yi",
+      "category": "api-key",
+      "name": "Yi (01.AI)",
+      "alias": "yi",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "stepfun",
+      "category": "api-key",
+      "name": "StepFun",
+      "alias": "stepfun",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "coze",
+      "category": "api-key",
+      "name": "Coze",
+      "alias": "coze",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "360ai",
+      "category": "api-key",
+      "name": "360 AI",
+      "alias": "360ai",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "doubao",
+      "category": "api-key",
+      "name": "Doubao",
+      "alias": "doubao",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "sensenova",
+      "category": "api-key",
+      "name": "SenseNova",
+      "alias": "sensenova",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "sparkdesk",
+      "category": "api-key",
+      "name": "SparkDesk",
+      "alias": "sparkdesk",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "hcnsec",
+      "category": "api-key",
+      "name": "Huancheng Public API",
+      "alias": "hcnsec",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "agnes",
+      "category": "api-key",
+      "name": "Agnes AI",
+      "alias": "agnes",
+      "flags": []
+    },
+    {
+      "id": "agnes-cn",
+      "category": "api-key",
+      "name": "Agnes AI (China)",
+      "alias": "agnescn",
+      "flags": []
+    },
+    {
+      "id": "sealion",
+      "category": "api-key",
+      "name": "SEA-LION",
+      "alias": "sealion",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "clova-studio",
+      "category": "api-key",
+      "name": "Naver CLOVA Studio",
+      "alias": "clova",
+      "flags": []
+    },
+    {
+      "id": "internlm",
+      "category": "api-key",
+      "name": "InternLM (Intern-S1)",
+      "alias": "internlm",
+      "flags": []
+    },
+    {
+      "id": "ant-ling",
+      "category": "api-key",
+      "name": "Ant Ling / Ring (inclusionAI) alias:ling, free",
+      "alias": "ling",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "sarvam",
+      "category": "api-key",
+      "name": "Sarvam AI",
+      "alias": "sarvam",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "plamo",
+      "category": "api-key",
+      "name": "PLaMo",
+      "alias": "plamo",
+      "flags": []
+    },
+    {
+      "id": "typhoon",
+      "category": "api-key",
+      "name": "Typhoon",
+      "alias": "typhoon",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "gapgpt",
+      "category": "api-key",
+      "name": "GapGPT",
+      "alias": "gapgpt",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "hooshyar",
+      "category": "api-key",
+      "name": "Hooshyar",
+      "alias": "hooshyar",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "ashna",
+      "category": "api-key",
+      "name": "Ashna",
+      "alias": "ashna",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "apmix",
+      "category": "api-key",
+      "name": "Apmix",
+      "alias": "apmix",
+      "flags": []
+    },
+    {
+      "id": "infomaniak",
+      "category": "api-key",
+      "name": "Infomaniak AI Tools",
+      "alias": "imk",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "nlpcloud",
+      "category": "api-key",
+      "name": "NLP Cloud",
+      "alias": "nlpc",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "runwayml",
+      "category": "api-key",
+      "name": "Runway",
+      "alias": "runway",
+      "flags": []
+    },
+    {
+      "id": "kie",
+      "category": "api-key",
+      "name": "KIE.AI",
+      "alias": "kie",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "pollinations",
+      "category": "api-key",
+      "name": "Pollinations AI",
+      "alias": "pol",
+      "flags": []
+    },
+    {
+      "id": "haiper",
+      "category": "api-key",
+      "name": "Haiper",
+      "alias": "hp",
+      "flags": []
+    },
+    {
+      "id": "leonardo",
+      "category": "api-key",
+      "name": "Leonardo AI",
+      "alias": "leo",
+      "flags": []
+    },
+    {
+      "id": "ideogram",
+      "category": "api-key",
+      "name": "Ideogram",
+      "alias": "ideo",
+      "flags": []
+    },
+    {
+      "id": "magnific",
+      "category": "api-key",
+      "name": "Magnific",
+      "alias": "freepik",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "udio",
+      "category": "api-key",
+      "name": "Udio",
+      "alias": "udio",
+      "flags": []
+    },
+    {
+      "id": "v0-vercel",
+      "category": "api-key",
+      "name": "v0 (Vercel)",
+      "alias": "v0",
+      "flags": []
+    },
+    {
+      "id": "gitlab",
+      "category": "api-key",
+      "name": "GitLab Duo PAT",
+      "alias": "gitlab",
+      "flags": []
+    },
+    {
+      "id": "voyage-ai",
+      "category": "api-key",
+      "name": "Voyage AI",
+      "alias": "voyage",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "assetfeed",
+      "category": "api-key",
+      "name": "AssetFeed",
+      "alias": "assetfeed",
+      "flags": []
+    },
+    {
+      "id": "jina-ai",
+      "category": "api-key",
+      "name": "Jina AI (Foundation API)",
+      "alias": "jina",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "typesafe",
+      "category": "api-key",
+      "name": "TypeSafe AI",
+      "alias": "typesafe",
+      "flags": []
+    },
+    {
+      "id": "subq",
+      "category": "api-key",
+      "name": "SubQ (Decisions API)",
+      "alias": "subq",
+      "flags": []
+    },
+    {
+      "id": "nace",
+      "category": "api-key",
+      "name": "Nace (Drex Decisions API)",
+      "alias": "nace",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "fal-ai",
+      "category": "api-key",
+      "name": "Fal.ai",
+      "alias": "fal",
+      "flags": []
+    },
+    {
+      "id": "stability-ai",
+      "category": "api-key",
+      "name": "Stability AI",
+      "alias": "stability",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "black-forest-labs",
+      "category": "api-key",
+      "name": "Black Forest Labs",
+      "alias": "bfl",
+      "flags": []
+    },
+    {
+      "id": "recraft",
+      "category": "api-key",
+      "name": "Recraft",
+      "alias": "recraft",
+      "flags": []
+    },
+    {
+      "id": "topaz",
+      "category": "api-key",
+      "name": "Topaz",
+      "alias": "topaz",
+      "flags": []
+    },
+    {
+      "id": "segmind",
+      "category": "api-key",
+      "name": "Segmind",
+      "alias": "segmind",
+      "flags": []
+    },
+    {
+      "id": "dify",
+      "category": "api-key",
+      "name": "Dify",
+      "alias": "dify",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "nomic",
+      "category": "api-key",
+      "name": "Nomic",
+      "alias": "nomic",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "mixedbread",
+      "category": "api-key",
+      "name": "Mixedbread AI",
+      "alias": "mxbai",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "jina-reader",
+      "category": "api-key",
+      "name": "Jina Reader (r.jina.ai)",
+      "alias": "jr",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "tinyfish",
+      "category": "api-key",
+      "name": "TinyFish Fetch",
+      "alias": "tf",
+      "flags": []
+    },
+    {
+      "id": "deepai",
+      "category": "api-key",
+      "name": "DeepAI",
+      "alias": "deepai",
+      "flags": []
+    },
+    {
+      "id": "deapi",
+      "category": "api-key",
+      "name": "deAPI",
+      "alias": "deapi",
+      "flags": []
+    },
+    {
+      "id": "wavespeed",
+      "category": "api-key",
+      "name": "WaveSpeedAI",
+      "alias": "wavespeed",
+      "flags": []
+    },
+    {
+      "id": "cursor-api",
+      "category": "api-key",
+      "name": "Cursor API",
+      "alias": "cua",
+      "flags": []
+    },
+    {
+      "id": "trustedrouter",
+      "category": "api-key",
+      "name": "TrustedRouter",
+      "alias": "trustedrouter",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "azure-speech",
+      "category": "audio-only",
+      "name": "Azure AI Speech",
+      "alias": "azspeech",
+      "flags": []
+    },
+    {
+      "id": "deepgram",
+      "category": "audio-only",
+      "name": "Deepgram",
+      "alias": "dg",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "assemblyai",
+      "category": "audio-only",
+      "name": "AssemblyAI",
+      "alias": "aai",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "soniox",
+      "category": "audio-only",
+      "name": "Soniox",
+      "alias": "sx",
+      "flags": []
+    },
+    {
+      "id": "elevenlabs",
+      "category": "audio-only",
+      "name": "ElevenLabs",
+      "alias": "el",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "cartesia",
+      "category": "audio-only",
+      "name": "Cartesia",
+      "alias": "cartesia",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "fishaudio",
+      "category": "audio-only",
+      "name": "Fish Audio",
+      "alias": "fishaudio",
+      "flags": []
+    },
+    {
+      "id": "playht",
+      "category": "audio-only",
+      "name": "PlayHT",
+      "alias": "playht",
+      "flags": []
+    },
+    {
+      "id": "inworld",
+      "category": "audio-only",
+      "name": "Inworld",
+      "alias": "inworld",
+      "flags": []
+    },
+    {
+      "id": "aws-polly",
+      "category": "audio-only",
+      "name": "AWS Polly",
+      "alias": "polly",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "gladia",
+      "category": "audio-only",
+      "name": "Gladia",
+      "alias": "gladia",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "rev-ai",
+      "category": "audio-only",
+      "name": "Rev AI",
+      "alias": "revai",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "speechmatics",
+      "category": "audio-only",
+      "name": "Speechmatics",
+      "alias": "sm",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "jules",
+      "category": "cloud-agent",
+      "name": "Google Jules",
+      "alias": "jules",
+      "flags": []
+    },
+    {
+      "id": "devin",
+      "category": "cloud-agent",
+      "name": "Devin",
+      "alias": "devin",
+      "flags": []
+    },
+    {
+      "id": "codex-cloud",
+      "category": "cloud-agent",
+      "name": "Codex Cloud",
+      "alias": "codex-cloud",
+      "flags": []
+    },
+    {
+      "id": "mlx-gemma",
+      "category": "local",
+      "name": "MLX Gemma 26B",
+      "alias": "mlx-gemma",
+      "flags": []
+    },
+    {
+      "id": "mlx-qwen",
+      "category": "local",
+      "name": "MLX Qwen 3.8 27B",
+      "alias": "mlx-qwen",
+      "flags": []
+    },
+    {
+      "id": "ollama-local",
+      "category": "local",
+      "name": "Ollama",
+      "alias": "ollama",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "lm-studio",
+      "category": "local",
+      "name": "LM Studio",
+      "alias": "lmstudio",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "opencode-server",
+      "category": "local",
+      "name": "OpenCode CLI Server",
+      "alias": "ocs",
+      "flags": []
+    },
+    {
+      "id": "vllm",
+      "category": "local",
+      "name": "vLLM",
+      "alias": "vllm",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "lemonade",
+      "category": "local",
+      "name": "Lemonade Server",
+      "alias": "lemonade",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "llamafile",
+      "category": "local",
+      "name": "Llamafile",
+      "alias": "llamafile",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "llama-cpp",
+      "category": "local",
+      "name": "llama.cpp",
+      "alias": "llamacpp",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "triton",
+      "category": "local",
+      "name": "NVIDIA Triton",
+      "alias": "triton",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "docker-model-runner",
+      "category": "local",
+      "name": "Docker Model Runner",
+      "alias": "dmr",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "xinference",
+      "category": "local",
+      "name": "XInference",
+      "alias": "xinference",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "oobabooga",
+      "category": "local",
+      "name": "oobabooga",
+      "alias": "ooba",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "jan",
+      "category": "local",
+      "name": "Jan",
+      "alias": "jan",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "koboldcpp",
+      "category": "local",
+      "name": "KoboldCpp",
+      "alias": "koboldcpp",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "gpt4all",
+      "category": "local",
+      "name": "GPT4All",
+      "alias": "gpt4all",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "sglang",
+      "category": "local",
+      "name": "SGLang",
+      "alias": "sglang",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "tabbyapi",
+      "category": "local",
+      "name": "TabbyAPI",
+      "alias": "tabbyapi",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "infinity",
+      "category": "local",
+      "name": "Infinity",
+      "alias": "infinity",
+      "flags": []
+    },
+    {
+      "id": "sdwebui",
+      "category": "local",
+      "name": "SD WebUI",
+      "alias": "sdwebui",
+      "flags": []
+    },
+    {
+      "id": "comfyui",
+      "category": "local",
+      "name": "ComfyUI",
+      "alias": "comfyui",
+      "flags": []
+    },
+    {
+      "id": "rosebud",
+      "category": "noauth",
+      "name": "Rosebud AI",
+      "alias": "rosebud",
+      "flags": []
+    },
+    {
+      "id": "devin-cli-agentic",
+      "category": "noauth",
+      "name": "Devin CLI Agentic Bridge",
+      "alias": "dva",
+      "flags": []
+    },
+    {
+      "id": "duckduckgo-web",
+      "category": "noauth",
+      "name": "DuckDuckGo AI Chat",
+      "alias": "ddgw",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "cloudflare-playground",
+      "category": "noauth",
+      "name": "Cloudflare AI Playground",
+      "alias": "cfp",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "veoaifree-web",
+      "category": "noauth",
+      "name": "Veo AI Free",
+      "alias": "veo-free",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "auggie",
+      "category": "noauth",
+      "name": "Augment (Auggie CLI)",
+      "alias": "aug",
+      "flags": []
+    },
+    {
+      "id": "zcode",
+      "category": "noauth",
+      "name": "ZCode (GLM Coding Plan)",
+      "alias": "zc",
+      "flags": []
+    },
+    {
+      "id": "minimax-code",
+      "category": "noauth",
+      "name": "MiniMax Code",
+      "alias": "mmcode",
+      "flags": []
+    },
+    {
+      "id": "codex-app-server",
+      "category": "noauth",
+      "name": "OpenAI Codex (App-Server)",
+      "alias": "cxa",
+      "flags": []
+    },
+    {
+      "id": "aihorde",
+      "category": "noauth",
+      "name": "AI Horde",
+      "alias": "horde",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "bilibili-index-translate",
+      "category": "noauth",
+      "name": "Bilibili Index-Translate",
+      "alias": "bilibili-index-translate",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "chatgpt",
+      "category": "oauth",
+      "name": "ChatGPT",
+      "alias": "chatgpt",
+      "flags": []
+    },
+    {
+      "id": "ghe-copilot",
+      "category": "oauth",
+      "name": "GitHub Enterprise Copilot",
+      "alias": "ghe-copilot",
+      "flags": []
+    },
+    {
+      "id": "xai-oauth",
+      "category": "oauth",
+      "name": "xAI OAuth (Grok)",
+      "alias": "xao",
+      "flags": []
+    },
+    {
+      "id": "openference",
+      "category": "oauth",
+      "name": "Openference",
+      "alias": "of",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "inf-code",
+      "category": "oauth",
+      "name": "InfCode",
+      "alias": "infc",
+      "flags": []
+    },
+    {
+      "id": "renderhour",
+      "category": "oauth",
+      "name": "RenderHour",
+      "alias": "",
+      "flags": []
+    },
+    {
+      "id": "grok-cli",
+      "category": "oauth",
+      "name": "Grok Build",
+      "alias": "gc",
+      "flags": []
+    },
+    {
+      "id": "qwenwork",
+      "category": "oauth",
+      "name": "QwenWork",
+      "alias": "qww",
+      "flags": []
+    },
+    {
+      "id": "qwenwork-enterprise",
+      "category": "oauth",
+      "name": "QwenWork Enterprise",
+      "alias": "qwwe",
+      "flags": []
+    },
+    {
+      "id": "qoder",
+      "category": "oauth",
+      "name": "Qoder",
+      "alias": "if",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "agy",
+      "category": "oauth",
+      "name": "Antigravity CLI",
+      "alias": "agy",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "google-ai-ultra-hermes",
+      "category": "oauth",
+      "name": "Google AI Ultra (Hermes)",
+      "alias": "gau",
+      "flags": []
+    },
+    {
+      "id": "kiro",
+      "category": "oauth",
+      "name": "Kiro AI",
+      "alias": "kr",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "amazon-q",
+      "category": "oauth",
+      "name": "Amazon Q",
+      "alias": "aq",
+      "flags": []
+    },
+    {
+      "id": "claude",
+      "category": "oauth",
+      "name": "Claude Code",
+      "alias": "cc",
+      "flags": []
+    },
+    {
+      "id": "antigravity",
+      "category": "oauth",
+      "name": "Antigravity",
+      "alias": "",
+      "flags": []
+    },
+    {
+      "id": "codex",
+      "category": "oauth",
+      "name": "OpenAI Codex",
+      "alias": "cx",
+      "flags": []
+    },
+    {
+      "id": "github",
+      "category": "oauth",
+      "name": "GitHub Copilot",
+      "alias": "gh",
+      "flags": []
+    },
+    {
+      "id": "gitlab-duo",
+      "category": "oauth",
+      "name": "GitLab Duo",
+      "alias": "gitlab-duo",
+      "flags": []
+    },
+    {
+      "id": "cursor",
+      "category": "oauth",
+      "name": "Cursor IDE",
+      "alias": "cu",
+      "flags": []
+    },
+    {
+      "id": "zed",
+      "category": "oauth",
+      "name": "Zed IDE",
+      "alias": "zd",
+      "flags": []
+    },
+    {
+      "id": "zed-hosted",
+      "category": "oauth",
+      "name": "Zed Hosted Models",
+      "alias": "",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "trae",
+      "category": "oauth",
+      "name": "Trae",
+      "alias": "tr",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "kimi-coding",
+      "category": "oauth",
+      "name": "Kimi Code CLI",
+      "alias": "kmc",
+      "flags": []
+    },
+    {
+      "id": "kilocode",
+      "category": "oauth",
+      "name": "Kilo Code",
+      "alias": "kc",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "megabrain",
+      "category": "oauth",
+      "name": "MegaBrain",
+      "alias": "mb",
+      "flags": []
+    },
+    {
+      "id": "cline",
+      "category": "oauth",
+      "name": "Cline",
+      "alias": "cl",
+      "flags": []
+    },
+    {
+      "id": "clinepass",
+      "category": "oauth",
+      "name": "ClinePass",
+      "alias": "cp",
+      "flags": []
+    },
+    {
+      "id": "devin-desktop",
+      "category": "oauth",
+      "name": "Devin Desktop",
+      "alias": "",
+      "flags": []
+    },
+    {
+      "id": "devin-cli",
+      "category": "oauth",
+      "name": "Devin CLI",
+      "alias": "dv",
+      "flags": []
+    },
+    {
+      "id": "codebuddy-cn",
+      "category": "oauth",
+      "name": "CodeBuddy CN",
+      "alias": "cbcn",
+      "flags": []
+    },
+    {
+      "id": "codebuddy-intl",
+      "category": "oauth",
+      "name": "CodeBuddy Intl",
+      "alias": "cbai",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "workbuddy",
+      "category": "oauth",
+      "name": "WorkBuddy",
+      "alias": "wb",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "muse-code",
+      "category": "oauth",
+      "name": "Muse Code (Meta)",
+      "alias": "mc",
+      "flags": [
+        "passthrough"
+      ]
+    },
+    {
+      "id": "freebuff",
+      "category": "oauth",
+      "name": "Freebuff",
+      "alias": "freebuff",
+      "flags": [
+        "free",
+        "passthrough"
+      ]
+    },
+    {
+      "id": "mistral-vibe",
+      "category": "oauth",
+      "name": "Mistral Vibe CLI",
+      "alias": "mvibe",
+      "flags": []
+    },
+    {
+      "id": "deepseek-search",
+      "category": "search",
+      "name": "DeepSeek Search",
+      "alias": "deepseek-search",
+      "flags": []
+    },
+    {
+      "id": "codex-search",
+      "category": "search",
+      "name": "Codex Web Search (ChatGPT)",
+      "alias": "codex_search",
+      "flags": []
+    },
+    {
+      "id": "perplexity-search",
+      "category": "search",
+      "name": "Perplexity Search",
+      "alias": "pplx-search",
+      "flags": []
+    },
+    {
+      "id": "serper-search",
+      "category": "search",
+      "name": "Serper Search",
+      "alias": "serper-search",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "brave-search",
+      "category": "search",
+      "name": "Brave Search",
+      "alias": "brave-search",
+      "flags": []
+    },
+    {
+      "id": "exa-search",
+      "category": "search",
+      "name": "Exa Search",
+      "alias": "exa-search",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "tavily-search",
+      "category": "search",
+      "name": "Tavily Search",
+      "alias": "tavily-search",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "anysearch-search",
+      "category": "search",
+      "name": "AnySearch",
+      "alias": "anysearch",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "firecrawl",
+      "category": "search",
+      "name": "Firecrawl",
+      "alias": "fc",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "google-pse-search",
+      "category": "search",
+      "name": "Google Programmable Search",
+      "alias": "google-pse",
+      "flags": []
+    },
+    {
+      "id": "nimble-search",
+      "category": "search",
+      "name": "Nimble Search",
+      "alias": "nimble",
+      "flags": []
+    },
+    {
+      "id": "parallel-search",
+      "category": "search",
+      "name": "Parallel Search",
+      "alias": "parallel",
+      "flags": []
+    },
+    {
+      "id": "desearch-search",
+      "category": "search",
+      "name": "Desearch",
+      "alias": "desearch",
+      "flags": []
+    },
+    {
+      "id": "keenable-search",
+      "category": "search",
+      "name": "Keenable Search",
+      "alias": "keenable",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "linkup-search",
+      "category": "search",
+      "name": "Linkup Search",
+      "alias": "linkup",
+      "flags": []
+    },
+    {
+      "id": "searchapi-search",
+      "category": "search",
+      "name": "SearchAPI",
+      "alias": "searchapi",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "youcom-search",
+      "category": "search",
+      "name": "You.com Search",
+      "alias": "youcom-search",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "searxng-search",
+      "category": "search",
+      "name": "SearXNG Search",
+      "alias": "searxng",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "x-search",
+      "category": "search",
+      "name": "X Search (Grok)",
+      "alias": "x_search",
+      "flags": []
+    },
+    {
+      "id": "xquik-search",
+      "category": "search",
+      "name": "Xquik X Search",
+      "alias": "xquik",
+      "flags": []
+    },
+    {
+      "id": "ollama-search",
+      "category": "search",
+      "name": "Ollama Search",
+      "alias": "ollama-search",
+      "flags": []
+    },
+    {
+      "id": "kimi-search",
+      "category": "search",
+      "name": "Kimi Search",
+      "alias": "kimi-search",
+      "flags": []
+    },
+    {
+      "id": "context7",
+      "category": "search",
+      "name": "Context7 (library docs)",
+      "alias": "context7",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "auto",
+      "category": "system",
+      "name": "Auto (Zero-Config)",
+      "alias": "auto",
+      "flags": []
+    },
+    {
+      "id": "cliproxyapi",
+      "category": "upstream-proxy",
+      "name": "CLIProxyAPI",
+      "alias": "cpa",
+      "flags": []
+    },
+    {
+      "id": "9router",
+      "category": "upstream-proxy",
+      "name": "9router",
+      "alias": "nr",
+      "flags": []
+    },
+    {
+      "id": "chatgpt-web",
+      "category": "web-cookie",
+      "name": "ChatGPT Web (Clean Room)",
+      "alias": "",
+      "flags": []
+    },
+    {
+      "id": "chatgpt-web-codex",
+      "category": "web-cookie",
+      "name": "ChatGPT Web (Codex)",
+      "alias": "cgpt-codex",
+      "flags": []
+    },
+    {
+      "id": "grok-web",
+      "category": "web-cookie",
+      "name": "Grok Web (Subscription)",
+      "alias": "gw",
+      "flags": []
+    },
+    {
+      "id": "gemini-web",
+      "category": "web-cookie",
+      "name": "Gemini Web (Free)",
+      "alias": "gweb",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "perplexity-web",
+      "category": "web-cookie",
+      "name": "Perplexity Web (Pro/Max)",
+      "alias": "pplx-web",
+      "flags": []
+    },
+    {
+      "id": "blackbox-web",
+      "category": "web-cookie",
+      "name": "Blackbox Web (Subscription)",
+      "alias": "bb-web",
+      "flags": []
+    },
+    {
+      "id": "muse-spark-web",
+      "category": "web-cookie",
+      "name": "Muse Spark Web (Meta AI)",
+      "alias": "ms-web",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "claude-web",
+      "category": "web-cookie",
+      "name": "Claude Web",
+      "alias": "cw",
+      "flags": []
+    },
+    {
+      "id": "deepseek-web",
+      "category": "web-cookie",
+      "name": "DeepSeek Web",
+      "alias": "ds-web",
+      "flags": []
+    },
+    {
+      "id": "copilot-web",
+      "category": "web-cookie",
+      "name": "Microsoft Copilot Web",
+      "alias": "copilot",
+      "flags": []
+    },
+    {
+      "id": "copilot-m365-web",
+      "category": "web-cookie",
+      "name": "Microsoft 365 Copilot",
+      "alias": "m365copilot",
+      "flags": []
+    },
+    {
+      "id": "t3-web",
+      "category": "web-cookie",
+      "name": "t3.chat (Unofficial/Experimental) alias:t3chat, free",
+      "alias": "t3chat",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "inner-ai",
+      "category": "web-cookie",
+      "name": "Inner.ai (Subscription)",
+      "alias": "in-ai",
+      "flags": []
+    },
+    {
+      "id": "adapta-web",
+      "category": "web-cookie",
+      "name": "Adapta.org (Adapta One Web)",
+      "alias": "adp-web",
+      "flags": []
+    },
+    {
+      "id": "lmarena",
+      "category": "web-cookie",
+      "name": "Arena (Free)",
+      "alias": "lma",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "yuanbao-web",
+      "category": "web-cookie",
+      "name": "Tencent Yuanbao (Free)",
+      "alias": "ybw",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "huggingchat",
+      "category": "web-cookie",
+      "name": "HuggingChat (Free)",
+      "alias": "huggingchat",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "poe-web",
+      "category": "web-cookie",
+      "name": "Poe Web (Subscription)",
+      "alias": "poe-web",
+      "flags": []
+    },
+    {
+      "id": "venice-web",
+      "category": "web-cookie",
+      "name": "Venice Web (Privacy)",
+      "alias": "ven",
+      "flags": []
+    },
+    {
+      "id": "v0-vercel-web",
+      "category": "web-cookie",
+      "name": "v0 Vercel Web (Code Gen)",
+      "alias": "v0-vercel-web",
+      "flags": []
+    },
+    {
+      "id": "kimi-web",
+      "category": "web-cookie",
+      "name": "Kimi Web",
+      "alias": "kimi-web",
+      "flags": []
+    },
+    {
+      "id": "doubao-web",
+      "category": "web-cookie",
+      "name": "Dola Web (ByteDance)",
+      "alias": "db",
+      "flags": []
+    },
+    {
+      "id": "zenmux-free",
+      "category": "web-cookie",
+      "name": "ZenMux Free (Web)",
+      "alias": "zmf",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "zai-web",
+      "category": "web-cookie",
+      "name": "Z.ai Web",
+      "alias": "zw",
+      "flags": [
+        "free"
+      ]
+    },
+    {
+      "id": "promptql",
+      "category": "web-cookie",
+      "name": "PromptQL (Unofficial/Experimental) alias:pql",
+      "alias": "pql",
+      "flags": []
+    },
+    {
+      "id": "notion-web",
+      "category": "web-cookie",
+      "name": "Notion AI Web (Unofficial/Experimental) alias:nw",
+      "alias": "nw",
+      "flags": []
+    },
+    {
+      "id": "adobe-firefly",
+      "category": "web-cookie",
+      "name": "Adobe Firefly (Image/Video)",
+      "alias": "firefly",
+      "flags": []
+    },
+    {
+      "id": "hyperagent",
+      "category": "web-cookie",
+      "name": "HyperAgent (Unofficial/Experimental) alias:ha",
+      "alias": "ha",
+      "flags": []
+    },
+    {
+      "id": "conol-web",
+      "category": "web-cookie",
+      "name": "Conol (Unofficial/Experimental) alias:cnl",
+      "alias": "cnl",
+      "flags": []
+    },
+    {
+      "id": "twinmind",
+      "category": "web-cookie",
+      "name": "Twinmind (Unofficial/Experimental) alias:tm",
+      "alias": "tm",
+      "flags": []
+    },
+    {
+      "id": "syntx",
+      "category": "web-cookie",
+      "name": "SYNTX.ai (Unofficial/Experimental) alias:stx",
+      "alias": "stx",
+      "flags": []
+    },
+    {
+      "id": "maxai",
+      "category": "web-cookie",
+      "name": "MaxAI",
+      "alias": "mx",
+      "flags": []
+    },
+    {
+      "id": "uc",
+      "category": "web-cookie",
+      "name": "UC (uncensored.com)",
+      "alias": "ucn",
+      "flags": []
+    }
+  ]
+}
