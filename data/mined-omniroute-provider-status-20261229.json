@@ -1,0 +1,4606 @@
+{
+  "generated": "20261229",
+  "source": "omniroute provider catalog x connections (no secrets)",
+  "catalog_count": 486,
+  "connected_count": 13,
+  "paid_or_credentialed_unconnected": 406,
+  "noauth_unconnected": [
+    "rosebud",
+    "devin-cli-agentic",
+    "veoaifree-web",
+    "auggie",
+    "zcode",
+    "minimax-code",
+    "codex-app-server",
+    "bilibili-index-translate"
+  ],
+  "local_unconnected": [
+    "mlx-gemma",
+    "mlx-qwen",
+    "lm-studio",
+    "opencode-server",
+    "vllm",
+    "lemonade",
+    "llamafile",
+    "llama-cpp",
+    "triton",
+    "docker-model-runner",
+    "xinference",
+    "oobabooga",
+    "jan",
+    "koboldcpp",
+    "gpt4all",
+    "sglang",
+    "tabbyapi",
+    "infinity",
+    "sdwebui",
+    "comfyui"
+  ],
+  "items": [
+    {
+      "id": "beatapi",
+      "category": "api-key",
+      "alias": "beatapi",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "bf16",
+      "category": "api-key",
+      "alias": "bf16",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "bharatcode",
+      "category": "api-key",
+      "alias": "bharatcode",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "meldport",
+      "category": "api-key",
+      "alias": "meldport",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "lucidity",
+      "category": "api-key",
+      "alias": "lucidity",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "cherryin",
+      "category": "api-key",
+      "alias": "cherryin",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "neosantara",
+      "category": "api-key",
+      "alias": "neosantara",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "amazon-nova",
+      "category": "api-key",
+      "alias": "amazon-nova",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "shengsuanyun",
+      "category": "api-key",
+      "alias": "shengsuanyun",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "ocr-space",
+      "category": "api-key",
+      "alias": "ocr-space",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "llamaparse",
+      "category": "api-key",
+      "alias": "llamaparse",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "datalab",
+      "category": "api-key",
+      "alias": "datalab",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "unstructured",
+      "category": "api-key",
+      "alias": "unstructured",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "nutrient",
+      "category": "api-key",
+      "alias": "nutrient",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "inferbase",
+      "category": "api-key",
+      "alias": "inferbase",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "jamaibase",
+      "category": "api-key",
+      "alias": "jamaibase",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "cheapllm-shop",
+      "category": "api-key",
+      "alias": "cheapllm-shop",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "gizmo",
+      "category": "api-key",
+      "alias": "gizmo",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "kiosapi",
+      "category": "api-key",
+      "alias": "kiosapi",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "plugsky",
+      "category": "api-key",
+      "alias": "plugsky",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "septor",
+      "category": "api-key",
+      "alias": "septor",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "synap",
+      "category": "api-key",
+      "alias": "synap",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "bee-heossi",
+      "category": "api-key",
+      "alias": "bee-heossi",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "miapi",
+      "category": "api-key",
+      "alias": "miapi",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "simplellm",
+      "category": "api-key",
+      "alias": "simplellm",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "aihubmix",
+      "category": "api-key",
+      "alias": "aihubmix",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "infron",
+      "category": "api-key",
+      "alias": "infron",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "zro",
+      "category": "api-key",
+      "alias": "zro",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "merkium",
+      "category": "api-key",
+      "alias": "merkium",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "gonka-broker",
+      "category": "api-key",
+      "alias": "gonka-broker",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "moark",
+      "category": "api-key",
+      "alias": "moark",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "munito",
+      "category": "api-key",
+      "alias": "munito",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "experiential-labs",
+      "category": "api-key",
+      "alias": "experiential-labs",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "scaledown",
+      "category": "api-key",
+      "alias": "scaledown",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "empiriolabs",
+      "category": "api-key",
+      "alias": "empiriolabs",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "azure-openai",
+      "category": "api-key",
+      "alias": "azure",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "azure-ai",
+      "category": "api-key",
+      "alias": "azure-ai",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "bedrock",
+      "category": "api-key",
+      "alias": "bedrock",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "watsonx",
+      "category": "api-key",
+      "alias": "watsonx",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "oci",
+      "category": "api-key",
+      "alias": "oci",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "sap",
+      "category": "api-key",
+      "alias": "sap",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "modal",
+      "category": "api-key",
+      "alias": "mdl",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "vertex",
+      "category": "api-key",
+      "alias": "vertex",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "vertex-partner",
+      "category": "api-key",
+      "alias": "vp",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "cloudflare-ai",
+      "category": "api-key",
+      "alias": "cf",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "scaleway",
+      "category": "api-key",
+      "alias": "scw",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "ovhcloud",
+      "category": "api-key",
+      "alias": "ovh",
+      "flags": [
+        "free"
+      ],
+      "connected": true,
+      "note": "connected"
+    },
+    {
+      "id": "heroku",
+      "category": "api-key",
+      "alias": "heroku",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "databricks",
+      "category": "api-key",
+      "alias": "databricks",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "datarobot",
+      "category": "api-key",
+      "alias": "datarobot",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "clarifai",
+      "category": "api-key",
+      "alias": "clarifai",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "snowflake",
+      "category": "api-key",
+      "alias": "snowflake",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "flexai",
+      "category": "api-key",
+      "alias": "flexai",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "openai",
+      "category": "api-key",
+      "alias": "openai",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "reka",
+      "category": "api-key",
+      "alias": "reka",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "pioneer",
+      "category": "api-key",
+      "alias": "pn",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "uc-direct",
+      "category": "api-key",
+      "alias": "ucd",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "anthropic",
+      "category": "api-key",
+      "alias": "anthropic",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "gemini",
+      "category": "api-key",
+      "alias": "gemini",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "groq",
+      "category": "api-key",
+      "alias": "groq",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "blackbox",
+      "category": "api-key",
+      "alias": "bb",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "xai",
+      "category": "api-key",
+      "alias": "xai",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "mistral",
+      "category": "api-key",
+      "alias": "mistral",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "perplexity",
+      "category": "api-key",
+      "alias": "pplx",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "perplexity-agent",
+      "category": "api-key",
+      "alias": "pplx-agent",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "cohere",
+      "category": "api-key",
+      "alias": "cohere",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "meta-llama",
+      "category": "api-key",
+      "alias": "meta",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "morph",
+      "category": "api-key",
+      "alias": "morph",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "galadriel",
+      "category": "api-key",
+      "alias": "galadriel",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "ai21",
+      "category": "api-key",
+      "alias": "ai21",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "venice",
+      "category": "api-key",
+      "alias": "venice",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "codestral",
+      "category": "api-key",
+      "alias": "codestral",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "upstage",
+      "category": "api-key",
+      "alias": "upstage",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "maritalk",
+      "category": "api-key",
+      "alias": "maritalk",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "nous-research",
+      "category": "api-key",
+      "alias": "nous",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "arcee-ai",
+      "category": "api-key",
+      "alias": "arcee",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "liquid",
+      "category": "api-key",
+      "alias": "liquid",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "inception",
+      "category": "api-key",
+      "alias": "inception",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "writer",
+      "category": "api-key",
+      "alias": "writer",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "martllm",
+      "category": "api-key",
+      "alias": "mll",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "dothoosh",
+      "category": "api-key",
+      "alias": "dh",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "uncloseai",
+      "category": "api-key",
+      "alias": "unc",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "oneminai",
+      "category": "api-key",
+      "alias": "1min",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "cheaperinference",
+      "category": "api-key",
+      "alias": "cinf",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "charm-hyper",
+      "category": "api-key",
+      "alias": "charm-hyper",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "agentrouter",
+      "category": "api-key",
+      "alias": "agentrouter",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "unorouter",
+      "category": "api-key",
+      "alias": "unorouter",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "ttoken",
+      "category": "api-key",
+      "alias": "ttoken",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "lunomi",
+      "category": "api-key",
+      "alias": "lunomi",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "command-code",
+      "category": "api-key",
+      "alias": "cmd",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "openrouter",
+      "category": "api-key",
+      "alias": "openrouter",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "fal-openrouter",
+      "category": "api-key",
+      "alias": "",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "opper",
+      "category": "api-key",
+      "alias": "opper",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "requesty",
+      "category": "api-key",
+      "alias": "requesty",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "zylo-api",
+      "category": "api-key",
+      "alias": "zylo",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "cloudgpu",
+      "category": "api-key",
+      "alias": "cgpu",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "fastrouter",
+      "category": "api-key",
+      "alias": "fastrouter",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "anyapi",
+      "category": "api-key",
+      "alias": "anyapi",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "electronhub",
+      "category": "api-key",
+      "alias": "electronhub",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "llmgateway",
+      "category": "api-key",
+      "alias": "llmgateway",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "lyceum",
+      "category": "api-key",
+      "alias": "lyceum",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "llm-kiwi",
+      "category": "api-key",
+      "alias": "llmkiwi",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "literouter",
+      "category": "api-key",
+      "alias": "literouter",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "greenpt",
+      "category": "api-key",
+      "alias": "greenpt",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "eurouter",
+      "category": "api-key",
+      "alias": "eurouter",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "y-api",
+      "category": "api-key",
+      "alias": "y-api",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "mnn-ai",
+      "category": "api-key",
+      "alias": "mnn-ai",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "meganova-ai",
+      "category": "api-key",
+      "alias": "meganova-ai",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "mixlayer",
+      "category": "api-key",
+      "alias": "mixlayer",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "speka",
+      "category": "api-key",
+      "alias": "speka",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "tokenreply",
+      "category": "api-key",
+      "alias": "tokenreply",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "yolo-auto",
+      "category": "api-key",
+      "alias": "yolo-auto",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "dxnt",
+      "category": "api-key",
+      "alias": "dxnt",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "cloudcode-one",
+      "category": "api-key",
+      "alias": "cloudcode-one",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "ofoxai",
+      "category": "api-key",
+      "alias": "ofoxai",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "zerolimitai",
+      "category": "api-key",
+      "alias": "zerolimitai",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "chatanywhere",
+      "category": "api-key",
+      "alias": "chatanywhere",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "helyxai",
+      "category": "api-key",
+      "alias": "helyxai",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "auriko",
+      "category": "api-key",
+      "alias": "auriko",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "poixe-ai",
+      "category": "api-key",
+      "alias": "poixe-ai",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "naga-ai",
+      "category": "api-key",
+      "alias": "naga-ai",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "chat-oripe",
+      "category": "api-key",
+      "alias": "chat-oripe",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "freeinference",
+      "category": "api-key",
+      "alias": "freeinference",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "free-ai",
+      "category": "api-key",
+      "alias": "free-ai",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "dgrid",
+      "category": "api-key",
+      "alias": "dgrid",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "qiniu",
+      "category": "api-key",
+      "alias": "qiniu",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "orcarouter",
+      "category": "api-key",
+      "alias": "orcarouter",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "nodecode",
+      "category": "api-key",
+      "alias": "nodecode",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "api-airforce",
+      "category": "api-key",
+      "alias": "af",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "crof",
+      "category": "api-key",
+      "alias": "crof",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "bazaarlink",
+      "category": "api-key",
+      "alias": "bzl",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "synthetic",
+      "category": "api-key",
+      "alias": "synthetic",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "kilo-gateway",
+      "category": "api-key",
+      "alias": "kg",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": true,
+      "note": "connected"
+    },
+    {
+      "id": "wafer",
+      "category": "api-key",
+      "alias": "wafer",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "opencode-zen",
+      "category": "api-key",
+      "alias": "opencode-zen",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "opencode-go",
+      "category": "api-key",
+      "alias": "opencode-go",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "dahl",
+      "category": "api-key",
+      "alias": "dahl",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "freetheai",
+      "category": "api-key",
+      "alias": "fta",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "g4f-groq",
+      "category": "api-key",
+      "alias": "g4fgroq",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": true,
+      "note": "connected"
+    },
+    {
+      "id": "g4f-gemini",
+      "category": "api-key",
+      "alias": "g4fgem",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": true,
+      "note": "connected"
+    },
+    {
+      "id": "g4f-pollinations",
+      "category": "api-key",
+      "alias": "g4fpol",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": true,
+      "note": "connected"
+    },
+    {
+      "id": "g4f-ollama",
+      "category": "api-key",
+      "alias": "g4foll",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": true,
+      "note": "connected"
+    },
+    {
+      "id": "g4f-nvidia",
+      "category": "api-key",
+      "alias": "g4fnv",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": true,
+      "note": "connected"
+    },
+    {
+      "id": "vercel-ai-gateway",
+      "category": "api-key",
+      "alias": "vag",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "llm7",
+      "category": "api-key",
+      "alias": "llm7",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "llamagate",
+      "category": "api-key",
+      "alias": "llamagate",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "gitlawb",
+      "category": "api-key",
+      "alias": "glb",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "gitlawb-gmi",
+      "category": "api-key",
+      "alias": "glb-gmi",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "nanogpt",
+      "category": "api-key",
+      "alias": "nanogpt",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "lunaroute",
+      "category": "api-key",
+      "alias": "lr",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "nan",
+      "category": "api-key",
+      "alias": "nan",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "aimlapi",
+      "category": "api-key",
+      "alias": "aiml",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "novita",
+      "category": "api-key",
+      "alias": "novita",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "piapi",
+      "category": "api-key",
+      "alias": "pi",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "getgoapi",
+      "category": "api-key",
+      "alias": "ggo",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "laozhang",
+      "category": "api-key",
+      "alias": "lz",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "thebai",
+      "category": "api-key",
+      "alias": "thebai",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "bai",
+      "category": "api-key",
+      "alias": "bai",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "fenayai",
+      "category": "api-key",
+      "alias": "fenayai",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "empower",
+      "category": "api-key",
+      "alias": "empower",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "poe",
+      "category": "api-key",
+      "alias": "poe",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "chutes",
+      "category": "api-key",
+      "alias": "chutes",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "factory",
+      "category": "api-key",
+      "alias": "factory",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "bluesminds",
+      "category": "api-key",
+      "alias": "bm",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "freemodel-dev",
+      "category": "api-key",
+      "alias": "fmd",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "freeaiapikey",
+      "category": "api-key",
+      "alias": "faik",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "zenmux",
+      "category": "api-key",
+      "alias": "zm",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "openadapter",
+      "category": "api-key",
+      "alias": "oad",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "dit",
+      "category": "api-key",
+      "alias": "dai",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "tokenrouter",
+      "category": "api-key",
+      "alias": "trk",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "token-kiosk",
+      "category": "api-key",
+      "alias": "tk",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "sumopod",
+      "category": "api-key",
+      "alias": "sumopod",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "x5lab",
+      "category": "api-key",
+      "alias": "x5lab",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "chenzk",
+      "category": "api-key",
+      "alias": "chenzk",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "kenari",
+      "category": "api-key",
+      "alias": "kenari",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "tokenmarket",
+      "category": "api-key",
+      "alias": "tokenmarket",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "tokenharbor",
+      "category": "api-key",
+      "alias": "tokenharbor",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "jembatanai",
+      "category": "api-key",
+      "alias": "jai",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "aigrow",
+      "category": "api-key",
+      "alias": "aigrow",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "dagon",
+      "category": "api-key",
+      "alias": "dagon",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "navy",
+      "category": "api-key",
+      "alias": "navy",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "ainative",
+      "category": "api-key",
+      "alias": "ainative",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "aion",
+      "category": "api-key",
+      "alias": "aion",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "routeway",
+      "category": "api-key",
+      "alias": "routeway",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "nara",
+      "category": "api-key",
+      "alias": "nara",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "xkiro",
+      "category": "api-key",
+      "alias": "xkiro",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "regolo",
+      "category": "api-key",
+      "alias": "regolo",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "naga-ac",
+      "category": "api-key",
+      "alias": "naga",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "void-ai",
+      "category": "api-key",
+      "alias": "void-ai",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "helixmind",
+      "category": "api-key",
+      "alias": "helixmind",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "tabitoken",
+      "category": "api-key",
+      "alias": "tabitoken",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "seekai",
+      "category": "api-key",
+      "alias": "ska",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "demonroute",
+      "category": "api-key",
+      "alias": "demonroute",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "daoxe",
+      "category": "api-key",
+      "alias": "daoxe",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "gisoo",
+      "category": "api-key",
+      "alias": "gisoo",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "atlascloud",
+      "category": "api-key",
+      "alias": "ac",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "llmtr",
+      "category": "api-key",
+      "alias": "lt",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "iteracompute",
+      "category": "api-key",
+      "alias": "ic",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "modapi",
+      "category": "api-key",
+      "alias": "modapi",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "together",
+      "category": "api-key",
+      "alias": "together",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "openvecta",
+      "category": "api-key",
+      "alias": "openvecta",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "openference-api",
+      "category": "api-key",
+      "alias": "ofa",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "poolside",
+      "category": "api-key",
+      "alias": "poolside",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "fireworks",
+      "category": "api-key",
+      "alias": "fireworks",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "cerebras",
+      "category": "api-key",
+      "alias": "cerebras",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "nvidia",
+      "category": "api-key",
+      "alias": "nvidia",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "nebius",
+      "category": "api-key",
+      "alias": "nebius",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "nube",
+      "category": "api-key",
+      "alias": "nube",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "siliconflow",
+      "category": "api-key",
+      "alias": "siliconflow",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "hyperbolic",
+      "category": "api-key",
+      "alias": "hyp",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "paraloncloud",
+      "category": "api-key",
+      "alias": "paralon",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "ollama-cloud",
+      "category": "api-key",
+      "alias": "ollamacloud",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "huggingface",
+      "category": "api-key",
+      "alias": "hf",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "deepinfra",
+      "category": "api-key",
+      "alias": "deepinfra",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "lambda-ai",
+      "category": "api-key",
+      "alias": "lambda",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "runcrate",
+      "category": "api-key",
+      "alias": "runcrate",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "pareto",
+      "category": "api-key",
+      "alias": "pareto",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "sambanova",
+      "category": "api-key",
+      "alias": "samba",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "nscale",
+      "category": "api-key",
+      "alias": "nscale",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "baseten",
+      "category": "api-key",
+      "alias": "baseten",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "publicai",
+      "category": "api-key",
+      "alias": "publicai",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "featherless-ai",
+      "category": "api-key",
+      "alias": "featherless",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "friendliai",
+      "category": "api-key",
+      "alias": "friendli",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "wandb",
+      "category": "api-key",
+      "alias": "wandb",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "inference-net",
+      "category": "api-key",
+      "alias": "inet",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "replicate",
+      "category": "api-key",
+      "alias": "replicate",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "cerebrium",
+      "category": "api-key",
+      "alias": "cerebrium",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "hetzner",
+      "category": "api-key",
+      "alias": "hetzner",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "grokified",
+      "category": "api-key",
+      "alias": "grokified",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "predibase",
+      "category": "api-key",
+      "alias": "predibase",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "bytez",
+      "category": "api-key",
+      "alias": "bytez",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "monsterapi",
+      "category": "api-key",
+      "alias": "monster",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "modelscope",
+      "category": "api-key",
+      "alias": "ms",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "byteplus",
+      "category": "api-key",
+      "alias": "bpm",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "digitalocean",
+      "category": "api-key",
+      "alias": "digitalocean",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "obscurify",
+      "category": "api-key",
+      "alias": "obscurify",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "crazyrouter",
+      "category": "api-key",
+      "alias": "crazyrouter",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "dreamprompting",
+      "category": "api-key",
+      "alias": "dreamprompting",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "rewind",
+      "category": "api-key",
+      "alias": "rewind",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "siliconflow-cn",
+      "category": "api-key",
+      "alias": "siliconflow-cn",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "netwrck",
+      "category": "api-key",
+      "alias": "netwrck",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "amux",
+      "category": "api-key",
+      "alias": "amux",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "apimart",
+      "category": "api-key",
+      "alias": "apimart",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "ifm",
+      "category": "api-key",
+      "alias": "ifm",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "ospreyai",
+      "category": "api-key",
+      "alias": "ospreyai",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "refuseless",
+      "category": "api-key",
+      "alias": "refuseless",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "cubence",
+      "category": "api-key",
+      "alias": "cubence",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "fenno",
+      "category": "api-key",
+      "alias": "fenno",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "packycode",
+      "category": "api-key",
+      "alias": "packycode",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "closeai-proxy",
+      "category": "api-key",
+      "alias": "closeai-proxy",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "dmxapi",
+      "category": "api-key",
+      "alias": "dmxapi",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "teamorouter",
+      "category": "api-key",
+      "alias": "teamorouter",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "uncensored-chat",
+      "category": "api-key",
+      "alias": "uncensored-chat",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "lightning-ai",
+      "category": "api-key",
+      "alias": "lightning-ai",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "apito",
+      "category": "api-key",
+      "alias": "apito",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "88api",
+      "category": "api-key",
+      "alias": "88api",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "aicodewith",
+      "category": "api-key",
+      "alias": "aicodewith",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "aigocode",
+      "category": "api-key",
+      "alias": "aigocode",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "aigc2d",
+      "category": "api-key",
+      "alias": "aigc2d",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "aicoming-top",
+      "category": "api-key",
+      "alias": "aicoming-top",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "alltokens",
+      "category": "api-key",
+      "alias": "alltokens",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "qianfan",
+      "category": "api-key",
+      "alias": "qianfan",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "glm",
+      "category": "api-key",
+      "alias": "glm",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "glm-cn",
+      "category": "api-key",
+      "alias": "glmcn",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "bigmodel",
+      "category": "api-key",
+      "alias": "bigmodel",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "glmt",
+      "category": "api-key",
+      "alias": "glmt",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "bailian-coding-plan",
+      "category": "api-key",
+      "alias": "bcp",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "qwen-cloud",
+      "category": "api-key",
+      "alias": "qwc",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "qwen-cloud-token-plan",
+      "category": "api-key",
+      "alias": "qct",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "kimi",
+      "category": "api-key",
+      "alias": "kimi",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "kimi-coding-apikey",
+      "category": "api-key",
+      "alias": "kmca",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "minimax",
+      "category": "api-key",
+      "alias": "minimax",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "minimax-cn",
+      "category": "api-key",
+      "alias": "minimax-cn",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "deepseek",
+      "category": "api-key",
+      "alias": "ds",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "zai",
+      "category": "api-key",
+      "alias": "zai",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "alibaba",
+      "category": "api-key",
+      "alias": "ali",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "alibaba-cn",
+      "category": "api-key",
+      "alias": "ali-cn",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "longcat",
+      "category": "api-key",
+      "alias": "lc",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "volcengine",
+      "category": "api-key",
+      "alias": "volcengine",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "volcengine-agent-plan",
+      "category": "api-key",
+      "alias": "veap",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "volcengine-coding-plan",
+      "category": "api-key",
+      "alias": "vecp",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "gigachat",
+      "category": "api-key",
+      "alias": "gigachat",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "xiaomi-mimo",
+      "category": "api-key",
+      "alias": "mimo",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "xiaomi-mimo-token-plan",
+      "category": "api-key",
+      "alias": "mimotp",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "baidu",
+      "category": "api-key",
+      "alias": "baidu",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "tencent",
+      "category": "api-key",
+      "alias": "tencent",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "iflytek",
+      "category": "api-key",
+      "alias": "iflytek",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "baichuan",
+      "category": "api-key",
+      "alias": "baichuan",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "yi",
+      "category": "api-key",
+      "alias": "yi",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "stepfun",
+      "category": "api-key",
+      "alias": "stepfun",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "coze",
+      "category": "api-key",
+      "alias": "coze",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "360ai",
+      "category": "api-key",
+      "alias": "360ai",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "doubao",
+      "category": "api-key",
+      "alias": "doubao",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "sensenova",
+      "category": "api-key",
+      "alias": "sensenova",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "sparkdesk",
+      "category": "api-key",
+      "alias": "sparkdesk",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "hcnsec",
+      "category": "api-key",
+      "alias": "hcnsec",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "agnes",
+      "category": "api-key",
+      "alias": "agnes",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "agnes-cn",
+      "category": "api-key",
+      "alias": "agnescn",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "sealion",
+      "category": "api-key",
+      "alias": "sealion",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "clova-studio",
+      "category": "api-key",
+      "alias": "clova",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "internlm",
+      "category": "api-key",
+      "alias": "internlm",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "ant-ling",
+      "category": "api-key",
+      "alias": "ling",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "sarvam",
+      "category": "api-key",
+      "alias": "sarvam",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "plamo",
+      "category": "api-key",
+      "alias": "plamo",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "typhoon",
+      "category": "api-key",
+      "alias": "typhoon",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "gapgpt",
+      "category": "api-key",
+      "alias": "gapgpt",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "hooshyar",
+      "category": "api-key",
+      "alias": "hooshyar",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "ashna",
+      "category": "api-key",
+      "alias": "ashna",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "apmix",
+      "category": "api-key",
+      "alias": "apmix",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "infomaniak",
+      "category": "api-key",
+      "alias": "imk",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "nlpcloud",
+      "category": "api-key",
+      "alias": "nlpc",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "runwayml",
+      "category": "api-key",
+      "alias": "runway",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "kie",
+      "category": "api-key",
+      "alias": "kie",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "pollinations",
+      "category": "api-key",
+      "alias": "pol",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "haiper",
+      "category": "api-key",
+      "alias": "hp",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "leonardo",
+      "category": "api-key",
+      "alias": "leo",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "ideogram",
+      "category": "api-key",
+      "alias": "ideo",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "magnific",
+      "category": "api-key",
+      "alias": "freepik",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "udio",
+      "category": "api-key",
+      "alias": "udio",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "v0-vercel",
+      "category": "api-key",
+      "alias": "v0",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "gitlab",
+      "category": "api-key",
+      "alias": "gitlab",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "voyage-ai",
+      "category": "api-key",
+      "alias": "voyage",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "assetfeed",
+      "category": "api-key",
+      "alias": "assetfeed",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "jina-ai",
+      "category": "api-key",
+      "alias": "jina",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "typesafe",
+      "category": "api-key",
+      "alias": "typesafe",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "subq",
+      "category": "api-key",
+      "alias": "subq",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "nace",
+      "category": "api-key",
+      "alias": "nace",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "fal-ai",
+      "category": "api-key",
+      "alias": "fal",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "stability-ai",
+      "category": "api-key",
+      "alias": "stability",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "black-forest-labs",
+      "category": "api-key",
+      "alias": "bfl",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "recraft",
+      "category": "api-key",
+      "alias": "recraft",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "topaz",
+      "category": "api-key",
+      "alias": "topaz",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "segmind",
+      "category": "api-key",
+      "alias": "segmind",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "dify",
+      "category": "api-key",
+      "alias": "dify",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "nomic",
+      "category": "api-key",
+      "alias": "nomic",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "mixedbread",
+      "category": "api-key",
+      "alias": "mxbai",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "jina-reader",
+      "category": "api-key",
+      "alias": "jr",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "tinyfish",
+      "category": "api-key",
+      "alias": "tf",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "deepai",
+      "category": "api-key",
+      "alias": "deepai",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "deapi",
+      "category": "api-key",
+      "alias": "deapi",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "wavespeed",
+      "category": "api-key",
+      "alias": "wavespeed",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "cursor-api",
+      "category": "api-key",
+      "alias": "cua",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "trustedrouter",
+      "category": "api-key",
+      "alias": "trustedrouter",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "azure-speech",
+      "category": "audio-only",
+      "alias": "azspeech",
+      "flags": [],
+      "connected": false,
+      "note": "available"
+    },
+    {
+      "id": "deepgram",
+      "category": "audio-only",
+      "alias": "dg",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "available"
+    },
+    {
+      "id": "assemblyai",
+      "category": "audio-only",
+      "alias": "aai",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "available"
+    },
+    {
+      "id": "soniox",
+      "category": "audio-only",
+      "alias": "sx",
+      "flags": [],
+      "connected": false,
+      "note": "available"
+    },
+    {
+      "id": "elevenlabs",
+      "category": "audio-only",
+      "alias": "el",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "available"
+    },
+    {
+      "id": "cartesia",
+      "category": "audio-only",
+      "alias": "cartesia",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "available"
+    },
+    {
+      "id": "fishaudio",
+      "category": "audio-only",
+      "alias": "fishaudio",
+      "flags": [],
+      "connected": false,
+      "note": "available"
+    },
+    {
+      "id": "playht",
+      "category": "audio-only",
+      "alias": "playht",
+      "flags": [],
+      "connected": false,
+      "note": "available"
+    },
+    {
+      "id": "inworld",
+      "category": "audio-only",
+      "alias": "inworld",
+      "flags": [],
+      "connected": false,
+      "note": "available"
+    },
+    {
+      "id": "aws-polly",
+      "category": "audio-only",
+      "alias": "polly",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "available"
+    },
+    {
+      "id": "gladia",
+      "category": "audio-only",
+      "alias": "gladia",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "available"
+    },
+    {
+      "id": "rev-ai",
+      "category": "audio-only",
+      "alias": "revai",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "available"
+    },
+    {
+      "id": "speechmatics",
+      "category": "audio-only",
+      "alias": "sm",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "available"
+    },
+    {
+      "id": "jules",
+      "category": "cloud-agent",
+      "alias": "jules",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "devin",
+      "category": "cloud-agent",
+      "alias": "devin",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "codex-cloud",
+      "category": "cloud-agent",
+      "alias": "codex-cloud",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "mlx-gemma",
+      "category": "local",
+      "alias": "mlx-gemma",
+      "flags": [],
+      "connected": false,
+      "note": "local_runtime_required"
+    },
+    {
+      "id": "mlx-qwen",
+      "category": "local",
+      "alias": "mlx-qwen",
+      "flags": [],
+      "connected": false,
+      "note": "local_runtime_required"
+    },
+    {
+      "id": "ollama-local",
+      "category": "local",
+      "alias": "ollama",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": true,
+      "note": "connected"
+    },
+    {
+      "id": "lm-studio",
+      "category": "local",
+      "alias": "lmstudio",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "local_runtime_required"
+    },
+    {
+      "id": "opencode-server",
+      "category": "local",
+      "alias": "ocs",
+      "flags": [],
+      "connected": false,
+      "note": "local_runtime_required"
+    },
+    {
+      "id": "vllm",
+      "category": "local",
+      "alias": "vllm",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "local_runtime_required"
+    },
+    {
+      "id": "lemonade",
+      "category": "local",
+      "alias": "lemonade",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "local_runtime_required"
+    },
+    {
+      "id": "llamafile",
+      "category": "local",
+      "alias": "llamafile",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "local_runtime_required"
+    },
+    {
+      "id": "llama-cpp",
+      "category": "local",
+      "alias": "llamacpp",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "local_runtime_required"
+    },
+    {
+      "id": "triton",
+      "category": "local",
+      "alias": "triton",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "local_runtime_required"
+    },
+    {
+      "id": "docker-model-runner",
+      "category": "local",
+      "alias": "dmr",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "local_runtime_required"
+    },
+    {
+      "id": "xinference",
+      "category": "local",
+      "alias": "xinference",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "local_runtime_required"
+    },
+    {
+      "id": "oobabooga",
+      "category": "local",
+      "alias": "ooba",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "local_runtime_required"
+    },
+    {
+      "id": "jan",
+      "category": "local",
+      "alias": "jan",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "local_runtime_required"
+    },
+    {
+      "id": "koboldcpp",
+      "category": "local",
+      "alias": "koboldcpp",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "local_runtime_required"
+    },
+    {
+      "id": "gpt4all",
+      "category": "local",
+      "alias": "gpt4all",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "local_runtime_required"
+    },
+    {
+      "id": "sglang",
+      "category": "local",
+      "alias": "sglang",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "local_runtime_required"
+    },
+    {
+      "id": "tabbyapi",
+      "category": "local",
+      "alias": "tabbyapi",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "local_runtime_required"
+    },
+    {
+      "id": "infinity",
+      "category": "local",
+      "alias": "infinity",
+      "flags": [],
+      "connected": false,
+      "note": "local_runtime_required"
+    },
+    {
+      "id": "sdwebui",
+      "category": "local",
+      "alias": "sdwebui",
+      "flags": [],
+      "connected": false,
+      "note": "local_runtime_required"
+    },
+    {
+      "id": "comfyui",
+      "category": "local",
+      "alias": "comfyui",
+      "flags": [],
+      "connected": false,
+      "note": "local_runtime_required"
+    },
+    {
+      "id": "rosebud",
+      "category": "noauth",
+      "alias": "rosebud",
+      "flags": [],
+      "connected": false,
+      "note": "available_noauth"
+    },
+    {
+      "id": "devin-cli-agentic",
+      "category": "noauth",
+      "alias": "dva",
+      "flags": [],
+      "connected": false,
+      "note": "available_noauth"
+    },
+    {
+      "id": "duckduckgo-web",
+      "category": "noauth",
+      "alias": "ddgw",
+      "flags": [
+        "free"
+      ],
+      "connected": true,
+      "note": "connected"
+    },
+    {
+      "id": "cloudflare-playground",
+      "category": "noauth",
+      "alias": "cfp",
+      "flags": [
+        "free"
+      ],
+      "connected": true,
+      "note": "connected"
+    },
+    {
+      "id": "veoaifree-web",
+      "category": "noauth",
+      "alias": "veo-free",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "available_noauth"
+    },
+    {
+      "id": "auggie",
+      "category": "noauth",
+      "alias": "aug",
+      "flags": [],
+      "connected": false,
+      "note": "available_noauth"
+    },
+    {
+      "id": "zcode",
+      "category": "noauth",
+      "alias": "zc",
+      "flags": [],
+      "connected": false,
+      "note": "available_noauth"
+    },
+    {
+      "id": "minimax-code",
+      "category": "noauth",
+      "alias": "mmcode",
+      "flags": [],
+      "connected": false,
+      "note": "available_noauth"
+    },
+    {
+      "id": "codex-app-server",
+      "category": "noauth",
+      "alias": "cxa",
+      "flags": [],
+      "connected": false,
+      "note": "available_noauth"
+    },
+    {
+      "id": "aihorde",
+      "category": "noauth",
+      "alias": "horde",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": true,
+      "note": "connected"
+    },
+    {
+      "id": "bilibili-index-translate",
+      "category": "noauth",
+      "alias": "bilibili-index-translate",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "available_noauth"
+    },
+    {
+      "id": "chatgpt",
+      "category": "oauth",
+      "alias": "chatgpt",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "ghe-copilot",
+      "category": "oauth",
+      "alias": "ghe-copilot",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "xai-oauth",
+      "category": "oauth",
+      "alias": "xao",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "openference",
+      "category": "oauth",
+      "alias": "of",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "inf-code",
+      "category": "oauth",
+      "alias": "infc",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "renderhour",
+      "category": "oauth",
+      "alias": "",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "grok-cli",
+      "category": "oauth",
+      "alias": "gc",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "qwenwork",
+      "category": "oauth",
+      "alias": "qww",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "qwenwork-enterprise",
+      "category": "oauth",
+      "alias": "qwwe",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "qoder",
+      "category": "oauth",
+      "alias": "if",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "agy",
+      "category": "oauth",
+      "alias": "agy",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "google-ai-ultra-hermes",
+      "category": "oauth",
+      "alias": "gau",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "kiro",
+      "category": "oauth",
+      "alias": "kr",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "amazon-q",
+      "category": "oauth",
+      "alias": "aq",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "claude",
+      "category": "oauth",
+      "alias": "cc",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "antigravity",
+      "category": "oauth",
+      "alias": "",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "codex",
+      "category": "oauth",
+      "alias": "cx",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "github",
+      "category": "oauth",
+      "alias": "gh",
+      "flags": [],
+      "connected": true,
+      "note": "connected"
+    },
+    {
+      "id": "gitlab-duo",
+      "category": "oauth",
+      "alias": "gitlab-duo",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "cursor",
+      "category": "oauth",
+      "alias": "cu",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "zed",
+      "category": "oauth",
+      "alias": "zd",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "zed-hosted",
+      "category": "oauth",
+      "alias": "",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "trae",
+      "category": "oauth",
+      "alias": "tr",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "kimi-coding",
+      "category": "oauth",
+      "alias": "kmc",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "kilocode",
+      "category": "oauth",
+      "alias": "kc",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "megabrain",
+      "category": "oauth",
+      "alias": "mb",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "cline",
+      "category": "oauth",
+      "alias": "cl",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "clinepass",
+      "category": "oauth",
+      "alias": "cp",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "devin-desktop",
+      "category": "oauth",
+      "alias": "",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "devin-cli",
+      "category": "oauth",
+      "alias": "dv",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "codebuddy-cn",
+      "category": "oauth",
+      "alias": "cbcn",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "codebuddy-intl",
+      "category": "oauth",
+      "alias": "cbai",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "workbuddy",
+      "category": "oauth",
+      "alias": "wb",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "muse-code",
+      "category": "oauth",
+      "alias": "mc",
+      "flags": [
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "freebuff",
+      "category": "oauth",
+      "alias": "freebuff",
+      "flags": [
+        "free",
+        "passthrough"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "mistral-vibe",
+      "category": "oauth",
+      "alias": "mvibe",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "deepseek-search",
+      "category": "search",
+      "alias": "deepseek-search",
+      "flags": [],
+      "connected": false,
+      "note": "available"
+    },
+    {
+      "id": "codex-search",
+      "category": "search",
+      "alias": "codex_search",
+      "flags": [],
+      "connected": false,
+      "note": "available"
+    },
+    {
+      "id": "perplexity-search",
+      "category": "search",
+      "alias": "pplx-search",
+      "flags": [],
+      "connected": false,
+      "note": "available"
+    },
+    {
+      "id": "serper-search",
+      "category": "search",
+      "alias": "serper-search",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "available"
+    },
+    {
+      "id": "brave-search",
+      "category": "search",
+      "alias": "brave-search",
+      "flags": [],
+      "connected": false,
+      "note": "available"
+    },
+    {
+      "id": "exa-search",
+      "category": "search",
+      "alias": "exa-search",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "available"
+    },
+    {
+      "id": "tavily-search",
+      "category": "search",
+      "alias": "tavily-search",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "available"
+    },
+    {
+      "id": "anysearch-search",
+      "category": "search",
+      "alias": "anysearch",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "available"
+    },
+    {
+      "id": "firecrawl",
+      "category": "search",
+      "alias": "fc",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "available"
+    },
+    {
+      "id": "google-pse-search",
+      "category": "search",
+      "alias": "google-pse",
+      "flags": [],
+      "connected": false,
+      "note": "available"
+    },
+    {
+      "id": "nimble-search",
+      "category": "search",
+      "alias": "nimble",
+      "flags": [],
+      "connected": false,
+      "note": "available"
+    },
+    {
+      "id": "parallel-search",
+      "category": "search",
+      "alias": "parallel",
+      "flags": [],
+      "connected": false,
+      "note": "available"
+    },
+    {
+      "id": "desearch-search",
+      "category": "search",
+      "alias": "desearch",
+      "flags": [],
+      "connected": false,
+      "note": "available"
+    },
+    {
+      "id": "keenable-search",
+      "category": "search",
+      "alias": "keenable",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "available"
+    },
+    {
+      "id": "linkup-search",
+      "category": "search",
+      "alias": "linkup",
+      "flags": [],
+      "connected": false,
+      "note": "available"
+    },
+    {
+      "id": "searchapi-search",
+      "category": "search",
+      "alias": "searchapi",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "available"
+    },
+    {
+      "id": "youcom-search",
+      "category": "search",
+      "alias": "youcom-search",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "available"
+    },
+    {
+      "id": "searxng-search",
+      "category": "search",
+      "alias": "searxng",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "available"
+    },
+    {
+      "id": "x-search",
+      "category": "search",
+      "alias": "x_search",
+      "flags": [],
+      "connected": false,
+      "note": "available"
+    },
+    {
+      "id": "xquik-search",
+      "category": "search",
+      "alias": "xquik",
+      "flags": [],
+      "connected": false,
+      "note": "available"
+    },
+    {
+      "id": "ollama-search",
+      "category": "search",
+      "alias": "ollama-search",
+      "flags": [],
+      "connected": false,
+      "note": "available"
+    },
+    {
+      "id": "kimi-search",
+      "category": "search",
+      "alias": "kimi-search",
+      "flags": [],
+      "connected": false,
+      "note": "available"
+    },
+    {
+      "id": "context7",
+      "category": "search",
+      "alias": "context7",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "available"
+    },
+    {
+      "id": "auto",
+      "category": "system",
+      "alias": "auto",
+      "flags": [],
+      "connected": false,
+      "note": "available"
+    },
+    {
+      "id": "cliproxyapi",
+      "category": "upstream-proxy",
+      "alias": "cpa",
+      "flags": [],
+      "connected": false,
+      "note": "available"
+    },
+    {
+      "id": "9router",
+      "category": "upstream-proxy",
+      "alias": "nr",
+      "flags": [],
+      "connected": false,
+      "note": "available"
+    },
+    {
+      "id": "chatgpt-web",
+      "category": "web-cookie",
+      "alias": "",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "chatgpt-web-codex",
+      "category": "web-cookie",
+      "alias": "cgpt-codex",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "grok-web",
+      "category": "web-cookie",
+      "alias": "gw",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "gemini-web",
+      "category": "web-cookie",
+      "alias": "gweb",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "perplexity-web",
+      "category": "web-cookie",
+      "alias": "pplx-web",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "blackbox-web",
+      "category": "web-cookie",
+      "alias": "bb-web",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "muse-spark-web",
+      "category": "web-cookie",
+      "alias": "ms-web",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "claude-web",
+      "category": "web-cookie",
+      "alias": "cw",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "deepseek-web",
+      "category": "web-cookie",
+      "alias": "ds-web",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "copilot-web",
+      "category": "web-cookie",
+      "alias": "copilot",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "copilot-m365-web",
+      "category": "web-cookie",
+      "alias": "m365copilot",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "t3-web",
+      "category": "web-cookie",
+      "alias": "t3chat",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "inner-ai",
+      "category": "web-cookie",
+      "alias": "in-ai",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "adapta-web",
+      "category": "web-cookie",
+      "alias": "adp-web",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "lmarena",
+      "category": "web-cookie",
+      "alias": "lma",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "yuanbao-web",
+      "category": "web-cookie",
+      "alias": "ybw",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "huggingchat",
+      "category": "web-cookie",
+      "alias": "huggingchat",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "poe-web",
+      "category": "web-cookie",
+      "alias": "poe-web",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "venice-web",
+      "category": "web-cookie",
+      "alias": "ven",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "v0-vercel-web",
+      "category": "web-cookie",
+      "alias": "v0-vercel-web",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "kimi-web",
+      "category": "web-cookie",
+      "alias": "kimi-web",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "doubao-web",
+      "category": "web-cookie",
+      "alias": "db",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "zenmux-free",
+      "category": "web-cookie",
+      "alias": "zmf",
+      "flags": [
+        "free"
+      ],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "zai-web",
+      "category": "web-cookie",
+      "alias": "zw",
+      "flags": [
+        "free"
+      ],
+      "connected": true,
+      "note": "connected"
+    },
+    {
+      "id": "promptql",
+      "category": "web-cookie",
+      "alias": "pql",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "notion-web",
+      "category": "web-cookie",
+      "alias": "nw",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "adobe-firefly",
+      "category": "web-cookie",
+      "alias": "firefly",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "hyperagent",
+      "category": "web-cookie",
+      "alias": "ha",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "conol-web",
+      "category": "web-cookie",
+      "alias": "cnl",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "twinmind",
+      "category": "web-cookie",
+      "alias": "tm",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "syntx",
+      "category": "web-cookie",
+      "alias": "stx",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "maxai",
+      "category": "web-cookie",
+      "alias": "mx",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    },
+    {
+      "id": "uc",
+      "category": "web-cookie",
+      "alias": "ucn",
+      "flags": [],
+      "connected": false,
+      "note": "requires_user_credentials"
+    }
+  ]
+}
