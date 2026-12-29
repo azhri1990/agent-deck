@@ -1,7 +1,7 @@
 {
   "generated": "20261229",
-  "query": "termux-mcp opencode-plugin omniroute termux-ai mcp-android free-llm-api opencode-skills awesome-mcp termux-tools free-openai-api ai-coding-agent-termux claude-code-mcp termux-automation awesome-ai-free opencode-agent-skills ecosystem mine",
-  "count": 486,
+  "query": "termux-mcp opencode-plugin omniroute termux-ai mcp-android free-llm-api opencode-skills awesome-mcp termux-tools free-openai-api ai-coding-agent-termux claude-code-mcp termux-automation awesome-ai-free opencode-agent-skills llm-gateway mcp-tools-collection ecosystem mine",
+  "count": 546,
   "items": [
     {
       "repo": "affaan-m/ECC",
@@ -29,6 +29,13 @@
       "stars": 61472,
       "desc": "Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API",
       "url": "https://github.com/router-for-me/CLIProxyAPI",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "QuantumNous/new-api",
+      "stars": 54385,
+      "desc": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
+      "url": "https://github.com/QuantumNous/new-api",
       "updated": "2026-12-29"
     },
     {
@@ -60,6 +67,13 @@
       "updated": "2026-12-29"
     },
     {
+      "repo": "dipakkr/awesome-ai-engineering",
+      "stars": 22797,
+      "desc": "🚀 A curated collection of AI engineering resources, roadmaps, tools, and projects covering LLMs, RAG, AI Agents, MCP, fine-tuning, evaluations, and production AI systems.",
+      "url": "https://github.com/dipakkr/awesome-ai-engineering",
+      "updated": "2026-12-29"
+    },
+    {
       "repo": "google-labs-code/stitch-skills",
       "stars": 19143,
       "desc": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
@@ -81,6 +95,13 @@
       "updated": "2026-12-29"
     },
     {
+      "repo": "casdoor/casdoor",
+      "stars": 15188,
+      "desc": "An open-source Agent-first Identity and Access Management (IAM) /LLM MCP & agent gateway and auth server with web UI supporting OpenClaw, MCP, OAuth, OIDC, SAML, CAS, LDAP, SCIM, WebAuthn, TOTP, MFA, Face ID, Google Workspace, Azure AD",
+      "url": "https://github.com/casdoor/casdoor",
+      "updated": "2026-12-29"
+    },
+    {
       "repo": "tonhowtf/omniget",
       "stars": 15132,
       "desc": "The original OmniGet. Free downloader for YouTube, music and the courses you bought (Hotmart, Udemy, Kiwify), and a local MCP server so Claude Code, Codex and Cursor can use your logged-in accounts, built-in browser and files. Open source, for Windows, macOS and Linux.",
@@ -95,6 +116,13 @@
       "updated": "2026-12-28"
     },
     {
+      "repo": "tensorzero/tensorzero",
+      "stars": 11706,
+      "desc": "TensorZero is an open-source LLMOps platform that unifies an LLM gateway, observability, evaluation, optimization, and experimentation.",
+      "url": "https://github.com/tensorzero/tensorzero",
+      "updated": "2026-12-27"
+    },
+    {
       "repo": "mobile-next/mobile-mcp",
       "stars": 11669,
       "desc": "Mobile MCP: let AI agents drive your iOS and Android apps. MCP server for simulators, emulators and real devices. Works with Claude Code, Codex, Cursor and any MCP client.",
@@ -106,6 +134,13 @@
       "stars": 11479,
       "desc": "A curated list of awesome plugins, themes, agents, projects, and resources for https://opencode.ai",
       "url": "https://github.com/awesome-opencode/awesome-opencode",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "maximhq/bifrost",
+      "stars": 10731,
+      "desc": "Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compatible API for 10,000+ models, with failover, load balancing, semantic caching, virtual keys, budgets and MCP Code Mode. Works with any SDK or agent and adds under 200µs of overhead",
+      "url": "https://github.com/maximhq/bifrost",
       "updated": "2026-12-29"
     },
     {
@@ -141,6 +176,20 @@
       "stars": 7802,
       "desc": "The most comprehensive Claude Code guide: agentic workflows, hooks, skills, MCP servers, quizzes, and production-ready templates. 430K+ lines.",
       "url": "https://github.com/FlorianBruniaux/claude-code-ultimate-guide",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "mnfst/llm-gateway",
+      "stars": 7730,
+      "desc": "Open Source LLM Gateway 🦚",
+      "url": "https://github.com/mnfst/llm-gateway",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "future-agi/future-agi",
+      "stars": 7526,
+      "desc": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "url": "https://github.com/future-agi/future-agi",
       "updated": "2026-12-29"
     },
     {
@@ -198,6 +247,13 @@
       "desc": "👨‍🚀 Turn API specifications into production-ready SDKs, validators, mocks, and more. 20+ plugins. Millions of weekly npm downloads. Used by Vercel, OpenCode, PayPal, AWS, Autodesk, and many more.",
       "url": "https://github.com/hey-api/hey-api",
       "updated": "2026-12-28"
+    },
+    {
+      "repo": "looplj/axonhub",
+      "stars": 5578,
+      "desc": "⚡️ Open-source AI Gateway — Use any SDK to call 100+ LLMs. Built-in failover, load balancing, cost control & end-to-end tracing.",
+      "url": "https://github.com/looplj/axonhub",
+      "updated": "2026-12-29"
     },
     {
       "repo": "Manavarya09/design-extract",
@@ -282,6 +338,13 @@
       "desc": "A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in Go: a governed repository index of code knowledge that gives Claude Code, Codex, Cursor, and opencode long-term context, memory, and code int",
       "url": "https://github.com/aoci-spec/aoci-code",
       "updated": "2026-12-29"
+    },
+    {
+      "repo": "supermemoryai/apple-mcp",
+      "stars": 3112,
+      "desc": "Collection of apple-native tools for the model context protocol.",
+      "url": "https://github.com/supermemoryai/apple-mcp",
+      "updated": "2026-12-28"
     },
     {
       "repo": "TermuxHackz/X-osint",
@@ -494,6 +557,20 @@
       "updated": "2026-12-28"
     },
     {
+      "repo": "ASCIT31/Dark-Moon",
+      "stars": 1650,
+      "desc": "Open-source autonomous AI penetration testing: 50 specialist agents for web, API, cloud, Active Directory, Kubernetes, CI/CD and AI/LLM, with an evidence-checked attack-path graph. Runs locally with a local or cloud LLM (a Privacy Gateway masks target identifiers). Integrates with GitHub, GitLab, Je",
+      "url": "https://github.com/ASCIT31/Dark-Moon",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "respanai/respan-gateway",
+      "stars": 1628,
+      "desc": "Open-source LLM gateway in Rust. One endpoint for OpenAI, Anthropic, Gemini and every other vendor. Any SDK, any model, any tool.",
+      "url": "https://github.com/respanai/respan-gateway",
+      "updated": "2026-12-29"
+    },
+    {
       "repo": "TensorBlock/awesome-mcp-servers",
       "stars": 1545,
       "desc": "Community-curated MCP server index with project profiles, install-config previews, and a public API. Maintained by TensorBlock.",
@@ -555,6 +632,13 @@
       "desc": "PPT image-first skill for Codex/Claude Code/Opencode CLI",
       "url": "https://github.com/NyxTides/ppt-image-first",
       "updated": "2026-12-29"
+    },
+    {
+      "repo": "bricks-cloud/BricksLLM",
+      "stars": 1235,
+      "desc": "🔒 Enterprise-grade API gateway that helps you monitor and impose cost or rate limits per API key. Get fine-grained access control and monitoring per user, application, or environment. Supports OpenAI, Azure OpenAI, Anthropic, vLLM, and open-source LLMs.",
+      "url": "https://github.com/bricks-cloud/BricksLLM",
+      "updated": "2026-12-24"
     },
     {
       "repo": "gotempsh/temps",
@@ -907,6 +991,13 @@
       "updated": "2026-12-19"
     },
     {
+      "repo": "cyproxio/mcp-for-security",
+      "stars": 634,
+      "desc": "MCP for Security: A collection of Model Context Protocol servers for popular security tools like SQLMap, FFUF, NMAP, Masscan and more. Integrate security testing and penetration testing into AI workflows.",
+      "url": "https://github.com/cyproxio/mcp-for-security",
+      "updated": "2026-12-24"
+    },
+    {
       "repo": "thakur2309/PEGASUS-PRO",
       "stars": 632,
       "desc": "PEGASUS-PRO is a Python-based Android device management and security audit tool built on ADB. Manage, monitor and audit your own devices over USB or Wi-Fi from Linux, Windows, macOS or Termux, using an interactive color-coded terminal menu.",
@@ -1068,6 +1159,13 @@
       "updated": "2026-12-27"
     },
     {
+      "repo": "krivera44/portkey-ai",
+      "stars": 487,
+      "desc": "Portkey AI provides an open-source gateway for developers routing LLM requests across providers, with fallbacks and caching built in. Runs on Windows and Linux for multi-model app backends.",
+      "url": "https://github.com/krivera44/portkey-ai",
+      "updated": "2026-12-29"
+    },
+    {
       "repo": "kael-odin/awesome-academic-research-skills",
       "stars": 439,
       "desc": "面向中文用户的学术论文与科研 Agent Skill 每日排行榜 · 自动搜索、过滤并排名 GitHub 上的 Claude Code / Codex / OpenCode 科研 Skill 仓库",
@@ -1079,6 +1177,13 @@
       "stars": 438,
       "desc": "Wrap OpenCode into an OpenAI-compatible API and use models from OpenCode Zen for free unlimitedly. | 把 OpenCode 封装成 OpenAI 兼容 API，无限白嫖来自 OpenCode Zen 的模型。",
       "url": "https://github.com/TiaraBasori/OpenCode2API",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "eliasbiondo/antirion",
+      "stars": 434,
+      "desc": "🕷️ The fastest open-source AI Gateway and LLM Gateway — one binary with built-in console to route, secure, budget and observe every LLM call across OpenAI, Anthropic, Gemini, Bedrock and more.",
+      "url": "https://github.com/eliasbiondo/antirion",
       "updated": "2026-12-29"
     },
     {
@@ -1110,6 +1215,13 @@
       "updated": "2026-12-19"
     },
     {
+      "repo": "IBM/mcp",
+      "stars": 422,
+      "desc": "A collection of Model Context Protocol (MCP) servers, clients and developer tools by IBM.",
+      "url": "https://github.com/IBM/mcp",
+      "updated": "2026-12-28"
+    },
+    {
       "repo": "goul4rt/lgpd-skills",
       "stars": 415,
       "desc": "Agent Skills de conformidade LGPD (Lei 13.709/2018), resoluções ANPD e ECA Digital (Lei 15.211/2025) — instaláveis em Claude Code, Codex, Gemini CLI, Cursor e OpenCode. 1 maestro (lgpd-audit) + 18 sub-skills.",
@@ -1121,6 +1233,13 @@
       "stars": 406,
       "desc": "Freebuff/Codebuff free models as an OpenAI-compatible API — Docker-first, zero deps, bilingual web admin panel (/admin), per-account SOCKS5 egress.",
       "url": "https://github.com/pingmike2/freebuff2api-wokers",
+      "updated": "2026-12-28"
+    },
+    {
+      "repo": "github/copilot-plugins",
+      "stars": 390,
+      "desc": "The official GitHub Copilot plugins collection — MCP servers, skills, hooks, and other extensibility tools for GitHub Copilot.",
+      "url": "https://github.com/github/copilot-plugins",
       "updated": "2026-12-28"
     },
     {
@@ -1157,6 +1276,13 @@
       "desc": "📡 Legal free LLM APIs & coding agents — self-updating, probe-verified twice a week. Free tiers, no-card trials, free models.",
       "url": "https://github.com/mvalentsev/awesome-free-ai-coding",
       "updated": "2026-12-28"
+    },
+    {
+      "repo": "ArtificialAnalysis/Tokedex",
+      "stars": 352,
+      "desc": "Open-source LLM gateway and router. Use any model in Claude Code, Codex or your custom agent, routed on Artificial Analysis benchmarks. Self-hosted, with observability, budgets and failover.",
+      "url": "https://github.com/ArtificialAnalysis/Tokedex",
+      "updated": "2026-12-29"
     },
     {
       "repo": "mfoud444/ollamafreeapi",
@@ -1327,6 +1453,13 @@
       "updated": "2026-12-25"
     },
     {
+      "repo": "Power-Agent/PowerMCP",
+      "stars": 267,
+      "desc": "PowerMCP is an open-source collection of MCP servers for power system software like PowerWorld, PSSE and OpenDSS. These tools enable LLMs to directly interact with power system applications, facilitating intelligent coordination, simulation, and control in the energy domain.",
+      "url": "https://github.com/Power-Agent/PowerMCP",
+      "updated": "2026-12-28"
+    },
+    {
       "repo": "amardeeplakshkar/awesome-free-llm-apis",
       "stars": 259,
       "desc": "Best free LLM APIs: 61 permanently free providers with rate limits, OpenAI compatibility, SDKs, speed tiers and free model lists. No trial credits and no credit card required.",
@@ -1346,6 +1479,13 @@
       "desc": "🧠 The Ultimate Directory of Free AI APIs & Tools for Developers 2026 — Free LLM APIs, Image Generation, Model Hosting, Local AI. No credit card. No paywall. 700+ resources.",
       "url": "https://github.com/abbosaliboev/free-ai-bible",
       "updated": "2026-12-28"
+    },
+    {
+      "repo": "api7/aisix",
+      "stars": 258,
+      "desc": "Open-source AI gateway for LLMs & AI agents, built in Rust. One OpenAI-compatible API for OpenAI, Anthropic, Gemini, Bedrock & more — routing, guardrails, caching, rate limits, observability.",
+      "url": "https://github.com/api7/aisix",
+      "updated": "2026-12-29"
     },
     {
       "repo": "DaydayupV/claude-foreman",
@@ -1467,6 +1607,13 @@
       "updated": "2026-12-28"
     },
     {
+      "repo": "inference-gateway/inference-gateway",
+      "stars": 213,
+      "desc": "An open-source, cloud-native, high-performance gateway unifying multiple LLM providers, from local solutions like Ollama to major cloud providers such as OpenAI, Groq, Cohere, Anthropic, Cloudflare and DeepSeek.",
+      "url": "https://github.com/inference-gateway/inference-gateway",
+      "updated": "2026-12-28"
+    },
+    {
       "repo": "Cassette-Editor/oh-my-cassette",
       "stars": 211,
       "desc": "你的随身 AI 剪辑搭档 | Pocket AI co-editor for video montage — AI video editing plugin & MCP server for Claude Code, Codex, Hermes & OpenCode",
@@ -1584,6 +1731,13 @@
       "desc": "OpenCode plugin for automatic model-tier delegation (fast/medium/heavy)",
       "url": "https://github.com/marco-jardim/opencode-model-router",
       "updated": "2026-12-28"
+    },
+    {
+      "repo": "trylonai/gateway",
+      "stars": 182,
+      "desc": "The Open Source Firewall for LLMs. A self-hosted gateway to secure and control AI applications with powerful guardrails.",
+      "url": "https://github.com/trylonai/gateway",
+      "updated": "2026-12-08"
     },
     {
       "repo": "malhashemi/opencode-sessions",
@@ -1733,6 +1887,13 @@
       "updated": "2026-12-28"
     },
     {
+      "repo": "lsuen/sugt",
+      "stars": 160,
+      "desc": "SUGT - local AI gateway & skills console. Centralize LLM API keys, one OpenAI/Anthropic-compatible proxy for Claude Code, Codex & OpenCode. Homebrew & winget. Fully open source (Apache-2.0).",
+      "url": "https://github.com/lsuen/sugt",
+      "updated": "2026-12-22"
+    },
+    {
       "repo": "sunsky89757/FreeGPTapi",
       "stars": 160,
       "desc": "Free trial credits and examples for UnifyLLM — one OpenAI-compatible API for GPT, Claude, Gemini, Grok, DeepSeek, and more.",
@@ -1782,6 +1943,13 @@
       "updated": "2026-12-14"
     },
     {
+      "repo": "SeasX/SeasAGI",
+      "stars": 149,
+      "desc": "Local LLM API Intelligent Gateway — Open-source client + Server Open Core model, unified management of multiple LLM Provider channels, providing intelligent routing, session stickiness, cost optimization, full-chain observability, and team collaborative governance.",
+      "url": "https://github.com/SeasX/SeasAGI",
+      "updated": "2026-12-24"
+    },
+    {
       "repo": "badkk/awesome-crypto-mcp-servers",
       "stars": 147,
       "desc": "A collection of crypto MCP servers.",
@@ -1822,6 +1990,13 @@
       "desc": "Free, open-source Windows text-to-speech and voice cloning app based on GPT-SoVITS. Synthesize speech in character voices, train voices from your own recordings, and call them from other apps through an OpenAI-compatible API.",
       "url": "https://github.com/mirafuwa/GPT-SoVITS-Fabric",
       "updated": "2026-12-28"
+    },
+    {
+      "repo": "esinecan/skynet-agent",
+      "stars": 136,
+      "desc": "An Open Source, Claude Code Like Tool, With RAG + Graph RAG + MCP Integration, and Supports Most LLMs (Incomplete But Functional & Usable)Autonomous LLM agent: ChromaDB semantic RAG + Neo4j knowledge-graph sync + MCP tool-call gateway.",
+      "url": "https://github.com/esinecan/skynet-agent",
+      "updated": "2026-12-01"
     },
     {
       "repo": "bigdata2211it-web/opencode-free-proxy",
@@ -1887,11 +2062,32 @@
       "updated": "2026-12-16"
     },
     {
+      "repo": "AlephantAI/AIephant-AI-Agent-Gateway",
+      "stars": 120,
+      "desc": "Alephant is an open-source AI Agent Gateway for routing, tracking, and controlling LLM usage across AI agents, members, and workflows, and for publishing agent capabilities as paid endpoints with x402 and MPP payment rails.",
+      "url": "https://github.com/AlephantAI/AIephant-AI-Agent-Gateway",
+      "updated": "2026-12-09"
+    },
+    {
       "repo": "AbuZar-Ansarii/PocketStrike-AI",
       "stars": 116,
       "desc": "Turn Android Termux into an autonomous AI agent and security orchestrator. Powered by a local ReAct framework with 50 system tools and MCP support, a background task   │ scheduler, on-device ADB controls, and a unified Web UI & Telegram Bot.",
       "url": "https://github.com/AbuZar-Ansarii/PocketStrike-AI",
       "updated": "2026-12-25"
+    },
+    {
+      "repo": "aliang-one/aliangboard",
+      "stars": 116,
+      "desc": "An open-source, AI-native Kubernetes panel — full multi-cluster management via a Vue 3 + Node gateway, with a built-in Agent workbench and MCP server that lets LLMs read, write, and operate your cluster.",
+      "url": "https://github.com/aliang-one/aliangboard",
+      "updated": "2026-12-12"
+    },
+    {
+      "repo": "NellyW8/MCP4EDA",
+      "stars": 116,
+      "desc": "This is the Github Repo for the paper: MCP4EDA: LLM-Powered Model Context Protocol RTL-to-GDSII Automation with Backend Aware Synthesis Optimization. MCP server for a collection of open-source EDA tools",
+      "url": "https://github.com/NellyW8/MCP4EDA",
+      "updated": "2026-12-17"
     },
     {
       "repo": "doofzoff/SIMURG",
@@ -1915,6 +2111,13 @@
       "updated": "2026-12-28"
     },
     {
+      "repo": "microsoft/SharePoint-Embedded-Samples",
+      "stars": 110,
+      "desc": "Official samples and developer tools for building on SharePoint Embedded, the document storage API on Microsoft 365. Includes React, TypeScript, and ASP.NET Core boilerplates, an MCP server for AI coding agents, Copilot and Power Platform assets, Postman and Bruno collections, and admin scripts.",
+      "url": "https://github.com/microsoft/SharePoint-Embedded-Samples",
+      "updated": "2026-12-08"
+    },
+    {
       "repo": "wuyhong715/rikkahub-agent-pure",
       "stars": 104,
       "desc": "RikkaHub Agent · Pure — an Android AI agent that survives long runs. Independent hardening pass on the rikkahub on-device agent: usage ledger & budgets, on-demand tools, expert sub-agents, cold memory, chained workflows. Kotlin/Compose, Shizuku/Termux/MCP. QQ group 1030362371.",
@@ -1927,6 +2130,13 @@
       "desc": "A curated, DevOps-focused list of Model Context Protocol (MCP) servers—covering source control, IaC, Kubernetes, CI/CD, cloud, observability, security, and collaboration—with a bias toward maintained, production-ready integrations.",
       "url": "https://github.com/WagnerAgent/awesome-mcp-servers-devops",
       "updated": "2026-12-25"
+    },
+    {
+      "repo": "CesiumGS/cesium-ai-integrations",
+      "stars": 95,
+      "desc": "Cesium AI Integrations is a collection of reference integrations and experiments connecting the Cesium ecosystem with AI systems including Model Context Protocol (MCP) tools, retrieval pipelines, and agent skills.",
+      "url": "https://github.com/CesiumGS/cesium-ai-integrations",
+      "updated": "2026-11-20"
     },
     {
       "repo": "sylviangth/awesome-remote-mcp-servers",
@@ -1948,6 +2158,34 @@
       "desc": "A lightweight dashboard and reporting tool powered by OmniRoute - The Free AI Gateway",
       "url": "https://github.com/47thtechcorner/RayCodes_OmniRoute-Explorer",
       "updated": "2026-12-28"
+    },
+    {
+      "repo": "Reality-JH/FailoverAI",
+      "stars": 89,
+      "desc": "Open-source gateway for reliable image, video and LLM jobs. | 面向可靠图片、视频和 LLM 任务的开源网关。",
+      "url": "https://github.com/Reality-JH/FailoverAI",
+      "updated": "2026-12-08"
+    },
+    {
+      "repo": "Tuskira/ai-agent-gateway",
+      "stars": 84,
+      "desc": "AI Agent Gateway - an open-source gateway that secures, governs and observes AI agents' MCP tool calls and LLM traffic",
+      "url": "https://github.com/Tuskira/ai-agent-gateway",
+      "updated": "2026-12-02"
+    },
+    {
+      "repo": "NeuralTrust/TrustGate",
+      "stars": 81,
+      "desc": "Open-source AI gateway for LLM and agent traffic — multi-provider routing, guardrails, semantic caching and MCP support. Written in Go.",
+      "url": "https://github.com/NeuralTrust/TrustGate",
+      "updated": "2026-12-23"
+    },
+    {
+      "repo": "ax128/AegisGate",
+      "stars": 77,
+      "desc": "Open-source security gateway for LLM APIs — prompt injection detection, PII redaction, dangerous response   sanitization, and audit logging. OpenAI/Claude compatible, MCP & Agent SKILL support. Drop-in proxy for AI coding   agents (Cursor, Claude Code, Codex).",
+      "url": "https://github.com/ax128/AegisGate",
+      "updated": "2026-12-15"
     },
     {
       "repo": "Resolutefemi/devtools-cli",
@@ -1992,6 +2230,13 @@
       "updated": "2026-12-14"
     },
     {
+      "repo": "varium-ai/bosapi",
+      "stars": 65,
+      "desc": "Open-source, self-hosted AI security gateway in Go. Manage Claude Code, Codex & LLM APIs with team keys, OAuth subscriptions, rolling quotas & secret redaction.",
+      "url": "https://github.com/varium-ai/bosapi",
+      "updated": "2026-12-23"
+    },
+    {
       "repo": "levilyf/droidclaw",
       "stars": 64,
       "desc": "AI agent for Android. Runs in Termux. Controls your phone via natural language.",
@@ -2004,6 +2249,20 @@
       "desc": "A curated list of excellent Model Context Protocol (MCP) servers.",
       "url": "https://github.com/mctrinh/awesome-mcp-servers",
       "updated": "2026-12-22"
+    },
+    {
+      "repo": "api7/aisix-archived",
+      "stars": 60,
+      "desc": "An open source, Native AI Gateway and LLM proxy built in Rust",
+      "url": "https://github.com/api7/aisix-archived",
+      "updated": "2026-12-21"
+    },
+    {
+      "repo": "ai-gateways/awesome-ai-gateways",
+      "stars": 57,
+      "desc": "Awesome AI gateways: open source and commercial LLM gateways, MCP gateways, agent (A2A) gateways, model routers, specs, and guides.",
+      "url": "https://github.com/ai-gateways/awesome-ai-gateways",
+      "updated": "2026-12-19"
     },
     {
       "repo": "chr243/Verdroid",
@@ -2041,11 +2300,39 @@
       "updated": "2026-12-13"
     },
     {
+      "repo": "cporter202/ai-agent-data-apis",
+      "stars": 53,
+      "desc": "A mega collection of 2,070 AI agent data APIs: MCP servers, LLM tools, RAG pipelines, live web data, vision & voice. Give your AI agent live web data.",
+      "url": "https://github.com/cporter202/ai-agent-data-apis",
+      "updated": "2026-12-28"
+    },
+    {
       "repo": "apvcode/Termux-Dev",
       "stars": 51,
       "desc": "Ultra-fast terminal AI coding agent & vibe-coding assistant built for Android (Termux), Windows, macOS & Linux. Features dual Plan/Agent modes, multimodal vision, live web server, diagnostics & rollback.",
       "url": "https://github.com/apvcode/Termux-Dev",
       "updated": "2026-12-28"
+    },
+    {
+      "repo": "d-kimuson/modular-mcp",
+      "stars": 51,
+      "desc": "A Model Context Protocol (MCP) proxy server that enables efficient management of large tool collections across multiple MCP servers by grouping them and loading tool schemas on-demand.",
+      "url": "https://github.com/d-kimuson/modular-mcp",
+      "updated": "2026-06-27"
+    },
+    {
+      "repo": "duo121/termhub",
+      "stars": 51,
+      "desc": "TermHub: Open-source native terminal control gateway for AI Agents. Let LLMs/AI Agents fully control & automate iTerm2 / Windows Terminal: manage tabs, panes, sessions, send commands, capture output programmatically.",
+      "url": "https://github.com/duo121/termhub",
+      "updated": "2026-11-09"
+    },
+    {
+      "repo": "clawpai/mi-paiai",
+      "stars": 48,
+      "desc": "Open-source multi-speaker AI gateway for Xiaomi XiaoAI speakers (any OpenAI-compatible LLM, Web UI, voice model switching, multi-arch Docker) | 开源小爱音箱多设备大模型网关",
+      "url": "https://github.com/clawpai/mi-paiai",
+      "updated": "2026-12-29"
     },
     {
       "repo": "Outer-Void/termux-background",
@@ -2055,6 +2342,20 @@
       "updated": "2026-12-21"
     },
     {
+      "repo": "f1tz/mcp-for-security-python",
+      "stars": 43,
+      "desc": "一个为主流渗透测试工具打造的MCP服务器集合。 | A collection of Model Context Protocol servers for popular security tools like SQLMap, FFUF, NMAP, Masscan and more. Integrate security testing and penetration testing into AI workflows.",
+      "url": "https://github.com/f1tz/mcp-for-security-python",
+      "updated": "2026-12-01"
+    },
+    {
+      "repo": "HIDORAKAI002/ai-workspace-archive",
+      "stars": 42,
+      "desc": "A massive, self-updating local archive of AI tools — 11,000+ agent skills, 240+ MCP servers, 2,200+ IDE rules (Cursor/Cline), and 30+ system prompt collections. One repo to rule them all.",
+      "url": "https://github.com/HIDORAKAI002/ai-workspace-archive",
+      "updated": "2026-12-07"
+    },
+    {
       "repo": "md-riaz/omniroute-agent-extension",
       "stars": 40,
       "desc": "OmniRoute extension for Pi Coding Agent, OMP, and Prime Agent with model sync and OpenAI-compatible routing.",
@@ -2062,10 +2363,31 @@
       "updated": "2026-12-28"
     },
     {
+      "repo": "toolprint/awesome-mcp-personas",
+      "stars": 39,
+      "desc": "A curated collection of persona-based mcp server & tool groupings.",
+      "url": "https://github.com/toolprint/awesome-mcp-personas",
+      "updated": "2026-08-20"
+    },
+    {
       "repo": "Thanksgiver233/dsh-mobile",
       "stars": 37,
       "desc": "DeepSeek Harness Mobile 是 DeepSeek Harness 的 Android 原生应用，将原本仅支持 PC 浏览器的 AI Agent 框架完整迁移至移动端。采用 Kotlin + Jetpack Compose 开发，内置 Node.js ARM64 二进制和 dsh CLI，实现零依赖安装——下载 APK 即可运行，无需 Root、Termux 或额外环境配置。应用覆盖网页端全部核心功能：多会话管理、流式对话、插件市场、模型设置等，并针对竖屏触控体验深度优化。技术上采用 MVVM 架构、Dagger Hilt 依赖注入、Room 本地数据库，后台 Foregro",
       "url": "https://github.com/Thanksgiver233/dsh-mobile",
+      "updated": "2026-12-28"
+    },
+    {
+      "repo": "ashfordeOU/grasp",
+      "stars": 35,
+      "desc": "GRASP — Code architecture visualizer + 150-tool MCP server. Dependency graphs, security scanning, multimodal knowledge graph, ORM tracking, git change impact, graph schema v3. Works with GitHub, GitLab & local dirs. 35 languages. Zero data collection.",
+      "url": "https://github.com/ashfordeOU/grasp",
+      "updated": "2026-12-11"
+    },
+    {
+      "repo": "danielrosehill/Awesome-AI-Evaluations-Tools",
+      "stars": 34,
+      "desc": "Collection of frameworks and tools for AI evalations, including tool-use, agentic AI, MCP, and multimodal",
+      "url": "https://github.com/danielrosehill/Awesome-AI-Evaluations-Tools",
       "updated": "2026-12-28"
     },
     {
@@ -2111,6 +2433,13 @@
       "updated": "2026-12-19"
     },
     {
+      "repo": "arjunprabhulal/adk-advanced",
+      "stars": 28,
+      "desc": "A comprehensive collection of Google ADK implementations: Function Tools, MCP, Vertex AI Agent Engine, RAG Engine, and Agent Starter Pack templates for Cloud Run and GKE.",
+      "url": "https://github.com/arjunprabhulal/adk-advanced",
+      "updated": "2026-08-27"
+    },
+    {
       "repo": "hireblackout/awesome-mcp-servers",
       "stars": 28,
       "desc": "Comprehensive curated list of top MCP (Model Context Protocol) servers for AI development. Includes rankings from GitHub downloads, Reddit consensus, and real developer usage patterns.",
@@ -2146,6 +2475,13 @@
       "updated": "2026-12-29"
     },
     {
+      "repo": "audiobridge-ai/mcp-servers",
+      "stars": 26,
+      "desc": "A collection of MCP servers for connecting real-world tools and data to LLMs.",
+      "url": "https://github.com/audiobridge-ai/mcp-servers",
+      "updated": "2026-12-11"
+    },
+    {
       "repo": "converssionc-arch/312",
       "stars": 26,
       "desc": "https://github.com/diegosouzapw/OmniRoute.git",
@@ -2167,11 +2503,32 @@
       "updated": "2026-12-14"
     },
     {
+      "repo": "pascalwhoop/medical-mcps",
+      "stars": 25,
+      "desc": "A collection of MCP tools for AI agents to interact with major biomedical databases",
+      "url": "https://github.com/pascalwhoop/medical-mcps",
+      "updated": "2026-11-11"
+    },
+    {
+      "repo": "philipp-eisen/modal-mcp-toolbox",
+      "stars": 25,
+      "desc": "A collection of tools for your LLMs that run on Modal",
+      "url": "https://github.com/philipp-eisen/modal-mcp-toolbox",
+      "updated": "2026-07-17"
+    },
+    {
       "repo": "serpvault/awesome-mcp-servers",
       "stars": 25,
       "desc": "Awesome MCP Servers for ... everything",
       "url": "https://github.com/serpvault/awesome-mcp-servers",
       "updated": "2026-12-24"
+    },
+    {
+      "repo": "Kilo-Org/kilo-dev-mcp-server",
+      "stars": 24,
+      "desc": "A collection of MCP tools used to speed up local development for Kilo Code",
+      "url": "https://github.com/Kilo-Org/kilo-dev-mcp-server",
+      "updated": "2026-09-18"
     },
     {
       "repo": "htekdev/phone-mcp-server",
@@ -2188,11 +2545,32 @@
       "updated": "2026-12-23"
     },
     {
+      "repo": "aehrc/mcp-fhir-tools",
+      "stars": 21,
+      "desc": "A collection of tools for working with FHIR data, designed to be used with Large Language Models via the Model Context Protocol.",
+      "url": "https://github.com/aehrc/mcp-fhir-tools",
+      "updated": "2026-10-16"
+    },
+    {
       "repo": "Resolutefemi/Renance-devtools-web",
       "stars": 21,
       "desc": "A production-ready CLI utility with 100+ tools for zipping, video/audio editing, network scanning, Git automation, and Android/Termux control.",
       "url": "https://github.com/Resolutefemi/Renance-devtools-web",
       "updated": "2026-12-24"
+    },
+    {
+      "repo": "vakharwalad23/google-mcp",
+      "stars": 21,
+      "desc": "Collection of Google-native tools (e.g., Gmail, Calendar) for the MCP",
+      "url": "https://github.com/vakharwalad23/google-mcp",
+      "updated": "2026-08-07"
+    },
+    {
+      "repo": "fryjustinc/ssh-mcp-sessions",
+      "stars": 20,
+      "desc": "An MCP tool to manage persistent ssh connections to a collection of hosts enabling remote development, deployment, and information gathering.",
+      "url": "https://github.com/fryjustinc/ssh-mcp-sessions",
+      "updated": "2026-12-05"
     },
     {
       "repo": "krshforever/bwb-browser",
@@ -2216,6 +2594,13 @@
       "updated": "2026-12-23"
     },
     {
+      "repo": "ydmitry/mcp-tools-cookbook",
+      "stars": 20,
+      "desc": "A comprehensive collection of Model Context Protocol (MCP) tool patterns and recipes. This cookbook demonstrates various MCP design patterns that you can use as building blocks for your own AI-powered applications.",
+      "url": "https://github.com/ydmitry/mcp-tools-cookbook",
+      "updated": "2026-09-28"
+    },
+    {
       "repo": "catamsp/hermes-proot-termux",
       "stars": 19,
       "desc": "Hermes ai agent in proot-distro ubuntu",
@@ -2230,11 +2615,25 @@
       "updated": "2026-12-27"
     },
     {
+      "repo": "rudycazabon/OpenUSD-AI",
+      "stars": 19,
+      "desc": "A collection of USD tools that use a number of AI interfaces MCP and Agent2Agent.",
+      "url": "https://github.com/rudycazabon/OpenUSD-AI",
+      "updated": "2026-06-24"
+    },
+    {
       "repo": "VipinMI2024/awesome-mcp-servers",
       "stars": 19,
       "desc": "A curated list of MCP servers for sales automation, LinkedIn outreach, lead generation, and B2B growth",
       "url": "https://github.com/VipinMI2024/awesome-mcp-servers",
       "updated": "2026-12-27"
+    },
+    {
+      "repo": "azam123/awesome-ai-engineer",
+      "stars": 18,
+      "desc": "A curated collection of free resources, roadmaps, books, courses, YouTube channels, projects, research papers, and tools to become an AI Engineer—from Python and Machine Learning to Generative AI, RAG, AI Agents, MCP, LangChain, LangGraph, and MLOps.",
+      "url": "https://github.com/azam123/awesome-ai-engineer",
+      "updated": "2026-10-12"
     },
     {
       "repo": "zoispag/omniroute-tray",
@@ -2251,6 +2650,13 @@
       "updated": "2026-12-22"
     },
     {
+      "repo": "Nam0101/android-mcp-toolkit",
+      "stars": 17,
+      "desc": "A growing collection of MCP tools for Android Development. Currently features a deterministic Figma-SVG-to-Android-XML converter, with plans for Gradle analysis, Resource management, and ADB integration tools.",
+      "url": "https://github.com/Nam0101/android-mcp-toolkit",
+      "updated": "2026-12-06"
+    },
+    {
       "repo": "xlisp/termux-mcp-server",
       "stars": 17,
       "desc": "termux mcp server",
@@ -2263,6 +2669,13 @@
       "desc": "This awesome list is automatically generated and regularly updated to ensure you have access to the latest and most comprehensive collection of MCP servers available.",
       "url": "https://github.com/bgizdov/awesome-mcp-servers",
       "updated": "2026-12-23"
+    },
+    {
+      "repo": "huhu415/macPilotCli",
+      "stars": 16,
+      "desc": "MacPilot CLI is a mcp server, It provides a collection of system tools that allow AI assistants to perform various operations on macOS systems.",
+      "url": "https://github.com/huhu415/macPilotCli",
+      "updated": "2026-05-05"
     },
     {
       "repo": "kantrveysel/Termux-VSBridge",
@@ -2284,6 +2697,13 @@
       "desc": "A curated list of publicly accessible Model Context Protocol (MCP) servers that anyone can connect to and explore.",
       "url": "https://github.com/bhavyshekhaliya/awesome-public-mcp-servers",
       "updated": "2026-12-08"
+    },
+    {
+      "repo": "jenasuraj/Ai_agents",
+      "stars": 15,
+      "desc": "This is a repository of collection of many agents build on top of Langchain , Langgraph, MCP and so many amazing tools",
+      "url": "https://github.com/jenasuraj/Ai_agents",
+      "updated": "2026-08-29"
     },
     {
       "repo": "RafaelBatistaDev/Claude_Code-free-ominiroute",
