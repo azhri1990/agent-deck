@@ -1,7 +1,7 @@
 {
   "generated": "20261229",
-  "query": "termux-mcp opencode-plugin omniroute termux-ai mcp-android free-llm-api opencode-skills awesome-mcp termux-tools free-openai-api ai-coding-agent-termux claude-code-mcp termux-automation awesome-ai-free opencode-agent-skills llm-gateway mcp-tools-collection termux-pkg-ai mcp-free ollama-termux ai-assistant-android local-llm-android agent-termux ecosystem mine",
-  "count": 696,
+  "query": "termux-mcp opencode-plugin omniroute termux-ai mcp-android free-llm-api opencode-skills awesome-mcp termux-tools free-openai-api ai-coding-agent-termux claude-code-mcp termux-automation awesome-ai-free opencode-agent-skills llm-gateway mcp-tools-collection termux-pkg-ai mcp-free ollama-termux ai-assistant-android local-llm-android agent-termux android-mcp-server ecosystem mine",
+  "count": 751,
   "items": [
     {
       "repo": "affaan-m/ECC",
@@ -1509,6 +1509,13 @@
       "updated": "2026-12-28"
     },
     {
+      "repo": "pitube08642/aircrack-ng-for-termux",
+      "stars": 393,
+      "desc": "",
+      "url": "https://github.com/pitube08642/aircrack-ng-for-termux",
+      "updated": "2026-12-18"
+    },
+    {
       "repo": "github/copilot-plugins",
       "stars": 390,
       "desc": "The official GitHub Copilot plugins collection — MCP servers, skills, hooks, and other extensibility tools for GitHub Copilot.",
@@ -1864,6 +1871,13 @@
       "desc": "Android and iOS devices, side by side on your Mac. Mirror, control, Split View, and built-in MCP server for AI agents. Free and open source.",
       "url": "https://github.com/gitemre/device-hub-pro",
       "updated": "2026-12-29"
+    },
+    {
+      "repo": "Anon4You/Termux-Ai",
+      "stars": 221,
+      "desc": "Interactive AI tool for Termux with 20+ chat providers, OpenAI-compatible endpoints, tool calling and image generation.",
+      "url": "https://github.com/Anon4You/Termux-Ai",
+      "updated": "2026-12-26"
     },
     {
       "repo": "1013503897/jadx-headless-mcp",
@@ -2510,6 +2524,13 @@
       "updated": "2026-12-23"
     },
     {
+      "repo": "martingeidobler/android-mcp-server",
+      "stars": 78,
+      "desc": "MCP server for controlling Android emulators via ADB — screenshots, UI interaction, logcat, and bug documentation for Claude Code",
+      "url": "https://github.com/martingeidobler/android-mcp-server",
+      "updated": "2026-12-15"
+    },
+    {
       "repo": "ax128/AegisGate",
       "stars": 77,
       "desc": "Open-source security gateway for LLM APIs — prompt injection detection, PII redaction, dangerous response   sanitization, and audit logging. OpenAI/Claude compatible, MCP & Agent SKILL support. Drop-in proxy for AI coding   agents (Cursor, Claude Code, Codex).",
@@ -2529,6 +2550,13 @@
       "desc": "MCP RE v7.0 — Android逆向工程一体化MCP服务器 | 73个工具 | stackplz eBPF + paradise内存 + radare2静态分析 | ARM64 Root",
       "url": "https://github.com/PhoenixHairpin/mcp-termux",
       "updated": "2026-12-25"
+    },
+    {
+      "repo": "thejaustin/termux-ai-app",
+      "stars": 73,
+      "desc": "Termux AI Terminal App with Claude Code integration - Android app with AI-powered terminal features",
+      "url": "https://github.com/thejaustin/termux-ai-app",
+      "updated": "2026-12-26"
     },
     {
       "repo": "AbirHasan2005/Deskify",
@@ -2599,6 +2627,13 @@
       "desc": "AI agent for Android. Runs in Termux. Controls your phone via natural language.",
       "url": "https://github.com/levilyf/droidclaw",
       "updated": "2026-12-25"
+    },
+    {
+      "repo": "nim444/mcp-android-server-python",
+      "stars": 62,
+      "desc": "MCP Android agent - This project provides an *MCP (Model Context Protocol)* server for automating Android devices using uiautomator2. It's designed to be easily plugged into AI agents like GitHub Copilot Chat, Claude, or Open Interpreter to control Android devices through natural language.",
+      "url": "https://github.com/nim444/mcp-android-server-python",
+      "updated": "2026-12-24"
     },
     {
       "repo": "mctrinh/awesome-mcp-servers",
@@ -2783,6 +2818,13 @@
       "updated": "2026-08-20"
     },
     {
+      "repo": "landicefu/android-adb-mcp-server",
+      "stars": 38,
+      "desc": "",
+      "url": "https://github.com/landicefu/android-adb-mcp-server",
+      "updated": "2026-10-22"
+    },
+    {
       "repo": "Anon4You/AndroMate",
       "stars": 37,
       "desc": "A voice-controlled AI assistant for Termux on Android, with support for Ollama, OpenAI, OpenRouter and OpenGateway.",
@@ -2923,11 +2965,25 @@
       "updated": "2026-12-19"
     },
     {
+      "repo": "github-hewei/mcp-android-adb-server",
+      "stars": 27,
+      "desc": "通过AI大模型操作安卓设备",
+      "url": "https://github.com/github-hewei/mcp-android-adb-server",
+      "updated": "2026-11-03"
+    },
+    {
       "repo": "niyazmft/droid-ai-toolkit",
       "stars": 27,
       "desc": "High-performance toolkit for running AI tools (OpenClaw, Pi Agent, n8n, Ollama, Hermes) natively on Android via Termux.",
       "url": "https://github.com/niyazmft/droid-ai-toolkit",
       "updated": "2026-12-10"
+    },
+    {
+      "repo": "TechnicalB9T/Termux-AI",
+      "stars": 27,
+      "desc": "",
+      "url": "https://github.com/TechnicalB9T/Termux-AI",
+      "updated": "2026-08-13"
     },
     {
       "repo": "zimiaonei/lynkco-shizuku-auto",
@@ -3070,6 +3126,13 @@
       "updated": "2026-10-16"
     },
     {
+      "repo": "muxi1998/android-studio-mcp-server",
+      "stars": 21,
+      "desc": "",
+      "url": "https://github.com/muxi1998/android-studio-mcp-server",
+      "updated": "2026-08-22"
+    },
+    {
       "repo": "PrinceBad/Local-LLM-AI",
       "stars": 21,
       "desc": "A premium, high-performance offline Android application for running Large Language Models (LLMs) entirely on-device, powered by Google AI Edge LiteRT and Jetpack Compose.",
@@ -3145,6 +3208,13 @@
       "desc": "A collection of USD tools that use a number of AI interfaces MCP and Agent2Agent.",
       "url": "https://github.com/rudycazabon/OpenUSD-AI",
       "updated": "2026-06-24"
+    },
+    {
+      "repo": "us-all/android-mcp-server",
+      "stars": 19,
+      "desc": "Android MCP server — 75 tools for ADB-based device management, UI automation, logcat, emulator control. Read-only by default.",
+      "url": "https://github.com/us-all/android-mcp-server",
+      "updated": "2026-12-25"
     },
     {
       "repo": "VipinMI2024/awesome-mcp-servers",
@@ -3224,6 +3294,13 @@
       "updated": "2026-05-05"
     },
     {
+      "repo": "jiantao88/android-mcp-server",
+      "stars": 16,
+      "desc": "Android MCP Server implementation",
+      "url": "https://github.com/jiantao88/android-mcp-server",
+      "updated": "2026-10-22"
+    },
+    {
       "repo": "kantrveysel/Termux-VSBridge",
       "stars": 16,
       "desc": "Run Python, C++, Java, and Rust files on your Android device via Termux, directly from VS Code. Remote execution made easy with SSH and automation.",
@@ -3287,6 +3364,13 @@
       "updated": "2026-12-25"
     },
     {
+      "repo": "Androidnetwork108/Ai-in-termux-SMALL-VERSION-",
+      "stars": 14,
+      "desc": "`💻 Termux x AI = Cyber God Mode ☠️`   **Baap-Level AI Assistant** for Termux - *Powered by Mistral-8x7B & @Hindu_papa*    **FEATURES:**   ✅ `Rich UI` w/ Markdown & Panels | 🕵️♂️ `Auto-Log Deletion` (3 days)   🔥 `/help`, `/exit`, `/clear` Commands | 📂 `Chat History` Saved Daily   🔐 OpenRouter API Int",
+      "url": "https://github.com/Androidnetwork108/Ai-in-termux-SMALL-VERSION-",
+      "updated": "2026-11-30"
+    },
+    {
       "repo": "Honkonx/termux-ai-stack",
       "stars": 14,
       "desc": "Scripts bash para convertir tu Android en servidor de desarrollo. n8n · Claude Code · Ollama · EAS CLI. Sin root. Termux ARM64.",
@@ -3322,11 +3406,25 @@
       "updated": "2026-12-28"
     },
     {
+      "repo": "AndroidIDE-CN/AIDE-Termux",
+      "stars": 13,
+      "desc": "AIDE+的专属Termux终端模拟器",
+      "url": "https://github.com/AndroidIDE-CN/AIDE-Termux",
+      "updated": "2026-09-30"
+    },
+    {
       "repo": "Anon4You/Laudacode",
       "stars": 13,
       "desc": "Tiny, fast AI coding agent built for Termux on Android — a single ~7 MB Rust binary, no Node.js and no OpenSSL. Also runs on Linux and macOS.",
       "url": "https://github.com/Anon4You/Laudacode",
       "updated": "2026-12-26"
+    },
+    {
+      "repo": "DioNanos/termux-ai",
+      "stars": 13,
+      "desc": "Optimized Termux version for AI CLI workflows on Android.",
+      "url": "https://github.com/DioNanos/termux-ai",
+      "updated": "2026-12-18"
     },
     {
       "repo": "iamrahul-git/Termux-Script-Implementation-Guide",
@@ -3385,6 +3483,13 @@
       "updated": "2026-12-01"
     },
     {
+      "repo": "AmazingZach/termux-Ai-Assistant-",
+      "stars": 11,
+      "desc": "",
+      "url": "https://github.com/AmazingZach/termux-Ai-Assistant-",
+      "updated": "2026-07-25"
+    },
+    {
       "repo": "Devanshupardeshi/DeVA",
       "stars": 11,
       "desc": "AI voice assistant that actually controls your Android phone - Open Source",
@@ -3418,6 +3523,20 @@
       "desc": "OpenAI-compatible LLM gateway in a single Go binary. Automatic circuit-breaker failover, local L1/L2 semantic caching, and live model comparison.",
       "url": "https://github.com/nikhilsaxena04/OmniRoute-Multi-Provider-LLM-Gateway",
       "updated": "2026-12-14"
+    },
+    {
+      "repo": "notsopreety/AI-Termux",
+      "stars": 11,
+      "desc": "Introducing Meta Llama-2-70b, Powerful AI Chatbot Made For Termux Users.",
+      "url": "https://github.com/notsopreety/AI-Termux",
+      "updated": "2026-03-27"
+    },
+    {
+      "repo": "The-DresOS-Foundation/DresTermuxAI",
+      "stars": 11,
+      "desc": "Just an AI assistant for termux users with coding assistant abilities",
+      "url": "https://github.com/The-DresOS-Foundation/DresTermuxAI",
+      "updated": "2026-10-16"
     },
     {
       "repo": "Vishnu-tppr/Fleece-Radar",
@@ -3476,6 +3595,13 @@
       "updated": "2026-12-22"
     },
     {
+      "repo": "alguojian/android-mcp-server",
+      "stars": 9,
+      "desc": "一个基于 MCP Kotlin SDK 的 Android 服务器应用，使用 SSE (Server-Sent Events) 传输协议。",
+      "url": "https://github.com/alguojian/android-mcp-server",
+      "updated": "2026-10-22"
+    },
+    {
       "repo": "bilalsyr/awesome-free-ai-tools",
       "stars": 9,
       "desc": "A curated list of awesome free AI tools",
@@ -3530,6 +3656,13 @@
       "desc": "Open-source Claude Code / Cowork-style desktop coding agent with OmniRoute baked in — free AI models, zero setup.",
       "url": "https://github.com/VedSoni-dev/omniwork",
       "updated": "2026-11-13"
+    },
+    {
+      "repo": "venom-24/aircrack-ng_termux",
+      "stars": 9,
+      "desc": "Aircrack-ng",
+      "url": "https://github.com/venom-24/aircrack-ng_termux",
+      "updated": "2026-12-06"
     },
     {
       "repo": "Alex72-py/termux-elite",
@@ -3595,11 +3728,32 @@
       "updated": "2026-12-17"
     },
     {
+      "repo": "ShellCrafter/aircrack-termux",
+      "stars": 8,
+      "desc": "",
+      "url": "https://github.com/ShellCrafter/aircrack-termux",
+      "updated": "2026-12-18"
+    },
+    {
       "repo": "takafu/webdroid",
       "stars": 8,
       "desc": "Termux-controllable Android browser automation app with HTTP API for desktop mode browsing and JavaScript execution",
       "url": "https://github.com/takafu/webdroid",
       "updated": "2026-12-07"
+    },
+    {
+      "repo": "vichhka-git/android-reverse-engineering-mcp-server",
+      "stars": 8,
+      "desc": "",
+      "url": "https://github.com/vichhka-git/android-reverse-engineering-mcp-server",
+      "updated": "2026-10-15"
+    },
+    {
+      "repo": "zerotap-app/android-mcp-server",
+      "stars": 8,
+      "desc": "Turn your Android phone into an MCP server. No ADB needed. Control your device from OpenClaw, Claude Desktop, Claude Code, Cursor and other AI agents.",
+      "url": "https://github.com/zerotap-app/android-mcp-server",
+      "updated": "2026-11-24"
     },
     {
       "repo": "101xAnshu/OmniRoute",
@@ -3651,6 +3805,13 @@
       "updated": "2026-12-08"
     },
     {
+      "repo": "faizzyhon/AI-ChatBot-Termux",
+      "stars": 7,
+      "desc": "This code provides an implementation of a chatbot that uses the OpenAI API to generate responses to user inputs. The code is written in Python and uses the `openai` library to interact with the API.",
+      "url": "https://github.com/faizzyhon/AI-ChatBot-Termux",
+      "updated": "2026-09-07"
+    },
+    {
       "repo": "galyarderlabs/galyarder-route",
       "stars": 7,
       "desc": "Self-hosted routing layer for model and agent traffic. Derived from OmniRoute.",
@@ -3700,6 +3861,13 @@
       "updated": "2026-12-14"
     },
     {
+      "repo": "pcgoodboy/termux-ai",
+      "stars": 7,
+      "desc": "一个基于termux的ai逆向分析环境",
+      "url": "https://github.com/pcgoodboy/termux-ai",
+      "updated": "2026-10-24"
+    },
+    {
       "repo": "rompelhd/TermInA",
       "stars": 7,
       "desc": "Automated tool for installing and running Ollama on Linux and Termux, with support for both local and remote usage. It includes a Python script that acts as a wrapper to send prompts to models (such as Phi-3) through the Ollama API with real-time streaming output. The tool is specifically designed f",
@@ -3721,6 +3889,13 @@
       "updated": "2026-12-25"
     },
     {
+      "repo": "skoll43/aider-chat-termux-wheels",
+      "stars": 7,
+      "desc": "Pre-built Python wheels for aider-chat 0.86.3.dev53 (git main) on Termux (Android aarch64, Python 3.14)",
+      "url": "https://github.com/skoll43/aider-chat-termux-wheels",
+      "updated": "2026-12-18"
+    },
+    {
       "repo": "x0root/claude_droid",
       "stars": 7,
       "desc": "Control your Android phone from Claude via MCP, running on Termux",
@@ -3740,6 +3915,13 @@
       "desc": "",
       "url": "https://github.com/yuxinjiang218-creator/termux-mcp",
       "updated": "2026-08-17"
+    },
+    {
+      "repo": "adembenarfa175-code/termux-ai-coder-gui",
+      "stars": 6,
+      "desc": "A Raylib-based GUI development tool for Termux, powered by AI for code generation and cross-compilation assistance",
+      "url": "https://github.com/adembenarfa175-code/termux-ai-coder-gui",
+      "updated": "2026-06-23"
     },
     {
       "repo": "anuragdevon/virtual-car-automation",
@@ -3798,6 +3980,13 @@
       "updated": "2025-08-30"
     },
     {
+      "repo": "jduartedj/android-mcp-server",
+      "stars": 6,
+      "desc": "MCP server for Android device control via ADB - supports screenshot, touch, and swipe actions",
+      "url": "https://github.com/jduartedj/android-mcp-server",
+      "updated": "2026-06-26"
+    },
+    {
       "repo": "Kaiser0733/rivet",
       "stars": 6,
       "desc": "Rivet — Android-native AI coding agent. Code with AI on your phone or tablet: read, edit, and run projects. No laptop, no Termux needed. Bring your own model — OpenAI, Anthropic, Gemini, OpenRouter.",
@@ -3810,6 +3999,13 @@
       "desc": "WhatsApp AI Agent for Termux/Android — Baileys + BullMQ (DurableTask) + Mastra + Ollama/Groq. Trigger.dev-like durability without Docker.",
       "url": "https://github.com/Luillycarp/whatsapp-agent-termux",
       "updated": "2026-11-11"
+    },
+    {
+      "repo": "mashunterbd/aircrack-ng-install-termux",
+      "stars": 6,
+      "desc": "",
+      "url": "https://github.com/mashunterbd/aircrack-ng-install-termux",
+      "updated": "2026-11-19"
     },
     {
       "repo": "parkjangwon/dream-code",
@@ -3854,6 +4050,13 @@
       "updated": "2026-10-13"
     },
     {
+      "repo": "victor20010/AIDE-Termux",
+      "stars": 6,
+      "desc": "AIDE+的专属Termux终端模拟器",
+      "url": "https://github.com/victor20010/AIDE-Termux",
+      "updated": "2026-07-13"
+    },
+    {
       "repo": "xyluxx/token-saving-blueprints",
       "stars": 6,
       "desc": "Conservative and Aggressive blueprints for reducing wasted AI usage, with native/API routes, optional delegation and source-gated OmniRoute guidance.",
@@ -3887,6 +4090,13 @@
       "desc": "⚡ The Real-Life Iron Man J.A.R.V.I.S. — Voice-Cloned Autonomous AI Butler with OmniVoice (Sub-500ms), OmniRoute Multi-Model Intelligence, OpenClaw Agent, REA Reverse Engineering, and Real-World OS Control.",
       "url": "https://github.com/fsferdows/Jarvis",
       "updated": "2026-12-13"
+    },
+    {
+      "repo": "jaskran0417/ai-termux-wadb-toolkit",
+      "stars": 5,
+      "desc": "Android/Termux toolkit for cloud AI workflows on a phone: authorised files and commands through separate Desktop Commander; Wireless ADB, WADB Bridge, Local Termux Shell and recovery. No PC needed.",
+      "url": "https://github.com/jaskran0417/ai-termux-wadb-toolkit",
+      "updated": "2026-12-20"
     },
     {
       "repo": "leandrogigi1210-ai/OmniRoute",
@@ -3966,6 +4176,13 @@
       "updated": "2026-12-17"
     },
     {
+      "repo": "SunJangYo12/ai-termux",
+      "stars": 5,
+      "desc": "Jarvis termux",
+      "url": "https://github.com/SunJangYo12/ai-termux",
+      "updated": "2026-09-07"
+    },
+    {
       "repo": "Yhoanes/hermes-android",
       "stars": 5,
       "desc": "Standalone Nous Research Hermes Agent (v0.23.6) autonomous AI agent, Gateway & native ARM64 Android APK — zero PRoot, zero Termux, isolated glibc 2.44 + CPython 3.14.9, Android Keystore vault, live ARM64 MCP Hub, native Android voice & OTA updates.",
@@ -3985,6 +4202,13 @@
       "desc": "Standalone MiniMax Code Desktop (v3.1.23) agentic IDE & native ARM64 Android APK (zero PRoot, zero Termux, native Rust Zstd bootstrap, Electron/Mavis runtime, interactive PTY, 17 ARM64 MCP Plugins & OTA)",
       "url": "https://github.com/Yhoanes/minimax-android",
       "updated": "2026-12-21"
+    },
+    {
+      "repo": "9r4n4y/how-to-use-whisper-AI-in-Android-with-termux-for-subtitles-and-transcriptions.",
+      "stars": 4,
+      "desc": "Run OpenAI Whisper completely offline on Android using Termux. Put your audio/video file and a Whisper model in one folder, run a single command, and get automatic transcription or English-translated SRT/TXT subtitles — no internet, no API, no limits.",
+      "url": "https://github.com/9r4n4y/how-to-use-whisper-AI-in-Android-with-termux-for-subtitles-and-transcriptions.",
+      "updated": "2026-08-01"
     },
     {
       "repo": "AARENKAY/ffmpeg-termux-tools",
@@ -4020,6 +4244,13 @@
       "desc": "Run 18 AI coding-harness CLIs natively on Android Termux — no proot. One-command installers, device-verified.",
       "url": "https://github.com/anoscranel/Android-Native-Termux-Agents",
       "updated": "2026-12-23"
+    },
+    {
+      "repo": "attajak/termux-ai",
+      "stars": 4,
+      "desc": "A lightweight CLI tool for AI integration in your terminal. Souce code: https://github.com/estiaksoyeb/termai.git",
+      "url": "https://github.com/attajak/termux-ai",
+      "updated": "2026-10-09"
     },
     {
       "repo": "cafeagrocostos-dev/npm-install--g-omniroute-omniroute",
@@ -4104,6 +4335,13 @@
       "desc": "The ultimate autonomous AI agent framework for Termux, powered by Google Gemini. Features a high-autonomy reasoning loop and dynamic tool loading.",
       "url": "https://github.com/pentrestion/redmythos-claw",
       "updated": "2026-10-21"
+    },
+    {
+      "repo": "qazmko72/android-mcp-server",
+      "stars": 4,
+      "desc": "A secure native Android MCP server: use phone capabilities through MCP without a computer, ADB, or cloud backend.",
+      "url": "https://github.com/qazmko72/android-mcp-server",
+      "updated": "2026-11-19"
     },
     {
       "repo": "Red-exe-Engineer/MCPE-Termux-Proxy",
@@ -4197,6 +4435,13 @@
       "updated": "2026-07-04"
     },
     {
+      "repo": "andreabresolin/android-dev-mcp-server",
+      "stars": 3,
+      "desc": "Source code of the MCP server presented in the \"Simple MCP server for Android development\" blog post on Medium",
+      "url": "https://github.com/andreabresolin/android-dev-mcp-server",
+      "updated": "2026-03-31"
+    },
+    {
       "repo": "belacorc/termux-mcp-bridge",
       "stars": 3,
       "desc": "Give your AI assistant hands on your Android phone: a zero-dependency MCP server for Termux with auto-tunnel, watchdog and ntfy link discovery.",
@@ -4211,6 +4456,13 @@
       "updated": "2026-10-29"
     },
     {
+      "repo": "faesterh06184302-oss/McpAndroidServer",
+      "stars": 3,
+      "desc": "MCP Server for Android - 通过 Shizuku/ADB 让 AI 客户端操控手机",
+      "url": "https://github.com/faesterh06184302-oss/McpAndroidServer",
+      "updated": "2026-10-03"
+    },
+    {
       "repo": "iamzulx/kimchi-termux",
       "stars": 3,
       "desc": "Kimchi Coding Agent rebuilt for Termux/Android — autonomous AI coding agent, no Bun binary needed, runs on Node.js ESM",
@@ -4218,11 +4470,25 @@
       "updated": "2026-10-07"
     },
     {
+      "repo": "IngaleChinmay04/android-mcp-server",
+      "stars": 3,
+      "desc": "",
+      "url": "https://github.com/IngaleChinmay04/android-mcp-server",
+      "updated": "2026-07-29"
+    },
+    {
       "repo": "JDAWosx/termux-native-agent",
       "stars": 3,
       "desc": "Termux-Native-Agent (TNA): A lightweight, modular AI agent framework for Android",
       "url": "https://github.com/JDAWosx/termux-native-agent",
       "updated": "2026-10-21"
+    },
+    {
+      "repo": "kabarbaik-xyz/termux-ai",
+      "stars": 3,
+      "desc": "Termux AI CLI",
+      "url": "https://github.com/kabarbaik-xyz/termux-ai",
+      "updated": "2026-10-03"
     },
     {
       "repo": "KintCark/Comfyui-Android-Install-Termux-Simplified",
@@ -4281,6 +4547,13 @@
       "updated": "2026-08-17"
     },
     {
+      "repo": "qkrehgk1-wq/termux-ai-bridge",
+      "stars": 3,
+      "desc": "Private-network, read-only SSH job runner for Android Termux.",
+      "url": "https://github.com/qkrehgk1-wq/termux-ai-bridge",
+      "updated": "2026-12-04"
+    },
+    {
       "repo": "raine-x/CodeForge",
       "stars": 3,
       "desc": "CodeForge — 基于 Termux 的轻量 Web AI Agent IDE，可以在安卓手机上提供 AI 编程、文件管理和终端，无需安装本地编辑器。  CodeForge— A lightweight Web AI Agent IDE for Android phone. Code with AI, manage files, and run terminals from your phone browser. No local IDE needed.",
@@ -4295,6 +4568,13 @@
       "updated": "2026-10-02"
     },
     {
+      "repo": "SakuraCSL/AIDE_Termux_build-",
+      "stars": 3,
+      "desc": "用于手机端termux安装并配置环境，一键打包apk",
+      "url": "https://github.com/SakuraCSL/AIDE_Termux_build-",
+      "updated": "2026-09-07"
+    },
+    {
       "repo": "senpai-101/Ghost-Coder",
       "stars": 3,
       "desc": "Generative Heuristic Orchestration Shell Terminal A free, provider-agnostic Claude Code clone built for Termux. 21 AI providers. Auto-failover. Full agentic loop. Zero cost.",
@@ -4307,6 +4587,20 @@
       "desc": "SYJ TalentFlow CLI is an open-source AI-powered recruitment automation toolkit that intelligently parses resumes, matches candidates to job descriptions, generates interview questions, creates recruiter email templates, and produces professional hiring reports. Built with Node.js, it runs on Windows",
       "url": "https://github.com/SHalimoosavi/SYJ-TalentFlow-Cli",
       "updated": "2026-12-12"
+    },
+    {
+      "repo": "TheDarkBoyUnkown/Termux-Jarvis-AI",
+      "stars": 3,
+      "desc": "This a simple repo to add Jarvis ai in your termux terminal with some other features like login and sign up using your terminal.",
+      "url": "https://github.com/TheDarkBoyUnkown/Termux-Jarvis-AI",
+      "updated": "2026-12-07"
+    },
+    {
+      "repo": "wjgong001/termux-ai-bootstrap",
+      "stars": 3,
+      "desc": "One-shot AI setup for Termux on Android — install llama.cpp, download a GGUF model, start inference server",
+      "url": "https://github.com/wjgong001/termux-ai-bootstrap",
+      "updated": "2026-08-30"
     },
     {
       "repo": "xnylh502/AndroidAssistant",
@@ -4377,6 +4671,13 @@
       "desc": "Run an MCP server on Android Termux for Gemini (Neon), Claude, ChatGPT, Cursor & any remote MCP + OAuth 2.1 agent — static ngrok, no root, token-saving & privacy guardrails",
       "url": "https://github.com/delusional-png/gemini-neon-termux",
       "updated": "2026-12-29"
+    },
+    {
+      "repo": "expoli/android-phone-mcp-server",
+      "stars": 2,
+      "desc": "Code-Agent-Agnostic Android control MCP server: semantic actions + verification loop + fusion perception (12 tools, FastMCP + uiautomator2)",
+      "url": "https://github.com/expoli/android-phone-mcp-server",
+      "updated": "2026-08-28"
     },
     {
       "repo": "FgsiDev/codebase-memory-mcp-termux",
@@ -4533,6 +4834,13 @@
       "updated": "2026-12-16"
     },
     {
+      "repo": "jaye773/android-mcp-server",
+      "stars": 1,
+      "desc": "MCP server for controlling Android devices and emulators targeted towards android developers",
+      "url": "https://github.com/jaye773/android-mcp-server",
+      "updated": "2026-11-08"
+    },
+    {
       "repo": "Juanshep1/GAMBA",
       "stars": 1,
       "desc": "Lightweight mobile-first multi-agent framework. Runs on Android (Termux), iOS, and desktop.",
@@ -4547,11 +4855,25 @@
       "updated": "2026-10-19"
     },
     {
+      "repo": "moallemi/android-mcp-server",
+      "stars": 1,
+      "desc": "Android MCP server. Control devices, capture screenshots, interact with UI, and manage apps via ADB using Claude, Codex, Gemini CLI, GitHub Copilot and other LLMs",
+      "url": "https://github.com/moallemi/android-mcp-server",
+      "updated": "2026-05-24"
+    },
+    {
       "repo": "mytoolster/awesome-free-ai-tools",
       "stars": 1,
       "desc": "A curated list of free AI tools and APIs — no credit card required",
       "url": "https://github.com/mytoolster/awesome-free-ai-tools",
       "updated": "2026-10-07"
+    },
+    {
+      "repo": "Neem2004/android-mcp-server",
+      "stars": 1,
+      "desc": "MCP server that lets AI assistants (Claude, OpenCode, VS Code) control Android devices securely via ADB",
+      "url": "https://github.com/Neem2004/android-mcp-server",
+      "updated": "2026-10-15"
     },
     {
       "repo": "RengokuSensei/advanced-analysis",
@@ -4566,6 +4888,13 @@
       "desc": "SHAYANuor - Autonomous Digital Agent Framework. Born in Termux. Made by Shayan.",
       "url": "https://github.com/shayan1388alt/SHAYANour",
       "updated": "2026-05-03"
+    },
+    {
+      "repo": "Shekhar23/android-mcp-server",
+      "stars": 1,
+      "desc": "",
+      "url": "https://github.com/Shekhar23/android-mcp-server",
+      "updated": "2026-12-05"
     },
     {
       "repo": "SRSS-26/awesome-free-ai-tools",
@@ -4608,6 +4937,13 @@
       "desc": "A curated list of free AI tools for creators and founders",
       "url": "https://github.com/alsaid20/awesome-free-ai-tools",
       "updated": "2026-06-14"
+    },
+    {
+      "repo": "chldu2000/android-mcp-server",
+      "stars": 0,
+      "desc": "An MCP server that provides ADB capabilities for controlling Android devices. Built with FastMCP",
+      "url": "https://github.com/chldu2000/android-mcp-server",
+      "updated": "2026-10-08"
     },
     {
       "repo": "dailyoffs/awesome-free-ai-tools",
@@ -4687,11 +5023,25 @@
       "updated": "2025-02-21"
     },
     {
+      "repo": "HermesSoftwareEngineer/Android-MCP-Server",
+      "stars": 0,
+      "desc": "",
+      "url": "https://github.com/HermesSoftwareEngineer/Android-MCP-Server",
+      "updated": "2026-10-19"
+    },
+    {
       "repo": "hlm428/awesome-free-ai-tools",
       "stars": 0,
       "desc": "Curated directory of free AI tools for making money. 50+ tools, 12 guides, 100+ prompts.",
       "url": "https://github.com/hlm428/awesome-free-ai-tools",
       "updated": "2026-06-22"
+    },
+    {
+      "repo": "huarangmeng/AndroidMcpServer",
+      "stars": 0,
+      "desc": "",
+      "url": "https://github.com/huarangmeng/AndroidMcpServer",
+      "updated": "2026-03-12"
     },
     {
       "repo": "jedisecX/jedisec-termux-bootstrap",
@@ -4720,6 +5070,13 @@
       "desc": "A zero-bloat, highly portable LLM agent framework with custom expert support, optimized to run seamlessly on low-resource environments including Android (Termux).",
       "url": "https://github.com/leonfesjuk/Avocado_cli",
       "updated": "2026-11-10"
+    },
+    {
+      "repo": "Luxcis/android-mcp-server",
+      "stars": 0,
+      "desc": "An MCP server that provides control over Android devices via adb",
+      "url": "https://github.com/Luxcis/android-mcp-server",
+      "updated": "2026-12-15"
     },
     {
       "repo": "MBanucu/termux-setup-framework",
@@ -4778,6 +5135,13 @@
       "updated": "2026-11-11"
     },
     {
+      "repo": "nirajmallik143-hub/android-mcp-server",
+      "stars": 0,
+      "desc": "MCP server for controlling Android emulators via ADB — screenshots, UI interaction, logcat, and bug documentation for Claude Code",
+      "url": "https://github.com/nirajmallik143-hub/android-mcp-server",
+      "updated": "2026-11-27"
+    },
+    {
       "repo": "nitesh-patel-01/awesome-free-ai-tools",
       "stars": 0,
       "desc": "Awesome Free AI Tools - 30 free AI tools for chat, writing, images, video, audio, coding and research. Free tiers only.",
@@ -4804,6 +5168,13 @@
       "desc": "Curated directory of AI tools with a real free tier — free limits stated where verified, no trials, no affiliate links.",
       "url": "https://github.com/rudiazhari69/awesome-free-ai-tools",
       "updated": "2026-11-16"
+    },
+    {
+      "repo": "shahen07811431943-alt/Android-MCP-Server",
+      "stars": 0,
+      "desc": "Android MCP Server with secure remote AI control.",
+      "url": "https://github.com/shahen07811431943-alt/Android-MCP-Server",
+      "updated": "2026-12-28"
     },
     {
       "repo": "sp5394025-code/JarvisTamilAI",
@@ -4862,11 +5233,25 @@
       "updated": "2026-07-11"
     },
     {
+      "repo": "vijay-kartik/mcp-server-android",
+      "stars": 0,
+      "desc": "This is an android library which serves as an embedded mcp server to be used in android agentic applications.",
+      "url": "https://github.com/vijay-kartik/mcp-server-android",
+      "updated": "2025-09-16"
+    },
+    {
       "repo": "xyvara/awesome-free-ai-tools",
       "stars": 0,
       "desc": "A curated index of high-quality free AI tools for video, voice, image, automation and productivity, maintained by Xyvara Labs.",
       "url": "https://github.com/xyvara/awesome-free-ai-tools",
       "updated": "2026-12-27"
+    },
+    {
+      "repo": "yoshino/android-mcp-server",
+      "stars": 0,
+      "desc": "MCP server for controlling Android devices from MCP clients via ADB, built with Ruby and Docker",
+      "url": "https://github.com/yoshino/android-mcp-server",
+      "updated": "2026-03-13"
     },
     {
       "repo": "zeroday31337x/zdxSwarmAgents",
