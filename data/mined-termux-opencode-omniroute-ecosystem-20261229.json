@@ -1,7 +1,7 @@
 {
   "generated": "20261229",
-  "query": "termux-mcp opencode-plugin omniroute termux-ai mcp-android free-llm-api opencode-skills awesome-mcp termux-tools ecosystem mine",
-  "count": 348,
+  "query": "termux-mcp opencode-plugin omniroute termux-ai mcp-android free-llm-api opencode-skills awesome-mcp termux-tools free-openai-api ecosystem mine",
+  "count": 374,
   "items": [
     {
       "repo": "affaan-m/ECC",
@@ -22,6 +22,13 @@
       "stars": 97501,
       "desc": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
       "url": "https://github.com/cheaper-inference/OmniRoute",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "router-for-me/CLIProxyAPI",
+      "stars": 61472,
+      "desc": "Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API",
+      "url": "https://github.com/router-for-me/CLIProxyAPI",
       "updated": "2026-12-29"
     },
     {
@@ -116,6 +123,13 @@
       "updated": "2026-12-29"
     },
     {
+      "repo": "Arthur-Ficial/apfel",
+      "stars": 6681,
+      "desc": "The free AI already on your Mac. CLI tool, OpenAI-compatible server, and interactive chat — all on-device via Apple Intelligence. No API keys, no cloud, no downloads.",
+      "url": "https://github.com/Arthur-Ficial/apfel",
+      "updated": "2026-12-28"
+    },
+    {
       "repo": "appcypher/awesome-mcp-servers",
       "stars": 5872,
       "desc": "Awesome MCP Servers - A curated list of Model Context Protocol servers",
@@ -163,6 +177,13 @@
       "desc": "Built by a PhD who couldn't make any other second brain stick. You dump thoughts in chat and 8 AI agents + 14 skills organize your vault, links, meetings, email and deadlines on Claude Code, Codex CLI, Antigravity CLI and OpenCode, in any language.",
       "url": "https://github.com/gnekt/My-Brain-Is-Full-Crew",
       "updated": "2026-12-28"
+    },
+    {
+      "repo": "Armur-Ai/Pentest-Swarm-AI",
+      "stars": 3879,
+      "desc": "Open-source AI penetration testing tool — a swarm of autonomous AI hackers that exploit your app's vulnerabilities and prove each one with a working PoC. Free, runs locally (Claude, Gemini, OpenAI-compatible, or Ollama). Web apps + REST/GraphQL APIs.",
+      "url": "https://github.com/Armur-Ai/Pentest-Swarm-AI",
+      "updated": "2026-12-29"
     },
     {
       "repo": "gotalab/cc-sdd",
@@ -466,6 +487,13 @@
       "updated": "2026-12-28"
     },
     {
+      "repo": "adventists-ai/sophon-realtime",
+      "stars": 934,
+      "desc": "Open full-duplex voice models that hear your tone and speak with one. One GPU with vLLM-Omni, or fully offline on a Mac with MLX. Zero-shot voice cloning, OpenAI Realtime / GPT-Live compatible, free hosted API trial. Apache-2.0.",
+      "url": "https://github.com/adventists-ai/sophon-realtime",
+      "updated": "2026-12-29"
+    },
+    {
       "repo": "hg552/magpie-armor",
       "stars": 903,
       "desc": "Armor: prompt-hardening, refusal retry and optional best-of-N provider plugin for magpie / OpenCode",
@@ -478,6 +506,13 @@
       "desc": "facebook hacking tool for termux or linux 2020",
       "url": "https://github.com/dAYOShACKER505/AXOM-FB-HACK",
       "updated": "2026-12-26"
+    },
+    {
+      "repo": "NIyueeE/ds-free-api",
+      "stars": 892,
+      "desc": "DeepSeek网页端API代理，支持OpenAI与Anthropic兼容接口 | OpenAI & Anthropic compatible API proxy for DeepSeek web",
+      "url": "https://github.com/NIyueeE/ds-free-api",
+      "updated": "2026-12-28"
     },
     {
       "repo": "sno-ai/agent-skills",
@@ -562,6 +597,13 @@
       "desc": "Ok, Langsung Saja Ke Materi. Sesuai Judul, Disini Saya Akan Memberikan Kumpulan Script Termux Yang Masih Work. Karena, Jarang Sekali Saat Ini Mendapatkan Script Yang Benar-Benar Work.  ✓BOT KOMEN DAN LIKE INSTAGRAM $ pkg update $ pkg upgrade $ pkg install python2 $ pkg install ruby $ gem install lol",
       "url": "https://github.com/landy22granatt/Kumpulan-Script-Termux",
       "updated": "2026-12-24"
+    },
+    {
+      "repo": "Quorinex/Freebuff2API",
+      "stars": 778,
+      "desc": "🚀 OpenAI-compatible Freebuff proxy with dynamic free-agent tracking, token rotation, and ready-to-use Docker deployment.",
+      "url": "https://github.com/Quorinex/Freebuff2API",
+      "updated": "2026-12-28"
     },
     {
       "repo": "for-the-zero/Free-LLM-Collection",
@@ -844,6 +886,13 @@
       "updated": "2026-12-29"
     },
     {
+      "repo": "TiaraBasori/OpenCode2API",
+      "stars": 438,
+      "desc": "Wrap OpenCode into an OpenAI-compatible API and use models from OpenCode Zen for free unlimitedly. | 把 OpenCode 封装成 OpenAI 兼容 API，无限白嫖来自 OpenCode Zen 的模型。",
+      "url": "https://github.com/TiaraBasori/OpenCode2API",
+      "updated": "2026-12-29"
+    },
+    {
       "repo": "FishBottle7/opencode2dsh",
       "stars": 426,
       "desc": "DSH plugin — free OpenCode Zen models for DeepSeek Harness (DSH). Free LLM API, no API key needed. 在 DSH 中使用 OpenCode Zen 免费模型，无需 API key",
@@ -876,6 +925,20 @@
       "stars": 415,
       "desc": "Agent Skills de conformidade LGPD (Lei 13.709/2018), resoluções ANPD e ECA Digital (Lei 15.211/2025) — instaláveis em Claude Code, Codex, Gemini CLI, Cursor e OpenCode. 1 maestro (lgpd-audit) + 18 sub-skills.",
       "url": "https://github.com/goul4rt/lgpd-skills",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "pingmike2/freebuff2api-wokers",
+      "stars": 406,
+      "desc": "Freebuff/Codebuff free models as an OpenAI-compatible API — Docker-first, zero deps, bilingual web admin panel (/admin), per-account SOCKS5 egress.",
+      "url": "https://github.com/pingmike2/freebuff2api-wokers",
+      "updated": "2026-12-28"
+    },
+    {
+      "repo": "wangchuxiaoji-oss/doubao2api",
+      "stars": 390,
+      "desc": "Reverse-engineered Doubao (豆包) API → OpenAI-compatible REST service. Free multimodal chat, image/video/music generation, and file hosting for AI agents.",
+      "url": "https://github.com/wangchuxiaoji-oss/doubao2api",
       "updated": "2026-12-29"
     },
     {
@@ -1082,6 +1145,13 @@
       "updated": "2026-12-28"
     },
     {
+      "repo": "Staks-sor/ai-free",
+      "stars": 234,
+      "desc": "Open-source local AI client and coding agent for DeepSeek, Qwen, ChatGPT and EconomyOS with memory, voice, browser tools, OpenAI/Anthropic-compatible APIs and VS Code.",
+      "url": "https://github.com/Staks-sor/ai-free",
+      "updated": "2026-12-28"
+    },
+    {
       "repo": "skydoves/android-skills-mcp",
       "stars": 231,
       "desc": "An MCP server and CLI packager for official Android skills.",
@@ -1108,6 +1178,13 @@
       "desc": "A curated catalog of Model Context Protocol (MCP) servers for discovering and integrating AI tools, data sources, and services. Explore MCP servers across databases, developer tools, web automation, cloud infrastructure, productivity, AI agents, analytics, and more.",
       "url": "https://github.com/mcpHQ/awesome-mcp-servers",
       "updated": "2026-12-29"
+    },
+    {
+      "repo": "youssefvdel/qwengate",
+      "stars": 226,
+      "desc": "Drop-in OpenAI-compatible API gateway for Qwen AI models. Use your Qwen account (chat.qwen.ai) as a free AI API provider in any OpenAI-compatible client — Cursor, Continue.dev, Claude Code, VS Code Copilot, or any coding agent. Self-hosted, Chromium-based auth, streaming support, tool calling, dashb",
+      "url": "https://github.com/youssefvdel/qwengate",
+      "updated": "2026-12-26"
     },
     {
       "repo": "gitemre/device-hub-pro",
@@ -1201,6 +1278,13 @@
       "updated": "2026-12-21"
     },
     {
+      "repo": "ss062353-prog/on-device-vision-model",
+      "stars": 201,
+      "desc": "On-device Vision Model - a fully offline, free vision pipeline that gives text-only models (e.g. DeepSeek) image understanding and multilingual OCR through an OpenAI-compatible local API. Only tokens are needed: no API key, no subscription, no cloud cost. Recommended for native speakers of Chinese, ",
+      "url": "https://github.com/ss062353-prog/on-device-vision-model",
+      "updated": "2026-11-06"
+    },
+    {
       "repo": "tiwe0/runidbg",
       "stars": 199,
       "desc": "High-performance Android ARM64 .so emulator, zero-copy binary tracer, QuickJS engine, async multi-core RPC & MCP server in pure Rust",
@@ -1257,11 +1341,25 @@
       "updated": "2026-12-03"
     },
     {
+      "repo": "Visterainer/aidea-zotero",
+      "stars": 179,
+      "desc": "Free, open-source AI for Zotero 7–11. Ask about papers, follow citations to the source, save notes and create bilingual PDFs in batches. Connect ChatGPT, GitHub Copilot, an OpenAI-compatible API or a local model. | Zotero 论文问答、引文定位、划词翻译与批量双语 PDF。",
+      "url": "https://github.com/Visterainer/aidea-zotero",
+      "updated": "2026-12-29"
+    },
+    {
       "repo": "tickernelz/opencode-kiro-auth",
       "stars": 177,
       "desc": "Stop hitting Claude limits. Leverage AWS Kiro 550+ free requests with this multi-account rotation plugin for OpenCode",
       "url": "https://github.com/tickernelz/opencode-kiro-auth",
       "updated": "2026-12-17"
+    },
+    {
+      "repo": "skvdhshuk-blip/hao-code",
+      "stars": 176,
+      "desc": "Framework-free PHP Agent SDK for Anthropic, OpenAI Responses, and Chat Completions-compatible APIs—with tools, skills, streaming, multi-agent teams, sandboxing, and structured output.",
+      "url": "https://github.com/skvdhshuk-blip/hao-code",
+      "updated": "2026-12-25"
     },
     {
       "repo": "ateymoori/oh-my-android",
@@ -1304,6 +1402,13 @@
       "desc": "Sync opencode global configurations between machines with a plugin",
       "url": "https://github.com/iHildy/opencode-synced",
       "updated": "2026-12-27"
+    },
+    {
+      "repo": "12errh/zen-proxy",
+      "stars": 171,
+      "desc": "Use OpenCode Zen's free models in any coding agent. OpenAI + Anthropic compatible, so Claude Code works too. No account, no API key.",
+      "url": "https://github.com/12errh/zen-proxy",
+      "updated": "2026-12-28"
     },
     {
       "repo": "kolevans/FreeClaudeCode",
@@ -1369,6 +1474,13 @@
       "updated": "2026-12-28"
     },
     {
+      "repo": "sunsky89757/FreeGPTapi",
+      "stars": 160,
+      "desc": "Free trial credits and examples for UnifyLLM — one OpenAI-compatible API for GPT, Claude, Gemini, Grok, DeepSeek, and more.",
+      "url": "https://github.com/sunsky89757/FreeGPTapi",
+      "updated": "2026-12-19"
+    },
+    {
       "repo": "agustif/opencode-lmstudio",
       "stars": 157,
       "desc": "OpenCode plugin for enhanced LM Studio support with auto-detection and dynamic model discovery",
@@ -1404,11 +1516,25 @@
       "updated": "2026-12-25"
     },
     {
+      "repo": "nettee/gemini-cli-proxy",
+      "stars": 150,
+      "desc": "Wrap Gemini CLI as an OpenAI-compatible API service, allowing you to enjoy the free Gemini Pro model through API!",
+      "url": "https://github.com/nettee/gemini-cli-proxy",
+      "updated": "2026-12-14"
+    },
+    {
       "repo": "badkk/awesome-crypto-mcp-servers",
       "stars": 147,
       "desc": "A collection of crypto MCP servers.",
       "url": "https://github.com/badkk/awesome-crypto-mcp-servers",
       "updated": "2026-12-25"
+    },
+    {
+      "repo": "izaart95-jpg/GLM-Free-API",
+      "stars": 146,
+      "desc": "An OpenAI-compatible API proxy for chat.z.ai. Drop it in front of any OpenAI-compatible tool and start using Z.AI's GLM models for free",
+      "url": "https://github.com/izaart95-jpg/GLM-Free-API",
+      "updated": "2026-12-27"
     },
     {
       "repo": "ever-works/awesome-mcp-servers",
@@ -1432,11 +1558,32 @@
       "updated": "2026-12-17"
     },
     {
+      "repo": "mirafuwa/GPT-SoVITS-Fabric",
+      "stars": 139,
+      "desc": "Free, open-source Windows text-to-speech and voice cloning app based on GPT-SoVITS. Synthesize speech in character voices, train voices from your own recordings, and call them from other apps through an OpenAI-compatible API.",
+      "url": "https://github.com/mirafuwa/GPT-SoVITS-Fabric",
+      "updated": "2026-12-28"
+    },
+    {
+      "repo": "bigdata2211it-web/opencode-free-proxy",
+      "stars": 135,
+      "desc": "Proxy server for OpenCode free-tier AI models (DeepSeek, MiniMax, Qwen) via Zen API — OpenAI + Anthropic compatible",
+      "url": "https://github.com/bigdata2211it-web/opencode-free-proxy",
+      "updated": "2026-12-26"
+    },
+    {
       "repo": "INotSleep/Detour",
       "stars": 135,
       "desc": "Open-source SSH client and Termius alternative for desktop and mobile (iOS, Android beta). Sync hosts and credentials through Git or shared folders, end-to-end encrypted for you or your team. Includes SFTP and a desktop MCP server.",
       "url": "https://github.com/INotSleep/Detour",
       "updated": "2026-12-29"
+    },
+    {
+      "repo": "snakeying/flux-api-worker",
+      "stars": 135,
+      "desc": "Deployed on Cloudflare Worker, using the free Flux model and optimizing prompts with LLM. It can be called from any application compatible with the OpenAI API. 部署于Cloudflare Worker，免费使用Flux模型，并通过LLM进行提示词优化，支持在任何兼容OpenAI API的应用中调用。",
+      "url": "https://github.com/snakeying/flux-api-worker",
+      "updated": "2026-12-21"
     },
     {
       "repo": "shany9200/Three",
@@ -1460,11 +1607,46 @@
       "updated": "2026-12-28"
     },
     {
+      "repo": "IngARodriguez/openapis",
+      "stars": 125,
+      "desc": "Free Claude API + free OpenAI API in one unified proxy. Drop-in compatible with Anthropic SDK, OpenAI SDK, Claude Code CLI, OpenCode, LangChain. 100+ models (Claude Opus 4.7, Sonnet 4.6, Haiku 4.5, GPT-5.5, GPT-5.4-mini, GPT-5.3-codex). Open beta — totally free.",
+      "url": "https://github.com/IngARodriguez/openapis",
+      "updated": "2026-12-28"
+    },
+    {
+      "repo": "ebouther/opencode-unlimited-proxy",
+      "stars": 123,
+      "desc": "OpenAI-compatible gateway for the OpenCode free tier. Works around 403 FreeTierError with a de-duplicated pool of rotating egress IPs. No API key, no cost.",
+      "url": "https://github.com/ebouther/opencode-unlimited-proxy",
+      "updated": "2026-12-29"
+    },
+    {
+      "repo": "sadiuysal/crawl4ai-mcp-server",
+      "stars": 121,
+      "desc": "🕷️ A lightweight Model Context Protocol (MCP) server that exposes Crawl4AI web scraping and crawling capabilities as tools for AI agents.  Similar to Firecrawl's API but self-hosted and free. Perfect for integrating web scraping into your AI workflows with OpenAI Agents SDK, Cursor, Claude Code, and",
+      "url": "https://github.com/sadiuysal/crawl4ai-mcp-server",
+      "updated": "2026-12-16"
+    },
+    {
       "repo": "AbuZar-Ansarii/PocketStrike-AI",
       "stars": 116,
       "desc": "Turn Android Termux into an autonomous AI agent and security orchestrator. Powered by a local ReAct framework with 50 system tools and MCP support, a background task   │ scheduler, on-device ADB controls, and a unified Web UI & Telegram Bot.",
       "url": "https://github.com/AbuZar-Ansarii/PocketStrike-AI",
       "updated": "2026-12-25"
+    },
+    {
+      "repo": "doofzoff/SIMURG",
+      "stars": 115,
+      "desc": "Zero-leak online detection of LLM decoding corruption and Free Web Search for your AI agents! Catch repetition loops, language drift and garbage mid-stream, before the user sees a bad token. Works with any OpenAI-compatible API.",
+      "url": "https://github.com/doofzoff/SIMURG",
+      "updated": "2026-12-28"
+    },
+    {
+      "repo": "enapt/SwarmLLM",
+      "stars": 114,
+      "desc": "Free, open-source app that runs AI chat models on your own computer — and lets computers team up over the internet to run models too big for one machine. No account, no crypto. OpenAI- and Anthropic-compatible API.",
+      "url": "https://github.com/enapt/SwarmLLM",
+      "updated": "2026-12-27"
     },
     {
       "repo": "AIAnytime/Awesome-MCP-Servers",
